@@ -8,6 +8,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Ajouté
 
 - Visa : vérificateur « Ai-je besoin d'un visa ? ». Selon la nationalité, la durée, le motif et l'itinéraire, il répond : sans visa pendant 30 jours, transit 240 h, ou visa nécessaire avec son type.
+- Phrases : recherche (pinyin sans tons, traduction, caractères), filtre par thème, écoute avec la voix chinoise de l'appareil, et mode « montrer » en plein écran. 17 nouvelles phrases, dont une catégorie Achats et paiement (Alipay, carte, marchandage), les allergies et le passeport perdu.
 
 ### Corrigé
 

@@ -20,4 +20,19 @@ test.describe("outils de préparation", () => {
     await page.getByRole("radio", { name: "Études" }).check({ force: true });
     await expect(result).toContainText("Visa X nécessaire");
   });
+
+  test("les phrases se cherchent et s'affichent en grand", async ({ page }) => {
+    await page.goto("/fr/preparer/phrases");
+    await page.getByRole("searchbox").fill("allergie");
+    await expect(page.getByText("1 phrase", { exact: true })).toBeVisible();
+    await page.getByRole("button", { name: /Montrer/ }).click();
+    const dialog = page.getByRole("dialog");
+    await expect(dialog).toContainText("我对花生过敏");
+    await dialog.getByRole("button", { name: "Fermer" }).click();
+    await expect(dialog).toBeHidden();
+
+    await page.getByRole("searchbox").fill("");
+    await page.getByRole("button", { name: "Achats et paiement" }).click();
+    await expect(page.getByText("可以用支付宝吗?")).toBeVisible();
+  });
 });

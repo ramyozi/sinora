@@ -1,10 +1,7 @@
 import type { LocalizedText } from "@/data/cities/types";
 
 export type PhraseCategory =
-  | "politesse"
-  | "restauration"
-  | "transport"
-  | "urgence";
+  "politesse" | "restauration" | "transport" | "achats" | "urgence";
 
 export interface Phrase {
   slug: string;
@@ -189,11 +186,187 @@ export const phrases: Phrase[] = [
     },
     category: "urgence",
   },
+  {
+    slug: "excuse-me",
+    hanzi: "麻烦你",
+    pinyin: "máfan nǐ",
+    meaning: {
+      fr: "Excusez-moi (pour demander un service)",
+      en: "Excuse me (asking a favour)",
+      zh: "请人帮忙时的客气话",
+    },
+    category: "politesse",
+  },
+  {
+    slug: "no-problem",
+    hanzi: "没关系",
+    pinyin: "méi guānxi",
+    meaning: { fr: "Pas de souci", en: "No problem", zh: "回应道歉" },
+    category: "politesse",
+  },
+  {
+    slug: "menu",
+    hanzi: "有菜单吗?",
+    pinyin: "yǒu càidān ma?",
+    meaning: {
+      fr: "Avez-vous un menu ?",
+      en: "Do you have a menu?",
+      zh: "询问菜单",
+    },
+    category: "restauration",
+  },
+  {
+    slug: "no-coriander",
+    hanzi: "不要香菜",
+    pinyin: "bú yào xiāngcài",
+    meaning: { fr: "Sans coriandre", en: "No coriander", zh: "点餐时去掉香菜" },
+    category: "restauration",
+  },
+  {
+    slug: "peanut-allergy",
+    hanzi: "我对花生过敏",
+    pinyin: "wǒ duì huāshēng guòmǐn",
+    meaning: {
+      fr: "Je suis allergique aux arachides",
+      en: "I'm allergic to peanuts",
+      zh: "说明过敏",
+    },
+    category: "restauration",
+  },
+  {
+    slug: "takeaway",
+    hanzi: "打包",
+    pinyin: "dǎbāo",
+    meaning: { fr: "À emporter", en: "To take away", zh: "外带或打包剩菜" },
+    category: "restauration",
+  },
+  {
+    slug: "to-this-address",
+    hanzi: "请到这个地址",
+    pinyin: "qǐng dào zhège dìzhǐ",
+    meaning: {
+      fr: "À cette adresse, s'il vous plaît",
+      en: "To this address, please",
+      zh: "打车时出示地址",
+    },
+    category: "transport",
+  },
+  {
+    slug: "metro-station",
+    hanzi: "地铁站在哪里?",
+    pinyin: "dìtiě zhàn zài nǎlǐ?",
+    meaning: {
+      fr: "Où est la station de métro ?",
+      en: "Where is the metro station?",
+      zh: "询问地铁站",
+    },
+    category: "transport",
+  },
+  {
+    slug: "toilets",
+    hanzi: "厕所在哪里?",
+    pinyin: "cèsuǒ zài nǎlǐ?",
+    meaning: {
+      fr: "Où sont les toilettes ?",
+      en: "Where are the toilets?",
+      zh: "询问厕所",
+    },
+    category: "transport",
+  },
+  {
+    slug: "alipay",
+    hanzi: "可以用支付宝吗?",
+    pinyin: "kěyǐ yòng Zhīfùbǎo ma?",
+    meaning: {
+      fr: "Puis-je payer avec Alipay ?",
+      en: "Can I pay with Alipay?",
+      zh: "询问能否用支付宝",
+    },
+    category: "achats",
+  },
+  {
+    slug: "card",
+    hanzi: "可以刷卡吗?",
+    pinyin: "kěyǐ shuākǎ ma?",
+    meaning: {
+      fr: "Puis-je payer par carte ?",
+      en: "Can I pay by card?",
+      zh: "询问能否刷卡",
+    },
+    category: "achats",
+  },
+  {
+    slug: "too-expensive",
+    hanzi: "太贵了",
+    pinyin: "tài guì le",
+    meaning: {
+      fr: "C'est trop cher",
+      en: "It's too expensive",
+      zh: "讨价还价",
+    },
+    category: "achats",
+  },
+  {
+    slug: "discount",
+    hanzi: "能便宜一点吗?",
+    pinyin: "néng piányi yìdiǎn ma?",
+    meaning: {
+      fr: "Pouvez-vous faire un prix ?",
+      en: "Can you make it a bit cheaper?",
+      zh: "请求降价",
+    },
+    category: "achats",
+  },
+  {
+    slug: "just-looking",
+    hanzi: "我只是看看",
+    pinyin: "wǒ zhǐshì kànkan",
+    meaning: {
+      fr: "Je regarde seulement",
+      en: "I'm just looking",
+      zh: "婉拒推销",
+    },
+    category: "achats",
+  },
+  {
+    slug: "help-me",
+    hanzi: "请帮帮我",
+    pinyin: "qǐng bāngbang wǒ",
+    meaning: {
+      fr: "Aidez-moi, s'il vous plaît",
+      en: "Please help me",
+      zh: "求助",
+    },
+    category: "urgence",
+  },
+  {
+    slug: "lost-passport",
+    hanzi: "我的护照丢了",
+    pinyin: "wǒ de hùzhào diū le",
+    meaning: {
+      fr: "J'ai perdu mon passeport",
+      en: "I've lost my passport",
+      zh: "报失护照",
+    },
+    category: "urgence",
+  },
+  {
+    slug: "ambulance",
+    hanzi: "请叫救护车",
+    pinyin: "qǐng jiào jiùhùchē",
+    meaning: {
+      fr: "Appelez une ambulance",
+      en: "Call an ambulance",
+      zh: "请求叫救护车",
+    },
+    category: "urgence",
+  },
 ];
 
 export const phraseCategories: PhraseCategory[] = [
   "politesse",
   "restauration",
   "transport",
+  "achats",
   "urgence",
 ];

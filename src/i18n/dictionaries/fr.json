@@ -851,13 +851,23 @@
         "title": "Phrases essentielles - Sinora",
         "description": "Les phrases incontournables pour se débrouiller en Chine : politesse, restauration, transport, urgence."
       },
-      "intro": "Hanzi, pinyin, traduction. Cliquer plus tard pour ajouter l'audio.",
       "categories": {
         "politesse": "Politesse",
         "restauration": "Restauration",
         "transport": "Transport",
-        "urgence": "Urgence"
-      }
+        "urgence": "Urgence",
+        "achats": "Achats et paiement"
+      },
+      "search": "Chercher une phrase",
+      "searchPlaceholder": "merci, taxi, allergie, 多少钱…",
+      "all": "Toutes",
+      "listen": "Écouter",
+      "show": "Montrer",
+      "close": "Fermer",
+      "showHint": "Tournez l'écran vers votre interlocuteur.",
+      "noResult": "Aucune phrase ne correspond.",
+      "count": "{n} phrases",
+      "countOne": "1 phrase"
     },
     "learning": {
       "title": "Apprendre avant de partir",

@@ -851,13 +851,23 @@
         "title": "必备中文短语 - Sinora",
         "description": "在华出行必备短语:礼貌、餐饮、交通、应急。"
       },
-      "intro": "汉字、拼音、含义。音频功能后续上线。",
       "categories": {
         "politesse": "礼貌用语",
         "restauration": "餐饮",
         "transport": "交通",
-        "urgence": "应急"
-      }
+        "urgence": "应急",
+        "achats": "购物与支付"
+      },
+      "search": "搜索短语",
+      "searchPlaceholder": "谢谢、出租车、过敏、多少钱……",
+      "all": "全部",
+      "listen": "朗读",
+      "show": "出示",
+      "close": "关闭",
+      "showHint": "将屏幕转向对方。",
+      "noResult": "没有匹配的短语。",
+      "count": "{n} 条短语",
+      "countOne": "1 条短语"
     },
     "learning": {
       "title": "出发前学起来",

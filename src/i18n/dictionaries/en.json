@@ -851,13 +851,23 @@
         "title": "Essential phrases - Sinora",
         "description": "Survival Mandarin: greetings, food, transport, emergency."
       },
-      "intro": "Hanzi, pinyin, meaning. Audio coming later.",
       "categories": {
         "politesse": "Greetings",
         "restauration": "Food",
         "transport": "Transport",
-        "urgence": "Emergency"
-      }
+        "urgence": "Emergency",
+        "achats": "Shopping and payment"
+      },
+      "search": "Search a phrase",
+      "searchPlaceholder": "thanks, taxi, allergy, 多少钱…",
+      "all": "All",
+      "listen": "Listen",
+      "show": "Show",
+      "close": "Close",
+      "showHint": "Turn the screen towards the person you're talking to.",
+      "noResult": "No phrase matches.",
+      "count": "{n} phrases",
+      "countOne": "1 phrase"
     },
     "learning": {
       "title": "Learn before you go",

@@ -7,9 +7,15 @@ export type ScoreLevel = 1 | 2 | 3 | 4 | 5;
 // Périodes de très forte affluence touristique en Chine.
 export type CrowdedPeriod =
   | "golden-week" // semaine du 1er octobre
-  | "spring-festival" // nouvel an chinois
+  | "spring-festival" // congés du Nouvel An lunaire
+  | "chunyun" // migration du Nouvel An, environ 40 jours
   | "summer-peak" // juillet-août
-  | "national-day"; // 1er octobre
+  | "national-day" // 1er octobre
+  | "may-day" // congés du 1er mai
+  | "new-year" // pont du 1er janvier
+  | "qingming" // pont de Qingming, début avril
+  | "dragon-boat" // fête des Bateaux-dragons
+  | "mid-autumn"; // fête de la mi-automne
 
 export type LocalizedNote = { fr: string; en: string; zh: string };
 

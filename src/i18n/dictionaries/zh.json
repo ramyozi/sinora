@@ -629,7 +629,13 @@
         "golden-week": "黄金周",
         "spring-festival": "春节",
         "summer-peak": "暑期高峰",
-        "national-day": "国庆节"
+        "national-day": "国庆节",
+        "chunyun": "春运",
+        "may-day": "劳动节假期",
+        "new-year": "元旦假期",
+        "qingming": "清明节假期",
+        "dragon-boat": "端午节",
+        "mid-autumn": "中秋节"
       },
       "affectsRoute": "涉及您的行程:{kinds}。"
     },
@@ -2006,7 +2012,13 @@
       "legDurationMin": "{h} 小时 {m} 分",
       "legPrice": "{min} 至 {max} 元，仅供参考",
       "legVia": "途经 {cities}",
-      "legNone": "暂无已知线路"
+      "legNone": "暂无已知线路",
+      "crowdsTitle": "出行高峰期",
+      "crowdsDates": "{start}至{end}",
+      "crowdsAdvice": "火车票在开售当天（出发前15天）尽早购买，假期第一天尽量避开热门景点。",
+      "crowdsSummer": "中国学生暑假期间：请尽早预订，热门景点宜清晨前往。",
+      "stayLonger": "为{event}多留一天",
+      "stayLongerDone": "该站已延长一天"
     },
     "settings": "设置",
     "views": {

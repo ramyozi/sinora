@@ -30,6 +30,7 @@ import {
 } from "@/data/routes/preferences";
 import type { RouteTemplate } from "@/data/routes/templates";
 import { bookingPlatformsForModes } from "@/data/routes/booking";
+import type { CrowdedPeriod } from "@/data/routes/types";
 import { useCityContext } from "@/features/city-context/store";
 import { events, type EventOccurrence, type SinoraEvent } from "@/data/events";
 import { Disclosure } from "@/components/ui/disclosure";
@@ -408,9 +409,7 @@ export function RouteBuilder({
   }, [tripDates, selected, selectedCities, cities]);
 
   const peakAlerts = useMemo(() => {
-    const periods: (
-      "golden-week" | "spring-festival" | "summer-peak" | "national-day"
-    )[] = [];
+    const periods: CrowdedPeriod[] = [];
     for (const seg of resolved) {
       for (const conn of seg.connections) {
         for (const p of conn.crowdedPeriods ?? []) periods.push(p);

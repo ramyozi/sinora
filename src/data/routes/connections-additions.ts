@@ -31,7 +31,9 @@ const note = (fr: string, en: string, zh: string): LocalizedNote => ({
   zh,
 });
 
-const chunyun: Extra = { crowdedPeriods: ["spring-festival", "golden-week"] };
+const chunyun: Extra = {
+  crowdedPeriods: ["chunyun", "spring-festival", "may-day", "golden-week"],
+};
 
 export const connectionAdditions: Connection[] = [
   // Delta de la rivière des Perles
@@ -96,7 +98,7 @@ export const connectionAdditions: Connection[] = [
 
   // Yangzi et Anhui
   link("nanjing", "shanghai", "hsr", 1.2, 300, [135, 230], {
-    crowdedPeriods: ["golden-week", "spring-festival"],
+    crowdedPeriods: ["chunyun", "may-day", "golden-week"],
   }),
   link("nanjing", "pekin", "hsr", 3.5, 1000, [440, 750]),
   link("nanjing", "hangzhou", "hsr", 1.2, 250, [110, 180]),

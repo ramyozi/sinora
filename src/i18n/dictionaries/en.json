@@ -629,7 +629,13 @@
         "golden-week": "Golden Week",
         "spring-festival": "Lunar New Year",
         "summer-peak": "Summer peak",
-        "national-day": "National Day"
+        "national-day": "National Day",
+        "chunyun": "Chunyun, the New Year travel rush",
+        "may-day": "May Day holiday",
+        "new-year": "New Year break",
+        "qingming": "Qingming break",
+        "dragon-boat": "Dragon Boat Festival",
+        "mid-autumn": "Mid-Autumn Festival"
       },
       "affectsRoute": "Affects your route: {kinds}."
     },
@@ -2008,7 +2014,13 @@
       "legDurationMin": "{h} h {m} min",
       "legPrice": "{min} to {max} ¥, indicative",
       "legVia": "via {cities}",
-      "legNone": "No known connection"
+      "legNone": "No known connection",
+      "crowdsTitle": "Peak travel periods",
+      "crowdsDates": "From {start} to {end}",
+      "crowdsAdvice": "Buy train tickets as soon as sales open, 15 days before departure, and avoid the major sights on the first day of the holiday.",
+      "crowdsSummer": "Chinese school holidays: book early and visit the main sights early in the morning.",
+      "stayLonger": "Stay one more day for {event}",
+      "stayLongerDone": "Stage extended by one day"
     },
     "settings": "Settings",
     "views": {

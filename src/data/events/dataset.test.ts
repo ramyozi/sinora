@@ -70,6 +70,11 @@ describe("catalogue d'evenements", () => {
 
   // Une ville majeure doit toujours avoir quelque chose a proposer, quel que
   // soit le mois du voyage.
+  it("donne à chaque événement un titre Wikipedia explicite", () => {
+    const missing = events.filter((e) => !e.wikiTitle).map((e) => e.slug);
+    expect(missing).toEqual([]);
+  });
+
   it.each(["pekin", "shanghai"])("couvre chaque mois de 2027 a %s", (city) => {
     const empty: string[] = [];
     for (let m = 1; m <= 12; m++) {

@@ -322,9 +322,9 @@ export function V2EventsExplorer({
                   onClick={() => setMonth(month)}
                   className="flex flex-col items-center gap-1 rounded-md py-1 text-white"
                 >
-                  <span className="flex h-12 w-full items-end justify-center">
+                  <span className="flex h-12 w-full items-end justify-center lg:h-20">
                     <span
-                      className={`block w-3 rounded-sm lg:w-10 ${on ? "bg-white" : "bg-white/45"}`}
+                      className={`block w-3 rounded-sm lg:w-6 ${on ? "bg-white" : "bg-white/45"}`}
                       style={{
                         height: `${Math.max(8, (count / maxCount) * 100)}%`,
                       }}

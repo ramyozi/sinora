@@ -25,6 +25,7 @@ export function Rail({
 }) {
   return (
     <Tag
+      data-rail=""
       role={label ? "region" : undefined}
       aria-label={label}
       // Une rangée qui défile doit être atteignable au clavier, même quand

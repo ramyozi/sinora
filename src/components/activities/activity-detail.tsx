@@ -33,6 +33,8 @@ import { localizedPath } from "@/lib/navigation";
 import { MapNavigationMenu } from "@/components/ui/map-navigation-menu";
 import { categoryIcon, formatDuration } from "./activity-visuals";
 import { ActivityCard } from "./activity-card";
+import { Thumb } from "@/components/v2/ui/primitives";
+import { ActivityTile } from "@/components/v2/activities/activity-tile";
 
 interface RelatedEntry {
   activity: Activity;
@@ -548,19 +550,51 @@ export function ActivityDetail({
       {related.length > 0 && (
         <section>
           <h2 className="text-foreground text-lg font-semibold">{d.related}</h2>
-          <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {related.map((entry) => (
-              <ActivityCard
-                key={entry.activity.slug}
-                activity={entry.activity}
-                image={entry.image}
-                cityName={entry.cityName}
-                locale={locale}
-                dict={dict}
-                score={entry.score}
-              />
-            ))}
-          </div>
+          {bodyOnly ? (
+            // Bêta 2.0 : mêmes lignes que la liste des lieux.
+            <ul className="mt-3 grid gap-3 lg:grid-cols-3">
+              {related.map(({ activity: r, image, cityName: city }) => (
+                <li key={r.slug} className="s-card">
+                  <Link
+                    href={localizedPath(`/activites/${r.slug}`, locale)}
+                    className="s-row"
+                  >
+                    <Thumb
+                      image={image}
+                      width={76}
+                      height={76}
+                      fallback={(p) => (
+                        <ActivityTile
+                          category={r.category}
+                          hanzi={r.title.zh}
+                          {...p}
+                        />
+                      )}
+                    />
+                    <div className="s-i">
+                      <div className="s-m">{a.categories[r.category]}</div>
+                      <div className="s-t mt-0.5">{r.title[locale]}</div>
+                      <div className="s-m">{city}</div>
+                    </div>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {related.map((entry) => (
+                <ActivityCard
+                  key={entry.activity.slug}
+                  activity={entry.activity}
+                  image={entry.image}
+                  cityName={entry.cityName}
+                  locale={locale}
+                  dict={dict}
+                  score={entry.score}
+                />
+              ))}
+            </div>
+          )}
         </section>
       )}
     </div>

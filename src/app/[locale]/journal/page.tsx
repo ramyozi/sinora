@@ -7,6 +7,7 @@ import { getAllCities, sortCitiesByName } from "@/data/cities";
 import { Container } from "@/components/ui/container";
 import { JournalOverview } from "@/components/journal/journal-overview";
 import { getTripCatalog } from "@/lib/trip-catalog";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -48,6 +49,7 @@ export default async function JournalPage({
         dict={dict}
         cities={cities}
         catalog={{ cities: catalog.cities, events: catalog.events }}
+        v2={(await getUi()) === "v2"}
       />
     </Container>
   );

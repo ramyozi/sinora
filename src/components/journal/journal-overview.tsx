@@ -32,11 +32,14 @@ export function JournalOverview({
   dict,
   cities,
   catalog,
+  v2 = false,
 }: {
   locale: Locale;
   dict: Dictionary;
   cities: City[];
   catalog: { cities: TripCity[]; events: TripEvent[] };
+  /** En-tête de la bêta 2.0 : bandeau marine. */
+  v2?: boolean;
 }) {
   const hydrated = useJournalHydrated();
   const [creating, setCreating] = useState(false);
@@ -56,34 +59,49 @@ export function JournalOverview({
 
   return (
     <div className="space-y-8">
-      {/* Hero du carnet : marqueur "local-first" + tagline + decor doux. */}
-      <header className="rounded-card border-border bg-surface relative overflow-hidden border p-6 sm:p-8">
-        <div
-          aria-hidden
-          className="bg-accent/10 pointer-events-none absolute -top-12 -right-12 h-52 w-52 rounded-full blur-3xl"
-        />
-        <div className="relative">
-          <div className="border-accent/30 bg-accent/10 text-accent inline-flex items-center gap-2 rounded-full border px-2.5 py-1 text-[10px] font-semibold tracking-wide uppercase">
-            <BookHeart className="size-3.5" />
-            {j.localFirstBadge}
-          </div>
-          <h1 className="text-foreground mt-3 text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
-            {j.title}
-          </h1>
-          <p className="text-muted mt-2 max-w-2xl text-sm sm:text-base">
-            {j.subtitle}
-          </p>
+      {v2 ? (
+        <header className="s-card s-gnavy border-0 p-5 lg:p-8">
+          <h1 className="s-h1">{j.title}</h1>
+          <p className="s-sm mt-1.5 max-w-2xl text-[#b9c6da]">{j.subtitle}</p>
           <button
             type="button"
             onClick={() => setCreating((c) => !c)}
             aria-expanded={creating}
-            className="bg-accent text-accent-foreground hover:bg-accent/90 mt-4 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors"
+            className="s-btn mt-4"
           >
-            <CalendarPlus className="size-4" />
+            <CalendarPlus className="size-[18px]" aria-hidden />
             {j.newTrip.open}
           </button>
-        </div>
-      </header>
+        </header>
+      ) : (
+        <header className="rounded-card border-border bg-surface relative overflow-hidden border p-6 sm:p-8">
+          <div
+            aria-hidden
+            className="bg-accent/10 pointer-events-none absolute -top-12 -right-12 h-52 w-52 rounded-full blur-3xl"
+          />
+          <div className="relative">
+            <div className="border-accent/30 bg-accent/10 text-accent inline-flex items-center gap-2 rounded-full border px-2.5 py-1 text-[10px] font-semibold tracking-wide uppercase">
+              <BookHeart className="size-3.5" />
+              {j.localFirstBadge}
+            </div>
+            <h1 className="text-foreground mt-3 text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+              {j.title}
+            </h1>
+            <p className="text-muted mt-2 max-w-2xl text-sm sm:text-base">
+              {j.subtitle}
+            </p>
+            <button
+              type="button"
+              onClick={() => setCreating((c) => !c)}
+              aria-expanded={creating}
+              className="bg-accent text-accent-foreground hover:bg-accent/90 mt-4 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors"
+            >
+              <CalendarPlus className="size-4" />
+              {j.newTrip.open}
+            </button>
+          </div>
+        </header>
+      )}
 
       {creating && (
         <section className="rounded-card border-accent/30 bg-surface border p-5 sm:p-6">

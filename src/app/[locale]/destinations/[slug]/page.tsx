@@ -23,6 +23,11 @@ import { AirQualityCard } from "@/components/destinations/air-quality-card";
 import { LazyCityMap } from "@/components/destinations/lazy-city-map";
 import { WeatherCard } from "@/components/destinations/weather-card";
 import { ClimateChart } from "@/components/destinations/climate-chart";
+import { CityExplore } from "@/components/destinations/city-explore";
+import { getAllActivities } from "@/data/activities";
+import { sortByEditorialScore } from "@/data/activities/scoring";
+import { upcomingEventsForCity } from "@/data/events";
+import { imageFromUrl } from "@/lib/api/providers/wiki-image";
 
 // L'ensemble des villes est connu : pas de route dynamique au-delà.
 export const dynamicParams = false;
@@ -77,6 +82,44 @@ export default async function CityPage({
     ),
   ]);
 
+  // Activités et prochains événements de la ville, montrés sur sa page.
+  const cityActivities = sortByEditorialScore(
+    getAllActivities().filter((a) => a.citySlug === city.slug),
+  );
+  const seen = new Set<string>();
+  const cityEvents = upcomingEventsForCity(city.slug)
+    .sort((a, b) => a.occurrence.start.localeCompare(b.occurrence.start))
+    .filter(({ event }) => !seen.has(event.slug) && seen.add(event.slug));
+  const topActivities = cityActivities.slice(0, 6);
+  const topEvents = cityEvents.slice(0, 6);
+  const [activityImages, eventImages] = await Promise.all([
+    Promise.all(
+      topActivities.map((a) =>
+        a.coverImageUrl
+          ? imageFromUrl(a.coverImageUrl, a.coverImageAttribution ?? "")
+          : a.coverWikiTitle
+            ? getWikiLeadImage(a.coverWikiTitle)
+            : null,
+      ),
+    ),
+    Promise.all(
+      topEvents.map(
+        async ({ event }) =>
+          (event.wikiTitle ? await getWikiLeadImage(event.wikiTitle) : null) ??
+          image,
+      ),
+    ),
+  ]);
+  const explore = {
+    activities: topActivities.map((activity, i) => ({
+      activity,
+      image: activityImages[i] ?? null,
+    })),
+    activityCount: cityActivities.length,
+    events: topEvents.map((e, i) => ({ ...e, image: eventImages[i] ?? null })),
+    eventCount: cityEvents.length,
+  };
+
   return (
     <article>
       <CityStickyCTA
@@ -116,6 +159,8 @@ export default async function CityPage({
         </section>
 
         <CityPOIs pois={pois} images={poiImages} locale={locale} dict={dict} />
+
+        <CityExplore city={city} locale={locale} dict={dict} data={explore} />
 
         <section>
           <h2 className="text-foreground text-2xl font-semibold tracking-tight">

@@ -282,7 +282,13 @@
       "subtitle": "Activities and events automatically filtered.",
       "activities": "See activities",
       "events": "See events",
-      "baseStay": "Stay here and explore around"
+      "baseStay": "Stay here and explore around",
+      "activitiesTitle": "Things to do in {city}",
+      "allActivities": "See all {n} activities",
+      "noActivities": "No detailed activities for this city yet.",
+      "eventsTitle": "Upcoming events in {city}",
+      "allEvents": "See all {n} events",
+      "noEvents": "No events planned in the next twelve months for this city."
     },
     "pois": {
       "title": "Don't miss",

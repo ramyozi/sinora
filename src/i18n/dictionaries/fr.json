@@ -282,7 +282,13 @@
       "subtitle": "Activités et événements filtrés automatiquement.",
       "activities": "Voir les activités",
       "events": "Voir les événements",
-      "baseStay": "Séjourner ici et explorer autour"
+      "baseStay": "Séjourner ici et explorer autour",
+      "activitiesTitle": "Activités à {city}",
+      "allActivities": "Voir les {n} activités",
+      "noActivities": "Pas encore d'activités détaillées pour cette ville.",
+      "eventsTitle": "Événements à venir à {city}",
+      "allEvents": "Voir les {n} événements",
+      "noEvents": "Aucun événement prévu dans les douze prochains mois pour cette ville."
     },
     "pois": {
       "title": "À ne pas rater",

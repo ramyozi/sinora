@@ -5,9 +5,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- Événements : filtrée sur une ville, la page n'affiche plus le bandeau national « En ce moment en Chine » sous le titre « Événements à Chengdu ».
+
 ### Ajouté
 
 - Licence : le code est publié sous licence MIT.
+- Pages ville : les six meilleures activités et les six prochains événements de la ville s'affichent directement sur sa page, avec un lien vers la liste complète. Jusqu'ici, seuls deux boutons en bas de page y menaient.
 
 ## [1.3.0] - 2027-07-26
 

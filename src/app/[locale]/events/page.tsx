@@ -123,13 +123,16 @@ export default async function EventsPage({
       </header>
 
       <div className="mt-6 space-y-8 sm:mt-10 sm:space-y-12">
-        <TrendingEvents
-          entries={pickTrending(entries, 30, 6)}
-          cityBySlug={cityBySlug}
-          imageBySlug={imageBySlug}
-          locale={locale}
-          dict={dict}
-        />
+        {/* Le bandeau national n'a pas sa place sous « Événements à Chengdu ». */}
+        {cityParam.length === 0 && (
+          <TrendingEvents
+            entries={pickTrending(entries, 30, 6)}
+            cityBySlug={cityBySlug}
+            imageBySlug={imageBySlug}
+            locale={locale}
+            dict={dict}
+          />
+        )}
         <EventsExplorer
           events={entries.map(({ event }) => ({
             ...event,

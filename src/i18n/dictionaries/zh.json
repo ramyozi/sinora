@@ -282,7 +282,13 @@
       "subtitle": "活动与节庆已自动按城市筛选。",
       "activities": "查看活动",
       "events": "查看节庆",
-      "baseStay": "以此为落脚点探索周边"
+      "baseStay": "以此为落脚点探索周边",
+      "activitiesTitle": "{city}的体验",
+      "allActivities": "查看全部 {n} 个体验",
+      "noActivities": "这座城市暂无详细体验。",
+      "eventsTitle": "{city}近期活动",
+      "allEvents": "查看全部 {n} 项活动",
+      "noEvents": "这座城市未来十二个月暂无活动。"
     },
     "pois": {
       "title": "不可错过",

@@ -2004,6 +2004,7 @@
       "dayOne": "1 jour",
       "dayMany": "{n} jours",
       "noDates": "Dates à choisir"
-    }
+    },
+    "settings": "Réglages"
   }
 }

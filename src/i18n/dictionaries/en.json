@@ -2004,6 +2004,7 @@
       "dayOne": "1 day",
       "dayMany": "{n} days",
       "noDates": "Dates to pick"
-    }
+    },
+    "settings": "Settings"
   }
 }

@@ -866,3 +866,54 @@ html[data-ui="v2"][data-season] .s-gnavy {
 html[data-ui="v2"][data-season] .s-logo {
   box-shadow: 0 0 0 2px var(--s-season-accent);
 }
+
+/* Éléments réservés au mobile ou au grand écran (seuil de l'en-tête). */
+@media (max-width: 1023.98px) {
+  .s-only-d {
+    display: none !important;
+  }
+}
+@media (min-width: 1024px) {
+  .s-only-m {
+    display: none !important;
+  }
+}
+
+/* Vignette dessinée d'un lieu sans photo. */
+.s-tile {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 6px;
+  color: #fff;
+  container-type: size;
+}
+.s-tile-table {
+  background: linear-gradient(135deg, #a8510f, #7a3509);
+}
+.s-tile-culture {
+  background: linear-gradient(135deg, #24406b, #0b1e3b);
+}
+.s-tile-nature {
+  background: linear-gradient(135deg, #0b7a55, #075238);
+}
+.s-tile-city {
+  background: linear-gradient(135deg, #5b6678, #3a4352);
+}
+.s-tile-hz {
+  font-family: var(--s-hz);
+  font-size: min(52cqmin, 64px);
+  font-weight: 700;
+  line-height: 1;
+}
+.s-tile-ic {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  width: 16px;
+  height: 16px;
+  opacity: 0.75;
+}

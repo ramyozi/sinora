@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.4.0] - 2027-08-02
+
 ### Corrigé
 
 - Activités : huit activités éditoriales montrent enfin l'activité elle-même (la maison de thé du parc du Peuple, un hotpot de Chengdu, le changement de visage, les vélos sur la muraille de Xi'an...). Les deux fiches pandas de Chengdu n'affichent plus la même photo du portail d'entrée.
@@ -285,7 +287,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/ramyozi/sinora/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/ramyozi/sinora/compare/v1.2.1...v1.3.0
 [1.2.1]: https://github.com/ramyozi/sinora/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/ramyozi/sinora/compare/v1.1.1...v1.2.0

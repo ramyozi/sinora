@@ -5,6 +5,7 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities, sortCitiesByName } from "@/data/cities";
 import { Container } from "@/components/ui/container";
 import { JournalOverview } from "@/components/journal/journal-overview";
+import { getTripCatalog } from "@/lib/trip-catalog";
 
 export async function generateMetadata({
   params,
@@ -36,10 +37,17 @@ export default async function JournalPage({
   // sauvegardes. C'est ce que le composant JournalOverview re-passe ensuite
   // a JournalTripsList.
   const cities = sortCitiesByName(getAllCities(), locale);
+  // Referentiel du formulaire "Nouveau voyage" (sans les activites).
+  const catalog = getTripCatalog(locale);
 
   return (
     <Container className="py-6 sm:py-10">
-      <JournalOverview locale={locale} dict={dict} cities={cities} />
+      <JournalOverview
+        locale={locale}
+        dict={dict}
+        cities={cities}
+        catalog={{ cities: catalog.cities, events: catalog.events }}
+      />
     </Container>
   );
 }

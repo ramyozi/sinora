@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CalendarRange, Compass, MapPin } from "lucide-react";
+import { CalendarRange, Compass, MapPin, MapPinned } from "lucide-react";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getCityBySlug, getCitySlugs } from "@/data/cities";
@@ -140,7 +140,16 @@ export default async function CityPage({
               {dict.destinations.explore.subtitle}
             </p>
           </header>
-          <div className="mt-3 grid gap-2 sm:grid-cols-2">
+          <div className="mt-3 grid gap-2 sm:grid-cols-3">
+            <Link
+              href={`${localizedPath("/route-planner", locale)}?mode=base&base=${city.slug}`}
+              className="flex items-center justify-between gap-2 rounded-lg border border-accent/40 bg-accent/5 px-4 py-3 text-sm font-medium text-foreground transition-colors hover:border-accent"
+            >
+              <span className="inline-flex items-center gap-2">
+                <MapPinned className="size-4 text-accent" />
+                {dict.destinations.explore.baseStay}
+              </span>
+            </Link>
             <Link
               href={`${localizedPath("/activites", locale)}?city=${city.slug}`}
               className="flex items-center justify-between gap-2 rounded-lg border border-border bg-background px-4 py-3 text-sm font-medium text-foreground transition-colors hover:border-accent/40"

@@ -260,7 +260,8 @@
       "title": "探索这座城市",
       "subtitle": "活动与节庆已自动按城市筛选。",
       "activities": "查看活动",
-      "events": "查看节庆"
+      "events": "查看节庆",
+      "baseStay": "以此为落脚点探索周边"
     },
     "pois": {
       "title": "不可错过",
@@ -505,6 +506,7 @@
       "saved": "行程已保存",
       "savedHint": "可随时在手账中查看。",
       "openJournal": "打开手账",
+      "openTrip": "打开行程",
       "continue": "继续规划"
     },
     "modes": {
@@ -686,6 +688,12 @@
         "comfort": "舒适",
         "luxury": "奢华"
       }
+    },
+    "plannerModes": {
+      "route": "多城市路线",
+      "routeHint": "串联多个城市",
+      "base": "落脚城市",
+      "baseHint": "住在一座城市，探索周边"
     }
   },
   "pretrip": {
@@ -1111,7 +1119,7 @@
         "regenerateConfirm": "确定重新生成？你添加的所有内容都会被清除。",
         "confirm": "确定重新生成",
         "cancel": "取消",
-        "datesChanged": "生成每日行程后，行程日期已更改。",
+        "datesChanged": "生成每日行程后，行程日期或城市已更改。请重新生成以保持同步。",
         "unplaced": "天数不足，以下站点未能安排：{cities}。",
         "dayLabel": "第 {n} 天",
         "travelDay": "从{city}出发",
@@ -1195,6 +1203,26 @@
       "plannedOne": "已安排 1 项",
       "pinnedEventsOne": "已收藏 1 个活动",
       "open": "打开行程"
+    },
+    "newTrip": {
+      "open": "新建旅行",
+      "title": "新建旅行",
+      "subtitle": "选好落脚城市、日期和探索范围，每日行程自动生成。",
+      "name": "旅行名称",
+      "defaultName": "{city}及周边",
+      "base": "落脚城市",
+      "start": "出发",
+      "end": "返回",
+      "radius": "探索范围",
+      "invalidDates": "返回日期需晚于出发日期。",
+      "nearbyTitle": "可达城市",
+      "nearbyNone": "此范围内暂无其他城市。",
+      "eventsTitle": "这些日期内周边的活动",
+      "eventsNone": "这些日期内周边暂无已知活动。",
+      "eventsMore": "另有 {n} 个",
+      "create": "创建旅行和每日行程",
+      "multiCity": "多个城市？规划路线",
+      "close": "关闭"
     }
   },
   "activities": {

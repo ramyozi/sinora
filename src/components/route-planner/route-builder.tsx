@@ -500,6 +500,7 @@ export function RouteBuilder({
         <Disclosure
           title={dict.routePlanner.dates.title}
           summary={datesSummary}
+          defaultOpen
         >
           <TripDates
             dates={tripDates}

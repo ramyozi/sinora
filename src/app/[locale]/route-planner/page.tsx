@@ -5,13 +5,15 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities, sortCitiesByName, type CityTag } from "@/data/cities";
 import { routeTemplates } from "@/data/routes/templates";
 import { styleConfig, type RouteStyle } from "@/data/routes/style";
-import type {
-  DietRestriction,
-  TravelProfile,
-} from "@/data/routes/preferences";
+import type { DietRestriction, TravelProfile } from "@/data/routes/preferences";
 import { getCityContextSnapshots } from "@/lib/api/providers/city-context";
 import { Container } from "@/components/ui/container";
 import { RouteBuilder } from "@/components/route-planner/route-builder";
+import Link from "next/link";
+import { MapPinned, Route } from "lucide-react";
+import { localizedPath } from "@/lib/navigation";
+import { getTripCatalog } from "@/lib/trip-catalog";
+import { NewTripForm } from "@/components/trip/new-trip-form";
 
 export async function generateMetadata({
   params,
@@ -71,15 +73,16 @@ export default async function RoutePlannerPage({
     typeof sp.template === "string" ? sp.template : undefined;
   const validSlugs = new Set(cities.map((c) => c.slug));
   const initial = parseInitialState(citiesParam, templateParam, validSlugs);
-  const cityContext = await getCityContextSnapshots(cities);
+  // Deux modes : itineraire multi-villes (defaut) ou ville de base + rayon.
+  const mode = sp.mode === "base" ? "base" : "route";
+  const cityContext =
+    mode === "route" ? await getCityContextSnapshots(cities) : {};
 
   // Pre-fill via deep link depuis la page /events.
   const eventStart =
     typeof sp.eventStart === "string" ? sp.eventStart : undefined;
-  const eventEnd =
-    typeof sp.eventEnd === "string" ? sp.eventEnd : undefined;
-  const eventSlug =
-    typeof sp.eventSlug === "string" ? sp.eventSlug : undefined;
+  const eventEnd = typeof sp.eventEnd === "string" ? sp.eventEnd : undefined;
+  const eventSlug = typeof sp.eventSlug === "string" ? sp.eventSlug : undefined;
   const optimizeAround = sp.optimizeAround === "1";
   const initialDates =
     eventStart && eventEnd ? { start: eventStart, end: eventEnd } : undefined;
@@ -132,38 +135,105 @@ export default async function RoutePlannerPage({
 
   const tripId = typeof sp.tripId === "string" ? sp.tripId : undefined;
 
+  const pm = dict.routePlanner.plannerModes;
+  const modeHref = (m: "route" | "base") =>
+    m === "base"
+      ? `${localizedPath("/route-planner", locale)}?mode=base`
+      : localizedPath("/route-planner", locale);
+  const baseCatalog = getTripCatalog(locale);
+  const baseParam = typeof sp.base === "string" ? sp.base : undefined;
+  const radiusParam =
+    typeof sp.radius === "string" ? Number(sp.radius) : undefined;
+
   return (
     <Container className="py-6 sm:py-8">
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-balance text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-            {dict.routePlanner.title}
+          <h1 className="text-foreground text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+            {mode === "base"
+              ? dict.journal.newTrip.title
+              : dict.routePlanner.title}
           </h1>
-          <p className="mt-1 text-sm text-muted">
-            {dict.routePlanner.subtitle}
+          <p className="text-muted mt-1 text-sm">
+            {mode === "base"
+              ? dict.journal.newTrip.subtitle
+              : dict.routePlanner.subtitle}
           </p>
         </div>
       </header>
 
-      <div className="mt-5">
-        <RouteBuilder
-          cities={cities}
-          locale={locale}
-          dict={dict}
-          initialCities={initial.cities}
-          initialStyle={initialStyle}
-          initialOriginSlug={originSlug}
-          initialDestinationSlug={destinationSlug}
-          initialProfile={profileParam}
-          initialDiet={dietParam}
-          initialInterests={interestsParam}
-          initialDates={initialDates}
-          initialEventSlug={eventSlug}
-          initialOptimizeAround={optimizeAround}
-          initialTripId={tripId}
-          cityContext={cityContext}
-        />
-      </div>
+      <nav
+        aria-label={dict.routePlanner.title}
+        className="mt-5 grid gap-2 sm:grid-cols-2"
+      >
+        {(["route", "base"] as const).map((m) => {
+          const active = mode === m;
+          const Icon = m === "route" ? Route : MapPinned;
+          return (
+            <Link
+              key={m}
+              href={modeHref(m)}
+              aria-current={active ? "page" : undefined}
+              className={`rounded-card flex items-center gap-3 border p-3 transition-colors ${
+                active
+                  ? "border-accent bg-accent/5"
+                  : "border-border bg-surface hover:border-accent/40"
+              }`}
+            >
+              <span
+                className={`grid size-9 shrink-0 place-items-center rounded-lg ${
+                  active
+                    ? "bg-accent text-accent-foreground"
+                    : "bg-surface-muted text-muted"
+                }`}
+              >
+                <Icon className="size-4" />
+              </span>
+              <span>
+                <span className="text-foreground block text-sm font-semibold">
+                  {m === "route" ? pm.route : pm.base}
+                </span>
+                <span className="text-muted block text-xs">
+                  {m === "route" ? pm.routeHint : pm.baseHint}
+                </span>
+              </span>
+            </Link>
+          );
+        })}
+      </nav>
+
+      {mode === "base" ? (
+        <div className="rounded-card border-border bg-surface mt-5 border p-5 sm:p-6">
+          <NewTripForm
+            cities={baseCatalog.cities}
+            events={baseCatalog.events}
+            locale={locale}
+            dict={dict}
+            initialBase={baseParam}
+            initialRadius={radiusParam}
+          />
+        </div>
+      ) : (
+        <div className="mt-5">
+          <RouteBuilder
+            cities={cities}
+            locale={locale}
+            dict={dict}
+            initialCities={initial.cities}
+            initialStyle={initialStyle}
+            initialOriginSlug={originSlug}
+            initialDestinationSlug={destinationSlug}
+            initialProfile={profileParam}
+            initialDiet={dietParam}
+            initialInterests={interestsParam}
+            initialDates={initialDates}
+            initialEventSlug={eventSlug}
+            initialOptimizeAround={optimizeAround}
+            initialTripId={tripId}
+            cityContext={cityContext}
+          />
+        </div>
+      )}
     </Container>
   );
 }

@@ -260,7 +260,8 @@
       "title": "Explorer cette ville",
       "subtitle": "Activités et événements filtrés automatiquement.",
       "activities": "Voir les activités",
-      "events": "Voir les événements"
+      "events": "Voir les événements",
+      "baseStay": "Séjourner ici et explorer autour"
     },
     "pois": {
       "title": "À ne pas rater",
@@ -505,6 +506,7 @@
       "saved": "Voyage sauvegardé",
       "savedHint": "Retrouvez-le dans votre carnet à tout moment.",
       "openJournal": "Ouvrir le carnet",
+      "openTrip": "Ouvrir le programme",
       "continue": "Continuer à planifier"
     },
     "modes": {
@@ -686,6 +688,12 @@
         "comfort": "Confort",
         "luxury": "Luxe"
       }
+    },
+    "plannerModes": {
+      "route": "Itinéraire multi-villes",
+      "routeHint": "Enchaîner plusieurs villes",
+      "base": "Ville de base",
+      "baseHint": "Rester dans une ville et explorer autour"
     }
   },
   "pretrip": {
@@ -1111,7 +1119,7 @@
         "regenerateConfirm": "Reconstruire le programme ? Tout ce que vous avez ajouté sera effacé.",
         "confirm": "Oui, reconstruire",
         "cancel": "Annuler",
-        "datesChanged": "Les dates du voyage ont changé depuis la création du programme.",
+        "datesChanged": "Les dates ou les villes du voyage ont changé depuis la création du programme. Reconstruisez-le pour le remettre à jour.",
         "unplaced": "Durée trop courte pour toutes les étapes : {cities} n'a pas pu être placé.",
         "dayLabel": "Jour {n}",
         "travelDay": "Trajet depuis {city}",
@@ -1195,6 +1203,26 @@
       "plannedOne": "1 élément au programme",
       "pinnedEventsOne": "1 événement épinglé",
       "open": "Ouvrir le programme"
+    },
+    "newTrip": {
+      "open": "Nouveau voyage",
+      "title": "Nouveau voyage",
+      "subtitle": "Une ville de base, des dates et un rayon d'exploration : le programme se construit tout seul.",
+      "name": "Nom du voyage",
+      "defaultName": "{city} et alentours",
+      "base": "Ville de base",
+      "start": "Départ",
+      "end": "Retour",
+      "radius": "Rayon d'exploration",
+      "invalidDates": "La date de retour doit suivre la date de départ.",
+      "nearbyTitle": "Villes à portée",
+      "nearbyNone": "Aucune autre ville du catalogue dans ce rayon.",
+      "eventsTitle": "Événements dans la zone pendant ces dates",
+      "eventsNone": "Aucun événement connu dans la zone à ces dates.",
+      "eventsMore": "et {n} autres",
+      "create": "Créer le voyage et son programme",
+      "multiCity": "Plusieurs villes ? Composer un itinéraire",
+      "close": "Fermer"
     }
   },
   "activities": {

@@ -71,6 +71,21 @@ describe("voyage", () => {
     expect(updated.exploreRadiusKm).toBe(200);
   });
 
+  it("met a jour un voyage existant sans changer son identite", () => {
+    const trip = seedTrip();
+    store.getState().updateTrip(trip.id, {
+      cities: ["pekin", "xian", "chengdu"],
+      dates: { start: "2027-05-01", end: "2027-05-12" },
+    });
+    const updated = store.getState().trips[0];
+    expect(updated).toMatchObject({
+      id: trip.id,
+      name: trip.name,
+      cities: ["pekin", "xian", "chengdu"],
+    });
+    expect(updated.createdAt).toBe(trip.createdAt);
+  });
+
   it("epingle puis desepingle un evenement", () => {
     const trip = seedTrip();
     store.getState().togglePinnedEvent(trip.id, "xian-lantern");

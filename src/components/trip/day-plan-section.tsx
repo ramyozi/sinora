@@ -58,9 +58,10 @@ export function DayPlanSection({
       ? daysBetweenInclusive(trip.dates.start, trip.dates.end)
       : null;
   const outOfSync =
-    days.length > 0 &&
-    (days[0].date !== trip.dates.start ||
-      (expected != null && days.length !== expected));
+    (days.length > 0 &&
+      (days[0].date !== trip.dates.start ||
+        (expected != null && days.length !== expected))) ||
+    days.some((d) => d.citySlug != null && !trip.cities.includes(d.citySlug));
 
   function generate() {
     const result = buildDayPlanInput(trip, cityMap, dict);

@@ -260,7 +260,8 @@
       "title": "Explore this city",
       "subtitle": "Activities and events automatically filtered.",
       "activities": "See activities",
-      "events": "See events"
+      "events": "See events",
+      "baseStay": "Stay here and explore around"
     },
     "pois": {
       "title": "Don't miss",
@@ -505,6 +506,7 @@
       "saved": "Trip saved",
       "savedHint": "Find it anytime in your journal.",
       "openJournal": "Open journal",
+      "openTrip": "Open itinerary",
       "continue": "Keep planning"
     },
     "modes": {
@@ -686,6 +688,12 @@
         "comfort": "Comfort",
         "luxury": "Luxury"
       }
+    },
+    "plannerModes": {
+      "route": "Multi-city route",
+      "routeHint": "Chain several cities",
+      "base": "Base city",
+      "baseHint": "Stay in one city and explore around it"
     }
   },
   "pretrip": {
@@ -1111,7 +1119,7 @@
         "regenerateConfirm": "Rebuild the itinerary? Everything you added will be erased.",
         "confirm": "Yes, rebuild",
         "cancel": "Cancel",
-        "datesChanged": "The trip dates changed after the itinerary was built.",
+        "datesChanged": "The trip dates or cities changed after the itinerary was built. Rebuild it to bring it up to date.",
         "unplaced": "Not enough days for every stop: {cities} could not be placed.",
         "dayLabel": "Day {n}",
         "travelDay": "Travel from {city}",
@@ -1195,6 +1203,26 @@
       "plannedOne": "1 item planned",
       "pinnedEventsOne": "1 pinned event",
       "open": "Open itinerary"
+    },
+    "newTrip": {
+      "open": "New trip",
+      "title": "New trip",
+      "subtitle": "A base city, dates and an exploration radius: the itinerary builds itself.",
+      "name": "Trip name",
+      "defaultName": "{city} and around",
+      "base": "Base city",
+      "start": "Departure",
+      "end": "Return",
+      "radius": "Exploration radius",
+      "invalidDates": "The return date must come after the departure date.",
+      "nearbyTitle": "Cities within reach",
+      "nearbyNone": "No other city in this radius yet.",
+      "eventsTitle": "Events in the area during these dates",
+      "eventsNone": "No known events in the area on these dates.",
+      "eventsMore": "and {n} more",
+      "create": "Create the trip and its itinerary",
+      "multiCity": "Several cities? Build a route",
+      "close": "Close"
     }
   },
   "activities": {

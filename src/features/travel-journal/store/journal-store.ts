@@ -42,6 +42,11 @@ export interface JournalActions {
     },
   ) => SavedTrip;
   renameTrip: (id: string, name: string) => void;
+  /** Met a jour les champs d'un voyage existant (reprise depuis le planner). */
+  updateTrip: (
+    id: string,
+    patch: Partial<Omit<SavedTrip, "id" | "createdAt" | "updatedAt">>,
+  ) => void;
   duplicateTrip: (id: string) => SavedTrip | null;
   archiveTrip: (id: string) => void;
   unarchiveTrip: (id: string) => void;
@@ -151,6 +156,14 @@ export const useJournalStore = create<JournalStore>()(
         set((state) => ({
           trips: state.trips.map((t) =>
             t.id === id ? { ...t, name: trimmed, updatedAt: nowIso() } : t,
+          ),
+        }));
+      },
+
+      updateTrip: (id, patch) => {
+        set((state) => ({
+          trips: state.trips.map((t) =>
+            t.id === id ? { ...t, ...patch, updatedAt: nowIso() } : t,
           ),
         }));
       },

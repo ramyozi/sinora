@@ -11,9 +11,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Calendrier des événements : filtres multiples (types, villes, affluence), zone autour des villes choisies (50 à 300 km), dates par mois ou plage libre, tri par date, popularité, nom ou durée. Tout est dans l'URL, avec compteur de résultats et réinitialisation.
 - Événements regroupés par mois, badge « En cours » ou « Dans N jours ».
 - Page programme : lien vers le calendrier filtré sur les dates, les villes et le rayon du voyage.
+- Planner : onglets « Itinéraire multi-villes » et « Ville de base ». En mode ville de base, on choisit la ville, les dates et le rayon, on voit les villes à portée et les événements de la zone, puis le voyage et son programme sont créés d'un coup.
+- Carnet : bouton « Nouveau voyage » avec le même formulaire.
+- Pages ville : raccourci « Séjourner ici et explorer autour ».
 
 ### Modifié
 
+- Planner : dates visibles par défaut ; reprendre un voyage du carnet met à jour tout l'itinéraire (villes, dates, préférences) au lieu du seul nom ; après sauvegarde, lien direct vers le programme.
+- Page programme : avertissement quand les villes du voyage ont changé depuis la création du programme.
 - Catalogue des événements vérifié : dates 2026 et 2027 corrigées (Festival international du film de Shanghai, fête des Torches yi, festival des sources de Jinan), festival de plage de Dalian et festival du tourisme de Huangshan remplacés par les vrais événements, accents rétablis dans tous les textes français.
 - Avec une plage de dates, toutes les éditions d'un événement qui la chevauchent sont affichées, plus seulement la prochaine.
 - Libellé français « En ce moment en Chine » à la place de « Trending now en Chine ».

@@ -13,6 +13,7 @@ import type {
 } from "@/data/routes/preferences";
 import type { TripDates } from "@/data/routes/duration";
 import { localizedPath } from "@/lib/navigation";
+import { tripPath } from "@/components/journal/trip-urls";
 import {
   useJournalStore,
   useJournalHydrated,
@@ -51,7 +52,7 @@ interface PanelProps {
 
 function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
   const saveTrip = useJournalStore((s) => s.saveTrip);
-  const renameTrip = useJournalStore((s) => s.renameTrip);
+  const updateTrip = useJournalStore((s) => s.updateTrip);
   const setActiveTrip = useJournalStore((s) => s.setActiveTrip);
   const t = dict.routePlanner.saveToJournal;
 
@@ -77,8 +78,26 @@ function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
         : null;
 
     if (existing) {
-      renameTrip(existing.id, trimmed);
-      setSavedTrip({ ...existing, name: trimmed, plannedBudgetCNY });
+      // Reprise depuis le carnet : on met a jour tout l'itineraire, pas
+      // seulement le nom. Les evenements epingles sont fusionnes.
+      const patch = {
+        name: trimmed,
+        cities: snapshot.cities,
+        originSlug: snapshot.originSlug,
+        destinationSlug: snapshot.destinationSlug,
+        style: snapshot.style,
+        profile: snapshot.profile,
+        diet: snapshot.diet,
+        interests: snapshot.interests,
+        dates: snapshot.dates,
+        plannedBudgetCNY,
+        pinnedEventSlugs: Array.from(
+          new Set([...existing.pinnedEventSlugs, ...snapshot.pinnedEventSlugs]),
+        ),
+      };
+      updateTrip(existing.id, patch);
+      setActiveTrip(existing.id);
+      setSavedTrip({ ...existing, ...patch });
     } else {
       const trip = saveTrip({
         name: trimmed,
@@ -115,13 +134,21 @@ function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
           >
             {t.continue}
           </button>
-          <Link
-            href={localizedPath("/journal", locale)}
-            className="inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1.5 text-xs font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
-          >
-            {t.openJournal}
-            <ChevronRight className="size-3" />
-          </Link>
+          <div className="flex items-center gap-3">
+            <Link
+              href={localizedPath("/journal", locale)}
+              className="text-xs text-muted hover:text-foreground"
+            >
+              {t.openJournal}
+            </Link>
+            <Link
+              href={tripPath(savedTrip.id, locale)}
+              className="inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1.5 text-xs font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+            >
+              {t.openTrip}
+              <ChevronRight className="size-3" />
+            </Link>
+          </div>
         </div>
       </div>
     );

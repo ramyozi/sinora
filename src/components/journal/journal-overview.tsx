@@ -1,19 +1,27 @@
 "use client";
 
 import Link from "next/link";
-import { BookHeart, MapPinned, NotebookPen, Sparkles, Heart } from "lucide-react";
+import { useState } from "react";
+import {
+  BookHeart,
+  CalendarPlus,
+  Heart,
+  MapPinned,
+  NotebookPen,
+  Sparkles,
+  X,
+} from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { City } from "@/data/cities";
 import { localizedPath } from "@/lib/navigation";
-import {
-  useJournalHydrated,
-  useJournalStore,
-} from "@/features/travel-journal";
+import { useJournalHydrated, useJournalStore } from "@/features/travel-journal";
 import { QuickNoteForm } from "./quick-note-form";
 import { JournalNotesList } from "./journal-notes-list";
 import { JournalTripsList } from "./journal-trips-list";
 import { NextTripCard } from "./next-trip-card";
+import { NewTripForm } from "@/components/trip/new-trip-form";
+import type { TripCity, TripEvent } from "@/components/trip/build-plan";
 
 // Vue principale du carnet : header chaleureux, stats, et bloc notes rapide
 // pour valider la persistence end-to-end. Le reste arrivera dans les PRs
@@ -22,12 +30,15 @@ export function JournalOverview({
   locale,
   dict,
   cities,
+  catalog,
 }: {
   locale: Locale;
   dict: Dictionary;
   cities: City[];
+  catalog: { cities: TripCity[]; events: TripEvent[] };
 }) {
   const hydrated = useJournalHydrated();
+  const [creating, setCreating] = useState(false);
   const trips = useJournalStore((s) => s.trips);
   const notes = useJournalStore((s) => s.notes);
   const favorites = useJournalStore((s) => s.favorites);
@@ -45,24 +56,60 @@ export function JournalOverview({
   return (
     <div className="space-y-8">
       {/* Hero du carnet : marqueur "local-first" + tagline + decor doux. */}
-      <header className="relative overflow-hidden rounded-card border border-border bg-surface p-6 sm:p-8">
+      <header className="rounded-card border-border bg-surface relative overflow-hidden border p-6 sm:p-8">
         <div
           aria-hidden
-          className="pointer-events-none absolute -right-12 -top-12 h-52 w-52 rounded-full bg-accent/10 blur-3xl"
+          className="bg-accent/10 pointer-events-none absolute -top-12 -right-12 h-52 w-52 rounded-full blur-3xl"
         />
         <div className="relative">
-          <div className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide text-accent">
+          <div className="border-accent/30 bg-accent/10 text-accent inline-flex items-center gap-2 rounded-full border px-2.5 py-1 text-[10px] font-semibold tracking-wide uppercase">
             <BookHeart className="size-3.5" />
             {j.localFirstBadge}
           </div>
-          <h1 className="mt-3 text-balance text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+          <h1 className="text-foreground mt-3 text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
             {j.title}
           </h1>
-          <p className="mt-2 max-w-2xl text-sm text-muted sm:text-base">
+          <p className="text-muted mt-2 max-w-2xl text-sm sm:text-base">
             {j.subtitle}
           </p>
+          <button
+            type="button"
+            onClick={() => setCreating((c) => !c)}
+            aria-expanded={creating}
+            className="bg-accent text-accent-foreground hover:bg-accent/90 mt-4 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors"
+          >
+            <CalendarPlus className="size-4" />
+            {j.newTrip.open}
+          </button>
         </div>
       </header>
+
+      {creating && (
+        <section className="rounded-card border-accent/30 bg-surface border p-5 sm:p-6">
+          <div className="mb-4 flex items-start justify-between gap-3">
+            <div>
+              <h2 className="text-foreground text-lg font-semibold">
+                {j.newTrip.title}
+              </h2>
+              <p className="text-muted mt-1 text-sm">{j.newTrip.subtitle}</p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setCreating(false)}
+              aria-label={j.newTrip.close}
+              className="text-muted hover:bg-surface-muted hover:text-foreground grid size-8 place-items-center rounded-full"
+            >
+              <X className="size-4" />
+            </button>
+          </div>
+          <NewTripForm
+            cities={catalog.cities}
+            events={catalog.events}
+            locale={locale}
+            dict={dict}
+          />
+        </section>
+      )}
 
       {hydrated && (
         <NextTripCard
@@ -82,16 +129,16 @@ export function JournalOverview({
         {stats.map(({ label, value, icon: Icon }) => (
           <div
             key={label}
-            className="flex items-center gap-3 rounded-card border border-border bg-surface p-4"
+            className="rounded-card border-border bg-surface flex items-center gap-3 border p-4"
           >
-            <span className="grid size-10 place-items-center rounded-xl bg-accent/10 text-accent">
+            <span className="bg-accent/10 text-accent grid size-10 place-items-center rounded-xl">
               <Icon className="size-5" />
             </span>
             <div>
-              <div className="text-xs uppercase tracking-wide text-muted">
+              <div className="text-muted text-xs tracking-wide uppercase">
                 {label}
               </div>
-              <div className="text-xl font-semibold text-foreground">
+              <div className="text-foreground text-xl font-semibold">
                 {hydrated ? value : "-"}
               </div>
             </div>
@@ -104,26 +151,26 @@ export function JournalOverview({
           on n'affiche pas l'invite, pour eviter un flash chez les utilisateurs
           qui ont deja des donnees. */}
       {hydrated && isEmpty && (
-        <section className="rounded-card border border-dashed border-border bg-surface p-6 text-center sm:p-10">
+        <section className="rounded-card border-border bg-surface border border-dashed p-6 text-center sm:p-10">
           <div className="mx-auto max-w-xl">
-            <div className="mx-auto grid size-12 place-items-center rounded-2xl bg-accent/10 text-accent">
+            <div className="bg-accent/10 text-accent mx-auto grid size-12 place-items-center rounded-2xl">
               <BookHeart className="size-6" />
             </div>
-            <h2 className="mt-4 text-lg font-semibold text-foreground sm:text-xl">
+            <h2 className="text-foreground mt-4 text-lg font-semibold sm:text-xl">
               {j.empty.title}
             </h2>
-            <p className="mt-2 text-sm text-muted">{j.empty.description}</p>
+            <p className="text-muted mt-2 text-sm">{j.empty.description}</p>
             <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
               <Link
                 href={localizedPath("/route-planner", locale)}
-                className="inline-flex items-center gap-2 rounded-full bg-accent px-4 py-2 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+                className="bg-accent text-accent-foreground hover:bg-accent/90 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors"
               >
                 <MapPinned className="size-4" />
                 {j.empty.ctaPlanner}
               </Link>
               <a
                 href="#quick-note"
-                className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-2 text-sm font-medium text-foreground transition-colors hover:border-accent/40"
+                className="border-border bg-surface text-foreground hover:border-accent/40 inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-colors"
               >
                 <NotebookPen className="size-4" />
                 {j.empty.ctaNote}
@@ -142,14 +189,14 @@ export function JournalOverview({
       {/* Section notes : capture rapide d'idees / phrases / adresses. */}
       <section
         id="quick-note"
-        className="rounded-card border border-border bg-surface p-5 sm:p-6"
+        className="rounded-card border-border bg-surface border p-5 sm:p-6"
       >
         <header className="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <h2 className="text-lg font-semibold text-foreground">
+            <h2 className="text-foreground text-lg font-semibold">
               {j.notes.title}
             </h2>
-            <p className="mt-1 text-sm text-muted">{j.notes.subtitle}</p>
+            <p className="text-muted mt-1 text-sm">{j.notes.subtitle}</p>
           </div>
         </header>
         <div className="mt-4">
@@ -161,11 +208,11 @@ export function JournalOverview({
       </section>
 
       {/* Rappel privacy : insiste sur la promesse local-first du produit. */}
-      <section className="rounded-card border border-border bg-surface-muted p-4 sm:p-5">
-        <h3 className="text-sm font-semibold text-foreground">
+      <section className="rounded-card border-border bg-surface-muted border p-4 sm:p-5">
+        <h3 className="text-foreground text-sm font-semibold">
           {j.privacy.title}
         </h3>
-        <p className="mt-1 text-xs text-muted">{j.privacy.body}</p>
+        <p className="text-muted mt-1 text-xs">{j.privacy.body}</p>
       </section>
     </div>
   );

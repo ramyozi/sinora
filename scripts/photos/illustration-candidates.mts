@@ -1,4 +1,4 @@
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { commonsFileInfo, isFreeLicense, mediawiki, sleep } from "./commons";
 
 // ============================================================================
@@ -23,23 +23,24 @@ const SOURCES: Record<string, string[]> = {
   dumplings: ["Jiaozi", "Xiaolongbao", "Baozi"],
   barbecue: [
     "Chuan (food)",
-    "Chinese barbecue",
     "Chuanr",
     "Yangrou chuan",
-    "Skewered food",
-    "Grilled skewers",
-    "search:chuanr skewers",
-    "search:yangrou chuan lamb skewers",
-    "search:Chinese barbecue skewers night market",
-    "search:Uyghur kebab Xinjiang",
-    "search:Yanbian barbecue",
-    "search:烤串",
-    "search:lamb skewers",
-    "search:skewers Beijing",
+    "Barbecue in China",
     "search:kebab Kashgar",
-    "search:street barbecue China",
-    "search:barbecue Yanji",
-    "search:shashlik Urumqi",
+    "search:烧烤",
+    "search:intitle:kebab TurnOnTheNight",
+    "search:intitle:chuan TurnOnTheNight",
+    "search:intitle:barbecue TurnOnTheNight",
+    "search:intitle:烤串",
+    "search:intitle:烤肉",
+    "search:intitle:烧烤",
+    "search:intitle:羊肉串",
+    "search:intitle:shaokao",
+    "search:intitle:chuanr",
+    "search:intitle:kebab Xinjiang",
+    "search:intitle:kebab Urumqi",
+    "search:intitle:kebab Turpan",
+    "search:intitle:Yanji",
   ],
   dimsum: ["Dim sum", "Har gow", "Siu mai", "Char siu bao"],
   japanese: ["Sushi", "Ramen"],
@@ -116,6 +117,17 @@ if (!out)
 // Familles demandées en argument, toutes par défaut.
 const only = new Set(process.argv.slice(3));
 
+// Les photos déjà retenues ne reviennent pas dans les planches.
+const kept = new Set(
+  Object.values(
+    JSON.parse(
+      readFileSync("src/data/activities/illustrations.json", "utf8"),
+    ) as Record<string, { page: string }[]>,
+  )
+    .flat()
+    .map((p) => decodeURIComponent(p.page.split("/wiki/")[1] ?? "")),
+);
+
 const result: Record<string, unknown[]> = {};
 for (const [key, categories] of Object.entries(SOURCES)) {
   if (only.size && !only.has(key)) continue;
@@ -151,7 +163,8 @@ for (const [key, categories] of Object.entries(SOURCES)) {
     );
     const found = (json.query?.categorymembers ?? json.query?.search ?? [])
       .map((m) => m.title)
-      .filter((t) => /\.jpe?g$/i.test(t));
+      .filter((t) => /\.jpe?g$/i.test(t))
+      .filter((t) => !kept.has(t.replaceAll(" ", "_")));
     console.log(`${key} / ${category} : ${found.length} fichiers`);
     titles.push(...found);
     await sleep(300);
@@ -165,7 +178,7 @@ for (const [key, categories] of Object.entries(SOURCES)) {
         isFreeLicense(f.license),
     )
     .sort(([, a], [, b]) => b.width * b.height - a.width * a.height)
-    .slice(0, 24)
+    .slice(0, 36)
     .map(([title, f]) => ({ title, ...f }));
   console.log(`${key} : ${result[key].length} candidats`);
 }

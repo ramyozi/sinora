@@ -7,11 +7,12 @@ Quatre niveaux, du plus instable au plus stable :
 | Branche | Rôle | Déploiement Vercel |
 | --- | --- | --- |
 | `feat/…`, `fix/…`, `chore/…` | une issue | preview de la PR |
+| `hotfix/…` | correctif urgent, depuis `main` | preview de la PR |
 | `dev` | intégration des PR | preview de branche `dev` |
 | `main` | recette, versions taguées | preview de branche `main` |
 | `prod` | production | production (sinora.ramzibenmansour.com) |
 
-Les changements ne remontent que dans ce sens, toujours en avance rapide (fast-forward) : l'historique reste linéaire et identique d'une branche à l'autre. On ne pousse jamais directement sur `main` ni sur `prod`.
+Les changements ne remontent que dans ce sens, toujours en avance rapide (fast-forward) : l'historique reste linéaire et identique d'une branche à l'autre. On ne pousse jamais directement sur `main` ni sur `prod`. Seule exception : une PR `hotfix/` vers `main`, décrite plus bas.
 
 ## Cycle de travail
 
@@ -57,12 +58,27 @@ Chaque PR alimente la section `## [Unreleased]` du `CHANGELOG.md`.
 3. Sur `main`, le job `release` de la CI crée le tag `vX.Y.Z` et la release GitHub à partir de la section du changelog. Aucune release n'est publiée sans entrée de changelog.
 4. Mise en production :
    - **version mineure** (`X.Y.0`) : le même job pousse automatiquement le commit tagué sur `prod`, que Vercel déploie en production ;
-   - **correctif** (`X.Y.Z`) : il reste sur `main` et part en production avec la mineure suivante. En cas d'urgence, lancer le workflow « Mise en production » avec le tag voulu.
+   - **correctif** (`X.Y.Z`) : il reste sur `main` et part en production avec la mineure suivante, sauf correctif urgent (voir plus bas). Le workflow manuel « Mise en production » reste disponible en secours.
 5. Vérifier que le déploiement de production Vercel est `READY`.
 
 `prod` ne reçoit que des commits tagués : le job `prod-guard` de la CI échoue sinon.
 
-En cas de régression en production : rollback Vercel immédiat sur le déploiement précédent, puis correctif en `fix/` et mise en production d'urgence du tag correctif.
+## Correctif urgent
+
+Chaque version apporte son lot de bugs. Un bug est **urgent** s'il casse un parcours principal en production (page en erreur, carnet illisible, recherche ou planificateur inutilisable, données fausses qui peuvent faire rater un événement). Il n'attend pas la mineure suivante.
+
+1. **Contenir** : si la production est cassée, rollback Vercel immédiat sur le déploiement précédent.
+2. **Issue** avec le label `bug`, rattachée au milestone de correctifs de la version en cours (`vX.Y.x - Correctifs`).
+3. **Branche `hotfix/<issue>-<slug>` créée depuis `main`**, un seul commit `fix(...)`, test de non-régression inclus.
+4. **PR vers `main`** (et non vers `dev`). CI verte et preview `READY` exigées comme pour toute PR.
+5. **Release correctif** sur la même branche : version `X.Y.Z+1`, section du changelog, et trailer `Production: urgent` dans le message du commit de release. Après intégration sur `main`, la CI crée le tag et pousse le correctif sur `prod`.
+6. **Report sur `dev`** : `dev` est rebasée sur `main` (`git rebase origin/main` puis `git push --force-with-lease origin dev`). Les commits en attente sur `dev` sont rejoués après le correctif, et l'avance rapide de `dev` vers `main` reste possible à la release suivante.
+7. **Vérifier** le déploiement de production et les erreurs d'exécution, puis fermer l'issue.
+
+Si `main` est en recette d'une mineure au moment du bug, le correctif part avec cette mineure au lieu d'une release correctif.
+
+Un bug non urgent suit le cycle normal (`fix/` vers `dev`) et part avec la mineure suivante.
+
 
 ## Données du carnet
 

@@ -51,7 +51,7 @@ jobs:
   # release est la section du CHANGELOG : pas de changelog, pas de release.
   # Une version mineure (X.Y.0) est ensuite poussée sur prod, que Vercel
   # déploie en production. Les correctifs (X.Y.Z) restent sur main et
-  # partent avec la mineure suivante, sauf mise en production manuelle.
+  # partent avec la mineure suivante, sauf correctif urgent.
   release:
     needs: build
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
@@ -85,14 +85,25 @@ jobs:
             --notes-file release-notes.md
           echo "created=true" >> "$GITHUB_OUTPUT"
 
-      - name: Mettre en production une version mineure
+      # Une mineure (X.Y.0) part toujours en production. Un correctif (X.Y.Z)
+      # n'y part que si son commit de release porte le trailer
+      # « Production: urgent » (procédure de correctif urgent, CONTRIBUTING).
+      - name: Mettre en production
         if: steps.publish.outputs.created == 'true'
         env:
           VERSION: ${{ steps.version.outputs.value }}
         run: |
+          URGENT="$(git log -1 --format='%(trailers:key=Production,valueonly)' "${GITHUB_SHA}" | tr -d '[:space:]')"
           case "${VERSION}" in
-            *.0) ;;
-            *) echo "Correctif ${VERSION} : reste sur main jusqu'a la prochaine mineure."; exit 0 ;;
+            *.0) echo "Version mineure ${VERSION} : mise en production." ;;
+            *)
+              if [ "${URGENT}" = "urgent" ]; then
+                echo "Correctif urgent ${VERSION} : mise en production."
+              else
+                echo "Correctif ${VERSION} : reste sur main jusqu'a la prochaine mineure."
+                exit 0
+              fi
+              ;;
           esac
           git fetch origin prod
           if ! git merge-base --is-ancestor origin/prod "${GITHUB_SHA}"; then

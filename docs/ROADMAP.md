@@ -26,50 +26,69 @@ La 1.0.0 est la version qu'on peut recommander à quelqu'un qui part en Chine, s
 
 Hors périmètre de la 1.0.0 : comptes utilisateurs et synchronisation entre appareils, réservation, contenu généré par les utilisateurs. Le carnet reste local au navigateur, avec la sauvegarde JSON existante.
 
+## Comment on planifie
+
+Chaque version apporte des bugs, qu'on les ait vus venir ou non. Le planning en tient compte :
+
+- **Un quart du temps de chaque version est réservé** aux correctifs. Une version planifiée sur quatre semaines n'en remplit que trois en fonctionnalités.
+- **Une semaine de stabilisation suit chaque release.** Pendant cette semaine, les nouveautés restent sur `dev` et l'attention va aux retours de production. Chaque release a son milestone de correctifs (`v0.9.x - Correctifs`, `v1.0.x - Correctifs`).
+- **Un bug urgent part en production dans la journée** par la procédure de correctif urgent de [CONTRIBUTING.md](../CONTRIBUTING.md#correctif-urgent) : branche `hotfix/` depuis `main`, release correctif `X.Y.Z` mise en production automatiquement, puis `dev` rebasée sur `main`.
+- **Un bug non urgent** suit le cycle normal et part avec la mineure suivante.
+- **Gel avant la 1.0.0** : la dernière semaine avant la release, seuls les correctifs entrent sur `dev`.
+
 ## v0.9.0 : Sinora en Chine
 
 Objectif : une page complète, photos et cartes comprises, depuis Pékin, Shanghai ou Canton.
 
-- **Images hébergées par Sinora.** Copier les vignettes Wikimedia utilisées (événements, destinations, activités) dans un stockage servi par le domaine du site, en gardant l'attribution et la licence de chaque image. Plus aucune image chargée directement depuis Wikimedia par le navigateur.
-- **Cartes utilisables en Chine.** Mesurer le chargement des tuiles OpenFreeMap depuis la Chine. Si elles échouent, passer à une source accessible ou afficher une carte statique pré-rendue, avec repli propre quand les tuiles ne chargent pas.
-- **Inventaire des appels externes.** Lister tout ce que le navigateur charge hors du domaine (polices, scripts, API) et supprimer ou héberger ce qui est bloqué en Chine.
-- **Test depuis la Chine.** Vérifier le temps de chargement et l'affichage depuis des nœuds de test situés en Chine continentale, avant et après, et consigner les résultats dans la PR.
+- **Images servies par le domaine du site.** Les vignettes Wikimedia passent par le domaine de Sinora (proxy mis en cache par le CDN), avec l'attribution et la licence de chaque image. Plus aucune image chargée directement depuis Wikimedia par le navigateur.
+- **Cartes servies par le domaine du site.** Style, tuiles, polices et icônes des cartes passent aussi par le domaine, avec un repli propre quand la carte ne se charge pas.
+- **Aucune ressource externe côté navigateur.** Un test de bout en bout échoue si une page charge quoi que ce soit hors du domaine.
+- **Test depuis la Chine.** Affichage et temps de chargement vérifiés depuis des nœuds situés en Chine continentale, résultats consignés dans la PR de release.
 
-## v0.10.0 : Le voyage dans la poche
+## v0.9.x : stabilisation
 
-Objectif : sur place, sans réseau, retrouver son programme et se faire comprendre.
+Semaine qui suit la 0.9.0 : surveillance des erreurs de production et correctifs urgents. Rien de nouveau n'entre en production pendant cette semaine, sauf correctif.
 
-- **Application installable et hors ligne.** Service worker : le carnet, le programme du voyage et les pages déjà visitées restent consultables sans connexion.
-- **Préchargement du voyage.** Un bouton « Préparer pour le hors ligne » enregistre les pages des villes, activités et événements du voyage, avec leurs images.
-- **Fiches à montrer.** Pour chaque lieu du programme, une carte plein écran avec le nom et l'adresse en caractères chinois, à présenter à un chauffeur de taxi ou à un passant.
-- **Programme imprimable.** Une mise en page d'impression et d'export PDF du voyage jour par jour.
+## v1.0.0 : version de présentation
 
-## v0.11.0 : Catalogue complet et fiable
+C'est la version qu'on garde pour la montrer. Elle regroupe ce qui était prévu en 0.10.0 et 0.11.0, plus la stabilisation.
 
-Objectif : plus de trous visibles dans le catalogue, et une donnée qu'on sait tenir à jour.
+**Sur place, sans réseau**
 
-- **Mois vides.** Combler les mois sans événement des grandes villes (Nankin de mai à octobre, Harbin au printemps, Xiamen de février à juin, Hangzhou en été) et relever les destinations les moins couvertes parmi les 52.
-- **Dates 2027 à confirmer.** Un script liste les occurrences marquées estimées dont la date approche, pour les confirmer à partir des annonces officielles. Passage complet sur 2027.
-- **Titres Wikipedia explicites.** 52 événements reposent encore sur leur titre anglais pour trouver leur photo. Leur donner un `wikiTitle` vérifié, et ajouter un test qui l'exige.
-- **Audit des activités.** Relecture des 279 fiches : horaires, accès, descriptions, liens morts.
+- Application installable et consultable hors ligne (service worker).
+- Bouton « Préparer pour le hors ligne » sur un voyage du carnet : pages des villes, activités et événements du voyage, avec leurs images.
+- Fiches à montrer : nom et adresse en caractères chinois, en plein écran, pour chaque lieu du programme.
+- Programme du voyage imprimable et exportable en PDF.
 
-## v1.0.0 : Version stable
+**Catalogue complet et fiable**
 
-Objectif : figer, mesurer, documenter, publier.
+- Mois vides comblés pour les grandes villes, minimums du test de couverture relevés.
+- Dates 2027 estimées confirmées à partir des annonces officielles, script de suivi.
+- `wikiTitle` vérifié pour chaque événement, exigé par un test.
+- Relecture des 279 activités.
 
-- **Budgets en CI.** Lighthouse sur les parcours clés (accueil, événements, destination, carnet) avec seuils bloquants en performance et accessibilité.
-- **Alertes de production.** Être prévenu d'une erreur d'exécution nouvelle plutôt que de la découvrir lors d'un audit.
-- **Carnet à l'épreuve du temps.** Tests de migration de toutes les versions du stockage local vers la version courante, et import des anciennes sauvegardes.
-- **Gel et documentation.** Gel des fonctionnalités, mise à jour des dépendances, README et guide de contribution relus, pages légales à jour.
-- **Recette et publication.** Recette complète sur `main` dans les trois langues et sur mobile, puis release 1.0.0.
+**Qualité tenue par la CI**
+
+- Budgets Lighthouse bloquants sur les parcours clés.
+- Alertes sur les nouvelles erreurs de production.
+- Migrations du carnet testées depuis chaque version du stockage local.
+- Dépendances à jour, documentation et pages légales relues.
+
+**Recette** complète sur `main` pendant la semaine de gel : trois langues, mobile et bureau, hors ligne, accès depuis la Chine.
+
+## v1.0.x : stabilisation
+
+Même règle qu'après la 0.9.0 : surveillance, correctifs urgents, aucune nouveauté en production.
 
 ## Calendrier indicatif
 
-| Version | Livraison visée |
+| Période | Contenu |
 | --- | --- |
-| 0.9.0 | 29 mars 2027 |
-| 0.10.0 | 12 avril 2027 |
-| 0.11.0 | 26 avril 2027 |
-| 1.0.0 | 10 mai 2027 |
+| jusqu'au 29 mars 2027 | Développement et release de la 0.9.0 |
+| 30 mars au 5 avril | Stabilisation 0.9.x |
+| 6 avril au 2 mai | Développement de la 1.0.0 (dont une semaine réservée aux correctifs) |
+| 3 au 9 mai | Gel, recette sur `main` |
+| 10 mai 2027 | Release 1.0.0 |
+| à partir du 10 mai | Stabilisation 1.0.x |
 
 Chaque version suit le workflow décrit dans [CONTRIBUTING.md](../CONTRIBUTING.md) : une issue par sujet, PR vers `dev`, recette sur `main`, mise en production de la version mineure sur `prod`.

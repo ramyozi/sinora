@@ -7,7 +7,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
-- Feuille de route réécrite : état actuel et plan de la 0.9.0 à la 1.0.0.
+- Feuille de route réécrite : état actuel et plan de la 0.9.0 à la 1.0.0, avec un quart du temps réservé aux correctifs et une semaine de stabilisation après chaque release.
+- Procédure de correctif urgent : branche `hotfix/` depuis `main`, mise en production automatique d'une release correctif marquée `Production: urgent`, puis `dev` rebasée sur `main`.
 
 ## [0.8.0] - 2027-03-15
 

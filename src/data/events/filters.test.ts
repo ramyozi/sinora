@@ -142,6 +142,24 @@ describe("filterEntries", () => {
     });
     expect(out.map((e) => e.event.slug)).toEqual(["lanternes"]);
   });
+
+  it("trouve une ville par son nom dans chaque langue", () => {
+    for (const query of ["beijing", "Pékin", "北京"]) {
+      const out = filterEntries(entries, { ...emptyEventFilters, query });
+      expect(
+        out.map((e) => e.event.slug),
+        query,
+      ).toEqual(["foire"]);
+    }
+  });
+
+  it("accepte plusieurs mots dans le desordre", () => {
+    const out = filterEntries(entries, {
+      ...emptyEventFilters,
+      query: "lanternes fete",
+    });
+    expect(out.map((e) => e.event.slug)).toEqual(["lanternes"]);
+  });
 });
 
 describe("sortEntries", () => {

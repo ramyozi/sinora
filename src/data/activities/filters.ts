@@ -1,3 +1,4 @@
+import { citySearchTerms } from "@/data/cities/search-terms";
 import type { Locale } from "@/i18n/config";
 import type { Season } from "@/data/cities/types";
 import { budgetRank, difficultyRank } from "./tags";
@@ -87,7 +88,11 @@ function searchableText(activity: Activity): string {
   const cached = searchIndex.get(activity);
   if (cached) return cached;
   const locales: Locale[] = ["fr", "en", "zh"];
-  const parts: string[] = [activity.slug, activity.category];
+  const parts: string[] = [
+    activity.slug,
+    activity.category,
+    citySearchTerms(activity.citySlug),
+  ];
   for (const loc of locales) {
     parts.push(activity.title[loc]);
     parts.push(activity.summary[loc]);
@@ -246,13 +251,9 @@ export function sortActivities(
         (a, b) => b.rating - a.rating || b.reviewCount - a.reviewCount,
       );
     case "duration":
-      return copy.sort(
-        (a, b) => a.duration.minMinutes - b.duration.minMinutes,
-      );
+      return copy.sort((a, b) => a.duration.minMinutes - b.duration.minMinutes);
     case "budget":
-      return copy.sort(
-        (a, b) => budgetRank[a.budget] - budgetRank[b.budget],
-      );
+      return copy.sort((a, b) => budgetRank[a.budget] - budgetRank[b.budget]);
     case "editorial":
     default:
       // Le tri editorial reel est applique en amont ; ici on garde l'ordre.

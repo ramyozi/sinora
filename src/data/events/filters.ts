@@ -1,3 +1,4 @@
+import { citySearchTerms } from "@/data/cities/search-terms";
 import type {
   EventCategory,
   EventCrowd,
@@ -88,13 +89,39 @@ function normalize(text: string): string {
     .toLowerCase();
 }
 
+const searchIndex = new WeakMap<SinoraEvent, string>();
+
+// Texte indexé : titres et résumés, lieu, et nom de la ville dans les trois langues.
+function searchableText(event: SinoraEvent): string {
+  const cached = searchIndex.get(event);
+  if (cached) return cached;
+  const text = normalize(
+    [
+      event.title.fr,
+      event.title.en,
+      event.title.zh,
+      event.summary.fr,
+      event.summary.en,
+      event.summary.zh,
+      event.venue?.fr,
+      event.venue?.en,
+      event.venue?.zh,
+      citySearchTerms(event.citySlug),
+    ]
+      .filter(Boolean)
+      .join(" "),
+  );
+  searchIndex.set(event, text);
+  return text;
+}
+
 /** Applique tous les filtres (hors tri). */
 export function filterEntries<E extends SinoraEvent>(
   entries: EventEntry<E>[],
   state: EventFilterState,
   context: FilterContext = {},
 ): EventEntry<E>[] {
-  const q = normalize(state.query.trim());
+  const tokens = normalize(state.query).split(/\s+/).filter(Boolean);
   const cities = new Set(state.cities);
   const categories = new Set(state.categories);
   const crowds = new Set(state.crowds);
@@ -111,18 +138,9 @@ export function filterEntries<E extends SinoraEvent>(
       });
       if (!near) return false;
     }
-    if (q) {
-      const haystack = normalize(
-        [
-          event.title.fr,
-          event.title.en,
-          event.title.zh,
-          event.summary.fr,
-          event.summary.en,
-          event.citySlug,
-        ].join(" "),
-      );
-      if (!haystack.includes(q)) return false;
+    if (tokens.length > 0) {
+      const haystack = searchableText(event);
+      if (!tokens.every((t) => haystack.includes(t))) return false;
     }
     return true;
   });

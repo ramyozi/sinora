@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- Recherche : taper le nom d'une ville dans n'importe quelle langue (« Beijing », « Pékin », « 北京 ») trouve désormais ses événements et ses activités. Seul l'identifiant interne de la ville était indexé jusqu'ici. La recherche d'événements accepte aussi plusieurs mots dans le désordre et le nom du lieu.
+
 ## [0.5.0] - 2027-02-08
 
 Finitions : des photos légères qui s'affichent toujours, des contrastes accessibles, un accueil fidèle à l'application, des cartes plus lisibles, des données nettoyées et un carnet que l'on peut sauvegarder.

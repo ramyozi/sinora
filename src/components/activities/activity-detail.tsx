@@ -190,11 +190,25 @@ export function ActivityDetail({
         <p className="text-foreground text-lg text-pretty">
           {activity.summary[locale]}
         </p>
-        {activity.longDescription && (
-          <p className="text-muted leading-relaxed text-pretty">
-            {activity.longDescription[locale]}
-          </p>
-        )}
+        {activity.longDescription &&
+          (locale !== "en" &&
+          activity.longDescription[locale] === activity.longDescription.en ? (
+            // Pas de texte dans cette langue : le texte anglais, signalé.
+            <div>
+              <p lang="en" className="text-muted leading-relaxed text-pretty">
+                {activity.longDescription.en}
+              </p>
+              {d.descriptionInEnglish && (
+                <p className="text-muted mt-1 text-xs">
+                  {d.descriptionInEnglish}
+                </p>
+              )}
+            </div>
+          ) : (
+            <p className="text-muted leading-relaxed text-pretty">
+              {activity.longDescription[locale]}
+            </p>
+          ))}
       </section>
 
       {/* Fiche Wikivoyage : texte d'origine (anglais), avec sa source et sa

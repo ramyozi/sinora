@@ -4,6 +4,8 @@ import { chengduActivities } from "./dataset/chengdu";
 import { xianActivities } from "./dataset/xian";
 import { generatedActivities } from "./generated";
 import { voyageByCity } from "./voyage";
+import { withPlaceSummary } from "./summary";
+import { getAllCities } from "../cities";
 import { voyageAliasRedirects } from "../../services/activities/voyage/build";
 import { isExcludedGenerated, REPLACED_GENERATED_SLUGS } from "./excluded";
 import { computeEditorialScore } from "./scoring";
@@ -93,15 +95,23 @@ const voyageEnrich = new Map(
   Object.values(voyageByCity).flatMap((c) => Object.entries(c.enrich)),
 );
 const baseSlugs = new Set(baseActivities.map((a) => a.slug));
+const cityRefs = new Map(getAllCities().map((c) => [c.slug, c]));
+// Lieux generes au resume generique (« Musee a Pekin. ») : on y ajoute leur
+// position par rapport au centre-ville.
+const placed = (a: Activity): Activity => {
+  const city = cityRefs.get(a.citySlug);
+  return a.source === "generated" && city ? withPlaceSummary(a, city) : a;
+};
+
 export const activities: Activity[] = [
   ...baseActivities.map((a) => {
     const voyage = voyageEnrich.get(a.slug);
-    return voyage ? { ...a, voyage } : a;
+    return placed(voyage ? { ...a, voyage } : a);
   }),
   ...Object.values(voyageByCity).flatMap((c) =>
-    c.added.filter(
-      (a) => !baseSlugs.has(a.slug) && !isExcludedGenerated(a.slug),
-    ),
+    c.added
+      .filter((a) => !baseSlugs.has(a.slug) && !isExcludedGenerated(a.slug))
+      .map(placed),
   ),
 ];
 

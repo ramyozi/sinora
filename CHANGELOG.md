@@ -5,6 +5,11 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Modifié
+
+- Activités : les 1 800 lieux dont le résumé se limitait à « Musée à Pékin. » indiquent désormais leur position, par exemple « Musée à 20 km au sud du centre de Pékin. » ou « Bar du quartier Gulou, à 4 km au nord du centre de Pékin. », en français comme en chinois. Les résumés chinois tirés de Wikipédia sont gardés.
+- Page activité : quand la description n'existe qu'en anglais, elle est signalée comme telle (« Description en anglais, tirée de Wikipédia ») au lieu d'apparaître sans mention sur la page française ou chinoise.
+
 ### Ajouté
 
 - Activités : Chongqing, Macao, Zhangjiajie, Fenghuang et Lhassa reçoivent enfin des lieux Wikivoyage (127 ajoutés, 65 enrichis). Chongqing en gagne 86, dont la station Liziba traversée par le métro, Jiefangbei et le musée des Tigres volants. Wikivoyage pointait vers la municipalité, la préfecture ou le parc national au lieu de la ville, et découpe Macao en articles séparés.

@@ -16,6 +16,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Bêta 2.0, à faire : liste des lieux d'une ville ou de toute la Chine avec recherche, choix de la ville, envies et ordre en un clic, nom chinois et quartier sur chaque ligne. La page d'un lieu s'ouvre sur sa photo, son nom en caractères, sa durée, son budget et son affluence.
 - Bêta 2.0, préparer : le tableau de préparation et ses huit rubriques (visa, applis, phrases, sécurité, restaurants, budget, valise, calendrier) passent sous un bandeau marine, avec retour au tableau depuis chaque rubrique.
 - Bêta 2.0, thèmes de saison : pendant le Nouvel An, la fête des lanternes, Qingming, les bateaux-dragons, Qixi, la Mi-automne, la Semaine d'or et le solstice d'hiver, les bandeaux prennent les couleurs de la fête et l'accueil affiche sa carte (date, conseil, événements de la période). Le thème se coupe depuis le menu.
+- Tests de bout en bout de la bêta : bascule aller et retour, enchaînement accueil, ville, événement et activité, absence de défilement horizontal, contrôle d'accessibilité en clair et en sombre sur mobile et bureau.
 
 ## [1.9.0] - 2027-09-01
 

@@ -5,6 +5,16 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.3.1] - 2027-10-14
+
+### Corrigé
+
+- Le menu « Voir sur une carte » s'ouvre au-dessus du reste de la page au lieu de passer dessous, suit le bouton au défilement et s'ouvre vers le haut quand la place manque.
+- Bêta 2.0 : les pages d'un événement, d'un lieu et d'une ville montrent la photo entière, sur un fond flouté d'elle-même, au lieu d'un bandeau recadré.
+- Une adresse inconnue affiche la page 404 du site, dans la langue de l'adresse, avec l'en-tête et le pied de page.
+- Bêta 2.0 : « À découvrir aussi » sur la page d'un lieu reprend les lignes et vignettes de la bêta, et une photo qui ne se charge pas laisse voir la vignette dessinée.
+- Bêta 2.0 : plus de débordement horizontal sur la page des phrases sur mobile, barres des mois plus lisibles sur grand écran.
+
 ## [2.3.0] - 2027-10-05
 
 ### Modifié
@@ -405,7 +415,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.3.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.3.1...HEAD
+[2.3.1]: https://github.com/ramyozi/sinora/compare/v2.3.0...v2.3.1
 [2.3.0]: https://github.com/ramyozi/sinora/compare/v2.2.0...v2.3.0
 [2.2.0]: https://github.com/ramyozi/sinora/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/ramyozi/sinora/compare/v2.0.0...v2.1.0

@@ -1905,6 +1905,28 @@
       "places": "{n} lieux",
       "none": "Aucune ville ne correspond à cette recherche.",
       "regions": "Régions"
+    },
+    "city": {
+      "back": "Villes",
+      "stay": "Séjour idéal",
+      "stayValue": "{min} à {max} jours",
+      "now": "Maintenant",
+      "airport": "Aéroport",
+      "overview": "Aperçu",
+      "todo": "À faire",
+      "agenda": "Agenda",
+      "practical": "Pratique",
+      "sections": "Rubriques de la ville",
+      "mustSee": "Incontournables",
+      "allPlaces": "{n} lieux",
+      "upcoming": "Prochains événements",
+      "noEvents": "Pas d'événement annoncé pour l'instant.",
+      "highlights": "À ne pas manquer",
+      "add": "Ajouter à mon voyage",
+      "baseStay": "Séjour en étoile",
+      "fromCenter": "{km} km du centre",
+      "center": "Centre-ville",
+      "map": "Sur la carte"
     }
   }
 }

@@ -56,18 +56,22 @@ export function Thumb({
   className = "s-th",
   width = 84,
   height = 72,
+  fill = false,
 }: {
   image: WikiLeadImage | null | undefined;
   className?: string;
   width?: number;
   height?: number;
+  /** La taille vient de `className` au lieu de width et height. */
+  fill?: boolean;
 }) {
+  const size = fill ? undefined : { width, height };
   if (!image) {
     return (
       <span
         aria-hidden
-        className="flex-none rounded-md bg-[var(--s-sb)]"
-        style={{ width, height }}
+        className={`${className} flex-none rounded-md bg-[var(--s-sb)]`}
+        style={size}
       />
     );
   }
@@ -80,7 +84,7 @@ export function Thumb({
       loading="lazy"
       decoding="async"
       className={className}
-      style={{ width, height }}
+      style={size}
     />
   );
 }
@@ -109,7 +113,12 @@ export function CitySign({
     <Link href={href} className="s-sign" style={{ flexBasis: width }}>
       {image ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={throughSite(image.url)} alt="" loading="lazy" decoding="async" />
+        <img
+          src={throughSite(image.url)}
+          alt=""
+          loading="lazy"
+          decoding="async"
+        />
       ) : null}
       <div className="s-p">
         <div className="s-hz" lang="zh-Hans">
@@ -186,7 +195,12 @@ export function PhotoCard({
     >
       {image ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={throughSite(image.url)} alt="" loading="lazy" decoding="async" />
+        <img
+          src={throughSite(image.url)}
+          alt=""
+          loading="lazy"
+          decoding="async"
+        />
       ) : null}
       <div className="s-tx">
         <div className="s-h3 text-[17px]">{title}</div>

@@ -1905,6 +1905,28 @@
       "places": "{n} places",
       "none": "No city matches this search.",
       "regions": "Regions"
+    },
+    "city": {
+      "back": "Cities",
+      "stay": "Ideal stay",
+      "stayValue": "{min} to {max} days",
+      "now": "Right now",
+      "airport": "Airport",
+      "overview": "Overview",
+      "todo": "To do",
+      "agenda": "Events",
+      "practical": "Practical",
+      "sections": "City sections",
+      "mustSee": "Must-sees",
+      "allPlaces": "{n} places",
+      "upcoming": "Coming up",
+      "noEvents": "No event announced yet.",
+      "highlights": "Don't miss",
+      "add": "Add to my trip",
+      "baseStay": "Base yourself here",
+      "fromCenter": "{km} km from the centre",
+      "center": "City centre",
+      "map": "On the map"
     }
   }
 }

@@ -1905,6 +1905,28 @@
       "places": "{n} 个地点",
       "none": "没有符合搜索的城市。",
       "regions": "地区"
+    },
+    "city": {
+      "back": "城市",
+      "stay": "建议停留",
+      "stayValue": "{min} 至 {max} 天",
+      "now": "当前",
+      "airport": "机场",
+      "overview": "概览",
+      "todo": "玩什么",
+      "agenda": "活动",
+      "practical": "实用信息",
+      "sections": "城市栏目",
+      "mustSee": "必去",
+      "allPlaces": "{n} 个地点",
+      "upcoming": "即将举行",
+      "noEvents": "暂无公布的活动。",
+      "highlights": "不容错过",
+      "add": "加入我的行程",
+      "baseStay": "以此为据点",
+      "fromCenter": "距市中心 {km} 公里",
+      "center": "市中心",
+      "map": "地图"
     }
   }
 }

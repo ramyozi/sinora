@@ -29,6 +29,8 @@ import { getAllActivities } from "@/data/activities";
 import { sortByEditorialScore } from "@/data/activities/scoring";
 import { upcomingEventsForCity } from "@/data/events";
 import { imageFromUrl } from "@/lib/api/providers/wiki-image";
+import { V2CityPage } from "@/components/v2/city/city-page";
+import { getUi } from "@/lib/ui-version.server";
 
 // L'ensemble des villes est connu : pas de route dynamique au-delà.
 export const dynamicParams = false;
@@ -118,6 +120,43 @@ export default async function CityPage({
     events: topEvents.map((e, i) => ({ ...e, image: eventImages[i] ?? null })),
     eventCount: cityEvents.length,
   };
+
+  if ((await getUi()) === "v2") {
+    return (
+      <V2CityPage
+        locale={locale}
+        dict={dict}
+        data={{
+          city,
+          image,
+          weather,
+          activities: explore.activities,
+          activityCount: explore.activityCount,
+          events: explore.events.slice(0, 4),
+        }}
+        practical={
+          <>
+            <WeatherCard weather={weather} locale={locale} dict={dict} />
+            <AirQualityCard aqi={aqi} dict={dict} />
+            <ClimateChart
+              city={city}
+              locale={locale}
+              dict={dict}
+              currentMonth={new Date().getMonth()}
+            />
+            <LazyCityMap
+              lat={city.coordinates.lat}
+              lng={city.coordinates.lng}
+              label={`${dict.destinations.locationLabel} - ${city.name[locale]}`}
+              pois={pois}
+              locale={locale}
+              dict={dict}
+            />
+          </>
+        }
+      />
+    );
+  }
 
   return (
     <article>

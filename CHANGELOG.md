@@ -5,9 +5,13 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2027-06-01
+
+Mises à jour de fond, sans changement visible pour la plupart des visiteurs. Seule perte : les rares appareils sans WebGL2 n'affichent plus les cartes, que MapLibre 6 ne sait plus dessiner sans lui ; un message l'explique et le reste de la page fonctionne. Embarque aussi les événements de la 1.0.1.
+
 ### Modifié
 
-- Cartes : passage à MapLibre GL 6. Le worker de carte est servi par le domaine du site (copié au build, mis en cache par le service worker). Sur un appareil sans WebGL2, désormais exigé par MapLibre, la page affiche le message « carte indisponible » au lieu de planter.
+- Cartes : passage à MapLibre GL 6. Le worker de carte est servi par le domaine du site (copié au build, mis en cache par le service worker). Sur un appareil sans WebGL2, désormais exigé par MapLibre, la carte ne peut plus s'afficher : la page montre le message « carte indisponible » au lieu de planter.
 - Outillage : Vitest 5. La CI tourne désormais sous Node 24, la version utilisée par Vercel en production (`engines` fixé à 24.x).
 - Outillage : ESLint 10. Les plugins React, accessibilité et imports ne déclarent pas encore ESLint 10 : un test vérifie que leurs règles se déclenchent toujours. Plus aucune vulnérabilité connue, outils de développement compris.
 
@@ -218,7 +222,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/ramyozi/sinora/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/ramyozi/sinora/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ramyozi/sinora/compare/v0.9.1...v1.0.0
 [0.9.1]: https://github.com/ramyozi/sinora/compare/v0.9.0...v0.9.1

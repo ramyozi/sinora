@@ -9,7 +9,7 @@ import { commonsFileInfo, isFreeLicense, mediawiki, sleep } from "./commons";
 // paysage, licence libre. Le choix final se fait à l'œil, sur les planches
 // produites par l'action, et va dans src/data/activities/illustrations.json.
 //
-// Usage : tsx scripts/photos/illustration-candidates.mts <sortie.json>
+// Usage : tsx scripts/photos/illustration-candidates.mts <sortie.json> [famille ...]
 // ============================================================================
 
 const SOURCES: Record<string, string[]> = {
@@ -21,7 +21,14 @@ const SOURCES: Record<string, string[]> = {
   ],
   hotpot: ["Hot pot", "Chongqing hot pot", "Sichuan hot pot"],
   dumplings: ["Jiaozi", "Xiaolongbao", "Baozi"],
-  barbecue: ["Chuan (food)", "Chinese barbecue"],
+  barbecue: [
+    "Chuan (food)",
+    "Chinese barbecue",
+    "Chuanr",
+    "Yangrou chuan",
+    "Skewered food",
+    "Grilled skewers",
+  ],
   dimsum: ["Dim sum", "Har gow", "Siu mai", "Char siu bao"],
   japanese: ["Sushi", "Ramen"],
   korean: ["Korean barbecue", "Bibimbap"],
@@ -35,8 +42,18 @@ const SOURCES: Record<string, string[]> = {
     "Mapo doufu",
   ],
   cafe: ["Latte art", "Cappuccino", "Cups of coffee"],
-  tea: ["Gongfu tea ceremony", "Chinese tea", "Chinese tea sets"],
-  bubbletea: ["Bubble tea"],
+  tea: [
+    "Gongfu tea ceremony",
+    "Chinese tea",
+    "Chinese tea sets",
+    "Tea in China",
+    "Teapots of China",
+    "Yixing ware",
+    "Longjing tea",
+    "Pu'er tea",
+    "Chinese tea culture",
+  ],
+  bubbletea: ["Bubble tea", "Bubble tea drinks", "Tapioca pearls", "Milk tea"],
   nightlife: ["Cocktails", "Glasses of beer", "Beer in glasses"],
   shopping: [
     "Shopping streets in China",
@@ -57,17 +74,39 @@ const SOURCES: Record<string, string[]> = {
     "Karst landscapes in China",
   ],
   viewpoint: ["Sea of clouds", "Clouds over mountains"],
-  water: ["River boats in China", "Bamboo rafts"],
-  show: ["Peking opera", "Sichuan opera", "Chinese opera"],
+  water: [
+    "River boats in China",
+    "Bamboo rafts",
+    "Boats in China",
+    "Wupeng boats",
+    "Sampans",
+    "Rowing boats in China",
+  ],
+  show: [
+    "Peking opera",
+    "Sichuan opera",
+    "Chinese opera",
+    "Peking opera performers",
+    "Beijing opera",
+    "Cantonese opera",
+    "Kunqu",
+    "Chinese opera costumes",
+  ],
   lanterns: ["Red lanterns", "Lanterns in China", "Chinese lanterns"],
   workshop: ["Chinese calligraphy", "Chinese ink brushes"],
 };
 
 const out = process.argv[2];
-if (!out) throw new Error("Usage : illustration-candidates.mts <sortie.json>");
+if (!out)
+  throw new Error(
+    "Usage : illustration-candidates.mts <sortie.json> [famille ...]",
+  );
+// Familles demandées en argument, toutes par défaut.
+const only = new Set(process.argv.slice(3));
 
 const result: Record<string, unknown[]> = {};
 for (const [key, categories] of Object.entries(SOURCES)) {
+  if (only.size && !only.has(key)) continue;
   const titles: string[] = [];
   for (const category of categories) {
     const json = await mediawiki<{

@@ -12,7 +12,7 @@ on:
         required: false
         default: photos
       slugs:
-        description: "Slugs séparés par des espaces, vide pour tous les lieux sans photo"
+        description: "Slugs (photos) ou familles (candidates) séparés par des espaces, vide pour tout"
         required: false
         default: ""
 
@@ -43,7 +43,7 @@ jobs:
         run: pnpm exec tsx --tsconfig tsconfig.json scripts/photos/activity-photos-more.mts photos.json
       - if: ${{ inputs.mode == 'candidates' }}
         run: |
-          pnpm exec tsx --tsconfig tsconfig.json scripts/photos/illustration-candidates.mts candidates.json
+          pnpm exec tsx --tsconfig tsconfig.json scripts/photos/illustration-candidates.mts candidates.json ${{ inputs.slugs }}
           pip install --quiet pillow
           python3 scripts/photos/contact-sheets.py candidates.json sheets
       - uses: actions/upload-artifact@v4

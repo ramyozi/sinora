@@ -5,6 +5,25 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.1.0] - 2027-11-30
+
+### Ajouté
+
+- Voyage : trajet entre deux étapes (mode, durée, prix indicatif, correspondances), et les 29 villes qui n'avaient aucune liaison en ont maintenant au moins deux.
+- Voyage : alerte quand les dates croisent une période de forte affluence (Nouvel An lunaire, Chunyun, 1er mai, ponts officiels, Golden Week, été), avec un conseil de réservation.
+- Voyage : quand un grand événement continue après une étape, un bouton allonge l'étape d'un jour et décale la suite du programme.
+- Fiches lieu, événement et ville : bouton « Montrer en chinois » avec le nom et l'adresse en caractères. La fiche d'un lieu propose quatre phrases utiles selon son type, avec écoute quand l'appareil le permet.
+- Photos propres et créditées pour 19 événements qui reprenaient celle de leur ville.
+- Illustrations : plus de variété pour les boutiques, et des photos de grillades pour les lieux de barbecue.
+
+### Modifié
+
+- Calendrier des congés chinois 2026 et 2027 aligné sur les avis officiels. Trois dates d'événements confirmées (marathon de Xiamen, lanternes de Yuyuan, Losar).
+
+### Corrigé
+
+- Planificateur : sur petit écran, les repères de la carte ne passent plus au-dessus du panneau de sauvegarde, et le nom proposé pour un voyage reprend les noms des villes.
+
 ## [3.0.0] - 2027-11-23
 
 ### Modifié
@@ -480,7 +499,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.0.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.1.0...HEAD
+[3.1.0]: https://github.com/ramyozi/sinora/compare/v3.0.0...v3.1.0
 [3.0.0]: https://github.com/ramyozi/sinora/compare/v2.8.0...v3.0.0
 [2.8.0]: https://github.com/ramyozi/sinora/compare/v2.7.1...v2.8.0
 [2.7.1]: https://github.com/ramyozi/sinora/compare/v2.7.0...v2.7.1

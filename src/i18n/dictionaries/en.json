@@ -14,7 +14,8 @@
   "maps": {
     "button": "Open on a map",
     "title": "Open in",
-    "chinaHint": "China"
+    "chinaHint": "China",
+    "unavailable": "The map can't load right now. The places are still listed on the page."
   },
   "hero": {
     "badge": "Before, during and after the trip",

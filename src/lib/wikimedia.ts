@@ -1,3 +1,5 @@
+import { md5 } from "./md5";
+
 // Vignettes Wikimedia : les fichiers originaux pesent souvent plusieurs Mo et
 // Wikimedia limite leur chargement direct (erreurs 429). On demande une
 // vignette a une largeur standard, servie par son cache.
@@ -18,13 +20,17 @@ const FILE_PATH =
  * quelles (sans parametres de suivi).
  */
 export function wikimediaThumb(
-  url: string,
+  sourceUrl: string,
   width: WikimediaWidth,
   originalWidth?: number,
 ): string {
+  let url = sourceUrl;
   const filePath = url.match(FILE_PATH);
   if (filePath) {
-    return `https://commons.wikimedia.org/wiki/Special:FilePath/${filePath[1]}?width=${width}`;
+    // Special:FilePath redirige vers upload.wikimedia.org : on calcule
+    // directement le chemin du fichier pour éviter la redirection, qui ferait
+    // sortir le navigateur du domaine du site.
+    url = commonsFileOriginal(decodeURIComponent(filePath[1]));
   }
   const m = url.match(UPLOAD);
   if (!m) return url;
@@ -37,4 +43,26 @@ export function wikimediaThumb(
   }
   const suffix = ext === "svg" ? ".png" : "";
   return `https://${host}.wikimedia.org/wikipedia/${project}/thumb/${a}/${ab}/${file}/${width}px-${file}${suffix}`;
+}
+
+/** URL du fichier original Wikimedia Commons à partir de son nom. */
+export function commonsFileOriginal(fileName: string): string {
+  const clean = fileName
+    .replace(/^File:/i, "")
+    .trim()
+    .replace(/ /g, "_");
+  const name = clean.charAt(0).toUpperCase() + clean.slice(1);
+  const hash = md5(name);
+  return `https://upload.wikimedia.org/wikipedia/commons/${hash[0]}/${hash.slice(0, 2)}/${encodeURIComponent(name)}`;
+}
+
+/**
+ * Pour une vignette Wikimedia, l'URL du fichier original (repli quand la
+ * vignette demandée dépasse la taille de l'image). `null` sinon.
+ */
+export function wikimediaOriginal(url: string): string | null {
+  const m = url.match(UPLOAD);
+  if (!m || !m[3]) return null;
+  const [, , project, , a, ab, file] = m;
+  return `https://upload.wikimedia.org/wikipedia/${project}/${a}/${ab}/${file}`;
 }

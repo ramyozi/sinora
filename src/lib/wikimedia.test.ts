@@ -1,5 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { wikimediaThumb } from "./wikimedia";
+import {
+  commonsFileOriginal,
+  wikimediaOriginal,
+  wikimediaThumb,
+} from "./wikimedia";
 
 const ORIGINAL =
   "https://upload.wikimedia.org/wikipedia/commons/8/8a/Xiamen_International_Marathon_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api";
@@ -47,14 +51,34 @@ describe("wikimediaThumb", () => {
     );
   });
 
-  it("borne la largeur des liens Special:FilePath", () => {
+  it("résout les liens Special:FilePath sans redirection", () => {
+    // Le dossier vient du MD5 de « Hua_Shan.jpg ».
     expect(
       wikimediaThumb(
         "https://commons.wikimedia.org/wiki/Special:FilePath/Hua%20Shan.jpg?width=1280",
         960,
       ),
     ).toBe(
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Hua%20Shan.jpg?width=960",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Hua_Shan.jpg/960px-Hua_Shan.jpg",
+    );
+  });
+
+  it("retrouve l'original d'une vignette", () => {
+    expect(
+      wikimediaOriginal(
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Example.jpg/960px-Example.jpg",
+      ),
+    ).toBe("https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg");
+    expect(
+      wikimediaOriginal(
+        "https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg",
+      ),
+    ).toBeNull();
+  });
+
+  it("calcule le chemin Commons à partir du nom de fichier", () => {
+    expect(commonsFileOriginal("File:example.jpg")).toBe(
+      "https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg",
     );
   });
 

@@ -14,7 +14,8 @@
   "maps": {
     "button": "Voir sur une carte",
     "title": "Ouvrir dans",
-    "chinaHint": "Chine"
+    "chinaHint": "Chine",
+    "unavailable": "La carte ne se charge pas pour le moment. Les lieux restent listés sur la page."
   },
   "hero": {
     "badge": "Avant, pendant et après le voyage",

@@ -1,0 +1,55 @@
+import { expect, test } from "@playwright/test";
+
+// Accès depuis la Chine : le navigateur ne doit contacter que le domaine du
+// site. Images et cartes passent par /media/... (voir src/lib/media-proxy.ts).
+
+const PAGES = [
+  "/fr",
+  "/fr/events",
+  "/fr/destinations",
+  "/fr/destinations/pekin",
+  "/fr/activites",
+  "/fr/activites/forbidden-city-imperial-walk",
+  "/fr/route-planner",
+  "/fr/preparer/apps",
+];
+
+for (const path of PAGES) {
+  test(`aucune ressource externe sur ${path}`, async ({ page, baseURL }) => {
+    const origin = new URL(baseURL!).origin;
+    const external: string[] = [];
+    page.on("request", (request) => {
+      const url = request.url();
+      if (url.startsWith("data:") || url.startsWith("blob:")) return;
+      if (new URL(url).origin !== origin) external.push(url);
+    });
+    await page.goto(path, { waitUntil: "networkidle" });
+    // Laisse le temps aux cartes et aux images différées de se charger.
+    await page.mouse.wheel(0, 4000);
+    await page.waitForTimeout(1500);
+    expect(external).toEqual([]);
+  });
+}
+
+test("la carte charge son style par le domaine du site", async ({ page }) => {
+  const style = page.waitForResponse(
+    (r) => r.url().includes("/media/map/styles/"),
+    { timeout: 15000 },
+  );
+  await page.goto("/fr/destinations/pekin");
+  await page.mouse.wheel(0, 3000);
+  const response = await style;
+  expect(response.status()).toBe(200);
+  expect(response.headers()["content-type"]).toContain("json");
+});
+
+test("affiche un message si la carte ne peut pas se charger", async ({
+  page,
+}) => {
+  await page.route("**/media/map/**", (route) => route.abort());
+  await page.goto("/fr/destinations/pekin");
+  await page.mouse.wheel(0, 3000);
+  await expect(
+    page.getByRole("status").filter({ hasText: "La carte ne se charge pas" }),
+  ).toBeVisible({ timeout: 20000 });
+});

@@ -1,14 +1,19 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { CityPOI, POICategory } from "@/data/cities";
+import {
+  mapStyleUrl,
+  mapTransformRequest,
+  watchMapLoad,
+} from "@/lib/map-style";
+import { MapUnavailable } from "@/components/ui/map-unavailable";
 
 // Tuiles vectorielles libres et sans clé.
-const STYLE_URL = "https://tiles.openfreemap.org/styles/positron";
 
 const categoryEmoji: Record<POICategory, string> = {
   monument: "🏛️",
@@ -55,6 +60,7 @@ export function CityMap({
   dict: Dictionary;
 }) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const [mapFailed, setMapFailed] = useState(false);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -62,7 +68,8 @@ export function CityMap({
 
     const map = new maplibregl.Map({
       container,
-      style: STYLE_URL,
+      style: mapStyleUrl(),
+      transformRequest: mapTransformRequest,
       center: [lng, lat],
       zoom: pois.length > 0 ? 11.5 : 10,
       attributionControl: { compact: true },
@@ -76,6 +83,7 @@ export function CityMap({
           dict.routePlanner.gestures.mobile,
       },
     });
+    const stopWatch = watchMapLoad(map, () => setMapFailed(true));
     map.addControl(
       new maplibregl.NavigationControl({ showCompass: false }),
       "top-right",
@@ -83,8 +91,7 @@ export function CityMap({
 
     // Marqueur central de la ville.
     const cityDot = document.createElement("div");
-    cityDot.className =
-      "size-3 rounded-full bg-accent ring-4 ring-accent/30";
+    cityDot.className = "size-3 rounded-full bg-accent ring-4 ring-accent/30";
     new maplibregl.Marker({ element: cityDot })
       .setLngLat([lng, lat])
       .addTo(map);
@@ -124,18 +131,20 @@ export function CityMap({
     }
 
     return () => {
+      stopWatch();
       map.remove();
     };
   }, [lat, lng, pois, locale, dict]);
 
   return (
-    <div className="overflow-hidden rounded-card border border-border">
+    <div className="rounded-card border-border relative overflow-hidden border">
       <div
         ref={containerRef}
         className="h-80 w-full sm:h-96"
         role="region"
         aria-label={label}
       />
+      {mapFailed && <MapUnavailable message={dict.maps.unavailable} />}
     </div>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import maplibregl, { type Map as MapLibreMap, type Marker } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Locale } from "@/i18n/config";
@@ -11,6 +11,12 @@ import {
   type Connection,
   type ResolvedSegment,
 } from "@/data/routes";
+import {
+  mapStyleUrl,
+  mapTransformRequest,
+  watchMapLoad,
+} from "@/lib/map-style";
+import { MapUnavailable } from "@/components/ui/map-unavailable";
 
 // Échappement HTML basique pour injection sûre via innerHTML.
 function escapeHtml(value: string): string {
@@ -83,7 +89,6 @@ function buildSegmentTooltip(
   `;
 }
 
-const STYLE_URL = "https://tiles.openfreemap.org/styles/positron";
 const NETWORK_SOURCE = "sinora-network";
 const NETWORK_LAYER = "sinora-network-lines";
 const ROUTE_SOURCE = "sinora-route";
@@ -118,6 +123,7 @@ export function RouteMap({
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const markersRef = useRef<Map<string, Marker>>(new Map());
+  const [mapFailed, setMapFailed] = useState(false);
   const onToggleRef = useRef(onToggle);
   const styleLoadedRef = useRef(false);
 
@@ -143,7 +149,8 @@ export function RouteMap({
 
     const map = new maplibregl.Map({
       container,
-      style: STYLE_URL,
+      style: mapStyleUrl(),
+      transformRequest: mapTransformRequest,
       center: [105, 35],
       zoom: 3.5,
       attributionControl: { compact: true },
@@ -157,6 +164,7 @@ export function RouteMap({
           dict.routePlanner.gestures.mobile,
       },
     });
+    const stopWatch = watchMapLoad(map, () => setMapFailed(true));
     map.addControl(
       new maplibregl.NavigationControl({ showCompass: false }),
       "top-right",
@@ -352,6 +360,7 @@ export function RouteMap({
     }
 
     return () => {
+      stopWatch();
       if (dashAnimationId !== null) cancelAnimationFrame(dashAnimationId);
       markers.forEach((m) => m.remove());
       markers.clear();
@@ -471,7 +480,8 @@ export function RouteMap({
         role="application"
         aria-label={dict.routePlanner.mapLabel}
       />
-      {showHint && (
+      {mapFailed && <MapUnavailable message={dict.maps.unavailable} />}
+      {showHint && !mapFailed && (
         <div
           aria-hidden
           className="border-border bg-background/90 pointer-events-none absolute top-4 left-1/2 z-10 max-w-[calc(100%-5rem)] -translate-x-1/2 rounded-full border px-4 py-2 text-center text-sm whitespace-nowrap shadow-sm backdrop-blur"

@@ -39,6 +39,6 @@ export const config = {
   // twitter) doivent etre listees explicitement pour ne pas etre redirigees
   // vers /{locale}/...
   matcher: [
-    "/((?!_next|api|apple-icon|opengraph-image|twitter-image|.*\\..*).*)",
+    "/((?!_next|api|media|apple-icon|opengraph-image|twitter-image|.*\\..*).*)",
   ],
 };

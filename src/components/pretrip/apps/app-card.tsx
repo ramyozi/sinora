@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { throughSite } from "@/lib/media-proxy";
 import { CheckCircle2, Clock, ExternalLink, Apple, Play } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -21,7 +22,7 @@ export function AppCard({
   const InstallIcon = app.installBefore ? Clock : CheckCircle2;
   const bg = app.logoBg ? `#${app.logoBg}` : "#1a1714";
   const logoUrl = app.logoSlug
-    ? `https://cdn.simpleicons.org/${app.logoSlug}/white`
+    ? throughSite(`https://cdn.simpleicons.org/${app.logoSlug}/white`)
     : null;
   const initials = app.name
     .split(/[\s.]+/)
@@ -31,10 +32,11 @@ export function AppCard({
     .toUpperCase();
   const labels = dict.pretrip.apps.actions;
   const hasLinks =
-    app.links && (app.links.playStore || app.links.appStore || app.links.official);
+    app.links &&
+    (app.links.playStore || app.links.appStore || app.links.official);
 
   return (
-    <article className="flex flex-col rounded-card border border-border bg-surface p-5">
+    <article className="rounded-card border-border bg-surface flex flex-col border p-5">
       <div className="flex items-start gap-4">
         <div
           className="relative grid size-14 shrink-0 place-items-center overflow-hidden rounded-2xl text-xl font-bold text-white"
@@ -56,23 +58,23 @@ export function AppCard({
         <div className="min-w-0 flex-1">
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
-              <h3 className="text-base font-semibold text-foreground">
+              <h3 className="text-foreground text-base font-semibold">
                 {app.name}
               </h3>
               {app.publisher !== "-" && (
-                <p className="mt-0.5 truncate text-xs text-muted">
+                <p className="text-muted mt-0.5 truncate text-xs">
                   {app.publisher}
                 </p>
               )}
             </div>
-            <span className="shrink-0 rounded-full bg-surface-muted px-2.5 py-1 text-xs font-medium text-foreground">
+            <span className="bg-surface-muted text-foreground shrink-0 rounded-full px-2.5 py-1 text-xs font-medium">
               {dict.pretrip.apps.categories[app.category]}
             </span>
           </div>
         </div>
       </div>
 
-      <p className="mt-4 flex-1 text-sm leading-relaxed text-muted">
+      <p className="text-muted mt-4 flex-1 text-sm leading-relaxed">
         {app.description[locale]}
       </p>
 
@@ -83,7 +85,7 @@ export function AppCard({
               href={app.links.appStore}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full bg-foreground px-3 py-1.5 text-xs font-medium text-background transition-opacity hover:opacity-90"
+              className="bg-foreground text-background inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium transition-opacity hover:opacity-90"
             >
               <Apple className="size-3.5" />
               {labels.appStore}
@@ -94,7 +96,7 @@ export function AppCard({
               href={app.links.playStore}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-surface-muted"
+              className="border-border bg-surface text-foreground hover:bg-surface-muted inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors"
             >
               <Play className="size-3.5" />
               {labels.playStore}
@@ -105,7 +107,7 @@ export function AppCard({
               href={app.links.official}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:bg-surface-muted"
+              className="border-border bg-surface text-foreground hover:bg-surface-muted inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors"
             >
               <ExternalLink className="size-3.5" />
               {labels.official}
@@ -115,7 +117,7 @@ export function AppCard({
       )}
 
       <div
-        className={`mt-4 inline-flex items-center gap-1.5 border-t border-border pt-3 text-xs ${installAccent}`}
+        className={`border-border mt-4 inline-flex items-center gap-1.5 border-t pt-3 text-xs ${installAccent}`}
       >
         <InstallIcon className="size-3.5" />
         {installNote}

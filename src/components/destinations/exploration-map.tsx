@@ -1,24 +1,25 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import maplibregl, {
-  type Map as MapLibreMap,
-  type Marker,
-} from "maplibre-gl";
+import maplibregl, { type Map as MapLibreMap, type Marker } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { City, CityRegion } from "@/data/cities";
 import { localizedPath } from "@/lib/navigation";
+import {
+  mapStyleUrl,
+  mapTransformRequest,
+  watchMapLoad,
+} from "@/lib/map-style";
+import { MapUnavailable } from "@/components/ui/map-unavailable";
 
 interface Props {
   cities: City[];
   locale: Locale;
   dict: Dictionary;
 }
-
-const STYLE_URL = "https://tiles.openfreemap.org/styles/positron";
 
 const regionColor: Record<CityRegion, string> = {
   nord: "#1f9d76",
@@ -53,6 +54,7 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
   const mapRef = useRef<MapLibreMap | null>(null);
   const markersRef = useRef<Marker[]>([]);
   const [activeRegion, setActiveRegion] = useState<CityRegion | "all">("all");
+  const [mapFailed, setMapFailed] = useState(false);
 
   // Calcul des cites par region (memoizé hors effet pour la legende).
   const groupedByRegion = useMemo(() => {
@@ -71,7 +73,8 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
 
     const map = new maplibregl.Map({
       container,
-      style: STYLE_URL,
+      style: mapStyleUrl(),
+      transformRequest: mapTransformRequest,
       center: [105, 35],
       zoom: 3.4,
       attributionControl: { compact: true },
@@ -85,7 +88,11 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
           dict.routePlanner.gestures.mobile,
       },
     });
-    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+    const stopWatch = watchMapLoad(map, () => setMapFailed(true));
+    map.addControl(
+      new maplibregl.NavigationControl({ showCompass: false }),
+      "top-right",
+    );
     mapRef.current = map;
 
     const path = (slug: string) =>
@@ -119,6 +126,7 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
     }
 
     return () => {
+      stopWatch();
       markersRef.current.forEach((m) => m.remove());
       markersRef.current = [];
       map.remove();
@@ -132,7 +140,8 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
       const marker = markersRef.current[i];
       if (!marker) continue;
       const el = marker.getElement();
-      const matches = activeRegion === "all" || cities[i].region === activeRegion;
+      const matches =
+        activeRegion === "all" || cities[i].region === activeRegion;
       el.style.opacity = matches ? "1" : "0.18";
       el.style.pointerEvents = matches ? "auto" : "none";
     }
@@ -149,7 +158,11 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
           [cityList[0].coordinates.lng, cityList[0].coordinates.lat],
         ),
       );
-      mapRef.current?.fitBounds(bounds, { padding: 80, maxZoom: 6, duration: 800 });
+      mapRef.current?.fitBounds(bounds, {
+        padding: 80,
+        maxZoom: 6,
+        duration: 800,
+      });
     }
   }, [activeRegion, cities]);
 
@@ -203,16 +216,19 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
         })}
       </div>
 
-      <div
-        ref={containerRef}
-        className="relative h-[70vh] w-full overflow-hidden rounded-card border border-border"
-        role="application"
-        aria-label={exp.mapLabel}
-      />
+      <div className="rounded-card border-border relative h-[70vh] w-full overflow-hidden border">
+        <div
+          ref={containerRef}
+          className="h-full w-full"
+          role="application"
+          aria-label={exp.mapLabel}
+        />
+        {mapFailed && <MapUnavailable message={dict.maps.unavailable} />}
+      </div>
 
       {activeRegion !== "all" && (
-        <div className="rounded-card border border-border bg-surface p-4">
-          <div className="text-xs uppercase tracking-wide text-muted">
+        <div className="rounded-card border-border bg-surface border p-4">
+          <div className="text-muted text-xs tracking-wide uppercase">
             {dict.labels.regions[activeRegion]}
           </div>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
@@ -220,7 +236,7 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
               <li key={c.slug}>
                 <Link
                   href={localizedPath(`/destinations/${c.slug}`, locale)}
-                  className="flex items-baseline gap-2 rounded-card px-3 py-2 text-sm text-foreground transition-colors hover:bg-surface-muted"
+                  className="rounded-card text-foreground hover:bg-surface-muted flex items-baseline gap-2 px-3 py-2 text-sm transition-colors"
                 >
                   <span className="font-medium">{c.name[locale]}</span>
                   <span className="text-muted">{c.tagline[locale]}</span>

@@ -5,6 +5,11 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Accès depuis la Chine : les images (Wikimedia, logos d'applications) et les cartes (style, tuiles, polices, icônes) sont servies par le domaine du site et mises en cache par le CDN. Le navigateur ne contacte plus aucun service tiers, ce que vérifie un nouveau test de bout en bout.
+- Cartes : message clair à la place d'un cadre vide quand la carte ne peut pas se charger.
+
 ### Modifié
 
 - Feuille de route réécrite : état actuel et plan de la 0.9.0 à la 1.0.0, avec un quart du temps réservé aux correctifs et une semaine de stabilisation après chaque release.

@@ -59,6 +59,12 @@
       "name": "Yue-Wang Temple",
       "text": "A popular temple on the north-west shore of West Lake. It was originally constructed in 1221 in memory of General Yue Fei, who lost his life due to political persecution."
     },
+    "gen-phoenix-mosque-5407401": {
+      "page": "Hangzhou",
+      "url": "https://en.wikivoyage.org/wiki/Hangzhou",
+      "name": "Fenghuang Temple",
+      "text": "One of the oldest mosques in China, the current construction at the intersection of Xihu Avenue (西湖大道) and the Central Zhongshan Road (中山中路) dating back 700 years to the Yuan dynasty."
+    },
     "gen-hangzhou-botanical-garden-3431727": {
       "page": "Hangzhou",
       "url": "https://en.wikivoyage.org/wiki/Hangzhou",
@@ -609,69 +615,6 @@
         "url": "https://en.wikivoyage.org/wiki/Hangzhou",
         "name": "Jade Emperor Hill",
         "text": "One of the least-visited sites in Hangzhou despite its somewhat central location. The main temple on top of the hill offers a wonderful view of the city and lake below, and has a restaurant next door. There is another temple partway up the hill. The area can provide a quiet escape and a nice hike, as well as the chance to visit one of the few Daoist sites in the area (most other local temples are Buddhist). It is located directly south of Leifeng Pagoda. The main entrance isn't far from the Silk Museum. If you are playing along with the \"10 Scenes of the West Lake\" scavenger hunt still, the one that applies to the top of this hill is \"clouds flying over Jade Emperor Hill\"."
-      }
-    },
-    {
-      "slug": "wv-hangzhou-fenghuang-temple",
-      "source": "generated",
-      "title": {
-        "fr": "Fenghuang Temple",
-        "en": "Fenghuang Temple",
-        "zh": "凤凰清真寺"
-      },
-      "summary": {
-        "fr": "Lieu de culte à Hangzhou.",
-        "en": "One of the oldest mosques in China, the current construction at the intersection of Xihu Avenue (西湖大道) and the Central Zhongshan Road (中山中路) dating back 700 years to the Yuan dynasty.",
-        "zh": "杭州的宗教场所。"
-      },
-      "citySlug": "hangzhou",
-      "district": {
-        "fr": "Hangzhou",
-        "en": "Hangzhou",
-        "zh": "杭州"
-      },
-      "coordinates": {
-        "lat": 30.24808,
-        "lng": 120.16588
-      },
-      "category": "spiritual",
-      "subCategory": {
-        "fr": "Lieu de culte",
-        "en": "Place of worship",
-        "zh": "宗教场所"
-      },
-      "difficulty": "easy",
-      "budget": "low",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 55,
-      "badges": [],
-      "voyage": {
-        "page": "Hangzhou",
-        "url": "https://en.wikivoyage.org/wiki/Hangzhou",
-        "name": "Fenghuang Temple",
-        "text": "One of the oldest mosques in China, the current construction at the intersection of Xihu Avenue (西湖大道) and the Central Zhongshan Road (中山中路) dating back 700 years to the Yuan dynasty."
       }
     },
     {

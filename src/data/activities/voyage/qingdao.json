@@ -9,6 +9,15 @@
       "hours": "Open all day",
       "price": "Free"
     },
+    "gen-xiao-qingdao-lighthouse-6703754": {
+      "page": "Qingdao",
+      "url": "https://en.wikivoyage.org/wiki/Qingdao",
+      "name": "Little Qingdao Island",
+      "text": "This is the island from which Qingdao takes its name, literally, Green Island. The island was used for military purposes for many years, and it features a lighthouse built by the Germans in the 1900s. The Japanese later built a bridge to the island. Visitors may also tour the botanical gardens and enjoy the views of Qingdao.",
+      "address": "2 Qingyu Rd",
+      "hours": "07:00-18:30",
+      "price": "¥15"
+    },
     "gen-lu-xun-park-1057710": {
       "page": "Qingdao",
       "url": "https://en.wikivoyage.org/wiki/Qingdao",
@@ -68,6 +77,16 @@
       "hours": "09:00-17:00",
       "price": "¥50 for regular ticket, ¥70 including one hour free drinking",
       "website": "https://www.tsingtao.com.cn/EN/product/FashionPart.html"
+    },
+    "gen-qingdao-guest-house-2996775": {
+      "page": "Qingdao",
+      "url": "https://en.wikivoyage.org/wiki/Qingdao",
+      "name": "German Governor's Residence",
+      "text": "A Bavarian-style castle where Mao stayed as well. Also the observatories on the hills around it are interesting for good views and museum sites.",
+      "address": "No. 26, Longshan Road, Shinan District",
+      "hours": "Daily 09:00-17:00",
+      "price": "for free",
+      "website": "http://whlyj.qingdao.gov.cn/wlzy/bwzg/202112/t20211227_4142154.shtml"
     },
     "gen-former-site-of-european-prison-of-qingdao-3383419": {
       "page": "Qingdao",
@@ -430,74 +449,6 @@
         "address": "55 Yan'an First Rd (延安一路55号; Yán​'ān​ Yīlù​)",
         "hours": "08:00-18:00",
         "price": "free"
-      }
-    },
-    {
-      "slug": "wv-qingdao-little-qingdao-island",
-      "source": "generated",
-      "title": {
-        "fr": "Little Qingdao Island",
-        "en": "Little Qingdao Island",
-        "zh": "小青岛公园"
-      },
-      "summary": {
-        "fr": "Site naturel à Qingdao.",
-        "en": "This is the island from which Qingdao takes its name, literally, Green Island.",
-        "zh": "青岛的自然景观。"
-      },
-      "citySlug": "qingdao",
-      "district": {
-        "fr": "Qingdao",
-        "en": "Qingdao",
-        "zh": "青岛"
-      },
-      "coordinates": {
-        "lat": 36.05295,
-        "lng": 120.31871
-      },
-      "category": "nature",
-      "subCategory": {
-        "fr": "Site naturel",
-        "en": "Nature",
-        "zh": "自然景观"
-      },
-      "difficulty": "easy",
-      "budget": "low",
-      "duration": {
-        "minMinutes": 120,
-        "maxMinutes": 300
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 72,
-      "badges": [],
-      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Qingdao_Pier.jpg",
-      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Qingdao_Pier.jpg",
-      "voyage": {
-        "page": "Qingdao",
-        "url": "https://en.wikivoyage.org/wiki/Qingdao",
-        "name": "Little Qingdao Island",
-        "text": "This is the island from which Qingdao takes its name, literally, Green Island. The island was used for military purposes for many years, and it features a lighthouse built by the Germans in the 1900s. The Japanese later built a bridge to the island. Visitors may also tour the botanical gardens and enjoy the views of Qingdao.",
-        "address": "2 Qingyu Rd",
-        "hours": "07:00-18:30",
-        "price": "¥15"
       }
     },
     {
@@ -904,73 +855,6 @@
         "hours": "Wed-Sun 09:00-16:30 (last entry 16:00). Closed Mondays and Tuesdays. Summer hours (Jul-Aug) may extend to 17:00; check official announcements.",
         "price": "Free (walk-in entry with ID is available; group reservations required. Popular experiences like the Deep Sea Space Station and 360° Disaster Theater require same-day on-site booking via mini-program.)",
         "website": "https://www.qdkjg.com.cn"
-      }
-    },
-    {
-      "slug": "wv-qingdao-german-governor-s-residence",
-      "source": "generated",
-      "title": {
-        "fr": "German Governor's Residence",
-        "en": "German Governor's Residence",
-        "zh": "德国总督楼旧址博物馆"
-      },
-      "summary": {
-        "fr": "Site à voir à Qingdao.",
-        "en": "A Bavarian-style castle where Mao stayed as well. Also the observatories on the hills around it are interesting for good views and museum sites.",
-        "zh": "青岛的景点。"
-      },
-      "citySlug": "qingdao",
-      "district": {
-        "fr": "Qingdao",
-        "en": "Qingdao",
-        "zh": "青岛"
-      },
-      "coordinates": {
-        "lat": 36.0632,
-        "lng": 120.3289
-      },
-      "category": "monument",
-      "subCategory": {
-        "fr": "Site à voir",
-        "en": "Sight",
-        "zh": "景点"
-      },
-      "difficulty": "easy",
-      "budget": "free",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 67,
-      "badges": [],
-      "voyage": {
-        "page": "Qingdao",
-        "url": "https://en.wikivoyage.org/wiki/Qingdao",
-        "name": "German Governor's Residence",
-        "text": "A Bavarian-style castle where Mao stayed as well. Also the observatories on the hills around it are interesting for good views and museum sites.",
-        "address": "No. 26, Longshan Road, Shinan District",
-        "hours": "Daily 09:00-17:00",
-        "price": "for free",
-        "website": "http://whlyj.qingdao.gov.cn/wlzy/bwzg/202112/t20211227_4142154.shtml"
       }
     },
     {

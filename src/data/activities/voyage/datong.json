@@ -52,6 +52,14 @@
       "hours": "06:00-18:00",
       "price": "Free"
     },
+    "gen-cathedral-of-the-immaculate-heart-of-mary-in-dat-4425945": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Church of Our Lady of the Sacred Heart",
+      "text": "An cultural relic of Datong City. It was built in 1891, and was burned down by the Boxers and rebuilt in 1906. The bell tower was destroyed during the Cultural Revolution and renovated in 1982, followed by further restoration in 2006 and 2016. It is one of the landmark buildings of the ancient city of Datong. It now serves as the cathedral of the Catholic Diocese of Datong and the residence of the diocese leaders.",
+      "address": "No. 4, Dusi Street, Pingcheng District",
+      "price": "Free"
+    },
     "gen-datong-museum-0076391": {
       "page": "Datong",
       "url": "https://en.wikivoyage.org/wiki/Datong",
@@ -284,71 +292,6 @@
         "name": "Datong Christian West Church",
         "text": "The West Church was renovated in 2006, and its spire with a cross is a key feature of the ancient city's skyline.",
         "address": "No. 13 Qipan Street, Pingcheng District",
-        "price": "Free"
-      }
-    },
-    {
-      "slug": "wv-datong-church-of-our-lady-of-the-sacred-heart",
-      "source": "generated",
-      "title": {
-        "fr": "Church of Our Lady of the Sacred Heart",
-        "en": "Church of Our Lady of the Sacred Heart",
-        "zh": "圣心圣母教堂"
-      },
-      "summary": {
-        "fr": "Lieu de culte à Datong.",
-        "en": "An cultural relic of Datong City. It was built in 1891, and was burned down by the Boxers and rebuilt in 1906.",
-        "zh": "大同的宗教场所。"
-      },
-      "citySlug": "datong",
-      "district": {
-        "fr": "Datong",
-        "en": "Datong",
-        "zh": "大同"
-      },
-      "coordinates": {
-        "lat": 40.091671,
-        "lng": 113.300034
-      },
-      "category": "spiritual",
-      "subCategory": {
-        "fr": "Lieu de culte",
-        "en": "Place of worship",
-        "zh": "宗教场所"
-      },
-      "difficulty": "easy",
-      "budget": "free",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 55,
-      "badges": [],
-      "voyage": {
-        "page": "Datong",
-        "url": "https://en.wikivoyage.org/wiki/Datong",
-        "name": "Church of Our Lady of the Sacred Heart",
-        "text": "An cultural relic of Datong City. It was built in 1891, and was burned down by the Boxers and rebuilt in 1906. The bell tower was destroyed during the Cultural Revolution and renovated in 1982, followed by further restoration in 2006 and 2016. It is one of the landmark buildings of the ancient city of Datong. It now serves as the cathedral of the Catholic Diocese of Datong and the residence of the diocese leaders.",
-        "address": "No. 4, Dusi Street, Pingcheng District",
         "price": "Free"
       }
     },

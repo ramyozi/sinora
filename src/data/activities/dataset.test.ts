@@ -1,3 +1,7 @@
+import {
+  VOYAGE_ALIASES,
+  voyageAliasRedirects,
+} from "@/services/activities/voyage/build";
 import { describe, expect, it } from "vitest";
 import {
   curatedActivities,
@@ -133,5 +137,25 @@ describe("lieux visitables depuis la ville", () => {
         lat >= 24.35 && lat <= 24.53 && lng >= 118.2 && lng <= 118.5,
     );
     expect(kinmen.map((a) => a.slug)).toEqual([]);
+  });
+});
+
+describe("fiches Wikivoyage fusionnées", () => {
+  it("désignent chacune un lieu existant", () => {
+    const stems = new Set(
+      getAllActivities().map((a) => a.slug.replace(/-\d+$/, "")),
+    );
+    const broken = Object.entries(VOYAGE_ALIASES)
+      .filter(([, stem]) => !stems.has(stem))
+      .map(([key]) => key);
+    expect(broken).toEqual([]);
+  });
+
+  it("redirigent leur ancienne adresse vers le lieu gardé", () => {
+    for (const from of Object.keys(voyageAliasRedirects())) {
+      const to = resolveActivitySlug(from);
+      expect(to, from).toBeTruthy();
+      expect(to!.startsWith("wv-"), from).toBe(false);
+    }
   });
 });

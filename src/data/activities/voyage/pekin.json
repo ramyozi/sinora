@@ -278,6 +278,14 @@
       "price": "¥2",
       "website": "http://www.beijingyuyuantanpark.com/ {{dead link|August 2020|December 2020}}"
     },
+    "gen-zhenjue-temple-8246772": {
+      "page": "Beijing/Haidian",
+      "url": "https://en.wikivoyage.org/wiki/Beijing/Haidian",
+      "name": "Five Pagoda Temple",
+      "text": "The \"Five Pagoda Temple\" is the popular name of the Diamond-Throne Tower that is at the heart of the Temple of the Great Righteous Awakening (大真觉寺 Dàzhēnjiào Sì). Most of the wooden temple was burnt down in 1860 and 1900, but the beautiful brick and marble Diamond-Throne Tower, which dates back to the late fifteenth century, survived. The temple area is now used to house the Beijing Art Museum of Stone Carvings. Right on the southern border of Haidian, north-west of the Zoo across the Changhe River. Take the subway to Xizhimen, and then take Bus 106 to Beijing Library and walk 500 m east.",
+      "address": "24 Waitaisi Cun, Baishiqiao 白石桥五塔寺村24号",
+      "website": "http://www.bjstoneartmuseum.org.cn/"
+    },
     "gen-wanshou-temple-8093516": {
       "page": "Beijing/Haidian",
       "url": "https://en.wikivoyage.org/wiki/Beijing/Haidian",
@@ -421,6 +429,16 @@
       "name": "Upright Gate",
       "text": "The Upright Gate is located between Tiananmen gate and the Meridian Gate, along the ceremonial way. It is nearly identical to Tiananmen gate, and is also open to the public.",
       "directions": "walk north from Tiananmen gate"
+    },
+    "gen-gulou-and-zhonglou-2741116": {
+      "page": "Beijing/Gulou",
+      "url": "https://en.wikivoyage.org/wiki/Beijing/Gulou",
+      "name": "Drum and Bell Towers",
+      "text": "The Drum Tower was built in 1272 and relocated here in 1420; the Bell Tower was built around 1700. The towers were first used to play music and later on to tell Beijingers the time. Now they house a 63-ton ancient copper bell and a number of ancient/replica drums. Free guides start tours at specific times, and the Drum Tower has short performances every hour or so (usually at half-past). There are great views from the top of the towers, but be prepared to hike up the more than 60 very steep steps. Ignore the touts at the bottom who are pushing \"hutong tours\" in rickety tri-shaws.",
+      "address": "Di'anmen Street (地安门大街; Dì'ānméndàjiē",
+      "directions": "200m N of Shichahai station on subway line 2, or by bus 107 or 635 (from Dongzhimen)",
+      "hours": "Daily 09:00-17:00",
+      "price": "Drum tower: ¥20; Bell tower ¥15; both ¥30; half-price for students"
     },
     "gen-national-art-museum-of-china-233705": {
       "page": "Beijing/Gulou",
@@ -3429,73 +3447,6 @@
       }
     },
     {
-      "slug": "wv-pekin-five-pagoda-temple",
-      "source": "generated",
-      "title": {
-        "fr": "Five Pagoda Temple",
-        "en": "Five Pagoda Temple",
-        "zh": "五塔寺"
-      },
-      "summary": {
-        "fr": "Lieu de culte à Pékin, quartier Haidian.",
-        "en": "The \"Five Pagoda Temple\" is the popular name of the Diamond-Throne Tower that is at the heart of the Temple of the Great Righteous Awakening (大真觉寺 Dàzhēnjiào Sì). Most of the wooden temple was burnt down in 1860 and 1900, but the...",
-        "zh": "北京Haidian的宗教场所。"
-      },
-      "citySlug": "pekin",
-      "district": {
-        "fr": "Haidian",
-        "en": "Haidian",
-        "zh": "Haidian"
-      },
-      "coordinates": {
-        "lat": 39.944166666667,
-        "lng": 116.32416666667
-      },
-      "category": "spiritual",
-      "subCategory": {
-        "fr": "Lieu de culte",
-        "en": "Place of worship",
-        "zh": "宗教场所"
-      },
-      "difficulty": "easy",
-      "budget": "low",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 72,
-      "badges": [],
-      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zjs.jpg",
-      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Zjs.jpg",
-      "voyage": {
-        "page": "Beijing/Haidian",
-        "url": "https://en.wikivoyage.org/wiki/Beijing/Haidian",
-        "name": "Five Pagoda Temple",
-        "text": "The \"Five Pagoda Temple\" is the popular name of the Diamond-Throne Tower that is at the heart of the Temple of the Great Righteous Awakening (大真觉寺 Dàzhēnjiào Sì). Most of the wooden temple was burnt down in 1860 and 1900, but the beautiful brick and marble Diamond-Throne Tower, which dates back to the late fifteenth century, survived. The temple area is now used to house the Beijing Art Museum of Stone Carvings. Right on the southern border of Haidian, north-west of the Zoo across the Changhe River. Take the subway to Xizhimen, and then take Bus 106 to Beijing Library and walk 500 m east.",
-        "address": "24 Waitaisi Cun, Baishiqiao 白石桥五塔寺村24号",
-        "website": "http://www.bjstoneartmuseum.org.cn/"
-      }
-    },
-    {
       "slug": "wv-pekin-longquan-monastery",
       "source": "generated",
       "title": {
@@ -6033,75 +5984,6 @@
       }
     },
     {
-      "slug": "wv-pekin-drum-and-bell-towers",
-      "source": "generated",
-      "title": {
-        "fr": "Drum and Bell Towers",
-        "en": "Drum and Bell Towers",
-        "zh": "钟鼓楼"
-      },
-      "summary": {
-        "fr": "Site à voir à Pékin, quartier Gulou.",
-        "en": "The Drum Tower was built in 1272 and relocated here in 1420; the Bell Tower was built around 1700.",
-        "zh": "北京Gulou的景点。"
-      },
-      "citySlug": "pekin",
-      "district": {
-        "fr": "Gulou",
-        "en": "Gulou",
-        "zh": "Gulou"
-      },
-      "coordinates": {
-        "lat": 39.94018889,
-        "lng": 116.38963611
-      },
-      "category": "monument",
-      "subCategory": {
-        "fr": "Site à voir",
-        "en": "Sight",
-        "zh": "景点"
-      },
-      "difficulty": "easy",
-      "budget": "low",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 72,
-      "badges": [],
-      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beijingbelltower2.jpg",
-      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Beijingbelltower2.jpg",
-      "voyage": {
-        "page": "Beijing/Gulou",
-        "url": "https://en.wikivoyage.org/wiki/Beijing/Gulou",
-        "name": "Drum and Bell Towers",
-        "text": "The Drum Tower was built in 1272 and relocated here in 1420; the Bell Tower was built around 1700. The towers were first used to play music and later on to tell Beijingers the time. Now they house a 63-ton ancient copper bell and a number of ancient/replica drums. Free guides start tours at specific times, and the Drum Tower has short performances every hour or so (usually at half-past). There are great views from the top of the towers, but be prepared to hike up the more than 60 very steep steps. Ignore the touts at the bottom who are pushing \"hutong tours\" in rickety tri-shaws.",
-        "address": "Di'anmen Street (地安门大街; Dì'ānméndàjiē",
-        "directions": "200m N of Shichahai station on subway line 2, or by bus 107 or 635 (from Dongzhimen)",
-        "hours": "Daily 09:00-17:00",
-        "price": "Drum tower: ¥20; Bell tower ¥15; both ¥30; half-price for students"
-      }
-    },
-    {
       "slug": "wv-pekin-mao-dun-former-residence",
       "source": "generated",
       "title": {
@@ -7594,6 +7476,73 @@
         "address": "17 Zhangwang Hutong, Jiu Gulou Dajie (旧鼓楼大街张旺胡同17号; Jiùgǔlóudàjiēzhāngwànghútòng)",
         "directions": "100m E of Jiugulou St",
         "hours": "14:00-03:00"
+      }
+    },
+    {
+      "slug": "wv-pekin-drum-and-bell",
+      "source": "generated",
+      "title": {
+        "fr": "Drum and Bell",
+        "en": "Drum and Bell",
+        "zh": "Drum and Bell"
+      },
+      "summary": {
+        "fr": "Bar à Pékin, quartier Gulou.",
+        "en": "Best part of this bar is the comfortable rooftop patio (especially if you can score a table with couches) that overlooks the Bell Tower and the square (which at night is clear of tour buses and used by locals playing badminton).",
+        "zh": "北京Gulou的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Gulou",
+        "en": "Gulou",
+        "zh": "Gulou"
+      },
+      "coordinates": {
+        "lat": 39.94028,
+        "lng": 116.38934
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Beijing/Gulou",
+        "url": "https://en.wikivoyage.org/wiki/Beijing/Gulou",
+        "name": "Drum and Bell",
+        "text": "Best part of this bar is the comfortable rooftop patio (especially if you can score a table with couches) that overlooks the Bell Tower and the square (which at night is clear of tour buses and used by locals playing badminton).",
+        "address": "41 Zhonglouwan Hutong",
+        "directions": "On the west side of the square between Bell and Drum towers."
       }
     },
     {

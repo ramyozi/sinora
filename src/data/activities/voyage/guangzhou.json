@@ -35,6 +35,15 @@
       "price": "¥250/adult, ¥125/child or senior",
       "website": "https://www.chimelong.com/gz/circus"
     },
+    "gen-site-of-the-quell-the-british-corps-at-sanyuanli-8280829": {
+      "page": "Guangzhou/North and East",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+      "name": "Memorial to the Sanyuanli People's Struggle",
+      "text": "Originally a Qing Dynasty Taoist temple, now a museum dedicated to the 1841 anti-British uprising. Very close to Sanyuanli Station on Metro Line 2.",
+      "address": "34 Guangyuan Road, Baiyun District",
+      "hours": "09:00-17:30, closed Mondays",
+      "price": "Free"
+    },
     "gen-site-of-whampoa-military-academy-2551795": {
       "page": "Guangzhou/North and East",
       "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
@@ -224,6 +233,14 @@
       "address": "233 Huifu West Road (惠福西路)",
       "directions": "Metro 1 Ximenkou, exit C",
       "hours": "Tue-Sun 09:00-17:00",
+      "price": "Free"
+    },
+    "gen-chenghuang-temple-of-guangzhou-8492189": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "City God Temple",
+      "text": "Originally built in the third year of the Hongwu reign of the Ming Dynasty (1370), it was the largest City God Temple in the Lingnan region during the Ming Dynasty.",
+      "hours": "08:00-17:00",
       "price": "Free"
     },
     "gen-huaisheng-mosque-2730182": {
@@ -1001,72 +1018,6 @@
         "hours": "09:00-17:00, closed Mondays",
         "price": "Free",
         "website": "https://www.gzhsmuseum.com/"
-      }
-    },
-    {
-      "slug": "wv-guangzhou-memorial-to-the-sanyuanli-people-s-struggle",
-      "source": "generated",
-      "title": {
-        "fr": "Memorial to the Sanyuanli People's Struggle",
-        "en": "Memorial to the Sanyuanli People's Struggle",
-        "zh": "三元里人民抗英斗争纪念馆"
-      },
-      "summary": {
-        "fr": "Site à voir à Guangzhou, quartier North and East.",
-        "en": "Originally a Qing Dynasty Taoist temple, now a museum dedicated to the 1841 anti-British uprising.",
-        "zh": "广州North and East的景点。"
-      },
-      "citySlug": "guangzhou",
-      "district": {
-        "fr": "North and East",
-        "en": "North and East",
-        "zh": "North and East"
-      },
-      "coordinates": {
-        "lat": 23.16337,
-        "lng": 113.254742
-      },
-      "category": "monument",
-      "subCategory": {
-        "fr": "Site à voir",
-        "en": "Sight",
-        "zh": "景点"
-      },
-      "difficulty": "easy",
-      "budget": "free",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 67,
-      "badges": [],
-      "voyage": {
-        "page": "Guangzhou/North and East",
-        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
-        "name": "Memorial to the Sanyuanli People's Struggle",
-        "text": "Originally a Qing Dynasty Taoist temple, now a museum dedicated to the 1841 anti-British uprising. Very close to Sanyuanli Station on Metro Line 2.",
-        "address": "34 Guangyuan Road, Baiyun District",
-        "hours": "09:00-17:30, closed Mondays",
-        "price": "Free"
       }
     },
     {
@@ -2271,73 +2222,6 @@
         "name": "Ersha Island",
         "text": "Ersha Island is an attractive upscale area with lots of green open space. Towards its east end are the Museum of Art and the Concert Hall, see listings.",
         "hours": "Open all day",
-        "price": "Free"
-      }
-    },
-    {
-      "slug": "wv-guangzhou-city-god-temple",
-      "source": "generated",
-      "title": {
-        "fr": "City God Temple",
-        "en": "City God Temple",
-        "zh": "廣州都城隍廟"
-      },
-      "summary": {
-        "fr": "Lieu de culte à Guangzhou, quartier Yuexiu.",
-        "en": "Originally built in the third year of the Hongwu reign of the Ming Dynasty (1370), it was the largest City God Temple in the Lingnan region during the Ming Dynasty.",
-        "zh": "广州Yuexiu的宗教场所。"
-      },
-      "citySlug": "guangzhou",
-      "district": {
-        "fr": "Yuexiu",
-        "en": "Yuexiu",
-        "zh": "Yuexiu"
-      },
-      "coordinates": {
-        "lat": 23.129421,
-        "lng": 113.265754
-      },
-      "category": "spiritual",
-      "subCategory": {
-        "fr": "Lieu de culte",
-        "en": "Place of worship",
-        "zh": "宗教场所"
-      },
-      "difficulty": "easy",
-      "budget": "free",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 72,
-      "badges": [],
-      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20250222_Guangzhou_City_God_Temple_01.jpg",
-      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:20250222_Guangzhou_City_God_Temple_01.jpg",
-      "voyage": {
-        "page": "Guangzhou/Yuexiu",
-        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
-        "name": "City God Temple",
-        "text": "Originally built in the third year of the Hongwu reign of the Ming Dynasty (1370), it was the largest City God Temple in the Lingnan region during the Ming Dynasty.",
-        "hours": "08:00-17:00",
         "price": "Free"
       }
     },

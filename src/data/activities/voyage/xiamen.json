@@ -19,6 +19,13 @@
       "hours": "07:30-20:30 (winter), 07:30-21:00 (summer)",
       "price": "¥30"
     },
+    "gen-kah-kee-park-6917799": {
+      "page": "Xiamen/Jimei",
+      "url": "https://en.wikivoyage.org/wiki/Xiamen/Jimei",
+      "name": "Jiageng Park",
+      "text": "Also called Kah Kee Park. A beautiful park in memory of Tan Kah Kee (Chen Jiageng), a rubber baron who made an enormous fortune in Malaya and founded both Xiamen University and Jimei University, originally a trades school. The park contains the Jimei Liberation Monument, Mr. Tan's former residence, and his mausoleum.",
+      "directions": "down by the water, facing Xiamen Island"
+    },
     "gen-bailuzhou-park-6868496": {
       "page": "Xiamen/Xiamen Island",
       "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
@@ -813,70 +820,6 @@
         "directions": "near west end of Longshan Tunnel",
         "hours": "10:00-20:00",
         "price": "¥50"
-      }
-    },
-    {
-      "slug": "wv-xiamen-jiageng-park",
-      "source": "generated",
-      "title": {
-        "fr": "Jiageng Park",
-        "en": "Jiageng Park",
-        "zh": "嘉庚公园"
-      },
-      "summary": {
-        "fr": "Parc et jardin à Xiamen, quartier Jimei.",
-        "en": "Also called Kah Kee Park. A beautiful park in memory of Tan Kah Kee (Chen Jiageng), a rubber baron who made an enormous fortune in Malaya and founded both Xiamen University and Jimei University, originally a trades school.",
-        "zh": "厦门Jimei的公园。"
-      },
-      "citySlug": "xiamen",
-      "district": {
-        "fr": "Jimei",
-        "en": "Jimei",
-        "zh": "Jimei"
-      },
-      "coordinates": {
-        "lat": 24.56858919832316,
-        "lng": 118.10110904238097
-      },
-      "category": "park",
-      "subCategory": {
-        "fr": "Parc et jardin",
-        "en": "Park",
-        "zh": "公园"
-      },
-      "difficulty": "easy",
-      "budget": "low",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 55,
-      "badges": [],
-      "voyage": {
-        "page": "Xiamen/Jimei",
-        "url": "https://en.wikivoyage.org/wiki/Xiamen/Jimei",
-        "name": "Jiageng Park",
-        "text": "Also called Kah Kee Park. A beautiful park in memory of Tan Kah Kee (Chen Jiageng), a rubber baron who made an enormous fortune in Malaya and founded both Xiamen University and Jimei University, originally a trades school. The park contains the Jimei Liberation Monument, Mr. Tan's former residence, and his mausoleum.",
-        "directions": "down by the water, facing Xiamen Island"
       }
     },
     {

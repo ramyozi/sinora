@@ -66,6 +66,16 @@
       "price": "adults¥66children¥35",
       "website": "http://www.jinshasitemuseum.com/en/enindex.html"
     },
+    "gen-shuijing-street-distillery-ruins-1129500": {
+      "page": "Chengdu",
+      "url": "https://en.wikivoyage.org/wiki/Chengdu",
+      "name": "Shuijingfang Museum",
+      "text": "Shuijingfang is a liquor company that specializes in the production of high-quality baijiu (distilled rice wine). The company has been operating continuously in Chengdu for over 600 years, albeit under many different names. Around the turn of the last century, archaeologists uncovered the remains of the original distillery that was in use 600 years ago. As the oldest distillery site yet discovered in China, the site was declared a national heritage site and nominated for world heritage status. The site is now part of the Shujingfang Museum. Entrance to the museum's exhibition hall is free but you will need to pay for a tour guide if you wish to visit the archaeological site. English guides are ¥100 and Mandarin guides are ¥40. After visiting the exhibition hall and archaeological site, the tour guide will lead you to a modern distillery, which may or may not be operating at the time of your visit. The final stop on the tour is a tasting room where you can sample some of the baijiu produced here. Of course, there is also a shop where you can buy bottles of baijiu.",
+      "address": "19 Shuijing Street, Jinjiang District (锦江区水井街19号)",
+      "directions": "approximately 400 meters south of Dongmen Bridge Station on Line 2",
+      "hours": "09:00-17:30, no entry after 17:00",
+      "website": "https://www.sjfmuseum.com/"
+    },
     "gen-azure-ram-temple-0554503": {
       "page": "Chengdu",
       "url": "https://en.wikivoyage.org/wiki/Chengdu",
@@ -598,75 +608,6 @@
         "directions": "Take Line 4 of the Metro to Chengdu University station",
         "price": "Adult ¥12, youth/student ¥6",
         "website": "http://mswlbwg.cn/main.aspx"
-      }
-    },
-    {
-      "slug": "wv-chengdu-shuijingfang-museum",
-      "source": "generated",
-      "title": {
-        "fr": "Shuijingfang Museum",
-        "en": "Shuijingfang Museum",
-        "zh": "水井坊博物馆"
-      },
-      "summary": {
-        "fr": "Musée à Chengdu.",
-        "en": "Shuijingfang is a liquor company that specializes in the production of high-quality baijiu (distilled rice wine).",
-        "zh": "成都的博物馆。"
-      },
-      "citySlug": "chengdu",
-      "district": {
-        "fr": "Chengdu",
-        "en": "Chengdu",
-        "zh": "成都"
-      },
-      "coordinates": {
-        "lat": 30.647490429273557,
-        "lng": 104.08355342727047
-      },
-      "category": "museum",
-      "subCategory": {
-        "fr": "Musée",
-        "en": "Museum",
-        "zh": "博物馆"
-      },
-      "difficulty": "easy",
-      "budget": "low",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "ete",
-        "automne",
-        "hiver"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "indoor",
-      "weatherSensitivity": "none",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": true,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 67,
-      "badges": [],
-      "voyage": {
-        "page": "Chengdu",
-        "url": "https://en.wikivoyage.org/wiki/Chengdu",
-        "name": "Shuijingfang Museum",
-        "text": "Shuijingfang is a liquor company that specializes in the production of high-quality baijiu (distilled rice wine). The company has been operating continuously in Chengdu for over 600 years, albeit under many different names. Around the turn of the last century, archaeologists uncovered the remains of the original distillery that was in use 600 years ago. As the oldest distillery site yet discovered in China, the site was declared a national heritage site and nominated for world heritage status. The site is now part of the Shujingfang Museum. Entrance to the museum's exhibition hall is free but you will need to pay for a tour guide if you wish to visit the archaeological site. English guides are ¥100 and Mandarin guides are ¥40. After visiting the exhibition hall and archaeological site, the tour guide will lead you to a modern distillery, which may or may not be operating at the time of your visit. The final stop on the tour is a tasting room where you can sample some of the baijiu produced here. Of course, there is also a shop where you can buy bottles of baijiu.",
-        "address": "19 Shuijing Street, Jinjiang District (锦江区水井街19号)",
-        "directions": "approximately 400 meters south of Dongmen Bridge Station on Line 2",
-        "hours": "09:00-17:30, no entry after 17:00",
-        "website": "https://www.sjfmuseum.com/"
       }
     },
     {

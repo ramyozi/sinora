@@ -185,6 +185,16 @@
       "price": "Adult ¥90, child 6-18 ¥45, seniors 60-70 ¥45, seniors over 70 free",
       "website": "http://www.ynmzc.cc/"
     },
+    "gen-longquan-temple-yunnan-5432189": {
+      "page": "Kunming",
+      "url": "https://en.wikivoyage.org/wiki/Kunming",
+      "name": "Black Dragon Pool Park",
+      "text": "Black Dragon Pool Park is a rare large garden, is the Kunming plum resort, known as the\" Longquan exploration plum\". The\" Tang Mei\" legend from Nanzhao transplant, with the tranquility Caoxi Temple\" Yuan Mei\" is considered to be Yunnan's most precious Gu Mei. The park features trees that are rare, not only because of their scarcity in the area, but also for their astounding age and size.",
+      "address": "1 Lan'an Road, Panlong District (盘龙区蓝桉路1号)",
+      "directions": "take bus no. 249 from the Longtou Street Station on Metro Line 2",
+      "hours": "08:00-18:00",
+      "price": "Entry is pricey at ¥20 per person per day;"
+    },
     "gen-golden-temple-park-6237244": {
       "page": "Kunming",
       "url": "https://en.wikivoyage.org/wiki/Kunming",
@@ -571,73 +581,6 @@
         "directions": "Northeast of the Kunming International Convention and Exhibition Centre. Bus routes 122 and k52",
         "hours": "08:00-19:00",
         "price": "¥5"
-      }
-    },
-    {
-      "slug": "wv-kunming-black-dragon-pool-park",
-      "source": "generated",
-      "title": {
-        "fr": "Black Dragon Pool Park",
-        "en": "Black Dragon Pool Park",
-        "zh": "黑龙潭公园"
-      },
-      "summary": {
-        "fr": "Parc et jardin à Kunming.",
-        "en": "Black Dragon Pool Park is a rare large garden, is the Kunming plum resort, known as the\" Longquan exploration plum\".",
-        "zh": "昆明的公园。"
-      },
-      "citySlug": "kunming",
-      "district": {
-        "fr": "Kunming",
-        "en": "Kunming",
-        "zh": "昆明"
-      },
-      "coordinates": {
-        "lat": 25.144639,
-        "lng": 102.749033
-      },
-      "category": "park",
-      "subCategory": {
-        "fr": "Parc et jardin",
-        "en": "Park",
-        "zh": "公园"
-      },
-      "difficulty": "easy",
-      "budget": "low",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 67,
-      "badges": [],
-      "voyage": {
-        "page": "Kunming",
-        "url": "https://en.wikivoyage.org/wiki/Kunming",
-        "name": "Black Dragon Pool Park",
-        "text": "Black Dragon Pool Park is a rare large garden, is the Kunming plum resort, known as the\" Longquan exploration plum\". The\" Tang Mei\" legend from Nanzhao transplant, with the tranquility Caoxi Temple\" Yuan Mei\" is considered to be Yunnan's most precious Gu Mei. The park features trees that are rare, not only because of their scarcity in the area, but also for their astounding age and size.",
-        "address": "1 Lan'an Road, Panlong District (盘龙区蓝桉路1号)",
-        "directions": "take bus no. 249 from the Longtou Street Station on Metro Line 2",
-        "hours": "08:00-18:00",
-        "price": "Entry is pricey at ¥20 per person per day;"
       }
     },
     {

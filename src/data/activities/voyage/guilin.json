@@ -64,6 +64,15 @@
       "price": "Entry fee is included in the ticket for Seven Star Park",
       "website": "http://www.ghbl.org.cn/"
     },
+    "gen-qixing-park-6860293": {
+      "page": "Guilin",
+      "url": "https://en.wikivoyage.org/wiki/Guilin",
+      "name": "Seven Star Park",
+      "text": "A large park with a small zoo area on the east side farthest from the entrance with the main attraction being the giant pandas and the red pandas, additional fee to enter the zoo of ¥32, the staff host a small show with monkeys, bear, tigers and lion at scheduled hours. Additional ¥60 fee to enter Seven Star Cave inside the park.",
+      "address": "Qixing Rd",
+      "directions": "on the east side of the city and 15-20 minutes walk from the main pedestrian area in the centre of town",
+      "price": "¥55"
+    },
     "gen-zengpiyan-189538": {
       "page": "Guilin",
       "url": "https://en.wikivoyage.org/wiki/Guilin",
@@ -374,72 +383,6 @@
         "directions": "bus nos. 85 and 501",
         "hours": "09:00-17:00, closed on Mondays",
         "price": "Free"
-      }
-    },
-    {
-      "slug": "wv-guilin-seven-star-park",
-      "source": "generated",
-      "title": {
-        "fr": "Seven Star Park",
-        "en": "Seven Star Park",
-        "zh": "七星公园"
-      },
-      "summary": {
-        "fr": "Parc et jardin à Guilin.",
-        "en": "A large park with a small zoo area on the east side farthest from the entrance with the main attraction being the giant pandas and the red pandas, additional fee to enter the zoo of ¥32, the staff host a small show with monkeys, bear,...",
-        "zh": "桂林的公园。"
-      },
-      "citySlug": "guilin",
-      "district": {
-        "fr": "Guilin",
-        "en": "Guilin",
-        "zh": "桂林"
-      },
-      "coordinates": {
-        "lat": 25.2715,
-        "lng": 110.307
-      },
-      "category": "park",
-      "subCategory": {
-        "fr": "Parc et jardin",
-        "en": "Park",
-        "zh": "公园"
-      },
-      "difficulty": "easy",
-      "budget": "moderate",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 55,
-      "badges": [],
-      "voyage": {
-        "page": "Guilin",
-        "url": "https://en.wikivoyage.org/wiki/Guilin",
-        "name": "Seven Star Park",
-        "text": "A large park with a small zoo area on the east side farthest from the entrance with the main attraction being the giant pandas and the red pandas, additional fee to enter the zoo of ¥32, the staff host a small show with monkeys, bear, tigers and lion at scheduled hours. Additional ¥60 fee to enter Seven Star Cave inside the park.",
-        "address": "Qixing Rd",
-        "directions": "on the east side of the city and 15-20 minutes walk from the main pedestrian area in the centre of town",
-        "price": "¥55"
       }
     },
     {

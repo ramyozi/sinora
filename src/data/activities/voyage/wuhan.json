@@ -158,6 +158,16 @@
       "hours": "Daily 08:30-11:30, 14:00-17:00",
       "price": "Free"
     },
+    "gen-russo-chinese-bank-building-wuhan-1893007": {
+      "page": "Wuhan/Hankou",
+      "url": "https://en.wikivoyage.org/wiki/Wuhan/Hankou",
+      "name": "Former Residence of Song Qingling in Hankou",
+      "text": "A classic 19th-century Russian style residence dating from 1896. Song Qingling, the wife of Sun Yat-Sen, lived here from 1926 to 1927 while working for the Kuomintang government. The residence has been restored to appear as it was when Song Qingling was here, and there are some old photographs on display.",
+      "address": "162 Yanjiang Avenue, Jiang'an District (江岸区沿江大道162号)",
+      "directions": "1.5 km southeast of Dazhi Road Metro Station on Lines 1 and 6; near the southern end of the Hankou Riverfront Park",
+      "hours": "Tue-Fri 09:00-16:00, Sat Sun 09:00-16:30, closed Mon",
+      "price": "Free"
+    },
     "gen-former-residence-of-zhan-tianyou-7972192": {
       "page": "Wuhan/Hankou",
       "url": "https://en.wikivoyage.org/wiki/Wuhan/Hankou",
@@ -2762,73 +2772,6 @@
         "hours": "Tue-Sun 09:00-12:00, 14:00-17:00, no entry after 16:00, closed on Mondays",
         "price": "Free",
         "website": "http://chenshiamuseum.org/"
-      }
-    },
-    {
-      "slug": "wv-wuhan-former-residence-of-song-qingling-in-hankou",
-      "source": "generated",
-      "title": {
-        "fr": "Former Residence of Song Qingling in Hankou",
-        "en": "Former Residence of Song Qingling in Hankou",
-        "zh": "宋庆龄汉口旧居纪念馆"
-      },
-      "summary": {
-        "fr": "Site à voir à Wuhan, quartier Hankou.",
-        "en": "A classic 19th-century Russian style residence dating from 1896. Song Qingling, the wife of Sun Yat-Sen, lived here from 1926 to 1927 while working for the Kuomintang government.",
-        "zh": "武汉Hankou的景点。"
-      },
-      "citySlug": "wuhan",
-      "district": {
-        "fr": "Hankou",
-        "en": "Hankou",
-        "zh": "Hankou"
-      },
-      "coordinates": {
-        "lat": 30.58891741,
-        "lng": 114.29675419
-      },
-      "category": "monument",
-      "subCategory": {
-        "fr": "Site à voir",
-        "en": "Sight",
-        "zh": "景点"
-      },
-      "difficulty": "easy",
-      "budget": "free",
-      "duration": {
-        "minMinutes": 60,
-        "maxMinutes": 120
-      },
-      "bestTime": [
-        "morning",
-        "afternoon"
-      ],
-      "recommendedSeasons": [
-        "printemps",
-        "automne"
-      ],
-      "crowd": "moderate",
-      "touristLevel": "mixed",
-      "localAuthenticity": 55,
-      "setting": "outdoor",
-      "weatherSensitivity": "moderate",
-      "familyFriendly": true,
-      "soloFriendly": true,
-      "nightActivity": false,
-      "rainCompatible": false,
-      "rating": 0,
-      "reviewCount": 0,
-      "editorialScore": 55,
-      "badges": [],
-      "voyage": {
-        "page": "Wuhan/Hankou",
-        "url": "https://en.wikivoyage.org/wiki/Wuhan/Hankou",
-        "name": "Former Residence of Song Qingling in Hankou",
-        "text": "A classic 19th-century Russian style residence dating from 1896. Song Qingling, the wife of Sun Yat-Sen, lived here from 1926 to 1927 while working for the Kuomintang government. The residence has been restored to appear as it was when Song Qingling was here, and there are some old photographs on display.",
-        "address": "162 Yanjiang Avenue, Jiang'an District (江岸区沿江大道162号)",
-        "directions": "1.5 km southeast of Dazhi Road Metro Station on Lines 1 and 6; near the southern end of the Hankou Riverfront Park",
-        "hours": "Tue-Fri 09:00-16:00, Sat Sun 09:00-16:30, closed Mon",
-        "price": "Free"
       }
     },
     {

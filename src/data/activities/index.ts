@@ -4,6 +4,7 @@ import { chengduActivities } from "./dataset/chengdu";
 import { xianActivities } from "./dataset/xian";
 import { generatedActivities } from "./generated";
 import { voyageByCity } from "./voyage";
+import { voyageAliasRedirects } from "../../services/activities/voyage/build";
 import { isExcludedGenerated, REPLACED_GENERATED_SLUGS } from "./excluded";
 import { computeEditorialScore } from "./scoring";
 import type { Activity } from "./types";
@@ -124,6 +125,9 @@ for (const a of activities) {
   byStem.set(stem, [...(byStem.get(stem) ?? []), a]);
 }
 
+// Fiches Wikivoyage fusionnees avec un lieu existant (meme lieu, autre nom).
+const VOYAGE_REDIRECTS = voyageAliasRedirects();
+
 /**
  * Slug actuel d'une ancienne adresse : fiche remplacee, ou meme lieu revenu
  * avec un autre identifiant OSM ou Wikidata. Null si rien ne correspond.
@@ -132,6 +136,8 @@ export function resolveActivitySlug(slug: string): string | null {
   if (bySlug.has(slug)) return slug;
   const replaced = REPLACED_GENERATED_SLUGS[slug];
   if (replaced && replaced !== slug) return resolveActivitySlug(replaced);
+  const merged = VOYAGE_REDIRECTS[slug];
+  if (merged) return byStem.get(merged)?.[0]?.slug ?? null;
   if (!slug.startsWith("gen-")) return null;
   const same = byStem.get(slug.replace(/-\d+$/, ""));
   return same?.length === 1 ? same[0]!.slug : null;

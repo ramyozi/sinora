@@ -133,6 +133,39 @@ export function findMatch(
   return best?.a;
 }
 
+// Même lieu sous deux noms, vérifié à la main : « ville:nom Wikivoyage »
+// -> racine du slug existant (sans l'identifiant final, qui change quand
+// le pipeline régénère la ville).
+export const VOYAGE_ALIASES: Record<string, string> = {
+  "pekin:five pagoda temple": "gen-zhenjue-temple",
+  "pekin:drum and bell towers": "gen-gulou-and-zhonglou",
+  "shanghai:shanghai disney resort": "gen-shanghai-disneyland-park",
+  "chengdu:shuijingfang museum": "gen-shuijing-street-distillery-ruins",
+  "guilin:seven star park": "gen-qixing-park",
+  "hangzhou:fenghuang temple": "gen-phoenix-mosque",
+  "kunming:black dragon pool park": "gen-longquan-temple-yunnan",
+  "datong:church of our lady of the sacred heart":
+    "gen-cathedral-of-the-immaculate-heart-of-mary-in-dat",
+  "guangzhou:memorial to the sanyuanli people s struggle":
+    "gen-site-of-the-quell-the-british-corps-at-sanyuanli",
+  "guangzhou:city god temple": "gen-chenghuang-temple-of-guangzhou",
+  "xiamen:jiageng park": "gen-kah-kee-park",
+  "qingdao:little qingdao island": "gen-xiao-qingdao-lighthouse",
+  "qingdao:german governor s residence": "gen-qingdao-guest-house",
+  "wuhan:former residence of song qingling in hankou":
+    "gen-russo-chinese-bank-building-wuhan",
+};
+
+/** Ancien slug d'une fiche fusionnée -> racine du slug du lieu gardé. */
+export function voyageAliasRedirects(): Record<string, string> {
+  return Object.fromEntries(
+    Object.entries(VOYAGE_ALIASES).map(([key, stem]) => {
+      const [city, name] = key.split(/:(.*)/);
+      return [`wv-${city}-${slugify(name!)}`, stem];
+    }),
+  );
+}
+
 const has = (text: string, re: RegExp) => re.test(text);
 
 export function listingCategory(l: Listing): ActivityCategory {
@@ -405,7 +438,15 @@ export function buildCityVoyage(
     if (seen.has(key) || CHAINS.test(l.name)) continue;
     seen.add(key);
 
-    const match = findMatch(l, existing, zhLabels);
+    const alias =
+      VOYAGE_ALIASES[
+        `${city.slug}:${normalizeName(latinName(l.name) || l.name)}`
+      ];
+    const match = alias
+      ? existing.find(
+          (a) => a.slug === alias || a.slug.replace(/-\d+$/, "") === alias,
+        )
+      : findMatch(l, existing, zhLabels);
     if (match) {
       if (l.content.length >= MIN_CONTENT && !enrich[match.slug])
         enrich[match.slug] = toVoyage(l);

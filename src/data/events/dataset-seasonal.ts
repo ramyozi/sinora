@@ -601,6 +601,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "xian-city-wall-summer",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/2024%E5%B9%B4%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%99%E7%81%AF%E4%BC%9A%E4%B8%AD%E7%9A%84%E6%B0%B8%E5%AE%81%E9%97%A8%E5%A4%9C%E6%99%AF.jpg",
     title: {
       fr: "Été sur la muraille de Xi'an",
       en: "Summer on the Xi'an City Wall",
@@ -848,6 +850,8 @@ export const eventsSeasonal: SinoraEvent[] = [
 
   seasonal({
     slug: "tianjin-happy-valley-ice-snow",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Happy_Valley_Tianjin_%E5%A4%A9%E6%B4%A5_%E6%AC%A2%E4%B9%90%E8%B0%B7_(48235842991).jpg",
     wikiTitle: "Tianjin",
     title: {
       fr: "Fête de la glace et de la neige de Happy Valley",
@@ -915,6 +919,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "tianjin-wudadao-crabapple",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A9%E6%B4%A5%E5%A4%A7%E7%90%86%E9%81%93%E6%B5%B7%E6%A3%A0%E8%8A%B1%E8%8A%821.jpg",
     title: {
       fr: "Pommiers en fleurs des Cinq Avenues",
       en: "Wudadao Crabapple Blossom Festival",
@@ -1253,6 +1259,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "chongqing-wushan-red-leaves",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wushan_County_Lesser_Three_Gorges_(5250609341).jpg",
     title: {
       fr: "Feuilles rouges des Trois Gorges à Wushan",
       en: "Wushan Three Gorges Red Leaf Festival",
@@ -1284,7 +1292,7 @@ export const eventsSeasonal: SinoraEvent[] = [
   seasonal({
     slug: "tianjin-may-music-festival",
     imageUrl:
-      "https://commons.wikimedia.org/wiki/Special:FilePath/China_Tianjin_5227691.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tianjin_Grand_Theater_Concert_Hall.jpg",
     title: {
       fr: "Festival de musique de mai de Tianjin",
       en: "Tianjin May Music Festival",

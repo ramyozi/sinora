@@ -1,9 +1,15 @@
 # Requêtes ciblées : slug | requête | requête
 # Seuls les slugs listés ici sont traités.
-spring-festival | Chinese New Year decorations street China | Spring Festival temple fair Beijing | Chinese New Year red lanterns
-lantern-festival | Lantern Festival China lanterns | Yuanxiao lantern riddles
-qingming | Qingming tomb sweeping | Qingming festival cemetery China
-dragon-boat | dragon boat race China | Dragon Boat Festival racing
-qixi | Qixi festival | Qixi Chinese Valentine
-mid-autumn | mooncakes Mid-Autumn Festival | Mid-Autumn Festival lanterns China
-double-ninth | Double Ninth Festival chrysanthemum | Chongyang festival climbing
+chongqing-wushan-red-leaves | 巫峡 红叶 | 巫山红叶 | 巫峡 秋 | Wu Gorge autumn
+shanghai-cherry-blossom-festival | 顾村公园 樱花 | 上海 樱花 | cherry blossom Shanghai Gucun
+harbin-river-thaw-week | 松花江 开江 | 哈尔滨 松花江 冰 | Songhua River ice Harbin spring
+datong-lantern | 大同 灯会 | 大同古城 灯笼 | Datong lanterns
+nanjing-xuanwu-lotus | 玄武湖 荷花 | 南京 荷花 | Xuanwu lotus
+tianjin-happy-valley-ice-snow | 天津欢乐谷 | 天津 冰雪节 | 天津 冰雪
+tianjin-beer-festival | 天津 啤酒节 | 啤酒节 中国
+harbin-beer-festival | 哈尔滨 啤酒节 | 哈尔滨啤酒节
+xiamen-marathon | 厦门马拉松 | 厦门 马拉松
+dalian-international-marathon | 大连马拉松 | 大连 马拉松
+chengdu-marathon | 成都马拉松 | 成都 马拉松
+tianjin-wudadao-crabapple | 五大道 海棠 | 天津 海棠
+chengdu-longquanyi-peach-blossom | 龙泉驿 桃花 | 成都 桃花

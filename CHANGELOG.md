@@ -13,6 +13,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Événements : une vingtaine de photos remplacées par des vues qui montrent l'événement et donnent envie : le Nid d'oiseau illuminé pour le marathon de Pékin, la porte Yongning en lumières pour l'été sur la muraille de Xi'an, la mer de nuages du Huangshan, de vrais lotus pour les lacs de l'Ouest et Xuanwu, les pommiers en fleurs de Wudadao, la salle de concert de Tianjin. Les feuilles rouges de Wushan montrent désormais les gorges plutôt que les maisons de la rive (aucune photo libre des feuilles rouges n'existe encore). Le festival du film de Hong Kong n'est plus illustré par une photo de groupe, et Beijing Design Week, la fête de la photo de Pingyao et la semaine du piano de Gulangyu ont enfin une image.
 - Activités : 26 lieux de Kinmen, île administrée par Taïwan à quelques kilomètres de Xiamen (parc national, musées militaires, une école primaire), n'apparaissent plus parmi les activités de Xiamen : ils ne se visitent pas lors d'un voyage en Chine continentale.
 - Mobile : les pages ville ne défilent plus en largeur. Le graphique climat tient dans l'écran d'un téléphone, le tableau lu par les lecteurs d'écran ne déborde plus et le bouton « Ajouter à mon itinéraire » se raccourcit sur les petits écrans. Un test vérifie désormais l'absence de défilement horizontal à 320 px.
 

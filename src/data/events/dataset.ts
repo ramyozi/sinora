@@ -207,7 +207,7 @@ export const events: SinoraEvent[] = [
   {
     slug: "qingming",
     imageUrl:
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Burning_joss_paper_on_the_Tomb_Sweeping_Day.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Food_offering_qingming.jpg",
     title: {
       fr: "Qingming (Fête des Morts)",
       en: "Qingming Festival",

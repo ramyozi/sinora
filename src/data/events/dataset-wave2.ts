@@ -207,7 +207,7 @@ export const eventsWave2: SinoraEvent[] = [
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
       imageUrl:
-        "https://commons.wikimedia.org/wiki/Special:FilePath/Guangzhou_Marathon_2012.11.18_10-38-33.jpg",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Guangzhou_Marathon_2012.11.18_10-37-08.jpg",
       wikiTitle: "Canton Tower",
       niche: ["sport"],
       isVerified: true,
@@ -427,6 +427,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/The_31st_Hong_Kong_International_Film_Festival.jpg",
       wikiTitle: "Hong Kong International Film Festival",
       niche: ["art"],
       popularityScore: 45,
@@ -1352,6 +1354,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Xuanwuhu.jpg",
       wikiTitle: "Xuanwu Lake",
       niche: ["nature", "photography"],
       isVerified: true,
@@ -1423,6 +1427,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/20230924_Giant_Wild_Goose_Pagoda_at_night_02.jpg",
       wikiTitle: "Giant Wild Goose Pagoda",
       niche: ["music"],
       isVerified: true,
@@ -1491,6 +1497,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Xiang_Hu.jpg",
       wikiTitle: "West Lake",
       niche: ["nature", "photography"],
       isVerified: true,

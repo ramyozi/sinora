@@ -21,6 +21,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== PEKIN =====
   ev({
     slug: "beijing-yuetan-temple-fair",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Altar_for_animal_sacrifice_at_the_Temple_of_Earth_in_Beijing.jpg",
     title: {
       fr: "Foire du Temple Yuetan",
       en: "Yuetan Temple Fair",
@@ -78,7 +80,7 @@ export const eventsAdditions: SinoraEvent[] = [
   ev({
     slug: "beijing-marathon",
     imageUrl:
-      "https://commons.wikimedia.org/wiki/Special:FilePath/2014_Beijing_Marathon_Medal.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Beijing_national_stadium.jpg",
     title: {
       fr: "Marathon de Pékin",
       en: "Beijing Marathon",
@@ -106,6 +108,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "beijing-comicon",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance_E1_of_China_National_Convention_Center_(20200118105157).jpg",
     wikiTitle: "China National Convention Center",
     title: {
       fr: "Beijing Anime Carnival",
@@ -197,6 +201,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-jazz-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/20240120_Night_view_of_Shanghai_Concert_Hall_02.jpg",
     title: {
       fr: "Shanghai JZ Festival",
       en: "Shanghai JZ Festival",
@@ -341,6 +347,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== CHENGDU =====
   ev({
     slug: "chengdu-bilibili-world",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cosplay_of_Fischl_%26_Keqing_(BilibiliWorld_2021).jpg",
     wikiTitle: "Chengdu",
     title: {
       fr: "Bilibili World (Chengdu)",
@@ -397,6 +405,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== GUANGZHOU =====
   ev({
     slug: "guangzhou-canton-fair",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%AD%E5%9B%BD%E8%BF%9B%E5%87%BA%E5%8F%A3%E5%95%86%E5%93%81%E4%BA%A4%E6%98%93%E4%BC%9A%E5%B1%95%E9%A6%86.JPG",
     title: { fr: "Foire de Canton", en: "Canton Fair", zh: "广交会" },
     summary: {
       fr: "Plus grande foire commerciale de Chine, secteurs allant de l'électronique aux jouets. Réservation hôtel critique.",
@@ -450,7 +460,7 @@ export const eventsAdditions: SinoraEvent[] = [
   ev({
     slug: "harbin-summer-music-concerts",
     imageUrl:
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Harbin_new_Concert_Hall_01.JPG",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/201907_Harbin_Old_Synagogue_Concert_Hall_at_night.jpg",
     title: {
       fr: "Concerts de l'été de Harbin",
       en: "Harbin Summer Music Concert",
@@ -621,6 +631,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== SUZHOU =====
   ev({
     slug: "suzhou-silk-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Robe_for_Empress_Xiaoding's_wedding,_China,_probably_Imperial_Silk_Manufactory,_Suzhou,_Guangxu_period,_c._1888-1889_AD,_silk_-_Peabody_Essex_Museum_-_DSC07855.jpg",
     title: {
       fr: "Festival de la Soie de Suzhou",
       en: "Suzhou Silk Festival",
@@ -993,6 +1005,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== HUANGSHAN =====
   ev({
     slug: "huangshan-tourism-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Huangshan_pic_1.jpg",
     title: {
       fr: "Festival international du tourisme de Huangshan",
       en: "Huangshan International Tourism Festival",
@@ -1024,7 +1038,7 @@ export const eventsAdditions: SinoraEvent[] = [
   ev({
     slug: "pingyao-photo-festival",
     imageUrl:
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Almond_Chu_exhibtiion_02.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Pingyao_Old_City_1.jpg",
     title: {
       fr: "Festival international de la photo de Pingyao",
       en: "Pingyao International Photo Festival",
@@ -1054,6 +1068,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== JINAN =====
   ev({
     slug: "jinan-springs-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Jinan_Baotu_Spring_pond-20150519-RM-174132.jpg",
     title: {
       fr: "Festival international des sources de Jinan",
       en: "Jinan International Spring Water Festival",

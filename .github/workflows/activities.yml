@@ -16,6 +16,8 @@ on:
     paths:
       - scripts/generate-activities.mts
       - src/services/activities/**
+      # Le code Wikivoyage a sa propre action (wikivoyage.yml).
+      - "!src/services/activities/voyage/**"
       - .github/workflows/activities.yml
 
 permissions:

@@ -44,6 +44,30 @@ test.describe("dans la bêta", () => {
     await enableBeta(context, baseURL!);
   });
 
+  test("le planificateur crée un voyage et la page montre ses étapes", async ({
+    page,
+  }) => {
+    await page.goto("/fr/route-planner?mode=base");
+    await expect(
+      page.getByRole("link", { name: "Ville de base" }),
+    ).toHaveAttribute("aria-current", "page");
+    await page.getByLabel("Ville de base").selectOption("pekin");
+    await page.getByLabel("Départ").fill("2027-03-20");
+    await page.getByLabel("Retour").fill("2027-03-24");
+    await page
+      .getByRole("button", { name: "Créer le voyage et son programme" })
+      .click();
+    await expect(page).toHaveURL(/\/fr\/journal\/[^/?]+/);
+    const stages = page.getByRole("region", { name: "Étapes" });
+    await expect(stages.getByText("Pékin")).toBeVisible();
+    await expect(stages.getByText("5 jours")).toBeVisible();
+
+    await page.goto("/fr/journal");
+    await expect(
+      page.getByRole("button", { name: "Nouveau voyage" }),
+    ).toBeVisible();
+  });
+
   test("accueil, ville, événement et activité s'enchaînent", async ({
     page,
   }) => {
@@ -106,6 +130,8 @@ test.describe("dans la bêta", () => {
         "/fr/events",
         "/fr/activites?city=pekin",
         "/fr/preparer",
+        "/fr/journal",
+        "/fr/route-planner",
       ]) {
         await page.goto(path);
         await page.waitForLoadState("networkidle");

@@ -8,7 +8,9 @@ test.describe("page d'accueil", () => {
     const themes = page
       .locator("section")
       .filter({ has: page.getByRole("heading", { name: "Quelle envie" }) });
-    const counts = await themes.getByText(/\d+ activités/).allTextContents();
+    const themeCounts = themes.getByText(/\d+ activités/);
+    await expect(themeCounts.first()).toBeVisible();
+    const counts = await themeCounts.allTextContents();
     expect(counts.length).toBeGreaterThan(0);
     for (const text of counts) {
       expect(Number(text.replace(/\D/g, ""))).toBeGreaterThanOrEqual(10);

@@ -133,13 +133,18 @@ export function RouteBuilder({
     if (!result) return { selected: baseCities, dates: baseDates };
     return {
       selected: result.suggestedRoute,
-      dates: { start: result.adjustedDates.start, end: result.adjustedDates.end } as TripDatesValue,
+      dates: {
+        start: result.adjustedDates.start,
+        end: result.adjustedDates.end,
+      } as TripDatesValue,
     };
   })();
 
   const [selected, setSelected] = useState<string[]>(initialState.selected);
   const [style, setStyle] = useState<RouteStyle>(initialStyle ?? "comfort");
-  const [profile, setProfile] = useState<TravelProfile>(initialProfile ?? "solo");
+  const [profile, setProfile] = useState<TravelProfile>(
+    initialProfile ?? "solo",
+  );
   const [diet, setDiet] = useState<DietRestriction[]>(initialDiet ?? []);
   const [interests, setInterests] = useState<CityTag[]>(initialInterests ?? []);
   const [hoveredSlug, setHoveredSlug] = useState<string | null>(null);
@@ -184,17 +189,14 @@ export function RouteBuilder({
   );
 
   // Application d'un preset niche : ecrase interests et style si fourni.
-  const applyNiche = useCallback(
-    (slug: NicheSlug | null) => {
-      setNiche(slug);
-      if (!slug) return;
-      const preset = niches.find((n) => n.slug === slug);
-      if (!preset) return;
-      setInterests(preset.interests);
-      if (preset.style) setStyle(preset.style);
-    },
-    [],
-  );
+  const applyNiche = useCallback((slug: NicheSlug | null) => {
+    setNiche(slug);
+    if (!slug) return;
+    const preset = niches.find((n) => n.slug === slug);
+    if (!preset) return;
+    setInterests(preset.interests);
+    if (preset.style) setStyle(preset.style);
+  }, []);
 
   const toggle = useCallback((slug: string) => {
     setSelected((prev) =>
@@ -286,14 +288,29 @@ export function RouteBuilder({
   // segments / resolved / fatigue gardent en revanche la fermeture du circuit
   // pour bien compter le trajet retour.
   const uniqueSelectedCities = useMemo(
-    () => (isLoop && selectedCities.length > 1 ? selectedCities.slice(0, -1) : selectedCities),
+    () =>
+      isLoop && selectedCities.length > 1
+        ? selectedCities.slice(0, -1)
+        : selectedCities,
     [isLoop, selectedCities],
   );
 
-  const segments = useMemo(() => segmentsForRoute(displayedOrder), [displayedOrder]);
-  const resolved = useMemo(() => resolveRoute(displayedOrder), [displayedOrder]);
-  const totals = useMemo(() => routeTotalsResolved(displayedOrder), [displayedOrder]);
-  const fatigue = useMemo(() => assessRouteFatigue(displayedOrder), [displayedOrder]);
+  const segments = useMemo(
+    () => segmentsForRoute(displayedOrder),
+    [displayedOrder],
+  );
+  const resolved = useMemo(
+    () => resolveRoute(displayedOrder),
+    [displayedOrder],
+  );
+  const totals = useMemo(
+    () => routeTotalsResolved(displayedOrder),
+    [displayedOrder],
+  );
+  const fatigue = useMemo(
+    () => assessRouteFatigue(displayedOrder),
+    [displayedOrder],
+  );
   const baseScore = useMemo(
     () => scoreRoute(uniqueSelectedCities, resolved, fatigue),
     [uniqueSelectedCities, resolved, fatigue],
@@ -323,9 +340,7 @@ export function RouteBuilder({
     const dateEnd = tripDates.end ?? null;
     const selectedSet = new Set(selected);
     const cityCoord = new Map(
-      cities.map(
-        (c) => [c.slug, c.coordinates] as const,
-      ),
+      cities.map((c) => [c.slug, c.coordinates] as const),
     );
     const inRoute: { event: SinoraEvent; occurrence: EventOccurrence }[] = [];
     const conflicts: { event: SinoraEvent; occurrence: EventOccurrence }[] = [];
@@ -351,12 +366,16 @@ export function RouteBuilder({
       if (!occ) continue;
 
       const inSelectedCity = selectedSet.has(event.citySlug);
-      const overlapsDates = dateStart && dateEnd
-        ? occ.end >= dateStart && occ.start <= dateEnd
-        : false;
+      const overlapsDates =
+        dateStart && dateEnd
+          ? occ.end >= dateStart && occ.start <= dateEnd
+          : false;
 
       if (inSelectedCity && overlapsDates) {
-        if (event.crowd === "extreme" && event.travelImpact !== "must-include") {
+        if (
+          event.crowd === "extreme" &&
+          event.travelImpact !== "must-include"
+        ) {
           conflicts.push({ event, occurrence: occ });
         } else {
           inRoute.push({ event, occurrence: occ });
@@ -379,14 +398,23 @@ export function RouteBuilder({
       }
     }
 
-    inRoute.sort((a, b) => a.occurrence.start.localeCompare(b.occurrence.start));
-    conflicts.sort((a, b) => a.occurrence.start.localeCompare(b.occurrence.start));
+    inRoute.sort((a, b) =>
+      a.occurrence.start.localeCompare(b.occurrence.start),
+    );
+    conflicts.sort((a, b) =>
+      a.occurrence.start.localeCompare(b.occurrence.start),
+    );
     nearby.sort((a, b) => a.proximityKm - b.proximityKm);
     return { inRoute, conflicts, nearby: nearby.slice(0, 4) };
   }, [tripDates, selected, selectedCities, cities]);
 
   const peakAlerts = useMemo(() => {
-    const periods: ("golden-week" | "spring-festival" | "summer-peak" | "national-day")[] = [];
+    const periods: (
+      | "golden-week"
+      | "spring-festival"
+      | "summer-peak"
+      | "national-day"
+    )[] = [];
     for (const seg of resolved) {
       for (const conn of seg.connections) {
         for (const p of conn.crowdedPeriods ?? []) periods.push(p);
@@ -432,7 +460,7 @@ export function RouteBuilder({
   const prefsSummary = `${dict.routePlanner.style.options[style]} · ${dict.routePlanner.preferences.profiles[profile]}`;
 
   return (
-    <div className="space-y-6 min-w-0">
+    <div className="min-w-0 space-y-6">
       {/* Barre d'actions du planner : sauvegarde dans le carnet en haut a
           droite, accessible des qu'au moins une ville est selectionnee. */}
       <div className="flex flex-wrap items-center justify-end gap-2">
@@ -508,6 +536,7 @@ export function RouteBuilder({
             totalDays={budget.totalDays}
             locale={locale}
             dict={dict}
+            embedded
           />
         </Disclosure>
         <Disclosure
@@ -538,9 +567,7 @@ export function RouteBuilder({
         locale={locale}
         dict={dict}
         onAddCity={(slug) =>
-          setSelected((prev) =>
-            prev.includes(slug) ? prev : [...prev, slug],
-          )
+          setSelected((prev) => (prev.includes(slug) ? prev : [...prev, slug]))
         }
       />
 

@@ -149,9 +149,12 @@ export function RouteMap({
       attributionControl: { compact: true },
       cooperativeGestures: true,
       locale: {
-        "CooperativeGesturesHandler.WindowsHelpText": dict.routePlanner.gestures.desktop,
-        "CooperativeGesturesHandler.MacHelpText": dict.routePlanner.gestures.desktop,
-        "CooperativeGesturesHandler.MobileHelpText": dict.routePlanner.gestures.mobile,
+        "CooperativeGesturesHandler.WindowsHelpText":
+          dict.routePlanner.gestures.desktop,
+        "CooperativeGesturesHandler.MacHelpText":
+          dict.routePlanner.gestures.desktop,
+        "CooperativeGesturesHandler.MobileHelpText":
+          dict.routePlanner.gestures.mobile,
       },
     });
     map.addControl(
@@ -251,12 +254,7 @@ export function RouteMap({
         const ctx = segmentCtxRef.current;
         const seg = ctx.segments[idx];
         if (!seg) return;
-        const html = buildSegmentTooltip(
-          seg,
-          ctx.cities,
-          ctx.locale,
-          ctx.dict,
-        );
+        const html = buildSegmentTooltip(seg, ctx.cities, ctx.locale, ctx.dict);
         activePopup?.remove();
         activePopup = new maplibregl.Popup({
           closeButton: false,
@@ -319,8 +317,7 @@ export function RouteMap({
       const tagsHtml = city.tags
         .slice(0, 3)
         .map(
-          (t) =>
-            `<span class="tag">${escapeHtml(dict.labels.tags[t])}</span>`,
+          (t) => `<span class="tag">${escapeHtml(dict.labels.tags[t])}</span>`,
         )
         .join("");
       const [minStay, maxStay] = city.recommendedStay;
@@ -387,7 +384,10 @@ export function RouteMap({
     const cityCoord = new Map(
       cities.map(
         (c) =>
-          [c.slug, [c.coordinates.lng, c.coordinates.lat] as [number, number]] as const,
+          [
+            c.slug,
+            [c.coordinates.lng, c.coordinates.lat] as [number, number],
+          ] as const,
       ),
     );
     const segmentFeatures: GeoJSON.Feature[] = [];
@@ -464,22 +464,22 @@ export function RouteMap({
   const showHint = selectedOrder.length === 0;
 
   return (
-    <div className="relative h-[60vh] w-full overflow-hidden rounded-card border border-border">
+    <div className="rounded-card border-border relative h-[60vh] w-full overflow-hidden border">
       <div
         ref={containerRef}
         className="h-full w-full"
         role="application"
-        aria-label="Carte interactive du Route Planner"
+        aria-label={dict.routePlanner.mapLabel}
       />
       {showHint && (
         <div
           aria-hidden
-          className="pointer-events-none absolute left-1/2 top-6 z-10 -translate-x-1/2 rounded-full border border-border bg-background/90 px-4 py-2 text-center text-sm shadow-sm backdrop-blur"
+          className="border-border bg-background/90 pointer-events-none absolute top-4 left-1/2 z-10 max-w-[calc(100%-5rem)] -translate-x-1/2 rounded-full border px-4 py-2 text-center text-sm whitespace-nowrap shadow-sm backdrop-blur"
         >
-          <span className="font-medium text-foreground">
+          <span className="text-foreground font-medium">
             {dict.routePlanner.mapHint.title}
           </span>
-          <span className="ml-2 text-muted">
+          <span className="text-muted ml-2 hidden sm:inline">
             {dict.routePlanner.mapHint.subtitle}
           </span>
         </div>

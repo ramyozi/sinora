@@ -697,7 +697,8 @@
       "routeHint": "Enchaîner plusieurs villes",
       "base": "Ville de base",
       "baseHint": "Rester dans une ville et explorer autour"
-    }
+    },
+    "mapLabel": "Carte interactive : touchez une ville pour l'ajouter à l'itinéraire"
   },
   "pretrip": {
     "meta": {
@@ -1273,6 +1274,16 @@
       "create": "Créer le voyage et son programme",
       "multiCity": "Plusieurs villes ? Composer un itinéraire",
       "close": "Fermer"
+    },
+    "backup": {
+      "body": "Sinora ne stocke rien sur ses serveurs : votre carnet vit dans ce navigateur. Exportez une sauvegarde pour le conserver ou le retrouver sur un autre appareil.",
+      "export": "Exporter une sauvegarde",
+      "import": "Importer une sauvegarde",
+      "confirm": "Remplacer le contenu actuel du carnet par cette sauvegarde ? Les voyages et notes présents ici seront effacés.",
+      "confirmYes": "Oui, remplacer",
+      "cancel": "Annuler",
+      "invalid": "Ce fichier n'est pas une sauvegarde Sinora valide.",
+      "imported": "Sauvegarde importée."
     }
   },
   "activities": {

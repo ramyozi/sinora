@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Ajouté
 
+- Carnet : export d'une sauvegarde (fichier JSON) et import avec confirmation, pour garder ses voyages ou les retrouver sur un autre appareil. Un fichier invalide est refusé avec un message clair.
 - Pages « À propos » (fonctionnalités, sources des données, limites) et « Confidentialité » (carnet local, cookies techniques, services tiers), dans les trois langues.
 
 ### Modifié
@@ -15,6 +16,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Cartes d'événements allégées : un seul badge (dates estimées) et une seule action, toute la carte mène à la fiche, catégorie lisible sur la photo. Les événements déjà commencés sont regroupés sous « En cours » en tête du calendrier.
 - Fiche événement : en-tête lisible sur mobile (titre et dates sur plusieurs lignes), durée affichée quand aucun jour supplémentaire n'est conseillé, pluriels corrects.
 - Activités affichées par lots de 24 avec « Afficher plus » (la page rendait plus de 300 cartes d'un coup). Barre de recherche et tri lisibles sur mobile.
+- Carnet vide sans compteurs à zéro, compteurs en grille sur mobile. Planner : bouton « Sauvegarder » affiché seulement quand il y a quelque chose à sauvegarder, titre des dates en un seul exemplaire, bulle d'aide de la carte sur une ligne, libellé de la carte traduit.
 - Pied de page sans liens « Bientôt » : accès au carnet, aux guides de préparation, au signalement d'un problème et aux nouveautés, avec le numéro de version.
 
 - Accessibilité : rouge d'accent, vert et badges colorés ajustés pour atteindre le contraste WCAG AA en clair comme en sombre (plus de mille éléments en dessous auparavant). Ordre des titres corrigé, cartes interactives annoncées comme zones. Un contrôle axe sur les pages principales, dans les deux thèmes, bloque désormais toute régression en CI.

@@ -697,7 +697,8 @@
       "routeHint": "串联多个城市",
       "base": "落脚城市",
       "baseHint": "住在一座城市，探索周边"
-    }
+    },
+    "mapLabel": "交互地图:点击城市即可加入行程"
   },
   "pretrip": {
     "meta": {
@@ -1273,6 +1274,16 @@
       "create": "创建旅行和每日行程",
       "multiCity": "多个城市？规划路线",
       "close": "关闭"
+    },
+    "backup": {
+      "body": "Sinora 不在服务器上保存任何数据:你的手册只存在于这个浏览器中。导出备份即可保存,或在其他设备上恢复。",
+      "export": "导出备份",
+      "import": "导入备份",
+      "confirm": "用此备份替换当前手册?这里现有的旅行和笔记将被清除。",
+      "confirmYes": "确认替换",
+      "cancel": "取消",
+      "invalid": "此文件不是有效的 Sinora 备份。",
+      "imported": "备份已导入。"
     }
   },
   "activities": {

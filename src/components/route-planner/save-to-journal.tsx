@@ -7,10 +7,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { RouteStyle } from "@/data/routes/style";
 import type { CityTag } from "@/data/cities";
-import type {
-  DietRestriction,
-  TravelProfile,
-} from "@/data/routes/preferences";
+import type { DietRestriction, TravelProfile } from "@/data/routes/preferences";
 import type { TripDates } from "@/data/routes/duration";
 import { localizedPath } from "@/lib/navigation";
 import { tripPath } from "@/components/journal/trip-urls";
@@ -121,7 +118,7 @@ function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
   if (savedTrip) {
     return (
       <div className="space-y-3 text-sm">
-        <div className="flex items-center gap-2 text-accent">
+        <div className="text-accent flex items-center gap-2">
           <Check className="size-4" />
           <span className="font-semibold">{t.saved}</span>
         </div>
@@ -130,20 +127,20 @@ function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
           <button
             type="button"
             onClick={onClose}
-            className="text-xs text-muted hover:text-foreground"
+            className="text-muted hover:text-foreground text-xs"
           >
             {t.continue}
           </button>
           <div className="flex items-center gap-3">
             <Link
               href={localizedPath("/journal", locale)}
-              className="text-xs text-muted hover:text-foreground"
+              className="text-muted hover:text-foreground text-xs"
             >
               {t.openJournal}
             </Link>
             <Link
               href={tripPath(savedTrip.id, locale)}
-              className="inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1.5 text-xs font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+              className="bg-accent text-accent-foreground hover:bg-accent/90 inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors"
             >
               {t.openTrip}
               <ChevronRight className="size-3" />
@@ -157,27 +154,31 @@ function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
   return (
     <form onSubmit={submit} className="space-y-3 text-sm">
       <div>
-        <h3 className="text-sm font-semibold text-foreground">
+        <h3 className="text-foreground text-sm font-semibold">
           {existing ? t.updateTitle : t.title}
         </h3>
-        <p className="mt-0.5 text-xs text-muted">
+        <p className="text-muted mt-0.5 text-xs">
           {snapshot.cities.length} {t.citiesShort}
         </p>
       </div>
       <label className="block">
-        <span className="block text-xs font-medium text-muted">{t.nameLabel}</span>
+        <span className="text-muted block text-xs font-medium">
+          {t.nameLabel}
+        </span>
         <input
           type="text"
           value={name}
           onChange={(e) => setName(e.target.value)}
           placeholder={t.namePlaceholder}
           maxLength={80}
-          className="mt-1 h-10 w-full rounded-lg border border-border bg-background px-3 text-sm text-foreground placeholder:text-muted focus:border-accent focus:outline-none"
+          className="border-border bg-background text-foreground placeholder:text-muted focus:border-accent mt-1 h-10 w-full rounded-lg border px-3 text-sm focus:outline-none"
           autoFocus
         />
       </label>
       <label className="block">
-        <span className="block text-xs font-medium text-muted">{t.budgetLabel}</span>
+        <span className="text-muted block text-xs font-medium">
+          {t.budgetLabel}
+        </span>
         <input
           type="number"
           inputMode="numeric"
@@ -185,21 +186,21 @@ function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
           value={budget}
           onChange={(e) => setBudget(e.target.value)}
           placeholder={t.budgetPlaceholder}
-          className="mt-1 h-10 w-full rounded-lg border border-border bg-background px-3 text-sm text-foreground placeholder:text-muted focus:border-accent focus:outline-none"
+          className="border-border bg-background text-foreground placeholder:text-muted focus:border-accent mt-1 h-10 w-full rounded-lg border px-3 text-sm focus:outline-none"
         />
       </label>
       <div className="flex items-center justify-end gap-2 pt-1">
         <button
           type="button"
           onClick={onClose}
-          className="text-xs text-muted hover:text-foreground"
+          className="text-muted hover:text-foreground text-xs"
         >
           {t.cancel}
         </button>
         <button
           type="submit"
           disabled={!name.trim()}
-          className="inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1.5 text-xs font-semibold text-accent-foreground transition-colors hover:bg-accent/90 disabled:cursor-not-allowed disabled:opacity-50"
+          className="bg-accent text-accent-foreground hover:bg-accent/90 inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50"
         >
           <BookHeart className="size-3" />
           {existing ? t.updateSubmit : t.submit}
@@ -213,7 +214,12 @@ function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
 // le store Zustand pour persister le trip. Le panneau est demontre/remonte
 // a chaque ouverture pour reinitialiser ses valeurs proprement (et eviter
 // les set-state-in-effect liees a la pre-fill).
-export function SaveToJournal({ locale, dict, snapshot, existingTripId }: Props) {
+export function SaveToJournal({
+  locale,
+  dict,
+  snapshot,
+  existingTripId,
+}: Props) {
   const hydrated = useJournalHydrated();
   const trips = useJournalStore((s) => s.trips);
   const [open, setOpen] = useState(false);
@@ -238,21 +244,23 @@ export function SaveToJournal({ locale, dict, snapshot, existingTripId }: Props)
   }, [open]);
 
   const canSave = hydrated && snapshot.cities.length > 0;
+  // Rien a enregistrer tant qu'aucune ville n'est choisie : le bouton
+  // n'apparait qu'a ce moment plutot que de rester grise sans explication.
+  if (!canSave) return null;
 
   return (
     <div ref={formRef} className="relative">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        disabled={!canSave}
-        className="inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-3.5 py-1.5 text-xs font-semibold text-accent transition-colors hover:bg-accent hover:text-accent-foreground disabled:cursor-not-allowed disabled:opacity-50"
+        className="border-accent/40 bg-accent/10 text-accent hover:bg-accent hover:text-accent-foreground inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50"
       >
         <BookHeart className="size-3.5" />
         {existing ? t.updateLabel : t.label}
       </button>
 
       {open && (
-        <div className="absolute right-0 top-full z-30 mt-2 w-80 rounded-card border border-border bg-surface p-4 shadow-xl">
+        <div className="rounded-card border-border bg-surface absolute top-full right-0 z-30 mt-2 w-80 border p-4 shadow-xl">
           <SavePanel
             locale={locale}
             dict={dict}

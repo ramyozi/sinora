@@ -11,28 +11,45 @@ interface Props {
   totalDays: number | null;
   locale: Locale;
   dict: Dictionary;
+  /** Dans un panneau repliable qui porte deja le titre. */
+  embedded?: boolean;
 }
 
 const inputClass =
   "h-10 w-full rounded-lg border border-border bg-surface px-3 text-sm text-foreground transition-colors hover:border-accent/50 focus:border-accent focus:outline-none";
 
 // Saisie des dates de voyage : depart, retour, duree auto.
-export function TripDates({ dates, onChange, totalDays, locale, dict }: Props) {
+export function TripDates({
+  dates,
+  onChange,
+  totalDays,
+  locale,
+  dict,
+  embedded = false,
+}: Props) {
   const td = dict.routePlanner.dates;
 
   return (
-    <section className="rounded-card border border-border bg-surface p-5">
-      <header className="flex items-center gap-2">
-        <CalendarDays className="size-4 text-accent" />
-        <h3 className="text-sm font-semibold uppercase tracking-wide text-muted">
-          {td.title}
-        </h3>
-      </header>
-      <p className="mt-1 text-xs text-muted">{td.subtitle}</p>
+    <section
+      className={
+        embedded ? "" : "rounded-card border-border bg-surface border p-5"
+      }
+    >
+      {!embedded && (
+        <header className="flex items-center gap-2">
+          <CalendarDays className="text-accent size-4" />
+          <h3 className="text-muted text-sm font-semibold tracking-wide uppercase">
+            {td.title}
+          </h3>
+        </header>
+      )}
+      <p className={`text-muted text-xs ${embedded ? "" : "mt-1"}`}>
+        {td.subtitle}
+      </p>
 
       <div className="mt-4 grid gap-3">
         <label className="block">
-          <span className="block text-xs font-medium text-muted">
+          <span className="text-muted block text-xs font-medium">
             {td.startLabel}
           </span>
           <input
@@ -46,7 +63,7 @@ export function TripDates({ dates, onChange, totalDays, locale, dict }: Props) {
           />
         </label>
         <label className="block">
-          <span className="block text-xs font-medium text-muted">
+          <span className="text-muted block text-xs font-medium">
             {td.endLabel}
           </span>
           <input
@@ -54,21 +71,23 @@ export function TripDates({ dates, onChange, totalDays, locale, dict }: Props) {
             className={`mt-1 ${inputClass}`}
             value={dates.end ?? ""}
             min={dates.start ?? undefined}
-            onChange={(e) => onChange({ ...dates, end: e.target.value || null })}
+            onChange={(e) =>
+              onChange({ ...dates, end: e.target.value || null })
+            }
             aria-label={td.endLabel}
           />
         </label>
         <div className="block sm:self-end">
-          <span className="block text-xs font-medium text-muted">
+          <span className="text-muted block text-xs font-medium">
             {td.totalLabel}
           </span>
-          <div className="mt-1 inline-flex h-10 items-center rounded-lg border border-border bg-surface-muted px-3 text-sm font-semibold text-foreground">
+          <div className="border-border bg-surface-muted text-foreground mt-1 inline-flex h-10 items-center rounded-lg border px-3 text-sm font-semibold">
             {totalDays != null ? `${totalDays} ${td.daysShort}` : td.pending}
           </div>
         </div>
       </div>
 
-      <p className="mt-3 text-xs text-muted">
+      <p className="text-muted mt-3 text-xs">
         {td.locale[locale === "fr" ? "fr" : locale === "zh" ? "zh" : "en"]}
       </p>
     </section>

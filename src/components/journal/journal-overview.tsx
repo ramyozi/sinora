@@ -16,6 +16,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import type { City } from "@/data/cities";
 import { localizedPath } from "@/lib/navigation";
 import { useJournalHydrated, useJournalStore } from "@/features/travel-journal";
+import { JournalBackup } from "./journal-backup";
 import { QuickNoteForm } from "./quick-note-form";
 import { JournalNotesList } from "./journal-notes-list";
 import { JournalTripsList } from "./journal-trips-list";
@@ -124,18 +125,19 @@ export function JournalOverview({
           de zeros sur un appareil ou l'utilisateur a deja des donnees. */}
       <section
         aria-busy={!hydrated}
-        className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
+        hidden={hydrated && isEmpty}
+        className="grid grid-cols-2 gap-3 lg:grid-cols-4"
       >
         {stats.map(({ label, value, icon: Icon }) => (
           <div
             key={label}
-            className="rounded-card border-border bg-surface flex items-center gap-3 border p-4"
+            className="rounded-card border-border bg-surface flex items-center gap-3 border p-3 sm:p-4"
           >
-            <span className="bg-accent/10 text-accent grid size-10 place-items-center rounded-xl">
+            <span className="bg-accent/10 text-accent grid size-9 shrink-0 place-items-center rounded-xl sm:size-10">
               <Icon className="size-5" />
             </span>
             <div>
-              <div className="text-muted text-xs tracking-wide uppercase">
+              <div className="text-muted truncate text-xs tracking-wide uppercase">
                 {label}
               </div>
               <div className="text-foreground text-xl font-semibold">
@@ -162,7 +164,7 @@ export function JournalOverview({
             <p className="text-muted mt-2 text-sm">{j.empty.description}</p>
             <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
               <Link
-                href={localizedPath("/route-planner", locale)}
+                href={`${localizedPath("/route-planner", locale)}?mode=base`}
                 className="bg-accent text-accent-foreground hover:bg-accent/90 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors"
               >
                 <MapPinned className="size-4" />
@@ -207,13 +209,8 @@ export function JournalOverview({
         </div>
       </section>
 
-      {/* Rappel privacy : insiste sur la promesse local-first du produit. */}
-      <section className="rounded-card border-border bg-surface-muted border p-4 sm:p-5">
-        <h3 className="text-foreground text-sm font-semibold">
-          {j.privacy.title}
-        </h3>
-        <p className="text-muted mt-1 text-xs">{j.privacy.body}</p>
-      </section>
+      {/* Sauvegarde : seul moyen de garder un carnet local. */}
+      <JournalBackup dict={dict} />
     </div>
   );
 }

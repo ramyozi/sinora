@@ -70,3 +70,45 @@ test("cree un voyage en ville de base et organise le programme", async ({
   await expectNoHorizontalOverflow(page);
   expect(errors).toEqual([]);
 });
+
+test("sauvegarde et restaure le carnet", async ({ page }) => {
+  await page.goto("/fr/route-planner?mode=base");
+  await page.getByLabel("Ville de base").selectOption("shanghai");
+  await page.getByLabel("Départ").fill("2027-04-01");
+  await page.getByLabel("Retour").fill("2027-04-03");
+  await page
+    .getByRole("button", { name: "Créer le voyage et son programme" })
+    .click();
+  await expect(page).toHaveURL(/\/fr\/journal\/[^/?]+/);
+
+  await page.goto("/fr/journal");
+  const [download] = await Promise.all([
+    page.waitForEvent("download"),
+    page.getByRole("button", { name: "Exporter une sauvegarde" }).click(),
+  ]);
+  const file = (await download.path())!;
+  expect(download.suggestedFilename()).toMatch(/^sinora-carnet-.*\.json$/);
+
+  // Carnet vide dans un nouveau contexte, puis restauration.
+  const fresh = await page.context().browser()!.newContext();
+  const other = await fresh.newPage();
+  await other.goto(page.url());
+  await other.getByText("Votre carnet est encore une page blanche").waitFor();
+  await other.getByLabel("Importer une sauvegarde").setInputFiles(file);
+  await other.getByRole("button", { name: "Oui, remplacer" }).click();
+  await expect(other.getByText("Sauvegarde importée.")).toBeVisible();
+  await expect(other.getByText("Shanghai et alentours").first()).toBeVisible();
+  await fresh.close();
+});
+
+test("refuse un fichier qui n'est pas une sauvegarde", async ({ page }) => {
+  await page.goto("/fr/journal");
+  await page.getByLabel("Importer une sauvegarde").setInputFiles({
+    name: "autre.json",
+    mimeType: "application/json",
+    buffer: Buffer.from('{"hello":"world"}'),
+  });
+  await expect(
+    page.getByText("Ce fichier n'est pas une sauvegarde Sinora valide."),
+  ).toBeVisible();
+});

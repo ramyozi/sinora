@@ -697,7 +697,8 @@
       "routeHint": "Chain several cities",
       "base": "Base city",
       "baseHint": "Stay in one city and explore around it"
-    }
+    },
+    "mapLabel": "Interactive map: tap a city to add it to the itinerary"
   },
   "pretrip": {
     "meta": {
@@ -1273,6 +1274,16 @@
       "create": "Create the trip and its itinerary",
       "multiCity": "Several cities? Build a route",
       "close": "Close"
+    },
+    "backup": {
+      "body": "Sinora stores nothing on its servers: your journal lives in this browser. Export a backup to keep it or move it to another device.",
+      "export": "Export a backup",
+      "import": "Import a backup",
+      "confirm": "Replace the current journal with this backup? The trips and notes here will be erased.",
+      "confirmYes": "Yes, replace",
+      "cancel": "Cancel",
+      "invalid": "This file is not a valid Sinora backup.",
+      "imported": "Backup imported."
     }
   },
   "activities": {

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { RemoteImage } from "@/components/ui/remote-image";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -130,12 +130,11 @@ export function EventDetail({
       <header className="rounded-card bg-surface-muted relative overflow-hidden">
         <div className="relative aspect-[21/9] min-h-[240px]">
           {cover ? (
-            <Image
-              src={cover.url}
+            <RemoteImage
+              src={cover.largeUrl ?? cover.url}
               alt={event.title[locale]}
               fill
               sizes="100vw"
-              unoptimized
               priority
               className="object-cover"
             />
@@ -435,12 +434,11 @@ export function EventDetail({
                 key={i}
                 className="rounded-card bg-surface-muted relative aspect-[4/3] overflow-hidden"
               >
-                <Image
+                <RemoteImage
                   src={img.url}
                   alt={`${event.title[locale]} ${i + 1}`}
                   fill
                   sizes="(max-width: 640px) 50vw, 33vw"
-                  unoptimized
                   loading="lazy"
                   className="object-cover"
                 />
@@ -463,12 +461,11 @@ export function EventDetail({
               >
                 <div className="bg-surface-muted relative aspect-[16/9]">
                   {entry.image ? (
-                    <Image
+                    <RemoteImage
                       src={entry.image.url}
                       alt={entry.event.title[locale]}
                       fill
                       sizes="(max-width: 640px) 100vw, 33vw"
-                      unoptimized
                       loading="lazy"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />

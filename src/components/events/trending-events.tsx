@@ -1,10 +1,14 @@
-import Image from "next/image";
+import { RemoteImage } from "@/components/ui/remote-image";
 import Link from "next/link";
 import { Flame } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { City } from "@/data/cities";
-import type { EventCategory, EventOccurrence, SinoraEvent } from "@/data/events";
+import type {
+  EventCategory,
+  EventOccurrence,
+  SinoraEvent,
+} from "@/data/events";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { localizedPath } from "@/lib/navigation";
 
@@ -60,13 +64,13 @@ export function TrendingEvents({
   return (
     <section className="-mx-4 sm:mx-0">
       <header className="flex items-center gap-2 px-4 sm:px-0">
-        <Flame className="size-4 text-accent" />
-        <h2 className="text-base font-semibold tracking-tight text-foreground sm:text-lg">
+        <Flame className="text-accent size-4" />
+        <h2 className="text-foreground text-base font-semibold tracking-tight sm:text-lg">
           {ev.trendingTitle}
         </h2>
       </header>
 
-      <div className="mt-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 sm:px-0 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <div className="mt-3 flex snap-x snap-mandatory [scrollbar-width:none] gap-3 overflow-x-auto px-4 pb-3 [-webkit-overflow-scrolling:touch] sm:px-0 [&::-webkit-scrollbar]:hidden">
         {entries.map(({ event, occurrence }) => {
           const city = cityBySlug[event.citySlug];
           const image = imageBySlug[event.slug] ?? null;
@@ -76,14 +80,13 @@ export function TrendingEvents({
               href={localizedPath(`/events/${event.slug}`, locale)}
               className="group w-44 shrink-0 snap-start sm:w-52"
             >
-              <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-surface-muted">
+              <div className="bg-surface-muted relative aspect-[4/3] overflow-hidden rounded-xl">
                 {image ? (
-                  <Image
+                  <RemoteImage
                     src={image.url}
                     alt={event.title[locale]}
                     fill
                     sizes="(max-width: 640px) 45vw, 220px"
-                    unoptimized
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 ) : (
@@ -95,16 +98,16 @@ export function TrendingEvents({
                   </div>
                 )}
                 <span
-                  className={`absolute left-1.5 top-1.5 rounded-full px-1.5 py-0.5 text-[10px] font-medium ${categoryColor[event.category]}`}
+                  className={`absolute top-1.5 left-1.5 rounded-full px-1.5 py-0.5 text-[10px] font-medium ${categoryColor[event.category]}`}
                 >
                   {ev.categories[event.category]}
                 </span>
               </div>
               <div className="mt-2">
-                <div className="line-clamp-1 text-sm font-semibold text-foreground transition-colors group-hover:text-accent">
+                <div className="text-foreground group-hover:text-accent line-clamp-1 text-sm font-semibold transition-colors">
                   {event.title[locale]}
                 </div>
-                <div className="mt-0.5 line-clamp-1 text-xs text-muted">
+                <div className="text-muted mt-0.5 line-clamp-1 text-xs">
                   {city ? `${city.name[locale]} · ` : ""}
                   {formatShort(occurrence.start, occurrence.end, locale)}
                 </div>

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { RemoteImage } from "@/components/ui/remote-image";
 import Link from "next/link";
 import { Clock, MapPin, Sparkle, Star } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -46,25 +46,24 @@ export function ActivityCard({
   const shownBadges = activity.badges.slice(0, 2);
 
   return (
-    <article className="group overflow-hidden rounded-card border border-border bg-surface transition-colors hover:border-accent/40">
+    <article className="group rounded-card border-border bg-surface hover:border-accent/40 overflow-hidden border transition-colors">
       <Link href={href} className="block focus:outline-none">
         {/* Couverture : photo si dispo, sinon degrade de categorie + icone. */}
         <div
           className={`relative aspect-[16/10] bg-gradient-to-br ${gradient}`}
         >
           {image && (
-            <Image
+            <RemoteImage
               src={image.url}
               alt={activity.title[locale]}
               fill
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              unoptimized
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
           )}
           {!image && (
             <div
-              className="absolute inset-0 grid place-items-center text-foreground/40"
+              className="text-foreground/40 absolute inset-0 grid place-items-center"
               aria-hidden
             >
               <Icon className="size-12" />
@@ -74,13 +73,13 @@ export function ActivityCard({
           <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/40 to-transparent" />
 
           {/* Categorie en haut a gauche. */}
-          <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-background/85 px-2.5 py-1 text-xs font-medium text-foreground backdrop-blur">
+          <span className="bg-background/85 text-foreground absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium backdrop-blur">
             <span aria-hidden>{meta.emoji}</span>
             {a.categories[activity.category]}
           </span>
 
           {/* Score editorial en haut a droite. */}
-          <span className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-xs font-semibold text-accent-foreground">
+          <span className="bg-accent text-accent-foreground absolute top-3 right-3 inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold">
             <Sparkle className="size-3" />
             {score}
           </span>
@@ -90,13 +89,13 @@ export function ActivityCard({
           {/* Ville + note visiteurs. La note ne s'affiche que si l'activite
               a des avis : le tier generated n'en a pas et son signal qualite
               est porte par le score editorial (badge en couverture). */}
-          <div className="flex items-center justify-between gap-2 text-xs text-muted">
+          <div className="text-muted flex items-center justify-between gap-2 text-xs">
             <span className="inline-flex items-center gap-1">
               <MapPin className="size-3.5" />
               {cityName}
             </span>
             {activity.reviewCount > 0 && (
-              <span className="inline-flex items-center gap-1 text-foreground">
+              <span className="text-foreground inline-flex items-center gap-1">
                 <Star className="size-3.5 fill-amber-400 text-amber-400" />
                 {activity.rating.toFixed(1)}
                 <span className="text-muted">({activity.reviewCount})</span>
@@ -104,20 +103,20 @@ export function ActivityCard({
             )}
           </div>
 
-          <h3 className="mt-1.5 text-base font-semibold text-foreground transition-colors group-hover:text-accent">
+          <h3 className="text-foreground group-hover:text-accent mt-1.5 text-base font-semibold transition-colors">
             {activity.title[locale]}
           </h3>
-          <p className="mt-1 line-clamp-2 text-sm text-muted">
+          <p className="text-muted mt-1 line-clamp-2 text-sm">
             {activity.summary[locale]}
           </p>
 
           {/* Meta : duree + budget. */}
           <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
-            <span className="inline-flex items-center gap-1 rounded-full bg-surface-muted px-2 py-0.5 text-muted">
+            <span className="bg-surface-muted text-muted inline-flex items-center gap-1 rounded-full px-2 py-0.5">
               <Clock className="size-3" />
               {duration}
             </span>
-            <span className="inline-flex items-center gap-1 rounded-full bg-surface-muted px-2 py-0.5 text-muted">
+            <span className="bg-surface-muted text-muted inline-flex items-center gap-1 rounded-full px-2 py-0.5">
               {a.budgets[activity.budget]}
             </span>
           </div>
@@ -128,7 +127,7 @@ export function ActivityCard({
               {shownBadges.map((badge) => (
                 <span
                   key={badge}
-                  className="rounded-full bg-accent/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-accent"
+                  className="bg-accent/10 text-accent rounded-full px-2 py-0.5 text-[10px] font-semibold tracking-wide uppercase"
                 >
                   {a.badges[badge]}
                 </span>

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { RemoteImage } from "@/components/ui/remote-image";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { CityPOI, POICategory } from "@/data/cities";
@@ -28,10 +28,10 @@ export function CityPOIs({ pois, images, locale, dict }: Props) {
 
   return (
     <section id="city-pois">
-      <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+      <h2 className="text-foreground text-2xl font-semibold tracking-tight">
         {pi.title}
       </h2>
-      <p className="mt-2 text-sm text-muted">{pi.subtitle}</p>
+      <p className="text-muted mt-2 text-sm">{pi.subtitle}</p>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {pois.map((poi, idx) => {
@@ -40,31 +40,30 @@ export function CityPOIs({ pois, images, locale, dict }: Props) {
             <article
               key={poi.slug}
               id={`poi-${poi.slug}`}
-              className="overflow-hidden rounded-card border border-border bg-surface transition-colors hover:border-accent/40 target:border-accent target:shadow-lg"
+              className="rounded-card border-border bg-surface hover:border-accent/40 target:border-accent overflow-hidden border transition-colors target:shadow-lg"
             >
-              <div className="relative aspect-[4/3] bg-surface-muted">
+              <div className="bg-surface-muted relative aspect-[4/3]">
                 {img && (
-                  <Image
+                  <RemoteImage
                     src={img.url}
                     alt={poi.name[locale]}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     loading="lazy"
-                    unoptimized
                     className="object-cover"
                   />
                 )}
                 <span
-                  className={`absolute right-3 top-3 rounded-full px-2.5 py-1 text-xs font-medium ${categoryColor[poi.category]}`}
+                  className={`absolute top-3 right-3 rounded-full px-2.5 py-1 text-xs font-medium ${categoryColor[poi.category]}`}
                 >
                   {pi.categories[poi.category]}
                 </span>
               </div>
               <div className="p-4">
-                <h3 className="text-base font-semibold text-foreground">
+                <h3 className="text-foreground text-base font-semibold">
                   {poi.name[locale]}
                 </h3>
-                <p className="mt-1 text-sm text-muted line-clamp-2">
+                <p className="text-muted mt-1 line-clamp-2 text-sm">
                   {poi.description[locale]}
                 </p>
                 {poi.tags && poi.tags.length > 0 && (
@@ -72,7 +71,7 @@ export function CityPOIs({ pois, images, locale, dict }: Props) {
                     {poi.tags.map((tag, ti) => (
                       <span
                         key={ti}
-                        className="rounded-full bg-surface-muted px-2.5 py-0.5 text-xs text-foreground"
+                        className="bg-surface-muted text-foreground rounded-full px-2.5 py-0.5 text-xs"
                       >
                         {tag[locale]}
                       </span>

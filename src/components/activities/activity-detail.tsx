@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { RemoteImage } from "@/components/ui/remote-image";
 import Link from "next/link";
 import {
   AlertTriangle,
@@ -83,7 +83,7 @@ export function ActivityDetail({
       {/* Retour. */}
       <Link
         href={localizedPath("/activites", locale)}
-        className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-foreground"
+        className="text-muted hover:text-foreground inline-flex items-center gap-1.5 text-sm transition-colors"
       >
         <ArrowLeft className="size-4" />
         {d.backToList}
@@ -91,22 +91,21 @@ export function ActivityDetail({
 
       {/* Hero. */}
       <header
-        className={`relative overflow-hidden rounded-card bg-gradient-to-br ${gradient}`}
+        className={`rounded-card relative overflow-hidden bg-gradient-to-br ${gradient}`}
       >
         <div className="relative aspect-[21/9] min-h-[240px]">
           {cover ? (
-            <Image
-              src={cover.url}
+            <RemoteImage
+              src={cover.largeUrl ?? cover.url}
               alt={activity.title[locale]}
               fill
               sizes="100vw"
-              unoptimized
               priority
               className="object-cover"
             />
           ) : (
             <div
-              className="absolute inset-0 grid place-items-center text-foreground/30"
+              className="text-foreground/30 absolute inset-0 grid place-items-center"
               aria-hidden
             >
               <Icon className="size-20" />
@@ -116,19 +115,17 @@ export function ActivityDetail({
 
           <div className="absolute inset-x-0 bottom-0 p-5 sm:p-7">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-background/90 px-2.5 py-1 text-xs font-medium text-foreground backdrop-blur">
+              <span className="bg-background/90 text-foreground inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium backdrop-blur">
                 <span aria-hidden>{meta.emoji}</span>
                 {a.categories[activity.category]}
               </span>
-              <span className="inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-xs font-semibold text-accent-foreground">
+              <span className="bg-accent text-accent-foreground inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold">
                 <Sparkle className="size-3" />
                 {score}
-                <span className="font-normal opacity-80">
-                  / {d.scoreOutOf}
-                </span>
+                <span className="font-normal opacity-80">/ {d.scoreOutOf}</span>
               </span>
             </div>
-            <h1 className="mt-2 text-balance text-2xl font-semibold tracking-tight text-white sm:text-4xl">
+            <h1 className="mt-2 text-2xl font-semibold tracking-tight text-balance text-white sm:text-4xl">
               {activity.title[locale]}
             </h1>
             <div className="mt-1.5 flex flex-wrap items-center gap-3 text-sm text-white/85">
@@ -153,7 +150,7 @@ export function ActivityDetail({
           {activity.badges.map((badge) => (
             <span
               key={badge}
-              className="rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent"
+              className="bg-accent/10 text-accent rounded-full px-3 py-1 text-xs font-semibold"
             >
               {a.badges[badge]}
             </span>
@@ -183,11 +180,11 @@ export function ActivityDetail({
 
       {/* Resume + description longue. */}
       <section className="space-y-3">
-        <p className="text-pretty text-lg text-foreground">
+        <p className="text-foreground text-lg text-pretty">
           {activity.summary[locale]}
         </p>
         {activity.longDescription && (
-          <p className="text-pretty leading-relaxed text-muted">
+          <p className="text-muted leading-relaxed text-pretty">
             {activity.longDescription[locale]}
           </p>
         )}
@@ -195,18 +192,18 @@ export function ActivityDetail({
 
       {/* Pourquoi y aller : section editoriale, absente du tier generated. */}
       {im && im.whyGo.length > 0 && (
-        <section className="rounded-card border border-border bg-surface p-5">
-          <h2 className="flex items-center gap-2 text-lg font-semibold text-foreground">
-            <Sparkles className="size-5 text-accent" />
+        <section className="rounded-card border-border bg-surface border p-5">
+          <h2 className="text-foreground flex items-center gap-2 text-lg font-semibold">
+            <Sparkles className="text-accent size-5" />
             {d.whyGo}
           </h2>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             {im.whyGo.map((reason, i) => (
               <li
                 key={i}
-                className="flex gap-2 rounded-lg bg-background p-3 text-sm text-foreground"
+                className="bg-background text-foreground flex gap-2 rounded-lg p-3 text-sm"
               >
-                <Sparkle className="mt-0.5 size-4 shrink-0 text-accent" />
+                <Sparkle className="text-accent mt-0.5 size-4 shrink-0" />
                 {reason[locale]}
               </li>
             ))}
@@ -233,16 +230,16 @@ export function ActivityDetail({
             </Editorial>
           )}
           {im?.perfectFor && im.perfectFor.length > 0 && (
-            <div className="rounded-card border border-border bg-surface p-4">
-              <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-                <Heart className="size-4 text-accent" />
+            <div className="rounded-card border-border bg-surface border p-4">
+              <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
+                <Heart className="text-accent size-4" />
                 {d.perfectFor}
               </h3>
               <div className="mt-2 flex flex-wrap gap-1.5">
                 {im.perfectFor.map((p, i) => (
                   <span
                     key={i}
-                    className="rounded-full bg-surface-muted px-2.5 py-1 text-xs text-foreground"
+                    className="bg-surface-muted text-foreground rounded-full px-2.5 py-1 text-xs"
                   >
                     {p[locale]}
                   </span>
@@ -252,13 +249,13 @@ export function ActivityDetail({
           )}
           {im?.avoid && im.avoid.length > 0 && (
             <div className="rounded-card border border-amber-500/30 bg-amber-500/5 p-4">
-              <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
+              <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
                 <AlertTriangle className="size-4 text-amber-500" />
                 {d.avoid}
               </h3>
               <ul className="mt-2 space-y-1.5">
                 {im.avoid.map((item, i) => (
-                  <li key={i} className="text-sm text-muted">
+                  <li key={i} className="text-muted text-sm">
                     {item[locale]}
                   </li>
                 ))}
@@ -268,15 +265,15 @@ export function ActivityDetail({
           {/* Note de provenance pour le tier generated : transparence sur
               l'origine ouverte de la fiche. */}
           {activity.source === "generated" && (
-            <p className="rounded-card border border-border bg-surface-muted p-3 text-xs text-muted">
+            <p className="rounded-card border-border bg-surface-muted text-muted border p-3 text-xs">
               {d.generatedNote}
             </p>
           )}
         </div>
 
         {/* Infos pratiques. */}
-        <aside className="space-y-3 rounded-card border border-border bg-surface p-4">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">
+        <aside className="rounded-card border-border bg-surface space-y-3 border p-4">
+          <h2 className="text-muted text-sm font-semibold tracking-wide uppercase">
             {d.practical}
           </h2>
           {activity.openingHours && (
@@ -301,14 +298,15 @@ export function ActivityDetail({
             {seasons}
           </Practical>
           <Practical icon={Users} label={d.setting}>
-            {a.settings[activity.setting]} · {a.touristLevels[activity.touristLevel]}
+            {a.settings[activity.setting]} ·{" "}
+            {a.touristLevels[activity.touristLevel]}
           </Practical>
           {activity.accessibility?.notes && (
             <Practical icon={Heart} label={d.accessibility}>
               {activity.accessibility.notes[locale]}
             </Practical>
           )}
-          <div className="space-y-2 border-t border-border pt-3">
+          <div className="border-border space-y-2 border-t pt-3">
             <MapNavigationMenu
               place={{
                 name: activity.title[locale],
@@ -322,7 +320,7 @@ export function ActivityDetail({
             />
             <Link
               href={plannerHref}
-              className="flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-3 py-2.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+              className="bg-accent text-accent-foreground hover:bg-accent/90 flex w-full items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors"
             >
               <Compass className="size-4" />
               {d.planTrip}
@@ -335,14 +333,14 @@ export function ActivityDetail({
       {(activity.localEtiquette || activity.warnings) && (
         <section className="grid gap-3 sm:grid-cols-2">
           {activity.localEtiquette && activity.localEtiquette.length > 0 && (
-            <div className="rounded-card border border-border bg-surface p-4">
-              <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-                <ScrollText className="size-4 text-accent" />
+            <div className="rounded-card border-border bg-surface border p-4">
+              <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
+                <ScrollText className="text-accent size-4" />
                 {d.etiquette}
               </h3>
               <ul className="mt-2 space-y-1.5">
                 {activity.localEtiquette.map((item, i) => (
-                  <li key={i} className="text-sm text-muted">
+                  <li key={i} className="text-muted text-sm">
                     {item[locale]}
                   </li>
                 ))}
@@ -351,13 +349,13 @@ export function ActivityDetail({
           )}
           {activity.warnings && activity.warnings.length > 0 && (
             <div className="rounded-card border border-amber-500/30 bg-amber-500/5 p-4">
-              <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
+              <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
                 <AlertTriangle className="size-4 text-amber-500" />
                 {d.warnings}
               </h3>
               <ul className="mt-2 space-y-1.5">
                 {activity.warnings.map((item, i) => (
-                  <li key={i} className="text-sm text-muted">
+                  <li key={i} className="text-muted text-sm">
                     {item[locale]}
                   </li>
                 ))}
@@ -370,17 +368,15 @@ export function ActivityDetail({
       {/* Avis. */}
       {activity.reviews && activity.reviews.length > 0 && (
         <section>
-          <h2 className="text-lg font-semibold text-foreground">
-            {d.reviews}
-          </h2>
+          <h2 className="text-foreground text-lg font-semibold">{d.reviews}</h2>
           <div className="mt-3 space-y-3">
             {activity.reviews.map((review) => (
               <article
                 key={review.id}
-                className="rounded-card border border-border bg-surface p-4"
+                className="rounded-card border-border bg-surface border p-4"
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-sm font-semibold text-foreground">
+                  <span className="text-foreground text-sm font-semibold">
                     {review.author}
                   </span>
                   <span className="inline-flex items-center gap-1 text-sm">
@@ -388,21 +384,19 @@ export function ActivityDetail({
                     {review.rating}
                   </span>
                 </div>
-                <p className="mt-1 text-sm font-medium text-accent">
+                <p className="text-accent mt-1 text-sm font-medium">
                   {review.highlight[locale]}
                 </p>
-                <p className="mt-1 text-sm text-muted">
-                  {review.body[locale]}
-                </p>
+                <p className="text-muted mt-1 text-sm">{review.body[locale]}</p>
                 {review.crowdInsight && (
-                  <p className="mt-2 flex gap-1.5 text-xs text-muted">
-                    <Users className="size-3.5 shrink-0 text-accent" />
+                  <p className="text-muted mt-2 flex gap-1.5 text-xs">
+                    <Users className="text-accent size-3.5 shrink-0" />
                     {review.crowdInsight[locale]}
                   </p>
                 )}
                 {review.localTip && (
-                  <p className="mt-1 flex gap-1.5 text-xs text-muted">
-                    <Lightbulb className="size-3.5 shrink-0 text-accent" />
+                  <p className="text-muted mt-1 flex gap-1.5 text-xs">
+                    <Lightbulb className="text-accent size-3.5 shrink-0" />
                     {review.localTip[locale]}
                   </p>
                 )}
@@ -415,21 +409,18 @@ export function ActivityDetail({
       {/* Galerie. */}
       {gallery.length > 0 && (
         <section>
-          <h2 className="text-lg font-semibold text-foreground">
-            {d.gallery}
-          </h2>
+          <h2 className="text-foreground text-lg font-semibold">{d.gallery}</h2>
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
             {gallery.map((img, i) => (
               <div
                 key={i}
-                className="relative aspect-[4/3] overflow-hidden rounded-card bg-surface-muted"
+                className="rounded-card bg-surface-muted relative aspect-[4/3] overflow-hidden"
               >
-                <Image
+                <RemoteImage
                   src={img.url}
                   alt={`${activity.title[locale]} ${i + 1}`}
                   fill
                   sizes="(max-width: 640px) 50vw, 33vw"
-                  unoptimized
                   className="object-cover"
                 />
               </div>
@@ -441,9 +432,7 @@ export function ActivityDetail({
       {/* Activites liees. */}
       {related.length > 0 && (
         <section>
-          <h2 className="text-lg font-semibold text-foreground">
-            {d.related}
-          </h2>
+          <h2 className="text-foreground text-lg font-semibold">{d.related}</h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((entry) => (
               <ActivityCard
@@ -474,12 +463,12 @@ function Fact({
   value: string;
 }) {
   return (
-    <div className="rounded-card border border-border bg-surface p-3">
-      <div className="flex items-center gap-1.5 text-xs uppercase tracking-wide text-muted">
+    <div className="rounded-card border-border bg-surface border p-3">
+      <div className="text-muted flex items-center gap-1.5 text-xs tracking-wide uppercase">
         <Icon className="size-3.5" />
         {label}
       </div>
-      <div className="mt-1 text-sm font-semibold text-foreground">{value}</div>
+      <div className="text-foreground mt-1 text-sm font-semibold">{value}</div>
     </div>
   );
 }
@@ -504,11 +493,11 @@ function Editorial({
           : "border-border bg-surface"
       }`}
     >
-      <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-        <Icon className="size-4 text-accent" />
+      <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
+        <Icon className="text-accent size-4" />
         {title}
       </h3>
-      <p className="mt-1.5 text-sm leading-relaxed text-muted">{children}</p>
+      <p className="text-muted mt-1.5 text-sm leading-relaxed">{children}</p>
     </div>
   );
 }
@@ -524,12 +513,12 @@ function Practical({
   children: React.ReactNode;
 }) {
   return (
-    <div className="border-t border-border pt-2.5 first-of-type:border-t-0 first-of-type:pt-0">
-      <div className="flex items-center gap-1.5 text-xs font-medium uppercase tracking-wide text-muted">
+    <div className="border-border border-t pt-2.5 first-of-type:border-t-0 first-of-type:pt-0">
+      <div className="text-muted flex items-center gap-1.5 text-xs font-medium tracking-wide uppercase">
         <Icon className="size-3.5" />
         {label}
       </div>
-      <p className="mt-0.5 text-sm text-foreground">{children}</p>
+      <p className="text-foreground mt-0.5 text-sm">{children}</p>
     </div>
   );
 }

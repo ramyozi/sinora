@@ -1,5 +1,6 @@
 import "server-only";
 import { fetchJson } from "../fetch-json";
+import { wikimediaThumb } from "@/lib/wikimedia";
 
 const BASE = "https://en.wikipedia.org/api/rest_v1/page/media-list";
 
@@ -7,7 +8,7 @@ const BASE = "https://en.wikipedia.org/api/rest_v1/page/media-list";
 const REVALIDATE_SECONDS = 60 * 60 * 24 * 7;
 
 export interface WikiGalleryImage {
-  /** URL pleine resolution. */
+  /** Vignette de 960 px de large. */
   url: string;
   /** Legende fournie par Wikipedia (en anglais). */
   caption?: string;
@@ -81,7 +82,7 @@ export async function getWikiGallery(
         continue;
       }
       images.push({
-        url: src,
+        url: wikimediaThumb(src, 960),
         caption: captionText(item.caption),
         filename,
       });

@@ -11,6 +11,7 @@ import {
 } from "@/data/activities";
 import {
   getWikiLeadImage,
+  imageFromUrl,
   type WikiLeadImage,
 } from "@/lib/api/providers/wiki-image";
 import type { Activity } from "@/data/activities";
@@ -19,16 +20,12 @@ import { ActivityDetail } from "@/components/activities/activity-detail";
 
 // Resout l'image de couverture d'une activite : URL deja resolue pour le
 // tier generated, sinon image en tete d'article Wikipedia pour le curated.
-async function resolveCover(
-  activity: Activity,
-): Promise<WikiLeadImage | null> {
+async function resolveCover(activity: Activity): Promise<WikiLeadImage | null> {
   if (activity.coverImageUrl) {
-    return {
-      url: activity.coverImageUrl,
-      width: 0,
-      height: 0,
-      articleUrl: activity.coverImageAttribution ?? "",
-    };
+    return imageFromUrl(
+      activity.coverImageUrl,
+      activity.coverImageAttribution ?? "",
+    );
   }
   if (activity.coverWikiTitle) {
     return getWikiLeadImage(activity.coverWikiTitle);
@@ -80,8 +77,8 @@ export default async function ActivityPage({
     resolveCover(activity),
     ...(activity.galleryWikiTitles ?? []).map((t) => getWikiLeadImage(t)),
   ]);
-  const galleryImages = gallery.filter(
-    (img): img is NonNullable<typeof img> => Boolean(img),
+  const galleryImages = gallery.filter((img): img is NonNullable<typeof img> =>
+    Boolean(img),
   );
 
   // Activites liees + leurs images / scores.

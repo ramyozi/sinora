@@ -8,7 +8,7 @@ import {
   getAllActivities,
   sortByEditorialScore,
 } from "@/data/activities";
-import { getWikiLeadImage } from "@/lib/api/providers/wiki-image";
+import { getWikiLeadImage, imageFromUrl } from "@/lib/api/providers/wiki-image";
 import { Container } from "@/components/ui/container";
 import {
   ActivitiesExplorer,
@@ -56,12 +56,10 @@ export default async function ActivitiesPage({
   const images = await Promise.all(
     ranked.map(async (activity) => {
       if (activity.coverImageUrl) {
-        return {
-          url: activity.coverImageUrl,
-          width: 0,
-          height: 0,
-          articleUrl: activity.coverImageAttribution ?? "",
-        };
+        return imageFromUrl(
+          activity.coverImageUrl,
+          activity.coverImageAttribution ?? "",
+        );
       }
       if (activity.coverWikiTitle) {
         return getWikiLeadImage(activity.coverWikiTitle);
@@ -95,13 +93,13 @@ export default async function ActivitiesPage({
   return (
     <Container className="py-6 sm:py-14">
       <header className="max-w-2xl">
-        <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-muted">
+        <span className="border-border bg-surface text-muted inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium">
           {entries.length} {dict.activities.countLabel}
         </span>
-        <h1 className="mt-3 text-balance text-3xl font-semibold tracking-tight text-foreground sm:mt-4 sm:text-5xl">
+        <h1 className="text-foreground mt-3 text-3xl font-semibold tracking-tight text-balance sm:mt-4 sm:text-5xl">
           {heroTitle}
         </h1>
-        <p className="mt-3 text-pretty text-muted">
+        <p className="text-muted mt-3 text-pretty">
           {dict.activities.subtitle}
         </p>
       </header>

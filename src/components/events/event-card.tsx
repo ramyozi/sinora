@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { RemoteImage } from "@/components/ui/remote-image";
 import Link from "next/link";
 import {
   BadgeCheck,
@@ -98,12 +98,11 @@ export function EventCard({
         className="bg-surface-muted relative block aspect-[16/9]"
       >
         {image ? (
-          <Image
+          <RemoteImage
             src={image.url}
             alt={event.title[locale]}
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-            unoptimized
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
         ) : (

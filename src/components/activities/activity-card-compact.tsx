@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { RemoteImage } from "@/components/ui/remote-image";
 import Link from "next/link";
 import { Clock, MapPin, Sparkle } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -44,24 +44,23 @@ export function ActivityCardCompact({
   return (
     <Link
       href={href}
-      className="group flex gap-3 rounded-card border border-border bg-surface p-2 transition-colors hover:border-accent/40"
+      className="group rounded-card border-border bg-surface hover:border-accent/40 flex gap-3 border p-2 transition-colors"
     >
       {/* Miniature : carre, degrade de categorie en repli. */}
       <div
         className={`relative aspect-square w-24 shrink-0 overflow-hidden rounded-lg bg-gradient-to-br ${gradient} sm:w-28`}
       >
         {image ? (
-          <Image
+          <RemoteImage
             src={image.url}
             alt={activity.title[locale]}
             fill
             sizes="(max-width: 640px) 96px, 112px"
-            unoptimized
             className="object-cover"
           />
         ) : (
           <div
-            className="absolute inset-0 grid place-items-center text-foreground/40"
+            className="text-foreground/40 absolute inset-0 grid place-items-center"
             aria-hidden
           >
             <Icon className="size-6" />
@@ -72,22 +71,22 @@ export function ActivityCardCompact({
       {/* Contenu condense. */}
       <div className="flex min-w-0 flex-1 flex-col py-0.5">
         <div className="flex items-start justify-between gap-2">
-          <h3 className="line-clamp-1 text-sm font-semibold text-foreground transition-colors group-hover:text-accent">
+          <h3 className="text-foreground group-hover:text-accent line-clamp-1 text-sm font-semibold transition-colors">
             {activity.title[locale]}
           </h3>
-          <span className="inline-flex shrink-0 items-center gap-0.5 rounded-full bg-accent/10 px-1.5 py-0.5 text-[10px] font-bold text-accent">
+          <span className="bg-accent/10 text-accent inline-flex shrink-0 items-center gap-0.5 rounded-full px-1.5 py-0.5 text-[10px] font-bold">
             <Sparkle className="size-2.5" />
             {score}
           </span>
         </div>
-        <div className="mt-0.5 flex items-center gap-2 text-[11px] text-muted">
+        <div className="text-muted mt-0.5 flex items-center gap-2 text-[11px]">
           <span aria-hidden>{meta.emoji}</span>
           <span className="truncate">{a.categories[activity.category]}</span>
         </div>
-        <p className="mt-1 line-clamp-2 text-xs text-muted">
+        <p className="text-muted mt-1 line-clamp-2 text-xs">
           {activity.summary[locale]}
         </p>
-        <div className="mt-auto flex flex-wrap items-center gap-x-2 gap-y-1 pt-1.5 text-[11px] text-muted">
+        <div className="text-muted mt-auto flex flex-wrap items-center gap-x-2 gap-y-1 pt-1.5 text-[11px]">
           <span className="inline-flex items-center gap-0.5">
             <MapPin className="size-3" />
             {cityName}

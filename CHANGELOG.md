@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- Photos : les vignettes Wikimedia remplacent les fichiers originaux (plusieurs Mo chacun). Plus aucune image cassée sur les pages Événements, Activités et villes, et le poids des images est divisé par dix (52 Mo à 4,8 Mo sur le calendrier). Une image qui ne charge pas laisse place au fond de la carte au lieu de son texte alternatif.
+
 ## [0.4.0] - 2027-01-27
 
 Stabilisation et catalogue enrichi : un événement à proposer chaque mois à Pékin et Shanghai, des pistes quand une recherche ne donne rien, et des tests de bout en bout qui bloquent les régressions avant la production.

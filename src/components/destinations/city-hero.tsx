@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { RemoteImage } from "@/components/ui/remote-image";
 import Link from "next/link";
 import { ArrowLeft, Sparkles } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -26,18 +26,17 @@ export function CityHero({
     <header className="relative overflow-hidden" data-city-hero>
       {image ? (
         <>
-          <Image
-            src={image.url}
+          <RemoteImage
+            src={image.largeUrl ?? image.url}
             alt={city.name[locale]}
             fill
             priority
             sizes="100vw"
-            unoptimized
             className="-z-10 object-cover"
           />
           <div
             aria-hidden
-            className="absolute inset-0 -z-10 bg-gradient-to-t from-background via-background/70 to-background/20"
+            className="from-background via-background/70 to-background/20 absolute inset-0 -z-10 bg-gradient-to-t"
           />
         </>
       ) : (
@@ -52,19 +51,19 @@ export function CityHero({
       >
         <Link
           href={localizedPath("/destinations", locale)}
-          className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-foreground"
+          className="text-muted hover:text-foreground inline-flex items-center gap-1.5 text-sm transition-colors"
         >
           <ArrowLeft className="size-4" />
           {dict.destinations.back}
         </Link>
 
-        <span className="mt-6 inline-block rounded-full bg-background/85 px-3 py-1 text-xs font-medium text-foreground backdrop-blur">
+        <span className="bg-background/85 text-foreground mt-6 inline-block rounded-full px-3 py-1 text-xs font-medium backdrop-blur">
           {dict.labels.regions[city.region]}
         </span>
-        <h1 className="mt-3 text-balance text-4xl font-semibold tracking-tight text-foreground sm:text-6xl">
+        <h1 className="text-foreground mt-3 text-4xl font-semibold tracking-tight text-balance sm:text-6xl">
           {city.name[locale]}
         </h1>
-        <p className="mt-2 text-pretty text-lg text-foreground/80">
+        <p className="text-foreground/80 mt-2 text-lg text-pretty">
           {city.tagline[locale]}
         </p>
 
@@ -84,7 +83,7 @@ export function CityHero({
           href={image.articleUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="absolute bottom-3 right-3 rounded-full bg-background/70 px-2.5 py-1 text-xs text-muted backdrop-blur transition-colors hover:text-foreground"
+          className="bg-background/70 text-muted hover:text-foreground absolute right-3 bottom-3 rounded-full px-2.5 py-1 text-xs backdrop-blur transition-colors"
         >
           {dict.destinations.imageCredit}
         </a>

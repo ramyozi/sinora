@@ -22,6 +22,7 @@ import { CityStickyCTA } from "@/components/destinations/city-sticky-cta";
 import { AirQualityCard } from "@/components/destinations/air-quality-card";
 import { LazyCityMap } from "@/components/destinations/lazy-city-map";
 import { WeatherCard } from "@/components/destinations/weather-card";
+import { ClimateChart } from "@/components/destinations/climate-chart";
 
 // L'ensemble des villes est connu : pas de route dynamique au-delà.
 export const dynamicParams = false;
@@ -92,6 +93,13 @@ export default async function CityPage({
         <WeatherCard weather={weather} locale={locale} dict={dict} />
 
         <AirQualityCard aqi={aqi} dict={dict} />
+
+        <ClimateChart
+          city={city}
+          locale={locale}
+          dict={dict}
+          currentMonth={new Date().getMonth()}
+        />
 
         <section>
           <h2 className="text-foreground mb-6 text-2xl font-semibold tracking-tight">

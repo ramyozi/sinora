@@ -352,6 +352,22 @@
       "allTags": "Tous les thèmes",
       "reset": "Réinitialiser",
       "noResults": "Aucune ville ne correspond à ces critères."
+    },
+    "climate": {
+      "title": "Climat mois par mois",
+      "subtitle": "Moyennes {period} : températures maximales et minimales du jour, pluie du mois.",
+      "best": "Saison conseillée",
+      "now": "Ce mois-ci",
+      "legendTemp": "Max. et min. du jour",
+      "legendRain": "Pluie (mm par mois)",
+      "tableCaption": "Climat moyen à {city}, mois par mois",
+      "colMonth": "Mois",
+      "colMax": "Maximale",
+      "colMin": "Minimale",
+      "colRain": "Pluie",
+      "colRainDays": "Jours de pluie",
+      "rainUnit": "Pluie en millimètres par mois.",
+      "source": "Données : Open-Meteo, archive ERA5"
     }
   },
   "labels": {
@@ -1391,6 +1407,16 @@
         "heading": "Programme",
         "events": "Événements pendant le voyage",
         "printedFrom": "Imprimé depuis Sinora"
+      },
+      "climate": {
+        "title": "Climat attendu",
+        "subtitle": "Moyennes des dix dernières années pour vos dates. La météo réelle peut s'en écarter.",
+        "line": "{month} : {min}° à {max}°, {days} j. de pluie",
+        "hints": {
+          "cold": "Matins froids : prévoir des vêtements chauds",
+          "hot": "Chaleur : vêtements légers et protection solaire",
+          "rainy": "Pluie fréquente : imperméable ou parapluie"
+        }
       }
     },
     "nextTrip": {

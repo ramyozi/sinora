@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Ajouté
 
+- Climat : chaque page ville montre le climat mois par mois (maximales, minimales, pluie, jours de pluie), avec la saison conseillée et le mois en cours. La page d'un voyage annonce le climat attendu pour ses dates, ville par ville, avec un conseil (matins froids, chaleur, pluie fréquente). Moyennes 2016-2025 de l'archive Open-Meteo.
 - Partage : un lien vers un événement, une ville ou une activité montre sa photo dans l'aperçu (WhatsApp, LinkedIn, iMessage…), au lieu de l'image générique du site.
 
 ## [1.2.1] - 2027-07-16

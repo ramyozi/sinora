@@ -1,0 +1,37 @@
+name: Normales climatiques
+
+# Recalcule src/data/cities/climate.json depuis l'archive Open-Meteo (quota
+# par adresse IP : on le fait ici plutôt qu'en local). Le fichier produit est
+# joint à l'exécution, à reprendre dans une PR. À lancer quand une ville est
+# ajoutée ou une fois par an.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: climate
+  cancel-in-progress: true
+
+jobs:
+  climate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm data:climate
+        timeout-minutes: 100
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: climate
+          path: src/data/cities/climate.json

@@ -352,6 +352,22 @@
       "allTags": "All themes",
       "reset": "Reset",
       "noResults": "No city matches these filters."
+    },
+    "climate": {
+      "title": "Climate month by month",
+      "subtitle": "Averages {period}: daily highs and lows, monthly rainfall.",
+      "best": "Recommended season",
+      "now": "This month",
+      "legendTemp": "Daily high and low",
+      "legendRain": "Rain (mm per month)",
+      "tableCaption": "Average climate in {city}, month by month",
+      "colMonth": "Month",
+      "colMax": "High",
+      "colMin": "Low",
+      "colRain": "Rain",
+      "colRainDays": "Rainy days",
+      "rainUnit": "Rainfall in millimetres per month.",
+      "source": "Data: Open-Meteo, ERA5 archive"
     }
   },
   "labels": {
@@ -1391,6 +1407,16 @@
         "heading": "Itinerary",
         "events": "Events during the trip",
         "printedFrom": "Printed from Sinora"
+      },
+      "climate": {
+        "title": "Expected climate",
+        "subtitle": "Averages over the last ten years for your dates. Actual weather may differ.",
+        "line": "{month}: {min}° to {max}°, {days} rainy days",
+        "hints": {
+          "cold": "Cold mornings: pack warm clothes",
+          "hot": "Heat: light clothes and sun protection",
+          "rainy": "Frequent rain: raincoat or umbrella"
+        }
       }
     },
     "nextTrip": {

@@ -18,7 +18,8 @@
     "test:e2e": "playwright test",
     "test:lighthouse": "lhci autorun --config=lighthouserc.json && lhci autorun --config=lighthouserc.mobile.json",
     "data:estimated": "tsx --tsconfig tsconfig.json scripts/estimated-dates.mts",
-    "data:wiki": "tsx --tsconfig tsconfig.json scripts/check-wiki-titles.mts"
+    "data:wiki": "tsx --tsconfig tsconfig.json scripts/check-wiki-titles.mts",
+    "data:climate": "tsx --tsconfig tsconfig.json scripts/generate-climate.mts"
   },
   "dependencies": {
     "clsx": "^2.1.1",

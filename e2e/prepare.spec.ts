@@ -1,0 +1,23 @@
+import { expect, test } from "@playwright/test";
+
+test.describe("outils de préparation", () => {
+  test("le vérificateur de visa répond selon la nationalité", async ({
+    page,
+  }) => {
+    await page.goto("/fr/preparer/visa");
+    const result = page.locator("[aria-live=polite]").first();
+    await expect(result).toContainText("Pas de visa nécessaire");
+
+    await page.getByLabel("Nationalité (passeport)").selectOption("DZ");
+    await expect(result).toContainText("Visa L nécessaire");
+
+    await page.getByLabel("Nationalité (passeport)").selectOption("US");
+    await page.getByLabel("Je repars vers un pays tiers").check();
+    await page.getByLabel("Durée du séjour en Chine continentale").fill("8");
+    await expect(result).toContainText("Transit 240 h possible");
+
+    await page.getByLabel("Nationalité (passeport)").selectOption("FR");
+    await page.getByRole("radio", { name: "Études" }).check({ force: true });
+    await expect(result).toContainText("Visa X nécessaire");
+  });
+});

@@ -5,6 +5,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Visa : vérificateur « Ai-je besoin d'un visa ? ». Selon la nationalité, la durée, le motif et l'itinéraire, il répond : sans visa pendant 30 jours, transit 240 h, ou visa nécessaire avec son type.
+
+### Corrigé
+
+- Visa : règles mises à jour. L'exemption de 30 jours couvre 49 pays jusqu'au 31 décembre 2028 (la page annonçait « 38+ pays »), le transit 240 h 57 pays (au lieu de 54) et Hainan 61 (au lieu de 59). Ajout du visa Q (visite familiale).
+
 ## [1.1.1] - 2027-06-08
 
 ### Ajouté

@@ -918,7 +918,7 @@
         "description": "Visa categories, exemptions (240-hour transit, waivers), documents to prepare and common pitfalls."
       },
       "exemptionsTitle": "Can you skip the visa?",
-      "exemptionsSubtitle": "Several recent exemptions make short stays much easier.",
+      "exemptionsSubtitle": "30-day waiver, 240-hour transit, Hainan: when you don't need a visa.",
       "typesTitle": "If a visa is required",
       "typesSubtitle": "The main Chinese visa categories.",
       "documentsTitle": "Documents to gather",
@@ -929,7 +929,59 @@
       "eligibility": "Eligibility",
       "purpose": "Purpose",
       "note": "Note",
-      "verifyDisclaimer": "Rules evolve: verify with your consulate before leaving."
+      "verifyDisclaimer": "Rules in force since the announcement of 1 December 2026. Border control has the final say: check before booking.",
+      "checker": {
+        "title": "Do I need a visa?",
+        "subtitle": "An instant answer based on your passport, length of stay and purpose.",
+        "nationality": "Nationality (passport)",
+        "otherNationality": "Other nationality",
+        "days": "Length of stay in mainland China",
+        "daysUnit": "days",
+        "fewerDays": "One day less",
+        "moreDays": "One day more",
+        "purpose": "Purpose",
+        "purposes": {
+          "tourism": "Tourism",
+          "business": "Business",
+          "family": "Family",
+          "transit": "Transit",
+          "study": "Study",
+          "work": "Work"
+        },
+        "onward": "I'm continuing to a third country",
+        "onwardHint": "For example Paris → Beijing → Tokyo. A round trip back to where you came from does not count.",
+        "results": {
+          "visaFree30": {
+            "title": "No visa needed",
+            "detail": "30-day visa waiver for your nationality, in force until {date}.",
+            "passport": "Bring a passport valid for at least 6 months and proof of departure (return or onward ticket)."
+          },
+          "transit240": {
+            "title": "240-hour transit possible",
+            "detail": "Up to 10 days without a visa, provided you hold a confirmed ticket to a third country. Your stay is limited to the permitted provinces around the entry port.",
+            "ports": "65 entry ports qualify, including Beijing, Shanghai, Guangzhou, Chengdu and Xi'an. Tell the airline and border control you are transiting."
+          },
+          "visaRequired": {
+            "title": "{type} visa required",
+            "reasons": {
+              "purpose": "Study and work always require a visa, whatever the length.",
+              "tooLong": "Your stay is longer than the 30-day waiver, so you need a visa matching its purpose.",
+              "noExemption": "Your nationality is covered by neither the 30-day waiver nor the 240-hour transit.",
+              "transitConditions": "Visa-free transit requires onward travel to a third country and a stay of 10 days or less."
+            },
+            "next": "Apply 10 to 15 working days before departure, earlier in peak season.",
+            "cta": "See the documents to prepare"
+          },
+          "unknown": {
+            "title": "Check for your nationality",
+            "detail": "49 countries get a 30-day waiver and 57 can use the 240-hour transit. Check whether your country is on the official lists below, or ask the consulate."
+          }
+        },
+        "hongKong": "Hong Kong and Macao have their own entry rules; check them separately.",
+        "sources": "Sources:",
+        "sourceMfa": "Ministry of Foreign Affairs",
+        "sourceNia": "National Immigration Administration"
+      }
     },
     "modules": {
       "visa": {

@@ -918,7 +918,7 @@
         "description": "Types de visa, exemptions (transit 240 h, exonérations), documents à préparer et erreurs fréquentes."
       },
       "exemptionsTitle": "Pouvez-vous éviter le visa ?",
-      "exemptionsSubtitle": "Plusieurs exemptions récentes facilitent grandement les courts séjours.",
+      "exemptionsSubtitle": "Exemption de 30 jours, transit 240 h, Hainan : les cas où le visa n'est pas nécessaire.",
       "typesTitle": "Si un visa est nécessaire",
       "typesSubtitle": "Les principales catégories de visas chinois.",
       "documentsTitle": "Documents à préparer",
@@ -929,7 +929,59 @@
       "eligibility": "Éligibilité",
       "purpose": "Motif",
       "note": "Note",
-      "verifyDisclaimer": "Les règles évoluent : vérifier auprès du consulat avant départ."
+      "verifyDisclaimer": "Règles en vigueur depuis l'annonce du 1er décembre 2026. La décision finale revient au contrôle frontière : vérifiez avant de réserver.",
+      "checker": {
+        "title": "Ai-je besoin d'un visa ?",
+        "subtitle": "Réponse immédiate selon votre passeport, la durée et le motif du séjour.",
+        "nationality": "Nationalité (passeport)",
+        "otherNationality": "Autre nationalité",
+        "days": "Durée du séjour en Chine continentale",
+        "daysUnit": "jours",
+        "fewerDays": "Un jour de moins",
+        "moreDays": "Un jour de plus",
+        "purpose": "Motif",
+        "purposes": {
+          "tourism": "Tourisme",
+          "business": "Affaires",
+          "family": "Famille",
+          "transit": "Transit",
+          "study": "Études",
+          "work": "Travail"
+        },
+        "onward": "Je repars vers un pays tiers",
+        "onwardHint": "Par exemple Paris → Pékin → Tokyo. Un aller-retour vers votre pays de départ ne compte pas.",
+        "results": {
+          "visaFree30": {
+            "title": "Pas de visa nécessaire",
+            "detail": "Exemption de 30 jours pour votre nationalité, en vigueur jusqu'au {date}.",
+            "passport": "Prévoyez un passeport valide au moins 6 mois et un justificatif de sortie (billet retour ou suite du voyage)."
+          },
+          "transit240": {
+            "title": "Transit 240 h possible",
+            "detail": "Jusqu'à 10 jours sans visa, à condition d'avoir un billet confirmé vers un pays tiers. Le séjour est limité aux provinces autorisées autour du port d'entrée.",
+            "ports": "65 ports d'entrée y donnent droit, dont Pékin, Shanghai, Canton, Chengdu et Xi'an. Annoncez le transit à la compagnie et au contrôle frontière."
+          },
+          "visaRequired": {
+            "title": "Visa {type} nécessaire",
+            "reasons": {
+              "purpose": "Études et travail demandent toujours un visa, quelle que soit la durée.",
+              "tooLong": "Votre séjour dépasse les 30 jours de l'exemption : il faut un visa adapté au motif.",
+              "noExemption": "Votre nationalité ne bénéficie ni de l'exemption de 30 jours ni du transit 240 h.",
+              "transitConditions": "Le transit sans visa demande une sortie vers un pays tiers et un séjour de 10 jours au plus."
+            },
+            "next": "Déposez la demande 10 à 15 jours ouvrés avant le départ, plus tôt en haute saison.",
+            "cta": "Voir les documents à préparer"
+          },
+          "unknown": {
+            "title": "À vérifier pour votre nationalité",
+            "detail": "49 pays sont exemptés pour 30 jours et 57 peuvent transiter 240 h. Vérifiez si votre pays figure sur les listes officielles ci-dessous, ou auprès du consulat."
+          }
+        },
+        "hongKong": "Hong Kong et Macao appliquent leurs propres règles d'entrée, à vérifier séparément.",
+        "sources": "Sources :",
+        "sourceMfa": "ministère des Affaires étrangères",
+        "sourceNia": "Administration de l'immigration"
+      }
     },
     "modules": {
       "visa": {

@@ -918,7 +918,7 @@
         "description": "签证类型、免签政策(240 小时过境、单方面免签)、所需材料与常见错误。"
       },
       "exemptionsTitle": "是否可以免签?",
-      "exemptionsSubtitle": "多项新近免签政策让短期出行大幅便利。",
+      "exemptionsSubtitle": "30 天免签、240 小时过境免签、海南免签:无需签证的情形。",
       "typesTitle": "若需办理签证",
       "typesSubtitle": "主要的中国签证类别。",
       "documentsTitle": "所需材料",
@@ -929,7 +929,59 @@
       "eligibility": "适用范围",
       "purpose": "用途",
       "note": "提示",
-      "verifyDisclaimer": "政策不断更新,出行前请向领事馆确认。"
+      "verifyDisclaimer": "以 2026 年 12 月 1 日公布的政策为准。最终以边检为准,预订前请再次确认。",
+      "checker": {
+        "title": "我需要签证吗?",
+        "subtitle": "根据护照、停留时长和来华事由即时判断。",
+        "nationality": "国籍(护照)",
+        "otherNationality": "其他国籍",
+        "days": "在中国内地停留天数",
+        "daysUnit": "天",
+        "fewerDays": "减少一天",
+        "moreDays": "增加一天",
+        "purpose": "来华事由",
+        "purposes": {
+          "tourism": "旅游",
+          "business": "商务",
+          "family": "探亲",
+          "transit": "过境",
+          "study": "学习",
+          "work": "工作"
+        },
+        "onward": "我将前往第三国(地区)",
+        "onwardHint": "例如巴黎 → 北京 → 东京。返回出发国不算第三国。",
+        "results": {
+          "visaFree30": {
+            "title": "无需签证",
+            "detail": "你的国籍适用 30 天免签政策,有效期至 {date}。",
+            "passport": "请携带有效期 6 个月以上的护照及离境凭证(返程或联程客票)。"
+          },
+          "transit240": {
+            "title": "可享 240 小时过境免签",
+            "detail": "持有前往第三国(地区)的确认客票,可免签停留至多 10 天,停留范围限于入境口岸所在的允许区域。",
+            "ports": "全国 65 个口岸适用,包括北京、上海、广州、成都、西安。请向航空公司和边检说明过境。"
+          },
+          "visaRequired": {
+            "title": "需要办理 {type} 字签证",
+            "reasons": {
+              "purpose": "学习和工作无论时长均须办理签证。",
+              "tooLong": "停留时间超过 30 天免签期限,须按来华事由办理相应签证。",
+              "noExemption": "你的国籍不适用 30 天免签,也不适用 240 小时过境免签。",
+              "transitConditions": "过境免签须前往第三国(地区),且停留不超过 10 天。"
+            },
+            "next": "请在出发前 10 至 15 个工作日递交申请,旺季请更早。",
+            "cta": "查看所需材料"
+          },
+          "unknown": {
+            "title": "请核实你的国籍",
+            "detail": "49 国适用 30 天免签,57 国适用 240 小时过境免签。请查看下方官方名单或咨询领事馆。"
+          }
+        },
+        "hongKong": "香港和澳门有各自的入境规定,请另行查询。",
+        "sources": "来源:",
+        "sourceMfa": "外交部领事司",
+        "sourceNia": "国家移民管理局"
+      }
     },
     "modules": {
       "visa": {

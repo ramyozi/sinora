@@ -40,17 +40,17 @@ export const visaExemptions: VisaExemption[] = [
     },
     duration: { fr: "Jusqu'à 10 jours", en: "Up to 10 days", zh: "至多 10 天" },
     eligibility: {
-      fr: "54 nationalités (FR incluse), 60 ports d'entrée, billet vers un pays tiers exigé.",
-      en: "54 nationalities (FR included), 60 entry ports, onward ticket to a third country required.",
-      zh: "54 个国籍(含法国),60 个入境口岸,需持前往第三国机票。",
+      fr: "57 nationalités, 65 ports d'entrée, billet confirmé vers un pays tiers exigé. Aucun pays d'Afrique.",
+      en: "57 nationalities, 65 entry ports, confirmed onward ticket to a third country required. No African country.",
+      zh: "57 个国家,65 个口岸,须持前往第三国(地区)的联程客票。非洲国家不在其列。",
     },
     highlight: true,
   },
   {
     slug: "unilateral-short-stay",
     title: {
-      fr: "Exemption courte durée (FR/UE)",
-      en: "Short-stay waiver (FR/EU)",
+      fr: "Exemption de 30 jours",
+      en: "30-day visa waiver",
       zh: "短期单方面免签",
     },
     duration: {
@@ -59,9 +59,9 @@ export const visaExemptions: VisaExemption[] = [
       zh: "至多 30 天",
     },
     eligibility: {
-      fr: "Tourisme, affaires courtes, visite famille. 38+ pays éligibles. Politique récente, à vérifier.",
-      en: "Tourism, short business, family visit. 38+ countries. Recent policy, verify before travel.",
-      zh: "旅游、短期商务、探亲。38+ 国家可用。新政策,出行前请确认。",
+      fr: "Tourisme, affaires, famille, échanges ou transit. 49 pays dont la France, la Belgique, la Suisse, le Canada et le Royaume-Uni, jusqu'au 31 décembre 2028.",
+      en: "Tourism, business, family, exchanges or transit. 49 countries including France, Belgium, Switzerland, Canada and the UK, until 31 December 2028.",
+      zh: "经商、旅游观光、探亲访友、交流访问、过境。法国、比利时、瑞士、加拿大、英国等 49 国,有效期至 2028 年 12 月 31 日。",
     },
     highlight: true,
   },
@@ -78,9 +78,9 @@ export const visaExemptions: VisaExemption[] = [
       zh: "至多 30 天",
     },
     eligibility: {
-      fr: "59 nationalités, séjour limité à l'île de Hainan.",
-      en: "59 nationalities, stay limited to Hainan island.",
-      zh: "59 个国籍,停留范围仅限海南岛。",
+      fr: "61 nationalités, séjour limité à l'île de Hainan.",
+      en: "61 nationalities, stay limited to Hainan island.",
+      zh: "61 个国家,停留范围仅限海南岛。",
     },
     highlight: false,
   },
@@ -127,6 +127,20 @@ export const visaTypes: VisaType[] = [
       fr: "Jusqu'à 60 j",
       en: "Up to 60 d",
       zh: "至多 60 天",
+    },
+  },
+  {
+    code: "Q",
+    title: { fr: "Visite familiale", en: "Family visit", zh: "探亲" },
+    purpose: {
+      fr: "Rendre visite à un proche chinois ou résident permanent en Chine.",
+      en: "Visiting a Chinese relative or a permanent resident in China.",
+      zh: "探望中国公民或在华永久居留的亲属。",
+    },
+    duration: {
+      fr: "Q2 : court séjour, jusqu'à 180 j",
+      en: "Q2: short stay, up to 180 d",
+      zh: "Q2:短期,至多 180 天",
     },
   },
   {

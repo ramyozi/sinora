@@ -35,4 +35,23 @@ test.describe("outils de préparation", () => {
     await page.getByRole("button", { name: "Achats et paiement" }).click();
     await expect(page.getByText("可以用支付宝吗?")).toBeVisible();
   });
+
+  test("les cases de la valise restent cochées après rechargement", async ({
+    page,
+  }) => {
+    await page.goto("/fr/preparer/bagages");
+    await page.getByText("Adaptateur de prise (type A/I)").click();
+    await expect(page.getByRole("progressbar")).toHaveAttribute(
+      "aria-valuenow",
+      "1",
+    );
+    await page.reload();
+    await expect(
+      page.getByLabel("Adaptateur de prise (type A/I)"),
+    ).toBeChecked();
+    await page.getByRole("button", { name: "Tout décocher" }).click();
+    await expect(
+      page.getByLabel("Adaptateur de prise (type A/I)"),
+    ).not.toBeChecked();
+  });
 });

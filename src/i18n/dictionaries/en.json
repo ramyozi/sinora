@@ -783,7 +783,14 @@
         "phrases": "Phrases",
         "food": "Food"
       },
-      "openModule": "Open module"
+      "openModule": "Open module",
+      "progress": "Preparations done",
+      "daysLeft": "{n} days until “{trip}”.",
+      "onTrip": "Have a good trip: “{trip}” has started.",
+      "datesFromTrip": "Dates worked out from the next trip in your journal.",
+      "addTripHint": "Create a trip in your journal to see the date of each step.",
+      "reset": "Untick all",
+      "now": "Now"
     },
     "packing": {
       "meta": {
@@ -793,7 +800,11 @@
       "essentialsTitle": "Essentials",
       "essentialsSubtitle": "Pack these regardless of season.",
       "seasonalTitle": "By season",
-      "seasonalSubtitle": "Pick your travel season to tailor the list."
+      "seasonalSubtitle": "Pick your travel season to tailor the list.",
+      "progress": "Bag packed",
+      "tripSeason": "Season of your trip “{trip}”: {season}",
+      "savedOnDevice": "Your ticks are kept on this device.",
+      "reset": "Untick all"
     },
     "budget": {
       "meta": {

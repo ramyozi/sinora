@@ -783,7 +783,14 @@
         "phrases": "短语",
         "food": "餐饮"
       },
-      "openModule": "查看模块"
+      "openModule": "查看模块",
+      "progress": "已完成的准备",
+      "daysLeft": "距离“{trip}”出发还有 {n} 天。",
+      "onTrip": "旅途愉快:“{trip}”已经开始。",
+      "datesFromTrip": "日期根据行程手册中的下一次旅行计算。",
+      "addTripHint": "在行程手册中创建旅行,即可看到每一步的日期。",
+      "reset": "全部取消",
+      "now": "当前"
     },
     "packing": {
       "meta": {
@@ -793,7 +800,11 @@
       "essentialsTitle": "必备物品",
       "essentialsSubtitle": "无论季节都需携带。",
       "seasonalTitle": "按季节",
-      "seasonalSubtitle": "选择出行季节以调整清单。"
+      "seasonalSubtitle": "选择出行季节以调整清单。",
+      "progress": "行李准备进度",
+      "tripSeason": "你的行程“{trip}”所在季节:{season}",
+      "savedOnDevice": "勾选记录保存在本设备上。",
+      "reset": "全部取消"
     },
     "budget": {
       "meta": {

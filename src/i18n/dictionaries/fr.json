@@ -783,7 +783,14 @@
         "phrases": "Phrases",
         "food": "Nourriture"
       },
-      "openModule": "Voir le module"
+      "openModule": "Voir le module",
+      "progress": "Préparatifs faits",
+      "daysLeft": "Départ dans {n} jours pour « {trip} ».",
+      "onTrip": "Bon voyage : « {trip} » a commencé.",
+      "datesFromTrip": "Dates calculées d'après le prochain voyage de votre carnet.",
+      "addTripHint": "Créez un voyage dans le carnet pour voir les dates de chaque étape.",
+      "reset": "Tout décocher",
+      "now": "Maintenant"
     },
     "packing": {
       "meta": {
@@ -793,7 +800,11 @@
       "essentialsTitle": "Indispensables",
       "essentialsSubtitle": "À emporter quelle que soit la saison.",
       "seasonalTitle": "Selon la saison",
-      "seasonalSubtitle": "Choisissez la saison de votre voyage pour adapter la liste."
+      "seasonalSubtitle": "Choisissez la saison de votre voyage pour adapter la liste.",
+      "progress": "Valise prête",
+      "tripSeason": "Saison de votre voyage « {trip} » : {season}",
+      "savedOnDevice": "Vos cases sont gardées sur cet appareil.",
+      "reset": "Tout décocher"
     },
     "budget": {
       "meta": {

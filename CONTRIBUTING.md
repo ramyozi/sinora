@@ -63,6 +63,16 @@ Chaque PR alimente la section `## [Unreleased]` du `CHANGELOG.md`.
 
 `prod` ne reçoit que des commits tagués : le job `prod-guard` de la CI échoue sinon.
 
+## Recette d'un déploiement
+
+Les tests de bout en bout peuvent viser un déploiement déjà en ligne, par exemple celui de `main` :
+
+```bash
+E2E_BASE_URL=https://<deploiement>.vercel.app E2E_STORAGE_STATE=etat.json pnpm test:e2e
+```
+
+Les déploiements hors production sont protégés : `etat.json` est un état Playwright contenant le cookie `_vercel_jwt` obtenu en ouvrant un lien de partage Vercel. L'en-tête `x-vercel-skip-toolbar` est ajouté automatiquement pour retirer la barre d'outils des previews.
+
 ## Correctif urgent
 
 Chaque version apporte son lot de bugs. Un bug est **urgent** s'il casse un parcours principal en production (page en erreur, carnet illisible, recherche ou planificateur inutilisable, données fausses qui peuvent faire rater un événement). Il n'attend pas la mineure suivante.

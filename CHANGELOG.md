@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.0.0] - 2027-05-10
+
+Version de présentation. Sinora devient un compagnon de voyage utilisable sur place : le voyage se consulte sans réseau, chaque lieu du programme a sa carte en chinois à montrer, et le programme s'imprime. Le catalogue est vérifié par des tests, la production surveillée toutes les six heures, et les performances tenues par la CI.
+
 ### Ajouté
 
 - Événements pour des mois jusque-là vides : joutes de bateaux-dragons de Xixi (Hangzhou, juin), course des deux rives à Jimei (Xiamen, juin), semaine de la débâcle du Songhua (Harbin, avril) et floraison des lilas (Harbin, mai et juin), concerts en forêt de Nankin (septembre).
@@ -14,6 +18,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
+- Recette : les tests de bout en bout visent aussi un déploiement protégé (`E2E_STORAGE_STATE`, barre d'outils Vercel retirée). Recette de la 1.0.0 faite sur le déploiement de `main` : 174 tests passés, mobile et bureau.
 - Dépendances : Next.js 16.5, React 19.3 et mises à jour mineures ; plus aucune vulnérabilité connue dans les dépendances de production. README, feuille de route et page de confidentialité à jour (médias servis par le domaine du site, copies hors ligne).
 - Activités : les résumés coupés en plein milieu (226 fiches) reprennent désormais des phrases entières, et le pipeline les construit ainsi. Les 12 fiches internes à la Cité interdite et deux doublons sont écartés ; leurs anciennes adresses redirigent vers la fiche qui les couvre. Nouveaux tests sur le catalogue : trois langues, titres chinois, distance à la ville, doublons.
 - Dates d'événements : `pnpm data:estimated` liste les dates encore estimées qui approchent, et un workflow mensuel tient à jour une issue avec celles des 90 jours suivants. Dates 2027 confirmées : Art Basel Hong Kong (25 au 27 mars), marathon de Hong Kong (17 janvier), foire de Canton de printemps (15 avril au 5 mai) ; Hong Kong Sevens corrigé (9 au 11 avril, au lieu du 16 au 18).
@@ -200,7 +205,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.9.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ramyozi/sinora/compare/v0.9.1...v1.0.0
 [0.9.1]: https://github.com/ramyozi/sinora/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/ramyozi/sinora/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/ramyozi/sinora/compare/v0.7.0...v0.8.0

@@ -26,6 +26,9 @@ for (const path of PAGES) {
       // ressource externe référencée par la page.
       const from = request.redirectedFrom()?.url();
       if (from?.startsWith(`${origin}/media/`)) return;
+      // Script de commentaires que Vercel injecte sur les previews
+      // uniquement ; absent en production.
+      if (new URL(url).hostname === "vercel.live") return;
       if (new URL(url).origin !== origin) external.push(url);
     });
     await page.goto(path, { waitUntil: "networkidle" });

@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Modifié
+
+- Workflow à quatre niveaux : branches de travail, `dev` (intégration), `main` (recette) et `prod` (production). Seules les versions mineures partent automatiquement en production ; les correctifs s'accumulent sur `main` jusqu'à la mineure suivante, sauf mise en production d'urgence manuelle.
+
 ### Corrigé
 
 - Recherche : taper le nom d'une ville dans n'importe quelle langue (« Beijing », « Pékin », « 北京 ») trouve désormais ses événements et ses activités. Seul l'identifiant interne de la ville était indexé jusqu'ici. La recherche d'événements accepte aussi plusieurs mots dans le désordre et le nom du lieu.

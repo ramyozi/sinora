@@ -1,0 +1,43 @@
+name: Mise en production
+
+# Déclenchement manuel, réservé aux urgences : pousse sur prod une version
+# déjà publiée (par exemple un correctif X.Y.Z qui ne peut pas attendre la
+# mineure suivante). Le cas normal est automatique, voir le job release de
+# la CI.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag de version à mettre en production (ex. v0.6.1)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Pousser le tag sur prod
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          if ! echo "${TAG}" | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+$'; then
+            echo "::error::${TAG} n'est pas un tag de version."
+            exit 1
+          fi
+          SHA="$(git rev-list -n 1 "refs/tags/${TAG}")"
+          git fetch origin prod main
+          if ! git merge-base --is-ancestor "${SHA}" origin/main; then
+            echo "::error::${TAG} n'est pas sur main."
+            exit 1
+          fi
+          if ! git merge-base --is-ancestor origin/prod "${SHA}"; then
+            echo "::error::prod a deja depasse ${TAG}."
+            exit 1
+          fi
+          git push origin "${SHA}:refs/heads/prod"

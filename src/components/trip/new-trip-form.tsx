@@ -18,6 +18,7 @@ import { placesWithin } from "@/lib/geo";
 import { tripPath } from "@/components/journal/trip-urls";
 import { buildDayPlanInput, type TripCity, type TripEvent } from "./build-plan";
 import { RADII } from "./trip-events-panel";
+import { trackEvent } from "@/lib/analytics";
 
 interface Props {
   cities: TripCity[];
@@ -101,6 +102,7 @@ export function NewTripForm({
   function submit(e: React.FormEvent) {
     e.preventDefault();
     if (!datesValid || !baseCity || !name.trim()) return;
+    trackEvent({ name: "trip_created", props: { mode: "base" } });
     const trip = saveTrip({
       name: name.trim(),
       cities: [base],

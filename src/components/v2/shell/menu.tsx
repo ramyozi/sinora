@@ -11,6 +11,7 @@ import { uiSwitchHref } from "@/lib/ui-version";
 import type { NavItem } from "./nav-items";
 import { NavGlyph } from "./icons";
 import { SeasonToggle } from "@/components/v2/season/season-toggle";
+import { trackEvent } from "@/lib/analytics";
 
 interface Props {
   locale: Locale;
@@ -125,7 +126,13 @@ export function Menu({ locale, items, labels, reportHref, season }: Props) {
         <div className="space-y-2 border-t border-[var(--s-sb)] p-4">
           <p className="s-b">{labels.legacy.title}</p>
           <p className="s-sm s-mut">{labels.legacy.note}</p>
-          <a href={uiSwitchHref("v1", pathname)} className="s-btn2 w-full">
+          <a
+            href={uiSwitchHref("v1", pathname)}
+            className="s-btn2 w-full"
+            onClick={() =>
+              trackEvent({ name: "ui_switch", props: { to: "v1" } })
+            }
+          >
             {labels.legacy.open}
           </a>
           <a

@@ -23,6 +23,7 @@
     "data:climate": "tsx --tsconfig tsconfig.json scripts/generate-climate.mts"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.94.0",
     "maplibre-gl": "^6.23.1",

@@ -12,6 +12,7 @@ import {
 } from "@/features/travel-journal/lib/share";
 import { localizedPath } from "@/lib/navigation";
 import { useTripPlan } from "./use-trip-plan";
+import { trackEvent } from "@/lib/analytics";
 
 // Lien de partage d'un voyage : étapes, dates et programme dans le fragment
 // de l'adresse, rien n'est envoyé au serveur. Partage natif quand il existe,
@@ -35,6 +36,7 @@ export function TripShareButton({
       setStatus("too-long");
       return;
     }
+    trackEvent({ name: "trip_shared" });
     const url = `${window.location.origin}${localizedPath("/journal/partage", locale)}#${code}`;
     if (navigator.share) {
       try {

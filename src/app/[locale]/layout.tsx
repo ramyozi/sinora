@@ -14,6 +14,7 @@ import { SITE_URL } from "@/lib/site";
 import { OfflineStatus } from "@/features/offline/offline-status";
 import { LegacyNotice } from "@/components/layout/legacy-notice";
 import { NavProgress } from "@/components/layout/nav-progress";
+import { SiteAnalytics } from "@/components/site-analytics";
 import { V2Header } from "@/components/v2/shell/header";
 import { V2Footer } from "@/components/v2/shell/footer";
 import { TabBar } from "@/components/v2/shell/tab-bar";
@@ -148,6 +149,14 @@ export default async function LocaleLayout({
         ) : (
           <Footer locale={locale} dict={dict} />
         )}
+        {/* Mesure d'audience : production uniquement, jamais en preview,
+            en développement ni pendant les tests. SINORA_ANALYTICS=1 se pose
+            dans Vercel une fois Web Analytics activé sur le projet : sans
+            lui, le script de mesure répondrait 404. */}
+        {process.env.VERCEL_ENV === "production" &&
+        process.env.SINORA_ANALYTICS === "1" ? (
+          <SiteAnalytics />
+        ) : null}
       </body>
     </html>
   );

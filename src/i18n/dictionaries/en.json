@@ -1742,7 +1742,7 @@
           },
           {
             "title": "Open source",
-            "text": "The site's code is on GitHub under the MIT licence, with no tracking and no ads."
+            "text": "The site's code is on GitHub under the MIT licence, with no ads and no tracking cookies."
           }
         ]
       },
@@ -1816,7 +1816,7 @@
         "description": "Sinora works without an account: your journal stays on your device. Details of the data and services used."
       },
       "title": "Privacy",
-      "intro": "Sinora works without an account and without tracking. What you plan stays on your device.",
+      "intro": "Sinora works without an account. What you plan stays on your device, and audience measurement sets no cookie and collects no personal data.",
       "sections": [
         {
           "title": "Your journal stays with you",
@@ -1830,7 +1830,15 @@
           "items": [
             "Your light or dark theme and language, in local storage and two technical cookies (theme, NEXT_LOCALE).",
             "To work without a connection, your browser keeps a copy of pages and images you have already viewed. A trip's \"Prepare for offline\" button adds its pages and records the preparation date in local storage. These copies stay on your device.",
-            "No advertising cookies, no audience measurement, no profiling."
+            "No advertising cookie, no analytics cookie, no profile."
+          ]
+        },
+        {
+          "title": "Audience measurement",
+          "paragraphs": [
+            "To learn which pages and views are actually used, Sinora uses Vercel Web Analytics. It counts page views and a few actions (changing a list view, creating, sharing or preparing a trip for offline use, opening the Chinese card, subscribing to a calendar, switching to the old interface).",
+            "No cookie is set and no personal data is collected: no identifier, no stored IP address, no cross-site tracking. The addresses sent contain neither the trip in a share link nor the identifier of your trips.",
+            "To opt out, turn on Do Not Track in your browser: nothing is sent at all."
           ]
         },
         {
@@ -1849,7 +1857,7 @@
           ]
         }
       ],
-      "updated": "Last updated: May 2027"
+      "updated": "Last updated: December 2027"
     }
   },
   "offline": {

@@ -1742,7 +1742,7 @@
           },
           {
             "title": "Open source",
-            "text": "Le code du site est sur GitHub sous licence MIT, sans outil de suivi ni publicité."
+            "text": "Le code du site est sur GitHub sous licence MIT, sans publicité ni cookie de suivi."
           }
         ]
       },
@@ -1816,7 +1816,7 @@
         "description": "Sinora fonctionne sans compte : votre carnet reste sur votre appareil. Détail des données et des services utilisés."
       },
       "title": "Confidentialité",
-      "intro": "Sinora fonctionne sans compte et sans outil de suivi. Ce que vous préparez reste sur votre appareil.",
+      "intro": "Sinora fonctionne sans compte. Ce que vous préparez reste sur votre appareil, et la mesure d'audience ne dépose aucun cookie et ne collecte aucune donnée personnelle.",
       "sections": [
         {
           "title": "Votre carnet reste chez vous",
@@ -1830,7 +1830,15 @@
           "items": [
             "Le thème clair ou sombre et la langue choisis, dans le stockage local et deux cookies techniques (theme, NEXT_LOCALE).",
             "Pour fonctionner sans réseau, le navigateur garde une copie des pages et images déjà consultées. Le bouton « Préparer pour le hors ligne » d'un voyage y ajoute ses pages et note la date de préparation dans le stockage local. Ces copies restent sur votre appareil.",
-            "Aucun cookie publicitaire, aucune mesure d'audience, aucun profil."
+            "Aucun cookie publicitaire, aucun cookie de mesure d'audience, aucun profil."
+          ]
+        },
+        {
+          "title": "Mesure d'audience",
+          "paragraphs": [
+            "Pour savoir quelles pages et quels affichages servent vraiment, Sinora utilise Vercel Web Analytics. Il compte les pages vues et quelques actions (changement d'affichage d'une liste, création, partage ou préparation hors ligne d'un voyage, ouverture de la carte en chinois, abonnement à un agenda, passage à l'ancienne interface).",
+            "Aucun cookie n'est déposé et aucune donnée personnelle n'est collectée : pas d'identifiant, pas d'adresse IP conservée, pas de suivi d'un site à l'autre. Les adresses envoyées ne contiennent ni le voyage d'un lien de partage ni l'identifiant de vos voyages.",
+            "Pour vous y opposer, activez « Ne pas me pister » (Do Not Track) dans votre navigateur : rien n'est alors envoyé."
           ]
         },
         {
@@ -1849,7 +1857,7 @@
           ]
         }
       ],
-      "updated": "Dernière mise à jour : mai 2027"
+      "updated": "Dernière mise à jour : décembre 2027"
     }
   },
   "offline": {

@@ -9,6 +9,7 @@ import {
   type ListName,
   type ListView,
 } from "@/lib/list-view/views";
+import { trackEvent } from "@/lib/analytics";
 
 const ICONS: Record<ListView, typeof List> = {
   list: List,
@@ -62,7 +63,10 @@ export function ViewSwitch({
               scroll={false}
               aria-current={on ? "page" : undefined}
               title={labels[view]}
-              onClick={() => rememberView(list, view)}
+              onClick={() => {
+                rememberView(list, view);
+                trackEvent({ name: "view_change", props: { list, view } });
+              }}
             >
               {body}
             </Link>
@@ -76,6 +80,7 @@ export function ViewSwitch({
             title={labels[view]}
             onClick={() => {
               rememberView(list, view);
+              trackEvent({ name: "view_change", props: { list, view } });
               onChange?.(view);
             }}
           >

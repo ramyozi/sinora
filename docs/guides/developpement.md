@@ -70,3 +70,11 @@ Un voyage se partage par lien (`/journal/partage#…`) : étapes, dates et progr
 ## Typographie
 
 Pas de tiret cadratin dans le dépôt. `pnpm check:typography` le vérifie, la CI aussi. `node scripts/purge-em-dashes.mjs` les remplace partout si besoin.
+
+## Mesure d'audience
+
+Vercel Web Analytics compte les pages vues et quelques actions, sans cookie ni donnée personnelle (`src/lib/analytics.ts`, `src/components/site-analytics.tsx`). Il ne se charge que si deux conditions sont réunies : `VERCEL_ENV=production` (posée par Vercel) et `SINORA_ANALYTICS=1` (à poser dans les variables d'environnement de production du projet, une fois Web Analytics activé dans l'onglet Analytics). En local, en preview et pendant les tests, rien n'est chargé.
+
+Rien n'est envoyé quand le navigateur demande Do Not Track ou est piloté par des tests (`navigator.webdriver`). Les adresses envoyées perdent leur fragment (voyage partagé) et l'identifiant des voyages du carnet.
+
+Événements suivis : `view_change`, `trip_created`, `trip_offline_ready`, `trip_shared`, `show_chinese`, `calendar_subscribe`, `ui_switch`. Pour en ajouter un, l'ajouter au type `AnalyticsEvent` puis appeler `trackEvent`, sans jamais y mettre de texte saisi par le visiteur. La page de confidentialité liste les actions comptées : la tenir à jour.

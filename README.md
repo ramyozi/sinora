@@ -1,7 +1,7 @@
 # Sinora
 
 Guide de voyage en Chine, en français, anglais et chinois simplifié : préparer un séjour, le
-suivre jour par jour sur place et le garder ensuite. Sans compte, sans suivi : le carnet reste
+suivre jour par jour sur place et le garder ensuite. Sans compte ni cookie de suivi : le carnet reste
 sur l'appareil du voyageur.
 
 En ligne : [sinora.ramzibenmansour.com](https://sinora.ramzibenmansour.com)

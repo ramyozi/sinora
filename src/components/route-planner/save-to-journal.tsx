@@ -16,6 +16,7 @@ import {
   useJournalHydrated,
   type SavedTrip,
 } from "@/features/travel-journal";
+import { trackEvent } from "@/lib/analytics";
 
 interface Props {
   locale: Locale;
@@ -106,6 +107,7 @@ function SavePanel({
       setActiveTrip(existing.id);
       setSavedTrip({ ...existing, ...patch });
     } else {
+      trackEvent({ name: "trip_created", props: { mode: "route" } });
       const trip = saveTrip({
         name: trimmed,
         cities: snapshot.cities,

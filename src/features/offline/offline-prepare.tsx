@@ -12,6 +12,7 @@ import {
   writeOfflineMeta,
   type OfflineMeta,
 } from "./prepare";
+import { trackEvent } from "@/lib/analytics";
 
 function formatSize(bytes: number, locale: Locale): string {
   const mb = bytes / (1024 * 1024);
@@ -59,6 +60,7 @@ export function OfflinePrepare({
     setMeta(next);
     setFailed(result.failed);
     setProgress(null);
+    if (result.pages > 0) trackEvent({ name: "trip_offline_ready" });
   }
 
   if (!supported) {

@@ -5,6 +5,7 @@ import { CalendarPlus, Check, Copy } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { fmt } from "@/lib/format";
+import { trackEvent } from "@/lib/analytics";
 
 // Abonnement à l'agenda d'une ville (ou de toute la Chine) : lien webcal://
 // pour Apple Calendrier et Outlook, lien Google Agenda, et lien brut.
@@ -58,6 +59,13 @@ export function SubscribeCalendar({
       </summary>
       {open ? (
         <div
+          onClick={(e) => {
+            if ((e.target as HTMLElement).closest("a, button"))
+              trackEvent({
+                name: "calendar_subscribe",
+                props: { target: city },
+              });
+          }}
           className={`s-card absolute z-20 mt-2 w-72 max-w-[calc(100vw-2rem)] p-3 shadow-lg ${alignRight ? "right-0" : "left-0"}`}
         >
           <p className="text-sm font-semibold">

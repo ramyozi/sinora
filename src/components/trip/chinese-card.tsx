@@ -4,6 +4,7 @@ import { createContext, useContext, useEffect, useRef, useState } from "react";
 import { Languages, MapPin, X } from "lucide-react";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { buildMapUrl } from "@/lib/maps/providers";
+import { trackEvent } from "@/lib/analytics";
 
 /** Lieu du catalogue, avec ses noms en caractères chinois. */
 export interface ChinesePlace {
@@ -74,7 +75,13 @@ export function ChineseCardButton({
       <button
         type="button"
         className={className}
-        onClick={() => setOpen(true)}
+        onClick={() => {
+          setOpen(true);
+          trackEvent({
+            name: "show_chinese",
+            props: { kind: place.key.split(":")[0] },
+          });
+        }}
         aria-label={label ? undefined : t.open}
         title={label ? undefined : t.open}
       >

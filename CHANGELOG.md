@@ -12,6 +12,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Bêta 2.0, villes : les 52 villes rangées par région comme des lignes de métro, avec recherche (aussi depuis l'accueil), filtre par région et bascule vers la carte.
 - Bêta 2.0, page ville : grande photo avec le nom en caractères et la couleur de la région, séjour conseillé, température du moment et aéroport en un coup d'œil, incontournables avec leur distance au centre, prochains événements, puis la météo, l'air, le climat et la carte.
 - Bêta 2.0, agenda : barres du nombre d'événements sur six mois (un clic choisit le mois), recherche, filtres en feuille sur mobile et en colonne sur grand écran, liste datée mois par mois.
+- Bêta 2.0, page événement : photo, dates, affluence et durée en tête, description, temps forts, conseils, infos pratiques avec ouverture dans une appli de cartes, toutes les dates à venir et événements proches.
 
 ## [1.9.0] - 2027-09-01
 

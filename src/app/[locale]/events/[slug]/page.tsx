@@ -19,6 +19,8 @@ import {
   EventDetail,
   type SimilarEntry,
 } from "@/components/events/event-detail";
+import { V2EventPage } from "@/components/v2/events/event-page";
+import { getUi } from "@/lib/ui-version.server";
 
 // Pre-genere chaque page evenement pour les trois langues.
 export function generateStaticParams() {
@@ -94,6 +96,20 @@ export default async function EventPage({
     city: cityBySlug.get(e.citySlug),
     image: similarImages[i] ?? null,
   }));
+
+  if ((await getUi()) === "v2") {
+    return (
+      <V2EventPage
+        event={event}
+        occurrence={occurrence}
+        city={city}
+        cover={cover ?? null}
+        similar={similar}
+        locale={locale}
+        dict={dict}
+      />
+    );
+  }
 
   return (
     <Container className="py-5 sm:py-12">

@@ -1926,7 +1926,10 @@
       "baseStay": "Base yourself here",
       "fromCenter": "{km} km from the centre",
       "center": "City centre",
-      "map": "On the map"
+      "map": "On the map",
+      "nearby": "Around {city}",
+      "nearbyPlace": "{city}, {km} km away",
+      "nearbyAll": "See all nearby"
     },
     "agenda": {
       "filters": "Filters",

@@ -37,6 +37,15 @@ export interface V2CityData {
     occurrence: EventOccurrence;
     image: WikiLeadImage | null;
   }[];
+  /** Événements à venir dans les villes voisines (excursion, court trajet). */
+  nearby: {
+    event: SinoraEvent;
+    occurrence: EventOccurrence;
+    distanceKm: number;
+    city: City;
+    image: WikiLeadImage | null;
+  }[];
+  nearbyRadiusKm: number;
 }
 
 /**
@@ -263,6 +272,40 @@ export function V2CityPage({
               <p className="s-card s-mut p-4">{t.noEvents}</p>
             )}
           </section>
+
+          {data.nearby.length > 0 ? (
+            <section className="s-sec px-4 md:px-8 lg:px-0">
+              <SectionHead
+                title={fmt(t.nearby, { city: city.name[locale] })}
+                href={`${path("/events")}?city=${city.slug}&radius=${data.nearbyRadiusKm}`}
+                linkLabel={t.nearbyAll}
+              />
+              <div className="s-card s-stack">
+                {data.nearby.map(
+                  ({ event, occurrence, distanceKm, city: host, image }) => (
+                    <EventRow
+                      key={event.slug}
+                      href={path(`/events/${event.slug}`)}
+                      day={formatIsoDate(occurrence.start, locale, {
+                        day: "numeric",
+                      })}
+                      weekday={formatIsoDate(occurrence.start, locale, {
+                        month: "short",
+                      })}
+                      title={event.title[locale]}
+                      place={fmt(t.nearbyPlace, {
+                        city: host.name[locale],
+                        km: nf.format(distanceKm),
+                      })}
+                      kind={dict.events.categories[event.category]}
+                      region={host.region}
+                      image={image}
+                    />
+                  ),
+                )}
+              </div>
+            </section>
+          ) : null}
         </div>
 
         {city.highlights.length > 0 ? (

@@ -2,8 +2,10 @@ import { events as core } from "./dataset";
 import { eventsAdditions } from "./dataset-additions";
 import { eventsSeasonal } from "./dataset-seasonal";
 import { eventsWave2 } from "./dataset-wave2";
+import { eventsWave3 } from "./dataset-wave3";
 import { buildFestivalEditions } from "./festivals";
 import { getAllCities } from "@/data/cities";
+import { placesWithin } from "@/lib/geo";
 import { registerEventProvider, StaticEventProvider } from "./provider";
 import type { EventOccurrence, SinoraEvent } from "./types";
 export { EVENT_SLUG_REDIRECTS } from "./redirects";
@@ -26,6 +28,7 @@ export const events: SinoraEvent[] = [
   ...eventsAdditions,
   ...eventsSeasonal,
   ...eventsWave2,
+  ...eventsWave3,
 ];
 
 // Grandes fêtes déclinées dans chaque ville (festivals.ts). Elles ne servent
@@ -133,4 +136,40 @@ function dateKey(d: Date): string {
   const m = String(d.getUTCMonth() + 1).padStart(2, "0");
   const day = String(d.getUTCDate()).padStart(2, "0");
   return `${y}-${m}-${day}`;
+}
+
+/** Rayon par défaut des « villes voisines » : une excursion ou un court trajet. */
+export const NEARBY_RADIUS_KM = 300;
+
+/**
+ * Événements à venir dans les villes voisines d'une ville (hors fêtes
+ * nationales déclinées partout), avec la distance. Triés par date.
+ */
+export function upcomingEventsNearCity(
+  citySlug: string,
+  radiusKm = NEARBY_RADIUS_KM,
+  windowDays = 365,
+  from: Date = new Date(),
+): Array<{
+  event: SinoraEvent;
+  occurrence: EventOccurrence;
+  distanceKm: number;
+}> {
+  const cities = getAllCities();
+  const origin = cities.find((c) => c.slug === citySlug);
+  if (!origin) return [];
+  const near = new Map(
+    placesWithin(
+      { slug: origin.slug, coords: origin.coordinates },
+      cities.map((c) => ({ slug: c.slug, coords: c.coordinates })),
+      radiusKm,
+    ).map((p) => [p.slug, p.distanceKm]),
+  );
+  const to = new Date(from.getTime() + windowDays * 86_400_000);
+  const seen = new Set<string>();
+  return eventsBetween(from, to)
+    .filter(({ event }) => !event.edition && near.has(event.citySlug))
+    .sort((a, b) => a.occurrence.start.localeCompare(b.occurrence.start))
+    .filter(({ event }) => !seen.has(event.slug) && seen.add(event.slug))
+    .map((e) => ({ ...e, distanceKm: near.get(e.event.citySlug)! }));
 }

@@ -1926,7 +1926,10 @@
       "baseStay": "Séjour en étoile",
       "fromCenter": "{km} km du centre",
       "center": "Centre-ville",
-      "map": "Sur la carte"
+      "map": "Sur la carte",
+      "nearby": "Autour de {city}",
+      "nearbyPlace": "{city}, à {km} km",
+      "nearbyAll": "Tout voir autour"
     },
     "agenda": {
       "filters": "Filtres",

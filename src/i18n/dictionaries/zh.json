@@ -1924,7 +1924,10 @@
       "baseStay": "以此为据点",
       "fromCenter": "距市中心 {km} 公里",
       "center": "市中心",
-      "map": "地图"
+      "map": "地图",
+      "nearby": "{city}周边",
+      "nearbyPlace": "{city}，距离 {km} 公里",
+      "nearbyAll": "查看周边全部"
     },
     "agenda": {
       "filters": "筛选",

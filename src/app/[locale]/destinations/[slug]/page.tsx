@@ -27,7 +27,11 @@ import { CityExplore } from "@/components/destinations/city-explore";
 import { resolveEventImage } from "@/lib/event-image";
 import { getAllActivities } from "@/data/activities";
 import { sortByEditorialScore } from "@/data/activities/scoring";
-import { upcomingEventsForCity } from "@/data/events";
+import {
+  NEARBY_RADIUS_KM,
+  upcomingEventsForCity,
+  upcomingEventsNearCity,
+} from "@/data/events";
 import { imageFromUrl } from "@/lib/api/providers/wiki-image";
 import { V2CityPage } from "@/components/v2/city/city-page";
 import { getUi } from "@/lib/ui-version.server";
@@ -122,6 +126,17 @@ export default async function CityPage({
   };
 
   if ((await getUi()) === "v2") {
+    // Villes voisines : leurs prochains événements, à portée d'excursion.
+    const nearbyEvents = upcomingEventsNearCity(city.slug).slice(0, 4);
+    const nearbyImages = await Promise.all(
+      nearbyEvents.map(
+        async ({ event }) => (await resolveEventImage(event)) ?? null,
+      ),
+    );
+    const nearby = nearbyEvents.flatMap((e, i) => {
+      const host = getCityBySlug(e.event.citySlug);
+      return host ? [{ ...e, city: host, image: nearbyImages[i] }] : [];
+    });
     return (
       <V2CityPage
         locale={locale}
@@ -133,6 +148,8 @@ export default async function CityPage({
           activities: explore.activities,
           activityCount: explore.activityCount,
           events: explore.events.slice(0, 4),
+          nearby,
+          nearbyRadiusKm: NEARBY_RADIUS_KM,
         }}
         practical={
           <>

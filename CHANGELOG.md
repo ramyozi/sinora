@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.2.1] - 2027-07-16
+
+Correctif urgent, envoyé en production : aperçus de partage, photos et météo qui disparaissaient sous la charge des API publiques.
+
 ### Corrigé
 
 - Partage : l'image d'aperçu (Open Graph) plantait sur tout le site, les liens partagés s'affichaient sans image. Les pages Destination n'en avaient aucune, et toutes les pages reprenaient le titre et la description de l'accueil : un lien vers un événement montre désormais son nom.
@@ -260,7 +264,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/ramyozi/sinora/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/ramyozi/sinora/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/ramyozi/sinora/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/ramyozi/sinora/compare/v1.0.1...v1.1.0

@@ -13,6 +13,10 @@ Huit grandes villes bien mieux couvertes en événements : Canton, Hong Kong, Su
 
 - Événements, deuxième vague : 39 rendez-vous sourcés pour Canton, Harbin, Hangzhou, Hong Kong, Nankin, Suzhou, Guilin et Xiamen (fêtes des lanternes, marchés aux fleurs de Canton, fête des brioches de Cheung Chau, dragon de feu de Tai Hang, sculptures sur neige de l'île du Soleil, festival de la bière de Harbin, nocturnes des jardins de Suzhou, Sanyuesan, festival de musique de Gulangyu, marathons). Les dates 2027 non encore publiées portent le badge « Dates estimées ».
 
+### Corrigé
+
+- CI : l'installation du navigateur des tests de bout en bout ne dépend plus du dépôt apt de Microsoft des runners, qui échouait par intermittence.
+
 ## [0.6.0] - 2027-02-20
 
 Une recherche qui comprend les noms de ville dans les trois langues, des événements sur la plupart des mois à Xi'an, Chengdu, Tianjin et Chongqing, et une mise en production séparée de l'intégration.

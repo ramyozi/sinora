@@ -32,6 +32,11 @@ jobs:
       - run: pnpm build
 
       # Parcours de bout en bout sur le build de production (bloquant).
+      # Le dépôt apt de Microsoft préinstallé sur les runners renvoie parfois
+      # une 403 et fait échouer l'installation des dépendances du navigateur.
+      # Playwright n'en a pas besoin : on le retire avant l'installation.
+      - name: Retirer les sources apt inutiles
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm test:e2e
       - uses: actions/upload-artifact@v4

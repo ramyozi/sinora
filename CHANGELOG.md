@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.5.0] - 2027-02-08
+
+Finitions : des photos légères qui s'affichent toujours, des contrastes accessibles, un accueil fidèle à l'application, des cartes plus lisibles, des données nettoyées et un carnet que l'on peut sauvegarder.
+
 ### Ajouté
 
 - Carnet : export d'une sauvegarde (fichier JSON) et import avec confirmation, pour garder ses voyages ou les retrouver sur un autre appareil. Un fichier invalide est refusé avec un message clair.
@@ -18,16 +22,15 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Activités affichées par lots de 24 avec « Afficher plus » (la page rendait plus de 300 cartes d'un coup). Barre de recherche et tri lisibles sur mobile.
 - Carnet vide sans compteurs à zéro, compteurs en grille sur mobile. Planner : bouton « Sauvegarder » affiché seulement quand il y a quelque chose à sauvegarder, titre des dates en un seul exemplaire, bulle d'aide de la carte sur une ligne, libellé de la carte traduit.
 - Pied de page sans liens « Bientôt » : accès au carnet, aux guides de préparation, au signalement d'un problème et aux nouveautés, avec le numéro de version.
-
 - Accessibilité : rouge d'accent, vert et badges colorés ajustés pour atteindre le contraste WCAG AA en clair comme en sombre (plus de mille éléments en dessous auparavant). Ordre des titres corrigé, cartes interactives annoncées comme zones. Un contrôle axe sur les pages principales, dans les deux thèmes, bloque désormais toute régression en CI.
 
 ### Corrigé
 
+- Photos : les vignettes Wikimedia remplacent les fichiers originaux (plusieurs Mo chacun). Plus aucune image cassée sur les pages Événements, Activités et villes, et le poids des images est divisé par dix (52 Mo à 4,8 Mo sur le calendrier). Une image qui ne charge pas laisse place au fond de la carte au lieu de son texte alternatif.
 - Le bazar du dimanche de Kashgar et le spectacle Impression Liu Sanjie, rendez-vous permanents saisis comme des événements d'un an, n'apparaissent plus dans tous les voyages. Leurs anciennes adresses redirigent vers le calendrier.
 - Activités : 34 entrées qui n'en étaient pas retirées (personnes, plantes, manèges internes à un parc, événement historique, lieux sans nom traduit). Les textes tirés de Wikipédia perdent les transcriptions en chinois et les noms français absents reprennent l'anglais plutôt que le chinois. Coquilles corrigées (« thé », « où », « artère ») et sous-catégories accentuées.
 - Page ville sur mobile : le lien de retour ne chevauche plus le badge de région et reste lisible sur la photo, jours de la météo sur une ligne, population au format de la langue (« 21,9 M hab. »), texte d'aide de la carte réécrit.
 - Photos de la concession française : la photo du drapeau est remplacée par une vue du quartier.
-- Photos : les vignettes Wikimedia remplacent les fichiers originaux (plusieurs Mo chacun). Plus aucune image cassée sur les pages Événements, Activités et villes, et le poids des images est divisé par dix (52 Mo à 4,8 Mo sur le calendrier). Une image qui ne charge pas laisse place au fond de la carte au lieu de son texte alternatif.
 
 ## [0.4.0] - 2027-01-27
 
@@ -118,7 +121,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/ramyozi/sinora/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/ramyozi/sinora/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/ramyozi/sinora/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/ramyozi/sinora/compare/v0.1.0...v0.2.0

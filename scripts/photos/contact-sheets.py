@@ -27,6 +27,8 @@ for key, items in candidates.items():
     draw = ImageDraw.Draw(sheet)
     for i, item in enumerate(items):
         x, y = (i % COLS) * W, (i // COLS) * H
+        if not item.get("thumb"):
+            continue
         try:
             req = urllib.request.Request(item["thumb"], headers={"User-Agent": UA})
             data = urllib.request.urlopen(req, timeout=30).read()

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "photos (première passe), more (deuxième passe) ou candidates (illustrations)"
+        description: "photos (première passe), more (deuxième passe), candidates (illustrations) ou events (photos des événements)"
         required: false
         default: photos
       slugs:
@@ -46,6 +46,11 @@ jobs:
           pnpm exec tsx --tsconfig tsconfig.json scripts/photos/illustration-candidates.mts candidates.json ${{ inputs.slugs }}
           pip install --quiet pillow
           python3 scripts/photos/contact-sheets.py candidates.json sheets
+      - if: ${{ inputs.mode == 'events' }}
+        run: |
+          pnpm exec tsx --tsconfig tsconfig.json scripts/photos/event-photos.mts event-photos.json ${{ inputs.slugs }}
+          pip install --quiet pillow
+          python3 scripts/photos/contact-sheets.py event-photos-sheets.json sheets
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -53,4 +58,6 @@ jobs:
           path: |
             photos.json
             candidates.json
+            event-photos.json
+            event-photos-sheets.json
             sheets/

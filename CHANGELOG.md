@@ -5,6 +5,22 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.2.0] - 2027-09-30
+
+### Ajouté
+
+- Retour visuel pendant les chargements, dans les deux interfaces : une barre fine apparaît en haut de l'écran dès le clic sur un lien, un filtre ou un choix de ville, le lien cliqué s'atténue et le contenu s'estompe jusqu'à l'arrivée de la nouvelle page.
+- Bêta 2.0 : les lieux sans photo ont une vignette dessinée (couleur de leur famille, premier caractère de leur nom chinois, icône de la catégorie) au lieu d'un carré vide, et leur page affiche le nom chinois en filigrane.
+- Activités : 164 lieux qui n'avaient pas d'image ont maintenant une photo Wikimedia Commons, retenue seulement quand le nom du fichier reprend celui du lieu, avec un lien vers sa page pour l'attribution.
+
+### Modifié
+
+- Bêta 2.0, grand écran : le bouton menu devient « Réglages » et n'ouvre plus que la langue, le thème, le thème de saison, le retour à l'interface actuelle et le signalement, les rubriques étant déjà dans l'en-tête.
+
+### Corrigé
+
+- Bêta 2.0, mobile : le bas du pied de page ne passe plus sous les onglets.
+
 ## [2.1.0] - 2027-09-25
 
 ### Ajouté
@@ -383,7 +399,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/ramyozi/sinora/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/ramyozi/sinora/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/ramyozi/sinora/compare/v1.9.0...v2.0.0
 [1.9.0]: https://github.com/ramyozi/sinora/compare/v1.8.0...v1.9.0

@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.5.1] - 2027-12-14
+
 ### Ajouté
 
 - Lieux : 55 lieux de loisirs tirés d'OpenStreetMap dans 23 villes (parcs d'attractions et aquatiques, karting, tyroliennes, pistes de ski couvertes), rangés dans « Sensations et loisirs ». Chaque lieu va à la ville la plus proche.
@@ -554,7 +556,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.5.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.5.1...HEAD
+[3.5.1]: https://github.com/ramyozi/sinora/compare/v3.5.0...v3.5.1
 [3.5.0]: https://github.com/ramyozi/sinora/compare/v3.4.0...v3.5.0
 [3.4.0]: https://github.com/ramyozi/sinora/compare/v3.3.1...v3.4.0
 [3.3.1]: https://github.com/ramyozi/sinora/compare/v3.3.0...v3.3.1

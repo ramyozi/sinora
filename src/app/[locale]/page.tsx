@@ -30,6 +30,7 @@ import { Cities } from "@/components/home/cities";
 import { CtaBand } from "@/components/home/cta-band";
 import { V2Home } from "@/components/v2/home/home";
 import { getUi } from "@/lib/ui-version.server";
+import { getSeason } from "@/lib/season-theme.server";
 
 // Les apercus (temps fort, evenements du mois) suivent la date du jour.
 export const revalidate = 3600;
@@ -101,7 +102,8 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
     }
     const monthEvents = upcomingHighlights(events, today, 4, 45);
     const v2Themes = themeCategories.slice(0, 4);
-    const [signImages, eventImages, v2ThemeImages] = await Promise.all([
+    const [season, signImages, eventImages, v2ThemeImages] = await Promise.all([
+      getSeason(),
       Promise.all(signCities.map((c) => getWikiLeadImage(c.wikiTitle))),
       Promise.all(
         monthEvents.map(({ event }) =>
@@ -119,6 +121,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         dict={dict}
         data={{
           today,
+          season,
           cityCount: cities.length,
           activityCount: activities.length,
           hero: signImages[0] ?? null,

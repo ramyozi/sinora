@@ -17,6 +17,7 @@ import { V2Footer } from "@/components/v2/shell/footer";
 import { TabBar } from "@/components/v2/shell/tab-bar";
 import { tabItems } from "@/components/v2/shell/nav-items";
 import { getUi, isUiInviteDismissed } from "@/lib/ui-version.server";
+import { getSeason, isSeasonDisabled } from "@/lib/season-theme.server";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 // Police de l'interface 2.0, avec l'axe de largeur pour les titres serrés.
@@ -99,21 +100,37 @@ export default async function LocaleLayout({
   ]);
 
   const v2 = ui === "v2";
+  const [season, seasonDisabled] = v2
+    ? await Promise.all([getSeason(), isSeasonDisabled()])
+    : [null, false];
 
   return (
     <html
       lang={localeMeta[locale].htmlLang}
       className={`${themeClass} ${geistSans.variable} ${geistMono.variable} ${archivo.variable}`.trim()}
       data-ui={v2 ? "v2" : undefined}
+      data-season={season?.def.key}
+      style={
+        season
+          ? ({
+              "--s-season-bg": season.def.background,
+              "--s-season-accent": season.def.accent,
+            } as React.CSSProperties)
+          : undefined
+      }
       suppressHydrationWarning
     >
       <body
-        className={`flex min-h-dvh flex-col font-sans${v2 ? " s-tabpad" : ""}`}
+        className={`flex min-h-dvh flex-col font-sans${v2 ? "s-tabpad" : ""}`}
       >
         <ThemeScript />
         <OfflineStatus dict={dict} />
         {v2 ? (
-          <V2Header locale={locale} dict={dict} />
+          <V2Header
+            locale={locale}
+            dict={dict}
+            seasonDisabled={seasonDisabled}
+          />
         ) : (
           <Header locale={locale} dict={dict} />
         )}
@@ -122,10 +139,7 @@ export default async function LocaleLayout({
         {v2 ? (
           <>
             <V2Footer locale={locale} dict={dict} />
-            <TabBar
-              items={tabItems(locale, dict)}
-              label={dict.beta.nav.main}
-            />
+            <TabBar items={tabItems(locale, dict)} label={dict.beta.nav.main} />
           </>
         ) : (
           <Footer locale={locale} dict={dict} />

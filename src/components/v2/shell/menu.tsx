@@ -10,6 +10,7 @@ import { ThemeToggle } from "@/components/layout/theme-toggle";
 import { uiSwitchHref } from "@/lib/ui-version";
 import type { NavItem } from "./nav-items";
 import { NavGlyph } from "./icons";
+import { SeasonToggle } from "@/components/v2/season/season-toggle";
 
 interface Props {
   locale: Locale;
@@ -23,11 +24,15 @@ interface Props {
     report: string;
   };
   reportHref: string;
+  season: {
+    disabled: boolean;
+    labels: { title: string; on: string; off: string };
+  };
 }
 
 // Menu complet : toutes les rubriques, langue, thème et retour à
 // l'interface actuelle. Panneau modal natif (<dialog>).
-export function Menu({ locale, items, labels, reportHref }: Props) {
+export function Menu({ locale, items, labels, reportHref, season }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -95,6 +100,10 @@ export function Menu({ locale, items, labels, reportHref }: Props) {
           <div className="flex items-center justify-between gap-3">
             <span className="s-b">{labels.theme}</span>
             <ThemeToggle />
+          </div>
+          <div className="flex items-center justify-between gap-3">
+            <span className="s-b">{season.labels.title}</span>
+            <SeasonToggle disabled={season.disabled} labels={season.labels} />
           </div>
         </div>
         <div className="space-y-2 border-t border-[var(--s-sb)] p-4">

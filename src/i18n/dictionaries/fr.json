@@ -1954,6 +1954,50 @@
     },
     "prepare": {
       "back": "Préparer"
+    },
+    "season": {
+      "title": "Thème de saison",
+      "inDays": "Dans {n} jours",
+      "tomorrow": "Demain",
+      "today": "Aujourd'hui",
+      "ongoing": "En ce moment",
+      "events": "Voir les événements",
+      "on": "Activé",
+      "off": "Désactivé",
+      "themes": {
+        "nouvelan": {
+          "name": "Nouvel An chinois",
+          "tip": "Trains et avions complets dès l'ouverture des ventes, quinze jours avant. Beaucoup de commerces ferment les premiers jours."
+        },
+        "lanternes": {
+          "name": "Fête des lanternes",
+          "tip": "Quinzième jour de l'an : lanternes dans les parcs, devinettes et boulettes de riz tangyuan."
+        },
+        "qingming": {
+          "name": "Qingming",
+          "tip": "Fête des ancêtres et du printemps : cimetières et routes très fréquentés, jardins en fleurs."
+        },
+        "duanwu": {
+          "name": "Fête des bateaux-dragons",
+          "tip": "Courses de bateaux sur les lacs et les rivières, et zongzi, le riz gluant en feuille de bambou."
+        },
+        "qixi": {
+          "name": "Qixi",
+          "tip": "La Saint-Valentin chinoise, la nuit où le bouvier retrouve la tisserande."
+        },
+        "miautomne": {
+          "name": "Fête de la Mi-automne",
+          "tip": "Pleine lune, gâteaux de lune et lanternes au bord de l'eau. Les familles se retrouvent."
+        },
+        "semainedor": {
+          "name": "Semaine d'or",
+          "tip": "Fête nationale du 1er au 7 octobre : sites saturés et billets chers, mieux vaut décaler si possible."
+        },
+        "dongzhi": {
+          "name": "Solstice d'hiver",
+          "tip": "Raviolis au nord, boulettes tangyuan au sud, et patin sur les lacs gelés de Pékin."
+        }
+      }
     }
   }
 }

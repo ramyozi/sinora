@@ -1954,6 +1954,50 @@
     },
     "prepare": {
       "back": "Prepare"
+    },
+    "season": {
+      "title": "Seasonal theme",
+      "inDays": "In {n} days",
+      "tomorrow": "Tomorrow",
+      "today": "Today",
+      "ongoing": "Right now",
+      "events": "See the events",
+      "on": "On",
+      "off": "Off",
+      "themes": {
+        "nouvelan": {
+          "name": "Chinese New Year",
+          "tip": "Trains and flights sell out as soon as tickets open, two weeks ahead. Many shops close for the first days."
+        },
+        "lanternes": {
+          "name": "Lantern Festival",
+          "tip": "Fifteenth day of the year: lanterns in the parks, riddles and tangyuan rice balls."
+        },
+        "qingming": {
+          "name": "Qingming Festival",
+          "tip": "Tomb-sweeping and spring festival: busy cemeteries and roads, gardens in bloom."
+        },
+        "duanwu": {
+          "name": "Dragon Boat Festival",
+          "tip": "Boat races on lakes and rivers, and zongzi, sticky rice wrapped in bamboo leaves."
+        },
+        "qixi": {
+          "name": "Qixi Festival",
+          "tip": "The Chinese Valentine's Day, the night the cowherd meets the weaver girl."
+        },
+        "miautomne": {
+          "name": "Mid-Autumn Festival",
+          "tip": "Full moon, mooncakes and lanterns by the water. Families get together."
+        },
+        "semainedor": {
+          "name": "Golden Week",
+          "tip": "National Day, 1 to 7 October: packed sights and pricey tickets, shift your dates if you can."
+        },
+        "dongzhi": {
+          "name": "Winter Solstice",
+          "tip": "Dumplings in the north, tangyuan in the south, and skating on Beijing's frozen lakes."
+        }
+      }
     }
   }
 }

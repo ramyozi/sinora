@@ -14,9 +14,11 @@ export const REPORT_HREF =
 export function V2Header({
   locale,
   dict,
+  seasonDisabled,
 }: {
   locale: Locale;
   dict: Dictionary;
+  seasonDisabled: boolean;
 }) {
   const links = headerItems(locale, dict);
   const menuItems = [tabItems(locale, dict)[0], ...links];
@@ -45,6 +47,7 @@ export function V2Header({
           items={menuItems}
           labels={dict.beta}
           reportHref={REPORT_HREF}
+          season={{ disabled: seasonDisabled, labels: dict.beta.season }}
         />
       </div>
     </header>

@@ -223,3 +223,7 @@ a.s-row:hover, a.s-lrow:hover { background: var(--s-sb); }
 }
 @media (min-width: 1280px) { .s-rail.s-rail-grid { padding: 0; } }
 .s-photo .s-wrap > p, .s-photo .s-wrap > h1 { text-shadow: 0 1px 14px rgba(11,30,59,.7); }
+
+/* Thème de saison : les bandeaux marine prennent les couleurs de la fête. */
+html[data-ui="v2"][data-season] .s-gnavy { background: var(--s-season-bg); }
+html[data-ui="v2"][data-season] .s-logo { box-shadow: 0 0 0 2px var(--s-season-accent); }

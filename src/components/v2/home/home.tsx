@@ -12,6 +12,8 @@ import type { City } from "@/data/cities";
 import type { ActivityCategory } from "@/data/activities";
 import type { Highlight } from "@/lib/home-highlights";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
+import type { ActiveSeason } from "@/lib/season-theme";
+import { SeasonBanner } from "@/components/v2/season/season-banner";
 import { localizedPath } from "@/lib/navigation";
 import { fmt, formatIsoDate } from "@/lib/format";
 import {
@@ -24,6 +26,7 @@ import {
 
 export interface V2HomeData {
   today: string;
+  season: ActiveSeason | null;
   cityCount: number;
   activityCount: number;
   hero: WikiLeadImage | null;
@@ -91,6 +94,12 @@ export function V2Home({
           </div>
         </div>
       </section>
+
+      {data.season ? (
+        <section className="s-sec s-wrap">
+          <SeasonBanner season={data.season} locale={locale} dict={dict} />
+        </section>
+      ) : null}
 
       <section className="s-sec">
         <div className="s-wrap">

@@ -23,6 +23,10 @@ import { V2EventPage } from "@/components/v2/events/event-page";
 import { uiOf } from "@/lib/render-mode";
 
 // Pre-genere chaque page evenement pour les trois langues.
+// Dépend du jour (mois en cours, événements à venir) : refaite au plus une
+// fois par jour.
+export const revalidate = 86400;
+
 export function generateStaticParams() {
   return getAllEvents({ editions: true }).map((e) => ({ slug: e.slug }));
 }

@@ -39,6 +39,10 @@ import { uiOf } from "@/lib/render-mode";
 
 // Villes générées au build pour le mode par défaut ; les autres modes le
 // sont à la première visite. Une ville inconnue donne la page 404.
+// Dépend du jour (mois en cours, événements à venir) : refaite au plus une
+// fois par jour.
+export const revalidate = 86400;
+
 export function generateStaticParams() {
   return getCitySlugs().map((slug) => ({ slug }));
 }

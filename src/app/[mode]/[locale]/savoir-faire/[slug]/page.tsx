@@ -13,6 +13,10 @@ import { CraftPage } from "@/components/v2/savoir-faire/craft-page";
 /** Autres savoir-faire proposés en bas de fiche. */
 const OTHERS = 4;
 
+// Dépend du jour (mois en cours, événements à venir) : refaite au plus une
+// fois par jour.
+export const revalidate = 86400;
+
 export function generateStaticParams() {
   return getAllSavoirFaire().map((s) => ({ slug: s.slug }));
 }

@@ -56,9 +56,14 @@ export async function relayWikimedia(
     });
   }
   // Wikimedia indisponible ou limitant : le navigateur va chercher l'image à
-  // la source plutôt que d'afficher un trou. Rien n'est mis en cache.
+  // la source plutôt que d'afficher un trou. La redirection est gardée une
+  // heure par le CDN, pour ne pas relancer la fonction à chaque affichage
+  // pendant que Wikimedia limite ; l'image sera relayée après.
   return new Response(null, {
     status: 302,
-    headers: { Location: upstream, "Cache-Control": "no-store" },
+    headers: {
+      Location: upstream,
+      "Cache-Control": "public, max-age=0, s-maxage=3600",
+    },
   });
 }

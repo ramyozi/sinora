@@ -49,7 +49,7 @@ describe("relayWikimedia", () => {
     );
   });
 
-  it("redirige vers la source sans cache quand Wikimedia limite (429)", async () => {
+  it("redirige vers la source, gardée une heure, quand Wikimedia limite (429)", async () => {
     vi.stubGlobal(
       "fetch",
       vi.fn().mockResolvedValue(new Response(null, { status: 429 })),
@@ -57,6 +57,8 @@ describe("relayWikimedia", () => {
     const res = await relayWikimedia(PATH);
     expect(res.status).toBe(302);
     expect(res.headers.get("location")).toContain("upload.wikimedia.org");
-    expect(res.headers.get("cache-control")).toBe("no-store");
+    expect(res.headers.get("cache-control")).toBe(
+      "public, max-age=0, s-maxage=3600",
+    );
   });
 });

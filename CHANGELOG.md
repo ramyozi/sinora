@@ -5,6 +5,12 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Modifié
+
+- Performances : la fête du moment fait partie de la version en cache de chaque page, choisie par le proxy. Les pages qui ne dépendent pas de la date (lieux, fiches, pages fixes) restent en cache jusqu'au déploiement suivant au lieu d'être refaites chaque jour ; les villes, les événements et les savoir-faire restent rafraîchis chaque jour.
+- Les robots ne parcourent plus les listes filtrées (adresses avec paramètres), déjà couvertes par le plan du site.
+- Relais des photos Wikimedia : quand Wikimedia limite les requêtes, la redirection vers la source est gardée une heure par le CDN au lieu d'appeler la fonction à chaque affichage.
+
 ## [3.6.0] - 2027-12-18
 
 ### Ajouté

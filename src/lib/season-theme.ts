@@ -19,7 +19,7 @@ export type SeasonMotif =
 
 export { SEASON_COOKIE } from "./season-cookie";
 
-interface SeasonDef {
+export interface SeasonDef {
   key: SeasonKey;
   /** Jour principal par année. */
   days: Record<number, string>;
@@ -177,6 +177,24 @@ export interface ActiveSeason {
  * Fête dont la période couvre `today` (yyyy-mm-dd), ou null. Quand deux
  * périodes se chevauchent, la plus prioritaire puis la plus proche gagne.
  */
+/** Clés de toutes les fêtes, dans l'ordre de déclaration. */
+export const SEASON_KEYS: SeasonKey[] = SEASONS.map((s) => s.key);
+
+/** Définition d'une fête d'après sa clé. */
+export function seasonByKey(key: SeasonKey): SeasonDef | undefined {
+  return SEASONS.find((s) => s.key === key);
+}
+
+/** Date du jour en Chine, au format yyyy-mm-dd. */
+export function chinaToday(now: Date = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Shanghai",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now);
+}
+
 export function activeSeason(today: string): ActiveSeason | null {
   const year = Number(today.slice(0, 4));
   const found: ActiveSeason[] = [];

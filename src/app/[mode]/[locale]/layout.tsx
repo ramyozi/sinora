@@ -24,7 +24,7 @@ import {
   modeSegment,
   parseModeSegment,
 } from "@/lib/render-mode";
-import { getSeason } from "@/lib/season-theme.server";
+import { seasonByKey } from "@/lib/season-theme";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 // Police de l'interface 2.0, avec l'axe de largeur pour les titres serrés.
@@ -55,9 +55,10 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ mode: modeSegment(DEFAULT_MODE), locale }));
 }
 
-// L'habillage des fêtes dépend du jour : les pages sont refaites au plus une
-// fois par jour, à la visite suivante.
-export const revalidate = 86400;
+// Les données sont dans le dépôt : une page rendue reste valable jusqu'au
+// prochain déploiement. Les pages qui dépendent du jour (accueil, villes,
+// événements, saisons) fixent leur propre délai.
+export const revalidate = false;
 
 export async function generateMetadata({
   params,
@@ -107,7 +108,8 @@ export default async function LocaleLayout({
   const mode = await modeOf(params);
   const themeClass = mode.theme === "dark" ? "dark" : "";
   const v2 = mode.ui === "v2";
-  const season = v2 ? getSeason(mode) : null;
+  // La fête vient du segment choisi par le proxy, pas de la date du rendu.
+  const season = v2 && mode.season ? seasonByKey(mode.season) : undefined;
   const seasonDisabled = v2 && mode.seasonOff;
 
   return (
@@ -115,12 +117,12 @@ export default async function LocaleLayout({
       lang={localeMeta[locale].htmlLang}
       className={`${themeClass} ${geistSans.variable} ${geistMono.variable} ${archivo.variable}`.trim()}
       data-ui={v2 ? "v2" : undefined}
-      data-season={season?.def.key}
+      data-season={season?.key}
       style={
         season
           ? ({
-              "--s-season-bg": season.def.background,
-              "--s-season-accent": season.def.accent,
+              "--s-season-bg": season.background,
+              "--s-season-accent": season.accent,
             } as React.CSSProperties)
           : undefined
       }

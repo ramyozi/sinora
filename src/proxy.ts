@@ -7,6 +7,7 @@ import {
   parseModeSegment,
 } from "@/lib/render-mode";
 import { SEASON_COOKIE } from "@/lib/season-cookie";
+import { chinaToday } from "@/lib/season-theme";
 
 const LOCALE_COOKIE = "NEXT_LOCALE";
 
@@ -62,11 +63,14 @@ export function proxy(request: NextRequest) {
   if (hasLocale) {
     // Les réglages du visiteur choisissent la version en cache de la page
     // (voir lib/render-mode.ts). L'adresse affichée ne change pas.
-    const mode = modeFromCookies({
-      ui: request.cookies.get(UI_COOKIE)?.value,
-      season: request.cookies.get(SEASON_COOKIE)?.value,
-      theme: request.cookies.get("theme")?.value,
-    });
+    const mode = modeFromCookies(
+      {
+        ui: request.cookies.get(UI_COOKIE)?.value,
+        season: request.cookies.get(SEASON_COOKIE)?.value,
+        theme: request.cookies.get("theme")?.value,
+      },
+      chinaToday(),
+    );
     const url = request.nextUrl.clone();
     url.pathname = `/${modeSegment(mode)}${pathname}`;
     return NextResponse.rewrite(url);

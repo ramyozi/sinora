@@ -5,6 +5,21 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.4.0] - 2027-10-22
+
+### Ajouté
+
+- Activités : chaque lieu a désormais une image. Ceux qui n'ont pas de photo d'eux-mêmes (surtout restaurants, cafés et bars) reçoivent une photo d'illustration libre choisie selon leur cuisine ou leur type de lieu, toujours signalée comme telle, avec son auteur et sa licence sur la page du lieu.
+- Activités : 8 lieux de plus ont une vraie photo, trouvée par OpenStreetMap, Wikidata ou Wikipédia.
+
+### Modifié
+
+- Les lieux avec une vraie photo passent en tête des listes d'activités.
+
+### Corrigé
+
+- Les cartes, logos et emblèmes ne servent plus de photo de couverture.
+
 ## [2.3.1] - 2027-10-14
 
 ### Corrigé
@@ -415,7 +430,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.3.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.4.0...HEAD
+[2.4.0]: https://github.com/ramyozi/sinora/compare/v2.3.1...v2.4.0
 [2.3.1]: https://github.com/ramyozi/sinora/compare/v2.3.0...v2.3.1
 [2.3.0]: https://github.com/ramyozi/sinora/compare/v2.2.0...v2.3.0
 [2.2.0]: https://github.com/ramyozi/sinora/compare/v2.1.0...v2.2.0

@@ -30,6 +30,8 @@ import {
 } from "@/data/events/filters";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { useUrlFilters } from "@/lib/url-filters";
+import { clampPage, pageSlice } from "@/lib/pagination";
+import { Pagination } from "@/components/ui/pagination";
 import { haversineKm } from "@/lib/geo";
 import { fmt, formatIsoDate } from "@/lib/format";
 import { useToday } from "@/components/trip/trip-phase";
@@ -80,7 +82,12 @@ export function EventsExplorer({
   const f = ev.filters;
   const url = useUrlFilters();
   const today = useToday() ?? serverToday;
-  const [query, setQuery] = useState("");
+  const [query, setLocalQuery] = useState("");
+  // Une recherche qui change ramène à la première page.
+  const setQuery = (value: string) => {
+    if (url.get("page")) url.setMany({});
+    setLocalQuery(value);
+  };
 
   // Etat lu depuis l'URL : partageable, et back/forward fonctionnent.
   // "category" et "city" restent compatibles avec les anciens liens.
@@ -118,14 +125,12 @@ export function EventsExplorer({
     state.sort,
     (e) => e.title[locale],
   );
-  // Affichage par lots : la liste complète (plus de 130 cartes) alourdissait
-  // la page et son chargement sur mobile. Le lot repart à zéro quand les
-  // filtres changent.
-  const filterKey = JSON.stringify(state);
-  const [paging, setPaging] = useState({ key: filterKey, shown: PAGE_SIZE });
-  const shown = paging.key === filterKey ? paging.shown : PAGE_SIZE;
-  const visible = results.slice(0, shown);
-  const remaining = results.length - visible.length;
+  // Pagination : la liste complète (plus de 130 cartes) rendait la page
+  // interminable. Le numéro de page vit dans l'URL ; changer un filtre
+  // ramène à la première page (useUrlFilters).
+  const totalPages = Math.ceil(results.length / PAGE_SIZE);
+  const page = clampPage(url.get("page"), totalPages);
+  const visible = pageSlice(results, page, PAGE_SIZE);
   const groups =
     state.sort === "date"
       ? groupByMonth(visible, today)
@@ -522,7 +527,16 @@ export function EventsExplorer({
           )}
         </div>
       ) : (
-        <div className="space-y-8">
+        <div id="events-results" className="scroll-mt-24 space-y-8">
+          {totalPages > 1 && (
+            <p className="text-muted text-sm">
+              {fmt(dict.pagination.range, {
+                from: (page - 1) * PAGE_SIZE + 1,
+                to: (page - 1) * PAGE_SIZE + visible.length,
+                total: results.length,
+              })}
+            </p>
+          )}
           {groups.map((group) => (
             <section key={group.month || "all"} className="space-y-4">
               {group.month && (
@@ -551,19 +565,12 @@ export function EventsExplorer({
               </div>
             </section>
           ))}
-          {remaining > 0 && (
-            <div className="flex justify-center">
-              <button
-                type="button"
-                onClick={() =>
-                  setPaging({ key: filterKey, shown: shown + PAGE_SIZE })
-                }
-                className="border-border text-foreground hover:border-accent/40 hover:text-accent inline-flex h-11 items-center rounded-full border px-6 text-sm font-medium transition-colors"
-              >
-                {fmt(f.showMore, { n: Math.min(PAGE_SIZE, remaining) })}
-              </button>
-            </div>
-          )}
+          <Pagination
+            page={page}
+            totalPages={totalPages}
+            anchor="events-results"
+            labels={dict.pagination}
+          />
         </div>
       )}
     </div>

@@ -252,8 +252,7 @@
         "today": "Starts today",
         "tomorrow": "Starts tomorrow",
         "inDays": "In {n} days"
-      },
-      "showMore": "Show {n} more"
+      }
     }
   },
   "destinations": {
@@ -1609,9 +1608,7 @@
         "rain": "Rain-friendly"
       },
       "reset": "Reset filters",
-      "noResults": "No activity matches these filters.",
-      "showMore": "Show {n} more",
-      "showing": "{n} of {total}"
+      "noResults": "No activity matches these filters."
     },
     "detail": {
       "backToList": "All activities",
@@ -1831,5 +1828,12 @@
       "subtitle": "The next highlights to fit into your trip.",
       "all": "All events"
     }
+  },
+  "pagination": {
+    "nav": "Pagination",
+    "previous": "Previous page",
+    "next": "Next page",
+    "page": "Page {n}",
+    "range": "{from} to {to} of {total}"
   }
 }

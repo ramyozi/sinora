@@ -252,8 +252,7 @@
         "today": "今天开始",
         "tomorrow": "明天开始",
         "inDays": "{n} 天后开始"
-      },
-      "showMore": "再显示 {n} 个"
+      }
     }
   },
   "destinations": {
@@ -1609,9 +1608,7 @@
         "rain": "适合雨天"
       },
       "reset": "重置筛选",
-      "noResults": "没有符合这些筛选条件的活动。",
-      "showMore": "再显示 {n} 项",
-      "showing": "第 1 至 {n} 项,共 {total} 项"
+      "noResults": "没有符合这些筛选条件的活动。"
     },
     "detail": {
       "backToList": "全部活动",
@@ -1831,5 +1828,12 @@
       "subtitle": "接下来的精彩活动，可安排进你的行程。",
       "all": "全部活动"
     }
+  },
+  "pagination": {
+    "nav": "分页",
+    "previous": "上一页",
+    "next": "下一页",
+    "page": "第 {n} 页",
+    "range": "第 {from} 至 {to} 项，共 {total} 项"
   }
 }

@@ -52,6 +52,8 @@ export function useUrlFilters(): UrlFiltersAPI {
   const setMany = useCallback(
     (patches: Record<string, string | string[] | null>) => {
       const next = new URLSearchParams(searchParams.toString());
+      // Changer un filtre ramène à la première page de résultats.
+      if (!("page" in patches)) next.delete("page");
       for (const [key, value] of Object.entries(patches)) {
         const isEmpty =
           value === null ||
@@ -78,6 +80,7 @@ export function useUrlFilters(): UrlFiltersAPI {
         return;
       }
       const next = new URLSearchParams(searchParams.toString());
+      next.delete("page");
       for (const k of keys) next.delete(k);
       const qs = next.toString();
       router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });

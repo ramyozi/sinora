@@ -11,6 +11,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Ajouté
 
+- Événements et Activités : pagination par 24, avec le numéro de page dans l'adresse (retour arrière et liens partagés), au lieu d'un bouton « Afficher plus » qui allongeait la page sans fin. Changer un filtre ramène à la première page.
 - Licence : le code est publié sous licence MIT.
 - Pages ville : les six meilleures activités et les six prochains événements de la ville s'affichent directement sur sa page, avec un lien vers la liste complète. Jusqu'ici, seuls deux boutons en bas de page y menaient.
 

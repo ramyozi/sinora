@@ -11,6 +11,8 @@ import {
   X,
 } from "lucide-react";
 import { useUrlFilters } from "@/lib/url-filters";
+import { clampPage, pageSlice } from "@/lib/pagination";
+import { Pagination } from "@/components/ui/pagination";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Season } from "@/data/cities/types";
@@ -106,8 +108,13 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
 
   // Etat local pour les autres dimensions de filtrage (budgets, saisons,
   // affluence, bascules rapides...) qui restent ephemeres.
-  const [otherFilters, setOtherFilters] =
+  const [otherFilters, setLocalFilters] =
     useState<ActivityFilters>(emptyFilters);
+  // Un filtre local qui change ramène aussi à la première page.
+  const setOtherFilters: typeof setLocalFilters = (update) => {
+    if (url.get("page")) url.setMany({});
+    setLocalFilters(update);
+  };
   const [panelOpen, setPanelOpen] = useState(false);
 
   // Vue effective : URL + etat local. React Compiler memoise automatiquement
@@ -141,13 +148,11 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
     visible = sortActivities(filteredBase, sort);
   }
 
-  // Affichage par lots : la page ne rend pas des centaines de cartes d'un
-  // coup. Le compteur repart a zero des que les filtres ou le tri changent.
-  const listKey = JSON.stringify([filters, sort]);
-  const [shown, setShown] = useState({ key: listKey, count: PAGE_SIZE });
-  const shownCount = shown.key === listKey ? shown.count : PAGE_SIZE;
-  const page = visible.slice(0, shownCount);
-  const remaining = visible.length - page.length;
+  // Pagination : numéro de page dans l'URL, première page dès qu'un
+  // filtre ou le tri change.
+  const totalPages = Math.ceil(visible.length / PAGE_SIZE);
+  const currentPage = clampPage(url.get("page"), totalPages);
+  const page = pageSlice(visible, currentPage, PAGE_SIZE);
 
   const activeCount = countActiveFilters(filters);
   const imageBySlug = useMemo(
@@ -487,8 +492,14 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
       )}
 
       {/* Compteur de resultats. */}
-      <p className="text-muted text-sm">
+      <p id="activities-results" className="text-muted scroll-mt-24 text-sm">
         {visible.length} {a.countLabel}
+        {totalPages > 1 &&
+          ` · ${fmt(dict.pagination.range, {
+            from: (currentPage - 1) * PAGE_SIZE + 1,
+            to: (currentPage - 1) * PAGE_SIZE + page.length,
+            total: visible.length,
+          })}`}
       </p>
 
       {/* Grille ou liste suivant le mode d'affichage. */}
@@ -541,25 +552,12 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
           </button>
         </div>
       )}
-      {remaining > 0 && (
-        <div className="flex flex-col items-center gap-2 pt-2">
-          <p className="text-muted text-xs">
-            {fmt(a.filters.showing, { n: page.length, total: visible.length })}
-          </p>
-          <button
-            type="button"
-            onClick={() =>
-              setShown({
-                key: listKey,
-                count: shownCount + PAGE_SIZE,
-              })
-            }
-            className="border-border bg-surface text-foreground hover:border-accent/40 hover:text-accent inline-flex h-10 items-center rounded-lg border px-5 text-sm font-medium transition-colors"
-          >
-            {fmt(a.filters.showMore, { n: Math.min(PAGE_SIZE, remaining) })}
-          </button>
-        </div>
-      )}
+      <Pagination
+        page={currentPage}
+        totalPages={totalPages}
+        anchor="activities-results"
+        labels={dict.pagination}
+      />
     </div>
   );
 }

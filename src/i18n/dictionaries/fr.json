@@ -252,8 +252,7 @@
         "today": "Commence aujourd'hui",
         "tomorrow": "Commence demain",
         "inDays": "Dans {n} jours"
-      },
-      "showMore": "Afficher {n} de plus"
+      }
     }
   },
   "destinations": {
@@ -1609,9 +1608,7 @@
         "rain": "Compatible pluie"
       },
       "reset": "Réinitialiser les filtres",
-      "noResults": "Aucune activité ne correspond à ces filtres.",
-      "showMore": "Afficher {n} de plus",
-      "showing": "{n} sur {total}"
+      "noResults": "Aucune activité ne correspond à ces filtres."
     },
     "detail": {
       "backToList": "Toutes les activités",
@@ -1831,5 +1828,12 @@
       "subtitle": "Les prochains temps forts, à placer dans votre voyage.",
       "all": "Tous les événements"
     }
+  },
+  "pagination": {
+    "nav": "Pagination",
+    "previous": "Page précédente",
+    "next": "Page suivante",
+    "page": "Page {n}",
+    "range": "{from} à {to} sur {total}"
   }
 }

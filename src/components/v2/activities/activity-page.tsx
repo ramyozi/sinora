@@ -54,6 +54,14 @@ export function V2ActivityPage({
       <PhotoHero
         image={cover}
         caption={activity.coverIsIllustration ? a.illustrationNote : undefined}
+        credit={
+          activity.coverImageCredit && activity.coverImageAttribution
+            ? {
+                text: activity.coverImageCredit,
+                href: activity.coverImageAttribution,
+              }
+            : undefined
+        }
         back={{
           href: `${localizedPath("/activites", locale)}?city=${activity.citySlug}`,
           label: cityName,

@@ -83,12 +83,15 @@ export function PhotoHero({
   back,
   watermark,
   caption,
+  credit,
   children,
 }: {
   image: WikiLeadImage | null | undefined;
   back: { href: string; label: string };
   /** Mention sous la photo, pour une photo d'illustration. */
   caption?: string;
+  /** Auteur et licence de la photo, avec le lien vers sa page. */
+  credit?: { text: string; href: string };
   watermark?: React.ReactNode;
   children: React.ReactNode;
 }) {
@@ -119,7 +122,21 @@ export function PhotoHero({
             priority
           />
           {backLink}
-          {caption ? <span className="s-illu s-illu-lg">{caption}</span> : null}
+          {caption || credit ? (
+            <div className="s-notes">
+              {caption ? <span className="s-note">{caption}</span> : null}
+              {credit ? (
+                <a
+                  href={credit.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="s-credit"
+                >
+                  {credit.text}
+                </a>
+              ) : null}
+            </div>
+          ) : null}
         </div>
       ) : (
         backLink

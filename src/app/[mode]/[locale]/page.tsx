@@ -34,7 +34,7 @@ import { getSeason } from "@/lib/season-theme.server";
 import { hasOwnPhoto } from "@/data/activities/illustrations";
 
 // Les apercus (temps fort, evenements du mois) suivent la date du jour.
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 /** Un thème n'est montré qu'à partir de ce nombre d'activités. */
 const MIN_THEME_ACTIVITIES = 10;

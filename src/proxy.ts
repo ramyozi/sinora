@@ -8,6 +8,7 @@ import {
 } from "@/lib/render-mode";
 import { SEASON_COOKIE } from "@/lib/season-cookie";
 import { chinaToday } from "@/lib/season-theme";
+import { viewCookie, type ListName } from "@/lib/list-view/views";
 
 const LOCALE_COOKIE = "NEXT_LOCALE";
 
@@ -47,6 +48,28 @@ function switchUi(request: NextRequest): NextResponse | null {
   return response;
 }
 
+/** Listes qui ont une version fixe, servie depuis le cache. */
+const FIXED_LISTS: Record<string, ListName> = {
+  activites: "activities",
+  destinations: "cities",
+};
+
+/**
+ * Chemin de la version fixe d'une liste (/fr/activites devient
+ * /fr/fixe/activites) quand l'adresse n'a aucun paramètre et que le visiteur
+ * n'a pas retenu d'affichage. Sinon la liste normale, calculée à la visite.
+ */
+function fixedListPath(request: NextRequest): string | null {
+  if (request.nextUrl.search) return null;
+  const match = /^\/([a-z]{2})\/(activites|destinations)$/.exec(
+    request.nextUrl.pathname,
+  );
+  if (!match) return null;
+  const list = FIXED_LISTS[match[2]];
+  if (request.cookies.has(viewCookie(list))) return null;
+  return `/${match[1]}/fixe/${match[2]}`;
+}
+
 export function proxy(request: NextRequest) {
   const switched = switchUi(request);
   if (switched) return switched;
@@ -72,7 +95,8 @@ export function proxy(request: NextRequest) {
       chinaToday(),
     );
     const url = request.nextUrl.clone();
-    url.pathname = `/${modeSegment(mode)}${pathname}`;
+    const fixed = mode.ui === "v2" ? fixedListPath(request) : null;
+    url.pathname = `/${modeSegment(mode)}${fixed ?? pathname}`;
     return NextResponse.rewrite(url);
   }
 

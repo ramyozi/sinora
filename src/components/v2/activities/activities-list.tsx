@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import { ChevronRight, Search } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -299,12 +300,16 @@ export function V2ActivitiesList({
                   })}
                 </p>
               ) : null}
-              <Pagination
-                page={page}
-                totalPages={totalPages}
-                anchor="activities-results"
-                labels={dict.pagination}
-              />
+              {/* La pagination lit l'adresse dans le navigateur : la liste sans
+                  filtre est servie en version fixe. */}
+              <Suspense fallback={null}>
+                <Pagination
+                  page={page}
+                  totalPages={totalPages}
+                  anchor="activities-results"
+                  labels={dict.pagination}
+                />
+              </Suspense>
             </div>
           )}
         </div>

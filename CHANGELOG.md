@@ -5,6 +5,12 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Modifié
+
+- Pages ville : la météo et la qualité de l'air se chargent dans le navigateur. La page reste en cache une journée au lieu d'être refaite toutes les 30 minutes.
+- Listes des activités et des villes : sans filtre ni affichage retenu, elles sont servies depuis une version fixe en cache ; seules les recherches filtrées sont calculées à la visite.
+- Accueil rafraîchi une fois par jour au lieu de chaque heure.
+
 ## [3.6.1] - 2027-12-20
 
 ### Modifié

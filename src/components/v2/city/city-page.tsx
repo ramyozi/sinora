@@ -6,7 +6,6 @@ import {
   Plane,
   Plus,
   Route,
-  Thermometer,
 } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -14,7 +13,7 @@ import type { City } from "@/data/cities";
 import type { Activity } from "@/data/activities";
 import type { EventOccurrence, SinoraEvent } from "@/data/events";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
-import type { WeatherSnapshot } from "@/lib/api/providers/weather";
+import { LiveTemperature } from "./live-conditions";
 import { localizedPath } from "@/lib/navigation";
 import { ChineseCardButton } from "@/components/trip/chinese-card";
 import { SubscribeCalendar } from "@/components/v2/ui/subscribe-calendar";
@@ -34,7 +33,6 @@ import { FamilyIcon, familyClass } from "@/components/v2/savoir-faire/family";
 export interface V2CityData {
   city: City;
   image: WikiLeadImage | null;
-  weather: WeatherSnapshot | null;
   activities: { activity: Activity; image: WikiLeadImage | null }[];
   activityCount: number;
   events: {
@@ -124,20 +122,7 @@ export function V2CityPage({
               </div>
             </div>
           </div>
-          {data.weather ? (
-            <div>
-              <Thermometer
-                className="size-[18px] flex-none text-[var(--s-mut)]"
-                aria-hidden
-              />
-              <div>
-                <div className="s-xs s-mut">{t.now}</div>
-                <div className="s-sm s-b">
-                  {Math.round(data.weather.current.temperature)}°
-                </div>
-              </div>
-            </div>
-          ) : null}
+          <LiveTemperature slug={city.slug} label={t.now} />
           <div>
             <Plane
               className="size-[18px] flex-none text-[var(--s-mut)]"

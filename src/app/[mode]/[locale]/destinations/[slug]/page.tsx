@@ -22,6 +22,7 @@ import { CityStickyCTA } from "@/components/destinations/city-sticky-cta";
 import { AirQualityCard } from "@/components/destinations/air-quality-card";
 import { LazyCityMap } from "@/components/destinations/lazy-city-map";
 import { WeatherCard } from "@/components/destinations/weather-card";
+import { LiveConditionCards } from "@/components/v2/city/live-conditions";
 import { ClimateChart } from "@/components/destinations/climate-chart";
 import { CityExplore } from "@/components/destinations/city-explore";
 import { resolveEventImage } from "@/lib/event-image";
@@ -80,10 +81,13 @@ export default async function CityPage({
   if (!city) notFound();
 
   const pois = city.pointsOfInterest ?? [];
+  // Météo et qualité de l'air : la nouvelle interface les charge dans le
+  // navigateur, pour que la page reste en cache toute la journée.
+  const v2 = (await uiOf(params)) === "v2";
   const [dict, weather, aqi, image, gallery, poiImages] = await Promise.all([
     getDictionary(locale),
-    getWeather(city.coordinates.lat, city.coordinates.lng),
-    getAirQuality(city.coordinates.lat, city.coordinates.lng),
+    v2 ? null : getWeather(city.coordinates.lat, city.coordinates.lng),
+    v2 ? null : getAirQuality(city.coordinates.lat, city.coordinates.lng),
     getWikiLeadImage(city.wikiTitle),
     getWikiGallery(city.wikiTitle, 6),
     Promise.all(
@@ -129,7 +133,7 @@ export default async function CityPage({
     eventCount: cityEvents.length,
   };
 
-  if ((await uiOf(params)) === "v2") {
+  if (v2) {
     // Villes voisines : leurs prochains événements, à portée d'excursion.
     const nearbyEvents = upcomingEventsNearCity(city.slug).slice(0, 4);
     const nearbyImages = await Promise.all(
@@ -148,7 +152,6 @@ export default async function CityPage({
         data={{
           city,
           image,
-          weather,
           activities: explore.activities,
           activityCount: explore.activityCount,
           events: explore.events.slice(0, 4),
@@ -158,8 +161,11 @@ export default async function CityPage({
         }}
         practical={
           <>
-            <WeatherCard weather={weather} locale={locale} dict={dict} />
-            <AirQualityCard aqi={aqi} dict={dict} />
+            <LiveConditionCards
+              slug={city.slug}
+              locale={locale}
+              dict={{ weather: dict.weather, airQuality: dict.airQuality }}
+            />
             <ClimateChart
               city={city}
               locale={locale}

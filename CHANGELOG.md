@@ -30,6 +30,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Activités : accents rétablis dans tous les textes français éditoriaux (titres, descriptions, conseils, avis), verbes et participes vérifiés au cas par cas.
 - Images manquantes : titres Wikipedia invalides retirés (repli sur l'image de la ville) ou corrigés.
 
 ## [0.2.0] - 2026-12-20

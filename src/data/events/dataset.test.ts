@@ -11,7 +11,7 @@ const ISO = /^\d{4}-\d{2}-\d{2}$/;
 
 // Mots francais courants qu'on ne doit jamais trouver sans leurs accents.
 const UNACCENTED =
-  /\b(fete|fetes|annee|ete|theatre|scenes?|activites|ceremonies|celebre|reservez|reservation|demonstrations|degustations|soirees?|hotels?|gateaux?|riviere|premieres|prieres|pekin|imperiale?|geantes?|defiles|specialite|opera|cinema)\b/i;
+  /(?<!\p{L})(fete|fetes|annee|ete|theatre|scenes?|activites|ceremonies|celebre|reservez|reservation|demonstrations|degustations|soirees?|hotels?|gateaux?|riviere|premieres|prieres|pekin|imperiale?|geantes?|defiles|specialite|opera|cinema)(?!\p{L})/iu;
 
 describe("catalogue d'evenements", () => {
   it("a des slugs uniques", () => {

@@ -10,16 +10,16 @@ interface Props {
 }
 
 const moodColor: Record<NonNullable<CityIdentity["moods"]>[number], string> = {
-  electric: "bg-fuchsia-500/15 text-fuchsia-500",
-  contemplative: "bg-sky-500/15 text-sky-500",
-  imperial: "bg-amber-500/15 text-amber-500",
-  vibrant: "bg-rose-500/15 text-rose-500",
-  spiritual: "bg-violet-500/15 text-violet-500",
-  wild: "bg-emerald-500/15 text-emerald-500",
-  cozy: "bg-orange-500/15 text-orange-500",
-  spicy: "bg-red-500/15 text-red-500",
-  ancient: "bg-stone-500/15 text-stone-500",
-  futuristic: "bg-cyan-500/15 text-cyan-500",
+  electric: "bg-fuchsia-500/15 text-fuchsia-700 dark:text-fuchsia-400",
+  contemplative: "bg-sky-500/15 text-sky-700 dark:text-sky-400",
+  imperial: "bg-amber-500/15 text-amber-800 dark:text-amber-400",
+  vibrant: "bg-rose-500/15 text-rose-700 dark:text-rose-400",
+  spiritual: "bg-violet-500/15 text-violet-700 dark:text-violet-400",
+  wild: "bg-emerald-500/15 text-emerald-800 dark:text-emerald-400",
+  cozy: "bg-orange-500/15 text-orange-700 dark:text-orange-400",
+  spicy: "bg-red-500/15 text-red-700 dark:text-red-400",
+  ancient: "bg-stone-500/15 text-stone-700 dark:text-stone-400",
+  futuristic: "bg-cyan-500/15 text-cyan-700 dark:text-cyan-400",
 };
 
 const momentIcon: Record<DayMoment, typeof Sun> = {
@@ -148,7 +148,7 @@ export function CityIdentitySection({ city, locale, dict }: Props) {
 
       <div className="rounded-card border border-amber-500/30 bg-amber-500/5 p-5">
         <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
-          <AlertTriangle className="size-4 text-amber-500" />
+          <AlertTriangle className="size-4 text-amber-800 dark:text-amber-400" />
           {ci.pitfallsLabel}
         </div>
         <ul className="mt-3 space-y-2">
@@ -167,7 +167,7 @@ export function CityIdentitySection({ city, locale, dict }: Props) {
       {id.hiddenGems && id.hiddenGems.length > 0 && (
         <div className="rounded-card border border-violet-500/30 bg-violet-500/5 p-5">
           <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
-            <Diamond className="size-4 text-violet-500" />
+            <Diamond className="size-4 text-violet-700 dark:text-violet-400" />
             {ci.hiddenGemsLabel}
           </div>
           <ul className="mt-3 space-y-2">

@@ -22,10 +22,10 @@ interface Props {
 }
 
 const levelTone: Record<NonNullable<DensityScore>["level"], string> = {
-  rushed: "text-rose-500",
-  tight: "text-amber-500",
-  balanced: "text-emerald-500",
-  spacious: "text-sky-500",
+  rushed: "text-rose-700 dark:text-rose-400",
+  tight: "text-amber-800 dark:text-amber-400",
+  balanced: "text-emerald-800 dark:text-emerald-400",
+  spacious: "text-sky-700 dark:text-sky-400",
   empty: "text-sky-400",
 };
 
@@ -106,7 +106,7 @@ export function DensityCard({
                   key={key}
                   className="flex items-start gap-2 rounded-card bg-rose-500/10 p-3 text-xs text-foreground"
                 >
-                  <Wand2 className="mt-0.5 size-4 shrink-0 text-rose-500" />
+                  <Wand2 className="mt-0.5 size-4 shrink-0 text-rose-700 dark:text-rose-400" />
                   <span className="flex-1">
                     <strong className="font-medium">{dn.advice.cut.title}</strong>{" "}
                     <span className="text-muted">
@@ -117,7 +117,7 @@ export function DensityCard({
                     <button
                       type="button"
                       onClick={() => onCutCity(a.citySlug!)}
-                      className="shrink-0 rounded-full border border-rose-500/40 px-2 py-0.5 text-rose-500 transition-colors hover:bg-rose-500/10"
+                      className="shrink-0 rounded-full border border-rose-500/40 px-2 py-0.5 text-rose-700 dark:text-rose-400 transition-colors hover:bg-rose-500/10"
                     >
                       {dn.advice.cut.action}
                     </button>
@@ -131,7 +131,7 @@ export function DensityCard({
                   key={key}
                   className="flex items-start gap-2 rounded-card bg-sky-500/10 p-3 text-xs text-foreground"
                 >
-                  <Sparkles className="mt-0.5 size-4 shrink-0 text-sky-500" />
+                  <Sparkles className="mt-0.5 size-4 shrink-0 text-sky-700 dark:text-sky-400" />
                   <span className="flex-1">
                     <strong className="font-medium">
                       {dn.advice.explore.title}
@@ -147,7 +147,7 @@ export function DensityCard({
                     <button
                       type="button"
                       onClick={() => onAddCity(a.citySlug!)}
-                      className="shrink-0 rounded-full border border-sky-500/40 px-2 py-0.5 text-sky-500 transition-colors hover:bg-sky-500/10"
+                      className="shrink-0 rounded-full border border-sky-500/40 px-2 py-0.5 text-sky-700 dark:text-sky-400 transition-colors hover:bg-sky-500/10"
                     >
                       {dn.advice.explore.action}
                     </button>

@@ -33,8 +33,8 @@ interface Props {
 
 const STATUS_TONES: Record<TripStatus, string> = {
   planning: "border-accent/30 bg-accent/10 text-accent",
-  ongoing: "border-emerald-300/40 bg-emerald-300/10 text-emerald-500",
-  completed: "border-blue-300/40 bg-blue-300/10 text-blue-500",
+  ongoing: "border-emerald-300/40 bg-emerald-300/10 text-emerald-800 dark:text-emerald-400",
+  completed: "border-blue-300/40 bg-blue-300/10 text-blue-700 dark:text-blue-400",
   archived: "border-border bg-surface-muted text-muted",
 };
 

@@ -13,11 +13,11 @@ interface Props {
 
 const categoryColor: Record<POICategory, string> = {
   monument: "bg-accent/15 text-accent",
-  quartier: "bg-emerald-500/15 text-emerald-500",
-  marche: "bg-amber-500/15 text-amber-500",
-  vue: "bg-sky-500/15 text-sky-500",
-  experience: "bg-violet-500/15 text-violet-500",
-  spot: "bg-rose-500/15 text-rose-500",
+  quartier: "bg-emerald-500/15 text-emerald-800 dark:text-emerald-400",
+  marche: "bg-amber-500/15 text-amber-800 dark:text-amber-400",
+  vue: "bg-sky-500/15 text-sky-700 dark:text-sky-400",
+  experience: "bg-violet-500/15 text-violet-700 dark:text-violet-400",
+  spot: "bg-rose-500/15 text-rose-700 dark:text-rose-400",
 };
 
 // Liste des points d'interet d'une ville en cartes avec image, badge, tags.

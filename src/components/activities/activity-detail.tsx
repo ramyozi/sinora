@@ -250,7 +250,7 @@ export function ActivityDetail({
           {im?.avoid && im.avoid.length > 0 && (
             <div className="rounded-card border border-amber-500/30 bg-amber-500/5 p-4">
               <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
-                <AlertTriangle className="size-4 text-amber-500" />
+                <AlertTriangle className="size-4 text-amber-800 dark:text-amber-400" />
                 {d.avoid}
               </h3>
               <ul className="mt-2 space-y-1.5">
@@ -350,7 +350,7 @@ export function ActivityDetail({
           {activity.warnings && activity.warnings.length > 0 && (
             <div className="rounded-card border border-amber-500/30 bg-amber-500/5 p-4">
               <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
-                <AlertTriangle className="size-4 text-amber-500" />
+                <AlertTriangle className="size-4 text-amber-800 dark:text-amber-400" />
                 {d.warnings}
               </h3>
               <ul className="mt-2 space-y-1.5">

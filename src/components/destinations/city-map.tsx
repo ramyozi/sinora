@@ -133,7 +133,7 @@ export function CityMap({
       <div
         ref={containerRef}
         className="h-80 w-full sm:h-96"
-        role="img"
+        role="region"
         aria-label={label}
       />
     </div>

@@ -27,15 +27,15 @@ interface Props {
 
 const categoryColor: Record<EventCategory, string> = {
   festival: "bg-accent/15 text-accent",
-  religious: "bg-violet-500/15 text-violet-500",
-  food: "bg-amber-500/15 text-amber-500",
-  music: "bg-rose-500/15 text-rose-500",
-  sport: "bg-emerald-500/15 text-emerald-500",
-  national: "bg-red-500/15 text-red-500",
-  lantern: "bg-orange-500/15 text-orange-500",
-  "ice-snow": "bg-sky-500/15 text-sky-500",
-  art: "bg-fuchsia-500/15 text-fuchsia-500",
-  tech: "bg-cyan-500/15 text-cyan-500",
+  religious: "bg-violet-500/15 text-violet-700 dark:text-violet-400",
+  food: "bg-amber-500/15 text-amber-800 dark:text-amber-400",
+  music: "bg-rose-500/15 text-rose-700 dark:text-rose-400",
+  sport: "bg-emerald-500/15 text-emerald-800 dark:text-emerald-400",
+  national: "bg-red-500/15 text-red-700 dark:text-red-400",
+  lantern: "bg-orange-500/15 text-orange-700 dark:text-orange-400",
+  "ice-snow": "bg-sky-500/15 text-sky-700 dark:text-sky-400",
+  art: "bg-fuchsia-500/15 text-fuchsia-700 dark:text-fuchsia-400",
+  tech: "bg-cyan-500/15 text-cyan-700 dark:text-cyan-400",
 };
 
 function formatShort(start: string, end: string, locale: Locale): string {

@@ -36,10 +36,10 @@ const weatherIconByKind: Record<WeatherKind, typeof Sun> = {
 
 const aqiBandClass: Record<AqiBand, string> = {
   "very-good": "text-emerald-400",
-  good: "text-emerald-500",
-  moderate: "text-amber-500",
-  poor: "text-orange-500",
-  "very-poor": "text-rose-500",
+  good: "text-emerald-800 dark:text-emerald-400",
+  moderate: "text-amber-800 dark:text-amber-400",
+  poor: "text-orange-700 dark:text-orange-400",
+  "very-poor": "text-rose-700 dark:text-rose-400",
   extreme: "text-rose-700",
 };
 

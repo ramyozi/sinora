@@ -17,7 +17,7 @@ export default function Error({ error, reset }: ErrorProps) {
 
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-col items-start gap-6 px-5 py-20 sm:px-8 sm:py-28">
-      <span className="rounded-full bg-rose-500/10 px-3 py-1 text-xs font-medium uppercase tracking-wide text-rose-500">
+      <span className="rounded-full bg-rose-500/10 px-3 py-1 text-xs font-medium uppercase tracking-wide text-rose-700 dark:text-rose-400">
         Erreur
       </span>
       <h1 className="text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">

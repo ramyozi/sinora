@@ -14,9 +14,9 @@ interface Props {
 }
 
 const levelStyles: Record<RouteScore["level"], string> = {
-  weak: "text-rose-500",
-  fair: "text-amber-500",
-  good: "text-emerald-500",
+  weak: "text-rose-700 dark:text-rose-400",
+  fair: "text-amber-800 dark:text-amber-400",
+  good: "text-emerald-800 dark:text-emerald-400",
   excellent: "text-emerald-400",
 };
 
@@ -99,7 +99,7 @@ export function RouteScoreCard({
               key={`${w.kind}-${idx}`}
               className="flex items-start gap-2 rounded-card bg-amber-500/10 p-3 text-xs text-foreground"
             >
-              <AlertTriangle className="mt-0.5 size-4 shrink-0 text-amber-500" />
+              <AlertTriangle className="mt-0.5 size-4 shrink-0 text-amber-800 dark:text-amber-400" />
               <span>
                 <strong className="font-medium">
                   {sc.warnings[w.kind].title}
@@ -119,7 +119,7 @@ export function RouteScoreCard({
       )}
 
       {score.warnings.length === 0 && score.level !== "weak" && (
-        <p className="mt-5 flex items-center gap-2 text-xs text-emerald-500">
+        <p className="mt-5 flex items-center gap-2 text-xs text-emerald-800 dark:text-emerald-400">
           <Sparkles className="size-4" />
           {sc.allGood}
         </p>

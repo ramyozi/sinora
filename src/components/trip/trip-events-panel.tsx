@@ -41,9 +41,9 @@ const VISIBLE: Record<TripEventFit, number> = {
   elsewhere: 4,
 };
 const FIT_TONES: Record<TripEventFit, string> = {
-  "same-day": "text-emerald-600 dark:text-emerald-400",
-  nearby: "text-sky-600 dark:text-sky-400",
-  "other-day": "text-amber-600 dark:text-amber-400",
+  "same-day": "text-emerald-800 dark:text-emerald-400",
+  nearby: "text-sky-700 dark:text-sky-400",
+  "other-day": "text-amber-800 dark:text-amber-400",
   elsewhere: "text-muted",
 };
 
@@ -88,7 +88,7 @@ function EventRow({
 
   return (
     <li className="border-border bg-background flex flex-wrap items-start gap-3 rounded-lg border p-3">
-      <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-fuchsia-500/10 text-fuchsia-600 dark:text-fuchsia-400">
+      <span className="grid size-9 shrink-0 place-items-center rounded-lg bg-fuchsia-500/10 text-fuchsia-700 dark:text-fuchsia-400">
         <PartyPopper className="size-4" />
       </span>
       <div className="min-w-0 flex-1 basis-52">
@@ -107,7 +107,7 @@ function EventRow({
           <span>{dict.events.categories[event.category]}</span>
         </p>
         {presentDates.length > 0 && (
-          <p className="mt-1 text-xs font-medium text-emerald-600 dark:text-emerald-400">
+          <p className="mt-1 text-xs font-medium text-emerald-800 dark:text-emerald-400">
             {fmt(e.presentOn, {
               dates: presentDates
                 .map((d) =>
@@ -118,7 +118,7 @@ function EventRow({
           </p>
         )}
         {presentDates.length === 0 && nearbyDates.length > 0 && (
-          <p className="mt-1 text-xs font-medium text-sky-600 dark:text-sky-400">
+          <p className="mt-1 text-xs font-medium text-sky-700 dark:text-sky-400">
             {match.distanceKm != null && fromName
               ? `${fmt(x.distanceFrom, { n: match.distanceKm, city: fromName })} · `
               : ""}
@@ -142,7 +142,7 @@ function EventRow({
         </button>
         {targetDate &&
           (planned ? (
-            <span className="inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-xs font-medium text-emerald-600 dark:text-emerald-400">
+            <span className="inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-xs font-medium text-emerald-800 dark:text-emerald-400">
               <Check className="size-3.5" />
               {e.inPlan}
             </span>

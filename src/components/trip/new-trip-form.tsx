@@ -228,10 +228,10 @@ export function NewTripForm({
 
       <div className="border-border bg-background space-y-5 rounded-lg border p-4">
         <section>
-          <h3 className="text-foreground inline-flex items-center gap-1.5 text-sm font-semibold">
+          <h2 className="text-foreground inline-flex items-center gap-1.5 text-sm font-semibold">
             <MapPin className="size-4" />
             {n.nearbyTitle}
-          </h3>
+          </h2>
           {radius == null || nearby.length === 0 ? (
             <p className="text-muted mt-2 text-sm">{n.nearbyNone}</p>
           ) : (
@@ -253,10 +253,10 @@ export function NewTripForm({
 
         {datesValid && (
           <section>
-            <h3 className="text-foreground inline-flex items-center gap-1.5 text-sm font-semibold">
+            <h2 className="text-foreground inline-flex items-center gap-1.5 text-sm font-semibold">
               <PartyPopper className="size-4" />
               {n.eventsTitle}
-            </h3>
+            </h2>
             {zoneEvents.length === 0 ? (
               <p className="text-muted mt-2 text-sm">{n.eventsNone}</p>
             ) : (

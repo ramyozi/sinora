@@ -74,7 +74,7 @@ export function DayCard({
         </div>
         <div className="flex flex-wrap items-center gap-2">
           {fromName && (
-            <span className="inline-flex items-center gap-1 rounded-full bg-sky-500/10 px-2 py-0.5 text-[11px] font-medium text-sky-600 dark:text-sky-400">
+            <span className="inline-flex items-center gap-1 rounded-full bg-sky-500/10 px-2 py-0.5 text-[11px] font-medium text-sky-700 dark:text-sky-400">
               <TrainFront className="size-3" />
               {fmt(p.travelDay, { city: fromName })}
             </span>

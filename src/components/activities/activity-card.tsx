@@ -103,9 +103,9 @@ export function ActivityCard({
             )}
           </div>
 
-          <h3 className="text-foreground group-hover:text-accent mt-1.5 text-base font-semibold transition-colors">
+          <h2 className="text-foreground group-hover:text-accent mt-1.5 text-base font-semibold transition-colors">
             {activity.title[locale]}
-          </h3>
+          </h2>
           <p className="text-muted mt-1 line-clamp-2 text-sm">
             {activity.summary[locale]}
           </p>

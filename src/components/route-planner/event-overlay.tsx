@@ -97,7 +97,7 @@ export function EventOverlay({
       {conflicts.length > 0 && (
         <div className="mt-4">
           <div className="flex items-center gap-2 text-xs font-semibold text-foreground">
-            <AlertTriangle className="size-3.5 text-amber-500" />
+            <AlertTriangle className="size-3.5 text-amber-800 dark:text-amber-400" />
             {eo.conflictsTitle}
           </div>
           <ul className="mt-2 space-y-1.5">
@@ -124,7 +124,7 @@ export function EventOverlay({
       {nearbyEvents.length > 0 && (
         <div className="mt-4">
           <div className="flex items-center gap-2 text-xs font-semibold text-foreground">
-            <CalendarRange className="size-3.5 text-sky-500" />
+            <CalendarRange className="size-3.5 text-sky-700 dark:text-sky-400" />
             {eo.nearbyTitle}
           </div>
           <ul className="mt-2 space-y-1.5">
@@ -148,7 +148,7 @@ export function EventOverlay({
                   <button
                     type="button"
                     onClick={() => onAddCity(event.citySlug)}
-                    className="shrink-0 rounded-full border border-sky-500/40 px-2 py-0.5 text-sky-500 transition-colors hover:bg-sky-500/10"
+                    className="shrink-0 rounded-full border border-sky-500/40 px-2 py-0.5 text-sky-700 dark:text-sky-400 transition-colors hover:bg-sky-500/10"
                   >
                     {eo.addCity}
                   </button>

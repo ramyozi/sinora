@@ -23,9 +23,9 @@ const typeIcon: Record<ResourceType, typeof Play> = {
 };
 
 const levelColor: Record<ResourceLevel, string> = {
-  beginner: "bg-emerald-500/15 text-emerald-500",
-  intermediate: "bg-amber-500/15 text-amber-500",
-  advanced: "bg-rose-500/15 text-rose-500",
+  beginner: "bg-emerald-500/15 text-emerald-800 dark:text-emerald-400",
+  intermediate: "bg-amber-500/15 text-amber-800 dark:text-amber-400",
+  advanced: "bg-rose-500/15 text-rose-700 dark:text-rose-400",
 };
 
 interface Props {

@@ -18,9 +18,9 @@ export function BucketSection({
   return (
     <section className="grid gap-6 md:grid-cols-[10rem_1fr] md:gap-10">
       <header>
-        <div className="font-mono text-3xl font-semibold text-accent">
+        <h2 className="font-mono text-3xl font-semibold text-accent">
           {dict.pretrip.timeline.buckets[bucket]}
-        </div>
+        </h2>
         <p className="mt-2 text-sm text-muted">
           {dict.pretrip.timeline.bucketsSubtitle[bucket]}
         </p>

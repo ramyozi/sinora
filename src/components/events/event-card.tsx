@@ -24,15 +24,15 @@ import { localizedPath } from "@/lib/navigation";
 
 const categoryColor: Record<EventCategory, string> = {
   festival: "bg-accent/15 text-accent",
-  religious: "bg-violet-500/15 text-violet-500",
-  food: "bg-amber-500/15 text-amber-500",
-  music: "bg-rose-500/15 text-rose-500",
-  sport: "bg-emerald-500/15 text-emerald-500",
-  national: "bg-red-500/15 text-red-500",
-  lantern: "bg-orange-500/15 text-orange-500",
-  "ice-snow": "bg-sky-500/15 text-sky-500",
-  art: "bg-fuchsia-500/15 text-fuchsia-500",
-  tech: "bg-cyan-500/15 text-cyan-500",
+  religious: "bg-violet-500/15 text-violet-700 dark:text-violet-400",
+  food: "bg-amber-500/15 text-amber-800 dark:text-amber-400",
+  music: "bg-rose-500/15 text-rose-700 dark:text-rose-400",
+  sport: "bg-emerald-500/15 text-emerald-800 dark:text-emerald-400",
+  national: "bg-red-500/15 text-red-700 dark:text-red-400",
+  lantern: "bg-orange-500/15 text-orange-700 dark:text-orange-400",
+  "ice-snow": "bg-sky-500/15 text-sky-700 dark:text-sky-400",
+  art: "bg-fuchsia-500/15 text-fuchsia-700 dark:text-fuchsia-400",
+  tech: "bg-cyan-500/15 text-cyan-700 dark:text-cyan-400",
 };
 
 const crowdLabel: Record<EventCrowd, string> = {
@@ -138,7 +138,7 @@ export function EventCard({
             <span
               className={`rounded-full px-2 py-0.5 font-semibold ${
                 status.ongoing
-                  ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400"
+                  ? "bg-emerald-500/15 text-emerald-800 dark:text-emerald-400"
                   : "bg-accent/10 text-accent"
               }`}
             >
@@ -169,7 +169,7 @@ export function EventCard({
           )}
           {occurrence.estimated && (
             <span
-              className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-xs font-medium text-amber-600 dark:text-amber-400"
+              className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-xs font-medium text-amber-800 dark:text-amber-400"
               title={ev.badges.estimatedHint}
             >
               <CalendarClock className="size-3" />
@@ -178,7 +178,7 @@ export function EventCard({
           )}
           {event.source === "community" && (
             <span
-              className="inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2 py-0.5 text-xs font-medium text-sky-500"
+              className="inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2 py-0.5 text-xs font-medium text-sky-700 dark:text-sky-400"
               title={ev.badges.communityHint}
             >
               <UsersRound className="size-3" />

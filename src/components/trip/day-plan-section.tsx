@@ -119,14 +119,14 @@ export function DayPlanSection({
 
       {outOfSync && (
         <p className="text-foreground flex items-start gap-2 rounded-lg border border-amber-400/40 bg-amber-400/10 p-3 text-sm">
-          <TriangleAlert className="mt-0.5 size-4 shrink-0 text-amber-500" />
+          <TriangleAlert className="mt-0.5 size-4 shrink-0 text-amber-800 dark:text-amber-400" />
           {p.datesChanged}
         </p>
       )}
 
       {unplaced.length > 0 && (
         <p className="text-foreground flex items-start gap-2 rounded-lg border border-amber-400/40 bg-amber-400/10 p-3 text-sm">
-          <TriangleAlert className="mt-0.5 size-4 shrink-0 text-amber-500" />
+          <TriangleAlert className="mt-0.5 size-4 shrink-0 text-amber-800 dark:text-amber-400" />
           {fmt(p.unplaced, { cities: unplaced.join(", ") })}
         </p>
       )}

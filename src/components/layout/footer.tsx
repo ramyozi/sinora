@@ -68,7 +68,7 @@ export function Footer({
                       key={link.slug}
                       className="flex items-center gap-2"
                     >
-                      <span className="cursor-default text-sm text-muted/70">
+                      <span className="cursor-default text-sm text-muted">
                         {link.label}
                       </span>
                       <span className="rounded-full bg-surface-muted px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted">

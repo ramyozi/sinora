@@ -17,9 +17,9 @@ export function NicheChips({ active, onSelect, dict }: Props) {
   return (
     <div>
       <div className="flex items-baseline justify-between gap-3">
-        <h4 className="text-xs font-semibold uppercase tracking-wide text-muted">
+        <h3 className="text-xs font-semibold uppercase tracking-wide text-muted">
           {ni.title}
-        </h4>
+        </h3>
         <p className="text-xs text-muted">{ni.hint}</p>
       </div>
       <div className="mt-3 flex flex-wrap gap-2">

@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.5.0] - 2027-08-08
+
 ### Ajouté
 
 - Activités : plus de 2 100 activités dans les 52 villes, contre 265 dans 4 villes. Le pipeline OpenStreetMap, Wikidata, Wikipedia tourne pour toutes les villes, avec Wikidata comme seconde source (sites protégés, musées, temples), car OpenStreetMap relie rarement ses lieux chinois à Wikidata : Chongqing passe de 0 à 49 activités, Tianjin de 0 à 91.
@@ -301,7 +303,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.5.0...HEAD
+[1.5.0]: https://github.com/ramyozi/sinora/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/ramyozi/sinora/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/ramyozi/sinora/compare/v1.2.1...v1.3.0
 [1.2.1]: https://github.com/ramyozi/sinora/compare/v1.2.0...v1.2.1

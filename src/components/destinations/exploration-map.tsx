@@ -226,7 +226,7 @@ export function ExplorationMap({ cities, locale, dict, beta = false }: Props) {
       <div className="rounded-card border-border relative h-[70vh] w-full overflow-hidden border">
         <div
           ref={containerRef}
-          className="h-full w-full"
+          className="isolate h-full w-full"
           role="application"
           aria-label={exp.mapLabel}
         />

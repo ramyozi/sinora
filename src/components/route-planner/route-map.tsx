@@ -475,7 +475,7 @@ export function RouteMap({
     <div className="rounded-card border-border relative h-[60vh] w-full overflow-hidden border">
       <div
         ref={containerRef}
-        className="h-full w-full"
+        className="isolate h-full w-full"
         role="application"
         aria-label={dict.routePlanner.mapLabel}
       />

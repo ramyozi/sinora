@@ -138,7 +138,7 @@ export function CityMap({
     <div className="rounded-card border-border relative overflow-hidden border">
       <div
         ref={containerRef}
-        className="h-80 w-full sm:h-96"
+        className="isolate h-80 w-full sm:h-96"
         role="region"
         aria-label={label}
       />

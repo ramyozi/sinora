@@ -464,6 +464,9 @@ export function RouteBuilder({
           locale={locale}
           dict={dict}
           existingTripId={initialTripId ?? null}
+          cityName={(slug) =>
+            cities.find((c) => c.slug === slug)?.name[locale] ?? slug
+          }
           snapshot={{
             cities: selected,
             originSlug,

@@ -34,6 +34,8 @@ interface Props {
   };
   /** ID du trip a mettre a jour. null = nouveau trip. */
   existingTripId: string | null;
+  /** Nom affiché d'une ville, pour proposer un nom de voyage lisible. */
+  cityName: (slug: string) => string;
 }
 
 // Sous-composant : panneau monte uniquement quand le bouton est ouvert. Les
@@ -45,9 +47,17 @@ interface PanelProps {
   existing: SavedTrip | null;
   snapshot: Props["snapshot"];
   onClose: () => void;
+  cityName: (slug: string) => string;
 }
 
-function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
+function SavePanel({
+  locale,
+  dict,
+  existing,
+  snapshot,
+  onClose,
+  cityName,
+}: PanelProps) {
   const saveTrip = useJournalStore((s) => s.saveTrip);
   const updateTrip = useJournalStore((s) => s.updateTrip);
   const setActiveTrip = useJournalStore((s) => s.setActiveTrip);
@@ -56,7 +66,7 @@ function SavePanel({ locale, dict, existing, snapshot, onClose }: PanelProps) {
   const defaultName = existing
     ? existing.name
     : snapshot.cities.length >= 2
-      ? `${snapshot.cities[0]} > ${snapshot.cities[snapshot.cities.length - 1]}`
+      ? `${cityName(snapshot.cities[0])} - ${cityName(snapshot.cities[snapshot.cities.length - 1])}`
       : t.defaultName;
   const defaultBudget = existing?.plannedBudgetCNY?.toString() ?? "";
 
@@ -219,6 +229,7 @@ export function SaveToJournal({
   dict,
   snapshot,
   existingTripId,
+  cityName,
 }: Props) {
   const hydrated = useJournalHydrated();
   const trips = useJournalStore((s) => s.trips);
@@ -267,6 +278,7 @@ export function SaveToJournal({
             existing={existing}
             snapshot={snapshot}
             onClose={() => setOpen(false)}
+            cityName={cityName}
           />
         </div>
       )}

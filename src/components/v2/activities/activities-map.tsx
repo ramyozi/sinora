@@ -102,7 +102,7 @@ export function ActivitiesMap({
     <div className="relative h-[70vh] w-full overflow-hidden rounded-lg border border-[var(--s-bd)]">
       <div
         ref={containerRef}
-        className="h-full w-full"
+        className="isolate h-full w-full"
         role="application"
         aria-label={dict.beta.views.map}
       />

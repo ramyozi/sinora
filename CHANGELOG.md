@@ -5,6 +5,16 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.7.0] - 2027-11-09
+
+### Ajouté
+
+- Bêta 2.0 : chaque liste s'affiche de quatre façons, et le choix est retenu d'une visite à l'autre. Villes : liste, grille de photos, liste compacte, carte. Agenda : liste, grille, compacte, calendrier mensuel. À faire : liste, grille, compacte, carte des lieux de la recherche.
+
+### Corrigé
+
+- Tout ce qui se clique montre de nouveau la main au survol (boutons, puces de filtre, onglets, sélecteurs), avec un retour visuel sur les puces, boutons et cartes.
+
 ## [2.6.0] - 2027-11-03
 
 ### Ajouté
@@ -443,7 +453,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.6.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.7.0...HEAD
+[2.7.0]: https://github.com/ramyozi/sinora/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/ramyozi/sinora/compare/v2.5.0...v2.6.0
 [2.5.0]: https://github.com/ramyozi/sinora/compare/v2.4.0...v2.5.0
 [2.4.0]: https://github.com/ramyozi/sinora/compare/v2.3.1...v2.4.0

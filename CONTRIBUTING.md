@@ -21,6 +21,7 @@ pnpm check:typography
 pnpm check:changelog
 pnpm test
 pnpm build
+pnpm test:e2e   # parcours Playwright sur le build (pnpm exec playwright install chromium la première fois)
 ```
 
 Rendu à vérifier pour toute PR d'interface : trois langues (fr, en, zh), mode clair et sombre, mobile.

@@ -11,6 +11,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Calendrier sans résultat : pistes cliquables pour élargir la recherche (rayon plus grand, un mois de plus de chaque côté, sans type, sans ville, toutes les dates), chacune avec son nombre d'événements.
 - Badge « Dates estimées » quand les dates d'une édition ne sont pas encore publiées (calquées sur l'édition précédente), avec une mention sur la page de l'événement.
 
+### Modifié
+
+- Tests de bout en bout (Playwright) exécutés en CI sur le build de production, en mobile et desktop : création d'un voyage en ville de base, programme (ajout, déplacement, persistance), événements du voyage, export .ics, filtres et pistes du calendrier, et les pages principales dans les trois langues sans erreur console ni débordement.
+
 ### Corrigé
 
 - Dates 2026 des marathons de Pékin (18 octobre) et de Shanghai (6 décembre).

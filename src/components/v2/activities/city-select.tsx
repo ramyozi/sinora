@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { startNavProgress } from "@/lib/nav-progress";
 
 // Choix de la ville : change le paramètre `city` et revient à la page 1.
 export function CitySelect({
@@ -29,6 +30,7 @@ export function CitySelect({
         if (e.target.value) next.set("city", e.target.value);
         else next.delete("city");
         const qs = next.toString();
+        startNavProgress();
         router.push(qs ? `${pathname}?${qs}` : pathname);
       }}
     >

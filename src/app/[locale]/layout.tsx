@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Geist, Geist_Mono } from "next/font/google";
+import { Suspense } from "react";
 import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
 import "../globals.css";
@@ -12,6 +13,7 @@ import { ThemeScript } from "@/components/layout/theme-script";
 import { SITE_URL } from "@/lib/site";
 import { OfflineStatus } from "@/features/offline/offline-status";
 import { BetaInvite } from "@/components/layout/beta-invite";
+import { NavProgress } from "@/components/layout/nav-progress";
 import { V2Header } from "@/components/v2/shell/header";
 import { V2Footer } from "@/components/v2/shell/footer";
 import { TabBar } from "@/components/v2/shell/tab-bar";
@@ -121,9 +123,14 @@ export default async function LocaleLayout({
       suppressHydrationWarning
     >
       <body
-        className={`flex min-h-dvh flex-col font-sans${v2 ? "s-tabpad" : ""}`}
+        className={["flex min-h-dvh flex-col font-sans", v2 && "s-tabpad"]
+          .filter(Boolean)
+          .join(" ")}
       >
         <ThemeScript />
+        <Suspense fallback={null}>
+          <NavProgress />
+        </Suspense>
         <OfflineStatus dict={dict} />
         {v2 ? (
           <V2Header

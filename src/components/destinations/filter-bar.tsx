@@ -4,6 +4,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { X } from "lucide-react";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { BUDGETS, REGIONS, SEASONS, TAGS } from "@/data/cities";
+import { startNavProgress } from "@/lib/nav-progress";
 
 const selectClass =
   "h-9 shrink-0 appearance-none rounded-full border border-border bg-surface px-3 pr-7 text-sm text-foreground transition-colors hover:bg-surface-muted focus:outline-none focus:ring-2 focus:ring-ring";
@@ -26,6 +27,7 @@ export function FilterBar({ dict }: { dict: Dictionary }) {
     if (value) params.set(key, value);
     else params.delete(key);
     const qs = params.toString();
+    startNavProgress();
     router.replace(qs ? `${pathname}?${qs}` : pathname, { scroll: false });
   }
 
@@ -36,7 +38,7 @@ export function FilterBar({ dict }: { dict: Dictionary }) {
   return (
     // Mobile : barre horizontale scrollable pour eviter un empilement vertical
     // qui pousse la carte plus bas. Desktop : flex-wrap classique.
-    <div className="-mx-4 flex items-center gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:gap-2.5 sm:overflow-visible sm:px-0 sm:pb-0 [-webkit-overflow-scrolling:touch] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+    <div className="-mx-4 flex [scrollbar-width:none] items-center gap-2 overflow-x-auto px-4 pb-1 [-webkit-overflow-scrolling:touch] sm:mx-0 sm:flex-wrap sm:gap-2.5 sm:overflow-visible sm:px-0 sm:pb-0 [&::-webkit-scrollbar]:hidden">
       <select
         className={selectClass}
         value={region}
@@ -97,7 +99,7 @@ export function FilterBar({ dict }: { dict: Dictionary }) {
         <button
           type="button"
           onClick={reset}
-          className="inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-sm text-muted transition-colors hover:bg-surface-muted hover:text-foreground"
+          className="text-muted hover:bg-surface-muted hover:text-foreground inline-flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-sm transition-colors"
         >
           <X className="size-3.5" />
           {dict.destinations.filters.reset}

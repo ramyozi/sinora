@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { pretripApps, pretripConfigTips } from "@/data/pretrip/apps";
 import { Container } from "@/components/ui/container";
@@ -15,11 +16,11 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return {
+  return withSocial(locale, {
     title: dict.pretrip.apps.meta.title,
     description: dict.pretrip.apps.meta.description,
     alternates: { canonical: `/${locale}/preparer/apps` },
-  };
+  });
 }
 
 export default async function AppsPage({
@@ -36,19 +37,19 @@ export default async function AppsPage({
   return (
     <Container className="space-y-14 py-16 sm:py-20">
       <header className="max-w-2xl">
-        <h1 className="text-balance text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
           {dict.pretrip.modules.apps.title}
         </h1>
-        <p className="mt-3 text-pretty text-muted">
+        <p className="text-muted mt-3 text-pretty">
           {dict.pretrip.modules.apps.summary}
         </p>
       </header>
 
       <section>
-        <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+        <h2 className="text-foreground text-2xl font-semibold tracking-tight">
           {dict.pretrip.apps.pinnedTitle}
         </h2>
-        <p className="mt-2 text-muted">{dict.pretrip.apps.pinnedSubtitle}</p>
+        <p className="text-muted mt-2">{dict.pretrip.apps.pinnedSubtitle}</p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {pinned.map((app) => (
             <AppCard key={app.slug} app={app} locale={locale} dict={dict} />
@@ -57,10 +58,10 @@ export default async function AppsPage({
       </section>
 
       <section>
-        <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+        <h2 className="text-foreground text-2xl font-semibold tracking-tight">
           {dict.pretrip.apps.othersTitle}
         </h2>
-        <p className="mt-2 text-muted">{dict.pretrip.apps.othersSubtitle}</p>
+        <p className="text-muted mt-2">{dict.pretrip.apps.othersSubtitle}</p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {others.map((app) => (
             <AppCard key={app.slug} app={app} locale={locale} dict={dict} />
@@ -73,13 +74,11 @@ export default async function AppsPage({
           <span aria-hidden className="text-2xl">
             🇨🇳
           </span>
-          <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+          <h2 className="text-foreground text-2xl font-semibold tracking-tight">
             {dict.pretrip.apps.localTipsTitle}
           </h2>
         </div>
-        <p className="mt-2 text-muted">
-          {dict.pretrip.apps.localTipsSubtitle}
-        </p>
+        <p className="text-muted mt-2">{dict.pretrip.apps.localTipsSubtitle}</p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {localTips.map((app) => (
             <AppCard key={app.slug} app={app} locale={locale} dict={dict} />
@@ -88,10 +87,10 @@ export default async function AppsPage({
       </section>
 
       <section>
-        <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+        <h2 className="text-foreground text-2xl font-semibold tracking-tight">
           {dict.pretrip.apps.configTitle}
         </h2>
-        <p className="mt-2 text-muted">{dict.pretrip.apps.configSubtitle}</p>
+        <p className="text-muted mt-2">{dict.pretrip.apps.configSubtitle}</p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {pretripConfigTips.map((tip) => (
             <ConfigTipCard

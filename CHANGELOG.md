@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- Partage : l'image d'aperçu (Open Graph) plantait sur tout le site, les liens partagés s'affichaient sans image. Les pages Destination n'en avaient aucune, et toutes les pages reprenaient le titre et la description de l'accueil : un lien vers un événement montre désormais son nom.
+
 ## [1.2.0] - 2027-07-12
 
 Préparer utile et pages plus vivantes : quatre outils interactifs (visa, budget, phrases, checklists), un hub de préparation qui suit votre voyage, et une refonte de l'accueil et de la page À propos.

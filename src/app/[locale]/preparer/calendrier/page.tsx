@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { Container } from "@/components/ui/container";
 import { TimelineChecklist } from "@/components/pretrip/timeline/timeline-checklist";
@@ -13,11 +14,11 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return {
+  return withSocial(locale, {
     title: dict.pretrip.timeline.meta.title,
     description: dict.pretrip.timeline.meta.description,
     alternates: { canonical: `/${locale}/preparer/calendrier` },
-  };
+  });
 }
 
 export default async function TimelinePage({

@@ -14,6 +14,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities } from "@/data/cities";
 import { getAllEvents } from "@/data/events";
@@ -34,11 +35,11 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const t = (await getDictionary(locale)).legal.about;
-  return {
+  return withSocial(locale, {
     title: t.meta.title,
     description: t.meta.description,
     alternates: { canonical: `/${locale}/a-propos` },
-  };
+  });
 }
 
 export default async function AboutPage({

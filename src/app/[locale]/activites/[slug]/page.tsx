@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withSocial } from "@/lib/page-metadata";
 import { notFound } from "next/navigation";
 import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
@@ -52,11 +53,11 @@ export async function generateMetadata({
   if (!isLocale(locale)) return {};
   const activity = getActivityBySlug(slug);
   if (!activity) return {};
-  return {
+  return withSocial(locale, {
     title: `${activity.title[locale]} - Sinora`,
     description: activity.summary[locale],
     alternates: { canonical: `/${locale}/activites/${slug}` },
-  };
+  });
 }
 
 export default async function ActivityPage({

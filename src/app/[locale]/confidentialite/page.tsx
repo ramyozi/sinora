@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { LegalPage } from "@/components/legal/legal-page";
 
@@ -12,11 +13,11 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const t = (await getDictionary(locale)).legal.privacy;
-  return {
+  return withSocial(locale, {
     title: t.meta.title,
     description: t.meta.description,
     alternates: { canonical: `/${locale}/confidentialite` },
-  };
+  });
 }
 
 export default async function PrivacyPage({

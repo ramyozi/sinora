@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import {
   BUDGETS,
@@ -30,11 +31,11 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return {
+  return withSocial(locale, {
     title: dict.destinations.meta.title,
     description: dict.destinations.meta.description,
     alternates: { canonical: `/${locale}/destinations` },
-  };
+  });
 }
 
 // Valide une valeur d'URL contre la liste autorisée, sinon renvoie undefined.
@@ -80,13 +81,13 @@ export default async function DestinationsPage({
   return (
     <Container className="py-6 sm:py-20">
       <header className="max-w-2xl">
-        <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-muted">
+        <span className="border-border bg-surface text-muted inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium">
           {cities.length} {dict.destinations.cities}
         </span>
-        <h1 className="mt-3 text-balance text-3xl font-semibold tracking-tight text-foreground sm:mt-4 sm:text-5xl">
+        <h1 className="text-foreground mt-3 text-3xl font-semibold tracking-tight text-balance sm:mt-4 sm:text-5xl">
           {dict.destinations.title}
         </h1>
-        <p className="mt-3 text-pretty text-muted">
+        <p className="text-muted mt-3 text-pretty">
           {dict.destinations.subtitle}
         </p>
       </header>
@@ -105,7 +106,7 @@ export default async function DestinationsPage({
           />
         </div>
       ) : (
-        <p className="mt-10 rounded-card border border-border bg-surface p-10 text-center text-muted">
+        <p className="rounded-card border-border bg-surface text-muted mt-10 border p-10 text-center">
           {dict.destinations.filters.noResults}
         </p>
       )}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getTripCatalog } from "@/lib/trip-catalog";
 import { Container } from "@/components/ui/container";
@@ -16,11 +17,11 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return {
+  return withSocial(locale, {
     title: `${dict.journal.trip.plan.title} - Sinora`,
     // Contenu propre a chaque navigateur : rien a indexer.
     robots: { index: false, follow: false },
-  };
+  });
 }
 
 // Page d'un voyage du carnet. Les donnees vivent dans le localStorage : le

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities, sortCitiesByName, type CityTag } from "@/data/cities";
 import { routeTemplates } from "@/data/routes/templates";
@@ -23,11 +24,11 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return {
+  return withSocial(locale, {
     title: dict.routePlanner.meta.title,
     description: dict.routePlanner.meta.description,
     alternates: { canonical: `/${locale}/route-planner` },
-  };
+  });
 }
 
 // Détermine l'état initial du planner depuis les paramètres d'URL :

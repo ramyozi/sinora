@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withSocial } from "@/lib/page-metadata";
 import { notFound, permanentRedirect } from "next/navigation";
 import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
@@ -34,11 +35,11 @@ export async function generateMetadata({
   if (!isLocale(locale)) return {};
   const event = getEventBySlug(slug);
   if (!event) return {};
-  return {
+  return withSocial(locale, {
     title: `${event.title[locale]} - Sinora`,
     description: event.summary[locale],
     alternates: { canonical: `/${locale}/events/${slug}` },
-  };
+  });
 }
 
 // Choisit l'occurrence pertinente : celle en cours, sinon la prochaine
@@ -99,8 +100,8 @@ export default async function EventPage({
     resolveImage(event, city),
     ...(event.galleryWikiTitles ?? []).map((t) => getWikiLeadImage(t)),
   ]);
-  const galleryImages = gallery.filter(
-    (img): img is NonNullable<typeof img> => Boolean(img),
+  const galleryImages = gallery.filter((img): img is NonNullable<typeof img> =>
+    Boolean(img),
   );
 
   // Evenements similaires + leurs images.

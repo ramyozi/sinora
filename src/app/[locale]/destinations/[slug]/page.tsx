@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CalendarRange, Compass, MapPin, MapPinned } from "lucide-react";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getCityBySlug, getCitySlugs } from "@/data/cities";
 import { localizedPath } from "@/lib/navigation";
@@ -39,16 +40,12 @@ export async function generateMetadata({
   if (!isLocale(locale) || !city) return {};
 
   const name = city.name[locale];
-  return {
+  return withSocial(locale, {
     title: `${name} - Sinora`,
     description: city.summary[locale],
     alternates: { canonical: `/${locale}/destinations/${slug}` },
-    openGraph: {
-      title: `${name} - Sinora`,
-      description: city.tagline[locale],
-      type: "article",
-    },
-  };
+    openGraph: { description: city.tagline[locale], type: "article" },
+  });
 }
 
 export default async function CityPage({

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
+import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { pretripModules } from "@/data/pretrip/modules";
 import { Container } from "@/components/ui/container";
@@ -16,11 +17,11 @@ export async function generateMetadata({
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return {
+  return withSocial(locale, {
     title: dict.pretrip.meta.title,
     description: dict.pretrip.meta.description,
     alternates: { canonical: `/${locale}/preparer` },
-  };
+  });
 }
 
 export default async function PreparerHubPage({

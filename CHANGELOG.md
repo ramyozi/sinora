@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Licence : le code est publié sous licence MIT.
+
 ## [1.3.0] - 2027-07-26
 
 Partager et choisir ses dates : chaque lien partagé montre la photo de sa page, et chaque ville affiche son climat mois par mois.

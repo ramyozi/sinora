@@ -81,3 +81,7 @@ docs/                 Architecture, décisions (ADR), feuille de route
 - [Décisions d'architecture (ADR)](docs/adr)
 - [Audit UX et CTA](docs/UX-AUDIT.md)
 - [Veille technique : APIs et données](docs/RECHERCHE-TECHNIQUE.md)
+
+## Licence
+
+Code sous licence MIT (voir [LICENSE](LICENSE)). Les photos et textes affichés viennent de Wikipédia et Wikimedia Commons et gardent leurs propres licences ; les données météo et climat viennent d'Open-Meteo (CC BY 4.0).

@@ -1651,7 +1651,7 @@
         "description": "What Sinora offers, where its data comes from and how to report a problem."
       },
       "title": "About Sinora",
-      "intro": "Sinora helps you prepare and enjoy a trip to China: pick your dates around events, organise each day and leave knowing the essentials. It's an independent project with no ads, and its code is public.",
+      "intro": "Sinora helps you prepare and enjoy a trip to China: pick your dates around events, organise each day and leave knowing the essentials. It's an independent, open source project (MIT licence) with no ads.",
       "issues": "Report a problem",
       "changelog": "See what's new",
       "figures": {
@@ -1702,8 +1702,8 @@
             "text": "Once prepared for offline use, a trip can be viewed without a connection, handy when roaming drops."
           },
           {
-            "title": "Public code",
-            "text": "The site's code is on GitHub, with no tracking and no ads."
+            "title": "Open source",
+            "text": "The site's code is on GitHub under the MIT licence, with no tracking and no ads."
           }
         ]
       },

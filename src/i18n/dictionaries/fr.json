@@ -1651,7 +1651,7 @@
         "description": "Ce que propose Sinora, d'où viennent ses données et comment signaler un problème."
       },
       "title": "À propos de Sinora",
-      "intro": "Sinora aide à préparer et à vivre un voyage en Chine : choisir ses dates selon les événements, organiser chaque journée et partir en connaissant l'essentiel. C'est un projet indépendant, sans publicité, dont le code est public.",
+      "intro": "Sinora aide à préparer et à vivre un voyage en Chine : choisir ses dates selon les événements, organiser chaque journée et partir en connaissant l'essentiel. C'est un projet indépendant et open source (licence MIT), sans publicité.",
       "issues": "Signaler un problème",
       "changelog": "Voir les nouveautés",
       "figures": {
@@ -1702,8 +1702,8 @@
             "text": "Une fois préparé pour le hors-ligne, un voyage se consulte sans réseau, pratique quand le roaming coupe."
           },
           {
-            "title": "Code public",
-            "text": "Le code du site est consultable sur GitHub, sans outil de suivi ni publicité."
+            "title": "Open source",
+            "text": "Le code du site est sur GitHub sous licence MIT, sans outil de suivi ni publicité."
           }
         ]
       },

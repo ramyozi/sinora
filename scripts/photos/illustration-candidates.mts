@@ -28,6 +28,12 @@ const SOURCES: Record<string, string[]> = {
     "Yangrou chuan",
     "Skewered food",
     "Grilled skewers",
+    "search:chuanr skewers",
+    "search:yangrou chuan lamb skewers",
+    "search:Chinese barbecue skewers night market",
+    "search:Uyghur kebab Xinjiang",
+    "search:Yanbian barbecue",
+    "search:烤串",
   ],
   dimsum: ["Dim sum", "Har gow", "Siu mai", "Char siu bao"],
   japanese: ["Sushi", "Ramen"],
@@ -109,16 +115,35 @@ for (const [key, categories] of Object.entries(SOURCES)) {
   if (only.size && !only.has(key)) continue;
   const titles: string[] = [];
   for (const category of categories) {
+    // « search: » : recherche plein texte dans les fichiers, pour les sujets
+    // sans catégorie Commons bien remplie.
+    const query = category.startsWith("search:")
+      ? category.slice("search:".length)
+      : null;
     const json = await mediawiki<{
-      query?: { categorymembers?: { title: string }[] };
-    }>("commons.wikimedia.org", {
-      action: "query",
-      list: "categorymembers",
-      cmtitle: `Category:${category}`,
-      cmtype: "file",
-      cmlimit: "200",
-    });
-    const found = (json.query?.categorymembers ?? [])
+      query?: {
+        categorymembers?: { title: string }[];
+        search?: { title: string }[];
+      };
+    }>(
+      "commons.wikimedia.org",
+      query
+        ? {
+            action: "query",
+            list: "search",
+            srnamespace: "6",
+            srsearch: query,
+            srlimit: "50",
+          }
+        : {
+            action: "query",
+            list: "categorymembers",
+            cmtitle: `Category:${category}`,
+            cmtype: "file",
+            cmlimit: "200",
+          },
+    );
+    const found = (json.query?.categorymembers ?? json.query?.search ?? [])
       .map((m) => m.title)
       .filter((t) => /\.jpe?g$/i.test(t));
     console.log(`${key} / ${category} : ${found.length} fichiers`);

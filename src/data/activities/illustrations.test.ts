@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Activity } from "./types";
+import pools from "./illustrations.json";
 import {
   hasOwnPhoto,
   illustrationFor,
@@ -85,5 +86,20 @@ describe("ownPhotosFirst", () => {
       "c",
     ]);
     expect(hasOwnPhoto(list[0])).toBe(false);
+  });
+});
+
+describe("familles shopping et barbecue", () => {
+  it("varie les photos de shopping", () => {
+    expect(pools.shopping.length).toBeGreaterThanOrEqual(8);
+  });
+
+  it("illustre un barbecue par un barbecue, pas par la cuisine chinoise", () => {
+    const grill = place({
+      osm: { id: "node/1", url: "", cuisine: "barbecue;chinese" },
+    });
+    expect(illustrationKey(grill)).toBe("barbecue");
+    const photo = illustrationFor(grill)!;
+    expect(pools.barbecue.map((p) => p.page)).toContain(photo.page);
   });
 });

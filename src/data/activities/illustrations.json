@@ -465,6 +465,48 @@
       "page": "https://commons.wikimedia.org/wiki/File:Jinan_Markt_Speise-20150519-RM-192220.jpg",
       "license": "CC BY-SA 4.0",
       "artist": "Reinhold Möller Ermell"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rural_marketplace_%286243590804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Rural_marketplace_(6243590804).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Francisco Anzola"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E7%90%86%E5%8A%A1%E5%85%B3%E5%A4%A7%E9%9B%86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%90%86%E5%8A%A1%E5%85%B3%E5%A4%A7%E9%9B%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Sprt98"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Peking_Marktstand_Eier-20131231-RM-123757.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Peking_Marktstand_Eier-20131231-RM-123757.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Reinhold Möller Ermell"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Shopping_street_in_Beibei%2C_Chongqing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Shopping_street_in_Beibei,_Chongqing.JPG",
+      "license": "CC BY-SA 4.0",
+      "artist": "Jpbowen"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Jiansanjiang_market_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jiansanjiang_market_1.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Christopher Down"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/%E5%90%88%E8%82%A5%E5%9F%8E%E9%9A%8D%E5%BA%99%E5%8F%A4%E7%8E%A9%E5%B8%82%E5%9C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E5%9F%8E%E9%9A%8D%E5%BA%99%E5%8F%A4%E7%8E%A9%E5%B8%82%E5%9C%BA.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "钉钉"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%E5%90%88%E8%82%A5%E5%9F%8E%E9%9A%8D%E5%BA%99%E5%89%8D%E7%9A%84%E5%B8%82%E5%9C%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E5%9F%8E%E9%9A%8D%E5%BA%99%E5%89%8D%E7%9A%84%E5%B8%82%E5%9C%BA.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "钉钉"
     }
   ],
   "museum": [
@@ -891,6 +933,32 @@
       "page": "https://commons.wikimedia.org/wiki/File:Black_gold_sesame_milk.jpg",
       "license": "CC0",
       "artist": "Fumikas Sagisavas"
+    }
+  ],
+  "barbecue": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Cooking_Chuan_at_2026_BIFC_20260905153537.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Cooking_Chuan_at_2026_BIFC_20260905153537.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "TurnOnTheNight"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Street_kebab_vendor_in_Daqing_20240427195000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Street_kebab_vendor_in_Daqing_20240427195000.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "TurnOnTheNight"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Lamb_kebabs_on_grill_at_Ancient_City_of_Kashi_%2820230923224509%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Lamb_kebabs_on_grill_at_Ancient_City_of_Kashi_(20230923224509).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "N509FZ"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Kebab_in_Dandong_20260329192350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Kebab_in_Dandong_20260329192350.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "TurnOnTheNight"
     }
   ]
 }

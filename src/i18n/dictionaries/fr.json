@@ -229,6 +229,18 @@
       "resultsOne": "1 événement",
       "reset": "Réinitialiser",
       "remove": "Retirer {label}",
+      "suggest": {
+        "title": "Aucun événement avec ces filtres.",
+        "hint": "Pistes pour élargir la recherche :",
+        "radius": "Rayon de {n} km",
+        "widenDates": "Un mois de plus de chaque côté",
+        "withoutQuery": "Sans la recherche",
+        "withoutCategories": "Tous les types",
+        "withoutCrowds": "Toute affluence",
+        "withoutCities": "Toutes les villes",
+        "withoutDates": "Toutes les dates",
+        "none": "Aucune piste ne donne de résultat, essayez de réinitialiser les filtres."
+      },
       "status": {
         "ongoing": "En cours, encore {n} j",
         "lastDay": "Dernier jour",

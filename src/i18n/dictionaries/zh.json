@@ -229,6 +229,18 @@
       "resultsOne": "1 个活动",
       "reset": "重置",
       "remove": "移除{label}",
+      "suggest": {
+        "title": "没有符合这些筛选条件的活动。",
+        "hint": "可以这样放宽搜索:",
+        "radius": "半径 {n} 公里",
+        "widenDates": "前后各多一个月",
+        "withoutQuery": "不使用搜索词",
+        "withoutCategories": "所有类型",
+        "withoutCrowds": "不限人流",
+        "withoutCities": "所有城市",
+        "withoutDates": "所有日期",
+        "none": "放宽后仍无结果,请尝试重置筛选。"
+      },
       "status": {
         "ongoing": "进行中，还剩 {n} 天",
         "lastDay": "最后一天",

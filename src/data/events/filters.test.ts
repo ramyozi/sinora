@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import type { SinoraEvent } from "./types";
 import {
+  applyRelaxation,
   emptyEventFilters,
+  filterRelaxations,
   filterEntries,
   groupByMonth,
   occurrenceStatus,
@@ -192,6 +194,67 @@ describe("groupByMonth et statut", () => {
       occurrenceStatus({ start: "2027-01-01", end: "2027-01-02" }, today),
     ).toEqual({
       kind: "past",
+    });
+  });
+});
+
+describe("filterRelaxations", () => {
+  const radii = [50, 100, 200, 300];
+
+  it("ne propose rien sans filtre", () => {
+    expect(filterRelaxations(emptyEventFilters, radii)).toEqual([]);
+  });
+
+  it("elargit le rayon puis le mois, avant de retirer des criteres", () => {
+    const state = {
+      ...emptyEventFilters,
+      cities: ["pekin"],
+      radiusKm: 50,
+      categories: ["sport" as const],
+      from: "2027-03-01",
+      to: "2027-03-31",
+    };
+    const kinds = filterRelaxations(state, radii).map((r) => r.kind);
+    expect(kinds).toEqual([
+      "radius",
+      "widen-dates",
+      "without-categories",
+      "without-cities",
+      "without-dates",
+    ]);
+    expect(filterRelaxations(state, radii)[0]).toEqual({
+      kind: "radius",
+      radiusKm: 100,
+    });
+    expect(filterRelaxations(state, radii)[1]).toEqual({
+      kind: "widen-dates",
+      from: "2027-02-01",
+      to: "2027-04-30",
+    });
+  });
+
+  it("ne propose pas de rayon au-dela du maximum", () => {
+    const state = { ...emptyEventFilters, cities: ["pekin"], radiusKm: 300 };
+    expect(filterRelaxations(state, radii)[0]?.kind).toBe("without-cities");
+  });
+
+  it("retire les villes et leur rayon ensemble", () => {
+    const state = { ...emptyEventFilters, cities: ["pekin"], radiusKm: 100 };
+    const next = applyRelaxation(state, { kind: "without-cities" });
+    expect(next.cities).toEqual([]);
+    expect(next.radiusKm).toBeNull();
+  });
+
+  it("passe d'une annee a l'autre", () => {
+    const state = {
+      ...emptyEventFilters,
+      from: "2027-12-01",
+      to: "2027-12-31",
+    };
+    expect(filterRelaxations(state, radii)[0]).toEqual({
+      kind: "widen-dates",
+      from: "2027-11-01",
+      to: "2028-01-31",
     });
   });
 });

@@ -16,13 +16,16 @@ import type { City } from "@/data/cities";
 import type { EventCategory, EventCrowd, SinoraEvent } from "@/data/events";
 import {
   EVENT_SORTS,
+  applyRelaxation,
   filterEntries,
+  filterRelaxations,
   groupByMonth,
   occurrenceStatus,
   selectOccurrences,
   sortEntries,
   type EventFilterState,
   type EventSort,
+  type FilterRelaxation,
 } from "@/data/events/filters";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { useUrlFilters } from "@/lib/url-filters";
@@ -115,6 +118,62 @@ export function EventsExplorer({
     state.sort === "date"
       ? groupByMonth(results)
       : [{ month: "", entries: results }];
+
+  // Quand rien ne correspond : pistes d'assouplissement avec leur nombre de
+  // resultats, calcule sur le meme moteur que la liste.
+  const suggestions =
+    results.length > 0
+      ? []
+      : filterRelaxations(state, RADII)
+          .map((relaxation) => {
+            const next = applyRelaxation(state, relaxation);
+            const count = filterEntries(
+              selectOccurrences(events, today, next.from, next.to),
+              next,
+              { distanceKm },
+            ).length;
+            return { relaxation, count };
+          })
+          .filter((s) => s.count > 0);
+
+  function suggestionLabel(r: FilterRelaxation): string {
+    const s = f.suggest;
+    switch (r.kind) {
+      case "radius":
+        return fmt(s.radius, { n: r.radiusKm });
+      case "widen-dates":
+        return s.widenDates;
+      case "without-query":
+        return s.withoutQuery;
+      case "without-categories":
+        return s.withoutCategories;
+      case "without-crowds":
+        return s.withoutCrowds;
+      case "without-cities":
+        return s.withoutCities;
+      case "without-dates":
+        return s.withoutDates;
+    }
+  }
+
+  function applySuggestion(r: FilterRelaxation) {
+    switch (r.kind) {
+      case "radius":
+        return url.setMany({ radius: String(r.radiusKm) });
+      case "widen-dates":
+        return url.setMany({ from: r.from, to: r.to });
+      case "without-query":
+        return setQuery("");
+      case "without-categories":
+        return url.setMany({ category: null });
+      case "without-crowds":
+        return url.setMany({ crowd: null });
+      case "without-cities":
+        return url.setMany({ city: null, radius: null });
+      case "without-dates":
+        return url.setMany({ from: null, to: null });
+    }
+  }
 
   const categories = useMemo(
     () => Array.from(new Set(events.map((e) => e.category))),
@@ -418,9 +477,38 @@ export function EventsExplorer({
       </div>
 
       {results.length === 0 ? (
-        <p className="rounded-card border-border bg-surface text-muted border p-10 text-center">
-          {ev.empty}
-        </p>
+        <div className="rounded-card border-border bg-surface border p-6 text-center sm:p-10">
+          <p className="text-foreground font-medium">
+            {hasFilters ? f.suggest.title : ev.empty}
+          </p>
+          {hasFilters && (
+            <>
+              <p className="text-muted mt-1 text-sm">
+                {suggestions.length > 0 ? f.suggest.hint : f.suggest.none}
+              </p>
+              {suggestions.length > 0 && (
+                <ul className="mt-4 flex flex-wrap justify-center gap-2">
+                  {suggestions.map(({ relaxation, count }) => (
+                    <li key={relaxation.kind}>
+                      <button
+                        type="button"
+                        onClick={() => applySuggestion(relaxation)}
+                        className={chip(false)}
+                      >
+                        {suggestionLabel(relaxation)}
+                        <span className="text-muted ml-1.5">
+                          {count === 1
+                            ? f.resultsOne
+                            : fmt(f.results, { n: count })}
+                        </span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </>
+          )}
+        </div>
       ) : (
         <div className="space-y-8">
           {groups.map((group) => (

@@ -203,3 +203,74 @@ export function occurrenceStatus(
     return { kind: "ongoing", daysLeft: diff(today, occurrence.end) };
   return { kind: "upcoming", inDays: diff(today, occurrence.start) };
 }
+
+export type FilterRelaxation =
+  | { kind: "radius"; radiusKm: number }
+  | { kind: "widen-dates"; from: string; to: string }
+  | { kind: "without-query" }
+  | { kind: "without-categories" }
+  | { kind: "without-crowds" }
+  | { kind: "without-cities" }
+  | { kind: "without-dates" };
+
+function shiftMonth(
+  iso: string,
+  months: number,
+  edge: "start" | "end",
+): string {
+  const d = new Date(`${iso.slice(0, 7)}-01T00:00:00Z`);
+  d.setUTCMonth(d.getUTCMonth() + months + (edge === "end" ? 1 : 0));
+  if (edge === "end") d.setUTCDate(0);
+  return d.toISOString().slice(0, 10);
+}
+
+/**
+ * Pistes pour assouplir des filtres qui ne donnent rien, de la plus proche de
+ * l'intention de depart a la plus large. Chaque piste ne touche qu'un critere.
+ */
+export function filterRelaxations(
+  state: EventFilterState,
+  radii: number[],
+): FilterRelaxation[] {
+  const out: FilterRelaxation[] = [];
+  if (state.cities.length > 0) {
+    const wider = radii.find((r) => r > (state.radiusKm ?? 0));
+    if (wider) out.push({ kind: "radius", radiusKm: wider });
+  }
+  if (state.from && state.to) {
+    out.push({
+      kind: "widen-dates",
+      from: shiftMonth(state.from, -1, "start"),
+      to: shiftMonth(state.to, 1, "end"),
+    });
+  }
+  if (state.query) out.push({ kind: "without-query" });
+  if (state.categories.length > 0) out.push({ kind: "without-categories" });
+  if (state.crowds.length > 0) out.push({ kind: "without-crowds" });
+  if (state.cities.length > 0) out.push({ kind: "without-cities" });
+  if (state.from || state.to) out.push({ kind: "without-dates" });
+  return out;
+}
+
+/** Applique une piste a l'etat des filtres. */
+export function applyRelaxation(
+  state: EventFilterState,
+  relaxation: FilterRelaxation,
+): EventFilterState {
+  switch (relaxation.kind) {
+    case "radius":
+      return { ...state, radiusKm: relaxation.radiusKm };
+    case "widen-dates":
+      return { ...state, from: relaxation.from, to: relaxation.to };
+    case "without-query":
+      return { ...state, query: "" };
+    case "without-categories":
+      return { ...state, categories: [] };
+    case "without-crowds":
+      return { ...state, crowds: [] };
+    case "without-cities":
+      return { ...state, cities: [], radiusKm: null };
+    case "without-dates":
+      return { ...state, from: null, to: null };
+  }
+}

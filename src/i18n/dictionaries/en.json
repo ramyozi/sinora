@@ -229,6 +229,18 @@
       "resultsOne": "1 event",
       "reset": "Reset",
       "remove": "Remove {label}",
+      "suggest": {
+        "title": "No events match these filters.",
+        "hint": "Ways to widen the search:",
+        "radius": "{n} km radius",
+        "widenDates": "One more month on each side",
+        "withoutQuery": "Without the search",
+        "withoutCategories": "All types",
+        "withoutCrowds": "Any crowd",
+        "withoutCities": "All cities",
+        "withoutDates": "All dates",
+        "none": "None of these gives results; try resetting the filters."
+      },
       "status": {
         "ongoing": "On now, {n} days left",
         "lastDay": "Last day",

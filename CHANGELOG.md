@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.8.0] - 2027-03-15
+
+Version d'audit : plus aucune erreur récurrente en production, un doublon retiré et des photos rétablies. Le parcours complet du site sur mobile, en français, anglais et chinois, ne relève aucun débordement ni erreur.
+
 ### Corrigé
 
 - Harbin : la fête de la glace et de la neige existait en double (festival et exposition de l'île du Soleil). Les deux fiches sont fusionnées, avec les dates d'ouverture réelles des sites (fin décembre), et l'ancienne adresse redirige vers la fiche restante.
@@ -156,7 +160,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.7.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.8.0...HEAD
+[0.8.0]: https://github.com/ramyozi/sinora/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/ramyozi/sinora/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/ramyozi/sinora/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/ramyozi/sinora/compare/v0.4.0...v0.5.0

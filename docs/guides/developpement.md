@@ -20,6 +20,14 @@ pnpm start        # http://localhost:3000
 
 Aucune variable d'environnement n'est obligatoire. `NEXT_PUBLIC_SITE_URL` fixe l'adresse utilisée pour les liens absolus (sitemap, aperçus de partage) ; par défaut c'est `https://sinora.ramzibenmansour.com`.
 
+### TypeScript
+
+Deux versions sont installées. TypeScript 7 (paquet `typescript-7`, commande `tsc`) vérifie les types : `pnpm typecheck` génère les types des routes avec `next typegen`, puis lance `tsc --noEmit`, en une seconde environ contre une dizaine en 6. Le paquet `typescript` reste en 6 (commande `tsc6`) parce qu'ESLint et ses règles TypeScript n'acceptent pas encore la 7.
+
+Comme la CI lance `pnpm typecheck` avant le build, `next build` ne revérifie pas les types (`typescript.ignoreBuildErrors` dans `next.config.ts`). En local, penser à lancer `pnpm typecheck` : `pnpm build` seul laisse passer une erreur de type.
+
+Quand typescript-eslint acceptera TypeScript 7, il suffira de passer `typescript` en 7, de retirer `typescript-7` et de remettre la vérification dans le build.
+
 Le build réécrit parfois `AGENTS.md` : si `git status` le montre modifié sans raison, `git checkout AGENTS.md`.
 
 ## Structure

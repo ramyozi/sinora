@@ -4,6 +4,10 @@ import { MEDIA_PROXIES } from "./src/lib/media-proxy";
 import { REPLACED_GENERATED_SLUGS } from "./src/data/activities/excluded";
 
 const nextConfig: NextConfig = {
+  // Les types sont vérifiés par TypeScript 7 (`pnpm typecheck`), en CI avant
+  // le build. Le paquet « typescript » reste en 6 pour ESLint, qui n'accepte
+  // pas encore la 7 : sans ce réglage, le build revérifierait tout en 6.
+  typescript: { ignoreBuildErrors: true },
   // Bonnes pratiques de production.
   poweredByHeader: false,
   reactStrictMode: true,

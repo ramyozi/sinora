@@ -30,6 +30,7 @@ Les changements ne remontent que dans ce sens, toujours en avance rapide (fast-f
 
 ```bash
 pnpm lint
+pnpm typecheck  # types des routes (next typegen) puis TypeScript 7
 pnpm check:typography
 pnpm check:changelog
 pnpm test

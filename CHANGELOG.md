@@ -8,6 +8,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Corrigé
 
 - Partage : l'image d'aperçu (Open Graph) plantait sur tout le site, les liens partagés s'affichaient sans image. Les pages Destination n'en avaient aucune, et toutes les pages reprenaient le titre et la description de l'accueil : un lien vers un événement montre désormais son nom.
+- Photos : les images Wikipédia sont demandées par lots de 50 au lieu d'un appel par image. Sur la page Événements, environ 150 appels simultanés faisaient répondre Wikipédia « trop de requêtes » et des cartes restaient sans photo.
 
 ## [1.2.0] - 2027-07-12
 

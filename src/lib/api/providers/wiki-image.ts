@@ -1,9 +1,7 @@
 import "server-only";
 import { unstable_cache } from "next/cache";
-import { fetchJson, HttpError } from "../fetch-json";
+import { loadPageImage } from "./wiki-batch";
 import { wikimediaThumb } from "@/lib/wikimedia";
-
-const BASE = "https://en.wikipedia.org/api/rest_v1/page/summary";
 
 // Une semaine : les images d'articles changent peu.
 const REVALIDATE_SECONDS = 60 * 60 * 24 * 7;
@@ -17,12 +15,6 @@ export interface WikiLeadImage {
   height: number;
   /** URL de l'article source pour l'attribution. */
   articleUrl: string;
-}
-
-interface WikiSummary {
-  originalimage?: { source: string; width: number; height: number };
-  thumbnail?: { source: string; width: number; height: number };
-  content_urls?: { desktop?: { page?: string } };
 }
 
 // Récupère l'image en tête d'un article Wikipedia (anglais).
@@ -47,31 +39,11 @@ const cachedLeadImage = unstable_cache(fetchLeadImage, ["wiki-lead-image"], {
   tags: ["wiki-image"],
 });
 
+// Les demandes manquantes du cache partent groupées (voir wiki-batch).
 async function fetchLeadImage(title: string): Promise<WikiLeadImage | null> {
-  const url = `${BASE}/${encodeURIComponent(title)}`;
-  let data: WikiSummary;
-  try {
-    data = await fetchJson<WikiSummary>(url, {
-      revalidate: REVALIDATE_SECONDS,
-      tags: ["wiki-image"],
-      retries: 1,
-    });
-  } catch (error) {
-    if (error instanceof HttpError && error.status === 404) {
-      console.warn("[wiki-image] article introuvable :", title);
-      return null;
-    }
-    throw error;
-  }
-  const image = data.originalimage ?? data.thumbnail;
-  if (!image) return null;
-  return imageFromUrl(
-    image.source,
-    data.content_urls?.desktop?.page ??
-      `https://en.wikipedia.org/wiki/${encodeURIComponent(title)}`,
-    image.width,
-    image.height,
-  );
+  const page = await loadPageImage(title);
+  if (!page) return null;
+  return imageFromUrl(page.source, page.articleUrl, page.width, page.height);
 }
 
 /**

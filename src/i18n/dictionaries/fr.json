@@ -9,7 +9,6 @@
     "activities": "Activités",
     "prepare": "Préparer",
     "journal": "Carnet",
-    "trains": "Trains",
     "cta": "Planifier mon voyage"
   },
   "maps": {
@@ -20,15 +19,23 @@
   "hero": {
     "badge": "Avant, pendant et après le voyage",
     "title": "Votre voyage en Chine,",
-    "titleAccent": "pensé pour vous",
-    "subtitle": "Des séjours sur mesure, les formalités décryptées, le réseau ferroviaire à portée de main. Tout ce qu'il faut pour partir l'esprit léger.",
-    "ctaPrimary": "Créer mon séjour",
-    "ctaSecondary": "Explorer les villes",
-    "stats": [
-      { "value": "17", "label": "villes détaillées" },
-      { "value": "18", "label": "profils de voyageur" },
-      { "value": "3", "label": "langues" }
-    ]
+    "titleAccent": "pensé jour par jour",
+    "subtitle": "Les festivals qui tombent pendant vos dates, un programme quotidien prêt à remplir, les formalités décryptées. Tout pour partir l'esprit léger.",
+    "ctaPrimary": "Planifier mon voyage",
+    "ctaSecondary": "Voir les événements",
+    "stats": {
+      "cities": "villes",
+      "events": "événements à venir",
+      "activities": "activités"
+    },
+    "cards": {
+      "next": "Prochain temps fort",
+      "month": "Ce mois-ci en Chine",
+      "monthValue": "{n} événements",
+      "cities": "Pages villes",
+      "citiesValue": "{n} villes",
+      "citiesNote": "Météo et qualité de l'air du jour"
+    }
   },
   "how": {
     "title": "Un compagnon pour chaque étape",
@@ -37,78 +44,54 @@
       {
         "tag": "Avant",
         "title": "Préparer",
-        "text": "Visa, eSIM, applications indispensables, paiements mobiles : les formalités deviennent une checklist claire."
+        "text": "Visa, budget, applications, phrases utiles et bagages : une checklist claire et un calendrier des démarches."
       },
       {
         "tag": "Pendant",
         "title": "Voyager",
-        "text": "Itinéraires, trains, cartes interactives et conseils locaux accessibles hors ligne, où que vous soyez."
+        "text": "Un programme jour par jour, les événements accessibles depuis votre ville du jour et des idées d'activités autour de vous."
       },
       {
         "tag": "Après",
         "title": "Garder",
-        "text": "Vos voyages, favoris et notes réunis dans un espace personnel, prêts pour la prochaine fois."
+        "text": "Vos voyages et vos notes restent dans votre carnet, sur votre appareil, prêts pour la prochaine fois."
       }
     ]
   },
   "features": {
     "title": "Tout au même endroit",
-    "subtitle": "Les outils essentiels d'un voyage en Chine réussi.",
+    "subtitle": "Les outils d'un voyage en Chine réussi, sans compte à créer.",
     "items": [
       {
-        "icon": "sparkles",
-        "title": "Générateur de séjour",
-        "text": "Un itinéraire complet à partir de votre budget, vos envies et votre rythme."
+        "icon": "calendar-days",
+        "title": "Programme jour par jour",
+        "text": "Une ville de base avec un rayon d'exploration, ou plusieurs étapes : les jours, les trajets et les suggestions se placent tout seuls."
       },
       {
-        "icon": "luggage",
-        "title": "Préparation au départ",
-        "text": "Visa, douane, santé, internet : chaque formalité expliquée simplement."
-      },
-      {
-        "icon": "train-front",
-        "title": "Réseau ferroviaire",
-        "text": "Trains à grande vitesse, classes, gares et correspondances décryptés."
-      },
-      {
-        "icon": "map",
-        "title": "Cartes interactives",
-        "text": "Météo, sécurité, transports et culture, visualisés ville par ville."
+        "icon": "party-popper",
+        "title": "Calendrier des événements",
+        "text": "Festivals, floraisons, fêtes et grands rendez-vous, filtrés par dates, zone et type. Les dates non confirmées sont signalées."
       },
       {
         "icon": "compass",
-        "title": "Guides de villes",
-        "text": "17 destinations détaillées : quartiers, gastronomie, pièges à éviter."
+        "title": "Activités",
+        "text": "Des centaines d'expériences triées par ville et par envie, avec durée, budget et moment idéal."
       },
       {
-        "icon": "moon-star",
-        "title": "Voyage halal",
-        "text": "Restaurants, mosquées et itinéraires adaptés, en toute sérénité."
+        "icon": "map",
+        "title": "Pages villes",
+        "text": "Météo et qualité de l'air du jour, carte, incontournables et repères pour chaque destination."
+      },
+      {
+        "icon": "luggage",
+        "title": "Préparer le départ",
+        "text": "Visa, budget, applications, phrases, sécurité et bagages, avec un calendrier des démarches avant le départ."
+      },
+      {
+        "icon": "calendar-arrow-down",
+        "title": "Export agenda",
+        "text": "Votre programme part dans Google Agenda, Apple Calendrier ou Outlook en un clic, à l'heure de la Chine."
       }
-    ]
-  },
-  "profiles": {
-    "title": "Conçu pour votre façon de voyager",
-    "subtitle": "Sinora adapte ses recommandations à votre profil.",
-    "items": [
-      "Backpacker",
-      "Voyage luxe",
-      "Étudiant",
-      "Famille",
-      "Couple",
-      "Solo",
-      "Nomade digital",
-      "Business",
-      "Halal",
-      "Vegan",
-      "Aventure",
-      "Culture",
-      "Photographie",
-      "Anime & gaming",
-      "Shopping",
-      "Gastronomie",
-      "Nature",
-      "Histoire"
     ]
   },
   "cities": {
@@ -117,8 +100,8 @@
   },
   "cta": {
     "title": "Prêt à partir ?",
-    "subtitle": "Construisez votre itinéraire en quelques minutes.",
-    "button": "Créer mon séjour"
+    "subtitle": "Une ville, des dates, un rayon : votre programme est prêt en une minute.",
+    "button": "Planifier mon voyage"
   },
   "events": {
     "meta": {
@@ -1013,37 +996,81 @@
   },
   "footer": {
     "tagline": "Voyager en Chine, simplement.",
-    "soon": "Bientôt",
     "columns": [
       {
         "title": "Découvrir",
         "links": [
-          { "slug": "destinations", "label": "Destinations" },
-          { "slug": "activities", "label": "Activités" },
-          { "slug": "events", "label": "Événements" },
-          { "slug": "route-planner", "label": "Itinéraire" },
-          { "slug": "trains", "label": "Trains" }
+          {
+            "slug": "destinations",
+            "label": "Destinations"
+          },
+          {
+            "slug": "events",
+            "label": "Événements"
+          },
+          {
+            "slug": "activities",
+            "label": "Activités"
+          },
+          {
+            "slug": "route-planner",
+            "label": "Planifier un voyage"
+          },
+          {
+            "slug": "journal",
+            "label": "Mon carnet"
+          }
         ]
       },
       {
         "title": "Préparer",
         "links": [
-          { "slug": "visa", "label": "Visa et formalités" },
-          { "slug": "esim", "label": "eSIM et internet" },
-          { "slug": "apps", "label": "Applications" },
-          { "slug": "payments", "label": "Paiements" }
+          {
+            "slug": "visa",
+            "label": "Visa et formalités"
+          },
+          {
+            "slug": "budget",
+            "label": "Budget et paiement"
+          },
+          {
+            "slug": "apps",
+            "label": "Applications et internet"
+          },
+          {
+            "slug": "phrases",
+            "label": "Phrases essentielles"
+          },
+          {
+            "slug": "timeline",
+            "label": "Calendrier avant départ"
+          }
         ]
       },
       {
         "title": "Sinora",
         "links": [
-          { "slug": "about", "label": "À propos" },
-          { "slug": "privacy", "label": "Confidentialité" },
-          { "slug": "contact", "label": "Contact" }
+          {
+            "slug": "about",
+            "label": "À propos"
+          },
+          {
+            "slug": "privacy",
+            "label": "Confidentialité"
+          },
+          {
+            "slug": "issues",
+            "label": "Signaler un problème"
+          },
+          {
+            "slug": "changelog",
+            "label": "Nouveautés"
+          }
         ]
       }
     ],
-    "rights": "Tous droits réservés."
+    "rights": "Tous droits réservés.",
+    "version": "Version {v}"
   },
   "journal": {
     "meta": {
@@ -1414,6 +1441,96 @@
       "related": "À découvrir aussi",
       "generatedNote": "Fiche enrichie automatiquement depuis des données ouvertes (OpenStreetMap, Wikidata, Wikipedia). Les détails pratiques peuvent varier : vérifiez sur place.",
       "openInMaps": "Voir dans Google Maps"
+    }
+  },
+  "themes": {
+    "title": "Quelle envie pour ce voyage ?",
+    "subtitle": "Partez d'un thème, Sinora vous montre les expériences correspondantes.",
+    "count": "{n} activités"
+  },
+  "legal": {
+    "about": {
+      "meta": {
+        "title": "À propos - Sinora",
+        "description": "Ce que propose Sinora, d'où viennent ses données et comment signaler un problème."
+      },
+      "title": "À propos de Sinora",
+      "intro": "Sinora aide à préparer et à vivre un voyage en Chine : choisir ses dates en fonction des événements, organiser chaque journée et partir en connaissant l'essentiel. C'est un projet indépendant et open source.",
+      "sections": [
+        {
+          "title": "Ce que propose Sinora",
+          "items": [
+            "Un programme jour par jour, autour d'une ville de base ou sur plusieurs étapes, exportable vers votre agenda.",
+            "Un calendrier des festivals, floraisons, fêtes et grands rendez-vous, filtrable par dates, zone et type.",
+            "Des activités triées par ville et par envie, des pages villes avec la météo et la qualité de l'air du jour.",
+            "Des guides pour préparer le départ : visa, budget, applications, phrases, sécurité, bagages."
+          ]
+        },
+        {
+          "title": "D'où viennent les données",
+          "items": [
+            "Événements : annonces officielles des villes et des organisateurs. Quand une édition n'a pas encore de dates publiées, elles sont recopiées sur l'édition précédente et signalées « Dates estimées ».",
+            "Photos et descriptions : Wikipédia et Wikimedia Commons, sous licences libres, avec un lien vers la source.",
+            "Météo et qualité de l'air : Open-Meteo.",
+            "Cartes : OpenFreeMap, à partir des données OpenStreetMap.",
+            "Activités : sélection éditoriale, complétée à partir de Wikidata et Wikipédia."
+          ]
+        },
+        {
+          "title": "À garder en tête",
+          "paragraphs": [
+            "Les informations sont données à titre indicatif. Les conditions d'entrée en Chine, les horaires et les dates d'événements peuvent changer : vérifiez-les auprès des sources officielles avant de réserver."
+          ]
+        },
+        {
+          "title": "Contribuer",
+          "paragraphs": [
+            "Une erreur, une date qui a changé, un événement qui manque ? Le plus simple est d'ouvrir un signalement sur le dépôt du projet. Les nouveautés de chaque version y sont aussi publiées."
+          ]
+        }
+      ],
+      "issues": "Signaler un problème",
+      "changelog": "Voir les nouveautés"
+    },
+    "privacy": {
+      "meta": {
+        "title": "Confidentialité - Sinora",
+        "description": "Sinora fonctionne sans compte : votre carnet reste sur votre appareil. Détail des données et des services utilisés."
+      },
+      "title": "Confidentialité",
+      "intro": "Sinora fonctionne sans compte et sans outil de suivi. Ce que vous préparez reste sur votre appareil.",
+      "sections": [
+        {
+          "title": "Votre carnet reste chez vous",
+          "paragraphs": [
+            "Voyages, programmes, notes et favoris sont enregistrés dans le stockage local de votre navigateur. Ils ne sont jamais envoyés à un serveur, ni à Sinora ni à un tiers.",
+            "Effacer les données du site dans votre navigateur supprime le carnet. Depuis le carnet, vous pouvez exporter une sauvegarde et la réimporter sur un autre appareil."
+          ]
+        },
+        {
+          "title": "Ce qui est mémorisé",
+          "items": [
+            "Le thème clair ou sombre et la langue choisis, dans le stockage local et deux cookies techniques (theme, NEXT_LOCALE).",
+            "Aucun cookie publicitaire, aucune mesure d'audience, aucun profil."
+          ]
+        },
+        {
+          "title": "Services tiers",
+          "items": [
+            "Votre navigateur charge les photos depuis Wikimedia et les fonds de carte depuis OpenFreeMap. Comme pour tout site consulté, ces services reçoivent votre adresse IP.",
+            "La météo, la qualité de l'air et les textes de Wikipédia sont récupérés par le serveur de Sinora, sans aucune information vous concernant.",
+            "Le site est hébergé par Vercel, qui conserve brièvement des journaux techniques (adresse IP, page demandée) pour la sécurité et le bon fonctionnement du service.",
+            "Le fichier agenda (.ics) est créé directement dans votre navigateur."
+          ]
+        },
+        {
+          "title": "Une question ?",
+          "paragraphs": [
+            "Pour toute question sur ces données, ouvrez un signalement sur le dépôt du projet."
+          ]
+        }
+      ],
+      "updated": "Dernière mise à jour : février 2027"
     }
   }
 }

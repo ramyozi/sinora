@@ -74,3 +74,14 @@ export function tripPhase(
     total: diffDays(dates.start, end) + 1,
   };
 }
+
+/** Plage de dates courte (« 15 janv. - 20 févr. »), sans annee. */
+export function formatDateRange(
+  start: string,
+  end: string,
+  locale: Locale,
+): string {
+  const opts: Intl.DateTimeFormatOptions = { day: "numeric", month: "short" };
+  const s = formatIsoDate(start, locale, opts);
+  return start === end ? s : `${s} - ${formatIsoDate(end, locale, opts)}`;
+}

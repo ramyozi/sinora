@@ -5,7 +5,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Pages « À propos » (fonctionnalités, sources des données, limites) et « Confidentialité » (carnet local, cookies techniques, services tiers), dans les trois langues.
+
 ### Modifié
+
+- Accueil réécrit pour décrire ce que fait réellement l'application : programme jour par jour, calendrier des événements, activités, pages villes, préparation, export agenda. Les aperçus affichent le prochain temps fort, les événements du mois et des chiffres calculés depuis les données ; les thèmes mènent aux activités correspondantes ; les destinations ont leur photo.
+- Pied de page sans liens « Bientôt » : accès au carnet, aux guides de préparation, au signalement d'un problème et aux nouveautés, avec le numéro de version.
 
 - Accessibilité : rouge d'accent, vert et badges colorés ajustés pour atteindre le contraste WCAG AA en clair comme en sombre (plus de mille éléments en dessous auparavant). Ordre des titres corrigé, cartes interactives annoncées comme zones. Un contrôle axe sur les pages principales, dans les deux thèmes, bloque désormais toute régression en CI.
 

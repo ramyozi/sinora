@@ -15,6 +15,7 @@ const PAGES = [
   "/fr/journal",
   "/fr/preparer",
   "/fr/preparer/calendrier",
+  "/fr/confidentialite",
   "/en/events",
   "/zh/destinations/pekin",
 ];

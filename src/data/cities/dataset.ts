@@ -958,7 +958,7 @@ export const cities: City[] = [
         },
         category: "monument",
         coordinates: { lat: 30.6789, lng: 104.0775 },
-        wikiTitle: "Wenshu Monastery",
+        wikiTitle: "Wenshu Temple (Chengdu)",
         description: {
           fr: "Plus grand monastère bouddhiste de Chengdu, salon de thé attenant.",
           en: "Chengdu's largest Buddhist monastery, with adjacent teahouse.",
@@ -1014,7 +1014,6 @@ export const cities: City[] = [
         },
         category: "quartier",
         coordinates: { lat: 30.6722, lng: 104.0526 },
-        wikiTitle: "Kuan-Zhai Alley",
         description: {
           fr: "Trois ruelles Qing restaurées : cours, boutiques, démos visage changeant.",
           en: "Three restored Qing alleys: courtyards, shops, face-changing shows.",
@@ -1120,7 +1119,7 @@ export const cities: City[] = [
       },
     ],
     airport: "HKG",
-    wikiTitle: "Hong_Kong",
+    wikiTitle: "A Symphony of Lights",
     featured: true,
   },
   {

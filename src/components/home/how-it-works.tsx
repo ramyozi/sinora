@@ -12,20 +12,20 @@ export function HowItWorks({ dict }: { dict: Dictionary }) {
           {dict.how.steps.map((step, index) => (
             <li
               key={step.title}
-              className="relative rounded-card border border-border bg-surface p-6"
+              className="rounded-card border-border bg-surface relative border p-6"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold uppercase tracking-wide text-accent">
+                <span className="text-accent text-xs font-semibold tracking-wide uppercase">
                   {step.tag}
                 </span>
-                <span className="font-mono text-sm text-muted">
+                <span className="text-muted font-mono text-sm">
                   0{index + 1}
                 </span>
               </div>
-              <h3 className="mt-4 text-xl font-semibold text-foreground">
+              <h3 className="text-foreground mt-4 text-xl font-semibold">
                 {step.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted">
+              <p className="text-muted mt-2 text-sm leading-relaxed">
                 {step.text}
               </p>
             </li>
@@ -46,10 +46,10 @@ export function SectionHeading({
 }) {
   return (
     <div className="mx-auto max-w-2xl text-center">
-      <h2 className="text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
+      <h2 className="text-foreground text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
         {title}
       </h2>
-      <p className="mt-3 text-pretty text-muted">{subtitle}</p>
+      <p className="text-muted mt-3 text-pretty">{subtitle}</p>
     </div>
   );
 }

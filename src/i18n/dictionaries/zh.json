@@ -9,7 +9,6 @@
     "activities": "活动体验",
     "prepare": "出行准备",
     "journal": "旅行手账",
-    "trains": "高铁",
     "cta": "规划行程"
   },
   "maps": {
@@ -18,107 +17,91 @@
     "chinaHint": "中国"
   },
   "hero": {
-    "badge": "行前、旅途与归来",
-    "title": "您的中国之旅,",
-    "titleAccent": "为您量身打造",
-    "subtitle": "定制行程、清晰的出行手续、触手可及的铁路网络。让您轻松出发,安心畅游。",
-    "ctaPrimary": "生成行程",
-    "ctaSecondary": "探索城市",
-    "stats": [
-      { "value": "17", "label": "座详解城市" },
-      { "value": "18", "label": "种旅行者画像" },
-      { "value": "3", "label": "种语言" }
-    ]
+    "badge": "出发前、旅途中、回来后",
+    "title": "你的中国之旅,",
+    "titleAccent": "逐日安排",
+    "subtitle": "旅行期间的节庆活动、可随时填写的每日行程、清晰的出行手续。轻松出发。",
+    "ctaPrimary": "规划我的旅行",
+    "ctaSecondary": "查看活动",
+    "stats": {
+      "cities": "座城市",
+      "events": "场即将举行的活动",
+      "activities": "项体验"
+    },
+    "cards": {
+      "next": "下一个精彩活动",
+      "month": "本月中国",
+      "monthValue": "{n} 场活动",
+      "cities": "城市页面",
+      "citiesValue": "{n} 座城市",
+      "citiesNote": "当日天气与空气质量"
+    }
   },
   "how": {
-    "title": "全程陪伴每一步",
-    "subtitle": "从最初的念头到平安归来,Sinora 始终相伴。",
+    "title": "旅途每一步的伙伴",
+    "subtitle": "从最初的想法到回家,Sinora 一路相伴。",
     "steps": [
       {
-        "tag": "行前",
+        "tag": "出发前",
         "title": "准备",
-        "text": "签证、eSIM、必备应用、移动支付:出行手续化作一份清晰清单。"
+        "text": "签证、预算、应用、常用语和行李:清晰的清单和办事时间表。"
       },
       {
-        "tag": "旅途",
+        "tag": "旅途中",
         "title": "出行",
-        "text": "行程、高铁、互动地图与当地贴士,可离线使用,随时随地。"
+        "text": "逐日行程、当天所在城市附近的活动,以及周边的体验推荐。"
       },
       {
-        "tag": "归来",
+        "tag": "回来后",
         "title": "留存",
-        "text": "您的行程、收藏与笔记汇聚于个人空间,为下次出行做好准备。"
+        "text": "你的旅行和笔记保存在本机的旅行手册中,下次继续使用。"
       }
     ]
   },
   "features": {
-    "title": "所需一切,一站汇聚",
-    "subtitle": "成就一趟精彩中国之旅的核心工具。",
+    "title": "一站式工具",
+    "subtitle": "顺利游中国所需的工具,无需注册。",
     "items": [
       {
-        "icon": "sparkles",
-        "title": "行程生成器",
-        "text": "根据您的预算、心愿与节奏,生成完整行程。"
+        "icon": "calendar-days",
+        "title": "逐日行程",
+        "text": "以一座城市为基地设定探索半径,或串联多站:日程、交通和推荐自动排好。"
       },
       {
-        "icon": "luggage",
-        "title": "行前准备",
-        "text": "签证、海关、健康、网络:每项手续都简明易懂。"
-      },
-      {
-        "icon": "train-front",
-        "title": "铁路网络",
-        "text": "高铁车型、座席等级、车站与换乘,全面解读。"
-      },
-      {
-        "icon": "map",
-        "title": "互动地图",
-        "text": "天气、安全、交通与文化,逐城可视呈现。"
+        "icon": "party-popper",
+        "title": "活动日历",
+        "text": "节庆、花期、假日和大型活动,可按日期、区域和类型筛选。未确认的日期会标注。"
       },
       {
         "icon": "compass",
-        "title": "城市指南",
-        "text": "17 座城市详解:街区、美食、避坑提示。"
+        "title": "体验活动",
+        "text": "数百项体验按城市和兴趣分类,附时长、预算和最佳时间。"
       },
       {
-        "icon": "moon-star",
-        "title": "清真出行",
-        "text": "清真餐厅、清真寺与贴心行程,安心畅游。"
+        "icon": "map",
+        "title": "城市页面",
+        "text": "每座城市的当日天气与空气质量、地图、必去景点和实用信息。"
+      },
+      {
+        "icon": "luggage",
+        "title": "出发准备",
+        "text": "签证、预算、应用、常用语、安全和行李,并附出发前的办事时间表。"
+      },
+      {
+        "icon": "calendar-arrow-down",
+        "title": "导出到日历",
+        "text": "一键将行程导入 Google 日历、Apple 日历或 Outlook,使用中国时间。"
       }
     ]
   },
-  "profiles": {
-    "title": "为您的旅行方式而设计",
-    "subtitle": "Sinora 根据您的画像调整推荐。",
-    "items": [
-      "背包客",
-      "奢华旅行",
-      "学生",
-      "家庭",
-      "情侣",
-      "独自旅行",
-      "数字游民",
-      "商务",
-      "清真",
-      "纯素",
-      "探险",
-      "文化",
-      "摄影",
-      "动漫与游戏",
-      "购物",
-      "美食",
-      "自然",
-      "历史"
-    ]
-  },
   "cities": {
-    "title": "等待探索的目的地",
-    "subtitle": "活力都市、世界遗产风光与帝都古城。"
+    "title": "探索目的地",
+    "subtitle": "活力都市、世界遗产风光与古都。"
   },
   "cta": {
-    "title": "准备出发了吗?",
-    "subtitle": "几分钟即可生成专属行程。",
-    "button": "生成行程"
+    "title": "准备好出发了吗?",
+    "subtitle": "选择城市、日期和半径,一分钟生成行程。",
+    "button": "规划我的旅行"
   },
   "events": {
     "meta": {
@@ -1012,38 +995,82 @@
     }
   },
   "footer": {
-    "tagline": "轻松游中国。",
-    "soon": "即将推出",
+    "tagline": "游中国,更简单。",
     "columns": [
       {
-        "title": "探索",
+        "title": "发现",
         "links": [
-          { "slug": "destinations", "label": "目的地" },
-          { "slug": "activities", "label": "活动体验" },
-          { "slug": "events", "label": "节庆活动" },
-          { "slug": "route-planner", "label": "行程" },
-          { "slug": "trains", "label": "高铁" }
+          {
+            "slug": "destinations",
+            "label": "目的地"
+          },
+          {
+            "slug": "events",
+            "label": "活动"
+          },
+          {
+            "slug": "activities",
+            "label": "体验"
+          },
+          {
+            "slug": "route-planner",
+            "label": "规划旅行"
+          },
+          {
+            "slug": "journal",
+            "label": "我的手册"
+          }
         ]
       },
       {
         "title": "准备",
         "links": [
-          { "slug": "visa", "label": "签证与手续" },
-          { "slug": "esim", "label": "eSIM 与网络" },
-          { "slug": "apps", "label": "应用" },
-          { "slug": "payments", "label": "支付" }
+          {
+            "slug": "visa",
+            "label": "签证与手续"
+          },
+          {
+            "slug": "budget",
+            "label": "预算与支付"
+          },
+          {
+            "slug": "apps",
+            "label": "应用与网络"
+          },
+          {
+            "slug": "phrases",
+            "label": "常用语"
+          },
+          {
+            "slug": "timeline",
+            "label": "出发前时间表"
+          }
         ]
       },
       {
         "title": "Sinora",
         "links": [
-          { "slug": "about", "label": "关于" },
-          { "slug": "privacy", "label": "隐私" },
-          { "slug": "contact", "label": "联系" }
+          {
+            "slug": "about",
+            "label": "关于"
+          },
+          {
+            "slug": "privacy",
+            "label": "隐私"
+          },
+          {
+            "slug": "issues",
+            "label": "反馈问题"
+          },
+          {
+            "slug": "changelog",
+            "label": "更新日志"
+          }
         ]
       }
     ],
-    "rights": "保留所有权利。"
+    "rights": "保留所有权利。",
+    "version": "版本 {v}"
   },
   "journal": {
     "meta": {
@@ -1414,6 +1441,94 @@
       "related": "接着探索",
       "generatedNote": "本页由开放数据(OpenStreetMap、Wikidata、维基百科)自动补充。实用信息可能有所变动,请以现场为准。",
       "openInMaps": "在 Google 地图中查看"
+    }
+  },
+  "themes": {
+    "title": "这次旅行想做什么?",
+    "subtitle": "从一个主题出发,Sinora 为你列出相应的体验。",
+    "count": "{n} 项体验"
+  },
+  "legal": {
+    "about": {
+      "meta": {
+        "title": "关于 - Sinora",
+        "description": "Sinora 提供什么、数据来源以及如何反馈问题。"
+      },
+      "title": "关于 Sinora",
+      "intro": "Sinora 帮助你准备并享受中国之旅:根据活动选择日期、安排每一天、出发前了解必备信息。这是一个独立的开源项目。",
+      "sections": [
+        {
+          "title": "Sinora 提供什么",
+          "items": [
+            "逐日行程,可以一座城市为基地或串联多站,并可导出到日历。",
+            "节庆、花期、假日和大型活动日历,可按日期、区域和类型筛选。",
+            "按城市和兴趣分类的体验,以及显示当日天气和空气质量的城市页面。",
+            "出发准备指南:签证、预算、应用、常用语、安全和行李。"
+          ]
+        },
+        {
+          "title": "数据来源",
+          "items": [
+            "活动:城市和主办方的官方公告。尚未公布日期的届次,按上一届日期推算,并标注“预计日期”。",
+            "图片和介绍:维基百科和维基共享资源,采用自由许可,并附来源链接。",
+            "天气和空气质量:Open-Meteo。",
+            "地图:OpenFreeMap,基于 OpenStreetMap 数据。",
+            "体验:编辑精选,并以 Wikidata 和维基百科补充。"
+          ]
+        },
+        {
+          "title": "请注意",
+          "paragraphs": [
+            "所有信息仅供参考。中国入境政策、开放时间和活动日期可能变动,预订前请以官方信息为准。"
+          ]
+        },
+        {
+          "title": "参与改进",
+          "paragraphs": [
+            "发现错误、日期变动或缺少的活动?最简单的方式是在项目仓库提交问题,每个版本的更新也会在那里发布。"
+          ]
+        }
+      ],
+      "issues": "反馈问题",
+      "changelog": "查看更新"
+    },
+    "privacy": {
+      "meta": {
+        "title": "隐私 - Sinora",
+        "description": "Sinora 无需注册账号:你的旅行手册保存在本机。所用数据和服务说明。"
+      },
+      "title": "隐私",
+      "intro": "Sinora 无需账号,也不做任何追踪。你准备的内容都保存在自己的设备上。",
+      "sections": [
+        {
+          "title": "旅行手册只在你的设备上",
+          "paragraphs": [
+            "旅行、行程、笔记和收藏保存在浏览器的本地存储中,从不发送到任何服务器,包括 Sinora 和第三方。",
+            "在浏览器中清除本站数据会删除旅行手册。你可以在手册中导出备份,并在其他设备上导入。"
+          ]
+        },
+        {
+          "title": "会记住哪些内容",
+          "items": [
+            "你选择的浅色或深色主题和语言,保存在本地存储和两个技术性 Cookie 中(theme、NEXT_LOCALE)。",
+            "没有广告 Cookie,没有访问统计,不建立用户画像。"
+          ]
+        },
+        {
+          "title": "第三方服务",
+          "items": [
+            "浏览器会从维基媒体加载图片,从 OpenFreeMap 加载地图。与访问任何网站一样,这些服务会收到你的 IP 地址。",
+            "天气、空气质量和维基百科文本由 Sinora 服务器获取,不包含任何与你有关的信息。",
+            "网站托管于 Vercel,会短暂保存技术日志(IP 地址、访问页面),用于安全和稳定运行。",
+            "日历文件(.ics)直接在你的浏览器中生成。"
+          ]
+        },
+        {
+          "title": "有疑问?",
+          "paragraphs": ["如对这些数据有任何疑问,请在项目仓库提交问题。"]
+        }
+      ],
+      "updated": "最后更新:2027 年 2 月"
     }
   }
 }

@@ -36,6 +36,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     out.push(...entry(`/destinations/${slug}`, "monthly", 0.7));
   }
   out.push(...entry("/route-planner", "weekly", 0.95));
+  out.push(...entry("/a-propos", "yearly", 0.3));
+  out.push(...entry("/confidentialite", "yearly", 0.3));
   out.push(...entry("/events", "weekly", 0.85));
   for (const event of getAllEvents()) {
     out.push(...entry(`/events/${event.slug}`, "monthly", 0.6));

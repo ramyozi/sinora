@@ -2,91 +2,101 @@ import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { localizedPath } from "@/lib/navigation";
+import { fmt } from "@/lib/format";
 import { Container } from "@/components/ui/container";
 import { Logo } from "./logo";
+import pkg from "../../../package.json";
 
-// Mapping slug vers route. null signifie module non encore livré (badge Bientôt).
-const slugToPath: Record<string, string | null> = {
+const REPO = "https://github.com/ramyozi/sinora";
+
+// Liens internes (chemins localises) et externes (depot public).
+const internal: Record<string, string> = {
   destinations: "/destinations",
   activities: "/activites",
   "route-planner": "/route-planner",
-  trains: null,
   events: "/events",
+  journal: "/journal",
   visa: "/preparer/visa",
-  esim: "/preparer/apps",
+  budget: "/preparer/budget",
   apps: "/preparer/apps",
-  payments: "/preparer/budget",
-  about: null,
-  privacy: null,
-  contact: null,
+  phrases: "/preparer/phrases",
+  timeline: "/preparer/calendrier",
+  about: "/a-propos",
+  privacy: "/confidentialite",
+};
+const external: Record<string, string> = {
+  issues: `${REPO}/issues/new`,
+  changelog: `${REPO}/releases`,
 };
 
-const itemClass =
-  "text-sm text-muted transition-colors hover:text-foreground";
+const itemClass = "text-sm text-muted transition-colors hover:text-foreground";
 
-// Pied de page : marque, colonnes de liens et mentions.
-export function Footer({
-  locale,
-  dict,
-}: {
-  locale: Locale;
-  dict: Dictionary;
-}) {
+// Pied de page : marque, colonnes de liens, version et mentions.
+export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-border bg-surface">
+    <footer className="border-border bg-surface border-t">
       <Container className="py-14">
-        <div className="grid gap-10 md:grid-cols-[1.4fr_repeat(3,1fr)]">
-          <div className="space-y-3">
+        <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-[1.4fr_repeat(3,1fr)]">
+          <div className="space-y-3 sm:col-span-2 md:col-span-1">
             <Logo locale={locale} />
-            <p className="max-w-xs text-sm text-muted">{dict.footer.tagline}</p>
+            <p className="text-muted max-w-xs text-sm">{dict.footer.tagline}</p>
           </div>
 
           {dict.footer.columns.map((column) => (
-            <div key={column.title} className="space-y-3">
-              <h3 className="text-sm font-semibold text-foreground">
+            <nav
+              key={column.title}
+              aria-label={column.title}
+              className="space-y-3"
+            >
+              <h2 className="text-foreground text-sm font-semibold">
                 {column.title}
-              </h3>
+              </h2>
               <ul className="space-y-2">
                 {column.links.map((link) => {
-                  const path = slugToPath[link.slug];
-                  if (path) {
-                    return (
-                      <li key={link.slug}>
+                  const path = internal[link.slug];
+                  const href = external[link.slug];
+                  if (!path && !href) return null;
+                  return (
+                    <li key={link.slug}>
+                      {path ? (
                         <Link
                           href={localizedPath(path, locale)}
                           className={itemClass}
                         >
                           {link.label}
                         </Link>
-                      </li>
-                    );
-                  }
-                  return (
-                    <li
-                      key={link.slug}
-                      className="flex items-center gap-2"
-                    >
-                      <span className="cursor-default text-sm text-muted">
-                        {link.label}
-                      </span>
-                      <span className="rounded-full bg-surface-muted px-2 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted">
-                        {dict.footer.soon}
-                      </span>
+                      ) : (
+                        <a
+                          href={href}
+                          className={itemClass}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {link.label}
+                        </a>
+                      )}
                     </li>
                   );
                 })}
               </ul>
-            </div>
+            </nav>
           ))}
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-border pt-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+        <div className="border-border text-muted mt-12 flex flex-col gap-2 border-t pt-6 text-sm sm:flex-row sm:items-center sm:justify-between">
           <span>
             © {year} Sinora. {dict.footer.rights}
           </span>
-          <span>Pékin · Shanghai · Chengdu · Xi&apos;an</span>
+          <a
+            href={`${REPO}/releases/tag/v${pkg.version}`}
+            className={itemClass}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {fmt(dict.footer.version, { v: pkg.version })}
+          </a>
         </div>
       </Container>
     </footer>

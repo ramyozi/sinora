@@ -13,6 +13,8 @@ const PAGES = [
   "/route-planner?mode=base",
   "/journal",
   "/preparer",
+  "/a-propos",
+  "/confidentialite",
 ];
 
 for (const locale of LOCALES) {

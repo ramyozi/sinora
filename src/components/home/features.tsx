@@ -1,10 +1,10 @@
 import {
+  CalendarArrowDown,
+  CalendarDays,
   Compass,
   Luggage,
   Map,
-  MoonStar,
-  Sparkles,
-  TrainFront,
+  PartyPopper,
   type LucideIcon,
 } from "lucide-react";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -13,12 +13,12 @@ import { SectionHeading } from "./how-it-works";
 
 // Association clé d'icône (dictionnaire) -> composant Lucide.
 const icons: Record<string, LucideIcon> = {
-  sparkles: Sparkles,
-  luggage: Luggage,
-  "train-front": TrainFront,
-  map: Map,
+  "calendar-days": CalendarDays,
+  "party-popper": PartyPopper,
   compass: Compass,
-  "moon-star": MoonStar,
+  map: Map,
+  luggage: Luggage,
+  "calendar-arrow-down": CalendarArrowDown,
 };
 
 // Grille des fonctionnalités phares du produit.
@@ -26,7 +26,7 @@ export function Features({ dict }: { dict: Dictionary }) {
   return (
     <section
       id="features"
-      className="scroll-mt-20 border-y border-border bg-surface py-20 sm:py-24"
+      className="border-border bg-surface scroll-mt-20 border-y py-20 sm:py-24"
     >
       <Container>
         <SectionHeading
@@ -40,15 +40,15 @@ export function Features({ dict }: { dict: Dictionary }) {
             return (
               <article
                 key={item.title}
-                className="group rounded-card border border-border bg-background p-6 transition-colors hover:border-accent/40"
+                className="group rounded-card border-border bg-background hover:border-accent/40 border p-6 transition-colors"
               >
-                <span className="grid size-11 place-items-center rounded-xl bg-accent/10 text-accent transition-colors group-hover:bg-accent group-hover:text-accent-foreground">
+                <span className="bg-accent/10 text-accent group-hover:bg-accent group-hover:text-accent-foreground grid size-11 place-items-center rounded-xl transition-colors">
                   <Icon className="size-5" />
                 </span>
-                <h3 className="mt-4 text-lg font-semibold text-foreground">
+                <h3 className="text-foreground mt-4 text-lg font-semibold">
                   {item.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted">
+                <p className="text-muted mt-2 text-sm leading-relaxed">
                   {item.text}
                 </p>
               </article>

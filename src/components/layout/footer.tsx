@@ -36,7 +36,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-border bg-surface border-t">
+    <footer className="border-border bg-surface border-t print:hidden">
       <Container className="py-14">
         <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-[1.4fr_repeat(3,1fr)]">
           <div className="space-y-3 sm:col-span-2 md:col-span-1">

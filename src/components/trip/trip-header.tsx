@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { CalendarDays, MapPin, Route } from "lucide-react";
+import { CalendarDays, MapPin, Printer, Route } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import {
@@ -173,6 +173,14 @@ export function TripHeader({ trip, locale, dict, cityMap, events }: Props) {
               locale={locale}
               dict={dict}
             />
+            <button
+              type="button"
+              onClick={() => window.print()}
+              className="border-border text-foreground hover:border-accent/40 hover:text-accent inline-flex h-10 items-center gap-2 rounded-lg border px-4 text-sm font-medium transition-colors"
+            >
+              <Printer className="size-4" />
+              {t.print.button}
+            </button>
             <TripExportButton
               trip={trip}
               events={events}

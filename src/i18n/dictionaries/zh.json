@@ -1248,6 +1248,12 @@
         "takeMeHint": "请带我去这里。",
         "close": "关闭",
         "openMap": "在高德地图中打开"
+      },
+      "print": {
+        "button": "打印",
+        "heading": "行程安排",
+        "events": "行程期间的活动",
+        "printedFrom": "由 Sinora 打印"
       }
     },
     "nextTrip": {

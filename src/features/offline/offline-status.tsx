@@ -36,7 +36,7 @@ export function OfflineStatus({ dict }: { dict: Dictionary }) {
   return (
     <div
       role="status"
-      className="bg-foreground text-background flex items-center justify-center gap-2 px-4 py-2 text-center text-sm"
+      className="bg-foreground text-background flex items-center justify-center gap-2 px-4 py-2 text-center text-sm print:hidden"
     >
       <WifiOff className="size-4 shrink-0" aria-hidden />
       {dict.offline.banner}

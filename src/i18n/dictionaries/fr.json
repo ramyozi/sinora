@@ -1248,6 +1248,12 @@
         "takeMeHint": "« Merci de m'emmener ici. »",
         "close": "Fermer",
         "openMap": "Ouvrir dans Amap"
+      },
+      "print": {
+        "button": "Imprimer",
+        "heading": "Programme",
+        "events": "Événements pendant le voyage",
+        "printedFrom": "Imprimé depuis Sinora"
       }
     },
     "nextTrip": {

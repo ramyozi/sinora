@@ -10,13 +10,7 @@ import { MobileNav } from "./mobile-nav";
 import { ThemeToggle } from "./theme-toggle";
 
 // En-tête fixe avec navigation par ancres, sélecteur de langue et thème.
-export function Header({
-  locale,
-  dict,
-}: {
-  locale: Locale;
-  dict: Dictionary;
-}) {
+export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   // Navigation reduite a deux sections : Destinations (savoir ou aller) et
   // Preparer (savoir comment partir). L'acces au planner est porte uniquement
   // par la CTA pour eviter la confusion historique entre "Sejours" et "Planifier
@@ -50,7 +44,7 @@ export function Header({
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-md">
+    <header className="border-border bg-background/80 sticky top-0 z-40 border-b backdrop-blur-md print:hidden">
       <Container className="flex h-16 items-center justify-between gap-4">
         <Logo locale={locale} />
 

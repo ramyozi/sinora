@@ -11,6 +11,7 @@ import type { TripActivity, TripCity, TripEvent } from "./build-plan";
 import { TripHeader } from "./trip-header";
 import { DayPlanSection } from "./day-plan-section";
 import { TripEventsPanel } from "./trip-events-panel";
+import { TripPrint } from "./trip-print";
 
 interface Props {
   tripId: string;
@@ -73,30 +74,39 @@ export function TripView({
   }
 
   return (
-    <div className="space-y-6">
-      {back}
-      <TripHeader
+    <>
+      <div className="space-y-6 print:hidden">
+        {back}
+        <TripHeader
+          trip={trip}
+          locale={locale}
+          dict={dict}
+          cityMap={cityMap}
+          events={events}
+        />
+        <TripEventsPanel
+          trip={trip}
+          events={events}
+          cityMap={cityMap}
+          locale={locale}
+          dict={dict}
+        />
+        <DayPlanSection
+          trip={trip}
+          locale={locale}
+          dict={dict}
+          cityMap={cityMap}
+          events={events}
+          activities={activities}
+        />
+      </div>
+      <TripPrint
         trip={trip}
         locale={locale}
         dict={dict}
         cityMap={cityMap}
         events={events}
       />
-      <TripEventsPanel
-        trip={trip}
-        events={events}
-        cityMap={cityMap}
-        locale={locale}
-        dict={dict}
-      />
-      <DayPlanSection
-        trip={trip}
-        locale={locale}
-        dict={dict}
-        cityMap={cityMap}
-        events={events}
-        activities={activities}
-      />
-    </div>
+    </>
   );
 }

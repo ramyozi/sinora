@@ -49,3 +49,6 @@ next-env.d.ts
 /test-results/
 /playwright-report/
 .lighthouseci/
+
+# worker MapLibre, copié au build
+/public/maplibre/

@@ -45,8 +45,20 @@ const nextConfig: NextConfig = {
         { key: "Content-Type", value: "application/javascript; charset=utf-8" },
       ],
     };
+    // Worker MapLibre copié au build ; l'URL porte la version (?v=).
+    const mapWorker = {
+      source: "/maplibre/:file*",
+      headers: [
+        {
+          key: "Cache-Control",
+          value: "public, max-age=31536000, immutable",
+        },
+        { key: "Content-Type", value: "text/javascript; charset=utf-8" },
+      ],
+    };
     return [
       serviceWorker,
+      mapWorker,
       ...MEDIA_PROXIES.filter((p) => p.via !== "route").map(
         ({ path, cdnMaxAge }) => ({
           source: `${path}:path*`,

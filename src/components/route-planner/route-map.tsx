@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import maplibregl, { type Map as MapLibreMap, type Marker } from "maplibre-gl";
+import type { Feature } from "geojson";
+import * as maplibregl from "maplibre-gl";
+import { type Map as MapLibreMap, type Marker } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -11,11 +13,7 @@ import {
   type Connection,
   type ResolvedSegment,
 } from "@/data/routes";
-import {
-  mapStyleUrl,
-  mapTransformRequest,
-  watchMapLoad,
-} from "@/lib/map-style";
+import { createMap } from "@/lib/map-style";
 import { MapUnavailable } from "@/components/ui/map-unavailable";
 
 // Échappement HTML basique pour injection sûre via innerHTML.
@@ -147,24 +145,26 @@ export function RouteMap({
 
     const markers = markersRef.current;
 
-    const map = new maplibregl.Map({
-      container,
-      style: mapStyleUrl(),
-      transformRequest: mapTransformRequest,
-      center: [105, 35],
-      zoom: 3.5,
-      attributionControl: { compact: true },
-      cooperativeGestures: true,
-      locale: {
-        "CooperativeGesturesHandler.WindowsHelpText":
-          dict.routePlanner.gestures.desktop,
-        "CooperativeGesturesHandler.MacHelpText":
-          dict.routePlanner.gestures.desktop,
-        "CooperativeGesturesHandler.MobileHelpText":
-          dict.routePlanner.gestures.mobile,
+    const created = createMap(
+      {
+        container,
+        center: [105, 35],
+        zoom: 3.5,
+        attributionControl: { compact: true },
+        cooperativeGestures: true,
+        locale: {
+          "CooperativeGesturesHandler.WindowsHelpText":
+            dict.routePlanner.gestures.desktop,
+          "CooperativeGesturesHandler.MacHelpText":
+            dict.routePlanner.gestures.desktop,
+          "CooperativeGesturesHandler.MobileHelpText":
+            dict.routePlanner.gestures.mobile,
+        },
       },
-    });
-    const stopWatch = watchMapLoad(map, () => setMapFailed(true));
+      () => setMapFailed(true),
+    );
+    if (!created) return;
+    const { map, stopWatch } = created;
     map.addControl(
       new maplibregl.NavigationControl({ showCompass: false }),
       "top-right",
@@ -399,7 +399,7 @@ export function RouteMap({
           ] as const,
       ),
     );
-    const segmentFeatures: GeoJSON.Feature[] = [];
+    const segmentFeatures: Feature[] = [];
     for (let i = 0; i < selectedOrder.length - 1; i++) {
       const fromSlug = selectedOrder[i];
       const toSlug = selectedOrder[i + 1];
@@ -433,8 +433,7 @@ export function RouteMap({
 
     const updateLine = () => {
       const source = map.getSource(ROUTE_SOURCE) as
-        | maplibregl.GeoJSONSource
-        | undefined;
+        maplibregl.GeoJSONSource | undefined;
       if (!source) return;
       source.setData({
         type: "FeatureCollection",

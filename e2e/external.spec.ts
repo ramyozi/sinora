@@ -66,4 +66,32 @@ test.describe("carte indisponible", () => {
       page.getByRole("status").filter({ hasText: "La carte ne se charge pas" }),
     ).toBeVisible({ timeout: 20000 });
   });
+
+  test("affiche un message sans WebGL2", async ({ page }) => {
+    // MapLibre 6 exige WebGL2 : sur un appareil qui ne l'a pas, la page doit
+    // rester utilisable et expliquer l'absence de carte.
+    await page.addInitScript(() => {
+      const original = HTMLCanvasElement.prototype.getContext;
+      HTMLCanvasElement.prototype.getContext = function (
+        this: HTMLCanvasElement,
+        type: string,
+        ...args: unknown[]
+      ) {
+        if (type === "webgl2" || type === "webgl") return null;
+        return (original as (...a: unknown[]) => unknown).call(
+          this,
+          type,
+          ...args,
+        );
+      } as typeof HTMLCanvasElement.prototype.getContext;
+    });
+    const errors: string[] = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.goto("/fr/destinations/pekin");
+    await page.getByTestId("city-map").scrollIntoViewIfNeeded();
+    await expect(
+      page.getByRole("status").filter({ hasText: "La carte ne se charge pas" }),
+    ).toBeVisible({ timeout: 20000 });
+    expect(errors).toEqual([]);
+  });
 });

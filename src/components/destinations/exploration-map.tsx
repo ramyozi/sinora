@@ -1,18 +1,15 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import maplibregl, { type Map as MapLibreMap, type Marker } from "maplibre-gl";
+import * as maplibregl from "maplibre-gl";
+import { type Map as MapLibreMap, type Marker } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { City, CityRegion } from "@/data/cities";
 import { localizedPath } from "@/lib/navigation";
-import {
-  mapStyleUrl,
-  mapTransformRequest,
-  watchMapLoad,
-} from "@/lib/map-style";
+import { createMap } from "@/lib/map-style";
 import { MapUnavailable } from "@/components/ui/map-unavailable";
 
 interface Props {
@@ -71,24 +68,26 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
     const container = containerRef.current;
     if (!container) return;
 
-    const map = new maplibregl.Map({
-      container,
-      style: mapStyleUrl(),
-      transformRequest: mapTransformRequest,
-      center: [105, 35],
-      zoom: 3.4,
-      attributionControl: { compact: true },
-      cooperativeGestures: true,
-      locale: {
-        "CooperativeGesturesHandler.WindowsHelpText":
-          dict.routePlanner.gestures.desktop,
-        "CooperativeGesturesHandler.MacHelpText":
-          dict.routePlanner.gestures.desktop,
-        "CooperativeGesturesHandler.MobileHelpText":
-          dict.routePlanner.gestures.mobile,
+    const created = createMap(
+      {
+        container,
+        center: [105, 35],
+        zoom: 3.4,
+        attributionControl: { compact: true },
+        cooperativeGestures: true,
+        locale: {
+          "CooperativeGesturesHandler.WindowsHelpText":
+            dict.routePlanner.gestures.desktop,
+          "CooperativeGesturesHandler.MacHelpText":
+            dict.routePlanner.gestures.desktop,
+          "CooperativeGesturesHandler.MobileHelpText":
+            dict.routePlanner.gestures.mobile,
+        },
       },
-    });
-    const stopWatch = watchMapLoad(map, () => setMapFailed(true));
+      () => setMapFailed(true),
+    );
+    if (!created) return;
+    const { map, stopWatch } = created;
     map.addControl(
       new maplibregl.NavigationControl({ showCompass: false }),
       "top-right",

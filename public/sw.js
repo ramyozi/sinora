@@ -2,8 +2,8 @@
  *
  * - Pages : réseau d'abord, copie gardée en cache ; sans réseau, la copie,
  *   sinon une page « hors ligne ».
- * - Fichiers de l'application (/_next/static) : cache d'abord, ils sont
- *   immuables (nom haché).
+ * - Fichiers de l'application (/_next/static) et worker de carte
+ *   (/maplibre, URL versionnée) : cache d'abord, ils sont immuables.
  * - Images et cartes (/media) : cache d'abord, avec un plafond d'entrées.
  *
  * Les noms de cache sont partagés avec la préparation hors ligne d'un voyage
@@ -107,7 +107,10 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(networkFirstPage(request));
     return;
   }
-  if (url.pathname.startsWith("/_next/static/")) {
+  if (
+    url.pathname.startsWith("/_next/static/") ||
+    url.pathname.startsWith("/maplibre/")
+  ) {
     event.respondWith(cacheFirst(request, STATIC));
     return;
   }

@@ -30,7 +30,22 @@ Tout passe par l'action « Photos des lieux » ([workflows](../automatisation/wo
 2. Ouvrir `sheets/<famille>.jpg`, noter les numéros à garder.
 3. Reporter les entrées choisies de `candidates.json` (`url`, `page`, `license`, `artist`) dans la famille de `src/data/activities/illustrations.json`.
 
-Les sources de chaque famille sont en tête de `scripts/photos/illustration-candidates.mts` : des catégories Commons, ou des recherches plein texte préfixées par `search:` quand aucune catégorie n'est bien remplie. Je vise au moins huit photos par famille, pour que deux lieux voisins n'aient pas la même.
+Les sources de chaque famille sont en tête de `scripts/photos/illustration-candidates.mts` :
+
+- une catégorie Commons, écrite telle quelle (`Chuanr`) ;
+- `search:` pour une recherche plein texte dans les fichiers Commons, quand aucune catégorie n'est bien remplie. `search:intitle:烤串` ne cherche que dans les titres ;
+- `openverse:` pour une recherche sur [Openverse](https://openverse.org), l'index des images sous licence libre (Commons, Flickr, musées). Il retrouve souvent des fichiers Commons que la recherche de Commons rate. Ses résultats passent en tête de planche.
+
+Le script écarte les photos déjà retenues. Je vise au moins huit photos par famille, pour que deux lieux voisins n'aient pas la même.
+
+#### Photos hors de Commons
+
+Une photo Flickr ne peut pas être affichée depuis Flickr : le site est bloqué en Chine, et le relais `/media/` ne couvre que Wikimedia. Le site la sert donc lui-même :
+
+1. Ajouter l'entrée à `scripts/photos/to-import.json` : `key` (la famille), `file` (nom du fichier, sans extension), `url`, `page`, `license`, `artist`, repris de `candidates.json`.
+2. Lancer le mode `import`. Le script `scripts/photos/import-illustrations.py` réduit chaque photo à 1600 px de large et la réenregistre en JPEG.
+3. Copier `import/public/photos/illustrations/` dans `public/photos/illustrations/`, et les entrées de `import/entries.json` dans `illustrations.json`.
+4. Vider `to-import.json`.
 
 ### Événements
 

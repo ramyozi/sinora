@@ -33,20 +33,20 @@ Je relis le résultat, je copie ce que je garde au bon endroit du dépôt, et ç
 
 ## Vue d'ensemble
 
-| Action                           | Fichier                | Déclenchement                               | Rôle                                                          |
-| -------------------------------- | ---------------------- | ------------------------------------------- | ------------------------------------------------------------- |
-| CI                               | `ci.yml`               | push sur `dev`, `main`, `prod`, chaque PR   | Vérifie, teste, publie les versions, met en production        |
-| Mise en production               | `production.yml`       | manuel                                      | Secours : pousse un tag déjà publié sur `prod`                |
-| Surveillance de la production    | `monitoring.yml`       | toutes les 6 h, manuel                      | Tests de fumée sur le site en ligne, issue en cas de panne    |
-| Dates à confirmer                | `estimated-dates.yml`  | le 1er du mois, manuel                      | Issue des dates d'événements estimées des 90 jours à venir    |
-| Titres Wikipédia                 | `wiki-titles.yml`      | PR touchant `src/data/`, lundi, manuel      | Vérifie que chaque titre Wikipédia mène à une vraie page      |
-| Nettoyage des descriptions       | `strip-footer.yml`     | issues, PR, commentaires, toutes les heures | Retire les pieds de page de signature ajoutés par des outils  |
-| Photos des lieux                 | `activity-photos.yml`  | manuel                                      | Cherche des photos Commons (lieux, illustrations, événements) |
-| Photos candidates des événements | `image-candidates.yml` | manuel, PR touchant `scripts/curation/`     | Planches de photos candidates par événement                   |
-| Activités générées               | `activities.yml`       | manuel, PR touchant le pipeline             | Génère les lieux depuis OpenStreetMap, Wikidata, Wikipédia    |
-| Adresses OpenStreetMap           | `osm-places.yml`       | manuel, PR touchant `scripts/osm/`          | Restaurants, cafés, bars et marchés autour des villes         |
-| Pages Wikivoyage                 | `wikivoyage.yml`       | manuel, PR touchant `scripts/wikivoyage/`   | Fiches et lieux tirés de Wikivoyage                           |
-| Normales climatiques             | `climate.yml`          | manuel                                      | Recalcule le climat mensuel des villes                        |
+| Action                           | Fichier                | Déclenchement                               | Rôle                                                                       |
+| -------------------------------- | ---------------------- | ------------------------------------------- | -------------------------------------------------------------------------- |
+| CI                               | `ci.yml`               | push sur `dev`, `main`, `prod`, chaque PR   | Vérifie, teste, publie les versions, met en production                     |
+| Mise en production               | `production.yml`       | manuel                                      | Secours : pousse un tag déjà publié sur `prod`                             |
+| Surveillance de la production    | `monitoring.yml`       | toutes les 6 h, manuel                      | Tests de fumée sur le site en ligne, issue en cas de panne                 |
+| Dates à confirmer                | `estimated-dates.yml`  | le 1er du mois, manuel                      | Issue des dates d'événements estimées des 90 jours à venir                 |
+| Titres Wikipédia                 | `wiki-titles.yml`      | PR touchant `src/data/`, lundi, manuel      | Vérifie que chaque titre Wikipédia mène à une vraie page                   |
+| Nettoyage des descriptions       | `strip-footer.yml`     | issues, PR, commentaires, toutes les heures | Retire les pieds de page de signature ajoutés par des outils               |
+| Photos des lieux                 | `activity-photos.yml`  | manuel                                      | Cherche des photos Commons et Openverse (lieux, illustrations, événements) |
+| Photos candidates des événements | `image-candidates.yml` | manuel, PR touchant `scripts/curation/`     | Planches de photos candidates par événement                                |
+| Activités générées               | `activities.yml`       | manuel, PR touchant le pipeline             | Génère les lieux depuis OpenStreetMap, Wikidata, Wikipédia                 |
+| Adresses OpenStreetMap           | `osm-places.yml`       | manuel, PR touchant `scripts/osm/`          | Restaurants, cafés, bars et marchés autour des villes                      |
+| Pages Wikivoyage                 | `wikivoyage.yml`       | manuel, PR touchant `scripts/wikivoyage/`   | Fiches et lieux tirés de Wikivoyage                                        |
+| Normales climatiques             | `climate.yml`          | manuel                                      | Recalcule le climat mensuel des villes                                     |
 
 ## CI (`ci.yml`)
 
@@ -105,17 +105,19 @@ Champs :
 - **mode** :
   - `photos` (par défaut) : lieux sans photo, fichiers Commons géolocalisés autour du lieu et dont le nom reprend celui du lieu ;
   - `more` : deuxième passe pour les lieux restés sans photo (étiquettes OpenStreetMap, image Wikidata, article Wikipédia voisin) ;
-  - `candidates` : photos d'illustration par famille (cuisine, thé, temple, shopping, barbecue...) avec planches contact ;
+  - `candidates` : photos d'illustration par famille (cuisine, thé, temple, shopping, barbecue...) prises sur Commons et sur Openverse, avec planches contact ;
+  - `import` : copie dans le site les illustrations choisies hors de Commons, listées dans `scripts/photos/to-import.json` ;
   - `events` : photos des événements qui reprennent celle de leur ville, avec planches contact, et crédits Commons des photos déjà retenues ;
 - **slugs** : selon le mode, des slugs de lieux ou d'événements, ou des familles d'illustration, séparés par des espaces. Vide : tout.
 
 Artefact `activity-photos-<mode>` :
 
-| Mode             | Fichiers                                                                                          | À reporter dans                          |
-| ---------------- | ------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| `photos`, `more` | `photos.json`                                                                                     | `src/data/activities/photos.json`        |
-| `candidates`     | `candidates.json`, `sheets/<famille>.jpg`                                                         | `src/data/activities/illustrations.json` |
-| `events`         | `event-photos.json`, `event-photos-sheets.json`, `event-photos-credits.json`, `sheets/lot-NN.jpg` | `src/data/events/photos.json`            |
+| Mode             | Fichiers                                                                                          | À reporter dans                                                          |
+| ---------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `photos`, `more` | `photos.json`                                                                                     | `src/data/activities/photos.json`                                        |
+| `candidates`     | `candidates.json`, `sheets/<famille>.jpg`                                                         | `src/data/activities/illustrations.json`                                 |
+| `import`         | `import/public/photos/illustrations/*.jpg`, `import/entries.json`                                 | `public/photos/illustrations/`, `src/data/activities/illustrations.json` |
+| `events`         | `event-photos.json`, `event-photos-sheets.json`, `event-photos-credits.json`, `sheets/lot-NN.jpg` | `src/data/events/photos.json`                                            |
 
 Les planches sont numérotées : je les ouvre, je note les numéros des photos qui montrent vraiment le sujet, et je ne garde que celles-là. Détail dans [Photos](../donnees/photos.md).
 

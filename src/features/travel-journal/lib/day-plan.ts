@@ -2,6 +2,9 @@
 // sont des jours de trajet. Fonctions pures, sans dependance au store ni a
 // l'UI, pour rester testables et reutilisables (page voyage, export .ics).
 
+/** Duree maximale d'un voyage, en jours : au-dela, le programme n'est pas genere. */
+export const MAX_TRIP_DAYS = 90;
+
 export interface PlanStop {
   citySlug: string;
   /** Sejour conseille [min, max] en jours (City.recommendedStay). */
@@ -26,6 +29,8 @@ export interface DayPlanResult {
   allocation: { citySlug: string; days: number; isReturn: boolean }[];
   /** Etapes qui ne tiennent pas dans la duree (plus de villes que de jours). */
   unplaced: string[];
+  /** Vrai si la duree depasse MAX_TRIP_DAYS. */
+  tooLong: boolean;
 }
 
 /**
@@ -93,6 +98,13 @@ export function addDays(date: string, offset: number): string {
   return d.toISOString().slice(0, 10);
 }
 
+/** Vrai si la chaine est une date ISO yyyy-mm-dd valide. */
+export function isIsoDate(value: string | null | undefined): value is string {
+  if (!value || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const d = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === value;
+}
+
 /** Nombre de jours entre deux dates ISO, bornes incluses. null si invalide. */
 export function daysBetweenInclusive(
   start: string,
@@ -115,10 +127,16 @@ export function planDays(
   stayFor: (citySlug: string) => [number, number],
   dates: { start: string | null; end: string | null },
 ): DayPlanResult {
-  const empty: DayPlanResult = { days: [], allocation: [], unplaced: [] };
+  const empty: DayPlanResult = {
+    days: [],
+    allocation: [],
+    unplaced: [],
+    tooLong: false,
+  };
   if (!dates.start || !dates.end) return empty;
   const total = daysBetweenInclusive(dates.start, dates.end);
   if (total == null) return empty;
+  if (total > MAX_TRIP_DAYS) return { ...empty, tooLong: true };
 
   const { stops, loop } = normalizeStops(cities);
   if (stops.length === 0) return empty;
@@ -159,5 +177,6 @@ export function planDays(
     days,
     allocation: allocation.filter((a) => a.days > 0),
     unplaced: allocation.filter((a) => a.days === 0).map((a) => a.citySlug),
+    tooLong: false,
   };
 }

@@ -7,6 +7,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Voyages limités à 90 jours : au-delà, message clair dans la création, l'en-tête du voyage et le programme (un voyage de plusieurs années figeait la page). Une reconstruction ne vide plus le programme existant dans ce cas.
+- Calendrier : des dates invalides dans l'URL sont ignorées au lieu de vider les résultats.
 - Mobile : les mots très longs sans espace (écriture mandchoue dans certaines descriptions Wikipedia) sont coupés au lieu de faire déborder la page.
 - SEO : les URL canoniques, hreflang, robots.txt et le sitemap pointaient vers un domaine inexistant ; ils utilisent désormais le domaine de production. Le sitemap liste aussi les pages événements et activités.
 

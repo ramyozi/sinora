@@ -8,6 +8,10 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { useJournalStore } from "@/features/travel-journal";
 import { overlapDates } from "@/features/travel-journal/lib/trip-events";
+import {
+  MAX_TRIP_DAYS,
+  daysBetweenInclusive,
+} from "@/features/travel-journal/lib/day-plan";
 import { localizedPath } from "@/lib/navigation";
 import { fmt, formatIsoDate } from "@/lib/format";
 import { placesWithin } from "@/lib/geo";
@@ -63,7 +67,9 @@ export function NewTripForm({
 
   const baseCity = cityMap.get(base);
   const name = customName ?? fmt(n.defaultName, { city: baseCity?.name ?? "" });
-  const datesValid = Boolean(start && end && end >= start);
+  const length = start && end ? daysBetweenInclusive(start, end) : null;
+  const tooLong = length != null && length > MAX_TRIP_DAYS;
+  const datesValid = Boolean(start && end && end >= start) && !tooLong;
   const datesError = Boolean(start && end && end < start);
 
   const nearby = useMemo(
@@ -157,9 +163,11 @@ export function NewTripForm({
             />
           </label>
         </div>
-        {datesError && (
+        {(datesError || tooLong) && (
           <p className="text-accent text-xs" role="alert">
-            {n.invalidDates}
+            {datesError
+              ? n.invalidDates
+              : fmt(dict.journal.trip.tooLong, { n: MAX_TRIP_DAYS })}
           </p>
         )}
 

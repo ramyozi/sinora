@@ -11,8 +11,9 @@ import {
   type TripStatus,
 } from "@/features/travel-journal";
 import {
-  normalizeStops,
+  MAX_TRIP_DAYS,
   daysBetweenInclusive,
+  normalizeStops,
 } from "@/features/travel-journal/lib/day-plan";
 import { fmt, tripPhase } from "@/lib/format";
 import { phaseLabel, useToday } from "./trip-phase";
@@ -40,7 +41,9 @@ export function TripHeader({ trip, locale, dict, cityMap, events }: Props) {
   const [end, setEnd] = useState(trip.dates.end ?? "");
   const dirty =
     start !== (trip.dates.start ?? "") || end !== (trip.dates.end ?? "");
-  const valid = !start || !end || end >= start;
+  const length = start && end ? daysBetweenInclusive(start, end) : null;
+  const tooLong = length != null && length > MAX_TRIP_DAYS;
+  const valid = (!start || !end || end >= start) && !tooLong;
 
   const { stops, loop } = normalizeStops(trip.cities);
   const chain = [...stops, ...(loop ? [stops[0]] : [])]
@@ -156,6 +159,11 @@ export function TripHeader({ trip, locale, dict, cityMap, events }: Props) {
             </Link>
           </div>
         </form>
+        {tooLong && (
+          <p className="text-accent text-xs" role="alert">
+            {fmt(t.tooLong, { n: MAX_TRIP_DAYS })}
+          </p>
+        )}
       </div>
     </header>
   );

@@ -29,6 +29,7 @@ import { useUrlFilters } from "@/lib/url-filters";
 import { haversineKm } from "@/lib/geo";
 import { fmt, formatIsoDate } from "@/lib/format";
 import { useToday } from "@/components/trip/trip-phase";
+import { isIsoDate } from "@/features/travel-journal/lib/day-plan";
 import { EventCard } from "./event-card";
 
 interface Props {
@@ -83,8 +84,9 @@ export function EventsExplorer({
     categories: url.getList("category") as EventCategory[],
     cities: url.getList("city"),
     crowds: url.getList("crowd") as EventCrowd[],
-    from: url.get("from"),
-    to: url.get("to"),
+    // Dates invalides dans l'URL ignorees plutot que de vider les resultats.
+    from: isIsoDate(url.get("from")) ? url.get("from") : null,
+    to: isIsoDate(url.get("to")) ? url.get("to") : null,
     radiusKm: RADII.includes(radiusParam) ? radiusParam : null,
     sort: sortParam && EVENT_SORTS.includes(sortParam) ? sortParam : "date",
   };

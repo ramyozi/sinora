@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { useJournalStore, type SavedTrip } from "@/features/travel-journal";
 import {
+  MAX_TRIP_DAYS,
   daysBetweenInclusive,
   normalizeStops,
 } from "@/features/travel-journal/lib/day-plan";
@@ -64,6 +65,9 @@ export function DayPlanSection({
     days.some((d) => d.citySlug != null && !trip.cities.includes(d.citySlug));
 
   function generate() {
+    // Pas de regeneration au-dela de la duree maximale : on garderait un
+    // programme vide a la place de l'actuel.
+    if (expected != null && expected > MAX_TRIP_DAYS) return;
     const result = buildDayPlanInput(trip, cityMap, dict);
     applyDayPlan(trip.id, result.plan);
     setUnplaced(result.unplaced);
@@ -131,6 +135,10 @@ export function DayPlanSection({
         <div className="rounded-card border-border bg-surface border border-dashed p-6 text-center">
           {!hasDates ? (
             <p className="text-muted text-sm">{p.noDates}</p>
+          ) : expected != null && expected > MAX_TRIP_DAYS ? (
+            <p className="text-accent text-sm">
+              {fmt(dict.journal.trip.tooLong, { n: MAX_TRIP_DAYS })}
+            </p>
           ) : tripCities.length === 0 ? (
             <p className="text-muted text-sm">{p.noCities}</p>
           ) : (

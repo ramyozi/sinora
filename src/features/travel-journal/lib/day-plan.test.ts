@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
+  MAX_TRIP_DAYS,
   addDays,
+  isIsoDate,
   allocateStayDays,
   daysBetweenInclusive,
   normalizeStops,
@@ -133,5 +135,27 @@ describe("planDays", () => {
     });
     expect(plan.days).toHaveLength(2);
     expect(plan.unplaced).toEqual(["chengdu"]);
+  });
+});
+
+describe("bornes", () => {
+  it("refuse de generer un voyage plus long que la duree maximale", () => {
+    const plan = planDays(["pekin"], stayFor, {
+      start: "2027-01-01",
+      end: "2029-12-31",
+    });
+    expect(plan).toMatchObject({ days: [], tooLong: true });
+    const ok = planDays(["pekin"], stayFor, {
+      start: "2027-01-01",
+      end: addDays("2027-01-01", MAX_TRIP_DAYS - 1),
+    });
+    expect(ok.days).toHaveLength(MAX_TRIP_DAYS);
+  });
+
+  it("valide les dates ISO", () => {
+    expect(isIsoDate("2027-02-28")).toBe(true);
+    expect(isIsoDate("2027-02-30")).toBe(false);
+    expect(isIsoDate("abc")).toBe(false);
+    expect(isIsoDate(null)).toBe(false);
   });
 });

@@ -5,6 +5,15 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.3.0] - 2027-12-07
+
+### Ajouté
+
+- Voyage : « Partager ce voyage » produit un lien qui contient les étapes, les dates et le programme, sans passer par un serveur. Il s'ouvre en lecture seule et s'ajoute au carnet d'un clic. Notes, dépenses et budget ne sont pas partagés.
+- Agenda : abonnement à l'agenda d'une ville, ou de toute la Chine, dans Apple Calendrier, Outlook ou Google Agenda. Les événements des douze prochains mois s'y mettent à jour chaque jour.
+- Mesure d'audience sans cookie ni donnée personnelle (Vercel Web Analytics), qui respecte Do Not Track. La page de confidentialité détaille ce qui est compté.
+- Documentation du projet rangée par thème dans `docs/`.
+
 ## [3.2.0] - 2027-12-03
 
 ### Ajouté
@@ -508,7 +517,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.2.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.3.0...HEAD
+[3.3.0]: https://github.com/ramyozi/sinora/compare/v3.2.0...v3.3.0
 [3.2.0]: https://github.com/ramyozi/sinora/compare/v3.1.0...v3.2.0
 [3.1.0]: https://github.com/ramyozi/sinora/compare/v3.0.0...v3.1.0
 [3.0.0]: https://github.com/ramyozi/sinora/compare/v2.8.0...v3.0.0

@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- Photos de deux événements (Sanyuesan à Guilin, semi-marathon du lac Xianghu) : les articles Wikipedia visés n'existaient pas, d'où une image par défaut et des erreurs dans les journaux du serveur.
+
 ## [0.7.0] - 2027-03-08
 
 Huit grandes villes bien mieux couvertes en événements : Canton, Hong Kong, Suzhou, Guilin, Harbin, Hangzhou, Xiamen et Nankin.

@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- Une adresse inconnue (événement, ville, activité) répond enfin 404 au lieu de 200, et les anciennes adresses d'activités sont redirigées par le serveur (308) au lieu de l'être dans le navigateur. L'écran de chargement global, qui forçait le code 200, est remplacé par un écran propre aux pages de liste.
+
 ## [1.7.0] - 2027-08-19
 
 ### Ajouté

@@ -5,6 +5,12 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.5.2] - 2027-12-15
+
+### Modifié
+
+- Performances : l'image de partage est générée au build au lieu d'être dessinée à chaque demande, les photos de l'agenda sont lues d'un seul bloc gardé en cache un jour, et le classement des lieux n'est calculé qu'une fois.
+
 ## [3.5.1] - 2027-12-14
 
 ### Ajouté
@@ -556,7 +562,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.5.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.5.2...HEAD
+[3.5.2]: https://github.com/ramyozi/sinora/compare/v3.5.1...v3.5.2
 [3.5.1]: https://github.com/ramyozi/sinora/compare/v3.5.0...v3.5.1
 [3.5.0]: https://github.com/ramyozi/sinora/compare/v3.4.0...v3.5.0
 [3.4.0]: https://github.com/ramyozi/sinora/compare/v3.3.1...v3.4.0

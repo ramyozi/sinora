@@ -244,7 +244,9 @@
         "withoutCrowds": "不限人流",
         "withoutCities": "所有城市",
         "withoutDates": "所有日期",
-        "none": "放宽后仍无结果,请尝试重置筛选。"
+        "none": "放宽后仍无结果,请尝试重置筛选。",
+        "few": "符合条件的活动只有 {n} 个。",
+        "fewOne": "符合条件的活动只有 1 个。"
       },
       "status": {
         "ongoing": "进行中，还剩 {n} 天",

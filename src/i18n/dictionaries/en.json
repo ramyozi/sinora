@@ -244,7 +244,9 @@
         "withoutCrowds": "Any crowd",
         "withoutCities": "All cities",
         "withoutDates": "All dates",
-        "none": "None of these gives results; try resetting the filters."
+        "none": "None of these gives results; try resetting the filters.",
+        "few": "Only {n} events match these filters.",
+        "fewOne": "Only one event matches these filters."
       },
       "status": {
         "ongoing": "On now, {n} days left",

@@ -244,7 +244,9 @@
         "withoutCrowds": "Toute affluence",
         "withoutCities": "Toutes les villes",
         "withoutDates": "Toutes les dates",
-        "none": "Aucune piste ne donne de résultat, essayez de réinitialiser les filtres."
+        "none": "Aucune piste ne donne de résultat, essayez de réinitialiser les filtres.",
+        "few": "Seulement {n} événements avec ces filtres.",
+        "fewOne": "Un seul événement avec ces filtres."
       },
       "status": {
         "ongoing": "En cours, encore {n} j",

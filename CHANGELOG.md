@@ -8,6 +8,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Ajouté
 
 - Événements : les grandes fêtes du calendrier chinois (Nouvel An, Lanternes, Qingming, Bateaux-dragons, Qixi, Mi-automne, Double Neuf) sont déclinées dans chacune des 52 villes, avec leurs dates de 2026 à 2028 et une photo de la fête. Elles apparaissent sur la page ville, avec le filtre ville et dans le carnet, mais pas dans la vue nationale. Les 20 villes qui n'avaient aucun événement en comptent désormais au moins cinq.
+- Événements : quand des filtres ne laissent qu'un ou deux résultats (une ville sur un mois précis, par exemple), la liste propose sous les cartes d'élargir la période, le rayon ou la ville, avec le nombre d'événements de chaque piste. Jusqu'ici, ces pistes n'apparaissaient que pour une liste vide.
 
 ### Corrigé
 

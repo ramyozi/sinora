@@ -40,6 +40,8 @@ import { EventCard } from "./event-card";
 
 /** Cartes affichées par lot. */
 const PAGE_SIZE = 24;
+/** En dessous, la liste propose aussi des pistes pour en voir davantage. */
+const FEW_RESULTS = 3;
 
 interface Props {
   events: SinoraEvent[];
@@ -136,22 +138,24 @@ export function EventsExplorer({
       ? groupByMonth(visible, today)
       : [{ month: "", entries: visible }];
 
-  // Quand rien ne correspond : pistes d'assouplissement avec leur nombre de
-  // resultats, calcule sur le meme moteur que la liste.
-  const suggestions =
-    results.length > 0
-      ? []
-      : filterRelaxations(state, RADII)
-          .map((relaxation) => {
-            const next = applyRelaxation(state, relaxation);
-            const count = filterEntries(
-              selectOccurrences(events, today, next.from, next.to),
-              next,
-              { distanceKm },
-            ).length;
-            return { relaxation, count };
-          })
-          .filter((s) => s.count > 0);
+  // Quand la liste est vide ou presque (une ville sur un mois précis) :
+  // pistes d'assouplissement avec leur nombre de résultats, calculé sur le
+  // même moteur que la liste. Une piste n'est gardée que si elle en apporte
+  // davantage.
+  const sparse = results.length < FEW_RESULTS;
+  const suggestions = !sparse
+    ? []
+    : filterRelaxations(state, RADII)
+        .map((relaxation) => {
+          const next = applyRelaxation(state, relaxation);
+          const count = filterEntries(
+            selectOccurrences(events, today, next.from, next.to),
+            next,
+            { distanceKm },
+          ).length;
+          return { relaxation, count };
+        })
+        .filter((s) => s.count > results.length);
 
   function suggestionLabel(r: FilterRelaxation): string {
     const s = f.suggest;
@@ -191,6 +195,25 @@ export function EventsExplorer({
         return url.setMany({ from: null, to: null });
     }
   }
+
+  const suggestionChips = suggestions.length > 0 && (
+    <ul className="mt-4 flex flex-wrap justify-center gap-2">
+      {suggestions.map(({ relaxation, count }) => (
+        <li key={relaxation.kind}>
+          <button
+            type="button"
+            onClick={() => applySuggestion(relaxation)}
+            className={chip(false)}
+          >
+            {suggestionLabel(relaxation)}
+            <span className="text-muted ml-1.5">
+              {count === 1 ? f.resultsOne : fmt(f.results, { n: count })}
+            </span>
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
 
   const categories = useMemo(
     () => Array.from(new Set(events.map((e) => e.category))),
@@ -503,26 +526,7 @@ export function EventsExplorer({
               <p className="text-muted mt-1 text-sm">
                 {suggestions.length > 0 ? f.suggest.hint : f.suggest.none}
               </p>
-              {suggestions.length > 0 && (
-                <ul className="mt-4 flex flex-wrap justify-center gap-2">
-                  {suggestions.map(({ relaxation, count }) => (
-                    <li key={relaxation.kind}>
-                      <button
-                        type="button"
-                        onClick={() => applySuggestion(relaxation)}
-                        className={chip(false)}
-                      >
-                        {suggestionLabel(relaxation)}
-                        <span className="text-muted ml-1.5">
-                          {count === 1
-                            ? f.resultsOne
-                            : fmt(f.results, { n: count })}
-                        </span>
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
+              {suggestionChips}
             </>
           )}
         </div>
@@ -571,6 +575,20 @@ export function EventsExplorer({
             anchor="events-results"
             labels={dict.pagination}
           />
+          {suggestions.length > 0 && (
+            <div
+              data-testid="events-few"
+              className="rounded-card border-border bg-surface border p-6 text-center"
+            >
+              <p className="text-foreground font-medium">
+                {results.length === 1
+                  ? f.suggest.fewOne
+                  : fmt(f.suggest.few, { n: results.length })}
+              </p>
+              <p className="text-muted mt-1 text-sm">{f.suggest.hint}</p>
+              {suggestionChips}
+            </div>
+          )}
         </div>
       )}
     </div>

@@ -28,12 +28,19 @@ async function fetchCity(lat: number, lng: number): Promise<Archive> {
     timezone: "Asia/Shanghai",
   });
   for (let attempt = 0; attempt < 5; attempt++) {
-    const res = await fetch(
-      `https://archive-api.open-meteo.com/v1/archive?${params}`,
-      { headers: { "User-Agent": "Sinora/1.3 (+https://github.com/ramyozi/sinora)" } },
-    );
-    if (res.ok) return (await res.json()) as Archive;
-    console.warn(`  ${res.status}, nouvel essai dans 65 s`);
+    try {
+      const res = await fetch(
+        `https://archive-api.open-meteo.com/v1/archive?${params}`,
+        {
+          headers: { "User-Agent": "Sinora/1.3 (+https://github.com/ramyozi/sinora)" },
+          signal: AbortSignal.timeout(60_000),
+        },
+      );
+      if (res.ok) return (await res.json()) as Archive;
+      console.warn(`  HTTP ${res.status}, nouvel essai dans 65 s`);
+    } catch (error) {
+      console.warn(`  ${(error as Error).message}, nouvel essai dans 65 s`);
+    }
     await sleep(65_000);
   }
   throw new Error("archive Open-Meteo indisponible");

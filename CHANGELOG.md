@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- SEO : les URL canoniques, hreflang, robots.txt et le sitemap pointaient vers un domaine inexistant ; ils utilisent désormais le domaine de production. Le sitemap liste aussi les pages événements et activités.
+
 ## [0.3.0] - 2027-01-20
 
 Séjour en étoile : rester dans une ville et explorer autour, trouver les événements par dates et par zone, composer un voyage sans friction et l'emporter dans son agenda.

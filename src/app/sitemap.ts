@@ -2,8 +2,10 @@ import type { MetadataRoute } from "next";
 import { locales } from "@/i18n/config";
 import { getCitySlugs } from "@/data/cities";
 import { pretripModules } from "@/data/pretrip/modules";
+import { getAllEvents } from "@/data/events";
+import { getAllActivities } from "@/data/activities";
 
-const SITE_URL = "https://china.ramzibenmansour.com";
+import { SITE_URL } from "@/lib/site";
 
 // Genere une entree multilingue avec alternances hreflang pour un meme path.
 function entry(
@@ -24,7 +26,8 @@ function entry(
   }));
 }
 
-// Sitemap complet : accueil + destinations + chaque ville + planner + preparer.
+// Sitemap complet : accueil, destinations, villes, planner, evenements,
+// activites et preparation. Le carnet, propre a chaque navigateur, en est exclu.
 export default function sitemap(): MetadataRoute.Sitemap {
   const out: MetadataRoute.Sitemap = [];
   out.push(...entry("", "weekly", 1));
@@ -34,6 +37,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
   out.push(...entry("/route-planner", "weekly", 0.95));
   out.push(...entry("/events", "weekly", 0.85));
+  for (const event of getAllEvents()) {
+    out.push(...entry(`/events/${event.slug}`, "monthly", 0.6));
+  }
+  out.push(...entry("/activites", "weekly", 0.85));
+  for (const activity of getAllActivities()) {
+    out.push(...entry(`/activites/${activity.slug}`, "monthly", 0.5));
+  }
   out.push(...entry("/preparer", "weekly", 0.85));
   for (const m of pretripModules) {
     if (m.available) {

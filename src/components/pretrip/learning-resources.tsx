@@ -14,6 +14,7 @@ import type {
   ResourceType,
 } from "@/data/pretrip/resources";
 import { learningResources } from "@/data/pretrip/resources";
+import { Rail } from "@/components/ui/rail";
 
 const typeIcon: Record<ResourceType, typeof Play> = {
   youtube: Video,
@@ -68,7 +69,7 @@ export function LearningResources({ locale, dict }: Props) {
                 <Icon className="size-4 text-accent" />
                 {lr.types[type]}
               </div>
-              <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <Rail className="mt-4" item="[&>*]:w-[80%]">
                 {items.map((res) => (
                   <article
                     key={res.slug}
@@ -106,7 +107,7 @@ export function LearningResources({ locale, dict }: Props) {
                     </a>
                   </article>
                 ))}
-              </div>
+              </Rail>
             </div>
           );
         })}

@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
+- Mobile : les phrases essentielles tiennent sur une ligne chacune (caractères, pinyin et traduction à gauche, boutons Écouter et Montrer à droite), et les ressources pour apprendre défilent en carrousel. La page passe de 14 à 8 écrans de haut.
 - Mobile : sur téléphone, les activités, événements et photos d'une page ville, ainsi que les prochains événements, les destinations et les étapes de l'accueil, défilent en carrousel horizontal au lieu de s'empiler. Les chiffres clés d'une ville passent sur deux colonnes. La page de Chongqing passe de 14 à 7 écrans de haut, l'accueil de 10 à 7.
 - Mobile : les cartes d'événements et d'activités deviennent horizontales et compactes sur téléphone (vignette à gauche, titre, dates et ville). Une page d'événements passe de 16 à 7 écrans de haut, une page d'activités de 14 à 6. Rien ne change à partir de la tablette.
 

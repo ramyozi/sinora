@@ -90,49 +90,53 @@ export function PhrasesExplorer({
           {t.noResult}
         </p>
       ) : (
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-2 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
           {visible.map((phrase) => (
             <li
               key={phrase.slug}
-              className="group rounded-card border-border bg-surface flex flex-col border p-5 transition-shadow hover:shadow-sm"
+              className="group rounded-card border-border bg-surface flex items-center gap-3 border p-3 transition-shadow hover:shadow-sm sm:flex-col sm:items-stretch sm:p-5"
             >
-              <div className="flex items-start justify-between gap-3">
-                <p
-                  lang="zh-CN"
-                  className="text-foreground text-3xl font-semibold"
-                >
-                  {phrase.hanzi}
+              {/* Sur mobile, une ligne par phrase : texte à gauche, boutons
+                  à droite. Carte complète à partir de la tablette. */}
+              <div className="flex min-w-0 flex-1 flex-col">
+                <div className="flex items-start justify-between gap-3">
+                  <p
+                    lang="zh-CN"
+                    className="text-foreground text-xl font-semibold sm:text-3xl"
+                  >
+                    {phrase.hanzi}
+                  </p>
+                  <span className="bg-surface-muted text-muted mt-1 hidden shrink-0 rounded-full px-2 py-0.5 text-[11px] sm:inline">
+                    {t.categories[phrase.category]}
+                  </span>
+                </div>
+                <p className="text-accent font-mono text-xs sm:mt-1 sm:text-sm">
+                  {phrase.pinyin}
                 </p>
-                <span className="bg-surface-muted text-muted mt-1 shrink-0 rounded-full px-2 py-0.5 text-[11px]">
-                  {t.categories[phrase.category]}
-                </span>
+                <p className="text-muted mt-0.5 flex-1 text-sm sm:mt-2">
+                  {phrase.meaning[locale]}
+                </p>
               </div>
-              <p className="text-accent mt-1 font-mono text-sm">
-                {phrase.pinyin}
-              </p>
-              <p className="text-muted mt-2 flex-1 text-sm">
-                {phrase.meaning[locale]}
-              </p>
-              <div className="mt-4 flex gap-2">
+              <div className="flex shrink-0 gap-2 sm:mt-4">
                 {canSpeak && (
                   <button
                     type="button"
                     onClick={() => speakChinese(phrase.hanzi)}
-                    className="border-border text-foreground hover:bg-surface-muted inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium"
+                    className="border-border text-foreground hover:bg-surface-muted inline-flex size-10 items-center justify-center gap-1.5 rounded-full border text-xs font-medium sm:size-auto sm:px-3 sm:py-1.5"
                     aria-label={`${t.listen} : ${phrase.meaning[locale]}`}
                   >
-                    <Volume2 className="size-3.5" aria-hidden />
-                    {t.listen}
+                    <Volume2 className="size-4 sm:size-3.5" aria-hidden />
+                    <span className="hidden sm:inline">{t.listen}</span>
                   </button>
                 )}
                 <button
                   type="button"
                   onClick={() => setShown(phrase)}
-                  className="border-border text-foreground hover:bg-surface-muted inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium"
+                  className="border-border text-foreground hover:bg-surface-muted inline-flex size-10 items-center justify-center gap-1.5 rounded-full border text-xs font-medium sm:size-auto sm:px-3 sm:py-1.5"
                   aria-label={`${t.show} : ${phrase.meaning[locale]}`}
                 >
-                  <Maximize2 className="size-3.5" aria-hidden />
-                  {t.show}
+                  <Maximize2 className="size-4 sm:size-3.5" aria-hidden />
+                  <span className="hidden sm:inline">{t.show}</span>
                 </button>
               </div>
             </li>

@@ -1,6 +1,7 @@
 import { events as core } from "./dataset";
 import { eventsAdditions } from "./dataset-additions";
 import { eventsSeasonal } from "./dataset-seasonal";
+import { eventsWave2 } from "./dataset-wave2";
 import { registerEventProvider, StaticEventProvider } from "./provider";
 import type { EventOccurrence, SinoraEvent } from "./types";
 export { EVENT_SLUG_REDIRECTS } from "./redirects";
@@ -16,11 +17,13 @@ export type {
   SinoraEvent,
 } from "./types";
 
-// Catalogue complet : noyau initial, expansion M4.1 et rendez-vous saisonniers.
+// Catalogue complet : noyau initial, expansion M4.1, rendez-vous saisonniers
+// et deuxième vague des grandes villes.
 export const events: SinoraEvent[] = [
   ...core,
   ...eventsAdditions,
   ...eventsSeasonal,
+  ...eventsWave2,
 ];
 
 // Auto-enregistrement du provider statique avec le catalogue complet.

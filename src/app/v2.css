@@ -1018,3 +1018,45 @@ html[data-ui="v2"][data-season] .s-logo {
   color: #fff;
   text-decoration: underline;
 }
+
+/* Survol : tout ce qui se clique réagit sous la souris. */
+@media (hover: hover) {
+  .s-chip:not([aria-pressed="true"]):not([aria-current="true"]):not(
+      .s-on
+    ):hover {
+    border-color: var(--s-navy);
+    color: var(--s-navy);
+  }
+  .s-btn2:hover {
+    border-color: var(--s-navy);
+    background: var(--s-sb);
+  }
+  .s-seg > :not([aria-pressed="true"]):not([aria-current="page"]):hover {
+    color: var(--s-navy);
+    background: color-mix(in srgb, var(--s-card) 55%, transparent);
+  }
+  .s-ib:hover {
+    background: color-mix(in srgb, currentColor 12%, transparent);
+    border-radius: 8px;
+  }
+  .s-sign {
+    transition:
+      border-color 0.15s,
+      box-shadow 0.15s;
+  }
+  .s-sign:hover {
+    border-color: var(--s-navy);
+    box-shadow: 0 4px 14px rgba(11, 30, 59, 0.12);
+  }
+  .s-pc > img {
+    transition: transform 0.3s;
+  }
+  .s-pc:hover > img {
+    transform: scale(1.04);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .s-pc:hover > img {
+    transform: none;
+  }
+}

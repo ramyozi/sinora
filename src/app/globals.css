@@ -3,6 +3,34 @@
 /* Mode sombre piloté par la classe .dark sur <html>. */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Tailwind 4 rend aux boutons le curseur par défaut du navigateur : tout ce
+   qui réagit au clic doit montrer la main au survol. */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"],
+  [role="option"],
+  [role="menuitem"],
+  [role="switch"],
+  [role="checkbox"],
+  [role="radio"],
+  summary,
+  select:not(:disabled),
+  label:has(input:not(:disabled)),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  input[type="range"]:not(:disabled),
+  input[type="color"]:not(:disabled),
+  input[type="file"]:not(:disabled),
+  input[type="date"]:not(:disabled)::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+  }
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+}
+
 /* Palette claire - neutres chauds, accent cinabre. */
 :root {
   color-scheme: light;

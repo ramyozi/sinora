@@ -1101,6 +1101,8 @@
       "start": "Departure",
       "end": "Return",
       "saveDates": "Save dates",
+      "exportIcs": "Export to my calendar",
+      "exportHint": ".ics file for Google Calendar, Apple Calendar or Outlook",
       "daysCount": "{n} days",
       "countdown": {
         "future": "Leaving in {n} days",

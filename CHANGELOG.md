@@ -14,6 +14,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Planner : onglets « Itinéraire multi-villes » et « Ville de base ». En mode ville de base, on choisit la ville, les dates et le rayon, on voit les villes à portée et les événements de la zone, puis le voyage et son programme sont créés d'un coup.
 - Carnet : bouton « Nouveau voyage » avec le même formulaire.
 - Pages ville : raccourci « Séjourner ici et explorer autour ».
+- Export du programme vers Google Agenda, Apple Calendrier ou Outlook (fichier .ics, fuseau de la Chine) : un événement par élément horaire, une journée entière par jour et par événement épinglé.
 
 ### Modifié
 

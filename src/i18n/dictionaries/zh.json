@@ -1101,6 +1101,8 @@
       "start": "出发",
       "end": "返回",
       "saveDates": "保存日期",
+      "exportIcs": "导出到日历",
+      "exportHint": "适用于谷歌日历、苹果日历或 Outlook 的 .ics 文件",
       "daysCount": "{n} 天",
       "countdown": {
         "future": "{n} 天后出发",

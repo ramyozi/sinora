@@ -75,7 +75,13 @@ export function TripView({
   return (
     <div className="space-y-6">
       {back}
-      <TripHeader trip={trip} locale={locale} dict={dict} cityMap={cityMap} />
+      <TripHeader
+        trip={trip}
+        locale={locale}
+        dict={dict}
+        cityMap={cityMap}
+        events={events}
+      />
       <TripEventsPanel
         trip={trip}
         events={events}

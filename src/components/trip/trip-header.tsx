@@ -17,7 +17,8 @@ import {
 import { fmt, tripPhase } from "@/lib/format";
 import { phaseLabel, useToday } from "./trip-phase";
 import { buildResumeUrl } from "@/components/journal/trip-urls";
-import type { TripCity } from "./build-plan";
+import type { TripCity, TripEvent } from "./build-plan";
+import { TripExportButton } from "./trip-export-button";
 
 const STATUSES: TripStatus[] = ["planning", "ongoing", "completed", "archived"];
 
@@ -26,9 +27,10 @@ interface Props {
   locale: Locale;
   dict: Dictionary;
   cityMap: Map<string, TripCity>;
+  events: TripEvent[];
 }
 
-export function TripHeader({ trip, locale, dict, cityMap }: Props) {
+export function TripHeader({ trip, locale, dict, cityMap, events }: Props) {
   const t = dict.journal.trip;
   const updateTripDates = useJournalStore((s) => s.updateTripDates);
   const setTripStatus = useJournalStore((s) => s.setTripStatus);
@@ -138,13 +140,21 @@ export function TripHeader({ trip, locale, dict, cityMap }: Props) {
               {t.saveDates}
             </button>
           )}
-          <Link
-            href={buildResumeUrl(trip, locale)}
-            className="border-border text-foreground hover:border-accent/40 hover:text-accent ml-auto inline-flex h-10 items-center gap-2 rounded-lg border px-4 text-sm font-medium transition-colors"
-          >
-            <Route className="size-4" />
-            {t.resumePlanner}
-          </Link>
+          <div className="ml-auto flex flex-wrap items-center gap-2">
+            <TripExportButton
+              trip={trip}
+              events={events}
+              cityMap={cityMap}
+              dict={dict}
+            />
+            <Link
+              href={buildResumeUrl(trip, locale)}
+              className="border-border text-foreground hover:border-accent/40 hover:text-accent inline-flex h-10 items-center gap-2 rounded-lg border px-4 text-sm font-medium transition-colors"
+            >
+              <Route className="size-4" />
+              {t.resumePlanner}
+            </Link>
+          </div>
         </form>
       </div>
     </header>

@@ -1551,5 +1551,18 @@
       ],
       "updated": "Dernière mise à jour : février 2027"
     }
+  },
+  "offline": {
+    "banner": "Hors ligne : seules les pages enregistrées sur cet appareil sont disponibles.",
+    "prepare": {
+      "button": "Préparer pour le hors ligne",
+      "hint": "Enregistre ce voyage, ses villes, ses événements et ses activités sur cet appareil, avec leurs photos.",
+      "progress": "Préparation : {done} sur {total}",
+      "ready": "Disponible hors ligne",
+      "details": "Enregistré le {date}, {size}",
+      "update": "Mettre à jour",
+      "failed": "{n} éléments n'ont pas pu être enregistrés.",
+      "unsupported": "Ce navigateur ne permet pas la consultation hors ligne."
+    }
   }
 }

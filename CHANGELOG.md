@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Hors ligne : Sinora s'installe comme une application et reste consultable sans réseau. Les pages visitées sont gardées sur l'appareil, et le bouton « Préparer pour le hors ligne » d'un voyage enregistre d'un coup le voyage, ses villes, ses événements et ses activités, avec leurs photos. Un bandeau signale l'absence de réseau, et une page dédiée remplace les pages non enregistrées.
+
 ### Modifié
 
 - Événements : chaque fiche porte désormais un titre Wikipedia explicite pour sa photo (52 fiches complétées), et un test l'exige.

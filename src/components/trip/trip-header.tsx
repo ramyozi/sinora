@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { CalendarDays, MapPin, Route } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -20,6 +20,8 @@ import { phaseLabel, useToday } from "./trip-phase";
 import { buildResumeUrl } from "@/components/journal/trip-urls";
 import type { TripCity, TripEvent } from "./build-plan";
 import { TripExportButton } from "./trip-export-button";
+import { OfflinePrepare } from "@/features/offline/offline-prepare";
+import { tripOfflineUrls } from "@/features/offline/trip-urls";
 
 const STATUSES: TripStatus[] = ["planning", "ongoing", "completed", "archived"];
 
@@ -36,6 +38,27 @@ export function TripHeader({ trip, locale, dict, cityMap, events }: Props) {
   const updateTripDates = useJournalStore((s) => s.updateTripDates);
   const setTripStatus = useJournalStore((s) => s.setTripStatus);
   const today = useToday();
+  const days = useJournalStore((s) => s.days);
+  const dayItems = useJournalStore((s) => s.dayItems);
+  const offlineUrls = useMemo(() => {
+    const dayIds = new Set(
+      days.filter((d) => d.tripId === trip.id).map((d) => d.id),
+    );
+    const refs = dayItems
+      .filter((i) => dayIds.has(i.dayId) && i.ref)
+      .map((i) => i.ref!);
+    const { start, end } = trip.dates;
+    const cityEventSlugs = events
+      .filter(
+        (e) =>
+          trip.cities.includes(e.citySlug) &&
+          (!start ||
+            !end ||
+            e.occurrences.some((o) => o.start <= end && o.end >= start)),
+      )
+      .map((e) => e.slug);
+    return tripOfflineUrls({ locale, trip, cityEventSlugs, refs });
+  }, [days, dayItems, events, locale, trip]);
 
   const [start, setStart] = useState(trip.dates.start ?? "");
   const [end, setEnd] = useState(trip.dates.end ?? "");
@@ -143,7 +166,13 @@ export function TripHeader({ trip, locale, dict, cityMap, events }: Props) {
               {t.saveDates}
             </button>
           )}
-          <div className="ml-auto flex flex-wrap items-center gap-2">
+          <div className="ml-auto flex flex-wrap items-start gap-2">
+            <OfflinePrepare
+              tripId={trip.id}
+              urls={offlineUrls}
+              locale={locale}
+              dict={dict}
+            />
             <TripExportButton
               trip={trip}
               events={events}

@@ -28,15 +28,25 @@ const nextConfig: NextConfig = {
   // Cache CDN des ressources relayées : Vercel ne met en cache une réécriture
   // externe que si on le lui demande.
   async headers() {
-    return MEDIA_PROXIES.filter((p) => p.via !== "route").map(
-      ({ path, cdnMaxAge }) => ({
-        source: `${path}:path*`,
-        headers: [
-          { key: "x-vercel-enable-rewrite-caching", value: "1" },
-          { key: "CDN-Cache-Control", value: `max-age=${cdnMaxAge}` },
-        ],
-      }),
-    );
+    const serviceWorker = {
+      source: "/sw.js",
+      headers: [
+        { key: "Cache-Control", value: "no-cache" },
+        { key: "Content-Type", value: "application/javascript; charset=utf-8" },
+      ],
+    };
+    return [
+      serviceWorker,
+      ...MEDIA_PROXIES.filter((p) => p.via !== "route").map(
+        ({ path, cdnMaxAge }) => ({
+          source: `${path}:path*`,
+          headers: [
+            { key: "x-vercel-enable-rewrite-caching", value: "1" },
+            { key: "CDN-Cache-Control", value: `max-age=${cdnMaxAge}` },
+          ],
+        }),
+      ),
+    ];
   },
   images: {
     formats: ["image/avif", "image/webp"],

@@ -1551,5 +1551,18 @@
       ],
       "updated": "Last updated: February 2027"
     }
+  },
+  "offline": {
+    "banner": "Offline: only pages saved on this device are available.",
+    "prepare": {
+      "button": "Prepare for offline",
+      "hint": "Saves this trip, its cities, events and activities on this device, with their photos.",
+      "progress": "Preparing: {done} of {total}",
+      "ready": "Available offline",
+      "details": "Saved on {date}, {size}",
+      "update": "Update",
+      "failed": "{n} items couldn't be saved.",
+      "unsupported": "This browser doesn't support offline viewing."
+    }
   }
 }

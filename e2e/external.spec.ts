@@ -48,13 +48,19 @@ test("la carte charge son style par le domaine du site", async ({ page }) => {
   expect(response.headers()["content-type"]).toContain("json");
 });
 
-test("affiche un message si la carte ne peut pas se charger", async ({
-  page,
-}) => {
-  await page.route("**/media/map/**", (route) => route.abort());
-  await page.goto("/fr/destinations/pekin");
-  await page.mouse.wheel(0, 3000);
-  await expect(
-    page.getByRole("status").filter({ hasText: "La carte ne se charge pas" }),
-  ).toBeVisible({ timeout: 20000 });
+test.describe("carte indisponible", () => {
+  // Le service worker relaierait les requêtes de la carte hors de portée de
+  // page.route : on le désactive pour simuler la panne.
+  test.use({ serviceWorkers: "block" });
+
+  test("affiche un message si la carte ne peut pas se charger", async ({
+    page,
+  }) => {
+    await page.route("**/media/map/**", (route) => route.abort());
+    await page.goto("/fr/destinations/pekin");
+    await page.mouse.wheel(0, 3000);
+    await expect(
+      page.getByRole("status").filter({ hasText: "La carte ne se charge pas" }),
+    ).toBeVisible({ timeout: 20000 });
+  });
 });

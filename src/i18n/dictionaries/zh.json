@@ -1551,5 +1551,18 @@
       ],
       "updated": "最后更新:2027 年 2 月"
     }
+  },
+  "offline": {
+    "banner": "离线状态:仅可查看已保存在本设备上的页面。",
+    "prepare": {
+      "button": "准备离线使用",
+      "hint": "将此行程及其城市、活动、景点和照片保存到本设备。",
+      "progress": "准备中:{done} / {total}",
+      "ready": "可离线查看",
+      "details": "保存于 {date},{size}",
+      "update": "更新",
+      "failed": "有 {n} 项未能保存。",
+      "unsupported": "此浏览器不支持离线查看。"
+    }
   }
 }

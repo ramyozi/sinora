@@ -9,6 +9,7 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ThemeScript } from "@/components/layout/theme-script";
 import { SITE_URL } from "@/lib/site";
+import { OfflineStatus } from "@/features/offline/offline-status";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({
@@ -87,6 +88,7 @@ export default async function LocaleLayout({
     >
       <body className="flex min-h-dvh flex-col font-sans">
         <ThemeScript />
+        <OfflineStatus dict={dict} />
         <Header locale={locale} dict={dict} />
         <main className="flex-1">{children}</main>
         <Footer locale={locale} dict={dict} />

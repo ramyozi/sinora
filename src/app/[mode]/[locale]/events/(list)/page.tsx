@@ -11,7 +11,7 @@ import {
   type SinoraEvent,
 } from "@/data/events";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
-import { resolveEventImage } from "@/lib/event-image";
+import { getEventImageMap } from "@/lib/event-image";
 import { Container } from "@/components/ui/container";
 import { V2EventsExplorer } from "@/components/v2/events/events-explorer";
 import { getListView } from "@/lib/list-view/views.server";
@@ -127,13 +127,9 @@ export default async function EventsPage({
   );
 
   // Photo choisie, sinon article Wikipédia, sinon ville hôte.
-  const images = await Promise.all(
-    entries.map(({ event }) =>
-      resolveEventImage(event, cityBySlug[event.citySlug]?.wikiTitle),
-    ),
-  );
+  const imageMap = await getEventImageMap();
   const imageBySlug: Record<string, WikiLeadImage | null> = Object.fromEntries(
-    entries.map(({ event }, i) => [event.slug, images[i] ?? null]),
+    entries.map(({ event }) => [event.slug, imageMap[event.slug] ?? null]),
   );
 
   if ((await uiOf(params)) === "v2") {

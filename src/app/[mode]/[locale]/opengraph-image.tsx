@@ -1,12 +1,21 @@
 import { ImageResponse } from "next/og";
-import { isLocale } from "@/i18n/config";
+import { isLocale, locales } from "@/i18n/config";
+import { MODE_SEGMENTS } from "@/lib/render-mode";
 import { getDictionary } from "@/i18n/dictionaries";
 
 export const alt = "Sinora";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-// Image Open Graph generee a la volee : titre + tagline + branding.
+// Générée au build pour chaque langue et chaque mode : sans ça, chaque robot
+// de réseau social qui la demande relançait le dessin de l'image.
+export function generateStaticParams() {
+  return MODE_SEGMENTS.flatMap((mode) =>
+    locales.map((locale) => ({ mode, locale })),
+  );
+}
+
+// Image Open Graph : titre, accroche et marque.
 // Une par locale, en fallback de l'image dynamique d'une page enfant.
 export default async function OpengraphImage({
   params,

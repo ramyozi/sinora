@@ -1,5 +1,7 @@
 import "server-only";
-import type { SinoraEvent } from "@/data/events";
+import { unstable_cache } from "next/cache";
+import { getAllCities } from "@/data/cities";
+import { getAllEvents, type SinoraEvent } from "@/data/events";
 import {
   getWikiLeadImage,
   imageFromUrl,
@@ -33,3 +35,30 @@ export function commonsPage(url: string): string {
   const match = url.match(/Special:FilePath\/([^?#]+)/i);
   return match ? `https://commons.wikimedia.org/wiki/File:${match[1]}` : url;
 }
+
+// L'agenda montre près d'un millier d'événements et d'éditions : chercher
+// leur photo une par une faisait autant de lectures du cache à chaque
+// visite. La carte complète est gardée en un seul bloc pendant un jour.
+// La clé suit la liste des événements, pour repartir à zéro après un ajout.
+const allEvents = getAllEvents({ editions: true });
+const eventsKey = String(
+  allEvents.reduce(
+    (h, e) => (h * 31 + e.slug.length + e.slug.charCodeAt(0)) >>> 0,
+    allEvents.length,
+  ),
+);
+
+/** Photo de chaque événement (éditions comprises), par slug. */
+export const getEventImageMap = unstable_cache(
+  async (): Promise<Record<string, WikiLeadImage | null>> => {
+    const hosts = new Map(getAllCities().map((c) => [c.slug, c.wikiTitle]));
+    const images = await Promise.all(
+      allEvents.map((e) => resolveEventImage(e, hosts.get(e.citySlug))),
+    );
+    return Object.fromEntries(
+      allEvents.map((e, i) => [e.slug, images[i] ?? null]),
+    );
+  },
+  ["event-image-map", eventsKey],
+  { revalidate: 60 * 60 * 24, tags: ["wiki-image"] },
+);

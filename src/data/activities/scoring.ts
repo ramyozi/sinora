@@ -67,7 +67,19 @@ export function computeEditorialScore(activity: Activity): number {
 }
 
 // Tri par score editorial decroissant. Stable sur le slug en cas d'egalite.
+// Le catalogue ne change pas pendant la vie du serveur : le classement de la
+// liste complète est calculé une fois au lieu de l'être à chaque visite.
+const rankedCache = new WeakMap<Activity[], Activity[]>();
+
 export function sortByEditorialScore(activities: Activity[]): Activity[] {
+  const cached = rankedCache.get(activities);
+  if (cached) return [...cached];
+  const ranked = rankActivities(activities);
+  rankedCache.set(activities, ranked);
+  return [...ranked];
+}
+
+function rankActivities(activities: Activity[]): Activity[] {
   return [...activities].sort((a, b) => {
     const diff = computeEditorialScore(b) - computeEditorialScore(a);
     if (Math.abs(diff) > 0.01) return diff;
@@ -76,7 +88,10 @@ export function sortByEditorialScore(activities: Activity[]): Activity[] {
 }
 
 // Selectionne les meilleures activites "coups de coeur" pour la mise en avant.
-export function pickFeatured(activities: Activity[], count: number): Activity[] {
+export function pickFeatured(
+  activities: Activity[],
+  count: number,
+): Activity[] {
   return sortByEditorialScore(activities).slice(0, count);
 }
 

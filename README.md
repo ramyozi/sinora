@@ -68,19 +68,19 @@ src/
   lib/                Utilitaires (relais média, cartes, navigation...)
 public/sw.js          Service worker du mode hors ligne
 e2e/                  Tests Playwright
-docs/                 Architecture, décisions (ADR), feuille de route
+docs/                 Documentation (guides, workflows, données, architecture)
 ```
 
 ## Documentation
 
-- [Contribuer : branches, versions, correctifs urgents](CONTRIBUTING.md)
-- [Changelog](CHANGELOG.md)
-- [Feuille de route](docs/ROADMAP.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Couche API](docs/ARCHITECTURE-API.md)
-- [Décisions d'architecture (ADR)](docs/adr)
-- [Audit UX et CTA](docs/UX-AUDIT.md)
-- [Veille technique : APIs et données](docs/RECHERCHE-TECHNIQUE.md)
+Tout est dans [docs/](docs/README.md), rangé par thème :
+
+- [Développement local](docs/guides/developpement.md), [tests](docs/guides/tests.md) et [publication](docs/guides/publication.md)
+- [Workflows GitHub](docs/automatisation/workflows.md) : à quoi sert chaque action et comment la lancer
+- [Données](docs/donnees/README.md) : villes, lieux, événements, photos et leur mise à jour
+- [Architecture](docs/architecture/architecture.md), [couche API](docs/architecture/couche-api.md) et [décisions](docs/architecture/adr)
+- [Feuille de route](docs/projet/feuille-de-route.md)
+- [Contribuer : branches, versions, correctifs urgents](CONTRIBUTING.md) et [changelog](CHANGELOG.md)
 
 ## Licence
 

@@ -1,0 +1,70 @@
+# Développement local
+
+## Installer et lancer
+
+Il faut Node 24 et pnpm 9.
+
+```bash
+pnpm install
+pnpm dev          # http://localhost:3000, la racine redirige vers /fr, /en ou /zh
+```
+
+`pnpm dev` et `pnpm build` copient d'abord le worker de MapLibre dans `public/maplibre/` (`scripts/copy-maplibre-worker.mjs`). Ce dossier suit la version installée : inutile d'y toucher.
+
+Pour tester comme en production :
+
+```bash
+pnpm build
+pnpm start        # http://localhost:3000
+```
+
+Aucune variable d'environnement n'est obligatoire. `NEXT_PUBLIC_SITE_URL` fixe l'adresse utilisée pour les liens absolus (sitemap, aperçus de partage) ; par défaut c'est `https://sinora.ramzibenmansour.com`.
+
+Le build réécrit parfois `AGENTS.md` : si `git status` le montre modifié sans raison, `git checkout AGENTS.md`.
+
+## Structure
+
+```
+src/
+  app/[locale]/       pages par langue (fr, en, zh)
+  app/api/            routes d'API (bascule d'interface, etc.)
+  app/media/          relais des images Wikimedia (accès depuis la Chine)
+  components/v2/      nouvelle interface
+  components/…        composants partagés et ancienne interface (figée)
+  data/               villes, événements, lieux, trajets, phrases, avec leurs tests
+  features/           carnet de voyage (store, migrations), hors ligne, préparation
+  services/           API externes et pipeline des lieux
+  i18n/dictionaries/  textes fr.json, en.json, zh.json
+  lib/                utilitaires (cartes, navigation, formats, vues de liste)
+  proxy.ts            choix de l'interface selon le cookie ou ?ui=
+public/sw.js          service worker (consultation hors ligne)
+scripts/              scripts de données et de vérification
+e2e/                  parcours Playwright
+.github/workflows/    actions GitHub (voir docs/automatisation)
+```
+
+## Les deux interfaces
+
+Depuis la 3.0.0, la nouvelle interface (v2) est servie à tous. L'ancienne (v1) reste accessible pour montrer le point de départ du projet :
+
+- dans le menu, rubrique des réglages, lien vers l'ancienne interface ;
+- ou avec `?ui=v1` dans l'adresse (`?ui=v2` pour revenir) ;
+- le choix est gardé dans le cookie `sinora-ui` (valeur `v1`, sinon nouvelle interface).
+
+L'ancienne interface est figée : on n'y touche plus (règles détaillées dans [CONTRIBUTING](../../CONTRIBUTING.md#ancienne-interface)).
+
+## Vues de liste
+
+Les villes, l'agenda et les lieux s'affichent de plusieurs façons (liste, grille, compacte, carte ou calendrier). Le dernier choix est gardé dans un cookie `sinora-view-<liste>`. Par défaut : carte pour les villes, liste pour le reste. La définition est dans `src/lib/list-view/views.ts`.
+
+## Textes et langues
+
+Chaque texte affiché existe en trois langues dans `src/i18n/dictionaries/{fr,en,zh}.json`, avec les mêmes clés. Quand j'ajoute un texte, je l'ajoute dans les trois fichiers. Les données (villes, événements, lieux) portent leurs propres traductions sous la forme `{ fr, en, zh }`.
+
+## Carnet de voyage
+
+Le carnet vit dans le `localStorage` du navigateur, sans compte ni serveur. Toute modification de la forme des données stockées demande une migration (voir [CONTRIBUTING](../../CONTRIBUTING.md#données-du-carnet)).
+
+## Typographie
+
+Pas de tiret cadratin dans le dépôt. `pnpm check:typography` le vérifie, la CI aussi. `node scripts/purge-em-dashes.mjs` les remplace partout si besoin.

@@ -34,7 +34,7 @@ Chaque version apporte des bugs, qu'on les ait vus venir ou non. Le planning en 
 
 - **Un quart du temps de chaque version est réservé** aux correctifs. Une version planifiée sur quatre semaines n'en remplit que trois en fonctionnalités.
 - **Une semaine de stabilisation suit chaque release.** Pendant cette semaine, les nouveautés restent sur `dev` et l'attention va aux retours de production. Chaque release a son milestone de correctifs (`v0.9.x - Correctifs`, `v1.0.x - Correctifs`).
-- **Un bug urgent part en production dans la journée** par la procédure de correctif urgent de [CONTRIBUTING.md](../CONTRIBUTING.md#correctif-urgent) : branche `hotfix/` depuis `main`, release correctif `X.Y.Z` mise en production automatiquement, puis `dev` rebasée sur `main`.
+- **Un bug urgent part en production dans la journée** par la procédure de correctif urgent de [CONTRIBUTING.md](../../CONTRIBUTING.md#correctif-urgent) : branche `hotfix/` depuis `main`, release correctif `X.Y.Z` mise en production automatiquement, puis `dev` rebasée sur `main`.
 - **Un bug non urgent** suit le cycle normal et part avec la mineure suivante.
 - **Gel avant la 1.0.0** : la dernière semaine avant la release, seuls les correctifs entrent sur `dev`.
 
@@ -93,4 +93,4 @@ Même règle qu'après la 0.9.0 : surveillance, correctifs urgents, aucune nouve
 | 10 mai 2027 | Release 1.0.0 |
 | à partir du 10 mai | Stabilisation 1.0.x |
 
-Chaque version suit le workflow décrit dans [CONTRIBUTING.md](../CONTRIBUTING.md) : une issue par sujet, PR vers `dev`, recette sur `main`, mise en production de la version mineure sur `prod`.
+Chaque version suit le workflow décrit dans [CONTRIBUTING.md](../../CONTRIBUTING.md) : une issue par sujet, PR vers `dev`, recette sur `main`, mise en production de la version mineure sur `prod`.

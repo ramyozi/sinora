@@ -32,7 +32,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-02-17", end: "2026-02-22" },
-      { start: "2027-02-06", end: "2027-02-11" },
+      { start: "2027-02-06", end: "2027-02-11", estimated: true },
     ],
     niche: ["spiritual"],
     popularityScore: 55,
@@ -55,7 +55,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Beijing Music Festival",
     occurrences: [
       { start: "2026-10-10", end: "2026-10-30" },
-      { start: "2027-10-09", end: "2027-10-29" },
+      { start: "2027-10-09", end: "2027-10-29", estimated: true },
     ],
     niche: ["nightlife"],
     isVerified: true,
@@ -77,8 +77,8 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     wikiTitle: "Beijing Marathon",
     occurrences: [
-      { start: "2026-11-01", end: "2026-11-01" },
-      { start: "2027-10-31", end: "2027-10-31" },
+      { start: "2026-10-18", end: "2026-10-18" },
+      { start: "2027-10-17", end: "2027-10-17", estimated: true },
     ],
     niche: ["nature"],
     isVerified: true,
@@ -100,7 +100,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-08-15", end: "2026-08-17" },
-      { start: "2027-08-14", end: "2027-08-16" },
+      { start: "2027-08-14", end: "2027-08-16", estimated: true },
     ],
     niche: ["otaku"],
     popularityScore: 65,
@@ -124,7 +124,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-05-01", end: "2026-05-03" },
-      { start: "2027-05-01", end: "2027-05-03" },
+      { start: "2027-05-01", end: "2027-05-03", estimated: true },
     ],
     niche: ["otaku"],
     isVerified: true,
@@ -147,7 +147,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "ChinaJoy",
     occurrences: [
       { start: "2026-07-30", end: "2026-08-02" },
-      { start: "2027-07-29", end: "2027-08-01" },
+      { start: "2027-07-29", end: "2027-08-01", estimated: true },
     ],
     niche: ["otaku", "nightlife"],
     isVerified: true,
@@ -169,7 +169,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-09-18", end: "2026-09-20" },
-      { start: "2027-09-17", end: "2027-09-19" },
+      { start: "2027-09-17", end: "2027-09-19", estimated: true },
     ],
     niche: ["nightlife"],
     popularityScore: 68,
@@ -190,7 +190,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-11-12", end: "2026-11-15" },
-      { start: "2027-11-11", end: "2027-11-14" },
+      { start: "2027-11-11", end: "2027-11-14", estimated: true },
     ],
     niche: ["art"],
     isVerified: true,
@@ -212,8 +212,8 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     wikiTitle: "Shanghai Marathon",
     occurrences: [
-      { start: "2026-11-29", end: "2026-11-29" },
-      { start: "2027-11-28", end: "2027-11-28" },
+      { start: "2026-12-06", end: "2026-12-06" },
+      { start: "2027-12-05", end: "2027-12-05", estimated: true },
     ],
     niche: ["nature"],
     isVerified: true,
@@ -235,7 +235,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-09-25", end: "2026-09-30" },
-      { start: "2027-09-14", end: "2027-09-19" },
+      { start: "2027-09-14", end: "2027-09-19", estimated: true },
     ],
     niche: ["spiritual", "photography"],
     popularityScore: 70,
@@ -258,7 +258,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-02-15", end: "2026-03-10" },
-      { start: "2027-02-04", end: "2027-02-28" },
+      { start: "2027-02-04", end: "2027-02-28", estimated: true },
     ],
     niche: ["photography"],
     popularityScore: 72,
@@ -281,7 +281,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-07-11", end: "2026-07-13" },
-      { start: "2027-07-10", end: "2027-07-12" },
+      { start: "2027-07-10", end: "2027-07-12", estimated: true },
     ],
     niche: ["otaku"],
     popularityScore: 88,
@@ -302,7 +302,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-09-08", end: "2026-09-14" },
-      { start: "2027-09-07", end: "2027-09-13" },
+      { start: "2027-09-07", end: "2027-09-13", estimated: true },
     ],
     niche: ["food-hunter"],
     popularityScore: 80,
@@ -327,8 +327,8 @@ export const eventsAdditions: SinoraEvent[] = [
     occurrences: [
       { start: "2026-04-15", end: "2026-05-05" },
       { start: "2026-10-15", end: "2026-11-04" },
-      { start: "2027-04-15", end: "2027-05-05" },
-      { start: "2027-10-15", end: "2027-11-04" },
+      { start: "2027-04-15", end: "2027-05-05", estimated: true },
+      { start: "2027-10-15", end: "2027-11-04", estimated: true },
     ],
     isVerified: true,
     popularityScore: 90,
@@ -349,7 +349,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-11-20", end: "2026-11-30" },
-      { start: "2027-11-19", end: "2027-11-29" },
+      { start: "2027-11-19", end: "2027-11-29", estimated: true },
     ],
     niche: ["art"],
     popularityScore: 50,
@@ -372,7 +372,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-08-06", end: "2026-08-20" },
-      { start: "2027-08-06", end: "2027-08-20" },
+      { start: "2027-08-06", end: "2027-08-20", estimated: true },
     ],
     isVerified: true,
     popularityScore: 70,
@@ -395,7 +395,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-03-25", end: "2026-04-05" },
-      { start: "2027-03-25", end: "2027-04-05" },
+      { start: "2027-03-25", end: "2027-04-05", estimated: true },
     ],
     niche: ["food-hunter", "nature"],
     popularityScore: 72,
@@ -416,7 +416,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-09-25", end: "2026-10-08" },
-      { start: "2027-09-14", end: "2027-09-27" },
+      { start: "2027-09-14", end: "2027-09-27", estimated: true },
     ],
     niche: ["nature", "spiritual"],
     popularityScore: 60,
@@ -439,7 +439,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-04-21", end: "2026-04-27" },
-      { start: "2027-04-21", end: "2027-04-27" },
+      { start: "2027-04-21", end: "2027-04-27", estimated: true },
     ],
     niche: ["spiritual", "photography"],
     popularityScore: 65,
@@ -461,7 +461,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Torch Festival",
     occurrences: [
       { start: "2026-08-06", end: "2026-08-08" },
-      { start: "2027-07-27", end: "2027-07-29" },
+      { start: "2027-07-27", end: "2027-07-29", estimated: true },
     ],
     niche: ["spiritual"],
     isVerified: true,
@@ -484,7 +484,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-04-13", end: "2026-04-15" },
-      { start: "2027-04-13", end: "2027-04-15" },
+      { start: "2027-04-13", end: "2027-04-15", estimated: true },
     ],
     niche: ["spiritual", "photography"],
     popularityScore: 55,
@@ -507,7 +507,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-04-01", end: "2026-11-30" },
-      { start: "2027-04-01", end: "2027-11-30" },
+      { start: "2027-04-01", end: "2027-11-30", estimated: true },
     ],
     niche: ["art", "photography"],
     isVerified: true,
@@ -531,7 +531,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-09-15", end: "2026-09-22" },
-      { start: "2027-09-14", end: "2027-09-21" },
+      { start: "2027-09-14", end: "2027-09-21", estimated: true },
     ],
     niche: ["art"],
     popularityScore: 60,
@@ -555,7 +555,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Xiamen International Marathon",
     occurrences: [
       { start: "2026-01-04", end: "2026-01-04" },
-      { start: "2027-01-03", end: "2027-01-03" },
+      { start: "2027-01-03", end: "2027-01-03", estimated: true },
     ],
     isVerified: true,
     popularityScore: 78,
@@ -578,7 +578,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-08-15", end: "2026-08-23" },
-      { start: "2027-08-14", end: "2027-08-22" },
+      { start: "2027-08-14", end: "2027-08-22", estimated: true },
     ],
     niche: ["nature"],
     popularityScore: 70,
@@ -601,7 +601,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-02-25", end: "2026-03-15" },
-      { start: "2027-02-25", end: "2027-03-15" },
+      { start: "2027-02-25", end: "2027-03-15", estimated: true },
     ],
     niche: ["nature", "photography"],
     popularityScore: 68,
@@ -624,7 +624,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-03-15", end: "2026-04-05" },
-      { start: "2027-03-15", end: "2027-04-05" },
+      { start: "2027-03-15", end: "2027-04-05", estimated: true },
     ],
     niche: ["nature", "photography"],
     isVerified: true,
@@ -648,7 +648,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-10-29", end: "2026-11-02" },
-      { start: "2027-10-28", end: "2027-11-01" },
+      { start: "2027-10-28", end: "2027-11-01", estimated: true },
     ],
     niche: ["spiritual", "photography"],
     popularityScore: 60,
@@ -671,7 +671,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-09-15", end: "2026-09-30" },
-      { start: "2027-09-14", end: "2027-09-29" },
+      { start: "2027-09-14", end: "2027-09-29", estimated: true },
     ],
     niche: ["spiritual", "art"],
     popularityScore: 65,
@@ -694,7 +694,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-03-20", end: "2026-03-21" },
-      { start: "2027-03-10", end: "2027-03-11" },
+      { start: "2027-03-10", end: "2027-03-11", estimated: true },
     ],
     niche: ["spiritual"],
     popularityScore: 85,
@@ -715,7 +715,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-01-04", end: "2026-12-27" },
-      { start: "2027-01-03", end: "2027-12-26" },
+      { start: "2027-01-03", end: "2027-12-26", estimated: true },
     ],
     niche: ["food-hunter", "photography"],
     popularityScore: 70,
@@ -738,7 +738,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-08-20", end: "2026-08-30" },
-      { start: "2027-08-19", end: "2027-08-29" },
+      { start: "2027-08-19", end: "2027-08-29", estimated: true },
     ],
     niche: ["food-hunter", "halal"] as string[],
     popularityScore: 55,
@@ -762,7 +762,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Naadam",
     occurrences: [
       { start: "2026-07-11", end: "2026-07-15" },
-      { start: "2027-07-11", end: "2027-07-15" },
+      { start: "2027-07-11", end: "2027-07-15", estimated: true },
     ],
     niche: ["spiritual", "photography"],
     isVerified: true,
@@ -786,7 +786,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-05-31", end: "2026-05-31" },
-      { start: "2027-05-30", end: "2027-05-30" },
+      { start: "2027-05-30", end: "2027-05-30", estimated: true },
     ],
     niche: ["nature"],
     popularityScore: 65,
@@ -807,7 +807,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-07-24", end: "2026-08-31" },
-      { start: "2027-07-23", end: "2027-08-31" },
+      { start: "2027-07-23", end: "2027-08-31", estimated: true },
     ],
     niche: ["nightlife"],
     popularityScore: 55,
@@ -832,7 +832,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 5,
     occurrences: [
       { start: "2026-07-20", end: "2026-07-27" },
-      { start: "2027-07-19", end: "2027-07-26" },
+      { start: "2027-07-19", end: "2027-07-26", estimated: true },
     ],
     niche: ["spiritual"],
     popularityScore: 60,
@@ -855,7 +855,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-10-01", end: "2026-12-15" },
-      { start: "2027-10-01", end: "2027-12-15" },
+      { start: "2027-10-01", end: "2027-12-15", estimated: true },
     ],
     niche: ["photography", "nature"],
     popularityScore: 65,
@@ -880,7 +880,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-09-19", end: "2026-09-25" },
-      { start: "2027-09-19", end: "2027-09-25" },
+      { start: "2027-09-19", end: "2027-09-25", estimated: true },
     ],
     niche: ["photography", "art"],
     isVerified: true,
@@ -904,7 +904,7 @@ export const eventsAdditions: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-09-06", end: "2026-09-11" },
-      { start: "2027-09-06", end: "2027-09-11" },
+      { start: "2027-09-06", end: "2027-09-11", estimated: true },
     ],
     niche: ["nature"],
     popularityScore: 55,
@@ -929,7 +929,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Macau Grand Prix",
     occurrences: [
       { start: "2026-11-19", end: "2026-11-22" },
-      { start: "2027-11-18", end: "2027-11-21" },
+      { start: "2027-11-18", end: "2027-11-21", estimated: true },
     ],
     niche: ["nightlife"],
     isVerified: true,
@@ -954,7 +954,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Art Basel",
     occurrences: [
       { start: "2026-03-26", end: "2026-03-30" },
-      { start: "2027-03-25", end: "2027-03-29" },
+      { start: "2027-03-25", end: "2027-03-29", estimated: true },
     ],
     niche: ["art"],
     isVerified: true,
@@ -977,7 +977,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Clockenflap",
     occurrences: [
       { start: "2026-12-04", end: "2026-12-06" },
-      { start: "2027-12-03", end: "2027-12-05" },
+      { start: "2027-12-03", end: "2027-12-05", estimated: true },
     ],
     niche: ["nightlife"],
     isVerified: true,

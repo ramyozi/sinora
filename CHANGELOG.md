@@ -5,7 +5,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Catalogue enrichi de 18 rendez-vous saisonniers et culturels, datés d'après les annonces officielles : saison des glaces et lanternes de glace de Longqingxia, cerisiers de Yuyuantan, festivals du film et du livre, fleurs de pêcher de Pinggu, lotus, Design Week, feuilles rouges des Collines parfumées à Pékin ; lanternes du jardin Yuyuan, cerisiers de Gucun et festival international des arts à Shanghai ; marathons de Xi'an, Chengdu, Tianjin et Chongqing, fleurs de pêcher de Longquanyi. Pékin et Shanghai ont désormais au moins un événement chaque mois.
+- Badge « Dates estimées » quand les dates d'une édition ne sont pas encore publiées (calquées sur l'édition précédente), avec une mention sur la page de l'événement.
+
 ### Corrigé
+
+- Dates 2026 des marathons de Pékin (18 octobre) et de Shanghai (6 décembre).
 
 - Voyages limités à 90 jours : au-delà, message clair dans la création, l'en-tête du voyage et le programme (un voyage de plusieurs années figeait la page). Une reconstruction ne vide plus le programme existant dans ce cas.
 - Calendrier : des dates invalides dans l'URL sont ignorées au lieu de vider les résultats.

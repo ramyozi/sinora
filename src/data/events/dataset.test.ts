@@ -59,4 +59,30 @@ describe("catalogue d'evenements", () => {
       if (target) expect(slugs.has(target), target).toBe(true);
     }
   });
+
+  it("marque les dates estimees uniquement sur des occurrences futures ou recentes", () => {
+    for (const e of events) {
+      for (const o of e.occurrences) {
+        if (o.estimated) expect(o.start >= "2026-01-01", e.slug).toBe(true);
+      }
+    }
+  });
+
+  // Une ville majeure doit toujours avoir quelque chose a proposer, quel que
+  // soit le mois du voyage.
+  it.each(["pekin", "shanghai"])("couvre chaque mois de 2027 a %s", (city) => {
+    const empty: string[] = [];
+    for (let m = 1; m <= 12; m++) {
+      const month = `2027-${String(m).padStart(2, "0")}`;
+      const first = `${month}-01`;
+      const last = `${month}-31`;
+      const has = events.some(
+        (e) =>
+          e.citySlug === city &&
+          e.occurrences.some((o) => o.start <= last && o.end >= first),
+      );
+      if (!has) empty.push(month);
+    }
+    expect(empty).toEqual([]);
+  });
 });

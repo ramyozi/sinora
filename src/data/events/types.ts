@@ -20,13 +20,24 @@ export type EventTravelImpact = "none" | "detour" | "must-include";
 
 export type EventRecurrence =
   | { kind: "annual-fixed"; month: number; day: number }
-  | { kind: "annual-window"; startMonth: number; startDay: number; endMonth: number; endDay: number }
+  | {
+      kind: "annual-window";
+      startMonth: number;
+      startDay: number;
+      endMonth: number;
+      endDay: number;
+    }
   | { kind: "lunar" }
   | { kind: "occurrences"; dates: { start: string; end: string }[] };
 
 export interface EventOccurrence {
   start: string;
   end: string;
+  /**
+   * True quand les dates sont deduites des editions precedentes et pas encore
+   * annoncees par l'organisateur. L'interface affiche alors un badge.
+   */
+  estimated?: boolean;
 }
 
 export type EventSource = "static" | "wikipedia" | "community" | "api";

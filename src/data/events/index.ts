@@ -1,9 +1,7 @@
 import { events as core } from "./dataset";
 import { eventsAdditions } from "./dataset-additions";
-import {
-  registerEventProvider,
-  StaticEventProvider,
-} from "./provider";
+import { eventsSeasonal } from "./dataset-seasonal";
+import { registerEventProvider, StaticEventProvider } from "./provider";
 import type { EventOccurrence, SinoraEvent } from "./types";
 export { EVENT_SLUG_REDIRECTS } from "./redirects";
 
@@ -18,8 +16,12 @@ export type {
   SinoraEvent,
 } from "./types";
 
-// Catalogue complet : noyau initial + expansion massive M4.1 PR2.
-export const events: SinoraEvent[] = [...core, ...eventsAdditions];
+// Catalogue complet : noyau initial, expansion M4.1 et rendez-vous saisonniers.
+export const events: SinoraEvent[] = [
+  ...core,
+  ...eventsAdditions,
+  ...eventsSeasonal,
+];
 
 // Auto-enregistrement du provider statique avec le catalogue complet.
 // Les futurs providers (API) s'ajoutent via registerEventProvider.
@@ -52,10 +54,7 @@ export function getEventsByCity(citySlug: string): SinoraEvent[] {
  * aussi" de la page detail. Score : meme ville (+3), meme categorie (+2),
  * occurrence proche dans le temps (+1). Trie par score decroissant.
  */
-export function getSimilarEvents(
-  event: SinoraEvent,
-  limit = 3,
-): SinoraEvent[] {
+export function getSimilarEvents(event: SinoraEvent, limit = 3): SinoraEvent[] {
   const earliest = (e: SinoraEvent): string =>
     e.occurrences.map((o) => o.start).sort()[0] ?? "";
   const ref = earliest(event);

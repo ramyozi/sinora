@@ -120,14 +120,14 @@ export function EventDetail({
     <div className="space-y-8">
       <Link
         href={localizedPath("/events", locale)}
-        className="inline-flex items-center gap-1.5 text-sm text-muted transition-colors hover:text-foreground"
+        className="text-muted hover:text-foreground inline-flex items-center gap-1.5 text-sm transition-colors"
       >
         <ArrowLeft className="size-4" />
         {d.backToList}
       </Link>
 
       {/* Hero. */}
-      <header className="relative overflow-hidden rounded-card bg-surface-muted">
+      <header className="rounded-card bg-surface-muted relative overflow-hidden">
         <div className="relative aspect-[21/9] min-h-[240px]">
           {cover ? (
             <Image
@@ -141,7 +141,7 @@ export function EventDetail({
             />
           ) : (
             <div
-              className="absolute inset-0 grid place-items-center text-foreground/30"
+              className="text-foreground/30 absolute inset-0 grid place-items-center"
               aria-hidden
             >
               <CalendarRange className="size-20" />
@@ -162,13 +162,13 @@ export function EventDetail({
                 </span>
               )}
               {typeof event.popularityScore === "number" && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-background/90 px-2.5 py-1 text-xs font-semibold text-foreground backdrop-blur">
-                  <Flame className="size-3 text-accent" />
+                <span className="bg-background/90 text-foreground inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold backdrop-blur">
+                  <Flame className="text-accent size-3" />
                   {event.popularityScore}
                 </span>
               )}
             </div>
-            <h1 className="mt-2 text-balance text-2xl font-semibold tracking-tight text-white sm:text-4xl">
+            <h1 className="mt-2 text-2xl font-semibold tracking-tight text-balance text-white sm:text-4xl">
               {event.title[locale]}
             </h1>
             <div className="mt-1.5 flex flex-wrap items-center gap-3 text-sm text-white/85">
@@ -189,7 +189,7 @@ export function EventDetail({
       {/* Badges. */}
       <div className="flex flex-wrap gap-2">
         {event.isVerified && (
-          <span className="inline-flex items-center gap-1 rounded-full bg-jade/15 px-3 py-1 text-xs font-medium text-jade">
+          <span className="bg-jade/15 text-jade inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium">
             <BadgeCheck className="size-3.5" />
             {ev.badges.verified}
           </span>
@@ -200,7 +200,7 @@ export function EventDetail({
             {ev.badges.community}
           </span>
         )}
-        <span className="inline-flex items-center gap-1 rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent">
+        <span className="bg-accent/10 text-accent inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-medium">
           <Route className="size-3.5" />
           {ev.travelImpact[event.travelImpact]}
         </span>
@@ -235,12 +235,12 @@ export function EventDetail({
 
       {/* A propos. */}
       <section className="space-y-3">
-        <h2 className="text-lg font-semibold text-foreground">{d.about}</h2>
-        <p className="text-pretty text-lg text-foreground">
+        <h2 className="text-foreground text-lg font-semibold">{d.about}</h2>
+        <p className="text-foreground text-lg text-pretty">
           {event.summary[locale]}
         </p>
         {event.longDescription && (
-          <p className="text-pretty leading-relaxed text-muted">
+          <p className="text-muted leading-relaxed text-pretty">
             {event.longDescription[locale]}
           </p>
         )}
@@ -248,18 +248,18 @@ export function EventDetail({
 
       {/* Temps forts. */}
       {event.highlights && event.highlights.length > 0 && (
-        <section className="rounded-card border border-border bg-surface p-5">
-          <h2 className="flex items-center gap-2 text-lg font-semibold text-foreground">
-            <Sparkles className="size-5 text-accent" />
+        <section className="rounded-card border-border bg-surface border p-5">
+          <h2 className="text-foreground flex items-center gap-2 text-lg font-semibold">
+            <Sparkles className="text-accent size-5" />
             {d.highlights}
           </h2>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             {event.highlights.map((h, i) => (
               <li
                 key={i}
-                className="flex gap-2 rounded-lg bg-background p-3 text-sm text-foreground"
+                className="bg-background text-foreground flex gap-2 rounded-lg p-3 text-sm"
               >
-                <Sparkles className="mt-0.5 size-4 shrink-0 text-accent" />
+                <Sparkles className="text-accent mt-0.5 size-4 shrink-0" />
                 {h[locale]}
               </li>
             ))}
@@ -271,9 +271,9 @@ export function EventDetail({
       <div className="grid gap-6 lg:grid-cols-[1fr_20rem]">
         <div className="space-y-4">
           {/* Toutes les dates. */}
-          <div className="rounded-card border border-border bg-surface p-4">
-            <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-              <CalendarRange className="size-4 text-accent" />
+          <div className="rounded-card border-border bg-surface border p-4">
+            <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
+              <CalendarRange className="text-accent size-4" />
               {d.allDates}
             </h3>
             <ul className="mt-2 flex flex-wrap gap-2">
@@ -291,23 +291,31 @@ export function EventDetail({
                           : "border-border bg-background text-foreground"
                     }`}
                   >
+                    {o.estimated && (
+                      <span aria-hidden className="mr-1">
+                        ≈
+                      </span>
+                    )}
                     {formatRange(o.start, o.end, locale)}
                   </li>
                 );
               })}
             </ul>
+            {event.occurrences.some((o) => o.estimated && o.end >= today) && (
+              <p className="text-muted mt-2 text-xs">{d.estimatedNote}</p>
+            )}
           </div>
 
           {/* Conseils pratiques. */}
           {event.practicalTips && event.practicalTips.length > 0 && (
-            <div className="rounded-card border border-accent/30 bg-accent/5 p-4">
-              <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-                <Lightbulb className="size-4 text-accent" />
+            <div className="rounded-card border-accent/30 bg-accent/5 border p-4">
+              <h3 className="text-foreground flex items-center gap-2 text-sm font-semibold">
+                <Lightbulb className="text-accent size-4" />
                 {d.practicalTips}
               </h3>
               <ul className="mt-2 space-y-1.5">
                 {event.practicalTips.map((tip, i) => (
-                  <li key={i} className="text-sm text-muted">
+                  <li key={i} className="text-muted text-sm">
                     {tip[locale]}
                   </li>
                 ))}
@@ -317,8 +325,8 @@ export function EventDetail({
         </div>
 
         {/* Barre laterale : localisation + actions. */}
-        <aside className="space-y-3 rounded-card border border-border bg-surface p-4">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-muted">
+        <aside className="rounded-card border-border bg-surface space-y-3 border p-4">
+          <h2 className="text-muted text-sm font-semibold tracking-wide uppercase">
             {d.location}
           </h2>
           {event.venue && (
@@ -349,7 +357,7 @@ export function EventDetail({
 
           {/* Navigation multi-cartes : recherche par nom du lieu (venue),
               coordonnees precises si connues, sinon centre ville. */}
-          <div className="border-t border-border pt-3">
+          <div className="border-border border-t pt-3">
             <MapNavigationMenu
               place={{
                 name: event.venue ? event.venue[locale] : event.title[locale],
@@ -366,8 +374,8 @@ export function EventDetail({
 
           {/* Liens externes. */}
           {event.externalLinks && event.externalLinks.length > 0 && (
-            <div className="border-t border-border pt-2.5">
-              <div className="text-xs font-medium uppercase tracking-wide text-muted">
+            <div className="border-border border-t pt-2.5">
+              <div className="text-muted text-xs font-medium tracking-wide uppercase">
                 {d.links}
               </div>
               <ul className="mt-1 space-y-1">
@@ -377,7 +385,7 @@ export function EventDetail({
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-sm text-accent hover:underline"
+                      className="text-accent inline-flex items-center gap-1 text-sm hover:underline"
                     >
                       <ExternalLink className="size-3.5" />
                       {link.kind}
@@ -389,17 +397,17 @@ export function EventDetail({
           )}
 
           {/* Actions. */}
-          <div className="space-y-2 border-t border-border pt-3">
+          <div className="border-border space-y-2 border-t pt-3">
             <Link
               href={plannerHref}
-              className="flex w-full items-center justify-center gap-2 rounded-lg bg-accent px-3 py-2.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+              className="bg-accent text-accent-foreground hover:bg-accent/90 flex w-full items-center justify-center gap-2 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors"
             >
               <Sparkles className="size-4" />
               {d.addToTrip}
             </Link>
             <Link
               href={optimizeHref}
-              className="flex w-full items-center justify-center gap-2 rounded-lg border border-border bg-surface px-3 py-2.5 text-sm font-medium text-foreground transition-colors hover:border-accent/40"
+              className="border-border bg-surface text-foreground hover:border-accent/40 flex w-full items-center justify-center gap-2 rounded-lg border px-3 py-2.5 text-sm font-medium transition-colors"
             >
               <Route className="size-4" />
               {d.optimizeAround}
@@ -418,14 +426,14 @@ export function EventDetail({
       {/* Galerie. */}
       {gallery.length > 0 && (
         <section>
-          <h2 className="text-lg font-semibold text-foreground">
+          <h2 className="text-foreground text-lg font-semibold">
             {dict.activities.detail.gallery}
           </h2>
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
             {gallery.map((img, i) => (
               <div
                 key={i}
-                className="relative aspect-[4/3] overflow-hidden rounded-card bg-surface-muted"
+                className="rounded-card bg-surface-muted relative aspect-[4/3] overflow-hidden"
               >
                 <Image
                   src={img.url}
@@ -445,20 +453,15 @@ export function EventDetail({
       {/* Evenements similaires. */}
       {similar.length > 0 && (
         <section>
-          <h2 className="text-lg font-semibold text-foreground">
-            {d.similar}
-          </h2>
+          <h2 className="text-foreground text-lg font-semibold">{d.similar}</h2>
           <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {similar.map((entry) => (
               <Link
                 key={entry.event.slug}
-                href={localizedPath(
-                  `/events/${entry.event.slug}`,
-                  locale,
-                )}
-                className="group overflow-hidden rounded-card border border-border bg-surface transition-colors hover:border-accent/40"
+                href={localizedPath(`/events/${entry.event.slug}`, locale)}
+                className="group rounded-card border-border bg-surface hover:border-accent/40 overflow-hidden border transition-colors"
               >
-                <div className="relative aspect-[16/9] bg-surface-muted">
+                <div className="bg-surface-muted relative aspect-[16/9]">
                   {entry.image ? (
                     <Image
                       src={entry.image.url}
@@ -471,7 +474,7 @@ export function EventDetail({
                     />
                   ) : (
                     <div
-                      className="grid h-full place-items-center text-foreground/25"
+                      className="text-foreground/25 grid h-full place-items-center"
                       aria-hidden
                     >
                       <CalendarRange className="size-9" />
@@ -479,13 +482,15 @@ export function EventDetail({
                   )}
                 </div>
                 <div className="p-4">
-                  <div className="text-xs text-muted">
-                    {entry.city ? entry.city.name[locale] : entry.event.citySlug}
+                  <div className="text-muted text-xs">
+                    {entry.city
+                      ? entry.city.name[locale]
+                      : entry.event.citySlug}
                   </div>
-                  <h3 className="mt-0.5 text-sm font-semibold text-foreground transition-colors group-hover:text-accent">
+                  <h3 className="text-foreground group-hover:text-accent mt-0.5 text-sm font-semibold transition-colors">
                     {entry.event.title[locale]}
                   </h3>
-                  <div className="mt-1 text-xs text-muted">
+                  <div className="text-muted mt-1 text-xs">
                     {formatRange(
                       entry.occurrence.start,
                       entry.occurrence.end,
@@ -513,12 +518,12 @@ function Fact({
   value: string;
 }) {
   return (
-    <div className="rounded-card border border-border bg-surface p-3">
-      <div className="flex items-center gap-1.5 text-xs uppercase tracking-wide text-muted">
+    <div className="rounded-card border-border bg-surface border p-3">
+      <div className="text-muted flex items-center gap-1.5 text-xs tracking-wide uppercase">
         <Icon className="size-3.5" />
         {label}
       </div>
-      <div className="mt-1 text-sm font-semibold text-foreground">{value}</div>
+      <div className="text-foreground mt-1 text-sm font-semibold">{value}</div>
     </div>
   );
 }
@@ -534,12 +539,12 @@ function Practical({
   children: React.ReactNode;
 }) {
   return (
-    <div className="border-t border-border pt-2.5 first-of-type:border-t-0 first-of-type:pt-0">
-      <div className="flex items-center gap-1.5 text-xs font-medium uppercase tracking-wide text-muted">
+    <div className="border-border border-t pt-2.5 first-of-type:border-t-0 first-of-type:pt-0">
+      <div className="text-muted flex items-center gap-1.5 text-xs font-medium tracking-wide uppercase">
         <Icon className="size-3.5" />
         {label}
       </div>
-      <p className="mt-0.5 text-sm text-foreground">{children}</p>
+      <p className="text-foreground mt-0.5 text-sm">{children}</p>
     </div>
   );
 }

@@ -30,7 +30,7 @@ export const events: SinoraEvent[] = [
     wikiTitle: "Harbin International Ice and Snow Sculpture Festival",
     occurrences: [
       { start: "2026-01-05", end: "2026-02-25" },
-      { start: "2027-01-05", end: "2027-02-25" },
+      { start: "2027-01-05", end: "2027-02-25", estimated: true },
     ],
     niche: ["photography", "nature"],
     longDescription: {
@@ -193,7 +193,7 @@ export const events: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-02-28", end: "2026-03-08" },
-      { start: "2027-02-17", end: "2027-02-26" },
+      { start: "2027-02-17", end: "2027-02-26", estimated: true },
     ],
     niche: ["photography", "spiritual"],
   },
@@ -243,7 +243,7 @@ export const events: SinoraEvent[] = [
     recommendedStayExtensionDays: 1,
     occurrences: [
       { start: "2026-04-05", end: "2026-05-05" },
-      { start: "2027-04-05", end: "2027-05-05" },
+      { start: "2027-04-05", end: "2027-05-05", estimated: true },
     ],
     niche: ["photography", "nature"],
   },
@@ -318,7 +318,7 @@ export const events: SinoraEvent[] = [
     wikiTitle: "Shanghai International Film Festival",
     occurrences: [
       { start: "2026-06-12", end: "2026-06-21" },
-      { start: "2027-06-12", end: "2027-06-21" },
+      { start: "2027-06-12", end: "2027-06-21", estimated: true },
     ],
     niche: ["art"],
     lastUpdated: "2027-01-17",
@@ -395,7 +395,7 @@ export const events: SinoraEvent[] = [
     wikiTitle: "Qingdao International Beer Festival",
     occurrences: [
       { start: "2026-07-25", end: "2026-08-23" },
-      { start: "2027-07-24", end: "2027-08-22" },
+      { start: "2027-07-24", end: "2027-08-22", estimated: true },
     ],
     niche: ["nightlife", "food-hunter"],
   },
@@ -419,7 +419,7 @@ export const events: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-07-08", end: "2026-07-10" },
-      { start: "2027-07-07", end: "2027-07-09" },
+      { start: "2027-07-07", end: "2027-07-09", estimated: true },
     ],
     niche: ["otaku"],
   },
@@ -443,7 +443,7 @@ export const events: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     occurrences: [
       { start: "2026-10-15", end: "2026-10-20" },
-      { start: "2027-10-14", end: "2027-10-19" },
+      { start: "2027-10-14", end: "2027-10-19", estimated: true },
     ],
     niche: ["spiritual"],
   },

@@ -143,6 +143,8 @@
       "verifiedHint": "由 Sinora 团队核实。",
       "community": "社区贡献",
       "communityHint": "社区来源,请向主办方确认。",
+      "estimated": "预计日期",
+      "estimatedHint": "根据往届推算的日期,以官方公布为准。",
       "updated": "已更新",
       "updatedHint": "最近更新:"
     },
@@ -183,6 +185,7 @@
       "practical": "实用信息",
       "practicalTips": "实用贴士",
       "allDates": "全部日期",
+      "estimatedNote": "≈ 根据往届推算的日期,预订前请再次确认。",
       "location": "地点",
       "venue": "场地",
       "address": "地址",

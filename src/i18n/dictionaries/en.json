@@ -143,6 +143,8 @@
       "verifiedHint": "Verified by the Sinora team.",
       "community": "Community",
       "communityHint": "Community-sourced; confirm with organisers.",
+      "estimated": "Estimated dates",
+      "estimatedHint": "Dates inferred from previous editions, pending the official announcement.",
       "updated": "Up to date",
       "updatedHint": "Last updated:"
     },
@@ -183,6 +185,7 @@
       "practical": "Practical info",
       "practicalTips": "Practical tips",
       "allDates": "All dates",
+      "estimatedNote": "≈ Estimated from previous editions; confirm before booking.",
       "location": "Location",
       "venue": "Venue",
       "address": "Address",

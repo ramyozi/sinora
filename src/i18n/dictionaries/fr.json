@@ -143,6 +143,8 @@
       "verifiedHint": "Données vérifiées par l'équipe Sinora.",
       "community": "Communauté",
       "communityHint": "Source communautaire, à confirmer auprès des organisateurs.",
+      "estimated": "Dates estimées",
+      "estimatedHint": "Dates déduites des éditions précédentes, en attente de l'annonce officielle.",
       "updated": "À jour",
       "updatedHint": "Dernière mise à jour :"
     },
@@ -183,6 +185,7 @@
       "practical": "Infos pratiques",
       "practicalTips": "Conseils pratiques",
       "allDates": "Toutes les dates",
+      "estimatedNote": "≈ Dates estimées d'après les éditions précédentes, à confirmer avant de réserver.",
       "location": "Lieu",
       "venue": "Site",
       "address": "Adresse",

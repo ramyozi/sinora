@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   BadgeCheck,
+  CalendarClock,
   CalendarRange,
   MapPin,
   RefreshCw,
@@ -165,6 +166,15 @@ export function EventCard({
             >
               <BadgeCheck className="size-3" />
               {ev.badges.verified}
+            </span>
+          )}
+          {occurrence.estimated && (
+            <span
+              className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-xs font-medium text-amber-600 dark:text-amber-400"
+              title={ev.badges.estimatedHint}
+            >
+              <CalendarClock className="size-3" />
+              {ev.badges.estimated}
             </span>
           )}
           {event.source === "community" && (

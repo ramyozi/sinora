@@ -1,0 +1,391 @@
+{
+  "enrich": {},
+  "added": [
+    {
+      "slug": "wv-fenghuang-east-gate-tower",
+      "source": "generated",
+      "title": {
+        "fr": "East Gate Tower",
+        "en": "East Gate Tower",
+        "zh": "东门城楼"
+      },
+      "summary": {
+        "fr": "Site à voir à Fenghuang.",
+        "en": "Sight in Fenghuang.",
+        "zh": "凤凰古城的景点。"
+      },
+      "citySlug": "fenghuang",
+      "district": {
+        "fr": "Fenghuang",
+        "en": "Fenghuang",
+        "zh": "凤凰古城"
+      },
+      "coordinates": {
+        "lat": 27.951364172563107,
+        "lng": 109.60100172774878
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fenghuang",
+        "url": "https://en.wikivoyage.org/wiki/Fenghuang",
+        "name": "East Gate Tower",
+        "text": "",
+        "price": "Included in through ticket"
+      }
+    },
+    {
+      "slug": "wv-fenghuang-yang-family-ancestral-hall",
+      "source": "generated",
+      "title": {
+        "fr": "Yang Family Ancestral Hall",
+        "en": "Yang Family Ancestral Hall",
+        "zh": "杨家祠堂"
+      },
+      "summary": {
+        "fr": "Site à voir à Fenghuang.",
+        "en": "Sight in Fenghuang.",
+        "zh": "凤凰古城的景点。"
+      },
+      "citySlug": "fenghuang",
+      "district": {
+        "fr": "Fenghuang",
+        "en": "Fenghuang",
+        "zh": "凤凰古城"
+      },
+      "coordinates": {
+        "lat": 27.951857117500474,
+        "lng": 109.6001513827303
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fenghuang",
+        "url": "https://en.wikivoyage.org/wiki/Fenghuang",
+        "name": "Yang Family Ancestral Hall",
+        "text": "",
+        "price": "Included in through ticket"
+      }
+    },
+    {
+      "slug": "wv-fenghuang-hong-bridge",
+      "source": "generated",
+      "title": {
+        "fr": "Hong Bridge",
+        "en": "Hong Bridge",
+        "zh": "虹桥"
+      },
+      "summary": {
+        "fr": "Site à voir à Fenghuang.",
+        "en": "Sight in Fenghuang.",
+        "zh": "凤凰古城的景点。"
+      },
+      "citySlug": "fenghuang",
+      "district": {
+        "fr": "Fenghuang",
+        "en": "Fenghuang",
+        "zh": "凤凰古城"
+      },
+      "coordinates": {
+        "lat": 27.95168115105694,
+        "lng": 109.60185542649872
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fenghuang",
+        "url": "https://en.wikivoyage.org/wiki/Fenghuang",
+        "name": "Hong Bridge",
+        "text": "",
+        "price": "Free; upper gallery included in through ticket"
+      }
+    },
+    {
+      "slug": "wv-fenghuang-wanshou-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Wanshou Temple",
+        "en": "Wanshou Temple",
+        "zh": "万寿宫"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Fenghuang.",
+        "en": "Place of worship in Fenghuang.",
+        "zh": "凤凰古城的宗教场所。"
+      },
+      "citySlug": "fenghuang",
+      "district": {
+        "fr": "Fenghuang",
+        "en": "Fenghuang",
+        "zh": "凤凰古城"
+      },
+      "coordinates": {
+        "lat": 27.951726581164298,
+        "lng": 109.60360647818915
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fenghuang",
+        "url": "https://en.wikivoyage.org/wiki/Fenghuang",
+        "name": "Wanshou Temple",
+        "text": "",
+        "price": "¥50 individually, or included in through ticket"
+      }
+    },
+    {
+      "slug": "wv-fenghuang-gucheng-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Gucheng Museum",
+        "en": "Gucheng Museum",
+        "zh": "古城博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Fenghuang.",
+        "en": "Museum in Fenghuang.",
+        "zh": "凤凰古城的博物馆。"
+      },
+      "citySlug": "fenghuang",
+      "district": {
+        "fr": "Fenghuang",
+        "en": "Fenghuang",
+        "zh": "凤凰古城"
+      },
+      "coordinates": {
+        "lat": 27.951390001405308,
+        "lng": 109.59796779935536
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fenghuang",
+        "url": "https://en.wikivoyage.org/wiki/Fenghuang",
+        "name": "Gucheng Museum",
+        "text": "",
+        "price": "¥48 individually, or included in through ticket"
+      }
+    },
+    {
+      "slug": "wv-fenghuang-queen-of-heaven-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Queen of Heaven Temple",
+        "en": "Queen of Heaven Temple",
+        "zh": "天后宫"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Fenghuang.",
+        "en": "Place of worship in Fenghuang.",
+        "zh": "凤凰古城的宗教场所。"
+      },
+      "citySlug": "fenghuang",
+      "district": {
+        "fr": "Fenghuang",
+        "en": "Fenghuang",
+        "zh": "凤凰古城"
+      },
+      "coordinates": {
+        "lat": 27.951015908474037,
+        "lng": 109.59933010988713
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fenghuang",
+        "url": "https://en.wikivoyage.org/wiki/Fenghuang",
+        "name": "Queen of Heaven Temple",
+        "text": "",
+        "price": "Free"
+      }
+    }
+  ]
+}

@@ -20,6 +20,76 @@
   },
   "added": [
     {
+      "slug": "wv-zhangzhou-zhangzhou-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Zhangzhou Museum",
+        "en": "Zhangzhou Museum",
+        "zh": "漳州市博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Zhangzhou.",
+        "en": "Zhangzhou's main museum.",
+        "zh": "漳州的博物馆。"
+      },
+      "citySlug": "zhangzhou",
+      "district": {
+        "fr": "Zhangzhou",
+        "en": "Zhangzhou",
+        "zh": "漳州"
+      },
+      "coordinates": {
+        "lat": 24.5108258558,
+        "lng": 117.7057196527
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+        "name": "Zhangzhou Museum",
+        "text": "Zhangzhou's main museum.",
+        "address": "Intersection of Yingbin Avenue and Longwen South Road, Longwen District (龙文区迎宾大道与龙文南路加叉口)",
+        "directions": "Bus routes 1, 5, 10, 23, 27, 902, b3, b8, b10 and b13",
+        "hours": "09ː00-12ː00, 14ː30-17ː00 (15ː00-17ː30 during the summer), closed on Mondays",
+        "price": "Free",
+        "website": "http://www.fjzzmuseum.com/"
+      }
+    },
+    {
       "slug": "wv-zhangzhou-yundongyan-scenic-area",
       "source": "generated",
       "title": {

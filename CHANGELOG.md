@@ -5,6 +5,11 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Activités : Chongqing, Macao, Zhangjiajie, Fenghuang et Lhassa reçoivent enfin des lieux Wikivoyage (127 ajoutés, 65 enrichis). Chongqing en gagne 86, dont la station Liziba traversée par le métro, Jiefangbei et le musée des Tigres volants. Wikivoyage pointait vers la municipalité, la préfecture ou le parc national au lieu de la ville, et découpe Macao en articles séparés.
+- Activités : dans les villes encore peu fournies (Dalian, Nanning, Taiyuan, Fenghuang...), les sites que Wikivoyage ne décrit que par leur nom et leur position sont ajoutés quand ils ont un nom chinois.
+
 ## [1.7.1] - 2027-08-21
 
 ### Corrigé

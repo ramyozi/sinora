@@ -199,7 +199,7 @@ export function ActivityDetail({
 
       {/* Fiche Wikivoyage : texte d'origine (anglais), avec sa source et sa
           licence CC BY-SA comme l'exige celle-ci. */}
-      {v && (
+      {v?.text && (
         <section className="rounded-card border-border bg-surface border p-5">
           <h2 className="text-foreground flex items-center gap-2 text-lg font-semibold">
             <BookOpen className="text-accent size-5" />

@@ -41,5 +41,286 @@
       "directions": "walk north for about 10 minutes from Da Zhao along the main road, it's on the right side"
     }
   },
-  "added": []
+  "added": [
+    {
+      "slug": "wv-hohhot-hohhot-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Hohhot Museum",
+        "en": "Hohhot Museum",
+        "zh": "呼和浩特博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Hohhot.",
+        "en": "Museum in Hohhot.",
+        "zh": "呼和浩特的博物馆。"
+      },
+      "citySlug": "hohhot",
+      "district": {
+        "fr": "Hohhot",
+        "en": "Hohhot",
+        "zh": "呼和浩特"
+      },
+      "coordinates": {
+        "lat": 40.82118,
+        "lng": 111.669483
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hohhot",
+        "url": "https://en.wikivoyage.org/wiki/Hohhot",
+        "name": "Hohhot Museum",
+        "text": "",
+        "address": "44 Xinhua Street, Xincheng District (新城区新华大街44号)",
+        "directions": "next to the Hall of the People; take a metro train to the Renmin Huitang Station on Line 1; alternatively take bus no. 3, 4, 19, 29, 59, 82 or K1",
+        "hours": "09:30-17:00, no entry after 16:30, closed on Tuesdays",
+        "price": "Free",
+        "website": "http://www.hhhtbwg.cn/"
+      }
+    },
+    {
+      "slug": "wv-hohhot-inner-mongolia-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Inner Mongolia Art Museum",
+        "en": "Inner Mongolia Art Museum",
+        "zh": "内蒙古美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Hohhot.",
+        "en": "Museum in Hohhot.",
+        "zh": "呼和浩特的博物馆。"
+      },
+      "citySlug": "hohhot",
+      "district": {
+        "fr": "Hohhot",
+        "en": "Hohhot",
+        "zh": "呼和浩特"
+      },
+      "coordinates": {
+        "lat": 40.83522576213897,
+        "lng": 111.73709393546334
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hohhot",
+        "url": "https://en.wikivoyage.org/wiki/Hohhot",
+        "name": "Inner Mongolia Art Museum",
+        "text": "",
+        "address": "20 Xinhua Street East, Saihan District (赛罕区新华东街20号)",
+        "directions": "diagonally opposite the Inner Mongolia Museum; take a metro train to the Shizhengfu Station on Line 1; alternatively take bus no. 2, 3, 5, 12, 16, 27, 53, 59, 66, 80, 83, 92, 98, 113, K1 or S25",
+        "hours": "09:00-17:00, no entry after 16:00, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.amoim.cn/"
+      }
+    },
+    {
+      "slug": "wv-hohhot-inner-mongolia-museum-of-natural-history",
+      "source": "generated",
+      "title": {
+        "fr": "Inner Mongolia Museum of Natural History",
+        "en": "Inner Mongolia Museum of Natural History",
+        "zh": "内蒙古自然博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Hohhot.",
+        "en": "Museum in Hohhot.",
+        "zh": "呼和浩特的博物馆。"
+      },
+      "citySlug": "hohhot",
+      "district": {
+        "fr": "Hohhot",
+        "en": "Hohhot",
+        "zh": "呼和浩特"
+      },
+      "coordinates": {
+        "lat": 40.797009,
+        "lng": 111.708585
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hohhot",
+        "url": "https://en.wikivoyage.org/wiki/Hohhot",
+        "name": "Inner Mongolia Museum of Natural History",
+        "text": "",
+        "address": "13 South 2nd Ring Road, Saihan District (赛罕区南二环路13号)",
+        "directions": "take bus no. 34, 37 or 78",
+        "hours": "09:00-17:00, no entry after 16:00, closed on Mondays",
+        "price": "Free",
+        "website": "http://immnh.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-hohhot-inner-mongolia-science-and-technology-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Inner Mongolia Science and Technology Museum",
+        "en": "Inner Mongolia Science and Technology Museum",
+        "zh": "内蒙古科技馆"
+      },
+      "summary": {
+        "fr": "Musée à Hohhot.",
+        "en": "Museum in Hohhot.",
+        "zh": "呼和浩特的博物馆。"
+      },
+      "citySlug": "hohhot",
+      "district": {
+        "fr": "Hohhot",
+        "en": "Hohhot",
+        "zh": "呼和浩特"
+      },
+      "coordinates": {
+        "lat": 40.84132495265236,
+        "lng": 111.73094385444716
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hohhot",
+        "url": "https://en.wikivoyage.org/wiki/Hohhot",
+        "name": "Inner Mongolia Science and Technology Museum",
+        "text": "",
+        "address": "A18 Beiyuan Street East, Xincheng District (新城区北垣东街甲18号)",
+        "directions": "behind the Inner Mongolia Museum; take a metro train to either the Bowuguan station or the Shizhengfu Station (both on Line 1); alternatively take bus no. 12, 27, 59, 80, 113 K! or S25",
+        "hours": "09:00-17:00, no entry after 16:30, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.nmgkjg.cn/"
+      }
+    }
+  ]
 }

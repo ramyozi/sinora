@@ -34,6 +34,11 @@ export interface VoyageCityData {
 export const MAX_DISTANCE_KM = 60;
 /** Texte minimal pour créer une activité. */
 const MIN_CONTENT = 40;
+/**
+ * En dessous de ce nombre d'activités, une ville accepte aussi les fiches
+ * sans texte (sites avec nom chinois) : mieux qu'une ville presque vide.
+ */
+export const SPARSE_CITY = 40;
 
 const CJK = /[\u3400-\u9fff]/;
 
@@ -378,7 +383,15 @@ function newActivity(
     slug: `wv-${city.slug}-${slugify(name)}`,
     source: "generated",
     title: { fr: name, en: name, zh: zh ?? name },
-    summary: { fr: where.fr, en: lead(l.content), zh: where.zh },
+    summary: {
+      fr: where.fr,
+      en: l.content
+        ? lead(l.content)
+        : zone
+          ? `${sub.en} in ${zone}, ${city.name.en}.`
+          : `${sub.en} in ${city.name.en}.`,
+      zh: where.zh,
+    },
     citySlug: city.slug,
     district: zone ? { fr: zone, en: zone, zh: zone } : { ...city.name },
     coordinates: { lat: l.lat, lng: l.lng },
@@ -452,7 +465,12 @@ export function buildCityVoyage(
         enrich[match.slug] = toVoyage(l);
       continue;
     }
-    if (l.content.length < MIN_CONTENT) continue;
+    // Fiche sans texte : gardée seulement pour un site à voir ou à faire qui
+    // a un nom chinois (Fenghuang ne décrit ses monuments que par leur nom).
+    const bare = l.content.length < MIN_CONTENT;
+    if (bare && existing.length >= SPARSE_CITY) continue;
+    if (bare && (l.type === "eat" || l.type === "drink")) continue;
+    if (bare && !chineseName(l.alt) && !chineseName(l.name)) continue;
     // Les fiches sans nom latin lisible ou au nom purement chinois restent
     // de côté : la carte doit pouvoir se lire en français et en anglais.
     if (!/[a-z]{3}/i.test(latinName(l.name))) continue;

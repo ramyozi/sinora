@@ -220,6 +220,143 @@
       }
     },
     {
+      "slug": "wv-xiamen-red-carpet-wax-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Red Carpet Wax Museum",
+        "en": "Red Carpet Wax Museum",
+        "zh": "红地毯趣味蜡像馆"
+      },
+      "summary": {
+        "fr": "Musée à Xiamen, quartier Gulangyu.",
+        "en": "Museum in Gulangyu, Xiamen.",
+        "zh": "厦门Gulangyu的博物馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.4481210942,
+        "lng": 118.0677966944
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Red Carpet Wax Museum",
+        "text": "",
+        "address": "2nd Floor, Bank of China building, 3 Longtou Road (龙头路3号中国银行2层)",
+        "hours": "09:00-22:30",
+        "price": "¥60"
+      }
+    },
+    {
+      "slug": "wv-xiamen-china-records-museum",
+      "source": "generated",
+      "title": {
+        "fr": "China Records Museum",
+        "en": "China Records Museum",
+        "zh": "中国唱片博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Xiamen, quartier Gulangyu.",
+        "en": "Museum in Gulangyu, Xiamen.",
+        "zh": "厦门Gulangyu的博物馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.4459330942,
+        "lng": 118.0681786944
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "China Records Museum",
+        "text": "",
+        "address": "32 Fujian Road (福建路32号)",
+        "hours": "09:00-17:30",
+        "price": "¥78",
+        "website": "http://www.crmuseum.com/"
+      }
+    },
+    {
       "slug": "wv-xiamen-koxinga-memorial-museum",
       "source": "generated",
       "title": {
@@ -2026,6 +2163,74 @@
       }
     },
     {
+      "slug": "wv-xiamen-tianzhu-mountains-national-water-conservation-park",
+      "source": "generated",
+      "title": {
+        "fr": "Tianzhu Mountains National Water Conservation Park",
+        "en": "Tianzhu Mountains National Water Conservation Park",
+        "zh": "天竺山国家水利风景区"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Xiamen, quartier Haicang.",
+        "en": "Park in Haicang, Xiamen.",
+        "zh": "厦门Haicang的公园。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Haicang",
+        "en": "Haicang",
+        "zh": "Haicang"
+      },
+      "coordinates": {
+        "lat": 24.593384744,
+        "lng": 117.9219119916
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Haicang",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Haicang",
+        "name": "Tianzhu Mountains National Water Conservation Park",
+        "text": "",
+        "address": "1 Tianzhushan Road, Hongtang Village, Dongfu Town (东孚镇红塘村天竺山路1号)",
+        "directions": "take a metro train to Tianzhushan Station, the final stop on Line 2 of the Xiamen Metro; alternatively, take bus no. 805 from Songyu Wharf. The bus stops outside the park's eastern entrance",
+        "hours": "08:30-17:30",
+        "price": "Free",
+        "website": "http://www.xmtzs.com/"
+      }
+    },
+    {
       "slug": "wv-xiamen-riyuegu-hotsprings-park",
       "source": "generated",
       "title": {
@@ -2226,6 +2431,75 @@
         "hours": "09:00-17:30",
         "price": "Tickets are ¥60 for adults and ¥30 for children",
         "website": "https://weibo.com/n/廈門中非世野野生動物園"
+      }
+    },
+    {
+      "slug": "wv-xiamen-xiamen-a-change-classic-car-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Xiamen A. Change Classic Car Museum",
+        "en": "Xiamen A. Change Classic Car Museum",
+        "zh": "厦门市悦成老爷车博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Xiamen, quartier Xiang'an.",
+        "en": "Museum in Xiang'an, Xiamen.",
+        "zh": "厦门Xiang'an的博物馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiang'an",
+        "en": "Xiang'an",
+        "zh": "Xiang'an"
+      },
+      "coordinates": {
+        "lat": 24.565313,
+        "lng": 118.331545
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiang'an",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiang'an",
+        "name": "Xiamen A. Change Classic Car Museum",
+        "text": "",
+        "address": "21D-01 Zone 2, Dadeng Town Taiwan Duty Free Park, Huandeng North Road (环嶝北路大嶝小镇台湾免税公园二区21D-01)",
+        "directions": "take bus no. 722 or 733; you can catch both buses from Chacao Metro Station, the terminus of Line 3",
+        "hours": "09:00-18:00, no entry after 17:30",
+        "price": "¥50"
       }
     },
     {

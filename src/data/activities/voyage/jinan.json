@@ -787,6 +787,76 @@
       }
     },
     {
+      "slug": "wv-jinan-shandong-provincial-museum-of-geology",
+      "source": "generated",
+      "title": {
+        "fr": "Shandong Provincial Museum of Geology",
+        "en": "Shandong Provincial Museum of Geology",
+        "zh": "山东省地质博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "Museum in Jinan.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.650728,
+        "lng": 117.075849
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Shandong Provincial Museum of Geology",
+        "text": "",
+        "address": "Shandong Department of Natural Resources, 114 Jing Shi East Road, Lixia District (历下区经十东路114号自然资源厅内)",
+        "directions": "bus nos. 303, 305, 312, 317, BRT5, K115, K131, K139, K145, K151, K152, K160, K171, K187 and K202",
+        "hours": "Open 9:00-16:30 on weekends; only group visits are accepted between Tue and Fri; the museum is closed on Mon",
+        "price": "Free",
+        "website": "http://www.sdsdzbwg.com/"
+      }
+    },
+    {
       "slug": "wv-jinan-forest-park",
       "source": "generated",
       "title": {

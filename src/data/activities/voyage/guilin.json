@@ -182,6 +182,76 @@
       }
     },
     {
+      "slug": "wv-guilin-guilin-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Guilin Art Museum",
+        "en": "Guilin Art Museum",
+        "zh": "桂林美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Guilin.",
+        "en": "Museum in Guilin.",
+        "zh": "桂林的博物馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2845,
+        "lng": 110.2946
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guilin",
+        "url": "https://en.wikivoyage.org/wiki/Guilin",
+        "name": "Guilin Art Museum",
+        "text": "",
+        "address": "173 Longchuanping Rd, Xiangshan District (象山区龙船坪173号)",
+        "directions": "take bus 33 and get off at the last stop",
+        "hours": "09:30-17:00, no entry after 16:30, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.glmsg.org.cn/"
+      }
+    },
+    {
       "slug": "wv-guilin-guilin-guanshitang-chicken-blood-stone-museum",
       "source": "generated",
       "title": {
@@ -249,6 +319,142 @@
         "hours": "08:00-17:30 (summer), 08:00-16:30 (winter)",
         "price": "¥25",
         "website": "http://www.glgst.com/"
+      }
+    },
+    {
+      "slug": "wv-guilin-jade-culture-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Jade Culture Museum",
+        "en": "Jade Culture Museum",
+        "zh": "玉石文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Guilin.",
+        "en": "Museum in Guilin.",
+        "zh": "桂林的博物馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2855743,
+        "lng": 110.2644199
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guilin",
+        "url": "https://en.wikivoyage.org/wiki/Guilin",
+        "name": "Jade Culture Museum",
+        "text": "",
+        "address": "3 Taohuajiang Road, Xiufeng District (秀峰区桃花江路3号)",
+        "directions": "take bus 213 and get off at the tool factory (工具厂) bus stop"
+      }
+    },
+    {
+      "slug": "wv-guilin-ronghu-art-gallery",
+      "source": "generated",
+      "title": {
+        "fr": "Ronghu Art Gallery",
+        "en": "Ronghu Art Gallery",
+        "zh": "榕湖美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Guilin.",
+        "en": "Museum in Guilin.",
+        "zh": "桂林的博物馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.27798,
+        "lng": 110.28305
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guilin",
+        "url": "https://en.wikivoyage.org/wiki/Guilin",
+        "name": "Ronghu Art Gallery",
+        "text": "",
+        "address": "Level 5, Panhu Hotel, Ronghu Road North, Xiufeng District (秀峰区榕湖北路十六号榕湖饭店五号楼)",
+        "directions": "take bus no. 21, 22 or 205; get off at the Guilin Normal College Xinyi Campus (桂林师专信义校区)",
+        "hours": "10:00-21:30, closed on Mondays",
+        "price": "Free"
       }
     },
     {

@@ -1,0 +1,643 @@
+{
+  "enrich": {
+    "gen-zhangjiajie-national-forest-park-3895620": {
+      "page": "Wulingyuan",
+      "url": "https://en.wikivoyage.org/wiki/Wulingyuan",
+      "name": "Zhangjiajie National Forest Park",
+      "text": "Zhangjiajie National Forest Park is located at No. 279, Jinbian Road, Wulingyuan District, Zhangjiajie City. In August 1988, Zhangjiajie Wulingyuan Tourist Area was listed as a national key scenic spot; In February 2004, it was included in the World Geopark; in 2007, it was included in the first batch of national 5A-level tourist attractions in China, with a total area of ​​4,810 hectares.",
+      "hours": "March 1st-November 30th 07:00-18:00 (last admission 16:00); December 1st-February 28th 08:00-17:00",
+      "price": "¥227"
+    },
+    "gen-baofeng-lake-4857450": {
+      "page": "Wulingyuan",
+      "url": "https://en.wikivoyage.org/wiki/Wulingyuan",
+      "name": "Baofeng Lake",
+      "text": "A pristine artificial lake surrounded by more of the rock formations that make Wulingyuan famous. Has boat trips, additional hiking trails, and occasionally traditional performances of the Tujia minority which is native to the area. 2 km south of Wulingyuan village. The bus is ¥2. Take line 2, which is on the opposite side of the bus station where they sell tickets. The bus line isn't very frequent (every 30 minutes).",
+      "price": "¥48 for student and ¥96 for the others, if you want to take the bus ¥13 for a round trip"
+    },
+    "gen-puguang-temple-1089589": {
+      "page": "Zhangjiajie",
+      "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+      "name": "Puguang Chan Temple",
+      "text": "A Chan Buddhist temple dating from the 15th century, and a National Key Cultural Relics Protection Unit.",
+      "address": "70 Jiefang Road, Yongding District (永定区解放路70号)",
+      "directions": "bus 6, 7 or 8",
+      "hours": "08:00-18:00",
+      "price": "¥40"
+    },
+    "gen-tianmen-mountain-6159711": {
+      "page": "Zhangjiajie",
+      "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+      "name": "Tianmen Mountain",
+      "text": "The highest mountain in Yongding District, named after Tianmen Cave, a huge natural arch near its summit. Most visitors buy tickets at the cableway station on Dayong Road and ride the cable car, which is billed as one of the world's longest, straight from the city to the flat summit. The main sights are Tianmen Cave and the clifftop walkways around the top. See the Tianmen Mountain article for details.",
+      "address": "Cableway station: Dayong Road, Yongding District",
+      "directions": "south of the city centre, near Zhangjiajie Station and the Central Bus Station",
+      "hours": "Mar-Nov 07:30-16:00; Dec-Feb 08:00-16:30",
+      "price": "¥278 year-round (includes insurance, round-trip cableway and eco shuttle)",
+      "website": "http://www.tianmenshan.com.cn/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-zhangjiajie-huanglong-cave",
+      "source": "generated",
+      "title": {
+        "fr": "Huanglong Cave",
+        "en": "Huanglong Cave",
+        "zh": "黄龙洞"
+      },
+      "summary": {
+        "fr": "Site naturel à Zhangjiajie.",
+        "en": "A large cave with an area of 0.5km2, underground rivers and waterfalls, and impressive rock formations lit up with colorful lights.",
+        "zh": "张家界的自然景观。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.36767,
+        "lng": 110.61443
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Huanglongdong.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Huanglongdong.JPG",
+      "voyage": {
+        "page": "Wulingyuan",
+        "url": "https://en.wikivoyage.org/wiki/Wulingyuan",
+        "name": "Huanglong Cave",
+        "text": "A large cave with an area of 0.5km2, underground rivers and waterfalls, and impressive rock formations lit up with colorful lights. The tour includes a boat cruise on one of the rivers. About 10 km east of Wulingyuan village."
+      }
+    },
+    {
+      "slug": "wv-zhangjiajie-zhangjiajie-grand-canyon",
+      "source": "generated",
+      "title": {
+        "fr": "Zhangjiajie Grand Canyon",
+        "en": "Zhangjiajie Grand Canyon",
+        "zh": "张家界大峡谷"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhangjiajie.",
+        "en": "A deep, beautiful canyon within an hour's bus ride (cost ¥12) or 18 km of Wulingyuan.",
+        "zh": "张家界的景点。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.43117,
+        "lng": 110.68867
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Wulingyuan",
+        "url": "https://en.wikivoyage.org/wiki/Wulingyuan",
+        "name": "Zhangjiajie Grand Canyon",
+        "text": "A deep, beautiful canyon within an hour's bus ride (cost ¥12) or 18 km of Wulingyuan. In 2016, the world's longest and highest glass-bottomed bridge opened to connect the two sides at the top of the canyon. Tickets for the glass bridge only are called \"C\" tickets and are about half the price of the canyon/bridge combo tickets (which are \"B\" tickets) but C tickets (especially) may sell out well in advance of the date of your visit and if one is coming out this way anyway seeing the canyon as well is probably worth it as it includes waterfalls, caves, a zip line opportunity and a boat ride at the end. When exiting the bridge, C ticket holders will end up in a lane going straight to the parking lot while B ticket holders will have another ticket check and then descend down a 1-meter-wide staircase to the bottom of the canyon. The availability of walkup tickets is not assured even for \"B\" tickets given capacity limitations, it may be best to inquire with your hotel or a trusted local about booking in advance. The exit point after the canyon is well down the road from the glass bridge and although there are typically many waiting buses in a parking lot there, they are just for organized tours and the local bus back to Wulingyuan will have to be flagged down from the side of the road. Glass bridge tickets are for either prior to 13:00 or after 13:00 so don't arrive too early if you have an afternoon booking.",
+        "address": "Sanguansi Township, Cili County (慈利县三官寺乡)",
+        "hours": "08:00-18:00",
+        "price": "¥259 for \"B\" tickets, including shoe covers and cruise ships",
+        "website": "https://www.zjjw.com/playzjj/show/41"
+      }
+    },
+    {
+      "slug": "wv-zhangjiajie-zhangjiajie-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Zhangjiajie Museum",
+        "en": "Zhangjiajie Museum",
+        "zh": "张家界市博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Zhangjiajie.",
+        "en": "Museum in Zhangjiajie.",
+        "zh": "张家界的博物馆。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.135046,
+        "lng": 110.449731
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangjiajie",
+        "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+        "name": "Zhangjiajie Museum",
+        "text": "",
+        "address": "Intersection of Dayong Road and Ziwu Road, Yongding District (永定区大庸路与子午路交叉口)",
+        "directions": "bus 1A, 1B, 2, 11, 15, 101 or 102",
+        "hours": "Tu-Su 09:00-16:30; no tickets after 15:30, no entry after 16:00",
+        "price": "Free",
+        "website": "http://www.zjjsmuseum.com/en_index.html"
+      }
+    },
+    {
+      "slug": "wv-zhangjiajie-tujia-folk-customs-park",
+      "source": "generated",
+      "title": {
+        "fr": "Tujia Folk Customs Park",
+        "en": "Tujia Folk Customs Park",
+        "zh": "土家风情园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Zhangjiajie.",
+        "en": "A large park devoted to the culture of the local Tujia people, with cultural performances, exhibitions, food and shopping.",
+        "zh": "张家界的公园。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.11404,
+        "lng": 110.454507
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangjiajie",
+        "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+        "name": "Tujia Folk Customs Park",
+        "text": "A large park devoted to the culture of the local Tujia people, with cultural performances, exhibitions, food and shopping.",
+        "directions": "about 10 minutes' drive from the airport and railway station",
+        "hours": "08:30-17:00",
+        "price": "¥80",
+        "website": "https://www.zjjw.com/playzjj/show/54"
+      }
+    },
+    {
+      "slug": "wv-zhangjiajie-qindama",
+      "source": "generated",
+      "title": {
+        "fr": "Qindama",
+        "en": "Qindama",
+        "zh": "Qindama"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhangjiajie.",
+        "en": "Popular local restaurant with several branches. Afterward you can walk along the river and enjoy the city at night.",
+        "zh": "张家界的餐厅。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.115955,
+        "lng": 110.482369
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangjiajie",
+        "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+        "name": "Qindama",
+        "text": "Popular local restaurant with several branches. Afterward you can walk along the river and enjoy the city at night.",
+        "hours": "08:30-01:30",
+        "price": "¥60"
+      }
+    },
+    {
+      "slug": "wv-zhangjiajie-yinmandou",
+      "source": "generated",
+      "title": {
+        "fr": "Yinmandou",
+        "en": "Yinmandou",
+        "zh": "Yinmandou"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhangjiajie.",
+        "en": "Small, reasonably priced restaurant. Classics are sauerkraut beef and spicy roasted yellow beef, and the sanxiaguo is good too.",
+        "zh": "张家界的餐厅。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.123346,
+        "lng": 110.48944
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangjiajie",
+        "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+        "name": "Yinmandou",
+        "text": "Small, reasonably priced restaurant. Classics are sauerkraut beef and spicy roasted yellow beef, and the sanxiaguo is good too. You can bring your own drinks.",
+        "price": "¥58"
+      }
+    },
+    {
+      "slug": "wv-zhangjiajie-hushifu",
+      "source": "generated",
+      "title": {
+        "fr": "Hushifu",
+        "en": "Hushifu",
+        "zh": "Hushifu"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhangjiajie.",
+        "en": "Very popular for its signature sanxiaguo; a small pot feeds two. Not for those who prefer mild flavours.",
+        "zh": "张家界的餐厅。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.137854,
+        "lng": 110.495231
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangjiajie",
+        "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+        "name": "Hushifu",
+        "text": "Very popular for its signature sanxiaguo; a small pot feeds two. Not for those who prefer mild flavours.",
+        "hours": "10:00-21:00",
+        "price": "¥56"
+      }
+    },
+    {
+      "slug": "wv-zhangjiajie-jiawang-snacks",
+      "source": "generated",
+      "title": {
+        "fr": "Jiawang Snacks",
+        "en": "Jiawang Snacks",
+        "zh": "家旺小吃"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhangjiajie.",
+        "en": "Extremely tender beef noodles at an excellent price.",
+        "zh": "张家界的餐厅。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.1293,
+        "lng": 110.476
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangjiajie",
+        "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+        "name": "Jiawang Snacks",
+        "text": "Extremely tender beef noodles at an excellent price.",
+        "address": "313 Jiefang Rd",
+        "price": "¥10"
+      }
+    },
+    {
+      "slug": "wv-zhangjiajie-maoyan-meicha",
+      "source": "generated",
+      "title": {
+        "fr": "Maoyan Meicha",
+        "en": "Maoyan Meicha",
+        "zh": "Maoyan Meicha"
+      },
+      "summary": {
+        "fr": "Bar à Zhangjiajie.",
+        "en": "Berry tea shop; buy in store or order online for delivery.",
+        "zh": "张家界的酒吧。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.13886,
+        "lng": 110.455478
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangjiajie",
+        "url": "https://en.wikivoyage.org/wiki/Zhangjiajie",
+        "name": "Maoyan Meicha",
+        "text": "Berry tea shop; buy in store or order online for delivery."
+      }
+    }
+  ]
+}

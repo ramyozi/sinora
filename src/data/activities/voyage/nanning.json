@@ -176,6 +176,426 @@
       }
     },
     {
+      "slug": "wv-nanning-guangxi-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Guangxi Art Museum",
+        "en": "Guangxi Art Museum",
+        "zh": "广西美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Nanning.",
+        "en": "Museum in Nanning.",
+        "zh": "南宁的博物馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.7470842865,
+        "lng": 108.3645464117
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Guangxi Art Museum",
+        "text": "",
+        "address": "22 Qiuyue Road, Wuxiang New District (五象新区秋月路22号)",
+        "directions": "Bus route 99 from Qiuyue Pingle Cross (秋月平乐路口) bus stop, which is just a few hundred metres south of exit C of Metro Station",
+        "hours": "09ː30-16ː30, no entry after 16ː00, closed on Mondays (public holidays excepted)",
+        "price": "Free",
+        "website": "http://gxmsg.com/"
+      }
+    },
+    {
+      "slug": "wv-nanning-guangxi-planning-exhibition-hall",
+      "source": "generated",
+      "title": {
+        "fr": "Guangxi Planning Exhibition Hall",
+        "en": "Guangxi Planning Exhibition Hall",
+        "zh": "广西规划馆"
+      },
+      "summary": {
+        "fr": "Musée à Nanning.",
+        "en": "Museum in Nanning.",
+        "zh": "南宁的博物馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.7573987398,
+        "lng": 108.3703289935
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Guangxi Planning Exhibition Hall",
+        "text": "",
+        "address": "8 Songxiang Road, Liangqing District (良庆区宋厢路8号)",
+        "directions": "take bus no. 15 from Jiangnan Coach Station Metro Station on Metro Line 2, bus no. 48 from Yudong Station on Metro Line 2, or bus no. 220 from Jinhu Square Station on Metro Line 1",
+        "hours": "09ː00-17ː00, no entry after 16ː00, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.gxpeh.com/"
+      }
+    },
+    {
+      "slug": "wv-nanning-guangxi-science-and-technology-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Guangxi Science and Technology Museum",
+        "en": "Guangxi Science and Technology Museum",
+        "zh": "广西科技馆"
+      },
+      "summary": {
+        "fr": "Musée à Nanning.",
+        "en": "Museum in Nanning.",
+        "zh": "南宁的博物馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.814859866,
+        "lng": 108.3261553143
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Guangxi Science and Technology Museum",
+        "text": "",
+        "address": "20 Minzu Avenue, Qingxiu District (青秀区民族大道20号)",
+        "directions": "Xinminlu Station, Metro Line 1",
+        "hours": "09ː30-17ː00, closed on Mondays (public holidays excepted)",
+        "price": "General admission is free. The museum cinema charges ¥20 per head",
+        "website": "http://www.gxkjg.com/"
+      }
+    },
+    {
+      "slug": "wv-nanning-nanning-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Nanning Museum",
+        "en": "Nanning Museum",
+        "zh": "南宁博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Nanning.",
+        "en": "Museum in Nanning.",
+        "zh": "南宁的博物馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.7779609357,
+        "lng": 108.3782137908
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Nanning Museum",
+        "text": "",
+        "address": "15 Longdi Road, Liangqing District (良庆区龙堤路15号)",
+        "directions": "Bus routes 107 and 117; you can catch bus 107 from Dashatian Square, which is near the Dashatian Station on Metro Line 2",
+        "hours": "09ː00-16ː30, no entry after 16ː00, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.nanningmuseum.com/"
+      }
+    },
+    {
+      "slug": "wv-nanning-natural-history-museum-of-guangxi",
+      "source": "generated",
+      "title": {
+        "fr": "Natural History Museum of Guangxi",
+        "en": "Natural History Museum of Guangxi",
+        "zh": "广西自然博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Nanning.",
+        "en": "Museum in Nanning.",
+        "zh": "南宁的博物馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8301714873,
+        "lng": 108.3280037853
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Natural History Museum of Guangxi",
+        "text": "",
+        "address": "Nanning People's Park, 1-1 Renmin Road East, Xingning District (兴宁区人民东路1-1号南宁人民公园内)",
+        "directions": "on the east side of Nanning People's Park, which is about 1.5 km east of the Nanning Railway Station",
+        "hours": "09ː00-16ː30, closed on Mondays (public holidays excepted)",
+        "price": "Free",
+        "website": "http://www.nhmgx.cn/"
+      }
+    },
+    {
+      "slug": "wv-nanning-yongjiang-inlet-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Yongjiang Inlet Art Museum",
+        "en": "Yongjiang Inlet Art Museum",
+        "zh": "邕江湾美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Nanning.",
+        "en": "Museum in Nanning.",
+        "zh": "南宁的博物馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.7964955195,
+        "lng": 108.4818393952
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Yongjiang Inlet Art Museum",
+        "text": "",
+        "address": "South Side, Xiazhou Village Section, Xianhu Economic Development Zone (仙葫经济开发区西区下洲村段南面)",
+        "directions": "Bus routes 87, 97, 105, 701 and 704; Bus routes 87, 701 and 704 can be caught from the Langdong Coach Station Metro Station on Line 1",
+        "hours": "09ː00-17ː00, no entry after 16ː30",
+        "price": "Free",
+        "website": "http://www.yjw-arts.com/"
+      }
+    },
+    {
       "slug": "wv-nanning-kunlun-pass",
       "source": "generated",
       "title": {
@@ -308,6 +728,74 @@
         "directions": "840 m west of Chaoyang Square Metro Station at the intersection of Lines 1 and 2",
         "hours": "08:00-17:00, closed on Mondays",
         "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-nanning-yangmei-ancient-town",
+      "source": "generated",
+      "title": {
+        "fr": "Yangmei Ancient Town",
+        "en": "Yangmei Ancient Town",
+        "zh": "扬美古镇"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Nanning.",
+        "en": "Historic quarter in Nanning.",
+        "zh": "南宁的历史街区。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8418951885,
+        "lng": 108.0603949088
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yangmeigate.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Yangmeigate.jpg",
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Yangmei Ancient Town",
+        "text": "",
+        "address": "Jiangxi Town, Jiangnan District (江南区江西镇)",
+        "directions": "36 km west of the Nanning urban area; take Tourist Bus 1 (旅游1路) to Yangmei depart from Tinghong Zhuangjin Cross (亭洪壮锦路口) bus stop just outside Exit A of Metro Station; the bus runs from 07:00 to 18:30, with buses running every half hour between 07:00 and 10:00, and every hour after 10:00; the bus fare is ¥5",
+        "price": "¥10"
       }
     },
     {
@@ -582,6 +1070,74 @@
       }
     },
     {
+      "slug": "wv-nanning-shishan-park",
+      "source": "generated",
+      "title": {
+        "fr": "Shishan Park",
+        "en": "Shishan Park",
+        "zh": "狮山公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Nanning.",
+        "en": "Park in Nanning.",
+        "zh": "南宁的公园。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8630037936,
+        "lng": 108.3387797325
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Shishan Park",
+        "text": "",
+        "address": "92 Xiuxiang Avenue, Xingning District (兴宁区秀厢大道92号)",
+        "directions": "Bus routes 13, 28, 74, 116, 212, 605, 705 and b63",
+        "hours": "Open all day",
+        "price": "Free",
+        "website": "http://nnlyj.nanning.gov.cn/ssgy/ {{dead link|December 2020}}"
+      }
+    },
+    {
       "slug": "wv-nanning-south-lake-park",
       "source": "generated",
       "title": {
@@ -647,6 +1203,73 @@
         "hours": "Open all day",
         "price": "Free",
         "website": "http://nnlyj.nanning.gov.cn/nhgy/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-nanning-shimen-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Shimen Forest Park",
+        "en": "Shimen Forest Park",
+        "zh": "石门森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Nanning.",
+        "en": "Park in Nanning.",
+        "zh": "南宁的公园。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8098,
+        "lng": 108.382
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Shimen Forest Park",
+        "text": "",
+        "address": "118 Minzu Avenue, Qingxiu District (青秀区民族大道118号)",
+        "directions": "a 700-metre walk from Exit C of Metro Station",
+        "hours": "7*24",
+        "price": "Free"
       }
     },
     {
@@ -922,6 +1545,76 @@
       }
     },
     {
+      "slug": "wv-nanning-nanning-confucius-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Nanning Confucius Temple",
+        "en": "Nanning Confucius Temple",
+        "zh": "南宁孔庙"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Nanning.",
+        "en": "Place of worship in Nanning.",
+        "zh": "南宁的宗教场所。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.7796611257,
+        "lng": 108.3888593794
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gate_at_Nanning_Confucian_Temple%2C_June_2023.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Gate_at_Nanning_Confucian_Temple%2C_June_2023.jpg",
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Nanning Confucius Temple",
+        "text": "",
+        "address": "9 Qinghuan Road, Qingxiu District (青秀区青环路9号)",
+        "directions": "Bus route w8 from the Zhuxi Interchange (竹溪立交), which is just a few hundred metres west of the Convention & Exhibition Center Station on Metro Line 1",
+        "hours": "09ː00-16ː30, closed on Mondays",
+        "price": "Free",
+        "website": "http://kongmiao.bbgcm.cn/ {{dead link|December 2020}}"
+      }
+    },
+    {
       "slug": "wv-nanning-china-asean-expo",
       "source": "generated",
       "title": {
@@ -1051,6 +1744,73 @@
         "text": "An eclectic mix of flowers, shrubs, pot plants and all thing floral, as well as a vast array of birds, fish, and other pets. Thrown into the mix is an assortment of household goodies to brighten up an otherwise dull abode: furniture fashioned from tree stumps, traditional Chinese tea sets, carvings, wall hangings, etc. This is an amazingly interesting place to while away an afternoon, and get some truly good-value items. This place is packed out on weekends, and is a notorious place for pick-pockets, who cleverly razor-slash pockets and bags to retrieve any valuable carelessly stowed. Keep money, mobile phones and any valuables securely in zippered compartments inside bags",
         "address": "2 Kunlun Avenue, Xingning District (兴宁区昆仑大道2号)",
         "directions": "400 metres west of Exit B1 of Metro Station"
+      }
+    },
+    {
+      "slug": "wv-nanning-yongjiang-river-night-cruise",
+      "source": "generated",
+      "title": {
+        "fr": "Yongjiang River Night Cruise",
+        "en": "Yongjiang River Night Cruise",
+        "zh": "邕江夜游"
+      },
+      "summary": {
+        "fr": "Balade en bateau à Nanning.",
+        "en": "Boat trip in Nanning.",
+        "zh": "南宁的游船。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8149,
+        "lng": 108.3085
+      },
+      "category": "cruise",
+      "subCategory": {
+        "fr": "Balade en bateau",
+        "en": "Boat trip",
+        "zh": "游船"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Yongjiang River Night Cruise",
+        "text": "",
+        "address": "Minsheng Square, Jiangbei Avenue, Xixiangtang District (西乡塘区江北大道民生广场)",
+        "directions": "departure at Minsheng Tourism Wharf (民生旅游码头); you can take Bus 34 or Metro. There is a bus stop for Bus 34 on Minzu Square (民族广场) bus stop, just outside of Exit C of Metro Station; or take metro to Metro Station, exit A, and walk 1 km to Minsheng Square, you can visit Yongzhou Ancient City and Minsheng Square during the route",
+        "hours": "18ː30-22ː00, last boat departures at 21:30",
+        "price": "The \"Sunset Cruise\"(晚霞航班) at 18:30 costs ¥68. The \"Golden Spike (金穗号, Jinsui)\" cruise departing at 19:30 and 21:00 costs ¥128, with cultural performances, buffet and \"iron flower\" show. The \"Vegetable Elves (蔬菜精灵号, Shucai Jingling)\" cruise departing at 19:30 and 21:00 costs ¥98, with a gift and snacks. The \"Peony (牡丹号, Mudan)\" cruise departing at 20:00 and 21:30 costs ¥88. Reservations are required and can be made on some APPs"
       }
     },
     {

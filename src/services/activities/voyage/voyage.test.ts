@@ -236,3 +236,35 @@ describe("buildCityVoyage", () => {
     );
   });
 });
+
+describe("fiches sans texte", () => {
+  it("restent de côté dans une ville déjà bien fournie", () => {
+    const many = Array.from({ length: 40 }, (_, i) =>
+      existing({
+        slug: `gen-${i}`,
+        title: { fr: `P${i}`, en: `Place ${i}`, zh: "地方" },
+        coordinates: { lat: 30.7 + i / 100, lng: 104.2 },
+      }),
+    );
+    const data = buildCityVoyage(
+      CITY,
+      [listing({ name: "Hong Bridge", alt: "虹桥", content: "" })],
+      many,
+    );
+    expect(data.added).toEqual([]);
+  });
+
+  it("gardent un site avec nom chinois, écartent restaurants et noms latins", () => {
+    const data = buildCityVoyage(
+      CITY,
+      [
+        listing({ name: "Hong Bridge", alt: "虹桥", content: "" }),
+        listing({ name: "Nameless Sight", content: "" }),
+        listing({ name: "Noodle Shop", alt: "面馆", type: "eat", content: "" }),
+      ],
+      [],
+    );
+    expect(data.added.map((a) => a.title.en)).toEqual(["Hong Bridge"]);
+    expect(data.added[0]!.summary.en).toBe("Sight in Chengdu.");
+  });
+});

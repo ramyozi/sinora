@@ -1,0 +1,391 @@
+{
+  "enrich": {
+    "gen-tibet-museum-5356778": {
+      "page": "Lhasa",
+      "url": "https://en.wikivoyage.org/wiki/Lhasa",
+      "name": "Tibet Museum",
+      "text": "Elaborate museum with artifacts reflecting the entire history of Tibet. Ask for a free audio tour in your language at the entrance. The museum presents a very Chinese view of the \"Peaceful Liberation\" of Tibet, but the museum is worth a visit.",
+      "address": "19 Luobu Linka Rd, Chengguan District (城关区罗布林卡路19号)",
+      "directions": "bus routes 2, 8, 13 and 24",
+      "hours": "10:00-17:30, no entry after 16:30, closed on Mondays",
+      "price": "General admission is free. A fee may be charged for special exhibitions",
+      "website": "https://www.tibetmuseum.com.cn/"
+    },
+    "gen-norbulingka-1818452": {
+      "page": "Lhasa",
+      "url": "https://en.wikivoyage.org/wiki/Lhasa",
+      "name": "Norbulingka Summer Palace",
+      "text": "It is about 1 km south of the Potala Palace - the Seventh Dalai Lama constructed the first summer palace in 1755 and each successive ruler added his own buildings. The complex contains a small zoo, botanical gardens, and a mansion from the 14th Dalai Lhama built in 1956~8. This was the place that the 14th Dalai Lama escaped from in 1959, and left for India. There is a sign outside the building that marks the mansion but it is not marked elsewhere in the park. You can only enter it from its east entrance and is the last stop on the recommended route in the park.",
+      "price": "¥50"
+    },
+    "gen-world-heritage-sites-in-tibet-6478726": {
+      "page": "Lhasa",
+      "url": "https://en.wikivoyage.org/wiki/Lhasa",
+      "name": "Potala Palace",
+      "text": "A stronghold probably existed on Red Hill as early as the 7th century AD when King Songtsen Gampo built a fortress on it for his two foreign wives. The palace was rebuilt by the Fifth Dalai Lama in three years, while the Thirteenth Dalai Lama extended and repaired it into what it is now. It became winter palace in 1755 when the Seventh Dalai Lama made the Norbulinka into a summer residence. With over 1,000 rooms, the Potala contained the living quarters of the Dalai Lamas while they lived, and their sumptuous golden tombs when they died. As the religious and political centre of old Tibet and the winter residence of Dalai Lamas, the palace witnessed the life of the Dalai Lamas and the important political and religious activities in the past centuries. Potala Palace also houses great amounts of rare cultural relics including the gold hand-written Buddhist scriptures, valuable gifts from the Chinese emperors and a lot of priceless antiques. Guided palace tours generally include one hour inside the palace; allow at least that much time to walk up and down the many steps leading up to and from the palace. The palace is 14 stories tall and any visit involves climbing a lot of stairs up/down. Make sure you are fully acclimated before visiting. The Potala Palace was included in the UNESCO World Heritage List in 1994, the Jokhang Temple Monastery in 2000 and the Norbulingka Summer Palace in 2001.",
+      "price": "Admission ¥100",
+      "website": "http://www.potalapalace.cn/"
+    },
+    "gen-drepung-monastery-5009556": {
+      "page": "Lhasa",
+      "url": "https://en.wikivoyage.org/wiki/Lhasa",
+      "name": "Drepung Monastery",
+      "text": "Founded in 1416 by a disciple of Tsong Khapa, was the biggest and richest monastery in Tibet and its lamas helped to train each new young Dalai Lama. Drepung was also home to the Nechung, the state oracle. At its height, Drepung had over 10,000 monks, and governed 700 subsidiary monasteries and owned vast estates. Drepung belongs to the Gelupa sect."
+    },
+    "gen-jokhang-2358701": {
+      "page": "Lhasa",
+      "url": "https://en.wikivoyage.org/wiki/Lhasa",
+      "name": "Jokhang Temple",
+      "text": "Constructed in the 7th century AD to house the statues of Buddha that princesses Bhrikuti from Nepal and Wen Cheng from Tang Dynasty China brought as gifts for their future husband, King Songtsan Gampo. The temple has been enlarged many times over the centuries and now also houses statues of King Songtsan Gambo and his two famous foreign brides. However, the original statue of Jowo Sakyamuni Buddha that Princess Wen Cheng brought from Chang’an over 1300 years ago is definitely its most sacred and famous possession, and is perhaps the most venerated religious artifact in all of Tibet. The temple, a splendid four-floor building facing west under a guilded rooftop, is on Barkhor Square in the center of the old section of Lhasa."
+    },
+    "gen-sera-monastery-6874384": {
+      "page": "Lhasa",
+      "url": "https://en.wikivoyage.org/wiki/Lhasa",
+      "name": "Sera Monastery",
+      "text": "Founded in 1419 by one of Tsong Khapa’s (the founder of the Gelupa sect) eight disciples. It became famous for its tantric teachings, while Drepung drew fame from its governing role. Sera was smaller than Drepung, with 7,000 monks, but was very rich and comparable in power. The monks of Sera were considered clever and dangerous.",
+      "website": "http://www.serajeymonastery.org/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-lhassa-tibet-museum-of-natural-science",
+      "source": "generated",
+      "title": {
+        "fr": "Tibet Museum of Natural Science",
+        "en": "Tibet Museum of Natural Science",
+        "zh": "西藏自然科学博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Lhassa.",
+        "en": "Tibet's largest museum. The museum is of course primarily devoted to the natural history of Tibet.",
+        "zh": "拉萨的博物馆。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.65011077376545,
+        "lng": 91.18060913125896
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lhasa",
+        "url": "https://en.wikivoyage.org/wiki/Lhasa",
+        "name": "Tibet Museum of Natural Science",
+        "text": "Tibet's largest museum. The museum is of course primarily devoted to the natural history of Tibet. It also includes the Memorial to the Liberation of a Million Serfs in Tibet (西藏百万农奴解放纪念馆), which has exhibitions on the Communist Party's policies in Tibet since the 1950s. Visitor numbers are capped at 5000 per day.",
+        "address": "9 Zangda East Road, Chengguan District (城关区藏大东路9号)",
+        "directions": "opposite Tibet University's Najin Campus; bus routes 8 and 34",
+        "hours": "10:00-17:30 (April 15th to October 31st), 10:30-17:00 (November 1st to April 14th)",
+        "price": "Free",
+        "website": "http://www.xzzrkxbwg.com/"
+      }
+    },
+    {
+      "slug": "wv-lhassa-the-yak-museum-of-tibet",
+      "source": "generated",
+      "title": {
+        "fr": "The Yak Museum of Tibet",
+        "en": "The Yak Museum of Tibet",
+        "zh": "西藏牦牛博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Lhassa.",
+        "en": "A museum about yaks and their importance to Tibetan culture. Entry is restricted to 2000 visitors per day.",
+        "zh": "拉萨的博物馆。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.62179,
+        "lng": 91.08869
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lhasa",
+        "url": "https://en.wikivoyage.org/wiki/Lhasa",
+        "name": "The Yak Museum of Tibet",
+        "text": "A museum about yaks and their importance to Tibetan culture. Entry is restricted to 2000 visitors per day.",
+        "address": "6 Chagu Avenue, Liuwu New Area, Doilungdêqên District 堆龙德庆区柳梧新区察古大道6号",
+        "directions": "take bus no. 6 and get off at the Culture & Sports Centre (文体中心)",
+        "hours": "09:00-17:00, no entry after 16:30, closed on Mondays",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-lhassa-former-site-of-the-amban-s-yamen",
+      "source": "generated",
+      "title": {
+        "fr": "Former Site of the Amban's Yamen",
+        "en": "Former Site of the Amban's Yamen",
+        "zh": "驻藏大臣衙门遗址"
+      },
+      "summary": {
+        "fr": "Site à voir à Lhassa.",
+        "en": "This was the office and official residence of the amban, the Qing government's representative in Lhasa.",
+        "zh": "拉萨的景点。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6538,
+        "lng": 91.13306
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lhasa",
+        "url": "https://en.wikivoyage.org/wiki/Lhasa",
+        "name": "Former Site of the Amban's Yamen",
+        "text": "This was the office and official residence of the amban, the Qing government's representative in Lhasa. The building, which was restored in 2013, houses a small museum, which focuses mainly on the history of the Qing government's relations with the Tibetan local authorities.",
+        "address": "Barkhor Street North, Barkhor, Chengguan District (城关区八廓街八廓北街)",
+        "directions": "a short distance north of the Johkang Temple",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-lhassa-princess-wencheng-live-action-drama",
+      "source": "generated",
+      "title": {
+        "fr": "Princess Wencheng Live Action Drama",
+        "en": "Princess Wencheng Live Action Drama",
+        "zh": "文成公主"
+      },
+      "summary": {
+        "fr": "À faire à Lhassa.",
+        "en": "A large-scale musical based on the life of Princess Wencheng. Features almost 1000 performers.",
+        "zh": "拉萨的体验。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.62482,
+        "lng": 91.1457
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "premium",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lhasa",
+        "url": "https://en.wikivoyage.org/wiki/Lhasa",
+        "name": "Princess Wencheng Live Action Drama",
+        "text": "A large-scale musical based on the life of Princess Wencheng. Features almost 1000 performers.",
+        "address": "Princess Wencheng Live Action Drama Theatre, Tibetan Culture & Tourism Creativity Park, Cijuelin Village, Chengguan District (城关区慈觉林村中国西藏文化旅游创意园文成公主实景剧场)",
+        "directions": "Bus no. 5",
+        "hours": "20:30-22:00",
+        "price": "Ticket prices range from ¥380 to ¥1280",
+        "website": "http://www.wcgz.com/"
+      }
+    },
+    {
+      "slug": "wv-lhassa-ganglamedo-cafe-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Ganglamedo Café & Bar",
+        "en": "Ganglamedo Café & Bar",
+        "zh": "Ganglamedo Café & Bar"
+      },
+      "summary": {
+        "fr": "Bar à Lhassa.",
+        "en": "Means 'snowdrop' in Tibetan. It is managed by a Chinese woman from Dalian, Liaoning Province.",
+        "zh": "拉萨的酒吧。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6555143,
+        "lng": 91.1307319
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Lhasa",
+        "url": "https://en.wikivoyage.org/wiki/Lhasa",
+        "name": "Ganglamedo Café & Bar",
+        "text": "Means 'snowdrop' in Tibetan. It is managed by a Chinese woman from Dalian, Liaoning Province. Visitors are greeted with many elaborate canvases and watercolor paintings. Ganglamedo is well known for its delicious pastry and coffee.",
+        "address": "127 Beijing East Rd",
+        "website": "http://www.ganglamedo.com"
+      }
+    }
+  ]
+}

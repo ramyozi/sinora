@@ -295,6 +295,74 @@
       }
     },
     {
+      "slug": "wv-yinchuan-mingcui-lake-national-wetland-park",
+      "source": "generated",
+      "title": {
+        "fr": "Mingcui Lake National Wetland Park",
+        "en": "Mingcui Lake National Wetland Park",
+        "zh": "鸣翠湖国家湿地公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Yinchuan.",
+        "en": "Park in Yinchuan.",
+        "zh": "银川的公园。"
+      },
+      "citySlug": "yinchuan",
+      "district": {
+        "fr": "Yinchuan",
+        "en": "Yinchuan",
+        "zh": "银川"
+      },
+      "coordinates": {
+        "lat": 38.38897311124133,
+        "lng": 106.37159276884618
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yinchuan",
+        "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+        "name": "Mingcui Lake National Wetland Park",
+        "text": "",
+        "address": "Zhangzheng Town, Xingqing District (兴庆区掌政镇)",
+        "directions": "take bus no. 601 (branch route) from outside the Yinchuan Bus Station",
+        "hours": "08:00-18:00 (April to October), 09:00-17:00 (November to March)",
+        "price": "¥40 (entry ticket only), ¥68 (entry ticket plus ticket for sightseeing cart)",
+        "website": "http://www.mingcuihu.com/"
+      }
+    },
+    {
       "slug": "wv-yinchuan-108-dagobas-stupas",
       "source": "generated",
       "title": {

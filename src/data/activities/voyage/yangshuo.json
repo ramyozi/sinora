@@ -270,6 +270,132 @@
       }
     },
     {
+      "slug": "wv-yangshuo-west-street",
+      "source": "generated",
+      "title": {
+        "fr": "West Street",
+        "en": "West Street",
+        "zh": "西街"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Yangshuo.",
+        "en": "Historic quarter in Yangshuo.",
+        "zh": "阳朔的历史街区。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.778012298797336,
+        "lng": 110.49040526922317
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "West Street",
+        "text": ""
+      }
+    },
+    {
+      "slug": "wv-yangshuo-big-banyan-tree",
+      "source": "generated",
+      "title": {
+        "fr": "Big Banyan Tree",
+        "en": "Big Banyan Tree",
+        "zh": "大榕树"
+      },
+      "summary": {
+        "fr": "Site à voir à Yangshuo.",
+        "en": "Sight in Yangshuo.",
+        "zh": "阳朔的景点。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.73432885084703,
+        "lng": 110.4814081021053
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Big Banyan Tree",
+        "text": ""
+      }
+    },
+    {
       "slug": "wv-yangshuo-impression-liu-sanjie-theater",
       "source": "generated",
       "title": {
@@ -332,6 +458,137 @@
         "url": "https://en.wikivoyage.org/wiki/Yangshuo",
         "name": "Impression Liu Sanjie Theater",
         "text": "Every evening from 8 to 9:10pm a live performance is held where the surrounding karst mountains are part of the show."
+      }
+    },
+    {
+      "slug": "wv-yangshuo-shutong-hill",
+      "source": "generated",
+      "title": {
+        "fr": "Shutong Hill",
+        "en": "Shutong Hill",
+        "zh": "书童山"
+      },
+      "summary": {
+        "fr": "Site à voir à Yangshuo.",
+        "en": "Sight in Yangshuo.",
+        "zh": "阳朔的景点。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.76987166548186,
+        "lng": 110.50695410026245
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Shutong Hill",
+        "text": ""
+      }
+    },
+    {
+      "slug": "wv-yangshuo-yangshuo-cultural-relics-landscape-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Yangshuo Cultural Relics Landscape Garden",
+        "en": "Yangshuo Cultural Relics Landscape Garden",
+        "zh": "阳朔文化古迹山水园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Yangshuo.",
+        "en": "Park in Yangshuo.",
+        "zh": "阳朔的公园。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.777268,
+        "lng": 110.492421
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Yangshuo Cultural Relics Landscape Garden",
+        "text": "",
+        "address": "2 Binjiang Road (滨江路2号)",
+        "directions": "take bus no. 803 or 808 to Binjiang Road (滨江路), then walk about 250 meters south to reach the park's main entrance",
+        "hours": "08:30-17:00",
+        "price": "¥22",
+        "website": "https://www.niceview.cn/shanshuiyuan/"
       }
     },
     {

@@ -217,6 +217,70 @@
       }
     },
     {
+      "slug": "wv-hefei-yaohai-park",
+      "source": "generated",
+      "title": {
+        "fr": "Yaohai Park",
+        "en": "Yaohai Park",
+        "zh": "瑶海公园合肥"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Hefei.",
+        "en": "Park in Hefei.",
+        "zh": "合肥的公园。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.89403,
+        "lng": 117.3101
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Yaohai Park",
+        "text": "",
+        "address": "瑶海区 Yáohǎi qū (Yaohai district)"
+      }
+    },
+    {
       "slug": "wv-hefei-emerald-lake-scenic-area",
       "source": "generated",
       "title": {
@@ -546,6 +610,142 @@
       }
     },
     {
+      "slug": "wv-hefei-hefei-science-and-technology-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Hefei Science and Technology Museum",
+        "en": "Hefei Science and Technology Museum",
+        "zh": "合肥科技馆"
+      },
+      "summary": {
+        "fr": "Musée à Hefei.",
+        "en": "黄山路446号 Huángshān lù",
+        "zh": "合肥的博物馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.84391,
+        "lng": 117.24418
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Hefei Science and Technology Museum",
+        "text": "黄山路446号 Huángshān lù",
+        "website": "http://www.hfstm.com"
+      }
+    },
+    {
+      "slug": "wv-hefei-anhui-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Anhui Art Museum",
+        "en": "Anhui Art Museum",
+        "zh": "安徽省美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Hefei.",
+        "en": "Museum in Hefei.",
+        "zh": "合肥的博物馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.710456,
+        "lng": 117.320266
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Anhui Art Museum",
+        "text": "",
+        "address": "1 Chengdu Road, Baohe District (包河区成都路1号)",
+        "directions": "opposite the west side of the Memorial Museum of the Yangtze River Crossing Campaign; approximately 900 meters south of the Memorial Museum Metro Station on Line 5",
+        "hours": "09:00-17:30, no entry after 16:30, closed on Mondays",
+        "price": "Free",
+        "website": "https://www.ahsmsg.com/eabout.html"
+      }
+    },
+    {
       "slug": "wv-hefei-memorial-museum-of-the-yangtze-river-crossing-campaign",
       "source": "generated",
       "title": {
@@ -616,6 +816,138 @@
       }
     },
     {
+      "slug": "wv-hefei-hefei-botanical-gardens",
+      "source": "generated",
+      "title": {
+        "fr": "Hefei Botanical Gardens",
+        "en": "Hefei Botanical Gardens",
+        "zh": "合肥植物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Hefei.",
+        "en": "There's a nice bonsai garden there.",
+        "zh": "合肥的公园。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8763,
+        "lng": 117.1959
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Hefei Botanical Gardens",
+        "text": "There's a nice bonsai garden there.",
+        "address": "近郊开发区环湖东路123号",
+        "price": "¥20",
+        "website": "http://www.hefeibg.com {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-hefei-hefei-zoo",
+      "source": "generated",
+      "title": {
+        "fr": "Hefei Zoo",
+        "en": "Hefei Zoo",
+        "zh": "合肥野生动物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Hefei.",
+        "en": "Park in Hefei.",
+        "zh": "合肥的公园。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.838,
+        "lng": 117.1619
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Hefei Zoo",
+        "text": "",
+        "address": "望江西路600号 电话 Wàngjiāngxi lù, Shushan district",
+        "directions": "near the bottom of Dàshǔ shān",
+        "website": "http://www.hfzoo.com"
+      }
+    },
+    {
       "slug": "wv-hefei-swan-lake",
       "source": "generated",
       "title": {
@@ -677,6 +1009,134 @@
         "name": "Swan Lake",
         "text": "市蜀山区 Shushan district. There is an artificial beach there + 合肥大剧院 Héféi dà jùyuàn (Hefei Poly Grand Theater). Live theater and concerts and MBox cinema.",
         "website": "http://www.hfgrandtheatre.com"
+      }
+    },
+    {
+      "slug": "wv-hefei-hefei-sea-world-aquarium",
+      "source": "generated",
+      "title": {
+        "fr": "Hefei Sea World/aquarium",
+        "en": "Hefei Sea World/aquarium",
+        "zh": "合肥海洋世界"
+      },
+      "summary": {
+        "fr": "Site à voir à Hefei.",
+        "en": "繁华大道321 Fánhuá dàdào.",
+        "zh": "合肥的景点。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.78299,
+        "lng": 117.20989
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Hefei Sea World/aquarium",
+        "text": "繁华大道321 Fánhuá dàdào.",
+        "website": "http://www.hfuww.com"
+      }
+    },
+    {
+      "slug": "wv-hefei-hui-yuan-tourist-park",
+      "source": "generated",
+      "title": {
+        "fr": "Huī yuán tourist park",
+        "en": "Huī yuán tourist park",
+        "zh": "合肥徽园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Hefei.",
+        "en": "Pavilions showcase each city in Anhui.",
+        "zh": "合肥的公园。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.78538,
+        "lng": 117.21287
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Huī yuán tourist park",
+        "text": "Pavilions showcase each city in Anhui.",
+        "address": "繁华大道276 Fánhuá dàdào"
       }
     },
     {
@@ -870,6 +1330,73 @@
         "directions": "40 km (1-1½ hours) south of Hefei by bus. The regular bus (¥15) departs at Xinya station (新亚汽车站) near the train station and stops over at the Southern Bus station (合肥南汽车站). From the bus stop in Sanhe, continue the street down for around 300 meters.",
         "price": "No entrance fee.",
         "website": "http://www.guzhensanhe.com"
+      }
+    },
+    {
+      "slug": "wv-hefei-anhui-grand-theater",
+      "source": "generated",
+      "title": {
+        "fr": "Anhui Grand Theater",
+        "en": "Anhui Grand Theater",
+        "zh": "安徽大剧院"
+      },
+      "summary": {
+        "fr": "Spectacle à Hefei.",
+        "en": "Show in Hefei.",
+        "zh": "合肥的演出。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.85451,
+        "lng": 117.28151
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Anhui Grand Theater",
+        "text": "",
+        "address": "合肥市芜湖路301号 Wúhú lù 301 hào",
+        "website": "http://www.ahdjy.cn"
       }
     },
     {

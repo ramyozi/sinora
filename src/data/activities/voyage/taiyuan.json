@@ -105,6 +105,405 @@
   },
   "added": [
     {
+      "slug": "wv-taiyuan-longquan-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Longquan Temple",
+        "en": "Longquan Temple",
+        "zh": "龙泉寺"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Taiyuan.",
+        "en": "Place of worship in Taiyuan.",
+        "zh": "太原的宗教场所。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.96326,
+        "lng": 112.45438
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Longquan Temple",
+        "text": "",
+        "directions": "23 km from the city",
+        "price": "¥10"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-shanxi-science-and-technology-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Shanxi Science and Technology Museum",
+        "en": "Shanxi Science and Technology Museum",
+        "zh": "山西省科学技术馆"
+      },
+      "summary": {
+        "fr": "Musée à Taiyuan.",
+        "en": "Museum in Taiyuan.",
+        "zh": "太原的博物馆。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.803014,
+        "lng": 112.529411
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Shanxi Science and Technology Museum",
+        "text": "",
+        "address": "晋源区长风商务文化区广经路17号",
+        "directions": "Bus routes 27, 65, 76, 310, 311 and 823",
+        "hours": "Wed-Sun and public holidays 9AM-5PM, no entry after 4PM",
+        "price": "Free",
+        "website": "http://www.sxstm.cn/"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-shanxi-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Shanxi Art Museum",
+        "en": "Shanxi Art Museum",
+        "zh": "山西省艺术博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Taiyuan.",
+        "en": "Museum in Taiyuan.",
+        "zh": "太原的博物馆。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.8618,
+        "lng": 112.5658
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Shanxi Art Museum",
+        "text": ""
+      }
+    },
+    {
+      "slug": "wv-taiyuan-taiyuan-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Taiyuan Art Museum",
+        "en": "Taiyuan Art Museum",
+        "zh": "太原美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Taiyuan.",
+        "en": "Museum in Taiyuan.",
+        "zh": "太原的博物馆。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.8108,
+        "lng": 112.5298
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Taiyuan Art Museum",
+        "text": "",
+        "website": "http://www.tymsg.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-taiyuan-people-s-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Taiyuan People's Art Museum",
+        "en": "Taiyuan People's Art Museum",
+        "zh": "太原市群众艺术馆"
+      },
+      "summary": {
+        "fr": "Musée à Taiyuan.",
+        "en": "Museum in Taiyuan.",
+        "zh": "太原的博物馆。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.8586,
+        "lng": 112.5039
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Taiyuan People's Art Museum",
+        "text": "",
+        "website": "http://www.tysqzysg.com/"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-craft-art-museum-of-shanxi",
+      "source": "generated",
+      "title": {
+        "fr": "Craft Art Museum of Shanxi",
+        "en": "Craft Art Museum of Shanxi",
+        "zh": "山西工艺美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Taiyuan.",
+        "en": "Museum in Taiyuan.",
+        "zh": "太原的博物馆。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.8579,
+        "lng": 112.541
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Craft Art Museum of Shanxi",
+        "text": "",
+        "address": "328 Yingze St, Yingze Qu",
+        "website": "http://www.sxgongmei.cn/ {{dead link|December 2020}}"
+      }
+    },
+    {
       "slug": "wv-taiyuan-taiyuan-museum",
       "source": "generated",
       "title": {
@@ -239,6 +638,76 @@
       }
     },
     {
+      "slug": "wv-taiyuan-shanxi-museum-of-the-war-of-resistance-against-japanese-agre",
+      "source": "generated",
+      "title": {
+        "fr": "Shanxi Museum of the War of Resistance Against Japanese Agression",
+        "en": "Shanxi Museum of the War of Resistance Against Japanese Agression",
+        "zh": "山西烽火抗战博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Taiyuan.",
+        "en": "Museum in Taiyuan.",
+        "zh": "太原的博物馆。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.872958,
+        "lng": 112.556588
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Shanxi Museum of the War of Resistance Against Japanese Agression",
+        "text": "",
+        "address": "101 Fudong Street, Xinghualing District (杏花岭区府东街101号)",
+        "directions": "near Fuxi Street Station on Metro Line 2",
+        "hours": "09:00-17:00, no entry after 16:30",
+        "price": "Free",
+        "website": "http://www.sxkzbwg.cn/"
+      }
+    },
+    {
       "slug": "wv-taiyuan-children-s-park",
       "source": "generated",
       "title": {
@@ -301,6 +770,74 @@
         "text": "Dating back to the Qing Dynasty. Is home to library, exhibitions, planetarium and a number of older and newer buildings.",
         "address": "Haizibian West Street (海子边西街 Hǎi​zi​bian​ Xī​jiē)​",
         "directions": "in the city centre"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-taiyuan-zoo",
+      "source": "generated",
+      "title": {
+        "fr": "Taiyuan Zoo",
+        "en": "Taiyuan Zoo",
+        "zh": "太原动物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Taiyuan.",
+        "en": "Park in Taiyuan.",
+        "zh": "太原的公园。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.9059,
+        "lng": 112.5709
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Taiyuan Zoo",
+        "text": "",
+        "address": "176 Jianhe Rd",
+        "directions": "northwest corner of Taiyuan, take bus 25, 855 or 864",
+        "hours": "Summer 7:30AM-7PM, winter 7:30AM-6PM",
+        "price": "¥10",
+        "website": "http://www.tyzoo.cn/ {{dead link|August 2018|December 2020}}"
       }
     },
     {
@@ -498,6 +1035,71 @@
         "name": "Changfeng Theater",
         "text": "The oldest theater in Taiyuan large enough for an audience of 1,200. Stages Beijing Opera performances.",
         "address": "123 Liuxiang South Rd"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-shanxi-grand-theatre",
+      "source": "generated",
+      "title": {
+        "fr": "Shanxi Grand Theatre",
+        "en": "Shanxi Grand Theatre",
+        "zh": "山西大剧院"
+      },
+      "summary": {
+        "fr": "Spectacle à Taiyuan.",
+        "en": "Performing arts theatre.",
+        "zh": "太原的演出。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.8072,
+        "lng": 112.5268
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Shanxi Grand Theatre",
+        "text": "Performing arts theatre."
       }
     }
   ]

@@ -645,6 +645,76 @@
       }
     },
     {
+      "slug": "wv-harbin-heilongjiang-science-and-technology-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Heilongjiang Science and Technology Museum",
+        "en": "Heilongjiang Science and Technology Museum",
+        "zh": "黑龙江省科学技术馆"
+      },
+      "summary": {
+        "fr": "Musée à Harbin.",
+        "en": "Museum in Harbin.",
+        "zh": "哈尔滨的博物馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7745085099,
+        "lng": 126.5700215973
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Harbin",
+        "url": "https://en.wikivoyage.org/wiki/Harbin",
+        "name": "Heilongjiang Science and Technology Museum",
+        "text": "",
+        "address": "1458 Taiyang Avenue, Songbei District (松北区太阳大道1458号)",
+        "directions": "In the southern part of Sun Island. The nearest bus stop is the Taiyang Avenue Intersection (太阳大道口), which is served by multiple bus routes, including routes 29, 42, 43, 47, 80, 119, 125, 126, 127, 211, 212, 213, 215, 216, 219, 223, 225, 226, 346, 551, 552 and several others",
+        "hours": "09ː00-16ː00, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.hljstm.org.cn/"
+      }
+    },
+    {
       "slug": "wv-harbin-sun-island-international-snow-sculpture-art-fair",
       "source": "generated",
       "title": {
@@ -709,6 +779,73 @@
         "directions": "Just a few steps from the Sun Island gondola station or just cross the frozen river by feet",
         "hours": "08:00-17:00",
         "price": "¥240 (students ¥120)"
+      }
+    },
+    {
+      "slug": "wv-harbin-wb-international-movie-theatre",
+      "source": "generated",
+      "title": {
+        "fr": "WB International Movie Theatre",
+        "en": "WB International Movie Theatre",
+        "zh": "万达国际电影城"
+      },
+      "summary": {
+        "fr": "Spectacle à Harbin.",
+        "en": "Show in Harbin.",
+        "zh": "哈尔滨的演出。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.77988,
+        "lng": 126.61707
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Harbin",
+        "url": "https://en.wikivoyage.org/wiki/Harbin",
+        "name": "WB International Movie Theatre",
+        "text": "",
+        "address": "Zhongyang Dajie Wal-mart",
+        "price": "¥50 plus for tickets"
       }
     },
     {

@@ -21,8 +21,23 @@ const LANGS = ["fr", "en"] as const;
 type Lang = (typeof LANGS)[number];
 
 // Villes dont l'élément Wikidata ne porte pas le lien vers Wikivoyage.
+// Ou dont le lien mène à la région plutôt qu'à la ville elle-même.
 const OVERRIDES: Record<string, Partial<Record<Lang, string>>> = {
   "hong-kong": { en: "Hong Kong", fr: "Hong Kong" },
+  chongqing: { en: "Chongqing" },
+  lhassa: { en: "Lhasa" },
+  zhangjiajie: { en: "Zhangjiajie" },
+};
+
+// Articles anglais à lire en plus de celui de la ville : quartiers rédigés
+// comme des articles à part (Macao) ou bourgs qui servent de base pour la
+// visite (Huangshan, Zhangjiajie). Les titres absents sont ignorés ; les
+// lieux trop éloignés de la ville sont écartés ensuite par build.mts.
+const EXTRA_PAGES: Record<string, string[]> = {
+  macao: ["Macau Peninsula", "Taipa", "Cotai", "Coloane"],
+  huangshan: ["Huangshan (mountain)", "Tangkou", "Hongcun", "Xidi", "Tunxi"],
+  zhangjiajie: ["Wulingyuan", "Zhangjiajie National Forest Park"],
+  jiuzhaigou: ["Jiuzhaigou"],
 };
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -244,8 +259,25 @@ async function main(): Promise<void> {
       const title = found[lang];
       if (!title) continue;
       try {
-        const all = [title, ...(await subpages(lang, title))];
-        const pages = await contents(lang, all);
+        const roots = [
+          title,
+          ...(lang === "en" ? (EXTRA_PAGES[city.slug] ?? []) : []),
+        ];
+        const all: string[] = [];
+        for (const root of roots)
+          all.push(root, ...(await subpages(lang, root)));
+        const seen = new Set<string>();
+        const pages = (await contents(lang, [...new Set(all)])).filter(
+          (p) => !seen.has(p.title) && seen.add(p.title),
+        );
+        const absent = roots.filter(
+          (r) =>
+            !pages.some((p) => p.title === r || p.title.startsWith(`${r}/`)),
+        );
+        if (absent.length)
+          console.log(
+            `${lang} ${city.slug} : introuvable ${absent.join(", ")}`,
+          );
         for (const p of pages)
           for (const l of extractListings(p.wikitext, p.title))
             if (l.wikidata) {

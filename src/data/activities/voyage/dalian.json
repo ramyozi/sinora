@@ -165,6 +165,887 @@
       }
     },
     {
+      "slug": "wv-dalian-dalian-western-suburbs-national-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Western Suburbs National Forest Park",
+        "en": "Dalian Western Suburbs National Forest Park",
+        "zh": "大连西郊国家森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Dalian, quartier Ganjingzi.",
+        "en": "Park in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的公园。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.91,
+        "lng": 121.5
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Dalian Western Suburbs National Forest Park",
+        "text": "",
+        "address": "288 Malan Street, Hongqi Town People's Government (红旗镇人民政府马栏街288号)",
+        "directions": "There are at least two options for getting here by bus. Option 1: Catch bus no. 507, 535, 705, 709 or 716 and get off at Zhangxin Road (张辛路); Option 2: Catch bus no. 3, 32, 36 or 48 and get off at Jinliu Road East (金柳东路). Internally, the park is served by bus route 511.",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-dalian-jinlong-temple-national-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Jinlong Temple National Forest Park",
+        "en": "Jinlong Temple National Forest Park",
+        "zh": "金龙寺国家森林公园"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Dalian, quartier Ganjingzi.",
+        "en": "Place of worship in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的宗教场所。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.9375494919,
+        "lng": 121.3870724215
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Jinlong Temple National Forest Park",
+        "text": "",
+        "address": "Yingsheng Road (营升路)",
+        "directions": "Catch bus no. 906 from the Hongjin Road subway station on Line 2. Get off at the final stop. The park entrance is about 20 minutes walk from the bus stop.",
+        "hours": "07:30-16:00",
+        "price": "¥20",
+        "website": "http://www.dljinlongsi.com/"
+      }
+    },
+    {
+      "slug": "wv-dalian-tiger-beach-marine-park",
+      "source": "generated",
+      "title": {
+        "fr": "Tiger Beach Marine Park",
+        "en": "Tiger Beach Marine Park",
+        "zh": "老虎滩海洋公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Dalian, quartier Ganjingzi.",
+        "en": "Park in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的公园。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.52204,
+        "lng": 121.404465
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD%E6%AD%A3%E9%97%A8.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD%E6%AD%A3%E9%97%A8.jpg",
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Tiger Beach Marine Park",
+        "text": "",
+        "address": "No. 9 Binhai Middle Road, Zhongshan District",
+        "hours": "Open 08:00-16:30",
+        "price": "Tickets start at RMB 198."
+      }
+    },
+    {
+      "slug": "wv-dalian-dalian-shengya-ocean-world",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Shengya Ocean World",
+        "en": "Dalian Shengya Ocean World",
+        "zh": "大连圣亚海洋世界"
+      },
+      "summary": {
+        "fr": "Site à voir à Dalian, quartier Ganjingzi.",
+        "en": "Sight in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的景点。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.524138,
+        "lng": 121.341447
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Dalian Shengya Ocean World",
+        "text": "",
+        "address": "No. 608-6-8, Zhongshan Road, Shahekou District",
+        "directions": "Bus 15 - Xinghai Park Station, walk 1.0 km to arrive.",
+        "hours": "Open 08:50-17:30 (ticket sales stop at 17:00)",
+        "price": "Tickets from ¥235"
+      }
+    },
+    {
+      "slug": "wv-dalian-xinghai-plaza",
+      "source": "generated",
+      "title": {
+        "fr": "Xinghai Plaza",
+        "en": "Xinghai Plaza",
+        "zh": "星海广场"
+      },
+      "summary": {
+        "fr": "Site à voir à Dalian, quartier Ganjingzi.",
+        "en": "Sight in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的景点。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.525514,
+        "lng": 121.351674
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E8%BF%9E%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_-_panoramio.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_-_panoramio.jpg",
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Xinghai Plaza",
+        "text": "",
+        "address": "Zhongshan Road, Shahekou District",
+        "hours": "Open all day, all year round",
+        "price": "Free of charge"
+      }
+    },
+    {
+      "slug": "wv-dalian-oriental-venice-water-city",
+      "source": "generated",
+      "title": {
+        "fr": "Oriental Venice Water City",
+        "en": "Oriental Venice Water City",
+        "zh": "东方威尼斯水城"
+      },
+      "summary": {
+        "fr": "Site à voir à Dalian, quartier Ganjingzi.",
+        "en": "Sight in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的景点。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.552647,
+        "lng": 121.41348
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Oriental Venice Water City",
+        "text": "",
+        "address": "East of Davos Convention Centre, Zhongshan District",
+        "hours": "Open all day, every day of the year",
+        "price": "Free of charge"
+      }
+    },
+    {
+      "slug": "wv-dalian-dalian-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Museum",
+        "en": "Dalian Museum",
+        "zh": "大连博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Ganjingzi.",
+        "en": "Museum in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.531853,
+        "lng": 121.3599
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E8%BF%9E%E7%8E%B0%E4%BB%A3%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E7%8E%B0%E4%BB%A3%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Dalian Museum",
+        "text": "",
+        "address": "No.10, Huizhan Road, Shahekou District",
+        "hours": "Open 09:00-17:00",
+        "price": "Free admission, but advance booking is required"
+      }
+    },
+    {
+      "slug": "wv-dalian-dalian-shell-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Shell Museum",
+        "en": "Dalian Shell Museum",
+        "zh": "大连贝壳博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Ganjingzi.",
+        "en": "Museum in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.524055,
+        "lng": 121.35233
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E8%BF%9E%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA%E4%B8%9C%E5%8D%97%E6%8C%91%E6%9C%88%E6%A1%A5%E4%B8%8A%E8%A5%BF%E5%8C%97%E6%9C%9B%E9%A9%AC%E6%A0%8F%E6%B2%B3%E5%A4%A7%E8%BF%9E%E8%B4%9D%E5%A3%B3%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA%E4%B8%9C%E5%8D%97%E6%8C%91%E6%9C%88%E6%A1%A5%E4%B8%8A%E8%A5%BF%E5%8C%97%E6%9C%9B%E9%A9%AC%E6%A0%8F%E6%B2%B3%E5%A4%A7%E8%BF%9E%E8%B4%9D%E5%A3%B3%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Dalian Shell Museum",
+        "text": "",
+        "address": "East of Xinghai Plaza, No.572 Zhongshan Road, Shahekou District",
+        "website": "http://shellmuseum.cn/"
+      }
+    },
+    {
+      "slug": "wv-dalian-bangchui-island",
+      "source": "generated",
+      "title": {
+        "fr": "Bangchui Island",
+        "en": "Bangchui Island",
+        "zh": "棒棰岛"
+      },
+      "summary": {
+        "fr": "Site naturel à Dalian, quartier Ganjingzi.",
+        "en": "Nature in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的自然景观。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.53661,
+        "lng": 121.43799
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Bangchui Island",
+        "text": "",
+        "address": "No.1 Yingbin Road, Zhongshan District",
+        "hours": "Open 08:30-16:00"
+      }
+    },
+    {
+      "slug": "wv-dalian-dalian-discovery-kingdom",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Discovery Kingdom",
+        "en": "Dalian Discovery Kingdom",
+        "zh": "大连发现王国主题公园"
+      },
+      "summary": {
+        "fr": "Site à voir à Dalian, quartier Ganjingzi.",
+        "en": "Sight in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的景点。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 39.081665,
+        "lng": 121.999269
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E8%BF%9E%E5%8F%91%E7%8E%B0%E7%8E%8B%E5%9B%BD.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E5%8F%91%E7%8E%B0%E7%8E%8B%E5%9B%BD.jpg",
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Dalian Discovery Kingdom",
+        "text": "",
+        "address": "No.36 Jinshi Road, Jinzhou District",
+        "price": "Tickets ¥150-¥260",
+        "website": "https://www.haichangdiscoveryland.com/dalian/"
+      }
+    },
+    {
+      "slug": "wv-dalian-chengyuan-hot-spring-villa",
+      "source": "generated",
+      "title": {
+        "fr": "Chengyuan Hot Spring Villa",
+        "en": "Chengyuan Hot Spring Villa",
+        "zh": "成园温泉山庄"
+      },
+      "summary": {
+        "fr": "Détente à Dalian, quartier Ganjingzi.",
+        "en": "Relaxation in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的休闲。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.9292579999,
+        "lng": 121.4770264583
+      },
+      "category": "zen",
+      "subCategory": {
+        "fr": "Détente",
+        "en": "Relaxation",
+        "zh": "休闲"
+      },
+      "difficulty": "easy",
+      "budget": "premium",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Chengyuan Hot Spring Villa",
+        "text": "",
+        "address": "66 Liushu Street, Hongqi Sub-district (红旗街道柳树街66号)",
+        "directions": "Bus route 709",
+        "hours": "Open 24 hours, closed briefly during Chinese New Year",
+        "price": "For adult-non-members, prices range from ¥99 to ¥269 depending on when you visit and how long you stay. Children pay half-price. Discounts are available if you become a member. Annual membership is ¥2000",
+        "website": "https://www.chengyuanwenquan.com/"
+      }
+    },
+    {
+      "slug": "wv-dalian-dalian-sports-center",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Sports Center",
+        "en": "Dalian Sports Center",
+        "zh": "大连体育中心"
+      },
+      "summary": {
+        "fr": "À faire à Dalian, quartier Ganjingzi.",
+        "en": "Things to do in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的体验。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 39.017419,
+        "lng": 121.559906
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pattern_-_Dalian_Stadium_-_6-South.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Pattern_-_Dalian_Stadium_-_6-South.jpg",
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Dalian Sports Center",
+        "text": "",
+        "address": "699 Lanling Road (岚岭路699号)",
+        "directions": "Take bus no. 1116 from outside the Huannan Square Station on Metro Line 1",
+        "website": "http://www.dlsportscenter.com/"
+      }
+    },
+    {
+      "slug": "wv-dalian-linhai-ski-field",
+      "source": "generated",
+      "title": {
+        "fr": "Linhai Ski Field",
+        "en": "Linhai Ski Field",
+        "zh": "林海滑雪场"
+      },
+      "summary": {
+        "fr": "À faire à Dalian, quartier Ganjingzi.",
+        "en": "Things to do in Ganjingzi, Dalian.",
+        "zh": "大连Ganjingzi的体验。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Ganjingzi",
+        "en": "Ganjingzi",
+        "zh": "Ganjingzi"
+      },
+      "coordinates": {
+        "lat": 38.9450927274,
+        "lng": 121.426034322
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Ganjingzi",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Ganjingzi",
+        "name": "Linhai Ski Field",
+        "text": "",
+        "address": "Nangou Village, Yingchengzi Town (营城子镇南沟村)",
+        "directions": "Take bus no. 1105 or 1113 and get off at Nangou Village",
+        "hours": "The ski field is only open during the ski season",
+        "price": "¥170 on weekdays, ¥200 on weekends, ¥240 on public holidays. ¥30 if you just want to visit and are not interested in skiing",
+        "website": "http://linhai.china-huaxue.com/"
+      }
+    },
+    {
       "slug": "wv-dalian-dalian-modern-museum",
       "source": "generated",
       "title": {
@@ -510,6 +1391,146 @@
       }
     },
     {
+      "slug": "wv-dalian-dalian-wushu-culture-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Wushu Culture Museum",
+        "en": "Dalian Wushu Culture Museum",
+        "zh": "大连武术文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Xigang.",
+        "en": "Museum in Xigang, Dalian.",
+        "zh": "大连Xigang的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Xigang",
+        "en": "Xigang",
+        "zh": "Xigang"
+      },
+      "coordinates": {
+        "lat": 38.8737717458,
+        "lng": 121.6241856369
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Xigang",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Xigang",
+        "name": "Dalian Wushu Culture Museum",
+        "text": "",
+        "address": "16 Zhongxia Road (仲夏路16号)",
+        "directions": "Take bus no. 5, 47, 501, 541 or 702. Get off at the Dalian Art Centre (大连艺术品中心). The museum is about 500 metres from the bus stop",
+        "hours": "09ː00-11ː00, 13ː00-16ː00, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.dlwswhbwg.com/"
+      }
+    },
+    {
+      "slug": "wv-dalian-dalian-science-and-technology-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Science and Technology Museum",
+        "en": "Dalian Science and Technology Museum",
+        "zh": "大连市科技馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Xigang.",
+        "en": "Museum in Xigang, Dalian.",
+        "zh": "大连Xigang的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Xigang",
+        "en": "Xigang",
+        "zh": "Xigang"
+      },
+      "coordinates": {
+        "lat": 38.900045903,
+        "lng": 121.6091625606
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Xigang",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Xigang",
+        "name": "Dalian Science and Technology Museum",
+        "text": "",
+        "address": "3 Changbai Street (长白街3号)",
+        "directions": "Take bus no. 4, 12, 29, 40, 407, 506, 541 or 702. Get off at the Dalian Transport Technicians College (大连交通技师学院). The museum is about 200 metres southwest of the bus stop",
+        "hours": "09ː00-17ː00, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.kejiguan.net.cn/"
+      }
+    },
+    {
       "slug": "wv-dalian-donghai-beach-haizhiyun-park",
       "source": "generated",
       "title": {
@@ -573,6 +1594,148 @@
         "address": "Binhai Road North (滨海北路)",
         "directions": "Take bus no.13 from Dalian Railway Station or take a metro train to Haizhiyun Station on Line 2",
         "price": "Admission is free. The sightseeing car costs ¥20 one-way or ¥30 return"
+      }
+    },
+    {
+      "slug": "wv-dalian-voice-of-the-century-world-music-culture-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Voice of the Century World Music Culture Museum",
+        "en": "Voice of the Century World Music Culture Museum",
+        "zh": "世纪留声世界音乐文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Zhongshan.",
+        "en": "Museum in Zhongshan, Dalian.",
+        "zh": "大连Zhongshan的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Zhongshan",
+        "en": "Zhongshan",
+        "zh": "Zhongshan"
+      },
+      "coordinates": {
+        "lat": 38.9240601656,
+        "lng": 121.6853635326
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Zhongshan",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Zhongshan",
+        "name": "Voice of the Century World Music Culture Museum",
+        "text": "",
+        "address": "75 Gangpu Road (港浦路75号)",
+        "directions": "take bus no. 13 and get off at either Gangdong First Street (港东一街) or Gangdong Fifth Street (港东五街)",
+        "hours": "Wed-Sun 09:00-22:00",
+        "price": "Normally ¥100, but only ¥50-58 if booked online",
+        "website": "http://www.shijiliusheng.cn/"
+      }
+    },
+    {
+      "slug": "wv-dalian-zhongshan-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Zhongshan Art Museum",
+        "en": "Zhongshan Art Museum",
+        "zh": "中山美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Zhongshan.",
+        "en": "Museum in Zhongshan, Dalian.",
+        "zh": "大连Zhongshan的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Zhongshan",
+        "en": "Zhongshan",
+        "zh": "Zhongshan"
+      },
+      "coordinates": {
+        "lat": 38.9020099897,
+        "lng": 121.67793785
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E8%BF%9E%E4%B8%AD%E5%B1%B1%E7%BE%8E%E6%9C%AF%E9%A6%86.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E4%B8%AD%E5%B1%B1%E7%BE%8E%E6%9C%AF%E9%A6%86.JPG",
+      "voyage": {
+        "page": "Dalian/Zhongshan",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Zhongshan",
+        "name": "Zhongshan Art Museum",
+        "text": "",
+        "address": "98 Yingbin Road (迎宾路98号)",
+        "directions": "Bus routes 90, 404, 520, and 703. Bus 703 originates from outside the Youhao Square Station on Metro Line 2 and terminates just a few hundred metres from the museum",
+        "hours": "Tue-Sun 09ː00-16ː30",
+        "price": "Free",
+        "website": "http://www.dlzsmsg.com/"
       }
     },
     {
@@ -978,6 +2141,76 @@
       }
     },
     {
+      "slug": "wv-dalian-dalian-university-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian University Museum",
+        "en": "Dalian University Museum",
+        "zh": "大连大学博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Jinzhou.",
+        "en": "Museum in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.0992255514,
+        "lng": 121.8148674931
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Dalian University Museum",
+        "text": "",
+        "address": "Dalian University, 10 Xuefu Street (学府大街10号大连大学内)",
+        "directions": "Take a metro train to the Free Trade Zone Station on Metro Line 3, then catch Changhe Bus no. 811 (昌赫811路) or take DDA bus route 5 from central DDA.",
+        "hours": "Wed and Fri only 13ː00-15ː00",
+        "price": "Free",
+        "website": "http://www.dldxbwg.com/"
+      }
+    },
+    {
       "slug": "wv-dalian-guan-xiangying-memorial-hall",
       "source": "generated",
       "title": {
@@ -1116,6 +2349,76 @@
         "directions": "about 1 km west of China Railway 19th Bureau Station (十九局站) on Metro Line 3; or take Jinzhou bus route 103 from Jinzhou Railway Station and get off at No.108 Middle School (108中学)",
         "hours": "Tue-Sun 09ː00-16ː00",
         "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-dalian-museum-of-chinese-culture",
+      "source": "generated",
+      "title": {
+        "fr": "Museum of Chinese Culture",
+        "en": "Museum of Chinese Culture",
+        "zh": "华夏文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Jinzhou.",
+        "en": "Museum in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.0880010973,
+        "lng": 122.005327177
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Museum of Chinese Culture",
+        "text": "",
+        "address": "Golden Pebble Beach Culture Expo Square, 65 Golden Pebble Road (金石路65号金石滩文化博览广场内)",
+        "directions": "500 metres east of the Golden Pebble Beach Station on Metro Line 3",
+        "hours": "April 25th-October 25thː 08ː00-17ː00, October 26th-April 24thː 08ː30-16ː30",
+        "price": "¥100",
+        "website": "http://www.hxwhbwg.com/ {{dead link|August 2020|December 2020}}"
       }
     },
     {
@@ -1258,6 +2561,203 @@
       }
     },
     {
+      "slug": "wv-dalian-old-dalian-folk-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Old Dalian Folk Museum",
+        "en": "Old Dalian Folk Museum",
+        "zh": "老大连民俗馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Jinzhou.",
+        "en": "Museum in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.06491055,
+        "lng": 121.95654211
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Old Dalian Folk Museum",
+        "text": ""
+      }
+    },
+    {
+      "slug": "wv-dalian-blueberry-valley-manor",
+      "source": "generated",
+      "title": {
+        "fr": "Blueberry Valley Manor",
+        "en": "Blueberry Valley Manor",
+        "zh": "蓝莓谷庄园"
+      },
+      "summary": {
+        "fr": "Site naturel à Dalian, quartier Jinzhou.",
+        "en": "Nature in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的自然景观。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.069420296,
+        "lng": 121.9638638928
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Blueberry Valley Manor",
+        "text": "",
+        "website": "http://1lanmei.com/"
+      }
+    },
+    {
+      "slug": "wv-dalian-dalian-coast-national-geopark",
+      "source": "generated",
+      "title": {
+        "fr": "Dalian Coast National Geopark",
+        "en": "Dalian Coast National Geopark",
+        "zh": "大连滨海国家地质公园"
+      },
+      "summary": {
+        "fr": "Site à voir à Dalian, quartier Jinzhou.",
+        "en": "Sight in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的景点。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.0678390878,
+        "lng": 122.0482806413
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E8%BF%9E%E5%9B%BD%E5%AE%B6%E5%9C%B0%E8%B4%A8%E5%85%AC%E5%9B%AD11-%E8%9F%B9%E5%B0%86%E5%87%BA%E6%B4%9E-%E6%B5%B7%E8%9A%80%E5%B4%96.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%BF%9E%E5%9B%BD%E5%AE%B6%E5%9C%B0%E8%B4%A8%E5%85%AC%E5%9B%AD11-%E8%9F%B9%E5%B0%86%E5%87%BA%E6%B4%9E-%E6%B5%B7%E8%9A%80%E5%B4%96.JPG",
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Dalian Coast National Geopark",
+        "text": "",
+        "directions": "Special buses to the park depart from outside Golden Pebble Beach Station on Metro Line 3",
+        "hours": "08ː30-16ː00",
+        "price": "¥180"
+      }
+    },
+    {
       "slug": "wv-dalian-dongjiagou-botantical-gardens",
       "source": "generated",
       "title": {
@@ -1319,6 +2819,322 @@
         "name": "Dongjiagou Botantical Gardens",
         "text": "A popular place for locals; a small local park.",
         "directions": "Take Changhe bus route 805 (昌赫805) from Free Trade Zone metro Station and get off at No.5 Middle School of DDA (五中)"
+      }
+    },
+    {
+      "slug": "wv-dalian-lavender-manor",
+      "source": "generated",
+      "title": {
+        "fr": "Lavender Manor",
+        "en": "Lavender Manor",
+        "zh": "紫云花汐薰衣草庄园"
+      },
+      "summary": {
+        "fr": "Site à voir à Dalian, quartier Jinzhou.",
+        "en": "Sight in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的景点。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.3018135352,
+        "lng": 121.9126241872
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Lavender Manor",
+        "text": "",
+        "website": "http://www.ziyunhuaxi.com/"
+      }
+    },
+    {
+      "slug": "wv-dalian-little-black-mountain-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Little Black Mountain Forest Park",
+        "en": "Little Black Mountain Forest Park",
+        "zh": "小黑山森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Dalian, quartier Jinzhou.",
+        "en": "Park in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的公园。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.3033485352,
+        "lng": 121.9094731872
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Little Black Mountain Forest Park",
+        "text": ""
+      }
+    },
+    {
+      "slug": "wv-dalian-tongniu-ridge",
+      "source": "generated",
+      "title": {
+        "fr": "Tongniu Ridge",
+        "en": "Tongniu Ridge",
+        "zh": "童牛岭"
+      },
+      "summary": {
+        "fr": "Site à voir à Dalian, quartier Jinzhou.",
+        "en": "Sight in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的景点。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.0321031564,
+        "lng": 121.7784828568
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Tongniu Ridge",
+        "text": ""
+      }
+    },
+    {
+      "slug": "wv-dalian-xiangying-park",
+      "source": "generated",
+      "title": {
+        "fr": "Xiangying Park",
+        "en": "Xiangying Park",
+        "zh": "向应公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Dalian, quartier Jinzhou.",
+        "en": "Park in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的公园。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.1010945207,
+        "lng": 121.7159921475
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Xiangying Park",
+        "text": ""
+      }
+    },
+    {
+      "slug": "wv-dalian-gold-dragon-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Gold Dragon Temple",
+        "en": "Gold Dragon Temple",
+        "zh": "金龙观"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Dalian, quartier Jinzhou.",
+        "en": "Place of worship in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的宗教场所。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.2241689414,
+        "lng": 121.6732549226
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Gold Dragon Temple",
+        "text": ""
       }
     },
     {
@@ -1384,6 +3200,69 @@
         "text": "Arguably one of the most famous temples in Southern Liaoning. A Buddhist temple built in the Ming dynasty; very popular during Spring Festival and 16th March with a special event.",
         "directions": "about 2km north-west from Dalian University where can be reached by DDA bus route 5 and Changhe 811.",
         "price": "Admission adults ¥20; children, senior citizens from 60 to 69 and students ¥10; senior citizens over 70 free"
+      }
+    },
+    {
+      "slug": "wv-dalian-stone-drum-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Stone Drum Temple",
+        "en": "Stone Drum Temple",
+        "zh": "石鼓寺"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Dalian, quartier Jinzhou.",
+        "en": "Place of worship in Jinzhou, Dalian.",
+        "zh": "大连Jinzhou的宗教场所。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Jinzhou",
+        "en": "Jinzhou",
+        "zh": "Jinzhou"
+      },
+      "coordinates": {
+        "lat": 39.0913251001,
+        "lng": 121.7813982649
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Jinzhou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/Jinzhou",
+        "name": "Stone Drum Temple",
+        "text": ""
       }
     },
     {
@@ -1590,6 +3469,78 @@
       }
     },
     {
+      "slug": "wv-dalian-lushun-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Lüshun Museum",
+        "en": "Lüshun Museum",
+        "zh": "旅顺博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Lüshunkou.",
+        "en": "Museum in Lüshunkou, Dalian.",
+        "zh": "大连Lüshunkou的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Lüshunkou",
+        "en": "Lüshunkou",
+        "zh": "Lüshunkou"
+      },
+      "coordinates": {
+        "lat": 38.807215,
+        "lng": 121.229946
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%97%85%E9%A0%86%E5%8D%9A%E7%89%A9%E9%A4%A8%EF%BC%88%E9%97%9C%E6%9D%B1%E5%BB%B3%E9%83%BD%E7%9D%A3%E5%BA%9C%EF%BC%89%EF%BC%88%E6%AD%A3%EF%BC%89.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E6%97%85%E9%A0%86%E5%8D%9A%E7%89%A9%E9%A4%A8%EF%BC%88%E9%97%9C%E6%9D%B1%E5%BB%B3%E9%83%BD%E7%9D%A3%E5%BA%9C%EF%BC%89%EF%BC%88%E6%AD%A3%EF%BC%89.JPG",
+      "voyage": {
+        "page": "Dalian/Lüshunkou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/L%C3%BCshunkou",
+        "name": "Lüshun Museum",
+        "text": "",
+        "address": "42 Liening Street (列宁街42号)",
+        "directions": "take bus no. 10 from the Lüshun Metro Station or bus no. 1 from the Lüshun Bus Station",
+        "hours": "April-October: 09:00-16:30, November-March: 09:00-16:00, no entry in last 30 minutes, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.lvshunmuseum.org/"
+      }
+    },
+    {
       "slug": "wv-dalian-lushun-railway-station",
       "source": "generated",
       "title": {
@@ -1655,6 +3606,76 @@
         "address": "8 Jinggang Street (井岗街8号)",
         "directions": "take bus no. 10 from the Lüshun Metro Station or bus no. 18 or 19 from the Lüshun Bus Station",
         "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-dalian-lushun-submarine-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Lüshun Submarine Museum",
+        "en": "Lüshun Submarine Museum",
+        "zh": "大连旅顺潜艇博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Dalian, quartier Lüshunkou.",
+        "en": "Museum in Lüshunkou, Dalian.",
+        "zh": "大连Lüshunkou的博物馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Lüshunkou",
+        "en": "Lüshunkou",
+        "zh": "Lüshunkou"
+      },
+      "coordinates": {
+        "lat": 38.793988,
+        "lng": 121.267475
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Lüshunkou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/L%C3%BCshunkou",
+        "name": "Lüshun Submarine Museum",
+        "text": "",
+        "address": "966 Huangjin Street (黄金街966号)",
+        "directions": "take bus no. 13 from the Baiyun Tunnel (白云隧道) bus stop, which you can find at the eastern end of the Tunnel and about 240 m from the Lüshun Bus Station",
+        "hours": "08:00-18:00",
+        "price": "¥30",
+        "website": "http://www.qtmuseum.com/"
       }
     },
     {
@@ -2006,6 +4027,74 @@
       }
     },
     {
+      "slug": "wv-dalian-yinggeshi-botanical-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Yinggeshi Botanical Garden",
+        "en": "Yinggeshi Botanical Garden",
+        "zh": "英歌石植物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Dalian, quartier Lüshunkou.",
+        "en": "Park in Lüshunkou, Dalian.",
+        "zh": "大连Lüshunkou的公园。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Lüshunkou",
+        "en": "Lüshunkou",
+        "zh": "Lüshunkou"
+      },
+      "coordinates": {
+        "lat": 38.894798553,
+        "lng": 121.353120843
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Lüshunkou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/L%C3%BCshunkou",
+        "name": "Yinggeshi Botanical Garden",
+        "text": "",
+        "address": "Lüshun Middle Road, Yinggeshi Village, Longwangtang Sub-district, Dalian Hi-Tech Zone (大连市高新园区龙王塘街道英歌石村旅顺中路)",
+        "directions": "take bus no. 260 from either the Lüshun Bus Station or the Lüshun Metro Station",
+        "hours": "Mar 15-Nov 15: 07:30-17:30, closed during the rest of the year",
+        "price": "For most of the year, the entry fee is ¥30. But expect to pay ¥60 from April 15th to June 15th and also between September 20th and October 10th. The fare for the sightseeing car is ¥20",
+        "website": "http://www.ygszwy.com/"
+      }
+    },
+    {
       "slug": "wv-dalian-hengshan-north-putuo-cultural-theme-park",
       "source": "generated",
       "title": {
@@ -2073,6 +4162,144 @@
         "hours": "06:00-18:00",
         "price": "Entry is free but car park users must pay ¥10 for small vehicles or ¥20 for large vehicles",
         "website": "http://www.dlhss.com/"
+      }
+    },
+    {
+      "slug": "wv-dalian-laotie-mountain-hot-spring",
+      "source": "generated",
+      "title": {
+        "fr": "Laotie Mountain Hot Spring",
+        "en": "Laotie Mountain Hot Spring",
+        "zh": "老铁山温泉"
+      },
+      "summary": {
+        "fr": "Site naturel à Dalian, quartier Lüshunkou.",
+        "en": "Nature in Lüshunkou, Dalian.",
+        "zh": "大连Lüshunkou的自然景观。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Lüshunkou",
+        "en": "Lüshunkou",
+        "zh": "Lüshunkou"
+      },
+      "coordinates": {
+        "lat": 38.7606092851,
+        "lng": 121.141348798
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Lüshunkou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/L%C3%BCshunkou",
+        "name": "Laotie Mountain Hot Spring",
+        "text": "",
+        "address": "703 Zhongmu Road, Yinjia Village, Tieshan Sub-district (铁山街道尹家村中牧路703号)",
+        "directions": "take a train to the Tieshan Metro Station; from there, either walk 1.5 km or take bus no. 217 to the Tieshan Transport Hub (铁山枢纽站) and transfer to bus no. 215; get off at Yinjia Village (尹家村站)",
+        "hours": "08:00-22:30",
+        "price": "¥128",
+        "website": "http://www.ltswq.com.cn/"
+      }
+    },
+    {
+      "slug": "wv-dalian-lushun-kaishi-hot-spring-resort",
+      "source": "generated",
+      "title": {
+        "fr": "Lüshun Kaishi Hot Spring Resort",
+        "en": "Lüshun Kaishi Hot Spring Resort",
+        "zh": "旅顺开世温泉度假酒店"
+      },
+      "summary": {
+        "fr": "Détente à Dalian, quartier Lüshunkou.",
+        "en": "Relaxation in Lüshunkou, Dalian.",
+        "zh": "大连Lüshunkou的休闲。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Lüshunkou",
+        "en": "Lüshunkou",
+        "zh": "Lüshunkou"
+      },
+      "coordinates": {
+        "lat": 38.9118246431,
+        "lng": 121.1840436004
+      },
+      "category": "zen",
+      "subCategory": {
+        "fr": "Détente",
+        "en": "Relaxation",
+        "zh": "休闲"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dalian/Lüshunkou",
+        "url": "https://en.wikivoyage.org/wiki/Dalian/L%C3%BCshunkou",
+        "name": "Lüshun Kaishi Hot Spring Resort",
+        "text": "",
+        "address": "1 Xingcheng Street, Beihai Sub-district (北海街道兴城街1号)",
+        "directions": "take bus no. 230 or 231 from either the Lüshun Bus Station or the Lüshun Metro Station. Get off at Lijiagou (李家沟); the hot spring resort is about 1.4 km south-southwest of the bus stop",
+        "hours": "09:00-22:00",
+        "price": "Adults ¥198. Children under 1.4 metres in height can enter for free",
+        "website": "http://www.lvshunhotspring.com/"
       }
     }
   ]

@@ -1309,6 +1309,74 @@
       }
     },
     {
+      "slug": "wv-zhuhai-zhuhai-golf-club",
+      "source": "generated",
+      "title": {
+        "fr": "Zhuhai Golf Club",
+        "en": "Zhuhai Golf Club",
+        "zh": "珠海高尔夫俱乐部"
+      },
+      "summary": {
+        "fr": "À faire à Zhuhai.",
+        "en": "Things to do in Zhuhai.",
+        "zh": "珠海的体验。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.3694773487,
+        "lng": 113.5740780074
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "premium",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Zhuhai Golf Club",
+        "text": "",
+        "address": "Tangjiawan, Xiangzhou District (香洲区唐家湾)",
+        "directions": "The nearest bus stop is the Pearl Land (珍珠乐园) bus stop, which is served by bus routes 3, 3a, 10, 10a, 66, 68 and 69. You can also catch a free shuttle bus from the Jiuzhou Ferry Terminal, which runs twice a day on weekdays and three times a day on weekends and public holidays. Seats on the shuttle bus heading to the golf club must be booked at least one day in advance while seats on the return journey must be booked at least 2 hours in advance",
+        "hours": "07:00-18:00",
+        "price": "Tuesday, Wednesday and Thursday prices for non members: ¥730 (18-hole course), ¥530 (9-hole course). Monday and Friday prices for non-members: ¥930 (18-hole course), ¥650 (9-hole course). Weekend & public holiday prices for non-members: ¥1480 (18-hole course), ¥1000 (9-hole course)",
+        "website": "http://www.zhuhaigc.com/"
+      }
+    },
+    {
       "slug": "wv-zhuhai-macanese-vegetarian-buffet",
       "source": "generated",
       "title": {

@@ -5,6 +5,18 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.5.0] - 2027-12-13
+
+### Ajouté
+
+- Lieux : nouvelle catégorie « Sensations et loisirs ». Six grands classiques écrits à la main (luge de la Grande Muraille à Mutianyu, pont de verre du Grand Canyon de Zhangjiajie, passerelles du mont Tianmen, luge du mont Yao à Guilin, escalade à Yangshuo, glissades de glace de Harbin) et une fiche sur les jeux d'enquête (剧本杀) et salles d'évasion à Shanghai, Pékin et Chengdu.
+- Lieux : les parcs d'attractions, parcs aquatiques et stations de ski déjà présents rejoignent la catégorie. Les filtres « en famille » et « en solo » s'y appliquent.
+- Action « Adresses OpenStreetMap » : mode `loisirs` qui cherche karting, luges d'été, tyroliennes, salles d'évasion, parcs et pistes de ski dans un rayon de 40 km.
+
+### Modifié
+
+- Agenda : quand un événement n'a pas sa propre photo, une photo d'illustration montre ce type de fête à la bonne saison (marathon, lanternes, glace, neige, fleurs, feuilles rouges, bateaux-dragons...), avec une mention qui le précise. Dix événements gagnent une photo prise sur place, comme la neige sur le Huangshan.
+
 ## [3.4.0] - 2027-12-11
 
 ### Ajouté
@@ -534,7 +546,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.4.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.5.0...HEAD
+[3.5.0]: https://github.com/ramyozi/sinora/compare/v3.4.0...v3.5.0
 [3.4.0]: https://github.com/ramyozi/sinora/compare/v3.3.1...v3.4.0
 [3.3.1]: https://github.com/ramyozi/sinora/compare/v3.3.0...v3.3.1
 [3.3.0]: https://github.com/ramyozi/sinora/compare/v3.2.0...v3.3.0

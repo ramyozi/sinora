@@ -1415,7 +1415,9 @@
         "rain": "Compatible pluie"
       },
       "reset": "Réinitialiser les filtres",
-      "noResults": "Aucune activité ne correspond à ces filtres."
+      "noResults": "Aucune activité ne correspond à ces filtres.",
+      "showMore": "Afficher {n} de plus",
+      "showing": "{n} sur {total}"
     },
     "detail": {
       "backToList": "Toutes les activités",

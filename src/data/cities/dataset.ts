@@ -510,7 +510,7 @@ export const cities: City[] = [
         },
         category: "quartier",
         coordinates: { lat: 31.2167, lng: 121.4571 },
-        wikiTitle: "Shanghai French Concession",
+        wikiTitle: "Wukang Mansion",
         description: {
           fr: "Avenues plantées de platanes, boutiques indépendantes, cafés.",
           en: "Plane-tree avenues, indie boutiques, cafés.",

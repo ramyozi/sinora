@@ -887,7 +887,7 @@ export const beijingActivities: Activity[] = [
       zh: "沿繁华商业街品尝串烧、蒸饺与宫廷点心。",
     },
     longDescription: {
-      fr: "Wangfujing concentre, sur une artiere piétonne, l'éventail de la cuisine de rue pékinoise. On grignote des jianbing (crêpe salée), des brochettes d'agneau cuminés, des raviolis à la vapeur, puis on termine par une douceur impériale : la crème de petits pois sucrée ou le yaourt en pot. Une introduction simple et joyeuse à la table du Nord, idéale pour une première soirée.",
+      fr: "Wangfujing concentre, sur une artère piétonne, l'éventail de la cuisine de rue pékinoise. On grignote des jianbing (crêpe salée), des brochettes d'agneau cuminés, des raviolis à la vapeur, puis on termine par une douceur impériale : la crème de petits pois sucrée ou le yaourt en pot. Une introduction simple et joyeuse à la table du Nord, idéale pour une première soirée.",
       en: "On a single pedestrian artery, Wangfujing condenses the full range of Beijing street food. You nibble jianbing (savoury crepe), cumin lamb skewers, steamed dumplings, then finish with an imperial sweet: sugared pea cream or pot-set yoghurt. A simple, joyful introduction to northern cooking, ideal for a first evening.",
       zh: "王府井在一条步行街上浓缩了北京街头美食的全貌。先尝煎饼、孜然羊肉串、蒸饺,再以宫廷甜点收尾:豌豆黄或陶罐酸奶。这是对北方饮食简单而欢快的入门,适合到访首夜。",
     },
@@ -917,7 +917,7 @@ export const beijingActivities: Activity[] = [
     accessibility: {
       wheelchairAccessible: true,
       notes: {
-        fr: "Artiere piétonne large et plane.",
+        fr: "Artère piétonne large et plane.",
         en: "Wide, flat pedestrian street.",
         zh: "步行街宽阔平坦。",
       },

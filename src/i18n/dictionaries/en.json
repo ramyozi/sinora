@@ -1415,7 +1415,9 @@
         "rain": "Rain-friendly"
       },
       "reset": "Reset filters",
-      "noResults": "No activity matches these filters."
+      "noResults": "No activity matches these filters.",
+      "showMore": "Show {n} more",
+      "showing": "{n} of {total}"
     },
     "detail": {
       "backToList": "All activities",

@@ -1415,7 +1415,9 @@
         "rain": "适合雨天"
       },
       "reset": "重置筛选",
-      "noResults": "没有符合这些筛选条件的活动。"
+      "noResults": "没有符合这些筛选条件的活动。",
+      "showMore": "再显示 {n} 项",
+      "showing": "第 1 至 {n} 项,共 {total} 项"
     },
     "detail": {
       "backToList": "全部活动",

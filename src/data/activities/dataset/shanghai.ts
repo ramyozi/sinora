@@ -95,7 +95,7 @@ export const shanghaiActivities: Activity[] = [
         zh: "上外滩某处天台小酌:同样的景,没有人潮。",
       },
       idealMoment: {
-        fr: "Vers 18h30, à l'instant ou les façades s'allument une à une.",
+        fr: "Vers 18h30, à l'instant où les façades s'allument une à une.",
         en: "Around 6:30pm, the moment facades light up one by one.",
         zh: "约18:30,外墙逐一亮起的瞬间。",
       },
@@ -622,7 +622,7 @@ export const shanghaiActivities: Activity[] = [
     rating: 4.7,
     reviewCount: 1130,
     badges: ["local-favorite", "hidden-gem"],
-    coverWikiTitle: "Shanghai French Concession",
+    coverWikiTitle: "Wukang Mansion",
     immersion: {
       whyGo: [
         {

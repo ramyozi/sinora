@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { curatedActivities } from "./index";
+import { curatedActivities, getAllActivities } from "./index";
+import { EXCLUDED_GENERATED_SLUGS } from "./excluded";
 
 // Garde-fou orthographique sur les activites editoriales (les activites
 // generees reprennent les libelles Wikidata tels quels).
 const UNACCENTED =
-  /(?<!\p{L})(fete|annee|ete|theatre|scenes?|activites|reservez|reservation|soirees?|hotels?|pekin|imperiale?|opera|cinema|musee|apres|tres|journee|cafes?|metro|deja|siecles?|premiere|riviere|lumiere|interieur|entree|decouverte|experience|itineraire|telepherique|velo)(?!\p{L})/iu;
+  /(?<!\p{L})(fete|annee|ete|theatre|scenes?|activites|reservez|reservation|soirees?|hotels?|pekin|imperiale?|opera|cinema|musee|apres|tres|journee|cafes?|metro|deja|siecles?|premiere|riviere|lumiere|interieur|entree|decouverte|experience|itineraire|telepherique|velo|the|artiere)(?!\p{L})/iu;
 
 function frenchTexts(value: unknown, out: string[] = []): string[] {
   if (Array.isArray(value)) value.forEach((v) => frenchTexts(v, out));
@@ -25,5 +26,25 @@ describe("activites editoriales", () => {
         .map((t) => `${a.slug}: ${t.slice(0, 60)}`),
     );
     expect(offenders).toEqual([]);
+  });
+
+  it("n'affichent pas de titre francais en chinois ni de transcription", () => {
+    const cjk = /[\u3400-\u9fff]/;
+    const offenders = getAllActivities()
+      .filter(
+        (a) =>
+          cjk.test(a.title.fr) ||
+          /chinois simplifi|chinese:|pinyin/i.test(
+            `${a.summary.fr} ${a.summary.en}`,
+          ),
+      )
+      .map((a) => a.slug);
+    expect(offenders).toEqual([]);
+  });
+
+  it("ecartent les entrees qui ne sont pas des activites", () => {
+    const slugs = new Set(getAllActivities().map((a) => a.slug));
+    for (const slug of EXCLUDED_GENERATED_SLUGS)
+      expect(slugs.has(slug), slug).toBe(false);
   });
 });

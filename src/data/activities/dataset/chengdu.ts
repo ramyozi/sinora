@@ -157,7 +157,7 @@ export const chengduActivities: Activity[] = [
       zh: "人民公园茶馆午后",
     },
     summary: {
-      fr: "Fauteuils en bambou, the qui infuse et nettoyage d'oreilles : le Chengdu éternel.",
+      fr: "Fauteuils en bambou, thé qui infuse et nettoyage d'oreilles : le Chengdu éternel.",
       en: "Bamboo chairs, steeping tea and ear-cleaning: timeless Chengdu.",
       zh: "竹椅、慢泡的茶与采耳:不变的成都。",
     },
@@ -208,7 +208,7 @@ export const chengduActivities: Activity[] = [
       zh: "茶馆8:00-21:00;午后氛围最为悠然。",
     },
     pricing: {
-      fr: "The 15-30 CNY le verre, eau chaude à volonté ; nettoyage d'oreilles 30-50 CNY.",
+      fr: "Thé 15-30 CNY le verre, eau chaude à volonté ; nettoyage d'oreilles 30-50 CNY.",
       en: "Tea 15-30 CNY a glass, free hot water refills; ear cleaning 30-50 CNY.",
       zh: "茶15-30元一杯,热水免费续;采耳30-50元。",
     },
@@ -376,7 +376,7 @@ export const chengduActivities: Activity[] = [
         zh: "傍晚先游武侯祠,趁锦里尚未点灯。",
       },
       idealMoment: {
-        fr: "Au crépuscule, à l'instant ou les lanternes prennent le relais du jour.",
+        fr: "Au crépuscule, à l'instant où les lanternes prennent le relais du jour.",
         en: "At dusk, the moment lanterns take over from daylight.",
         zh: "黄昏时分,灯笼接替天光的瞬间。",
       },
@@ -564,7 +564,7 @@ export const chengduActivities: Activity[] = [
       zh: "中国最火辣的锅底,围着翻滚的锅分享。",
     },
     longDescription: {
-      fr: "Le hotpot de Chengdu, c'est une marmite de bouillon rouge ou flottent piments sèches et grains de poivre du Sichuan, source de l'effet anesthésiant 'ma'. Chacun y plonge viandes, abats, légumes et nouilles, à son rythme. Bruyant, convivial, transpirant : c'est moins un repas qu'un rituel social. Des versions à bouillon clair existent pour les palais prudents.",
+      fr: "Le hotpot de Chengdu, c'est une marmite de bouillon rouge où flottent piments sèches et grains de poivre du Sichuan, source de l'effet anesthésiant 'ma'. Chacun y plonge viandes, abats, légumes et nouilles, à son rythme. Bruyant, convivial, transpirant : c'est moins un repas qu'un rituel social. Des versions à bouillon clair existent pour les palais prudents.",
       en: "Chengdu hotpot is a cauldron of red broth where dried chillies and Sichuan peppercorns float, the source of the numbing 'ma' effect. Everyone dips meats, offal, vegetables and noodles, at their own pace. Loud, convivial, sweat-inducing: less a meal than a social ritual. Clear-broth versions exist for cautious palates.",
       zh: "成都火锅是一锅红汤,干辣椒与花椒漂浮其上,正是麻味的来源。各人按自己的节奏涮入肉类、内脏、蔬菜与面条。喧闹、亲密、令人冒汗:与其说是一餐,不如说是一场社交仪式。也有清汤锅底供谨慎的味蕾。",
     },

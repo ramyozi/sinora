@@ -3,6 +3,7 @@ import { shanghaiActivities } from "./dataset/shanghai";
 import { chengduActivities } from "./dataset/chengdu";
 import { xianActivities } from "./dataset/xian";
 import { generatedActivities } from "./generated";
+import { EXCLUDED_GENERATED_SLUGS } from "./excluded";
 import { computeEditorialScore } from "./scoring";
 import type { Activity } from "./types";
 
@@ -79,7 +80,9 @@ export const curatedActivities: Activity[] = [
 const curatedSlugs = new Set(curatedActivities.map((a) => a.slug));
 export const activities: Activity[] = [
   ...curatedActivities,
-  ...generatedActivities.filter((a) => !curatedSlugs.has(a.slug)),
+  ...generatedActivities.filter(
+    (a) => !curatedSlugs.has(a.slug) && !EXCLUDED_GENERATED_SLUGS.has(a.slug),
+  ),
 ];
 
 // Index par slug pour un acces O(1) depuis les pages de detail.

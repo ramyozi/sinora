@@ -1,7 +1,15 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { LayoutGrid, List, MapPin, Search, SlidersHorizontal, X } from "lucide-react";
+import { fmt } from "@/lib/format";
+import {
+  LayoutGrid,
+  List,
+  MapPin,
+  Search,
+  SlidersHorizontal,
+  X,
+} from "lucide-react";
 import { useUrlFilters } from "@/lib/url-filters";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -82,6 +90,8 @@ function Chip({
 // Explorateur d'activites : recherche fuzzy, panneau de filtres riche,
 // tri, et grille de cartes immersives. Tout le filtrage est cote client
 // pour une reponse instantanee.
+const PAGE_SIZE = 24;
+
 export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
   const a = dict.activities;
   const url = useUrlFilters();
@@ -96,7 +106,8 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
 
   // Etat local pour les autres dimensions de filtrage (budgets, saisons,
   // affluence, bascules rapides...) qui restent ephemeres.
-  const [otherFilters, setOtherFilters] = useState<ActivityFilters>(emptyFilters);
+  const [otherFilters, setOtherFilters] =
+    useState<ActivityFilters>(emptyFilters);
   const [panelOpen, setPanelOpen] = useState(false);
 
   // Vue effective : URL + etat local. React Compiler memoise automatiquement
@@ -122,15 +133,21 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
   );
   let visible: Activity[];
   if (sort === "editorial") {
-    const order = new Map(
-      entries.map((e, i) => [e.activity.slug, i] as const),
-    );
+    const order = new Map(entries.map((e, i) => [e.activity.slug, i] as const));
     visible = [...filteredBase].sort(
       (x, y) => (order.get(x.slug) ?? 0) - (order.get(y.slug) ?? 0),
     );
   } else {
     visible = sortActivities(filteredBase, sort);
   }
+
+  // Affichage par lots : la page ne rend pas des centaines de cartes d'un
+  // coup. Le compteur repart a zero des que les filtres ou le tri changent.
+  const listKey = JSON.stringify([filters, sort]);
+  const [shown, setShown] = useState({ key: listKey, count: PAGE_SIZE });
+  const shownCount = shown.key === listKey ? shown.count : PAGE_SIZE;
+  const page = visible.slice(0, shownCount);
+  const remaining = visible.length - page.length;
 
   const activeCount = countActiveFilters(filters);
   const imageBySlug = useMemo(
@@ -189,8 +206,8 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
       {/* Bandeau de filtres actifs URL-driven : ville(s), avec X pour retirer
           chacune et un reset global si plusieurs criteres sont actifs. */}
       {activeCityChips.length > 0 && (
-        <div className="flex flex-wrap items-center gap-2 rounded-card border border-accent/30 bg-accent/5 px-3 py-2 text-sm">
-          <span className="text-xs font-semibold uppercase tracking-wide text-muted">
+        <div className="rounded-card border-accent/30 bg-accent/5 flex flex-wrap items-center gap-2 border px-3 py-2 text-sm">
+          <span className="text-muted text-xs font-semibold tracking-wide uppercase">
             {a.activeFilters.label}
           </span>
           {activeCityChips.map((c) => (
@@ -198,7 +215,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
               key={c.slug}
               type="button"
               onClick={() => toggleCity(c.slug)}
-              className="inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-0.5 text-xs font-medium text-accent-foreground transition-colors hover:bg-accent/90"
+              className="bg-accent text-accent-foreground hover:bg-accent/90 inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium transition-colors"
             >
               <MapPin className="size-3" />
               {c.name}
@@ -208,7 +225,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
           <button
             type="button"
             onClick={resetAll}
-            className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
+            className="text-accent ml-auto inline-flex items-center gap-1 text-xs font-medium hover:underline"
           >
             <X className="size-3.5" />
             {a.activeFilters.clearAll}
@@ -218,8 +235,8 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
 
       {/* Barre d'outils : recherche + tri + bouton filtres. */}
       <div className="flex flex-wrap items-center gap-2">
-        <div className="relative min-w-0 flex-1">
-          <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted" />
+        <div className="relative min-w-0 basis-full sm:flex-1 sm:basis-0">
+          <Search className="text-muted pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2" />
           <input
             type="search"
             value={filters.query}
@@ -227,7 +244,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
               setOtherFilters((p) => ({ ...p, query: e.target.value }))
             }
             placeholder={a.filters.searchPlaceholder}
-            className="h-10 w-full appearance-none rounded-lg border border-border bg-surface pl-9 pr-3 text-sm text-foreground placeholder:text-muted focus:border-accent focus:outline-none [&::-webkit-search-cancel-button]:appearance-none [&::-webkit-search-decoration]:appearance-none"
+            className="border-border bg-surface text-foreground placeholder:text-muted focus:border-accent h-10 w-full appearance-none rounded-lg border pr-3 pl-9 text-sm focus:outline-none [&::-webkit-search-cancel-button]:appearance-none [&::-webkit-search-decoration]:appearance-none"
           />
         </div>
         <label className="sr-only" htmlFor="activity-sort">
@@ -237,7 +254,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
           id="activity-sort"
           value={sort}
           onChange={(e) => setSort(e.target.value as ActivitySort)}
-          className="h-10 rounded-lg border border-border bg-surface px-3 text-sm text-foreground focus:border-accent focus:outline-none"
+          className="border-border bg-surface text-foreground focus:border-accent h-10 min-w-0 flex-1 rounded-lg border px-3 text-sm focus:outline-none sm:flex-none"
         >
           {SORTS.map((s) => (
             <option key={s} value={s}>
@@ -257,7 +274,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
           <SlidersHorizontal className="size-4" />
           {a.filters.title}
           {activeCount > 0 && (
-            <span className="grid size-5 place-items-center rounded-full bg-accent text-[10px] font-bold text-accent-foreground">
+            <span className="bg-accent text-accent-foreground grid size-5 place-items-center rounded-full text-[10px] font-bold">
               {activeCount}
             </span>
           )}
@@ -267,7 +284,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
         <div
           role="group"
           aria-label={a.display.label}
-          className="inline-flex h-10 rounded-lg border border-border bg-surface p-0.5"
+          className="border-border bg-surface inline-flex h-10 rounded-lg border p-0.5"
         >
           <button
             type="button"
@@ -300,7 +317,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
 
       {/* Panneau de filtres detaille. */}
       {panelOpen && (
-        <div className="space-y-4 rounded-card border border-border bg-surface p-4">
+        <div className="rounded-card border-border bg-surface space-y-4 border p-4">
           {/* Villes. */}
           <FilterBlock label={a.filters.city}>
             {cities.map((c) => (
@@ -424,7 +441,10 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
             <Chip
               active={filters.soloFriendly}
               onClick={() =>
-                setOtherFilters((p) => ({ ...p, soloFriendly: !p.soloFriendly }))
+                setOtherFilters((p) => ({
+                  ...p,
+                  soloFriendly: !p.soloFriendly,
+                }))
               }
             >
               {a.filters.quick.solo}
@@ -432,7 +452,10 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
             <Chip
               active={filters.nightActivity}
               onClick={() =>
-                setOtherFilters((p) => ({ ...p, nightActivity: !p.nightActivity }))
+                setOtherFilters((p) => ({
+                  ...p,
+                  nightActivity: !p.nightActivity,
+                }))
               }
             >
               {a.filters.quick.night}
@@ -454,7 +477,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
             <button
               type="button"
               onClick={() => resetAll()}
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-accent hover:underline"
+              className="text-accent inline-flex items-center gap-1.5 text-xs font-medium hover:underline"
             >
               <X className="size-3.5" />
               {a.filters.reset}
@@ -464,7 +487,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
       )}
 
       {/* Compteur de resultats. */}
-      <p className="text-sm text-muted">
+      <p className="text-muted text-sm">
         {visible.length} {a.countLabel}
       </p>
 
@@ -477,7 +500,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
               : "grid gap-2 sm:grid-cols-2"
           }
         >
-          {visible.map((activity) => {
+          {page.map((activity) => {
             const image = imageBySlug.get(activity.slug) ?? null;
             const cName = cityName.get(activity.citySlug) ?? activity.citySlug;
             const score = scoreBySlug.get(activity.slug) ?? 0;
@@ -505,16 +528,35 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
           })}
         </div>
       ) : (
-        <div className="rounded-card border border-dashed border-border bg-surface p-10 text-center">
-          <p className="text-sm font-medium text-foreground">
+        <div className="rounded-card border-border bg-surface border border-dashed p-10 text-center">
+          <p className="text-foreground text-sm font-medium">
             {a.filters.noResults}
           </p>
           <button
             type="button"
             onClick={() => resetAll()}
-            className="mt-2 text-xs font-medium text-accent hover:underline"
+            className="text-accent mt-2 text-xs font-medium hover:underline"
           >
             {a.filters.reset}
+          </button>
+        </div>
+      )}
+      {remaining > 0 && (
+        <div className="flex flex-col items-center gap-2 pt-2">
+          <p className="text-muted text-xs">
+            {fmt(a.filters.showing, { n: page.length, total: visible.length })}
+          </p>
+          <button
+            type="button"
+            onClick={() =>
+              setShown({
+                key: listKey,
+                count: shownCount + PAGE_SIZE,
+              })
+            }
+            className="border-border bg-surface text-foreground hover:border-accent/40 hover:text-accent inline-flex h-10 items-center rounded-lg border px-5 text-sm font-medium transition-colors"
+          >
+            {fmt(a.filters.showMore, { n: Math.min(PAGE_SIZE, remaining) })}
           </button>
         </div>
       )}
@@ -532,7 +574,7 @@ function FilterBlock({
 }) {
   return (
     <div>
-      <div className="mb-1.5 text-xs font-semibold uppercase tracking-wide text-muted">
+      <div className="text-muted mb-1.5 text-xs font-semibold tracking-wide uppercase">
         {label}
       </div>
       <div className="flex flex-wrap gap-1.5">{children}</div>

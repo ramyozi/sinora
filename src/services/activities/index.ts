@@ -7,6 +7,8 @@ import { normalizePoi } from "./pipeline/normalize";
 import { filterPois } from "./pipeline/filter";
 import { enrichPoi } from "./pipeline/enrich";
 import type { NormalizedPoi, PipelineLang, WikiSummary } from "./types";
+import { EXCLUDED_GENERATED_SLUGS } from "../../data/activities/excluded";
+import { polishTexts } from "./pipeline/polish";
 
 // ============================================================================
 // Orchestrateur du pipeline d'activites
@@ -84,7 +86,9 @@ export async function generateCityActivities(
   const wikidataIds = pois
     .map((p) => p.tags.wikidata)
     .filter((id): id is string => Boolean(id));
-  onProgress(`[${citySlug}] resolution de ${wikidataIds.length} entites Wikidata...`);
+  onProgress(
+    `[${citySlug}] resolution de ${wikidataIds.length} entites Wikidata...`,
+  );
   const entities = await fetchEntities(wikidataIds);
 
   // Collecte des titres d'articles Wikipedia, regroupes par edition, pour un
@@ -161,14 +165,13 @@ export async function generateCityActivities(
     );
     if (nearCurated) continue;
     if (seenSlugs.has(activity.slug)) continue;
+    if (EXCLUDED_GENERATED_SLUGS.has(activity.slug)) continue;
     seenSlugs.add(activity.slug);
-    activities.push(activity);
+    activities.push(polishTexts(activity));
   }
 
   // Tri par score editorial decroissant, plafonnement.
-  activities.sort(
-    (a, b) => (b.editorialScore ?? 0) - (a.editorialScore ?? 0),
-  );
+  activities.sort((a, b) => (b.editorialScore ?? 0) - (a.editorialScore ?? 0));
   const capped = activities.slice(0, limit);
   onProgress(`[${citySlug}] ${capped.length} activites generees retenues`);
   return capped;

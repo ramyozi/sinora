@@ -5,19 +5,21 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
-### Corrigé
+## [1.8.0] - 2027-08-25
 
-- Événements : 7 photos remplacées par des images de la bonne saison et du bon lieu (cerisiers en fleurs de Yuyuantan et de Qinglong, ginkgos dorés du temple Guanyin, coucher de soleil sur le lac de l'Ouest, lac Jinji de nuit, prairies de la montagne des Fées). 12 événements dont la photo Wikipédia montrait une carte satellite, une mauvaise saison ou un simple portail (marathon et débâcle de Harbin, Collines parfumées, ginkgos de Chengdu...) affichent désormais une photo de leur ville.
+### Ajouté
+
+- Activités : Chongqing, Macao, Zhangjiajie, Fenghuang et Lhassa reçoivent enfin des lieux Wikivoyage (127 ajoutés, 65 enrichis). Chongqing en gagne 86, dont la station Liziba traversée par le métro, Jiefangbei et le musée des Tigres volants. Wikivoyage pointait vers la municipalité, la préfecture ou le parc national au lieu de la ville, et découpe Macao en articles séparés.
+- Activités : dans les villes encore peu fournies (Dalian, Nanning, Taiyuan, Fenghuang...), les sites que Wikivoyage ne décrit que par leur nom et leur position sont ajoutés quand ils ont un nom chinois.
 
 ### Modifié
 
 - Activités : les 1 800 lieux dont le résumé se limitait à « Musée à Pékin. » indiquent désormais leur position, par exemple « Musée à 20 km au sud du centre de Pékin. » ou « Bar du quartier Gulou, à 4 km au nord du centre de Pékin. », en français comme en chinois. Les résumés chinois tirés de Wikipédia sont gardés.
 - Page activité : quand la description n'existe qu'en anglais, elle est signalée comme telle (« Description en anglais, tirée de Wikipédia ») au lieu d'apparaître sans mention sur la page française ou chinoise.
 
-### Ajouté
+### Corrigé
 
-- Activités : Chongqing, Macao, Zhangjiajie, Fenghuang et Lhassa reçoivent enfin des lieux Wikivoyage (127 ajoutés, 65 enrichis). Chongqing en gagne 86, dont la station Liziba traversée par le métro, Jiefangbei et le musée des Tigres volants. Wikivoyage pointait vers la municipalité, la préfecture ou le parc national au lieu de la ville, et découpe Macao en articles séparés.
-- Activités : dans les villes encore peu fournies (Dalian, Nanning, Taiyuan, Fenghuang...), les sites que Wikivoyage ne décrit que par leur nom et leur position sont ajoutés quand ils ont un nom chinois.
+- Événements : 7 photos remplacées par des images de la bonne saison et du bon lieu (cerisiers en fleurs de Yuyuantan et de Qinglong, ginkgos dorés du temple Guanyin, coucher de soleil sur le lac de l'Ouest, lac Jinji de nuit, prairies de la montagne des Fées). 12 événements dont la photo Wikipédia montrait une carte satellite, une mauvaise saison ou un simple portail (marathon et débâcle de Harbin, Collines parfumées, ginkgos de Chengdu...) affichent désormais une photo de leur ville.
 
 ## [1.7.1] - 2027-08-21
 
@@ -347,7 +349,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.7.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.8.0...HEAD
+[1.8.0]: https://github.com/ramyozi/sinora/compare/v1.7.1...v1.8.0
 [1.7.1]: https://github.com/ramyozi/sinora/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/ramyozi/sinora/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/ramyozi/sinora/compare/v1.5.0...v1.6.0

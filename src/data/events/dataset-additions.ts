@@ -395,7 +395,7 @@ export const eventsAdditions: SinoraEvent[] = [
     occurrences: [
       { start: "2026-04-15", end: "2026-05-05" },
       { start: "2026-10-15", end: "2026-11-04" },
-      { start: "2027-04-15", end: "2027-05-05", estimated: true },
+      { start: "2027-04-15", end: "2027-05-05" },
       { start: "2027-10-15", end: "2027-11-04", estimated: true },
     ],
     isVerified: true,
@@ -1095,7 +1095,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Art Basel",
     occurrences: [
       { start: "2026-03-26", end: "2026-03-30" },
-      { start: "2027-03-25", end: "2027-03-29", estimated: true },
+      { start: "2027-03-25", end: "2027-03-27" },
     ],
     niche: ["art"],
     isVerified: true,

@@ -13,6 +13,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
+- Dates d'événements : `pnpm data:estimated` liste les dates encore estimées qui approchent, et un workflow mensuel tient à jour une issue avec celles des 90 jours suivants. Dates 2027 confirmées : Art Basel Hong Kong (25 au 27 mars), marathon de Hong Kong (17 janvier), foire de Canton de printemps (15 avril au 5 mai) ; Hong Kong Sevens corrigé (9 au 11 avril, au lieu du 16 au 18).
 - Performances sur mobile : la bibliothèque de cartes (environ 1 Mo) ne se charge plus qu'à l'approche de la carte, les grandes images choisissent leur taille selon l'écran (une page ville passe de 2,1 Mo à 0,5 Mo), la liste des événements s'affiche par lots de 24, et le pied de page ne saute plus pendant le chargement. Score Lighthouse mobile : de 64 à 92 sur une page ville, de 63 à 92 sur les événements.
 - Budgets Lighthouse en CI : une PR échoue sous 90 en performance sur bureau, 80 sur mobile, 100 en accessibilité et 95 en bonnes pratiques et référencement, sur l'accueil, les événements, une page ville et le carnet.
 - Surveillance de la production : toutes les six heures, les tests de fumée tournent contre le site en ligne et une issue est ouverte en cas d'échec. Les tests de bout en bout acceptent `E2E_BASE_URL` pour viser un site déjà déployé.

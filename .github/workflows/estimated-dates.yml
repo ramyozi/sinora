@@ -1,0 +1,48 @@
+name: Dates à confirmer
+
+# Le 1er de chaque mois, liste les dates d'événements encore estimées qui
+# commencent dans les 90 jours, dans une issue unique tenue à jour.
+on:
+  schedule:
+    - cron: "23 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Lister les dates estimées
+        run: pnpm --silent data:estimated 90 --markdown > dates.md
+
+      - name: Mettre à jour l'issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create dates-a-confirmer --color FBCA04 --description "Dates d'événements estimées à vérifier" --force
+          EXISTING="$(gh issue list --label dates-a-confirmer --state open --json number --jq '.[0].number')"
+          if grep -q "^| Début" dates.md; then
+            if [ -n "${EXISTING}" ]; then
+              gh issue edit "${EXISTING}" --body-file dates.md
+            else
+              gh issue create --title "Dates d'événements à confirmer" --label data --label dates-a-confirmer --body-file dates.md
+            fi
+          elif [ -n "${EXISTING}" ]; then
+            gh issue close "${EXISTING}" --comment "Plus aucune date estimée dans les 90 jours."
+          fi

@@ -90,6 +90,10 @@ Le carnet est stocké dans le `localStorage` du navigateur. Toute modification d
 - d'écrire la migration correspondante dans `migrations.ts` ;
 - d'ajouter l'instantané de la nouvelle version dans `migrations.fixtures.ts`, sans jamais modifier les anciens (les tests de `migrations.test.ts` échouent sinon).
 
+## Dates d'événements
+
+Une date pas encore publiée par l'organisateur porte `estimated: true` et s'affiche avec le badge « Dates estimées ». Pour lister celles qui approchent : `pnpm data:estimated [jours]`. Le workflow « Dates à confirmer » tient à jour, chaque mois, une issue avec la liste des 90 jours suivants. Pour confirmer une date : la vérifier sur la source officielle, la corriger si besoin et retirer `estimated`.
+
 ## Typographie
 
 Pas de tiret cadratin (U+2014) dans le dépôt : utiliser `:` ou `-`. La CI le vérifie.

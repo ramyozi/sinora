@@ -385,7 +385,7 @@ export const eventsWave2: SinoraEvent[] = [
       en: "The city's biggest sporting event, with more than seventy thousand runners between Tsim Sha Tsui, the highway bridges and Victoria Park.",
       zh: "全港最大体育盛事,七万余名跑者穿越尖沙咀、跨海大桥,冲线维多利亚公园。",
     },
-    [on("2026-01-18", "2026-01-18"), est("2027-01-17", "2027-01-17")],
+    [on("2026-01-18", "2026-01-18"), on("2027-01-17", "2027-01-17")],
     {
       crowd: "dense",
       eventPriority: "low",
@@ -436,7 +436,7 @@ export const eventsWave2: SinoraEvent[] = [
       en: "Three days of rugby sevens and the city's most famous fancy-dress crowd, now at Kai Tak Stadium.",
       zh: "为期三天的七人榄球赛,以变装观众闻名,现于启德体育园举行。",
     },
-    [on("2026-04-17", "2026-04-19"), est("2027-04-16", "2027-04-18")],
+    [on("2026-04-17", "2026-04-19"), on("2027-04-09", "2027-04-11")],
     {
       crowd: "extreme",
       eventPriority: "medium",

@@ -14,9 +14,18 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
+- Catalogue des événements vérifié : dates 2026 et 2027 corrigées (Festival international du film de Shanghai, fête des Torches yi, festival des sources de Jinan), festival de plage de Dalian et festival du tourisme de Huangshan remplacés par les vrais événements, accents rétablis dans tous les textes français.
 - Avec une plage de dates, toutes les éditions d'un événement qui la chevauchent sont affichées, plus seulement la prochaine.
 - Libellé français « En ce moment en Chine » à la place de « Trending now en Chine ».
 - Schéma du carnet en version 3 (`exploreRadiusKm`), migration automatique.
+
+### Supprimé
+
+- Huit événements sans source fiable (dont le « festival du pont de verre » de Zhangjiajie et la « saison des remises de diplômes »). Les anciens liens redirigent vers le calendrier ou vers l'événement renommé.
+
+### Corrigé
+
+- Images manquantes : titres Wikipedia invalides retirés (repli sur l'image de la ville) ou corrigés.
 
 ## [0.2.0] - 2026-12-20
 

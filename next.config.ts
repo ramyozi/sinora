@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { EVENT_SLUG_REDIRECTS } from "./src/data/events/redirects";
 
 const nextConfig: NextConfig = {
   // Bonnes pratiques de production.
@@ -6,6 +7,14 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   // Fixe la racine du projet (plusieurs lockfiles présents sur la machine).
   turbopack: { root: __dirname },
+  // Evenements renommes ou retires : redirection permanente, toutes langues.
+  async redirects() {
+    return Object.entries(EVENT_SLUG_REDIRECTS).map(([slug, target]) => ({
+      source: `/:locale(fr|en|zh)/events/${slug}`,
+      destination: target ? `/:locale/events/${target}` : "/:locale/events",
+      permanent: true,
+    }));
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     // Sources d'images distantes autorisées (photothèque à venir).

@@ -5,6 +5,7 @@ import {
   StaticEventProvider,
 } from "./provider";
 import type { EventOccurrence, SinoraEvent } from "./types";
+export { EVENT_SLUG_REDIRECTS } from "./redirects";
 
 export type {
   EventCategory,

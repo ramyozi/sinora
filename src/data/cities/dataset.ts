@@ -736,7 +736,7 @@ export const cities: City[] = [
         },
         category: "marche",
         coordinates: { lat: 34.265, lng: 108.937 },
-        wikiTitle: "Muslim Quarter (Xi'an)",
+        wikiTitle: "Xi'an Muslim Quarter",
         description: {
           fr: "Allées halal, biangbiang, brochettes d'agneau et lampions.",
           en: "Halal alleys, biangbiang, lamb skewers and lanterns.",

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities, type City } from "@/data/cities";
 import {
   getAllEvents,
+  EVENT_SLUG_REDIRECTS,
   getEventBySlug,
   getSimilarEvents,
   type EventOccurrence,
@@ -78,7 +79,15 @@ export default async function EventPage({
   const { locale, slug } = await params;
   if (!isLocale(locale)) notFound();
   const event = getEventBySlug(slug);
-  if (!event) notFound();
+  if (!event) {
+    if (slug in EVENT_SLUG_REDIRECTS) {
+      const target = EVENT_SLUG_REDIRECTS[slug];
+      permanentRedirect(
+        target ? `/${locale}/events/${target}` : `/${locale}/events`,
+      );
+    }
+    notFound();
+  }
   const dict = await getDictionary(locale);
 
   const cityBySlug = new Map(getAllCities().map((c) => [c.slug, c]));

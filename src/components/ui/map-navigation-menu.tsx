@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { MapPin, Navigation } from "lucide-react";
 import { mapProviders, type MapPlace } from "@/lib/maps";
 
@@ -24,6 +25,11 @@ interface Props {
 // bouton). Chaque entree est un lien `https` universel qui ouvre
 // l'application native sur mobile si elle est installee, la version web
 // sinon. Les fournisseurs adaptes a la Chine sont signales.
+// Le panneau est rendu a la racine du document : une carte parente qui
+// masque ce qui deborde (overflow) ne peut plus le couper ni le recouvrir.
+/** Hauteur approximative du menu déroulant, pour choisir de l'ouvrir en haut. */
+const PANEL_HEIGHT = 300;
+
 export function MapNavigationMenu({
   place,
   buttonLabel,
@@ -32,24 +38,52 @@ export function MapNavigationMenu({
   variant = "outline",
 }: Props) {
   const [open, setOpen] = useState(false);
+  // Position du menu deroulant sur grand ecran, sous le bouton.
+  const [anchor, setAnchor] = useState<{
+    top?: number;
+    bottom?: number;
+    right: number;
+  } | null>(null);
   const ref = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
 
-  // Fermeture au clic exterieur et a la touche Echap.
+  function placeMenu() {
+    const rect = ref.current?.getBoundingClientRect();
+    if (!rect) return;
+    const right = Math.max(8, window.innerWidth - rect.right);
+    // Pas la place sous le bouton : le menu s'ouvre au-dessus.
+    const up =
+      rect.bottom + PANEL_HEIGHT > window.innerHeight &&
+      rect.top > PANEL_HEIGHT;
+    setAnchor(
+      up
+        ? { bottom: window.innerHeight - rect.top + 8, right }
+        : { top: rect.bottom + 8, right },
+    );
+  }
+
+  // Fermeture au clic exterieur et a la touche Echap ; le menu suit le
+  // bouton au defilement et au redimensionnement.
   useEffect(() => {
     if (!open) return;
     function onPointer(e: MouseEvent) {
-      if (ref.current && !ref.current.contains(e.target as Node)) {
-        setOpen(false);
-      }
+      const target = e.target as Node;
+      if (ref.current?.contains(target) || panelRef.current?.contains(target))
+        return;
+      setOpen(false);
     }
     function onKey(e: KeyboardEvent) {
       if (e.key === "Escape") setOpen(false);
     }
     document.addEventListener("mousedown", onPointer);
     document.addEventListener("keydown", onKey);
+    window.addEventListener("scroll", placeMenu, { passive: true });
+    window.addEventListener("resize", placeMenu);
     return () => {
       document.removeEventListener("mousedown", onPointer);
       document.removeEventListener("keydown", onKey);
+      window.removeEventListener("scroll", placeMenu);
+      window.removeEventListener("resize", placeMenu);
     };
   }, [open]);
 
@@ -62,7 +96,10 @@ export function MapNavigationMenu({
     <div ref={ref} className="relative">
       <button
         type="button"
-        onClick={() => setOpen((o) => !o)}
+        onClick={() => {
+          if (!open) placeMenu();
+          setOpen((o) => !o);
+        }}
         aria-haspopup="menu"
         aria-expanded={open}
         className={buttonClass}
@@ -71,51 +108,65 @@ export function MapNavigationMenu({
         {buttonLabel}
       </button>
 
-      {open && (
-        <>
-          {/* Fond grise : mobile uniquement (bottom sheet). */}
-          <button
-            type="button"
-            aria-hidden
-            tabIndex={-1}
-            onClick={() => setOpen(false)}
-            className="fixed inset-0 z-40 cursor-default bg-black/40 sm:hidden"
-          />
-          {/* Panneau : bottom sheet sur mobile, dropdown sur desktop. */}
-          <div
-            role="menu"
-            className="fixed inset-x-0 bottom-0 z-50 rounded-t-2xl border-t border-border bg-surface p-4 pb-7 shadow-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-0 sm:top-full sm:mt-2 sm:w-72 sm:rounded-xl sm:border sm:p-2 sm:pb-2 sm:shadow-xl"
-          >
-            <div className="px-1 pb-2 text-xs font-semibold uppercase tracking-wide text-muted">
-              {title}
-            </div>
-            <ul className="space-y-1">
-              {mapProviders.map((provider) => (
-                <li key={provider.id}>
-                  <a
-                    href={provider.build(place)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    role="menuitem"
-                    onClick={() => setOpen(false)}
-                    className="flex items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-sm text-foreground transition-colors hover:bg-surface-muted"
-                  >
-                    <span className="flex items-center gap-2">
-                      <MapPin className="size-4 text-accent" />
-                      {provider.label}
-                    </span>
-                    {provider.chinaReady && (
-                      <span className="rounded-full bg-accent/10 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-accent">
-                        {chinaHint}
+      {open &&
+        createPortal(
+          <>
+            {/* Fond grise : mobile uniquement (bottom sheet). */}
+            <button
+              type="button"
+              aria-hidden
+              tabIndex={-1}
+              onClick={() => setOpen(false)}
+              className="fixed inset-0 z-[60] cursor-default bg-black/40 sm:hidden"
+            />
+            {/* Panneau : bottom sheet sur mobile, dropdown sur desktop. */}
+            <div
+              ref={panelRef}
+              role="menu"
+              style={
+                anchor
+                  ? ({
+                      "--menu-top":
+                        anchor.top != null ? `${anchor.top}px` : "auto",
+                      "--menu-bottom":
+                        anchor.bottom != null ? `${anchor.bottom}px` : "auto",
+                      "--menu-right": `${anchor.right}px`,
+                    } as React.CSSProperties)
+                  : undefined
+              }
+              className="border-border bg-surface fixed inset-x-0 bottom-0 z-[61] rounded-t-2xl border-t p-4 pb-7 shadow-2xl sm:inset-x-auto sm:top-[var(--menu-top)] sm:right-[var(--menu-right)] sm:bottom-[var(--menu-bottom)] sm:w-72 sm:rounded-xl sm:border sm:p-2 sm:pb-2 sm:shadow-xl"
+            >
+              <div className="text-muted px-1 pb-2 text-xs font-semibold tracking-wide uppercase">
+                {title}
+              </div>
+              <ul className="space-y-1">
+                {mapProviders.map((provider) => (
+                  <li key={provider.id}>
+                    <a
+                      href={provider.build(place)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      role="menuitem"
+                      onClick={() => setOpen(false)}
+                      className="text-foreground hover:bg-surface-muted flex items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-sm transition-colors"
+                    >
+                      <span className="flex items-center gap-2">
+                        <MapPin className="text-accent size-4" />
+                        {provider.label}
                       </span>
-                    )}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </>
-      )}
+                      {provider.chinaReady && (
+                        <span className="bg-accent/10 text-accent rounded-full px-1.5 py-0.5 text-[10px] font-semibold tracking-wide uppercase">
+                          {chinaHint}
+                        </span>
+                      )}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </>,
+          document.body,
+        )}
     </div>
   );
 }

@@ -15,7 +15,9 @@ name: Nettoyage des descriptions
 on:
   issues:
     types: [opened, edited]
-  pull_request_target:
+  # pull_request (et non pull_request_target, qui echouait au demarrage) :
+  # les PR viennent de branches du depot, le jeton a donc les droits.
+  pull_request:
     types: [opened, edited]
   issue_comment:
     types: [created, edited]
@@ -59,7 +61,7 @@ jobs:
               case "issues":
                 await fixIssue(p.issue.number, p.issue.body);
                 break;
-              case "pull_request_target":
+              case "pull_request":
                 await fixIssue(p.pull_request.number, p.pull_request.body);
                 break;
               case "issue_comment":

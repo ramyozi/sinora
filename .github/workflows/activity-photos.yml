@@ -28,7 +28,9 @@ permissions:
 env:
   MODE: ${{ inputs.mode || (github.event_name == 'schedule' && 'events') || 'photos' }}
   OPENVERSE_CACHE: .cache/openverse.json
-  OPENVERSE_BUDGET: 150
+  OPENVERSE_BUDGET: ${{ secrets.OPENVERSE_CLIENT_ID && 1000 || 150 }}
+  OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
+  OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
 
 concurrency:
   group: activity-photos-${{ github.ref }}-${{ inputs.mode || github.event_name }}

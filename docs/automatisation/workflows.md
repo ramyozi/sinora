@@ -132,6 +132,8 @@ Sans compte, Openverse accepte 20 appels par minute et 200 par jour. Pour ne pas
 - pour un événement, le lieu n'est cherché que si le titre ne donne rien ;
 - à la première limite atteinte, Openverse est laissé de côté jusqu'à la fin, sans nouvel essai.
 
+Le quota anonyme est compté par adresse, et les machines de GitHub partagent les leurs : en pratique, il tombe parfois après quelques appels. Le projet a donc un accès Openverse enregistré, dont les identifiants sont les secrets `OPENVERSE_CLIENT_ID` et `OPENVERSE_CLIENT_SECRET` de l'action. Avec eux, le script demande un jeton, le quota est propre au projet et le budget monte à 1000 appels par exécution. Sans eux, il repasse en anonyme.
+
 En pratique, une fois le cache rempli, l'exécution du matin ne coûte presque rien : seuls les nouveaux événements et les réponses de plus de 30 jours sont redemandés.
 
 ## Photos candidates des événements (`image-candidates.yml`)

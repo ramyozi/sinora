@@ -29,11 +29,48 @@ export function openverseLicense(code: string, version?: string | null) {
 // Accès anonyme : 20 appels par minute et 200 par jour. Trois garde-fous :
 // - chaque réponse est gardée 30 jours dans un cache (OPENVERSE_CACHE, conservé
 //   entre deux exécutions par l'Action) : une recherche déjà faite ne coûte rien ;
-// - un budget d'appels par exécution (OPENVERSE_BUDGET, 150 par défaut) ;
+// - un budget d'appels par exécution (OPENVERSE_BUDGET, 150 par défaut,
+//   relevé dans l'Action quand un accès enregistré est configuré) ;
 // - à la première limite atteinte, plus aucun appel jusqu'à la fin.
 const CACHE_DAYS = 30;
 const cachePath = process.env.OPENVERSE_CACHE;
 let budget = Number(process.env.OPENVERSE_BUDGET ?? 150);
+
+// Avec un accès enregistré (OPENVERSE_CLIENT_ID et OPENVERSE_CLIENT_SECRET,
+// secrets de l'Action), le quota est propre au projet et bien plus large que
+// celui, partagé, des appels anonymes depuis les machines de GitHub.
+const clientId = process.env.OPENVERSE_CLIENT_ID;
+const clientSecret = process.env.OPENVERSE_CLIENT_SECRET;
+let token: Promise<string | null> | null = null;
+
+function accessToken(): Promise<string | null> {
+  if (!clientId || !clientSecret) return Promise.resolve(null);
+  token ??= fetch("https://api.openverse.org/v1/auth_tokens/token/", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/x-www-form-urlencoded",
+      "User-Agent": UA,
+    },
+    body: new URLSearchParams({
+      grant_type: "client_credentials",
+      client_id: clientId,
+      client_secret: clientSecret,
+    }),
+  })
+    .then(async (res) => {
+      if (!res.ok) {
+        console.log(
+          `Openverse : jeton refusé (${res.status}), appels anonymes.`,
+        );
+        return null;
+      }
+      return (
+        ((await res.json()) as { access_token?: string }).access_token ?? null
+      );
+    })
+    .catch(() => null);
+  return token;
+}
 let blocked = false;
 let calls = 0;
 let hits = 0;
@@ -85,12 +122,19 @@ export async function openverseSearch(
     if (results) hits++;
     else {
       if (blocked || budget <= 0) return out;
-      await sleep(3500);
+      const bearer = await accessToken();
+      // Anonyme : 20 appels par minute. Avec un accès : bien plus.
+      await sleep(bearer ? 1000 : 3500);
       budget--;
       calls++;
       const res = await fetch(
         `https://api.openverse.org/v1/images/?${params}`,
-        { headers: { "User-Agent": UA } },
+        {
+          headers: {
+            "User-Agent": UA,
+            ...(bearer ? { Authorization: `Bearer ${bearer}` } : {}),
+          },
+        },
       ).catch(() => null);
       if (res?.status === 429) {
         blocked = true;

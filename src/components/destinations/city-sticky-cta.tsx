@@ -45,14 +45,16 @@ export function CityStickyCTA({ slug, cityName, label, locale }: Props) {
     >
       <Link
         href={`${localizedPath("/route-planner", locale)}?cities=${slug}`}
-        className={`pointer-events-auto inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-accent px-5 text-sm font-semibold text-accent-foreground shadow-lg shadow-accent/30 transition-colors hover:bg-accent-hover ${
+        className={`bg-accent text-accent-foreground shadow-accent/30 hover:bg-accent-hover pointer-events-auto inline-flex h-12 w-full min-w-0 items-center justify-center gap-2 rounded-full px-5 text-sm font-semibold shadow-lg transition-colors ${
           visible ? "" : "pointer-events-none"
         }`}
         tabIndex={visible ? 0 : -1}
       >
         <Sparkles className="size-4" />
-        <span>{label}</span>
-        <span className="text-accent-foreground/80">- {cityName}</span>
+        <span className="truncate">{label}</span>
+        <span className="text-accent-foreground/80 hidden truncate min-[380px]:inline">
+          - {cityName}
+        </span>
       </Link>
     </div>
   );

@@ -75,13 +75,13 @@ export function ClimateChart({
           </span>
         </div>
 
-        <div className="-mx-1 overflow-x-auto pb-1" aria-hidden>
-          <ol className="grid min-w-[36rem] grid-cols-12 gap-1 px-1">
+        <div className="-mx-1 min-w-0 overflow-x-auto pb-1" aria-hidden>
+          <ol className="grid grid-cols-12 gap-px px-1 sm:min-w-[36rem] sm:gap-1">
             {months.map((m, i) => (
               <li
                 key={i}
                 className={cn(
-                  "flex flex-col items-center rounded-xl px-0.5 py-2",
+                  "flex min-w-0 flex-col items-center rounded-lg px-0 py-2 sm:rounded-xl sm:px-0.5",
                   best.has(i) && "bg-jade/10",
                   i === currentMonth && "ring-accent ring-2 ring-inset",
                 )}
@@ -91,20 +91,20 @@ export function ClimateChart({
                   style={{ height: BAR_HEIGHT + 40 }}
                 >
                   <span
-                    className="text-foreground absolute inset-x-0 text-center text-xs font-semibold tabular-nums"
+                    className="text-foreground absolute inset-x-0 text-center text-[10px] font-semibold tabular-nums sm:text-xs"
                     style={{ top: y(m.tmax) }}
                   >
                     {Math.round(m.tmax)}°
                   </span>
                   <div
-                    className="absolute left-1/2 w-2.5 -translate-x-1/2 rounded-full bg-gradient-to-b from-[#d8443a] to-[#e9a23b]"
+                    className="absolute left-1/2 w-2 -translate-x-1/2 rounded-full bg-gradient-to-b from-[#d8443a] to-[#e9a23b] sm:w-2.5"
                     style={{
                       top: y(m.tmax) + 18,
                       height: Math.max(y(m.tmin) - y(m.tmax), 4),
                     }}
                   />
                   <span
-                    className="text-muted absolute inset-x-0 text-center text-xs tabular-nums"
+                    className="text-muted absolute inset-x-0 text-center text-[10px] tabular-nums sm:text-xs"
                     style={{ top: y(m.tmin) + 22 }}
                   >
                     {Math.round(m.tmin)}°
@@ -115,16 +115,16 @@ export function ClimateChart({
                   style={{ height: RAIN_HEIGHT }}
                 >
                   <div
-                    className="w-5 rounded-t bg-sky-500/70 dark:bg-sky-400/70"
+                    className="w-3 rounded-t bg-sky-500/70 sm:w-5 dark:bg-sky-400/70"
                     style={{
                       height: Math.max((m.rain / maxRain) * RAIN_HEIGHT, 2),
                     }}
                   />
                 </div>
-                <span className="text-muted mt-1 text-[11px] tabular-nums">
+                <span className="text-muted mt-1 text-[9px] tabular-nums sm:text-[11px]">
                   {m.rain}
                 </span>
-                <span className="text-foreground mt-2 text-xs font-medium capitalize">
+                <span className="text-foreground mt-2 text-[10px] font-medium capitalize sm:text-xs">
                   {monthName(i, "short").replace(".", "")}
                 </span>
               </li>
@@ -132,31 +132,33 @@ export function ClimateChart({
           </ol>
         </div>
 
-        <table className="sr-only">
-          <caption>
-            {t.tableCaption.replace("{city}", city.name[locale])}
-          </caption>
-          <thead>
-            <tr>
-              <th scope="col">{t.colMonth}</th>
-              <th scope="col">{t.colMax}</th>
-              <th scope="col">{t.colMin}</th>
-              <th scope="col">{t.colRain}</th>
-              <th scope="col">{t.colRainDays}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {months.map((m, i) => (
-              <tr key={i}>
-                <th scope="row">{monthName(i, "long")}</th>
-                <td>{m.tmax} °C</td>
-                <td>{m.tmin} °C</td>
-                <td>{m.rain} mm</td>
-                <td>{m.rainDays}</td>
+        <div className="sr-only">
+          <table>
+            <caption>
+              {t.tableCaption.replace("{city}", city.name[locale])}
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">{t.colMonth}</th>
+                <th scope="col">{t.colMax}</th>
+                <th scope="col">{t.colMin}</th>
+                <th scope="col">{t.colRain}</th>
+                <th scope="col">{t.colRainDays}</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {months.map((m, i) => (
+                <tr key={i}>
+                  <th scope="row">{monthName(i, "long")}</th>
+                  <td>{m.tmax} °C</td>
+                  <td>{m.tmin} °C</td>
+                  <td>{m.rain} mm</td>
+                  <td>{m.rainDays}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
 
         <p className="text-muted mt-4 text-xs">
           {t.rainUnit}{" "}

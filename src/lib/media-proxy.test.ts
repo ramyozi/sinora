@@ -31,3 +31,14 @@ describe("throughSite", () => {
     for (const p of paths) expect(p).toMatch(/^\/media\/[a-z-]+\/$/);
   });
 });
+
+describe("MEDIA_PROXIES", () => {
+  it("sert Wikimedia par une route du site, pas par une réécriture", () => {
+    for (const origin of [
+      "https://upload.wikimedia.org/",
+      "https://thumb.wikimedia.org/",
+    ]) {
+      expect(MEDIA_PROXIES.find((p) => p.origin === origin)?.via).toBe("route");
+    }
+  });
+});

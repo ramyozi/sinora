@@ -21,6 +21,11 @@ for (const path of PAGES) {
     page.on("request", (request) => {
       const url = request.url();
       if (url.startsWith("data:") || url.startsWith("blob:")) return;
+      // Repli du relais : si Wikimedia refuse (limites sur les machines de
+      // CI), /media/wikimedia/... redirige vers la source. Ce n'est pas une
+      // ressource externe référencée par la page.
+      const from = request.redirectedFrom()?.url();
+      if (from?.startsWith(`${origin}/media/`)) return;
       if (new URL(url).origin !== origin) external.push(url);
     });
     await page.goto(path, { waitUntil: "networkidle" });

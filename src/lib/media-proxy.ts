@@ -12,6 +12,11 @@ export interface MediaProxy {
   origin: string;
   /** Durée de cache CDN, en secondes. */
   cdnMaxAge: number;
+  /**
+   * `route` : servi par une route du site (voir src/app/media/) au lieu d'une
+   * réécriture externe.
+   */
+  via?: "rewrite" | "route";
 }
 
 const DAY = 86_400;
@@ -22,11 +27,13 @@ export const MEDIA_PROXIES: readonly MediaProxy[] = [
     path: "/media/wikimedia/",
     origin: "https://upload.wikimedia.org/",
     cdnMaxAge: 365 * DAY,
+    via: "route",
   },
   {
     path: "/media/wikimedia-thumb/",
     origin: "https://thumb.wikimedia.org/",
     cdnMaxAge: 365 * DAY,
+    via: "route",
   },
   {
     path: "/media/icons/",

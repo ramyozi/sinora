@@ -18,21 +18,25 @@ const nextConfig: NextConfig = {
   },
   // Images et cartes relayées par le domaine du site (accès depuis la Chine).
   async rewrites() {
-    return MEDIA_PROXIES.map(({ path, origin }) => ({
-      source: `${path}:path*`,
-      destination: `${origin}:path*`,
-    }));
+    return MEDIA_PROXIES.filter((p) => p.via !== "route").map(
+      ({ path, origin }) => ({
+        source: `${path}:path*`,
+        destination: `${origin}:path*`,
+      }),
+    );
   },
   // Cache CDN des ressources relayées : Vercel ne met en cache une réécriture
   // externe que si on le lui demande.
   async headers() {
-    return MEDIA_PROXIES.map(({ path, cdnMaxAge }) => ({
-      source: `${path}:path*`,
-      headers: [
-        { key: "x-vercel-enable-rewrite-caching", value: "1" },
-        { key: "CDN-Cache-Control", value: `max-age=${cdnMaxAge}` },
-      ],
-    }));
+    return MEDIA_PROXIES.filter((p) => p.via !== "route").map(
+      ({ path, cdnMaxAge }) => ({
+        source: `${path}:path*`,
+        headers: [
+          { key: "x-vercel-enable-rewrite-caching", value: "1" },
+          { key: "CDN-Cache-Control", value: `max-age=${cdnMaxAge}` },
+        ],
+      }),
+    );
   },
   images: {
     formats: ["image/avif", "image/webp"],

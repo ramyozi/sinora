@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- Images : Wikimedia limitait (429) les requêtes relayées par Vercel et des photos manquaient en production. Les fichiers passent maintenant par une route du site qui s'identifie auprès de Wikimedia et dont la réponse est gardée un an par le CDN ; si Wikimedia refuse malgré tout, le navigateur est renvoyé vers l'image d'origine.
+
 ## [0.9.0] - 2027-03-22
 
 Sinora en Chine : photos et cartes sont servies par le domaine du site, plus aucune ressource tierce n'est chargée par le navigateur. Le workflow prévoit désormais une procédure de correctif urgent.

@@ -39,43 +39,32 @@ export function ModuleCard({
 }) {
   const Icon = iconMap[module.icon];
   const meta = dict.pretrip.modules[module.slug];
-  const badge = module.available
-    ? { label: dict.pretrip.available, className: "bg-jade/10 text-jade" }
-    : { label: dict.pretrip.soon, className: "bg-surface-muted text-muted" };
 
   const baseClass =
-    "block rounded-card border border-border bg-surface p-6 transition-colors";
+    "group block h-full rounded-card border border-border bg-surface p-6 transition-colors";
 
   const inner = (
     <>
       <div className="flex items-center justify-between">
-        <span className="grid size-11 place-items-center rounded-xl bg-accent/10 text-accent">
+        <span className="bg-accent/10 text-accent group-hover:bg-accent group-hover:text-accent-foreground grid size-11 place-items-center rounded-xl transition-colors">
           <Icon className="size-5" />
         </span>
-        <span
-          className={cn(
-            "rounded-full px-2.5 py-1 text-xs font-medium",
-            badge.className,
-          )}
-        >
-          {badge.label}
-        </span>
+        {!module.available && (
+          <span className="bg-surface-muted text-muted rounded-full px-2.5 py-1 text-xs font-medium">
+            {dict.pretrip.soon}
+          </span>
+        )}
       </div>
-      <h3 className="mt-4 text-lg font-semibold text-foreground">
+      <h3 className="text-foreground mt-4 text-lg font-semibold">
         {meta.title}
       </h3>
-      <p className="mt-2 text-sm leading-relaxed text-muted">
-        {meta.summary}
-      </p>
+      <p className="text-muted mt-2 text-sm leading-relaxed">{meta.summary}</p>
     </>
   );
 
   if (!module.available) {
     return (
-      <div
-        className={cn(baseClass, "opacity-60")}
-        aria-disabled
-      >
+      <div className={cn(baseClass, "opacity-60")} aria-disabled>
         {inner}
       </div>
     );

@@ -1,4 +1,13 @@
 import type { Season } from "@/data/cities/types";
+import type { TimelineBucket } from "@/data/pretrip/timeline";
+
+/** Décalage de chaque palier du calendrier par rapport au départ, en jours. */
+export const TIMELINE_OFFSET: Record<TimelineBucket, number> = {
+  "j-30": -30,
+  "j-15": -15,
+  "j-7": -7,
+  "j-1": -1,
+};
 
 /** Saison d'une date ISO (hémisphère nord, découpage météorologique). */
 export function seasonOfDate(iso: string): Season {

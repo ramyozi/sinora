@@ -709,41 +709,9 @@
     },
     "title": "出行准备",
     "subtitle": "出发前所需的一切,以卡片形式呈现。",
-    "available": "已上线",
     "soon": "即将推出",
     "modulesTitle": "所有模块",
     "modulesSubtitle": "按自己的节奏深入每一项主题。",
-    "quickEssentials": {
-      "title": "出行要点一览",
-      "subtitle": "六件抵达中国前必备的准备。",
-      "openLabel": "查看",
-      "items": {
-        "visa": {
-          "title": "签证",
-          "body": "核对资格,尽早办理。"
-        },
-        "esim": {
-          "title": "eSIM 与上网",
-          "body": "选 eSIM,准备 VPN。"
-        },
-        "payment": {
-          "title": "支付",
-          "body": "支付宝、微信支付与现金,处处可付。"
-        },
-        "language": {
-          "title": "语言",
-          "body": "实用短句,顺畅交流。"
-        },
-        "packing": {
-          "title": "行李",
-          "body": "按区域和季节适配。"
-        },
-        "safety": {
-          "title": "安全",
-          "body": "健康小贴士、应急号码与离线工具。"
-        }
-      }
-    },
     "timelineStrip": {
       "title": "倒计时",
       "subtitle": "四个节点,事事不漏。",
@@ -1078,6 +1046,42 @@
       "calendrier": {
         "title": "出行前准备",
         "summary": "D-30 → D-0 时间线。"
+      }
+    },
+    "dashboard": {
+      "title": "我的准备",
+      "noTrip": "暂无计划中的旅行",
+      "noDates": "旅行未设日期",
+      "daysLeft": "{n} 天后出发",
+      "tomorrow": "明天出发",
+      "ongoing": "旅行进行中",
+      "nextStep": "下一步：{step}，{date}，还有 {n} 项待办。",
+      "planTrip": "规划行程",
+      "timeline": "出发前日程",
+      "packing": "行李",
+      "done": "已完成 {done}/{total}",
+      "open": "继续",
+      "catchUp": "待补完：{step} 阶段还有 {n} 项。"
+    },
+    "featured": {
+      "title": "互动工具",
+      "subtitle": "根据你的情况给出答案，而不只是资料。",
+      "items": {
+        "visa": {
+          "title": "我需要签证吗？",
+          "body": "根据国籍、停留天数和目的，按现行规定判断，并给出所需签证类型。",
+          "cta": "查询"
+        },
+        "budget": {
+          "title": "计算预算",
+          "body": "按城市、风格和人数估算人均预算，分项显示欧元和人民币。",
+          "cta": "估算"
+        },
+        "phrases": {
+          "title": "可收听的常用语",
+          "body": "38 句实用短语，可搜索、收听普通话发音或全屏展示。",
+          "cta": "打开"
+        }
       }
     }
   },

@@ -77,4 +77,20 @@ test.describe("outils de préparation", () => {
     await expect.poll(amount).toBeGreaterThan(luxury);
     await expect(result).toContainText("Banque de France");
   });
+
+  test("le hub reprend l'avancement des checklists", async ({ page }) => {
+    await page.goto("/fr/preparer/calendrier");
+    await page.getByText("Vérifier la validité du passeport").first().click();
+    await page.goto("/fr/preparer");
+    const dashboard = page.getByRole("region", { name: "Votre préparation" });
+    await expect(dashboard).toContainText("Aucun voyage prévu");
+    await expect(
+      dashboard.getByRole("progressbar", {
+        name: "Calendrier avant le départ",
+      }),
+    ).not.toHaveAttribute("aria-valuenow", "0");
+    await expect(page.getByText("Disponible", { exact: true })).toHaveCount(0);
+    await page.getByRole("link", { name: /Calculer mon budget/ }).click();
+    await expect(page).toHaveURL(/\/fr\/preparer\/budget$/);
+  });
 });

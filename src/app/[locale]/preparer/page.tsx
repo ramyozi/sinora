@@ -5,8 +5,8 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { pretripModules } from "@/data/pretrip/modules";
 import { Container } from "@/components/ui/container";
 import { ModuleCard } from "@/components/pretrip/module-card";
-import { QuickEssentials } from "@/components/pretrip/quick-essentials";
-import { TimelineStrip } from "@/components/pretrip/timeline-strip";
+import { PrepDashboard } from "@/components/pretrip/prep-dashboard";
+import { FeaturedTools } from "@/components/pretrip/featured-tools";
 
 export async function generateMetadata({
   params,
@@ -33,21 +33,21 @@ export default async function PreparerHubPage({
   return (
     <Container className="space-y-14 py-16 sm:py-20">
       <header className="max-w-2xl">
-        <h1 className="text-balance text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
           {dict.pretrip.title}
         </h1>
-        <p className="mt-3 text-pretty text-muted">{dict.pretrip.subtitle}</p>
+        <p className="text-muted mt-3 text-pretty">{dict.pretrip.subtitle}</p>
       </header>
 
-      <QuickEssentials locale={locale} dict={dict} />
+      <PrepDashboard locale={locale} dict={dict} />
 
-      <TimelineStrip locale={locale} dict={dict} />
+      <FeaturedTools locale={locale} dict={dict} />
 
       <section>
-        <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+        <h2 className="text-foreground text-2xl font-semibold tracking-tight">
           {dict.pretrip.modulesTitle}
         </h2>
-        <p className="mt-2 text-muted">{dict.pretrip.modulesSubtitle}</p>
+        <p className="text-muted mt-2">{dict.pretrip.modulesSubtitle}</p>
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {pretripModules.map((module) => (
             <ModuleCard

@@ -12,6 +12,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Bagages et avant le départ : les listes se cochent, avec une barre de progression et un bouton pour tout décocher. Les cases restent sur l'appareil. Avec un voyage dans le carnet, la saison des bagages suit le voyage, et chaque étape J-30 à J-1 reçoit sa vraie date, l'étape en cours étant mise en avant.
 - Budget : calculateur de budget sur place selon la ville, le style, la durée, le nombre de voyageurs et les trajets en train. Il donne une fourchette par personne, le détail par poste en euros et en yuans, et le taux de change daté. Il peut se préremplir avec le voyage du carnet.
 
+### Modifié
+
+- Préparer : le hub ouvre sur un tableau de bord (compte à rebours du prochain voyage, étape du calendrier à faire ou à rattraper, avancement de la valise et du calendrier) et met en avant les trois outils interactifs. Les émojis laissent place à des icônes, les badges « Disponible » et le bloc en double avec les modules disparaissent.
+
 ### Corrigé
 
 - Visa : règles mises à jour. L'exemption de 30 jours couvre 49 pays jusqu'au 31 décembre 2028 (la page annonçait « 38+ pays »), le transit 240 h 57 pays (au lieu de 54) et Hainan 61 (au lieu de 59). Ajout du visa Q (visite familiale).

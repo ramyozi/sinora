@@ -7,21 +7,18 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import {
   timelineBuckets,
   timelineTasks,
-  type TimelineBucket,
 } from "@/data/pretrip/timeline";
 import { checklistKey, usePrepStore } from "@/features/prep/store";
 import { useNextTrip, usePrepHydrated } from "@/features/prep/hooks";
-import { daysBetween, progressOf, shiftDate } from "@/features/prep/lib";
+import {
+  daysBetween,
+  progressOf,
+  shiftDate,
+  TIMELINE_OFFSET,
+} from "@/features/prep/lib";
 import { localizedPath } from "@/lib/navigation";
 import { ChecklistProgress } from "../checklist-row";
 import { cn } from "@/lib/cn";
-
-const OFFSET: Record<TimelineBucket, number> = {
-  "j-30": -30,
-  "j-15": -15,
-  "j-7": -7,
-  "j-1": -1,
-};
 
 function formatDay(iso: string, locale: Locale): string {
   return new Date(`${iso}T12:00:00Z`).toLocaleDateString(locale, {
@@ -54,7 +51,7 @@ export function TimelineChecklist({
     start && today
       ? [...timelineBuckets]
           .reverse()
-          .find((b) => shiftDate(start, OFFSET[b]) <= today)
+          .find((b) => shiftDate(start, TIMELINE_OFFSET[b]) <= today)
       : undefined;
 
   const allKeys = timelineTasks.map((task) =>
@@ -116,7 +113,7 @@ export function TimelineChecklist({
               </h2>
               {start && (
                 <p className="text-foreground mt-1 text-sm font-medium">
-                  {formatDay(shiftDate(start, OFFSET[bucket]), locale)}
+                  {formatDay(shiftDate(start, TIMELINE_OFFSET[bucket]), locale)}
                 </p>
               )}
               <p className="text-muted mt-2 text-sm">

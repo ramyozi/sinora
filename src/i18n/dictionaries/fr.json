@@ -709,41 +709,9 @@
     },
     "title": "Préparer son voyage",
     "subtitle": "Tout ce qu'il faut savoir avant de partir, en cartes.",
-    "available": "Disponible",
     "soon": "Bientôt",
     "modulesTitle": "Tous les modules",
     "modulesSubtitle": "Approfondissez chaque sujet à votre rythme.",
-    "quickEssentials": {
-      "title": "L'essentiel d'un coup d'œil",
-      "subtitle": "Six préparations clés avant de poser le pied en Chine.",
-      "openLabel": "Ouvrir",
-      "items": {
-        "visa": {
-          "title": "Visa",
-          "body": "Vérifier l'éligibilité et lancer la demande."
-        },
-        "esim": {
-          "title": "eSIM et internet",
-          "body": "Choisir une eSIM, prévoir un VPN."
-        },
-        "payment": {
-          "title": "Paiements",
-          "body": "Alipay, WeChat Pay et cash : prêt à payer partout."
-        },
-        "language": {
-          "title": "Langue",
-          "body": "Phrases de survie pour se débrouiller."
-        },
-        "packing": {
-          "title": "Bagages",
-          "body": "Adapter selon la région et la saison."
-        },
-        "safety": {
-          "title": "Sécurité",
-          "body": "Réflexes santé, numéros utiles, hors-ligne."
-        }
-      }
-    },
     "timelineStrip": {
       "title": "Compte à rebours",
       "subtitle": "Quatre paliers pour ne rien oublier.",
@@ -1078,6 +1046,42 @@
       "calendrier": {
         "title": "Avant le départ",
         "summary": "Une timeline J-30 → J-0 pour ne rien oublier."
+      }
+    },
+    "dashboard": {
+      "title": "Votre préparation",
+      "noTrip": "Aucun voyage prévu pour l'instant",
+      "noDates": "Voyage sans dates",
+      "daysLeft": "Départ dans {n} jours",
+      "tomorrow": "Départ demain",
+      "ongoing": "Voyage en cours",
+      "nextStep": "Prochaine étape : {step}, le {date}, {n} tâches à faire.",
+      "planTrip": "Préparer un itinéraire",
+      "timeline": "Calendrier avant le départ",
+      "packing": "Valise",
+      "done": "{done} sur {total} cochées",
+      "open": "Continuer",
+      "catchUp": "À rattraper : {n} tâches de l'étape {step}."
+    },
+    "featured": {
+      "title": "Outils interactifs",
+      "subtitle": "Des réponses adaptées à votre situation, pas seulement des fiches.",
+      "items": {
+        "visa": {
+          "title": "Ai-je besoin d'un visa ?",
+          "body": "Nationalité, durée et motif du séjour : le vérificateur applique les règles en vigueur et indique le type de visa si besoin.",
+          "cta": "Vérifier"
+        },
+        "budget": {
+          "title": "Calculer mon budget",
+          "body": "Ville, style et nombre de voyageurs donnent un budget par personne, poste par poste, en euros et en yuans.",
+          "cta": "Estimer"
+        },
+        "phrases": {
+          "title": "Phrases à écouter",
+          "body": "38 phrases utiles à rechercher, écouter en mandarin ou afficher en grand pour les montrer.",
+          "cta": "Ouvrir le guide"
+        }
       }
     }
   },

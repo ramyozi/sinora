@@ -709,41 +709,9 @@
     },
     "title": "Prepare your trip",
     "subtitle": "Everything you need before you leave, in cards.",
-    "available": "Available",
     "soon": "Soon",
     "modulesTitle": "All modules",
     "modulesSubtitle": "Dive deeper into each topic at your own pace.",
-    "quickEssentials": {
-      "title": "Essentials at a glance",
-      "subtitle": "Six key items to sort before landing in China.",
-      "openLabel": "Open",
-      "items": {
-        "visa": {
-          "title": "Visa",
-          "body": "Check eligibility and start the application."
-        },
-        "esim": {
-          "title": "eSIM and internet",
-          "body": "Pick an eSIM, plan for a VPN."
-        },
-        "payment": {
-          "title": "Payments",
-          "body": "Alipay, WeChat Pay and cash: ready to pay anywhere."
-        },
-        "language": {
-          "title": "Language",
-          "body": "Survival phrases to get by."
-        },
-        "packing": {
-          "title": "Packing",
-          "body": "Adapt to the region and the season."
-        },
-        "safety": {
-          "title": "Safety",
-          "body": "Health reflexes, useful numbers, offline kit."
-        }
-      }
-    },
     "timelineStrip": {
       "title": "Countdown",
       "subtitle": "Four checkpoints, nothing forgotten.",
@@ -1078,6 +1046,42 @@
       "calendrier": {
         "title": "Before departure",
         "summary": "A D-30 → D-0 timeline so nothing slips."
+      }
+    },
+    "dashboard": {
+      "title": "Your preparation",
+      "noTrip": "No trip planned yet",
+      "noDates": "Trip without dates",
+      "daysLeft": "Leaving in {n} days",
+      "tomorrow": "Leaving tomorrow",
+      "ongoing": "Trip in progress",
+      "nextStep": "Next step: {step}, on {date}, {n} tasks to do.",
+      "planTrip": "Plan an itinerary",
+      "timeline": "Pre-departure calendar",
+      "packing": "Packing",
+      "done": "{done} of {total} ticked",
+      "open": "Continue",
+      "catchUp": "To catch up: {n} tasks from the {step} step."
+    },
+    "featured": {
+      "title": "Interactive tools",
+      "subtitle": "Answers that fit your situation, not just reading material.",
+      "items": {
+        "visa": {
+          "title": "Do I need a visa?",
+          "body": "Nationality, length and purpose of stay: the checker applies the current rules and names the visa type if you need one.",
+          "cta": "Check"
+        },
+        "budget": {
+          "title": "Work out my budget",
+          "body": "City, travel style and group size give a per-person budget, line by line, in euros and yuan.",
+          "cta": "Estimate"
+        },
+        "phrases": {
+          "title": "Phrases to listen to",
+          "body": "38 useful phrases to search, hear in Mandarin or show full screen.",
+          "cta": "Open the guide"
+        }
       }
     }
   },

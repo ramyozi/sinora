@@ -110,10 +110,15 @@ export function EventsCalendar({
                 <li key={`${event.slug}-${occurrence.start}`}>
                   <CompactRow
                     href={localizedPath(`/events/${event.slug}`, locale)}
-                    lead={formatIsoDate(occurrence.start, locale, {
-                      day: "numeric",
-                      month: "short",
-                    })}
+                    lead={
+                      // Déjà commencé : rangé à aujourd'hui, dit « en cours ».
+                      occurrence.start < today
+                        ? dict.events.filters.ongoingGroup
+                        : formatIsoDate(occurrence.start, locale, {
+                            day: "numeric",
+                            month: "short",
+                          })
+                    }
                     title={event.title[locale]}
                     aside={city?.name}
                     region={city?.region}

@@ -1248,7 +1248,7 @@ html[data-ui="v2"][data-season] .s-logo {
 }
 .s-cal .s-today .s-dn,
 .s-cal .s-dn.s-today {
-  color: var(--s-red);
+  color: var(--s-red-text);
 }
 .s-cal .s-dots {
   display: flex;

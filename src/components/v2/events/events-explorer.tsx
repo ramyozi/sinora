@@ -365,7 +365,7 @@ export function V2EventsExplorer({
 
         <div className="min-w-0">
           <div className="flex gap-2">
-            <label className="s-field s-flat flex-1">
+            <label className="s-field s-flat min-w-0 flex-1">
               <Search className="size-[18px] flex-none" aria-hidden />
               <input
                 type="search"

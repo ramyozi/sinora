@@ -11,7 +11,7 @@ function pageErrors(page: Page): () => string[] {
   return () => errors.filter((e) => !/status of 429/.test(e));
 }
 
-// Bêta 2.0 : chaque affichage des listes et chaque page principale, du plus
+// Nouvelle interface : chaque affichage des listes et chaque page principale, du plus
 // petit téléphone au grand écran. On vérifie que rien ne déborde, que la
 // navigation est la bonne pour la largeur, que les affichages ont la forme
 // attendue (colonnes de la grille, semaine du calendrier) et que les
@@ -48,10 +48,9 @@ const PAGES = [
   "/zh/destinations?view=compact",
 ];
 
-test.beforeEach(async ({ context, baseURL }, testInfo) => {
+test.beforeEach(async ({}, testInfo) => {
   // Les largeurs sont fixées test par test : un seul projet suffit.
   test.skip(testInfo.project.name !== "desktop", "largeurs fixées à la main");
-  await context.addCookies([{ name: "sinora-ui", value: "v2", url: baseURL! }]);
 });
 
 /** Éléments visibles qui sortent de l'écran sans être dans une zone qui défile. */

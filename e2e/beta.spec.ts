@@ -1,51 +1,56 @@
 import AxeBuilder from "@axe-core/playwright";
-import { expect, test, type BrowserContext } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 import { expectNoHorizontalOverflow, trackConsoleErrors } from "./helpers";
 
-// Bêta 2.0 : bascule aller et retour depuis l'interface actuelle, parcours
-// principaux et accessibilité de la nouvelle interface.
+// Nouvelle interface, servie à tous : bascule vers l'ancienne (conservée pour
+// mémoire) et retour, parcours principaux et accessibilité.
 
-async function enableBeta(context: BrowserContext, baseURL: string) {
-  await context.addCookies([{ name: "sinora-ui", value: "v2", url: baseURL }]);
-}
-
-test("l'interface actuelle reste celle par défaut et propose la bêta", async ({
+test("la nouvelle interface est celle par défaut, sans mention bêta", async ({
   page,
 }) => {
   await page.goto("/fr");
-  await expect(page.locator("html")).not.toHaveAttribute("data-ui", "v2");
-  await page.getByRole("link", { name: /version améliorée/ }).click();
   await expect(page.locator("html")).toHaveAttribute("data-ui", "v2");
-  await expect(page).toHaveURL(/\/fr$/);
+  await expect(page.getByText(/\bBêta\b/)).toHaveCount(0);
 });
 
-test("le lien ?ui=beta active la bêta et le menu la retire", async ({
+test("les réglages ouvrent l'ancienne interface et son bandeau ramène", async ({
   page,
   isMobile,
 }) => {
   const panel = isMobile ? "Menu" : "Réglages";
-  await page.goto("/fr/events?ui=beta");
-  await expect(page).toHaveURL(/\/fr\/events$/);
-  await expect(page.locator("html")).toHaveAttribute("data-ui", "v2");
-
+  await page.goto("/fr/events");
   await page.getByRole("button", { name: panel }).click();
-  await page
-    .getByRole("dialog", { name: panel })
-    .getByRole("link", { name: "Revenir à l'interface actuelle" })
-    .click();
+  const dialog = page.getByRole("dialog", { name: panel });
+  await expect(dialog.getByText("plus mise à jour")).toBeVisible();
+  await dialog.getByRole("link", { name: "Voir l'ancienne interface" }).click();
   await expect(page).toHaveURL(/\/fr\/events$/);
   await expect(page.locator("html")).not.toHaveAttribute("data-ui", "v2");
-  // Revenu de la bêta : le bandeau reste là pour y retourner.
+
+  // Le choix tient au rechargement, et le bandeau fixe ramène.
+  await page.reload();
+  const notice = page
+    .getByRole("note")
+    .filter({ hasText: "Ancienne interface" });
+  await expect(notice).toBeVisible();
+  await notice
+    .getByRole("link", { name: "Revenir à la nouvelle interface" })
+    .click();
+  await expect(page).toHaveURL(/\/fr\/events$/);
+  await expect(page.locator("html")).toHaveAttribute("data-ui", "v2");
+});
+
+test("le lien ?ui=v1 ouvre l'ancienne interface", async ({ page }) => {
+  await page.goto("/fr/destinations?ui=v1");
+  await expect(page).toHaveURL(/\/fr\/destinations$/);
+  await expect(page.locator("html")).not.toHaveAttribute("data-ui", "v2");
   await expect(
-    page.getByRole("link", { name: /version améliorée/ }),
+    page
+      .getByRole("note")
+      .getByRole("link", { name: "Revenir à la nouvelle interface" }),
   ).toBeVisible();
 });
 
 test.describe("dans la bêta", () => {
-  test.beforeEach(async ({ context, baseURL }) => {
-    await enableBeta(context, baseURL!);
-  });
-
   test("le planificateur crée un voyage et la page montre ses étapes", async ({
     page,
   }) => {
@@ -130,14 +135,31 @@ test.describe("dans la bêta", () => {
     page,
   }) => {
     await page.goto("/fr/activites?city=pekin");
+    // L'écoute des clics se pose à l'hydratation.
+    await page.waitForLoadState("networkidle");
     await page.route(/category=museum/, async (route) => {
       await new Promise((r) => setTimeout(r, 1500));
       await route.continue();
     });
+    // Le lien peut être préchargé : la navigation est alors trop rapide pour
+    // un sondage. On enregistre chaque passage de l'attribut.
+    await page.evaluate(() => {
+      const w = window as unknown as { navLog: (string | null)[] };
+      w.navLog = [];
+      new MutationObserver(() =>
+        w.navLog.push(document.documentElement.getAttribute("data-navigating")),
+      ).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-navigating"],
+      });
+    });
     await page.getByRole("link", { name: "Musée", exact: true }).click();
-    await expect(page.locator("html")).toHaveAttribute("data-navigating", "");
     await expect(page).toHaveURL(/category=museum/);
     await expect(page.locator("html")).not.toHaveAttribute("data-navigating");
+    const log = await page.evaluate(
+      () => (window as unknown as { navLog: (string | null)[] }).navLog,
+    );
+    expect(log[0]).toBe("");
   });
 
   test("le menu des cartes passe au-dessus du reste de la page", async ({

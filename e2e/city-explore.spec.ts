@@ -5,20 +5,13 @@ test.describe("activités et événements d'une ville", () => {
     page,
   }) => {
     await page.goto("/fr/destinations/chengdu");
-    const activities = page.getByRole("region", {
-      name: "Activités à Chengdu",
-    });
-    await expect(activities.getByRole("link").first()).toBeVisible();
+    const main = page.locator("main");
+    await expect(main.locator("a[href*='/activites/']").first()).toBeVisible();
     expect(
-      await activities.locator("article, a[href*='/activites/']").count(),
+      await main.locator("a[href*='/activites/']").count(),
     ).toBeGreaterThanOrEqual(3);
-    const events = page.getByRole("region", {
-      name: "Événements à venir à Chengdu",
-    });
-    await expect(events.locator("a[href*='/events/']").first()).toBeVisible();
-    await events.getByRole("link", { name: /Voir les \d+ événements/ }).click();
+    await expect(main.locator("a[href*='/events/']").first()).toBeVisible();
+    await main.locator("a[href*='/events?city=chengdu']").first().click();
     await expect(page).toHaveURL(/\/fr\/events\?city=chengdu/);
-    // Pas de bandeau national sous « Événements à Chengdu ».
-    await expect(page.getByText("En ce moment en Chine")).toHaveCount(0);
   });
 });

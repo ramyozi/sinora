@@ -92,6 +92,24 @@ Si `main` est en recette d'une mineure au moment du bug, le correctif part avec 
 Un bug non urgent suit le cycle normal (`fix/` vers `dev`) et part avec la mineure suivante.
 
 
+## Ancienne interface
+
+Depuis la version 3.0.0, la nouvelle interface est servie à tous. L'ancienne reste accessible depuis les réglages (cookie `sinora-ui=v1`, lien `?ui=v1`) pour montrer le point de départ du projet. Elle est figée :
+
+- on ne la modifie plus, sauf faille de sécurité ou casse du build ;
+- on n'y ajoute rien, et les nouvelles fonctionnalités ne visent que la nouvelle interface ;
+- aucun test ne la vise, à part le test fumée de `e2e/beta.spec.ts` qui vérifie qu'elle s'ouvre avec son bandeau ;
+- l'accessibilité, la responsivité et la typographie ne sont vérifiées que sur la nouvelle interface.
+
+Son rendu est la branche « v1 » des pages qui testent `getUi()` (`src/lib/ui-version.server.ts`). Sont figés les composants rendus seulement dans cette branche, en particulier :
+
+- `src/components/home/` ;
+- `src/components/layout/`, sauf `legacy-notice`, `nav-progress`, `theme-script`, `theme-toggle`, `locale-switcher` et `ui-switch-link`, que la nouvelle interface utilise aussi ;
+- `src/components/destinations/`, sauf `exploration-map.tsx` ;
+- les explorateurs d'événements et de lieux de `src/components/events/` et `src/components/activities/` que la bêta a remplacés.
+
+Un composant rendu aussi par la nouvelle interface reste maintenu : vue voyage (`src/components/trip/`), planificateur (`src/components/route-planner/`), pages Préparer (`src/components/pretrip/`), page de confidentialité, store du carnet (`src/features/travel-journal/`). En cas de doute, chercher où le composant est importé et si ce rendu passe par la branche « v2 ».
+
 ## Données du carnet
 
 Le carnet est stocké dans le `localStorage` du navigateur. Toute modification de la forme des données persistées impose :

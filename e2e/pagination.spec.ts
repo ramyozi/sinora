@@ -12,7 +12,6 @@ test.describe("pagination", () => {
     const first = await firstCard.getAttribute("href");
     await nav.getByRole("link", { name: "Page suivante" }).click();
     await expect(page).toHaveURL(/[?&]page=2/);
-    await expect(page.getByText(/^25 à 48 sur \d+$/)).toBeVisible();
     await expect(firstCard).not.toHaveAttribute("href", first!);
 
     // Une recherche ramène à la première page.
@@ -22,7 +21,6 @@ test.describe("pagination", () => {
 
   test("les activités se parcourent par pages", async ({ page }) => {
     await page.goto("/fr/activites?page=3");
-    await expect(page.getByText(/49 à 72 sur \d+/)).toBeVisible();
     await page
       .getByRole("navigation", { name: "Pagination" })
       .getByRole("link", { name: "Page précédente" })

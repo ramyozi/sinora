@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.9.1] - 2027-03-22
+
+Correctif urgent : photos manquantes en production depuis la 0.9.0.
+
 ### Corrigé
 
 - Images : Wikimedia limitait (429) les requêtes relayées par Vercel et des photos manquaient en production. Les fichiers passent maintenant par une route du site qui s'identifie auprès de Wikimedia et dont la réponse est gardée un an par le CDN ; si Wikimedia refuse malgré tout, le navigateur est renvoyé vers l'image d'origine.
@@ -178,7 +182,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.9.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.9.1...HEAD
+[0.9.1]: https://github.com/ramyozi/sinora/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/ramyozi/sinora/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/ramyozi/sinora/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/ramyozi/sinora/compare/v0.6.0...v0.7.0

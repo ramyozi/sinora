@@ -19,6 +19,7 @@ import { localizedPath } from "@/lib/navigation";
 import { formatDateRange, formatIsoDate } from "@/lib/format";
 import { MapNavigationMenu } from "@/components/ui/map-navigation-menu";
 import { EventShareButton } from "@/components/events/event-share";
+import { ChineseCardButton } from "@/components/trip/chinese-card";
 import type { SimilarEntry } from "@/components/events/event-detail";
 import {
   EventRow,
@@ -93,6 +94,23 @@ export function V2EventPage({
       (Date.parse(occurrence.end) - Date.parse(occurrence.start)) / 86_400_000,
     ) + 1;
   const upcomingDates = event.occurrences.filter((o) => o.end >= today);
+  const coords = event.coordinates ?? city?.coordinates;
+  const address = event.address?.zh;
+  const chinesePlace = coords
+    ? {
+        key: `event:${event.slug}`,
+        name: event.venue?.zh || event.title.zh || event.title[locale],
+        detail:
+          address && /[\u4e00-\u9fff]/.test(address)
+            ? address
+            : event.venue?.zh && event.title.zh
+              ? event.title.zh
+              : null,
+        city: city?.name.zh ?? null,
+        lat: coords.lat,
+        lng: coords.lng,
+      }
+    : null;
 
   const practical = (
     <div className="s-card s-stack">
@@ -215,6 +233,14 @@ export function V2EventPage({
               label={d.share}
               copiedLabel={d.shareCopied}
             />
+            {chinesePlace ? (
+              <ChineseCardButton
+                place={chinesePlace}
+                dict={dict}
+                className="s-btn2"
+                label={dict.beta.showInChinese}
+              />
+            ) : null}
           </div>
 
           <section className="s-sec">

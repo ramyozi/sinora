@@ -113,6 +113,7 @@ export default async function ActivityPage({
         activity={activity}
         cover={cover ?? null}
         cityName={cityName}
+        cityNameZh={cityBySlug.get(activity.citySlug)?.name.zh ?? cityName}
         locale={locale}
         dict={dict}
       >

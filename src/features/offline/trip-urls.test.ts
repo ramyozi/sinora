@@ -19,6 +19,7 @@ describe("tripOfflineUrls", () => {
     expect(urls).toEqual([
       "/fr/journal/t1",
       "/fr/journal",
+      "/fr/preparer/phrases",
       "/fr/destinations/pekin",
       "/fr/destinations/xian",
       "/fr/events/xian-lantern",

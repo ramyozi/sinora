@@ -15,6 +15,7 @@ import type { EventOccurrence, SinoraEvent } from "@/data/events";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import type { WeatherSnapshot } from "@/lib/api/providers/weather";
 import { localizedPath } from "@/lib/navigation";
+import { ChineseCardButton } from "@/components/trip/chinese-card";
 import { fmt, formatIsoDate } from "@/lib/format";
 import { haversineKm } from "@/lib/geo";
 import {
@@ -185,6 +186,19 @@ export function V2CityPage({
                 <Route className="size-[18px]" aria-hidden />
                 {t.baseStay}
               </Link>
+              <ChineseCardButton
+                place={{
+                  key: `city:${city.slug}`,
+                  name: city.name.zh,
+                  detail: null,
+                  city: null,
+                  lat: city.coordinates.lat,
+                  lng: city.coordinates.lng,
+                }}
+                dict={dict}
+                className="s-btn2"
+                label={dict.beta.showInChinese}
+              />
             </div>
           </section>
 

@@ -7,6 +7,11 @@ import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { localizedPath } from "@/lib/navigation";
 import { formatDuration } from "@/components/activities/activity-visuals";
 import { PhotoHero } from "@/components/v2/ui/primitives";
+import { ChineseCardButton } from "@/components/trip/chinese-card";
+import { PlacePhrases } from "@/components/v2/ui/place-phrases";
+import { phrasesForPlace } from "@/data/pretrip/place-phrases";
+
+const HAN = /[\u4e00-\u9fff]/;
 
 /**
  * En-tête de la page activité de la bêta : photo, nom en caractères, faits
@@ -17,6 +22,7 @@ export function V2ActivityPage({
   activity,
   cover,
   cityName,
+  cityNameZh,
   locale,
   dict,
   children,
@@ -24,6 +30,8 @@ export function V2ActivityPage({
   activity: Activity;
   cover: WikiLeadImage | null;
   cityName: string;
+  /** Nom de la ville en caractères, pour la fiche à montrer. */
+  cityNameZh: string;
   locale: Locale;
   dict: Dictionary;
   children: React.ReactNode;
@@ -48,6 +56,21 @@ export function V2ActivityPage({
     { icon: Wallet, label: d.budgetLabel, value: a.budgets[activity.budget] },
     { icon: Users, label: d.crowdLabel, value: a.crowds[activity.crowd] },
   ];
+
+  const osmAddress = activity.osm?.address;
+  const chinesePlace = {
+    key: `activity:${activity.slug}`,
+    name: activity.title.zh || activity.title[locale],
+    detail:
+      osmAddress && HAN.test(osmAddress)
+        ? osmAddress
+        : activity.district.zh && activity.district.zh !== cityNameZh
+          ? activity.district.zh
+          : null,
+    city: cityNameZh,
+    lat: activity.coordinates.lat,
+    lng: activity.coordinates.lng,
+  };
 
   return (
     <article className="pb-8">
@@ -109,14 +132,27 @@ export function V2ActivityPage({
       </div>
 
       <div className="s-wrap pt-4">
-        <Link
-          href={`${localizedPath("/route-planner", locale)}?cities=${activity.citySlug}`}
-          className="s-btn"
-        >
-          <Plus className="size-[18px]" aria-hidden />
-          {d.planTrip}
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Link
+            href={`${localizedPath("/route-planner", locale)}?cities=${activity.citySlug}`}
+            className="s-btn"
+          >
+            <Plus className="size-[18px]" aria-hidden />
+            {d.planTrip}
+          </Link>
+          <ChineseCardButton
+            place={chinesePlace}
+            dict={dict}
+            className="s-btn2"
+            label={dict.beta.showInChinese}
+          />
+        </div>
         <div className="mt-6">{children}</div>
+        <PlacePhrases
+          phrases={phrasesForPlace(activity.category)}
+          locale={locale}
+          dict={dict}
+        />
       </div>
     </article>
   );

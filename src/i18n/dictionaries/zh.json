@@ -1854,6 +1854,11 @@
     "range": "第 {from} 至 {to} 项，共 {total} 项"
   },
   "beta": {
+    "phrasesHere": {
+      "title": "这里用得上的句子",
+      "all": "全部常用语"
+    },
+    "showInChinese": "出示中文",
     "report": "反馈问题",
     "menu": "菜单",
     "close": "关闭菜单",

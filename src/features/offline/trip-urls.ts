@@ -2,7 +2,8 @@ import type { Locale } from "@/i18n/config";
 import { localizedPath } from "@/lib/navigation";
 
 // Pages à enregistrer pour consulter un voyage sans réseau : le voyage, le
-// carnet, les villes du parcours, les événements et activités liés.
+// carnet, les phrases utiles, les villes du parcours, les événements et
+// activités liés.
 
 interface TripLike {
   id: string;
@@ -31,6 +32,8 @@ export function tripOfflineUrls({
   const urls = [
     localizedPath(`/journal/${trip.id}`, locale),
     localizedPath("/journal", locale),
+    // Phrases utiles, pour se faire comprendre sur place.
+    localizedPath("/preparer/phrases", locale),
     ...trip.cities.map((slug) =>
       localizedPath(`/destinations/${slug}`, locale),
     ),

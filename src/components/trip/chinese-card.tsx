@@ -48,10 +48,13 @@ export function ChineseCardButton({
   place,
   dict,
   className,
+  label,
 }: {
   place: ChinesePlace;
   dict: Dictionary;
   className?: string;
+  /** Texte visible à côté de l'icône ; sans lui, le bouton est une icône seule. */
+  label?: string;
 }) {
   const t = dict.journal.trip.chineseCard;
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -72,10 +75,11 @@ export function ChineseCardButton({
         type="button"
         className={className}
         onClick={() => setOpen(true)}
-        aria-label={t.open}
-        title={t.open}
+        aria-label={label ? undefined : t.open}
+        title={label ? undefined : t.open}
       >
-        <Languages className="size-3.5" />
+        <Languages className={label ? "size-[18px]" : "size-3.5"} aria-hidden />
+        {label}
       </button>
       <dialog
         ref={dialogRef}

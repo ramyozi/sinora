@@ -272,3 +272,23 @@ test.describe("dans la bêta", () => {
     });
   }
 });
+
+test("un voyage à plusieurs villes affiche les trajets entre les étapes", async ({
+  page,
+}) => {
+  await page.goto("/fr/route-planner?cities=nanjing,wuhan,changsha");
+  await page
+    .getByRole("button", { name: "Sauvegarder dans mon carnet" })
+    .click();
+  await expect(page.getByLabel("Nom du voyage")).toHaveValue(
+    "Nankin - Changsha",
+  );
+  await page.getByRole("button", { name: "Sauvegarder", exact: true }).click();
+  await page.getByRole("link", { name: "Ouvrir le programme" }).click();
+  await expect(page).toHaveURL(/\/fr\/journal\/[^/?]+/);
+  const stages = page.getByRole("region", { name: "Étapes" });
+  await expect(stages.getByText("Trajets entre les étapes")).toBeVisible();
+  await expect(stages.getByText("Nankin - Wuhan")).toBeVisible();
+  await expect(stages.getByText("Wuhan - Changsha")).toBeVisible();
+  await expect(stages.getByText(/indicatif/).first()).toBeVisible();
+});

@@ -1,3 +1,4 @@
+import { connectionAdditions } from "./connections-additions";
 import type { Connection } from "./types";
 
 /**
@@ -618,4 +619,5 @@ export const connections: Connection[] = [
       zh: "山路连绵,沿途风景壮丽。",
     },
   },
+  ...connectionAdditions,
 ];

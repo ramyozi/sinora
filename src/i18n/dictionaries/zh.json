@@ -2000,7 +2000,13 @@
       "stages": "行程站点",
       "dayOne": "1 天",
       "dayMany": "{n} 天",
-      "noDates": "日期待定"
+      "noDates": "日期待定",
+      "legs": "各站之间的交通",
+      "legDuration": "{h} 小时",
+      "legDurationMin": "{h} 小时 {m} 分",
+      "legPrice": "{min} 至 {max} 元，仅供参考",
+      "legVia": "途经 {cities}",
+      "legNone": "暂无已知线路"
     },
     "settings": "设置",
     "views": {

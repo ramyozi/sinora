@@ -2002,7 +2002,13 @@
       "stages": "Stops",
       "dayOne": "1 day",
       "dayMany": "{n} days",
-      "noDates": "Dates to pick"
+      "noDates": "Dates to pick",
+      "legs": "Getting between stages",
+      "legDuration": "{h} h",
+      "legDurationMin": "{h} h {m} min",
+      "legPrice": "{min} to {max} ¥, indicative",
+      "legVia": "via {cities}",
+      "legNone": "No known connection"
     },
     "settings": "Settings",
     "views": {

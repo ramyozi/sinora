@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.9.0] - 2027-03-22
+
+Sinora en Chine : photos et cartes sont servies par le domaine du site, plus aucune ressource tierce n'est chargée par le navigateur. Le workflow prévoit désormais une procédure de correctif urgent.
+
 ### Ajouté
 
 - Accès depuis la Chine : les images (Wikimedia, logos d'applications) et les cartes (style, tuiles, polices, icônes) sont servies par le domaine du site et mises en cache par le CDN. Le navigateur ne contacte plus aucun service tiers, ce que vérifie un nouveau test de bout en bout.
@@ -170,7 +174,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.8.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.9.0...HEAD
+[0.9.0]: https://github.com/ramyozi/sinora/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/ramyozi/sinora/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/ramyozi/sinora/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/ramyozi/sinora/compare/v0.5.0...v0.6.0

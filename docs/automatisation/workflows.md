@@ -44,7 +44,7 @@ Je relis le résultat, je copie ce que je garde au bon endroit du dépôt, et ç
 | Photos des lieux                 | `activity-photos.yml`  | manuel, et chaque matin (mode `events`)     | Cherche des photos Commons et Openverse (lieux, illustrations, événements) |
 | Photos candidates des événements | `image-candidates.yml` | manuel, PR touchant `scripts/curation/`     | Planches de photos candidates par événement                                |
 | Activités générées               | `activities.yml`       | manuel, PR touchant le pipeline             | Génère les lieux depuis OpenStreetMap, Wikidata, Wikipédia                 |
-| Adresses OpenStreetMap           | `osm-places.yml`       | manuel, PR touchant `scripts/osm/`          | Restaurants, cafés, bars et marchés autour des villes                      |
+| Adresses OpenStreetMap           | `osm-places.yml`       | manuel, PR touchant `scripts/osm/`          | Restaurants, cafés, bars et marchés ; en mode `loisirs`, karting, luges... |
 | Pages Wikivoyage                 | `wikivoyage.yml`       | manuel, PR touchant `scripts/wikivoyage/`   | Fiches et lieux tirés de Wikivoyage                                        |
 | Normales climatiques             | `climate.yml`          | manuel                                      | Recalcule le climat mensuel des villes                                     |
 

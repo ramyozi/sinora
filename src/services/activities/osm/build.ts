@@ -293,7 +293,7 @@ function address(tags: Record<string, string>): string | undefined {
   return street || undefined;
 }
 
-function osmInfo(el: OsmElement, tags: Record<string, string>): ActivityOsm {
+export function osmInfo(el: OsmElement, tags: Record<string, string>): ActivityOsm {
   const website = tags.website ?? tags["contact:website"];
   const addr = address(tags);
   const cuisine = tags.cuisine;

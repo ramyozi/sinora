@@ -1,7 +1,8 @@
 name: Adresses OpenStreetMap
 
 # Récupère les restaurants, cafés, maisons de thé, bars et marchés nommés
-# autour des villes (Overpass limite les appels par adresse IP : on le fait
+# autour des villes (ou, en mode « loisirs », karting, parcs aquatiques,
+# luges, tyroliennes, salles d'évasion, parcs d'attractions et ski) (Overpass limite les appels par adresse IP : on le fait
 # ici plutôt qu'en local), puis les transforme avec scripts/osm/build.mts.
 # Les éléments bruts et les fichiers produits sont joints à l'exécution.
 on:
@@ -11,6 +12,14 @@ on:
         description: "Villes (slugs séparés par des espaces), vide pour toutes"
         required: false
         default: ""
+      mode:
+        description: "adresses (restaurants, cafés...) ou loisirs (karting, luges...)"
+        required: false
+        default: adresses
+        type: choice
+        options:
+          - adresses
+          - loisirs
   pull_request:
     paths:
       - scripts/osm/**
@@ -39,10 +48,19 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec tsx --tsconfig tsconfig.json scripts/osm/fetch.mts osm ${{ inputs.cities }}
+        if: inputs.mode != 'loisirs'
         env:
           FORCE_COLOR: "0"
       - run: pnpm exec tsx --tsconfig tsconfig.json scripts/osm/build.mts osm
-        if: hashFiles('scripts/osm/build.mts') != ''
+        if: inputs.mode != 'loisirs'
+        env:
+          FORCE_COLOR: "0"
+      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/osm/fetch.mts --loisirs osm ${{ inputs.cities }}
+        if: inputs.mode == 'loisirs'
+        env:
+          FORCE_COLOR: "0"
+      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/osm/build-leisure.mts osm
+        if: inputs.mode == 'loisirs'
         env:
           FORCE_COLOR: "0"
       - uses: actions/upload-artifact@v4
@@ -52,3 +70,4 @@ jobs:
           path: |
             osm/
             src/data/activities/osm/
+            src/data/activities/osm-loisirs/

@@ -45,6 +45,7 @@ const BY_CATEGORY: Record<ActivityCategory, IllustrationKey> = {
   "tea-house": "tea",
   nightlife: "nightlife",
   karaoke: "nightlife",
+  thrill: "park",
   shopping: "shopping",
   museum: "museum",
   monument: "monument",

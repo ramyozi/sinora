@@ -32,6 +32,7 @@ export type ActivityCategory =
   | "zen"
   | "gaming"
   | "karaoke"
+  | "thrill"
   | "nature"
   | "excursion"
   | "multi-day"

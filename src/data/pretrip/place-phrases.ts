@@ -39,6 +39,7 @@ const BY_CATEGORY: Record<ActivityCategory, keyof typeof SETS> = {
   nightlife: "venue",
   gaming: "venue",
   karaoke: "venue",
+  thrill: "visit",
   workshop: "venue",
   cinema: "venue",
 };

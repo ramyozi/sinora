@@ -258,6 +258,7 @@ const SUB: Record<ActivityCategory, LocalizedText> = {
   "photo-spot": { fr: "Spot photo", en: "Photo spot", zh: "拍照点" },
   gaming: { fr: "Jeux", en: "Games", zh: "游戏" },
   karaoke: { fr: "Karaoké", en: "Karaoke", zh: "KTV" },
+  thrill: { fr: "Sensations et loisirs", en: "Thrills and fun", zh: "游乐" },
   excursion: { fr: "Excursion", en: "Excursion", zh: "一日游" },
   "multi-day": { fr: "Séjour", en: "Multi-day trip", zh: "多日游" },
   cinema: { fr: "Cinéma", en: "Cinema", zh: "电影院" },

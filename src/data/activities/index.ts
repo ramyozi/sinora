@@ -2,9 +2,12 @@ import { beijingActivities } from "./dataset/beijing";
 import { shanghaiActivities } from "./dataset/shanghai";
 import { chengduActivities } from "./dataset/chengdu";
 import { xianActivities } from "./dataset/xian";
+import { leisureActivities } from "./dataset/loisirs";
+import { withLeisure } from "./leisure";
 import { generatedActivities } from "./generated";
 import { voyageByCity } from "./voyage";
 import { osmByCity } from "./osm";
+import { osmLeisureByCity } from "./osm-loisirs";
 import { withPlaceSummary } from "./summary";
 import { getAllCities } from "../cities";
 import { voyageAliasRedirects } from "../../services/activities/voyage/build";
@@ -80,6 +83,7 @@ export const curatedActivities: Activity[] = [
   ...shanghaiActivities,
   ...chengduActivities,
   ...xianActivities,
+  ...leisureActivities,
 ];
 
 // Catalogue hybride : le curated d'abord (prioritaire), puis le tier genere.
@@ -102,7 +106,8 @@ const baseSlugs = new Set(baseActivities.map((a) => a.slug));
 const cityRefs = new Map(getAllCities().map((c) => [c.slug, c]));
 // Lieux generes au resume generique (« Musee a Pekin. ») : on y ajoute leur
 // position par rapport au centre-ville.
-const placed = (a: Activity): Activity => {
+const placed = (activity: Activity): Activity => {
+  const a = withLeisure(activity);
   const city = cityRefs.get(a.citySlug);
   return a.source === "generated" && city ? withPlaceSummary(a, city) : a;
 };
@@ -119,6 +124,10 @@ export const activities: Activity[] = [
   ),
   // Adresses de quartier OpenStreetMap (restaurants, cafes, bars, marches).
   ...Object.values(osmByCity).flatMap((c) =>
+    c.added.filter((a) => !isExcludedGenerated(a.slug)).map(withLeisure),
+  ),
+  // Lieux de loisirs OpenStreetMap (karting, parcs aquatiques, luges...).
+  ...Object.values(osmLeisureByCity).flatMap((c) =>
     c.added.filter((a) => !isExcludedGenerated(a.slug)),
   ),
 ];

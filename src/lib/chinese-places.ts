@@ -33,6 +33,15 @@ export const CURATED_PLACE_ZH: Record<string, string | null> = {
   "big-wild-goose-pagoda": "大雁塔",
   "mount-hua-day-excursion": "华山风景名胜区",
   "shaanxi-history-museum": "陕西历史博物馆",
+  "mutianyu-toboggan": "慕田峪长城滑道",
+  "zhangjiajie-grand-canyon-glass-bridge": "张家界大峡谷玻璃桥",
+  "tianmen-mountain-glass-skywalk": "天门山国家森林公园",
+  "yaoshan-alpine-slide": "尧山景区",
+  "yangshuo-rock-climbing": "月亮山",
+  "harbin-super-ice-slide": "哈尔滨冰雪大世界",
+  "shanghai-murder-mystery-games": null,
+  "pekin-murder-mystery-games": null,
+  "chengdu-murder-mystery-games": null,
 };
 
 // Noms en caractères chinois des lieux qu'un programme peut référencer

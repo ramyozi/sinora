@@ -30,6 +30,7 @@ const TONE: Record<ActivityCategory, Tone> = {
   shopping: "city",
   transport: "city",
   gaming: "city",
+  thrill: "nature",
 };
 
 /**

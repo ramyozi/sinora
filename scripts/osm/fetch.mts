@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { getAllCities } from "../../src/data/cities";
+import { leisureQuery } from "../../src/services/activities/osm/leisure";
 
 // ============================================================================
 // Adresses de quartier depuis OpenStreetMap
@@ -10,7 +11,9 @@ import { getAllCities } from "../../src/data/cities";
 // bruts (tags et position) sont écrits dans <sortie>/<ville>.json, à
 // transformer ensuite par build.mts.
 //
-// Usage : tsx scripts/osm/fetch.mts <dossier de sortie> [slug ...]
+// Usage : tsx scripts/osm/fetch.mts [--loisirs] <dossier de sortie> [slug ...]
+// Avec --loisirs : karting, parcs aquatiques, luges, tyroliennes, salles
+// d'évasion, parcs d'attractions et ski, dans un rayon plus large.
 // Overpass limite les appels par adresse IP : à lancer dans l'action GitHub.
 // Données © les contributeurs d'OpenStreetMap, licence ODbL.
 // ============================================================================
@@ -62,7 +65,10 @@ async function overpass(body: string): Promise<unknown[]> {
 }
 
 async function main(): Promise<void> {
-  const [outDir, ...requested] = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  const leisure = args[0] === "--loisirs";
+  const [outDir, ...requested] = leisure ? args.slice(1) : args;
+  const build = leisure ? leisureQuery : query;
   if (!outDir) throw new Error("dossier de sortie manquant");
   mkdirSync(outDir, { recursive: true });
   const cities = getAllCities().filter(
@@ -71,7 +77,7 @@ async function main(): Promise<void> {
   for (const city of cities) {
     try {
       const elements = await overpass(
-        query(city.coordinates.lat, city.coordinates.lng),
+        build(city.coordinates.lat, city.coordinates.lng),
       );
       writeFileSync(
         join(outDir, `${city.slug}.json`),

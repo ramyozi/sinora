@@ -65,6 +65,8 @@ Chaque texte affiché existe en trois langues dans `src/i18n/dictionaries/{fr,en
 
 Le carnet vit dans le `localStorage` du navigateur, sans compte ni serveur. Toute modification de la forme des données stockées demande une migration (voir [CONTRIBUTING](../../CONTRIBUTING.md#données-du-carnet)).
 
+Un voyage se partage par lien (`/journal/partage#…`) : étapes, dates et programme sont compressés dans le fragment de l'adresse, que le navigateur n'envoie jamais au serveur (`src/features/travel-journal/lib/share.ts`). Le lien suit la même validation et les mêmes migrations qu'un import : changer la forme des données garde les anciens liens lisibles tant que la migration existe.
+
 ## Typographie
 
 Pas de tiret cadratin dans le dépôt. `pnpm check:typography` le vérifie, la CI aussi. `node scripts/purge-em-dashes.mjs` les remplace partout si besoin.

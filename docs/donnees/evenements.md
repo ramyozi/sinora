@@ -46,3 +46,9 @@ Une saison naturelle (floraisons, feuillages, oiseaux migrateurs) reste estimée
 ## Prolonger le séjour
 
 Un événement à priorité haute (`eventPriority: "high"`) avec `recommendedStayExtensionDays` au moins égal à 1 fait apparaître « Rester un jour de plus pour… » sur la page d'un voyage, quand il continue après la fin de l'étape dans sa ville.
+
+## Flux d'abonnement
+
+`/api/calendar/<ville>?lang=fr|en|zh` (ou `all` pour toute la Chine) sert les occurrences des douze prochains mois au format iCalendar, avec un cache d'un jour (`src/app/api/calendar/[city]/route.ts`, `src/lib/calendar-feed.ts`). L'UID d'une occurrence dépend du slug et de l'année, pas des dates : confirmer une date estimée met à jour l'événement chez les abonnés. Renommer un slug crée en revanche un nouvel événement dans leur agenda.
+
+Pour vérifier un flux : `curl -s "http://localhost:3000/api/calendar/pekin?lang=fr"`, puis le passer au validateur d'icalendar.org.

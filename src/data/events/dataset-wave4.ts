@@ -1067,7 +1067,7 @@ export const eventsWave4: SinoraEvent[] = [
     ],
     [est("2026-03-01", "2026-03-03"), est("2027-02-18", "2027-02-20")],
     ["Temple Puning", "Puning Temple", "普宁寺"],
-    { ...faith, wikiTitle: "Puning Temple", popularityScore: 38 },
+    { ...faith, popularityScore: 38 },
   ),
   ev(
     "chengde-mountain-resort-lotus",

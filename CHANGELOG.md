@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.6.2] - 2027-12-22
+
 ### Modifié
 
 - Pages ville : la météo et la qualité de l'air se chargent dans le navigateur. La page reste en cache une journée au lieu d'être refaite toutes les 30 minutes.
@@ -582,7 +584,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.6.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.6.2...HEAD
+[3.6.2]: https://github.com/ramyozi/sinora/compare/v3.6.1...v3.6.2
 [3.6.1]: https://github.com/ramyozi/sinora/compare/v3.6.0...v3.6.1
 [3.6.0]: https://github.com/ramyozi/sinora/compare/v3.5.2...v3.6.0
 [3.5.2]: https://github.com/ramyozi/sinora/compare/v3.5.1...v3.5.2

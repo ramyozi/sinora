@@ -60,6 +60,7 @@ export function Thumb({
   width = 84,
   height = 72,
   fill = false,
+  fallback,
 }: {
   image: Img | null | undefined;
   className?: string;
@@ -67,8 +68,14 @@ export function Thumb({
   height?: number;
   /** La taille vient de `className` au lieu de width et height. */
   fill?: boolean;
+  /** Affiché à la place de l'image quand elle manque, à la même taille. */
+  fallback?: (size: {
+    className: string;
+    style?: React.CSSProperties;
+  }) => React.ReactNode;
 }) {
   const size = fill ? undefined : { width, height };
+  if (!image && fallback) return fallback({ className, style: size });
   if (!image) {
     return (
       <span

@@ -24,6 +24,7 @@ import {
   SectionHead,
   Thumb,
 } from "@/components/v2/ui/primitives";
+import { ActivityTile } from "@/components/v2/activities/activity-tile";
 
 export interface V2CityData {
   city: City;
@@ -204,6 +205,13 @@ export function V2CityPage({
                         image={image}
                         className="block h-[124px] w-full object-cover"
                         fill
+                        fallback={(p) => (
+                          <ActivityTile
+                            category={activity.category}
+                            hanzi={activity.title.zh}
+                            className={`${p.className} rounded-none`}
+                          />
+                        )}
                       />
                       <div className="s-p">
                         <div className="s-xs s-mut">

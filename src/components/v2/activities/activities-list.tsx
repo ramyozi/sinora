@@ -7,6 +7,7 @@ import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { localizedPath } from "@/lib/navigation";
 import { fmt } from "@/lib/format";
 import { Pagination } from "@/components/ui/pagination";
+import { ActivityTile } from "./activity-tile";
 import { Thumb } from "@/components/v2/ui/primitives";
 import { CitySelect } from "./city-select";
 
@@ -168,7 +169,18 @@ export function V2ActivitiesList({
                     href={localizedPath(`/activites/${activity.slug}`, locale)}
                     className="s-row"
                   >
-                    <Thumb image={image} width={76} height={76} />
+                    <Thumb
+                      image={image}
+                      width={76}
+                      height={76}
+                      fallback={(p) => (
+                        <ActivityTile
+                          category={activity.category}
+                          hanzi={activity.title.zh}
+                          {...p}
+                        />
+                      )}
+                    />
                     <div className="s-i">
                       <div className="s-m">
                         {a.categories[activity.category]}

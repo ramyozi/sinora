@@ -53,6 +53,16 @@ export function V2ActivityPage({
     <article className="pb-8">
       <section className="s-photo s-gnavy flex min-h-[300px] items-end lg:min-h-[420px]">
         <Backdrop image={cover} priority />
+        {!cover && activity.title.zh ? (
+          // Sans photo : le nom chinois en filigrane, comme une enseigne.
+          <span
+            aria-hidden
+            lang="zh-Hans"
+            className="s-hz pointer-events-none absolute top-6 right-4 text-[clamp(96px,22vw,220px)] leading-none text-white/10 select-none lg:right-16"
+          >
+            {Array.from(activity.title.zh.trim()).slice(0, 2).join("")}
+          </span>
+        ) : null}
         <Link
           href={`${localizedPath("/activites", locale)}?city=${activity.citySlug}`}
           className="s-ib absolute top-1 left-1 text-white! lg:top-4 lg:left-6"

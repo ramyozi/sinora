@@ -29,13 +29,14 @@ export function getTripCatalog(locale: Locale): {
     }),
   );
 
-  const events: TripEvent[] = getAllEvents().map((e) => ({
+  const events: TripEvent[] = getAllEvents({ editions: true }).map((e) => ({
     slug: e.slug,
     title: e.title[locale],
     citySlug: e.citySlug,
     category: e.category,
     occurrences: e.occurrences,
     popularityScore: e.popularityScore ?? defaultPopularity(e),
+    ...(e.edition ? { edition: e.edition } : {}),
   }));
 
   // Les meilleures activites de chaque ville, triees par score editorial :

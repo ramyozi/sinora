@@ -19,7 +19,7 @@ for (const c of getAllCities()) {
   for (const p of c.pointsOfInterest ?? [])
     add(p.wikiTitle, `lieu ${c.slug}/${p.slug}`);
 }
-for (const e of getAllEvents()) {
+for (const e of getAllEvents({ editions: true })) {
   add(e.wikiTitle, `événement ${e.slug}`);
   for (const g of e.galleryWikiTitles ?? []) add(g, `galerie ${e.slug}`);
 }
@@ -88,7 +88,7 @@ for (let i = 0; i < titles.length; i += 50) {
 // Photos choisies à la main : le fichier Commons doit toujours exister.
 const files = new Map<string, string>();
 const chosen = [
-  ...getAllEvents().map((e) => [e.imageUrl, e.slug] as const),
+  ...getAllEvents({ editions: true }).map((e) => [e.imageUrl, e.slug] as const),
   ...curatedActivities.map((a) => [a.coverImageUrl, a.slug] as const),
 ];
 for (const [url, slug] of chosen) {

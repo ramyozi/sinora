@@ -2,6 +2,8 @@ import { events as core } from "./dataset";
 import { eventsAdditions } from "./dataset-additions";
 import { eventsSeasonal } from "./dataset-seasonal";
 import { eventsWave2 } from "./dataset-wave2";
+import { buildFestivalEditions } from "./festivals";
+import { getAllCities } from "@/data/cities";
 import { registerEventProvider, StaticEventProvider } from "./provider";
 import type { EventOccurrence, SinoraEvent } from "./types";
 export { EVENT_SLUG_REDIRECTS } from "./redirects";
@@ -26,6 +28,15 @@ export const events: SinoraEvent[] = [
   ...eventsWave2,
 ];
 
+// Grandes fêtes déclinées dans chaque ville (festivals.ts). Elles ne servent
+// qu'une fois une ville choisie : la vue nationale, l'accueil et le plan du
+// site gardent le catalogue éditorial seul.
+export const festivalEditions: SinoraEvent[] = buildFestivalEditions(
+  getAllCities(),
+  events,
+);
+const catalog: SinoraEvent[] = [...events, ...festivalEditions];
+
 // Auto-enregistrement du provider statique avec le catalogue complet.
 // Les futurs providers (API) s'ajoutent via registerEventProvider.
 registerEventProvider(new StaticEventProvider(events));
@@ -40,16 +51,22 @@ export {
   type EventProvider,
 } from "./provider";
 
-export function getAllEvents(): SinoraEvent[] {
-  return events;
+/**
+ * Catalogue éditorial. Avec `editions: true`, ajoute les fêtes déclinées dans
+ * chaque ville (listes filtrables par ville, carnet, pages détail).
+ */
+export function getAllEvents(
+  options: { editions?: boolean } = {},
+): SinoraEvent[] {
+  return options.editions ? catalog : events;
 }
 
 export function getEventBySlug(slug: string): SinoraEvent | undefined {
-  return events.find((e) => e.slug === slug);
+  return catalog.find((e) => e.slug === slug);
 }
 
 export function getEventsByCity(citySlug: string): SinoraEvent[] {
-  return events.filter((e) => e.citySlug === citySlug);
+  return catalog.filter((e) => e.citySlug === citySlug);
 }
 
 /**
@@ -89,7 +106,7 @@ export function eventsBetween(
   const start = dateKey(from);
   const end = dateKey(to);
   const out: Array<{ event: SinoraEvent; occurrence: EventOccurrence }> = [];
-  for (const event of events) {
+  for (const event of catalog) {
     for (const occ of event.occurrences) {
       if (occ.end >= start && occ.start <= end) {
         out.push({ event, occurrence: occ });

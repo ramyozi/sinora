@@ -23,7 +23,7 @@ import {
 // Pre-genere chaque page evenement pour les trois langues.
 export function generateStaticParams() {
   return locales.flatMap((locale) =>
-    getAllEvents().map((e) => ({ locale, slug: e.slug })),
+    getAllEvents({ editions: true }).map((e) => ({ locale, slug: e.slug })),
   );
 }
 

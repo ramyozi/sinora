@@ -4,7 +4,12 @@ import { isLocale } from "@/i18n/config";
 import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities, type City } from "@/data/cities";
-import { defaultPopularity, events, type EventOccurrence } from "@/data/events";
+import {
+  defaultPopularity,
+  getAllEvents,
+  type EventOccurrence,
+  type SinoraEvent,
+} from "@/data/events";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { resolveEventImage } from "@/lib/event-image";
 import { Container } from "@/components/ui/container";
@@ -30,7 +35,7 @@ export async function generateMetadata({
 }
 
 interface DisplayEntry {
-  event: (typeof events)[number];
+  event: SinoraEvent;
   occurrence: EventOccurrence;
 }
 
@@ -75,11 +80,16 @@ export default async function EventsPage({
   // Selectionner la prochaine occurrence pertinente par evenement.
   const today = new Date();
   const entries: DisplayEntry[] = [];
-  for (const event of events) {
+  for (const event of getAllEvents({ editions: true })) {
     const occ = nextOccurrenceAfter(event.occurrences, today);
     if (occ) entries.push({ event, occurrence: occ });
   }
   entries.sort((a, b) => a.occurrence.start.localeCompare(b.occurrence.start));
+  // Les fêtes déclinées par ville ne comptent que pour les villes choisies.
+  // Le compteur suit la ville choisie, sinon la vue nationale (sans elles).
+  const shown = entries.filter(({ event }) =>
+    cityParam.length > 0 ? cityParam.includes(event.citySlug) : !event.edition,
+  );
 
   const allCities = getAllCities();
   const cityBySlug: Record<string, City> = Object.fromEntries(
@@ -100,7 +110,7 @@ export default async function EventsPage({
     <Container className="py-6 sm:py-16">
       <header className="max-w-2xl">
         <span className="border-border bg-surface text-muted inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium">
-          {entries.length} {dict.events.countLabel}
+          {shown.length} {dict.events.countLabel}
         </span>
         <h1 className="text-foreground mt-3 text-3xl font-semibold tracking-tight text-balance sm:mt-4 sm:text-5xl">
           {citySlug
@@ -117,7 +127,11 @@ export default async function EventsPage({
         {/* Le bandeau national n'a pas sa place sous « Événements à Chengdu ». */}
         {cityParam.length === 0 && (
           <TrendingEvents
-            entries={pickTrending(entries, 30, 6)}
+            entries={pickTrending(
+              entries.filter(({ event }) => !event.edition),
+              30,
+              6,
+            )}
             cityBySlug={cityBySlug}
             imageBySlug={imageBySlug}
             locale={locale}

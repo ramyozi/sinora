@@ -5,6 +5,7 @@ import fs from "node:fs";
 import { getAllEvents } from "../../src/data/events/index";
 import { getAllCities } from "../../src/data/cities/index";
 import { curatedActivities } from "../../src/data/activities/index";
+import { FESTIVALS } from "../../src/data/events/festivals";
 
 const cities = new Map(getAllCities().map((c) => [c.slug, c]));
 type Row = {
@@ -35,6 +36,17 @@ for (const a of curatedActivities) {
     category: "activity",
     wikiTitle: a.coverWikiTitle ?? null,
     imageUrl: a.coverImageUrl ?? null,
+  });
+}
+for (const f of FESTIVALS) {
+  out.push({
+    slug: f.key,
+    title: f.title.en.replace(" in {city}", ""),
+    city: "China",
+    venue: null,
+    category: "festival",
+    wikiTitle: f.wikiTitle,
+    imageUrl: null,
   });
 }
 fs.writeFileSync(

@@ -83,6 +83,8 @@ export interface TripEvent {
   category: SinoraEvent["category"];
   occurrences: SinoraEvent["occurrences"];
   popularityScore: number;
+  /** Fête déclinée dans la ville (voir data/events/festivals.ts). */
+  edition?: string;
 }
 
 /** Activite suggeree, deja triee par score editorial pour sa ville. */

@@ -8,7 +8,7 @@ import { addDays, daysBetweenInclusive } from "./day-plan";
 export type EventLike = Pick<
   SinoraEvent,
   "citySlug" | "occurrences" | "popularityScore"
->;
+> & { edition?: string };
 
 /**
  * - `same-day` : l'evenement a lieu dans la ville ou l'on se trouve ce jour-la ;
@@ -114,6 +114,9 @@ export function eventsForTrip<E extends EventLike>(
             : tripCities.has(event.citySlug)
               ? "other-day"
               : "elsewhere";
+      // Une fête déclinée par ville n'a de sens que dans les villes du
+      // voyage : ailleurs, elle se répéterait pour chaque ville voisine.
+      if (event.edition && fit !== "same-day" && fit !== "other-day") continue;
       out.push({
         event,
         occurrence,

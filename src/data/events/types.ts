@@ -90,6 +90,11 @@ export interface SinoraEvent {
   // Champs optionnels alimentant la page detail immersive. Absents, la page
   // se rabat proprement sur le resume et la description Wikipedia.
 
+  /**
+   * Fête nationale déclinée dans la ville (clé de festivals.ts). Ces éditions
+   * n'apparaissent que lorsqu'une ville est choisie.
+   */
+  edition?: string;
   /** Description longue editoriale. A defaut, l'extrait Wikipedia est utilise. */
   longDescription?: LocalizedText;
   /** Temps forts / programme : 2-5 points marquants. */

@@ -1,13 +1,9 @@
 # Requêtes ciblées : slug | requête | requête
 # Seuls les slugs listés ici sont traités.
-panda-base-morning | giant panda Chengdu Research Base | Pandejo en Ĉengduo | panda eating bamboo Chengdu
-peoples-park-tea-house | People's Park Chengdu teahouse | Heming teahouse | tea house Chengdu people drinking tea
-sichuan-hotpot-night | Sichuan hot pot | Chengdu hotpot restaurant | hot pot Chongqing
-muslim-quarter-food-crawl | Muslim Quarter Xi'an | Beiyuanmen street food | Huimin street Xi'an
-wangfujing-snack-crawl | Wangfujing snack street | Donghuamen night market
-sichuan-opera-face-changing | Sichuan opera face changing | bian lian
-jinli-ancient-street | Jinli street Chengdu lanterns | Jinli ancient street
-french-concession-cafe-walk | Former French Concession Shanghai street | Wukang Road Shanghai
-huangpu-river-cruise | Huangpu river cruise boat | Huangpu River night boat
-xian-city-wall-bike-ride | Xi'an city wall bicycle | cycling on the Xi'an city wall
-houhai-hutong-stroll | Houhai lake Beijing | hutong Beijing rickshaw
+spring-festival | Chinese New Year decorations street China | Spring Festival temple fair Beijing | Chinese New Year red lanterns
+lantern-festival | Lantern Festival China lanterns | Yuanxiao lantern riddles
+qingming | Qingming tomb sweeping | Qingming festival cemetery China
+dragon-boat | dragon boat race China | Dragon Boat Festival racing
+qixi | Qixi festival | Qixi Chinese Valentine
+mid-autumn | mooncakes Mid-Autumn Festival | Mid-Autumn Festival lanterns China
+double-ninth | Double Ninth Festival chrysanthemum | Chongyang festival climbing

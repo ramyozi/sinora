@@ -127,6 +127,9 @@ export function filterEntries<E extends SinoraEvent>(
   const crowds = new Set(state.crowds);
 
   return entries.filter(({ event }) => {
+    // Fête déclinée dans une ville : seulement pour les villes choisies, pas
+    // dans la vue nationale ni via le rayon (une ligne par ville voisine).
+    if (event.edition && !cities.has(event.citySlug)) return false;
     if (categories.size > 0 && !categories.has(event.category)) return false;
     if (crowds.size > 0 && !crowds.has(event.crowd)) return false;
     if (cities.size > 0 && !cities.has(event.citySlug)) {

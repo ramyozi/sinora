@@ -84,7 +84,9 @@ export function NewTripForm({
     for (const p of nearby) zone.set(p.slug, p.distanceKm);
     const window = { start, end };
     return events
-      .filter((e) => zone.has(e.citySlug))
+      .filter(
+        (e) => zone.has(e.citySlug) && (!e.edition || e.citySlug === base),
+      )
       .flatMap((e) =>
         e.occurrences
           .filter((o) => overlapDates(o, window).length > 0)

@@ -67,6 +67,8 @@ Chaque PR alimente la section `## [Unreleased]` du `CHANGELOG.md`.
 
 Chaque version apporte son lot de bugs. Un bug est **urgent** s'il casse un parcours principal en production (page en erreur, carnet illisible, recherche ou planificateur inutilisable, données fausses qui peuvent faire rater un événement). Il n'attend pas la mineure suivante.
 
+La détection est automatique : le workflow « Surveillance de la production » lance les tests de fumée contre le site toutes les six heures et ouvre une issue `bug` + `surveillance` en cas d'échec (ou la complète si elle est déjà ouverte). Pour lancer ces tests à la main : `E2E_BASE_URL=https://sinora.ramzibenmansour.com pnpm exec playwright test e2e/smoke.spec.ts`.
+
 1. **Contenir** : si la production est cassée, rollback Vercel immédiat sur le déploiement précédent.
 2. **Issue** avec le label `bug`, rattachée au milestone de correctifs de la version en cours (`vX.Y.x - Correctifs`).
 3. **Branche `hotfix/<issue>-<slug>` créée depuis `main`**, un seul commit `fix(...)`, test de non-régression inclus.

@@ -1,0 +1,62 @@
+name: Surveillance de la production
+
+# Toutes les six heures, les tests de fumée tournent contre le site en ligne.
+# En cas d'échec, une issue « bug » est ouverte (ou complétée si elle existe
+# déjà) : c'est le point de départ d'un correctif urgent (CONTRIBUTING).
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monitoring
+  cancel-in-progress: false
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    env:
+      E2E_BASE_URL: https://sinora.ramzibenmansour.com
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+      - name: Retirer les sources apt inutiles
+        run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
+      - run: pnpm exec playwright install --with-deps chromium
+
+      - name: Tests de fumée sur la production
+        run: pnpm exec playwright test e2e/smoke.spec.ts e2e/external.spec.ts --project=desktop
+
+      - name: Signaler l'échec
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Production : la surveillance a détecté une panne"
+          gh label create surveillance --color B60205 --description "Alerte de la surveillance de la production" --force
+          EXISTING="$(gh issue list --label surveillance --state open --json number --jq '.[0].number')"
+          BODY="Les tests de fumée ont échoué contre https://sinora.ramzibenmansour.com.
+
+          Exécution : ${RUN_URL}
+
+          Procédure : vérifier la production, rollback Vercel si elle est cassée, puis correctif urgent (CONTRIBUTING, « Correctif urgent »)."
+          if [ -n "${EXISTING}" ]; then
+            gh issue comment "${EXISTING}" --body "Nouvel échec : ${RUN_URL}"
+          else
+            gh issue create --title "${TITLE}" --label bug --label surveillance --body "${BODY}"
+          fi

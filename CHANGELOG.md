@@ -13,6 +13,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
+- Surveillance de la production : toutes les six heures, les tests de fumée tournent contre le site en ligne et une issue est ouverte en cas d'échec. Les tests de bout en bout acceptent `E2E_BASE_URL` pour viser un site déjà déployé.
 - Événements : chaque fiche porte désormais un titre Wikipedia explicite pour sa photo (52 fiches complétées), et un test l'exige.
 - Carnet : un instantané réel par version du stockage local sert de base à des tests de migration complets (migration, import de sauvegarde, rechargement depuis le navigateur). Une nouvelle version du schéma sans instantané fait échouer les tests.
 

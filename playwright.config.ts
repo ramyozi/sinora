@@ -2,8 +2,11 @@ import { defineConfig, devices } from "@playwright/test";
 
 // Tests de bout en bout sur le build de production. En local, `PW_CHROME`
 // permet d'utiliser un Chrome deja installe au lieu du navigateur Playwright.
+// `E2E_BASE_URL` vise un site deja en ligne (surveillance de la production) :
+// aucun serveur local n'est alors demarre.
 const port = Number(process.env.E2E_PORT ?? 3200);
-const baseURL = `http://localhost:${port}`;
+const remote = process.env.E2E_BASE_URL;
+const baseURL = remote ?? `http://localhost:${port}`;
 
 export default defineConfig({
   testDir: "e2e",
@@ -26,10 +29,12 @@ export default defineConfig({
     { name: "mobile", use: { ...devices["Pixel 7"], browserName: "chromium" } },
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
   ],
-  webServer: {
-    command: `pnpm start -p ${port}`,
-    url: `${baseURL}/fr`,
-    reuseExistingServer: !process.env.CI,
-    timeout: 120_000,
-  },
+  webServer: remote
+    ? undefined
+    : {
+        command: `pnpm start -p ${port}`,
+        url: `${baseURL}/fr`,
+        reuseExistingServer: !process.env.CI,
+        timeout: 120_000,
+      },
 });

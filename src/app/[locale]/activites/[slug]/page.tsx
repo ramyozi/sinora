@@ -19,6 +19,8 @@ import {
 import type { Activity } from "@/data/activities";
 import { Container } from "@/components/ui/container";
 import { ActivityDetail } from "@/components/activities/activity-detail";
+import { V2ActivityPage } from "@/components/v2/activities/activity-page";
+import { getUi } from "@/lib/ui-version.server";
 
 // Resout l'image de couverture d'une activite : URL deja resolue pour le
 // tier generated, sinon image en tete d'article Wikipedia pour le curated.
@@ -104,6 +106,30 @@ export default async function ActivityPage({
     cityName: cityBySlug.get(r.citySlug)?.name[locale] ?? r.citySlug,
     score: computeEditorialScore(r),
   }));
+
+  if ((await getUi()) === "v2") {
+    return (
+      <V2ActivityPage
+        activity={activity}
+        cover={cover ?? null}
+        cityName={cityName}
+        locale={locale}
+        dict={dict}
+      >
+        <ActivityDetail
+          activity={activity}
+          cover={cover ?? null}
+          gallery={galleryImages}
+          cityName={cityName}
+          score={computeEditorialScore(activity)}
+          related={related}
+          locale={locale}
+          dict={dict}
+          bodyOnly
+        />
+      </V2ActivityPage>
+    );
+  }
 
   return (
     <Container className="py-5 sm:py-12">

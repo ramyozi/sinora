@@ -50,6 +50,8 @@ interface Props {
   related: RelatedEntry[];
   locale: Locale;
   dict: Dictionary;
+  /** Sans retour, en-tête ni faits clés : la bêta 2.0 affiche les siens. */
+  bodyOnly?: boolean;
 }
 
 // Page de detail immersive d'une activite : hero, faits cles, sections
@@ -63,6 +65,7 @@ export function ActivityDetail({
   related,
   locale,
   dict,
+  bodyOnly = false,
 }: Props) {
   const a = dict.activities;
   const d = a.detail;
@@ -91,70 +94,76 @@ export function ActivityDetail({
 
   return (
     <div className="space-y-8">
-      {/* Retour. */}
-      <Link
-        href={localizedPath("/activites", locale)}
-        className="text-muted hover:text-foreground inline-flex items-center gap-1.5 text-sm transition-colors"
-      >
-        <ArrowLeft className="size-4" />
-        {d.backToList}
-      </Link>
+      {!bodyOnly && (
+        <>
+          {/* Retour. */}
+          <Link
+            href={localizedPath("/activites", locale)}
+            className="text-muted hover:text-foreground inline-flex items-center gap-1.5 text-sm transition-colors"
+          >
+            <ArrowLeft className="size-4" />
+            {d.backToList}
+          </Link>
 
-      {/* Hero. */}
-      <header
-        className={`rounded-card relative overflow-hidden bg-gradient-to-br ${gradient}`}
-      >
-        <div className="relative aspect-[21/9] min-h-[240px]">
-          {cover ? (
-            <ResponsiveRemoteImage
-              url={cover.url}
-              largeUrl={cover.largeUrl}
-              alt={activity.title[locale]}
-              priority
-              className="object-cover"
-            />
-          ) : (
-            <div
-              className="text-foreground/30 absolute inset-0 grid place-items-center"
-              aria-hidden
-            >
-              <Icon className="size-20" />
-            </div>
-          )}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
-
-          <div className="absolute inset-x-0 bottom-0 p-5 sm:p-7">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="bg-background/90 text-foreground inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium backdrop-blur">
-                <span aria-hidden>{meta.emoji}</span>
-                {a.categories[activity.category]}
-              </span>
-              <span className="bg-accent text-accent-foreground inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold">
-                <Sparkle className="size-3" />
-                {score}
-                <span className="font-normal opacity-80">/ {d.scoreOutOf}</span>
-              </span>
-            </div>
-            <h1 className="mt-2 text-2xl font-semibold tracking-tight text-balance text-white sm:text-4xl">
-              {activity.title[locale]}
-            </h1>
-            <div className="mt-1.5 flex flex-wrap items-center gap-3 text-sm text-white/85">
-              <span className="inline-flex items-center gap-1">
-                <MapPin className="size-4" />
-                {activity.district[locale] === cityName
-                  ? cityName
-                  : `${activity.district[locale]}, ${cityName}`}
-              </span>
-              {activity.reviewCount > 0 && (
-                <span className="inline-flex items-center gap-1">
-                  <Star className="size-4 fill-amber-400 text-amber-400" />
-                  {activity.rating.toFixed(1)} ({activity.reviewCount})
-                </span>
+          {/* Hero. */}
+          <header
+            className={`rounded-card relative overflow-hidden bg-gradient-to-br ${gradient}`}
+          >
+            <div className="relative aspect-[21/9] min-h-[240px]">
+              {cover ? (
+                <ResponsiveRemoteImage
+                  url={cover.url}
+                  largeUrl={cover.largeUrl}
+                  alt={activity.title[locale]}
+                  priority
+                  className="object-cover"
+                />
+              ) : (
+                <div
+                  className="text-foreground/30 absolute inset-0 grid place-items-center"
+                  aria-hidden
+                >
+                  <Icon className="size-20" />
+                </div>
               )}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+
+              <div className="absolute inset-x-0 bottom-0 p-5 sm:p-7">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="bg-background/90 text-foreground inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium backdrop-blur">
+                    <span aria-hidden>{meta.emoji}</span>
+                    {a.categories[activity.category]}
+                  </span>
+                  <span className="bg-accent text-accent-foreground inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold">
+                    <Sparkle className="size-3" />
+                    {score}
+                    <span className="font-normal opacity-80">
+                      / {d.scoreOutOf}
+                    </span>
+                  </span>
+                </div>
+                <h1 className="mt-2 text-2xl font-semibold tracking-tight text-balance text-white sm:text-4xl">
+                  {activity.title[locale]}
+                </h1>
+                <div className="mt-1.5 flex flex-wrap items-center gap-3 text-sm text-white/85">
+                  <span className="inline-flex items-center gap-1">
+                    <MapPin className="size-4" />
+                    {activity.district[locale] === cityName
+                      ? cityName
+                      : `${activity.district[locale]}, ${cityName}`}
+                  </span>
+                  {activity.reviewCount > 0 && (
+                    <span className="inline-flex items-center gap-1">
+                      <Star className="size-4 fill-amber-400 text-amber-400" />
+                      {activity.rating.toFixed(1)} ({activity.reviewCount})
+                    </span>
+                  )}
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-      </header>
+          </header>
+        </>
+      )}
 
       {/* Badges immersifs. */}
       {activity.badges.length > 0 && (
@@ -171,24 +180,26 @@ export function ActivityDetail({
       )}
 
       {/* Faits cles. */}
-      <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <Fact icon={Clock} label={d.durationLabel} value={duration} />
-        <Fact
-          icon={Wallet}
-          label={d.budgetLabel}
-          value={a.budgets[activity.budget]}
-        />
-        <Fact
-          icon={Compass}
-          label={d.difficultyLabel}
-          value={a.difficulties[activity.difficulty]}
-        />
-        <Fact
-          icon={Users}
-          label={d.crowdLabel}
-          value={a.crowds[activity.crowd]}
-        />
-      </section>
+      {!bodyOnly && (
+        <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <Fact icon={Clock} label={d.durationLabel} value={duration} />
+          <Fact
+            icon={Wallet}
+            label={d.budgetLabel}
+            value={a.budgets[activity.budget]}
+          />
+          <Fact
+            icon={Compass}
+            label={d.difficultyLabel}
+            value={a.difficulties[activity.difficulty]}
+          />
+          <Fact
+            icon={Users}
+            label={d.crowdLabel}
+            value={a.crowds[activity.crowd]}
+          />
+        </section>
+      )}
 
       {/* Resume + description longue. */}
       <section className="space-y-3">

@@ -26,6 +26,9 @@ import {
   ActivitiesExplorer,
   type ActivityEntry,
 } from "@/components/activities/activities-explorer";
+import { V2ActivitiesList } from "@/components/v2/activities/activities-list";
+import { getUi } from "@/lib/ui-version.server";
+import { fmt } from "@/lib/format";
 
 export async function generateMetadata({
   params,
@@ -128,6 +131,42 @@ export default async function ActivitiesPage({
   const heroTitle = cityName
     ? dict.activities.inCityTitle.replace("{city}", cityName)
     : dict.activities.title;
+
+  if ((await getUi()) === "v2") {
+    const counts = new Map<Activity["category"], number>();
+    for (const a of citySlug
+      ? all.filter((x) => x.citySlug === citySlug)
+      : all) {
+      counts.set(a.category, (counts.get(a.category) ?? 0) + 1);
+    }
+    const params = Object.fromEntries(
+      Object.entries(sp).filter(
+        (e): e is [string, string] => typeof e[1] === "string",
+      ),
+    );
+    return (
+      <V2ActivitiesList
+        locale={locale}
+        dict={dict}
+        title={
+          cityName
+            ? fmt(dict.beta.todo.inCity, { city: cityName })
+            : dict.beta.todo.title
+        }
+        total={results.length}
+        entries={entries}
+        params={params}
+        categories={[...counts.entries()]
+          .sort((x, y) => y[1] - x[1])
+          .filter(([c], i) => i < 10 || filters.categories.includes(c))
+          .map(([category, count]) => ({ category, count }))}
+        cities={cities}
+        sorts={ACTIVITY_SORTS}
+        page={page}
+        totalPages={totalPages}
+      />
+    );
+  }
 
   return (
     <Container className="py-6 sm:py-14">

@@ -1936,6 +1936,21 @@
       "close": "关闭筛选",
       "inCity": "{city}的活动",
       "subtitle": "52 座城市的节庆、演出和集市。"
+    },
+    "todo": {
+      "title": "玩什么",
+      "inCity": "{city}玩什么",
+      "subtitle": "{n} 个地点和体验，由编辑排序。",
+      "search": "地点、街区、兴趣",
+      "allCities": "全部城市",
+      "city": "城市",
+      "categories": "兴趣",
+      "sort": "排序",
+      "results": "{n} 个地点",
+      "resultsOne": "1 个地点",
+      "none": "没有符合的地点。换个兴趣或城市试试。",
+      "reset": "全部清除",
+      "more": "更多兴趣"
     }
   }
 }

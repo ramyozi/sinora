@@ -1936,6 +1936,21 @@
       "close": "Close the filters",
       "inCity": "Events in {city}",
       "subtitle": "Festivals, shows and markets in 52 cities."
+    },
+    "todo": {
+      "title": "To do",
+      "inCity": "To do in {city}",
+      "subtitle": "{n} places and experiences, ranked by our editors.",
+      "search": "Place, district, mood",
+      "allCities": "All cities",
+      "city": "City",
+      "categories": "Moods",
+      "sort": "Order",
+      "results": "{n} places",
+      "resultsOne": "1 place",
+      "none": "No place matches. Try another mood or city.",
+      "reset": "Clear all",
+      "more": "More moods"
     }
   }
 }

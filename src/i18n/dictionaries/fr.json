@@ -1936,6 +1936,21 @@
       "close": "Fermer les filtres",
       "inCity": "Événements à {city}",
       "subtitle": "Fêtes, spectacles et marchés dans les 52 villes."
+    },
+    "todo": {
+      "title": "À faire",
+      "inCity": "À faire à {city}",
+      "subtitle": "{n} lieux et expériences, classés par la rédaction.",
+      "search": "Lieu, quartier, envie",
+      "allCities": "Toutes les villes",
+      "city": "Ville",
+      "categories": "Envies",
+      "sort": "Ordre",
+      "results": "{n} lieux",
+      "resultsOne": "1 lieu",
+      "none": "Aucun lieu ne correspond. Essayez une autre envie ou une autre ville.",
+      "reset": "Tout effacer",
+      "more": "Plus d'envies"
     }
   }
 }

@@ -4,9 +4,10 @@ import { isLocale } from "@/i18n/config";
 import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { pretripApps, pretripConfigTips } from "@/data/pretrip/apps";
-import { Container } from "@/components/ui/container";
 import { AppCard } from "@/components/pretrip/apps/app-card";
 import { ConfigTipCard } from "@/components/pretrip/apps/config-tip-card";
+import { PretripShell } from "@/components/pretrip/pretrip-shell";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -34,17 +35,16 @@ export default async function AppsPage({
   const localTips = pretripApps.filter((app) => app.localTip);
   const others = pretripApps.filter((app) => !app.pinned && !app.localTip);
 
-  return (
-    <Container className="space-y-14 py-16 sm:py-20">
-      <header className="max-w-2xl">
-        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-          {dict.pretrip.modules.apps.title}
-        </h1>
-        <p className="text-muted mt-3 text-pretty">
-          {dict.pretrip.modules.apps.summary}
-        </p>
-      </header>
+  const ui = await getUi();
 
+  return (
+    <PretripShell
+      ui={ui}
+      locale={locale}
+      title={dict.pretrip.modules.apps.title}
+      summary={dict.pretrip.modules.apps.summary}
+      backLabel={dict.beta.prepare.back}
+    >
       <section>
         <h2 className="text-foreground text-2xl font-semibold tracking-tight">
           {dict.pretrip.apps.pinnedTitle}
@@ -103,6 +103,6 @@ export default async function AppsPage({
           ))}
         </div>
       </section>
-    </Container>
+    </PretripShell>
   );
 }

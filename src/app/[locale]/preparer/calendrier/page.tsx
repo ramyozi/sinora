@@ -3,8 +3,9 @@ import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
 import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
-import { Container } from "@/components/ui/container";
 import { TimelineChecklist } from "@/components/pretrip/timeline/timeline-checklist";
+import { PretripShell } from "@/components/pretrip/pretrip-shell";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -28,19 +29,20 @@ export default async function TimelinePage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
 
-  return (
-    <Container className="space-y-14 py-16 sm:py-20">
-      <header className="max-w-2xl">
-        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-          {dict.pretrip.modules.calendrier.title}
-        </h1>
-        <p className="text-muted mt-3 text-pretty">
-          {dict.pretrip.modules.calendrier.summary}
-        </p>
-        <p className="text-muted mt-4 text-sm">{dict.pretrip.timeline.intro}</p>
-      </header>
+  const ui = await getUi();
 
+  return (
+    <PretripShell
+      ui={ui}
+      locale={locale}
+      title={dict.pretrip.modules.calendrier.title}
+      summary={dict.pretrip.modules.calendrier.summary}
+      backLabel={dict.beta.prepare.back}
+      extra={
+        <p className="text-muted mt-4 text-sm">{dict.pretrip.timeline.intro}</p>
+      }
+    >
       <TimelineChecklist locale={locale} dict={dict} />
-    </Container>
+    </PretripShell>
   );
 }

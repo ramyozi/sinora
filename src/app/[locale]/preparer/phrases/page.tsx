@@ -3,9 +3,10 @@ import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
 import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
-import { Container } from "@/components/ui/container";
 import { LearningResources } from "@/components/pretrip/learning-resources";
 import { PhrasesExplorer } from "@/components/pretrip/phrases/phrases-explorer";
+import { PretripShell } from "@/components/pretrip/pretrip-shell";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -29,20 +30,19 @@ export default async function PhrasesPage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
 
-  return (
-    <Container className="space-y-14 py-16 sm:py-20">
-      <header className="max-w-2xl">
-        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-          {dict.pretrip.modules.phrases.title}
-        </h1>
-        <p className="text-muted mt-3 text-pretty">
-          {dict.pretrip.modules.phrases.summary}
-        </p>
-      </header>
+  const ui = await getUi();
 
+  return (
+    <PretripShell
+      ui={ui}
+      locale={locale}
+      title={dict.pretrip.modules.phrases.title}
+      summary={dict.pretrip.modules.phrases.summary}
+      backLabel={dict.beta.prepare.back}
+    >
       <PhrasesExplorer locale={locale} dict={dict} />
 
       <LearningResources locale={locale} dict={dict} />
-    </Container>
+    </PretripShell>
   );
 }

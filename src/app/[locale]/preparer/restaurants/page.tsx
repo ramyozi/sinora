@@ -4,9 +4,10 @@ import { isLocale } from "@/i18n/config";
 import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { foodKeywords, foodTips } from "@/data/pretrip/food";
-import { Container } from "@/components/ui/container";
 import { FoodTipCard } from "@/components/pretrip/food/food-tip-card";
 import { FoodKeywordCard } from "@/components/pretrip/food/keyword-card";
+import { PretripShell } from "@/components/pretrip/pretrip-shell";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -30,17 +31,16 @@ export default async function FoodPage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
 
-  return (
-    <Container className="space-y-14 py-16 sm:py-20">
-      <header className="max-w-2xl">
-        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-          {dict.pretrip.modules.restaurants.title}
-        </h1>
-        <p className="text-muted mt-3 text-pretty">
-          {dict.pretrip.modules.restaurants.summary}
-        </p>
-      </header>
+  const ui = await getUi();
 
+  return (
+    <PretripShell
+      ui={ui}
+      locale={locale}
+      title={dict.pretrip.modules.restaurants.title}
+      summary={dict.pretrip.modules.restaurants.summary}
+      backLabel={dict.beta.prepare.back}
+    >
       <section>
         <h2 className="text-foreground text-2xl font-semibold tracking-tight">
           {dict.pretrip.food.tipsTitle}
@@ -69,6 +69,6 @@ export default async function FoodPage({
           ))}
         </div>
       </section>
-    </Container>
+    </PretripShell>
   );
 }

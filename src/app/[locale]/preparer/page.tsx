@@ -8,6 +8,10 @@ import { Container } from "@/components/ui/container";
 import { ModuleCard } from "@/components/pretrip/module-card";
 import { PrepDashboard } from "@/components/pretrip/prep-dashboard";
 import { FeaturedTools } from "@/components/pretrip/featured-tools";
+import { PretripShell } from "@/components/pretrip/pretrip-shell";
+import { LinkRow } from "@/components/v2/ui/primitives";
+import { localizedPath } from "@/lib/navigation";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -30,6 +34,39 @@ export default async function PreparerHubPage({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
+
+  if ((await getUi()) === "v2") {
+    return (
+      <PretripShell
+        ui="v2"
+        locale={locale}
+        title={dict.pretrip.title}
+        summary={dict.pretrip.subtitle}
+      >
+        <PrepDashboard locale={locale} dict={dict} />
+        <section>
+          <h2 className="s-h2 mb-3">{dict.pretrip.modulesTitle}</h2>
+          <ul className="grid gap-3 lg:grid-cols-2">
+            {pretripModules.map((module) => (
+              <li key={module.slug} className="s-card">
+                <LinkRow
+                  href={localizedPath(`/preparer/${module.slug}`, locale)}
+                >
+                  <span className="s-b block">
+                    {dict.pretrip.modules[module.slug].title}
+                  </span>
+                  <span className="s-sm s-mut block">
+                    {dict.pretrip.modules[module.slug].summary}
+                  </span>
+                </LinkRow>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <FeaturedTools locale={locale} dict={dict} />
+      </PretripShell>
+    );
+  }
 
   return (
     <Container className="space-y-14 py-16 sm:py-20">

@@ -10,12 +10,13 @@ import {
   visaExemptions,
   visaTypes,
 } from "@/data/pretrip/visa";
-import { Container } from "@/components/ui/container";
 import { VisaExemptionCard } from "@/components/pretrip/visa/exemption-card";
 import { VisaTypeCard } from "@/components/pretrip/visa/type-card";
 import { VisaDocumentsChecklist } from "@/components/pretrip/visa/documents-checklist";
 import { VisaErrorCallout } from "@/components/pretrip/visa/error-callout";
 import { VisaChecker } from "@/components/pretrip/visa/visa-checker";
+import { PretripShell } from "@/components/pretrip/pretrip-shell";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -39,21 +40,22 @@ export default async function VisaPage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
 
+  const ui = await getUi();
+
   return (
-    <Container className="space-y-14 py-16 sm:py-20">
-      <header className="max-w-2xl">
-        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-          {dict.pretrip.modules.visa.title}
-        </h1>
-        <p className="text-muted mt-3 text-pretty">
-          {dict.pretrip.modules.visa.summary}
-        </p>
+    <PretripShell
+      ui={ui}
+      locale={locale}
+      title={dict.pretrip.modules.visa.title}
+      summary={dict.pretrip.modules.visa.summary}
+      backLabel={dict.beta.prepare.back}
+      extra={
         <p className="rounded-card border-border bg-surface text-muted mt-4 inline-flex items-start gap-2 border px-3 py-2 text-xs">
           <Info className="text-accent mt-0.5 size-4 shrink-0" />
           {dict.pretrip.visa.verifyDisclaimer}
         </p>
-      </header>
-
+      }
+    >
       <section aria-labelledby="visa-checker-title">
         <h2
           id="visa-checker-title"
@@ -128,6 +130,6 @@ export default async function VisaPage({
           ))}
         </div>
       </section>
-    </Container>
+    </PretripShell>
   );
 }

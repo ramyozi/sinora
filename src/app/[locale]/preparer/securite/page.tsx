@@ -4,9 +4,10 @@ import { isLocale } from "@/i18n/config";
 import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { emergencyContacts, safetyTips } from "@/data/pretrip/safety";
-import { Container } from "@/components/ui/container";
 import { SafetyTipCard } from "@/components/pretrip/safety/safety-tip-card";
 import { EmergencyContactCard } from "@/components/pretrip/safety/emergency-contact-card";
+import { PretripShell } from "@/components/pretrip/pretrip-shell";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -30,17 +31,16 @@ export default async function SafetyPage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
 
-  return (
-    <Container className="space-y-14 py-16 sm:py-20">
-      <header className="max-w-2xl">
-        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-          {dict.pretrip.modules.securite.title}
-        </h1>
-        <p className="text-muted mt-3 text-pretty">
-          {dict.pretrip.modules.securite.summary}
-        </p>
-      </header>
+  const ui = await getUi();
 
+  return (
+    <PretripShell
+      ui={ui}
+      locale={locale}
+      title={dict.pretrip.modules.securite.title}
+      summary={dict.pretrip.modules.securite.summary}
+      backLabel={dict.beta.prepare.back}
+    >
       <section>
         <h2 className="text-foreground text-2xl font-semibold tracking-tight">
           {dict.pretrip.safety.tipsTitle}
@@ -75,6 +75,6 @@ export default async function SafetyPage({
           ))}
         </div>
       </section>
-    </Container>
+    </PretripShell>
   );
 }

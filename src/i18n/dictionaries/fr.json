@@ -1951,6 +1951,9 @@
       "none": "Aucun lieu ne correspond. Essayez une autre envie ou une autre ville.",
       "reset": "Tout effacer",
       "more": "Plus d'envies"
+    },
+    "prepare": {
+      "back": "Préparer"
     }
   }
 }

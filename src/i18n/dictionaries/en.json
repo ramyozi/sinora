@@ -1951,6 +1951,9 @@
       "none": "No place matches. Try another mood or city.",
       "reset": "Clear all",
       "more": "More moods"
+    },
+    "prepare": {
+      "back": "Prepare"
     }
   }
 }

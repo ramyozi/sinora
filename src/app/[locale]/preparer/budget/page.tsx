@@ -5,9 +5,10 @@ import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { budgetTips, paymentMethods } from "@/data/pretrip/budget";
 import { BudgetCalculator } from "@/components/pretrip/budget/budget-calculator";
-import { Container } from "@/components/ui/container";
 import { PaymentMethodCard } from "@/components/pretrip/budget/payment-method-card";
 import { BudgetTipCard } from "@/components/pretrip/budget/budget-tip-card";
+import { PretripShell } from "@/components/pretrip/pretrip-shell";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -31,17 +32,16 @@ export default async function BudgetPage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
 
-  return (
-    <Container className="space-y-14 py-16 sm:py-20">
-      <header className="max-w-2xl">
-        <h1 className="text-foreground text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-          {dict.pretrip.modules.budget.title}
-        </h1>
-        <p className="text-muted mt-3 text-pretty">
-          {dict.pretrip.modules.budget.summary}
-        </p>
-      </header>
+  const ui = await getUi();
 
+  return (
+    <PretripShell
+      ui={ui}
+      locale={locale}
+      title={dict.pretrip.modules.budget.title}
+      summary={dict.pretrip.modules.budget.summary}
+      backLabel={dict.beta.prepare.back}
+    >
       <section aria-labelledby="budget-calculator-title">
         <h2
           id="budget-calculator-title"
@@ -90,6 +90,6 @@ export default async function BudgetPage({
           ))}
         </div>
       </section>
-    </Container>
+    </PretripShell>
   );
 }

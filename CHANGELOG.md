@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Modifié
+
+- Feuille de route réécrite : état actuel et plan de la 0.9.0 à la 1.0.0.
+
 ## [0.8.0] - 2027-03-15
 
 Version d'audit : plus aucune erreur récurrente en production, un doublon retiré et des photos rétablies. Le parcours complet du site sur mobile, en français, anglais et chinois, ne relève aucun débordement ni erreur.

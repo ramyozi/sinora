@@ -622,6 +622,10 @@ export const shanghaiActivities: Activity[] = [
     rating: 4.7,
     reviewCount: 1130,
     badges: ["local-favorite", "hidden-gem"],
+    coverImageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wukang_Road,_Shanghai,_May_2016.JPG",
+    coverImageAttribution:
+      "https://commons.wikimedia.org/wiki/File:Wukang_Road,_Shanghai,_May_2016.JPG",
     coverWikiTitle: "Wukang Mansion",
     immersion: {
       whyGo: [
@@ -747,6 +751,10 @@ export const shanghaiActivities: Activity[] = [
     rating: 4.0,
     reviewCount: 1980,
     badges: ["night-owl", "great-for-photos"],
+    coverImageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Huangpu_River_Boat_(38852714630).jpg",
+    coverImageAttribution:
+      "https://commons.wikimedia.org/wiki/File:Huangpu_River_Boat_(38852714630).jpg",
     coverWikiTitle: "Huangpu River",
     immersion: {
       whyGo: [

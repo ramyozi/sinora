@@ -940,6 +940,10 @@ export const beijingActivities: Activity[] = [
     rating: 4.1,
     reviewCount: 1190,
     badges: ["night-owl"],
+    coverImageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Wangfujing_Snack_Street_at_night_20160825.jpg",
+    coverImageAttribution:
+      "https://commons.wikimedia.org/wiki/File:Wangfujing_Snack_Street_at_night_20160825.jpg",
     coverWikiTitle: "Wangfujing",
     immersion: {
       whyGo: [

@@ -4,7 +4,10 @@
 // Usage : pnpm data:wiki  (appelle Wikipédia, à lancer en CI)
 import { getAllCities } from "../src/data/cities/index";
 import { getAllEvents } from "../src/data/events/index";
-import { getAllActivities } from "../src/data/activities/index";
+import {
+  curatedActivities,
+  getAllActivities,
+} from "../src/data/activities/index";
 
 const uses = new Map<string, string[]>();
 function add(title: string | undefined, where: string) {
@@ -84,10 +87,14 @@ for (let i = 0; i < titles.length; i += 50) {
 
 // Photos choisies à la main : le fichier Commons doit toujours exister.
 const files = new Map<string, string>();
-for (const e of getAllEvents()) {
-  const m = e.imageUrl?.match(/Special:FilePath\/([^?#]+)/);
+const chosen = [
+  ...getAllEvents().map((e) => [e.imageUrl, e.slug] as const),
+  ...curatedActivities.map((a) => [a.coverImageUrl, a.slug] as const),
+];
+for (const [url, slug] of chosen) {
+  const m = url?.match(/Special:FilePath\/([^?#]+)/);
   if (m)
-    files.set(`File:${decodeURIComponent(m[1]!).replace(/_/g, " ")}`, e.slug);
+    files.set(`File:${decodeURIComponent(m[1]!).replace(/_/g, " ")}`, slug);
 }
 const missingFiles: string[] = [];
 const fileTitles = [...files.keys()];

@@ -216,6 +216,10 @@ export const xianActivities: Activity[] = [
     rating: 4.6,
     reviewCount: 1920,
     badges: ["great-for-photos", "family-pick"],
+    coverImageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Bicycles_Xian_city_wall_Dagny.JPG",
+    coverImageAttribution:
+      "https://commons.wikimedia.org/wiki/File:Bicycles_Xian_city_wall_Dagny.JPG",
     coverWikiTitle: "Fortifications of Xi'an",
     immersion: {
       whyGo: [
@@ -348,6 +352,10 @@ export const xianActivities: Activity[] = [
     rating: 4.4,
     reviewCount: 2670,
     badges: ["night-owl", "local-favorite"],
+    coverImageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Muslim_Quarter_Xi'an_China.jpg",
+    coverImageAttribution:
+      "https://commons.wikimedia.org/wiki/File:Muslim_Quarter_Xi'an_China.jpg",
     coverWikiTitle: "Great Mosque of Xi'an",
     immersion: {
       whyGo: [

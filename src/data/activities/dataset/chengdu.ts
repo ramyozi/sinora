@@ -67,7 +67,7 @@ export const chengduActivities: Activity[] = [
     rating: 4.6,
     reviewCount: 3120,
     badges: ["must-see", "family-pick", "great-for-photos"],
-    coverWikiTitle: "Chengdu Research Base of Giant Panda Breeding",
+    coverWikiTitle: "Giant panda",
     immersion: {
       whyGo: [
         {
@@ -215,6 +215,10 @@ export const chengduActivities: Activity[] = [
     rating: 4.7,
     reviewCount: 1240,
     badges: ["local-favorite", "hidden-gem", "rainy-day"],
+    coverImageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Teahouse_in_Peoples_Park_-_Chengdu,_China_-_DSC05371.jpg",
+    coverImageAttribution:
+      "https://commons.wikimedia.org/wiki/File:Teahouse_in_Peoples_Park_-_Chengdu,_China_-_DSC05371.jpg",
     coverWikiTitle: "People's Park, Chengdu",
     immersion: {
       whyGo: [
@@ -617,6 +621,10 @@ export const chengduActivities: Activity[] = [
     rating: 4.5,
     reviewCount: 2050,
     badges: ["local-favorite", "night-owl"],
+    coverImageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg",
+    coverImageAttribution:
+      "https://commons.wikimedia.org/wiki/File:Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg",
     coverWikiTitle: "Sichuan cuisine",
     immersion: {
       whyGo: [
@@ -755,6 +763,10 @@ export const chengduActivities: Activity[] = [
     rating: 4.3,
     reviewCount: 980,
     badges: ["family-pick", "rainy-day"],
+    coverImageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Sichuan_Opera_Face_Changer_(50427868601).jpg",
+    coverImageAttribution:
+      "https://commons.wikimedia.org/wiki/File:Sichuan_Opera_Face_Changer_(50427868601).jpg",
     coverWikiTitle: "Sichuan opera",
     immersion: {
       whyGo: [

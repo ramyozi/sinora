@@ -820,7 +820,49 @@
         "currency": "Change",
         "trap": "Piège"
       },
-      "acceptanceLabel": "Acceptation"
+      "acceptanceLabel": "Acceptation",
+      "calculator": {
+        "title": "Combien prévoir sur place ?",
+        "subtitle": "Une estimation par personne selon la ville, le style et la durée, en euros et en yuans.",
+        "tripFound": "Voyage trouvé dans votre carnet : « {trip} ».",
+        "useTrip": "Utiliser ce voyage",
+        "city": "Ville principale",
+        "cityHint": "Les prix varient selon la région : Hong Kong et Shanghai coûtent plus cher que Chengdu ou Xi'an.",
+        "style": "Style de voyage",
+        "tiers": {
+          "eco": "Économique",
+          "comfort": "Confort",
+          "luxury": "Haut de gamme"
+        },
+        "tierHints": {
+          "eco": "auberge, cantines",
+          "comfort": "hôtel 3-4 étoiles",
+          "luxury": "hôtel 5 étoiles"
+        },
+        "days": "Durée",
+        "daysUnit": "jours",
+        "travelers": "Voyageurs",
+        "travelersUnit": "pers.",
+        "trains": "Trajets en TGV",
+        "trainsUnit": "trajets",
+        "less": "Moins",
+        "more": "Plus",
+        "perPerson": "Budget sur place, par personne",
+        "range": "entre {low} et {high}",
+        "perDay": "Par personne et par jour",
+        "groupTotal": "Soit {amount} pour {n} voyageurs",
+        "lines": {
+          "lodging": "Hébergement",
+          "food": "Repas",
+          "activities": "Visites et entrées",
+          "localTransport": "Métro, bus, taxis",
+          "trains": "Trains entre villes"
+        },
+        "excluded": "Hors vols internationaux, visa et achats. Hébergement compté à deux par chambre.",
+        "rate": "Taux de change : 1 € = {rate} ¥ ({date}),",
+        "rateSource": "Banque de France",
+        "perNight": "Nuit d'hôtel (chambre)"
+      }
     },
     "food": {
       "meta": {

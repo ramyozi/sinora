@@ -10,6 +10,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Visa : vérificateur « Ai-je besoin d'un visa ? ». Selon la nationalité, la durée, le motif et l'itinéraire, il répond : sans visa pendant 30 jours, transit 240 h, ou visa nécessaire avec son type.
 - Phrases : recherche (pinyin sans tons, traduction, caractères), filtre par thème, écoute avec la voix chinoise de l'appareil, et mode « montrer » en plein écran. 17 nouvelles phrases, dont une catégorie Achats et paiement (Alipay, carte, marchandage), les allergies et le passeport perdu.
 - Bagages et avant le départ : les listes se cochent, avec une barre de progression et un bouton pour tout décocher. Les cases restent sur l'appareil. Avec un voyage dans le carnet, la saison des bagages suit le voyage, et chaque étape J-30 à J-1 reçoit sa vraie date, l'étape en cours étant mise en avant.
+- Budget : calculateur de budget sur place selon la ville, le style, la durée, le nombre de voyageurs et les trajets en train. Il donne une fourchette par personne, le détail par poste en euros et en yuans, et le taux de change daté. Il peut se préremplir avec le voyage du carnet.
 
 ### Corrigé
 

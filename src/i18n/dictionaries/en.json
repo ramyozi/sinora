@@ -820,7 +820,49 @@
         "currency": "Currency",
         "trap": "Trap"
       },
-      "acceptanceLabel": "Acceptance"
+      "acceptanceLabel": "Acceptance",
+      "calculator": {
+        "title": "How much to budget on the ground?",
+        "subtitle": "A per-person estimate by city, style and length of stay, in euros and yuan.",
+        "tripFound": "Trip found in your journal: “{trip}”.",
+        "useTrip": "Use this trip",
+        "city": "Main city",
+        "cityHint": "Prices vary by region: Hong Kong and Shanghai cost more than Chengdu or Xi'an.",
+        "style": "Travel style",
+        "tiers": {
+          "eco": "Budget",
+          "comfort": "Comfort",
+          "luxury": "Luxury"
+        },
+        "tierHints": {
+          "eco": "hostel, canteens",
+          "comfort": "3-4 star hotel",
+          "luxury": "5 star hotel"
+        },
+        "days": "Length",
+        "daysUnit": "days",
+        "travelers": "Travellers",
+        "travelersUnit": "people",
+        "trains": "High-speed train trips",
+        "trainsUnit": "trips",
+        "less": "Less",
+        "more": "More",
+        "perPerson": "On-the-ground budget per person",
+        "range": "between {low} and {high}",
+        "perDay": "Per person per day",
+        "groupTotal": "That's {amount} for {n} travellers",
+        "lines": {
+          "lodging": "Accommodation",
+          "food": "Meals",
+          "activities": "Sights and tickets",
+          "localTransport": "Metro, bus, taxis",
+          "trains": "Trains between cities"
+        },
+        "excluded": "Excludes international flights, visa and shopping. Accommodation assumes two people per room.",
+        "rate": "Exchange rate: €1 = ¥{rate} ({date}),",
+        "rateSource": "Banque de France",
+        "perNight": "Hotel night (room)"
+      }
     },
     "food": {
       "meta": {

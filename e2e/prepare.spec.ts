@@ -54,4 +54,27 @@ test.describe("outils de préparation", () => {
       page.getByLabel("Adaptateur de prise (type A/I)"),
     ).not.toBeChecked();
   });
+
+  test("le calculateur de budget réagit à la ville et au style", async ({
+    page,
+  }) => {
+    await page.goto("/fr/preparer/budget");
+    const result = page
+      .locator("section[aria-labelledby=budget-calculator-title]")
+      .locator("[aria-live=polite]");
+    const amount = async () =>
+      Number(
+        ((await result.locator("p").nth(1).textContent()) ?? "").replace(
+          /\D/g,
+          "",
+        ),
+      );
+    const comfort = await amount();
+    await page.getByText("Haut de gamme", { exact: true }).click();
+    await expect.poll(amount).toBeGreaterThan(comfort);
+    const luxury = await amount();
+    await page.getByLabel("Ville principale").selectOption("hong-kong");
+    await expect.poll(amount).toBeGreaterThan(luxury);
+    await expect(result).toContainText("Banque de France");
+  });
 });

@@ -820,7 +820,49 @@
         "currency": "汇兑",
         "trap": "陷阱"
       },
-      "acceptanceLabel": "接受范围"
+      "acceptanceLabel": "接受范围",
+      "calculator": {
+        "title": "在当地要准备多少钱?",
+        "subtitle": "按城市、旅行风格和天数估算人均花费,以欧元和人民币显示。",
+        "tripFound": "在行程手册中找到旅行:“{trip}”。",
+        "useTrip": "使用此行程",
+        "city": "主要城市",
+        "cityHint": "各地价格不同:香港、上海比成都、西安贵。",
+        "style": "旅行风格",
+        "tiers": {
+          "eco": "经济",
+          "comfort": "舒适",
+          "luxury": "高端"
+        },
+        "tierHints": {
+          "eco": "青旅、食堂",
+          "comfort": "三四星酒店",
+          "luxury": "五星酒店"
+        },
+        "days": "天数",
+        "daysUnit": "天",
+        "travelers": "人数",
+        "travelersUnit": "人",
+        "trains": "高铁行程",
+        "trainsUnit": "段",
+        "less": "减少",
+        "more": "增加",
+        "perPerson": "人均当地花费",
+        "range": "约 {low} 至 {high}",
+        "perDay": "人均每天",
+        "groupTotal": "{n} 人合计 {amount}",
+        "lines": {
+          "lodging": "住宿",
+          "food": "餐饮",
+          "activities": "景点门票",
+          "localTransport": "地铁、公交、打车",
+          "trains": "城际火车"
+        },
+        "excluded": "不含国际机票、签证和购物。住宿按两人一间计算。",
+        "rate": "汇率:1 欧元 = {rate} 元({date}),",
+        "rateSource": "法兰西银行",
+        "perNight": "每晚房费"
+      }
     },
     "food": {
       "meta": {

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { budgetTips, paymentMethods } from "@/data/pretrip/budget";
+import { BudgetCalculator } from "@/components/pretrip/budget/budget-calculator";
 import { Container } from "@/components/ui/container";
 import { PaymentMethodCard } from "@/components/pretrip/budget/payment-method-card";
 import { BudgetTipCard } from "@/components/pretrip/budget/budget-tip-card";
@@ -39,6 +40,21 @@ export default async function BudgetPage({
           {dict.pretrip.modules.budget.summary}
         </p>
       </header>
+
+      <section aria-labelledby="budget-calculator-title">
+        <h2
+          id="budget-calculator-title"
+          className="text-2xl font-semibold tracking-tight text-foreground"
+        >
+          {dict.pretrip.budget.calculator.title}
+        </h2>
+        <p className="mt-2 text-muted">
+          {dict.pretrip.budget.calculator.subtitle}
+        </p>
+        <div className="mt-6">
+          <BudgetCalculator locale={locale} dict={dict} />
+        </div>
+      </section>
 
       <section>
         <h2 className="text-2xl font-semibold tracking-tight text-foreground">

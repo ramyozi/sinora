@@ -16,6 +16,17 @@ export interface FetchJsonOptions {
   headers?: HeadersInit;
 }
 
+/** Réponse HTTP non 2xx : le statut permet de distinguer « introuvable » d'une panne. */
+export class HttpError extends Error {
+  constructor(
+    readonly status: number,
+    url: string,
+  ) {
+    super(`HTTP ${status} sur ${url}`);
+    this.name = "HttpError";
+  }
+}
+
 // Applique les en-têtes par défaut (User-Agent, Accept) sans écraser ceux
 // explicitement fournis par l'appelant.
 function buildHeaders(extra: HeadersInit | undefined): Headers {
@@ -45,11 +56,13 @@ export async function fetchJson<T>(
         next: { revalidate, tags },
       });
       if (!response.ok) {
-        throw new Error(`HTTP ${response.status} sur ${url}`);
+        throw new HttpError(response.status, url);
       }
       return (await response.json()) as T;
     } catch (error) {
       lastError = error;
+      // Une erreur client (404, 400…) ne changera pas en réessayant.
+      if (error instanceof HttpError && error.status < 500) break;
       if (attempt < retries) {
         await new Promise((resolve) =>
           setTimeout(resolve, 200 * (attempt + 1)),

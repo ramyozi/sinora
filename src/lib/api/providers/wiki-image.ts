@@ -1,5 +1,6 @@
 import "server-only";
-import { fetchJson } from "../fetch-json";
+import { unstable_cache } from "next/cache";
+import { fetchJson, HttpError } from "../fetch-json";
 import { wikimediaThumb } from "@/lib/wikimedia";
 
 const BASE = "https://en.wikipedia.org/api/rest_v1/page/summary";
@@ -25,30 +26,52 @@ interface WikiSummary {
 }
 
 // Récupère l'image en tête d'un article Wikipedia (anglais).
-// Renvoie `null` si l'article n'a pas d'image ou en cas d'erreur.
+// Renvoie `null` si l'article n'existe pas, n'a pas d'image ou en cas d'erreur.
 export async function getWikiLeadImage(
   title: string,
 ): Promise<WikiLeadImage | null> {
-  const url = `${BASE}/${encodeURIComponent(title)}`;
   try {
-    const data = await fetchJson<WikiSummary>(url, {
+    return await cachedLeadImage(title);
+  } catch (error) {
+    // Panne passagère (réseau, 5xx) : rien n'est mis en cache, la prochaine
+    // visite réessaiera.
+    console.error("[wiki-image] échec pour", title, error);
+    return null;
+  }
+}
+
+// Le résultat, absence d'article comprise, est gardé une semaine : un titre
+// introuvable n'est plus redemandé à Wikipedia à chaque visite.
+const cachedLeadImage = unstable_cache(fetchLeadImage, ["wiki-lead-image"], {
+  revalidate: REVALIDATE_SECONDS,
+  tags: ["wiki-image"],
+});
+
+async function fetchLeadImage(title: string): Promise<WikiLeadImage | null> {
+  const url = `${BASE}/${encodeURIComponent(title)}`;
+  let data: WikiSummary;
+  try {
+    data = await fetchJson<WikiSummary>(url, {
       revalidate: REVALIDATE_SECONDS,
       tags: ["wiki-image"],
       retries: 1,
     });
-    const image = data.originalimage ?? data.thumbnail;
-    if (!image) return null;
-    return imageFromUrl(
-      image.source,
-      data.content_urls?.desktop?.page ??
-        `https://en.wikipedia.org/wiki/${encodeURIComponent(title)}`,
-      image.width,
-      image.height,
-    );
   } catch (error) {
-    console.error("[wiki-image] échec pour", title, error);
-    return null;
+    if (error instanceof HttpError && error.status === 404) {
+      console.warn("[wiki-image] article introuvable :", title);
+      return null;
+    }
+    throw error;
   }
+  const image = data.originalimage ?? data.thumbnail;
+  if (!image) return null;
+  return imageFromUrl(
+    image.source,
+    data.content_urls?.desktop?.page ??
+      `https://en.wikipedia.org/wiki/${encodeURIComponent(title)}`,
+    image.width,
+    image.height,
+  );
 }
 
 /**

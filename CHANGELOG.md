@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Images Wikipedia : un article introuvable n'est plus compté comme une erreur serveur ni redemandé à chaque visite. L'absence d'image est gardée en cache une semaine, alors qu'une panne passagère sera réessayée à la visite suivante. Les erreurs 4xx ne sont plus réessayées.
 - Photos de deux événements (Sanyuesan à Guilin, semi-marathon du lac Xianghu) : les articles Wikipedia visés n'existaient pas, d'où une image par défaut et des erreurs dans les journaux du serveur.
 
 ## [0.7.0] - 2027-03-08

@@ -274,5 +274,29 @@
     "page": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B5%B7-%E6%83%85%E4%BE%A3%E8%B7%AF_-_panoramio.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "Nyx Ning"
+  },
+  "wuzhou-qilou-night-market": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wuzhou_Veranda_20181102-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wuzhou_Veranda_20181102-1.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "DragonSamYU"
+  },
+  "xiangyang-wall-lanterns": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Xiangyang_City_Wall_03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Xiangyang_City_Wall_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Fxqf"
+  },
+  "yinchuan-sand-lake-birds": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B2%99%E6%B9%96%E6%99%9A%E9%9C%9E_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%B2%99%E6%B9%96%E6%99%9A%E9%9C%9E_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "zengsx"
+  },
+  "qingdao-zhongshan-park-blossoms": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%9D%92%E5%B2%9B%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD%E9%97%A8%E5%8F%A3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD%E9%97%A8%E5%8F%A3.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Sprt98"
   }
 }

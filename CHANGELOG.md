@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.3.0] - 2027-07-26
+
+Partager et choisir ses dates : chaque lien partagé montre la photo de sa page, et chaque ville affiche son climat mois par mois.
+
 ### Ajouté
 
 - Climat : chaque page ville montre le climat mois par mois (maximales, minimales, pluie, jours de pluie), avec la saison conseillée et le mois en cours. La page d'un voyage annonce le climat attendu pour ses dates, ville par ville, avec un conseil (matins froids, chaleur, pluie fréquente). Moyennes 2016-2025 de l'archive Open-Meteo.
@@ -269,7 +273,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/ramyozi/sinora/compare/v1.2.1...v1.3.0
 [1.2.1]: https://github.com/ramyozi/sinora/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/ramyozi/sinora/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/ramyozi/sinora/compare/v1.1.0...v1.1.1

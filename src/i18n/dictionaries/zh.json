@@ -2007,6 +2007,19 @@
       "noDates": "日期待定"
     },
     "settings": "设置",
-    "marquee": "我们正在打造全新的 Sinora：新界面、深色模式和节日主题。"
+    "marquee": "我们正在打造全新的 Sinora：新界面、深色模式和节日主题。",
+    "views": {
+      "label": "显示方式",
+      "list": "列表",
+      "grid": "网格",
+      "compact": "紧凑",
+      "map": "地图",
+      "calendar": "日历",
+      "mapCount": "地图上共 {n} 个地点",
+      "mapCapped": "地图上显示搜索结果的前 {n} 个地点。选择城市或类别可查看其余地点。",
+      "more": "另有 {n} 个",
+      "until": "至 {date}",
+      "monthList": "本月"
+    }
   }
 }

@@ -14,6 +14,7 @@ import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { resolveEventImage } from "@/lib/event-image";
 import { Container } from "@/components/ui/container";
 import { V2EventsExplorer } from "@/components/v2/events/events-explorer";
+import { getListView } from "@/lib/list-view/views.server";
 import { getUi } from "@/lib/ui-version.server";
 import { fmt } from "@/lib/format";
 import { EventsExplorer } from "@/components/events/events-explorer";
@@ -141,6 +142,7 @@ export default async function EventsPage({
       : "";
     return (
       <V2EventsExplorer
+        initialView={await getListView("events", sp.view)}
         title={
           citySlug
             ? fmt(dict.beta.agenda.inCity, { city: cityName })

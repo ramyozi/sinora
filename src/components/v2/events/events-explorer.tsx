@@ -26,7 +26,10 @@ import { localizedPath } from "@/lib/navigation";
 import { fmt, formatIsoDate } from "@/lib/format";
 import { useToday } from "@/components/trip/trip-phase";
 import { isIsoDate } from "@/features/travel-journal/lib/day-plan";
-import { EventRow } from "@/components/v2/ui/primitives";
+import { CompactRow, EventRow, Tile } from "@/components/v2/ui/primitives";
+import { ViewSwitch } from "@/components/v2/ui/view-switch";
+import type { ListView } from "@/lib/list-view/views";
+import { EventsCalendar } from "./events-calendar";
 import { monthCounts, monthRange } from "./months";
 
 const PAGE_SIZE = 24;
@@ -47,6 +50,7 @@ interface Props {
   locale: Locale;
   dict: Dictionary;
   title: string;
+  initialView: ListView;
 }
 
 // Agenda de la bêta : densité par mois, recherche, filtres en feuille sur
@@ -59,6 +63,7 @@ export function V2EventsExplorer({
   locale,
   dict,
   title,
+  initialView,
 }: Props) {
   const ev = dict.events;
   const f = ev.filters;
@@ -67,6 +72,7 @@ export function V2EventsExplorer({
   const today = useToday() ?? serverToday;
   const [query, setLocalQuery] = useState("");
   const [sheet, setSheet] = useState(false);
+  const [view, setView] = useState<ListView>(initialView);
   const sheetRef = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -385,6 +391,14 @@ export function V2EventsExplorer({
             </button>
           </div>
 
+          <ViewSwitch
+            list="events"
+            current={view}
+            labels={dict.beta.views}
+            onChange={setView}
+            className="mt-3"
+          />
+
           <div className="mt-3 flex items-center justify-between gap-3">
             <span className="s-sm s-b" aria-live="polite">
               {countLabel}
@@ -405,6 +419,19 @@ export function V2EventsExplorer({
               <p className="s-card s-mut mt-3 p-4">
                 {activeCount > 0 || query ? f.suggest.title : ev.empty}
               </p>
+            ) : view === "calendar" ? (
+              <EventsCalendar
+                entries={results}
+                today={today}
+                locale={locale}
+                dict={dict}
+                cityOf={(slug) => {
+                  const c = cityBySlug[slug];
+                  return c
+                    ? { name: c.name[locale], region: c.region }
+                    : undefined;
+                }}
+              />
             ) : (
               groups.map((group) => (
                 <section key={group.month || "all"} className="mt-5">
@@ -418,42 +445,97 @@ export function V2EventsExplorer({
                           })}
                     </h2>
                   ) : null}
-                  <div className="s-card s-stack">
-                    {group.entries.map(({ event, occurrence }) => {
-                      const city = cityBySlug[event.citySlug];
-                      const image = imageBySlug[event.slug];
-                      return (
-                        <EventRow
-                          key={`${event.slug}-${occurrence.start}`}
-                          href={localizedPath(`/events/${event.slug}`, locale)}
-                          day={formatIsoDate(occurrence.start, locale, {
-                            day: "numeric",
-                          })}
-                          weekday={formatIsoDate(occurrence.start, locale, {
-                            month: "short",
-                          })}
-                          title={event.title[locale]}
-                          place={[city?.name[locale], event.venue?.[locale]]
-                            .filter(Boolean)
-                            .join(", ")}
-                          kind={ev.categories[event.category]}
-                          region={city?.region ?? "centre"}
-                          image={image ?? null}
-                        />
-                      );
-                    })}
-                  </div>
+                  {view === "grid" ? (
+                    <ul className="s-vgrid">
+                      {group.entries.map(({ event, occurrence }) => {
+                        const city = cityBySlug[event.citySlug];
+                        return (
+                          <li key={`${event.slug}-${occurrence.start}`}>
+                            <Tile
+                              href={localizedPath(
+                                `/events/${event.slug}`,
+                                locale,
+                              )}
+                              image={imageBySlug[event.slug] ?? null}
+                              tag={formatIsoDate(occurrence.start, locale, {
+                                day: "numeric",
+                                month: "short",
+                              })}
+                              title={event.title[locale]}
+                              sub={<span>{ev.categories[event.category]}</span>}
+                              meta={city?.name[locale]}
+                              region={city?.region}
+                            />
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  ) : view === "compact" ? (
+                    <ul className="s-card s-stack">
+                      {group.entries.map(({ event, occurrence }) => {
+                        const city = cityBySlug[event.citySlug];
+                        return (
+                          <li key={`${event.slug}-${occurrence.start}`}>
+                            <CompactRow
+                              href={localizedPath(
+                                `/events/${event.slug}`,
+                                locale,
+                              )}
+                              lead={formatIsoDate(occurrence.start, locale, {
+                                day: "numeric",
+                                month: "short",
+                              })}
+                              title={event.title[locale]}
+                              aside={city?.name[locale]}
+                              region={city?.region}
+                            />
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  ) : (
+                    <div className="s-card s-stack">
+                      {group.entries.map(({ event, occurrence }) => {
+                        const city = cityBySlug[event.citySlug];
+                        const image = imageBySlug[event.slug];
+                        return (
+                          <EventRow
+                            key={`${event.slug}-${occurrence.start}`}
+                            href={localizedPath(
+                              `/events/${event.slug}`,
+                              locale,
+                            )}
+                            day={formatIsoDate(occurrence.start, locale, {
+                              day: "numeric",
+                            })}
+                            weekday={formatIsoDate(occurrence.start, locale, {
+                              month: "short",
+                            })}
+                            title={event.title[locale]}
+                            place={[city?.name[locale], event.venue?.[locale]]
+                              .filter(Boolean)
+                              .join(", ")}
+                            kind={ev.categories[event.category]}
+                            region={city?.region ?? "centre"}
+                            image={image ?? null}
+                          />
+                        );
+                      })}
+                    </div>
+                  )}
                 </section>
               ))
             )}
-            <div className="mt-5">
-              <Pagination
-                page={page}
-                totalPages={totalPages}
-                anchor="events-results"
-                labels={dict.pagination}
-              />
-            </div>
+            {view === "calendar" ? null : (
+              <div className="mt-5">
+                <Pagination
+                  page={page}
+                  totalPages={totalPages}
+                  anchor="events-results"
+                  labels={dict.pagination}
+                />
+              </div>
+            )}
           </div>
         </div>
       </div>

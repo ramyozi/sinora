@@ -23,6 +23,7 @@ import { Container } from "@/components/ui/container";
 import { DestinationsExplorer } from "@/components/destinations/destinations-explorer";
 import { FilterBar } from "@/components/destinations/filter-bar";
 import { CitiesExplorer } from "@/components/v2/cities/cities-explorer";
+import { getListView } from "@/lib/list-view/views.server";
 import { getAllActivities } from "@/data/activities";
 import { getUi } from "@/lib/ui-version.server";
 
@@ -77,9 +78,12 @@ export default async function DestinationsPage({
         dict={dict}
         cities={all}
         places={places}
-        images={Object.fromEntries(all.map((c, i) => [c.slug, images[i] ?? null]))}
+        images={Object.fromEntries(
+          all.map((c, i) => [c.slug, images[i] ?? null]),
+        )}
         initialQuery={typeof sp.q === "string" ? sp.q : ""}
         initialRegion={pickValid<CityRegion>(sp.region, REGIONS) ?? null}
+        initialView={await getListView("cities", sp.view)}
       />
     );
   }

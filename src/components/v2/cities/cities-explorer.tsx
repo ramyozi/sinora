@@ -10,7 +10,14 @@ import { REGIONS, type City, type CityRegion } from "@/data/cities";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { localizedPath } from "@/lib/navigation";
 import { fmt } from "@/lib/format";
-import { regionClass, Thumb } from "@/components/v2/ui/primitives";
+import {
+  CompactRow,
+  regionClass,
+  Thumb,
+  Tile,
+} from "@/components/v2/ui/primitives";
+import { ViewSwitch } from "@/components/v2/ui/view-switch";
+import type { ListView } from "@/lib/list-view/views";
 import { matchesCity } from "./search";
 
 const ExplorationMap = dynamic(
@@ -35,6 +42,7 @@ interface Props {
   images: Record<string, WikiLeadImage | null>;
   initialQuery: string;
   initialRegion: CityRegion | null;
+  initialView: ListView;
 }
 
 export function CitiesExplorer({
@@ -45,11 +53,12 @@ export function CitiesExplorer({
   images,
   initialQuery,
   initialRegion,
+  initialView,
 }: Props) {
   const t = dict.beta.cities;
   const [query, setQuery] = useState(initialQuery);
   const [region, setRegion] = useState<CityRegion | null>(initialRegion);
-  const [view, setView] = useState<"list" | "map">("list");
+  const [view, setView] = useState<ListView>(initialView);
   const [open, setOpen] = useState<Set<CityRegion>>(new Set());
 
   const filtered = useMemo(
@@ -94,22 +103,13 @@ export function CitiesExplorer({
 
       <div className="s-wrap pt-3.5">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-          <div className="s-seg lg:w-56" role="group" aria-label={t.view}>
-            <button
-              type="button"
-              aria-pressed={view === "list"}
-              onClick={() => setView("list")}
-            >
-              {t.list}
-            </button>
-            <button
-              type="button"
-              aria-pressed={view === "map"}
-              onClick={() => setView("map")}
-            >
-              {t.map}
-            </button>
-          </div>
+          <ViewSwitch
+            list="cities"
+            current={view}
+            labels={dict.beta.views}
+            onChange={setView}
+            className="lg:order-2 lg:w-[420px] lg:flex-none"
+          />
           <div className="s-chips" role="group" aria-label={t.regions}>
             <button
               type="button"
@@ -140,6 +140,55 @@ export function CitiesExplorer({
           </div>
         ) : groups.length === 0 ? (
           <p className="s-card s-mut mt-3.5 p-4">{t.none}</p>
+        ) : view === "grid" ? (
+          <ul className="s-vgrid mt-3.5">
+            {groups.flatMap((g) =>
+              g.cities.map((city) => (
+                <li key={city.slug}>
+                  <Tile
+                    href={localizedPath(`/destinations/${city.slug}`, locale)}
+                    image={images[city.slug]}
+                    title={
+                      <>
+                        <span
+                          lang="zh-Hans"
+                          className="s-hz mr-1.5 text-[var(--s-navy)]"
+                        >
+                          {city.name.zh}
+                        </span>
+                        {city.name[locale] !== city.name.zh
+                          ? city.name[locale]
+                          : null}
+                      </>
+                    }
+                    sub={<span>{city.tagline[locale]}</span>}
+                    meta={dict.labels.regions[city.region]}
+                    region={city.region}
+                  />
+                </li>
+              )),
+            )}
+          </ul>
+        ) : view === "compact" ? (
+          <ul className="s-card s-stack mt-3.5">
+            {groups.flatMap((g) =>
+              g.cities.map((city) => (
+                <li key={city.slug}>
+                  <CompactRow
+                    href={localizedPath(`/destinations/${city.slug}`, locale)}
+                    lead={
+                      <span lang="zh-Hans" className="s-hz">
+                        {city.name.zh}
+                      </span>
+                    }
+                    title={city.name[locale]}
+                    aside={`${dict.labels.regions[city.region]}, ${fmt(t.places, { n: places[city.slug] ?? 0 })}`}
+                    region={city.region}
+                  />
+                </li>
+              )),
+            )}
+          </ul>
         ) : (
           <div className="grid gap-x-6 lg:grid-cols-2">
             {groups.map((g) => {

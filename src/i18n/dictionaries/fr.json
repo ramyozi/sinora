@@ -2009,6 +2009,19 @@
       "noDates": "Dates à choisir"
     },
     "settings": "Réglages",
-    "marquee": "On prépare une version améliorée de Sinora : nouvelle interface, mode sombre et thèmes de saison."
+    "marquee": "On prépare une version améliorée de Sinora : nouvelle interface, mode sombre et thèmes de saison.",
+    "views": {
+      "label": "Affichage",
+      "list": "Liste",
+      "grid": "Grille",
+      "compact": "Compacte",
+      "map": "Carte",
+      "calendar": "Calendrier",
+      "mapCount": "{n} lieux sur la carte",
+      "mapCapped": "Les {n} premiers lieux de la recherche sont sur la carte. Choisissez une ville ou une catégorie pour voir le reste.",
+      "more": "+{n} autres",
+      "until": "jusqu'au {date}",
+      "monthList": "Ce mois-ci"
+    }
   }
 }

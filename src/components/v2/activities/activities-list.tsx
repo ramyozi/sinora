@@ -8,7 +8,11 @@ import { localizedPath } from "@/lib/navigation";
 import { fmt } from "@/lib/format";
 import { Pagination } from "@/components/ui/pagination";
 import { ActivityTile } from "./activity-tile";
-import { Thumb } from "@/components/v2/ui/primitives";
+import { CompactRow, Thumb, Tile } from "@/components/v2/ui/primitives";
+import { ViewSwitch } from "@/components/v2/ui/view-switch";
+import { LIST_VIEWS, type ListView } from "@/lib/list-view/views";
+import type { ActivityPoint } from "./activities-map";
+import { ActivitiesMapLazy } from "./activities-map-lazy";
 import { CitySelect } from "./city-select";
 
 export type Params = Record<string, string | undefined>;
@@ -51,6 +55,8 @@ export function V2ActivitiesList({
   sorts,
   page,
   totalPages,
+  view,
+  points,
 }: {
   locale: Locale;
   dict: Dictionary;
@@ -63,13 +69,26 @@ export function V2ActivitiesList({
   sorts: string[];
   page: number;
   totalPages: number;
+  view: ListView;
+  /** Lieux de toute la recherche pour la vue carte (plafonnés). */
+  points: ActivityPoint[];
 }) {
   const t = dict.beta.todo;
   const a = dict.activities;
   const base = localizedPath("/activites", locale);
   const active = (params.category ?? "").split(",").filter(Boolean);
   const sort = params.sort ?? "editorial";
-  const filtered = Object.keys(params).some((k) => k !== "page");
+  const filtered = Object.keys(params).some(
+    (k) => k !== "page" && k !== "view",
+  );
+  const v = dict.beta.views;
+  const viewHrefs = Object.fromEntries(
+    LIST_VIEWS.activities.map((name) => [
+      name,
+      withParams(base, params, { view: name === "list" ? null : name }),
+    ]),
+  );
+  const href = (slug: string) => localizedPath(`/activites/${slug}`, locale);
 
   return (
     <>
@@ -134,7 +153,7 @@ export function V2ActivitiesList({
           <div className="flex items-center gap-3">
             {filtered ? (
               <Link
-                href={base}
+                href={view === "list" ? base : `${base}?view=${view}`}
                 className="s-sm s-b text-[var(--s-navy)] underline"
               >
                 {t.reset}
@@ -158,9 +177,64 @@ export function V2ActivitiesList({
           ))}
         </nav>
 
+        <ViewSwitch
+          list="activities"
+          current={view}
+          labels={v}
+          hrefs={viewHrefs}
+          className="mt-3 lg:max-w-[460px]"
+        />
+
         <div id="activities-results" className="scroll-mt-24">
           {entries.length === 0 ? (
             <p className="s-card s-mut mt-3.5 p-4">{t.none}</p>
+          ) : view === "map" ? (
+            <div className="mt-3.5">
+              <p className="s-sm s-mut mb-2">
+                {points.length < total
+                  ? fmt(v.mapCapped, { n: points.length })
+                  : fmt(v.mapCount, { n: points.length })}
+              </p>
+              <ActivitiesMapLazy points={points} locale={locale} dict={dict} />
+            </div>
+          ) : view === "grid" ? (
+            <ul className="s-vgrid mt-3.5">
+              {entries.map(({ activity, image }) => (
+                <li key={activity.slug}>
+                  <Tile
+                    href={href(activity.slug)}
+                    image={image}
+                    title={activity.title[locale]}
+                    sub={<span>{a.categories[activity.category]}</span>}
+                    meta={activity.district[locale]}
+                    caption={
+                      activity.coverIsIllustration
+                        ? dict.activities.illustration
+                        : undefined
+                    }
+                    fallback={(p) => (
+                      <ActivityTile
+                        category={activity.category}
+                        hanzi={activity.title.zh}
+                        {...p}
+                      />
+                    )}
+                  />
+                </li>
+              ))}
+            </ul>
+          ) : view === "compact" ? (
+            <ul className="s-card s-stack mt-3.5">
+              {entries.map(({ activity }) => (
+                <li key={activity.slug}>
+                  <CompactRow
+                    href={href(activity.slug)}
+                    title={activity.title[locale]}
+                    aside={`${a.categories[activity.category]}, ${activity.district[locale]}`}
+                  />
+                </li>
+              ))}
+            </ul>
           ) : (
             <ul className="mt-3.5 grid gap-3 lg:grid-cols-2">
               {entries.map(({ activity, image }) => (
@@ -211,14 +285,16 @@ export function V2ActivitiesList({
               ))}
             </ul>
           )}
-          <div className="mt-5">
-            <Pagination
-              page={page}
-              totalPages={totalPages}
-              anchor="activities-results"
-              labels={dict.pagination}
-            />
-          </div>
+          {view === "map" ? null : (
+            <div className="mt-5">
+              <Pagination
+                page={page}
+                totalPages={totalPages}
+                anchor="activities-results"
+                labels={dict.pagination}
+              />
+            </div>
+          )}
         </div>
       </div>
     </>

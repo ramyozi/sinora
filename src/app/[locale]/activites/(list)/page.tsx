@@ -27,6 +27,10 @@ import {
   type ActivityEntry,
 } from "@/components/activities/activities-explorer";
 import { V2ActivitiesList } from "@/components/v2/activities/activities-list";
+import { getListView } from "@/lib/list-view/views.server";
+
+/** Lieux au plus sur la carte d'une recherche. */
+const MAP_LIMIT = 400;
 import { getUi } from "@/lib/ui-version.server";
 import { fmt } from "@/lib/format";
 import { ownPhotosFirst } from "@/data/activities/illustrations";
@@ -137,6 +141,20 @@ export default async function ActivitiesPage({
     : dict.activities.title;
 
   if ((await getUi()) === "v2") {
+    const view = await getListView("activities", sp.view);
+    // Vue carte : toute la recherche, plafonnée pour rester légère.
+    const cityNames = new Map(allCities.map((c) => [c.slug, c.name[locale]]));
+    const points =
+      view === "map"
+        ? results.slice(0, MAP_LIMIT).map((x) => ({
+            slug: x.slug,
+            title: x.title[locale],
+            kind: dict.activities.categories[x.category],
+            city: cityNames.get(x.citySlug) ?? "",
+            lat: x.coordinates.lat,
+            lng: x.coordinates.lng,
+          }))
+        : [];
     const counts = new Map<Activity["category"], number>();
     for (const a of citySlug
       ? all.filter((x) => x.citySlug === citySlug)
@@ -168,6 +186,8 @@ export default async function ActivitiesPage({
         sorts={ACTIVITY_SORTS}
         page={page}
         totalPages={totalPages}
+        view={view}
+        points={points}
       />
     );
   }

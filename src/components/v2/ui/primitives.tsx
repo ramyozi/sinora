@@ -362,3 +362,90 @@ export function LinkRow({
     </Link>
   );
 }
+
+/** Tuile de grille : photo en 4/3, titre sur deux lignes, détails dessous. */
+export function Tile({
+  href,
+  image,
+  title,
+  titleLang,
+  sub,
+  meta,
+  region,
+  tag,
+  caption,
+  fallback,
+}: {
+  href: string;
+  image: Img | null | undefined;
+  title: React.ReactNode;
+  titleLang?: string;
+  sub?: React.ReactNode;
+  meta?: string;
+  region?: CityRegion;
+  /** Pastille posée sur la photo, en haut à gauche (une date). */
+  tag?: string;
+  caption?: string;
+  fallback?: (size: { className: string }) => React.ReactNode;
+}) {
+  return (
+    <Link href={href} className="s-vtile">
+      <span className="s-ph">
+        {image ? (
+          <span className="absolute inset-0 block">
+            <Thumb
+              image={image}
+              fill
+              className="block h-full w-full rounded-none! object-cover"
+              caption={caption}
+              fallback={fallback}
+            />
+          </span>
+        ) : fallback ? (
+          fallback({ className: "absolute inset-0 h-full w-full" })
+        ) : null}
+        {tag ? <span className="s-tag">{tag}</span> : null}
+      </span>
+      <span className="s-tb">
+        <span className="s-t" lang={titleLang}>
+          {title}
+        </span>
+        {sub ? <span className="s-m">{sub}</span> : null}
+        {meta ? (
+          <span className="s-m">
+            {region ? <i className={`s-sq ${regionClass(region)}`} /> : null}
+            <span>{meta}</span>
+          </span>
+        ) : null}
+      </span>
+    </Link>
+  );
+}
+
+/** Ligne compacte, sans image : repère, titre, précision à droite. */
+export function CompactRow({
+  href,
+  lead,
+  title,
+  aside,
+  region,
+}: {
+  href: string;
+  lead?: React.ReactNode;
+  title: React.ReactNode;
+  aside?: string;
+  region?: CityRegion;
+}) {
+  return (
+    <Link href={href} className="s-crow">
+      {lead !== undefined ? <span className="s-c1">{lead}</span> : null}
+      <span className="s-c2">{title}</span>
+      {aside ? (
+        <span className="s-c3">
+          {region ? <i className={`s-sq ${regionClass(region)}`} /> : null}
+          <span className="truncate">{aside}</span>
+        </span>
+      ) : null}
+    </Link>
+  );
+}

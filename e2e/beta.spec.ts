@@ -160,6 +160,55 @@ test.describe("dans la bêta", () => {
     expect(onTop).toBe(true);
   });
 
+  test("chaque liste se montre en liste, grille, compacte et carte ou calendrier", async ({
+    page,
+  }) => {
+    await page.goto("/fr/destinations");
+    const views = page.getByRole("group", { name: "Affichage" });
+    await views.getByRole("button", { name: "Grille" }).click();
+    await expect(page.locator(".s-vtile").first()).toBeVisible();
+    await views.getByRole("button", { name: "Compacte" }).click();
+    await expect(page.locator(".s-crow").first()).toBeVisible();
+    // Le choix est retenu pour la prochaine visite.
+    await page.reload();
+    await expect(
+      page
+        .getByRole("group", { name: "Affichage" })
+        .getByRole("button", { name: "Compacte" }),
+    ).toHaveAttribute("aria-pressed", "true");
+
+    await page.goto("/fr/events");
+    await page
+      .getByRole("group", { name: "Affichage" })
+      .getByRole("button", { name: "Calendrier" })
+      .click();
+    await expect(page.locator(".s-cal").first()).toBeVisible();
+
+    await page.goto("/fr/activites?view=grid");
+    await expect(page.locator(".s-vtile").first()).toBeVisible();
+    await page
+      .getByRole("group", { name: "Affichage" })
+      .getByRole("link", { name: "Compacte" })
+      .click();
+    await expect(page).toHaveURL(/view=compact/);
+    await expect(page.locator(".s-crow").first()).toBeVisible();
+  });
+
+  test("ce qui se clique montre la main au survol", async ({ page }) => {
+    await page.goto("/fr/events");
+    const cursors = await page.evaluate(() =>
+      [
+        ...document.querySelectorAll(
+          "main button:not(:disabled), main a[href], main select",
+        ),
+      ]
+        .filter((el) => (el as HTMLElement).offsetParent !== null)
+        .filter((el) => getComputedStyle(el).cursor !== "pointer")
+        .map((el) => el.outerHTML.slice(0, 80)),
+    );
+    expect(cursors).toEqual([]);
+  });
+
   test("la recherche de l'accueil filtre les villes", async ({ page }) => {
     await page.goto("/fr/destinations?q=gui");
     await expect(

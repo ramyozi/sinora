@@ -2009,6 +2009,19 @@
       "noDates": "Dates to pick"
     },
     "settings": "Settings",
-    "marquee": "We're building an improved Sinora: new interface, dark mode and seasonal themes."
+    "marquee": "We're building an improved Sinora: new interface, dark mode and seasonal themes.",
+    "views": {
+      "label": "View",
+      "list": "List",
+      "grid": "Grid",
+      "compact": "Compact",
+      "map": "Map",
+      "calendar": "Calendar",
+      "mapCount": "{n} places on the map",
+      "mapCapped": "The first {n} places of the search are on the map. Pick a city or a category to see the rest.",
+      "more": "+{n} more",
+      "until": "until {date}",
+      "monthList": "This month"
+    }
   }
 }

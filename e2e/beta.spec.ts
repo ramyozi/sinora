@@ -21,14 +21,16 @@ test("l'interface actuelle reste celle par défaut et propose la bêta", async (
 
 test("le lien ?ui=beta active la bêta et le menu la retire", async ({
   page,
+  isMobile,
 }) => {
+  const panel = isMobile ? "Menu" : "Réglages";
   await page.goto("/fr/events?ui=beta");
   await expect(page).toHaveURL(/\/fr\/events$/);
   await expect(page.locator("html")).toHaveAttribute("data-ui", "v2");
 
-  await page.getByRole("button", { name: "Menu" }).click();
+  await page.getByRole("button", { name: panel }).click();
   await page
-    .getByRole("dialog", { name: "Menu" })
+    .getByRole("dialog", { name: panel })
     .getByRole("link", { name: "Revenir à l'interface actuelle" })
     .click();
   await expect(page).toHaveURL(/\/fr\/events$/);
@@ -108,6 +110,34 @@ test.describe("dans la bêta", () => {
     expect(errors.filter((e) => !/Failed to load resource/.test(e))).toEqual(
       [],
     );
+  });
+
+  test("le panneau ne répète pas les rubriques de l'en-tête sur grand écran", async ({
+    page,
+    isMobile,
+  }) => {
+    await page.goto("/fr/events");
+    const panel = isMobile ? "Menu" : "Réglages";
+    await page.getByRole("button", { name: panel }).click();
+    const dialog = page.getByRole("dialog", { name: panel });
+    await expect(dialog.getByText("Langue")).toBeVisible();
+    await expect(dialog.getByRole("link", { name: "Agenda" })).toHaveCount(
+      isMobile ? 1 : 0,
+    );
+  });
+
+  test("un clic qui charge montre tout de suite qu'il est pris en compte", async ({
+    page,
+  }) => {
+    await page.goto("/fr/activites?city=pekin");
+    await page.route(/category=museum/, async (route) => {
+      await new Promise((r) => setTimeout(r, 1500));
+      await route.continue();
+    });
+    await page.getByRole("link", { name: "Musée", exact: true }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-navigating", "");
+    await expect(page).toHaveURL(/category=museum/);
+    await expect(page.locator("html")).not.toHaveAttribute("data-navigating");
   });
 
   test("la recherche de l'accueil filtre les villes", async ({ page }) => {

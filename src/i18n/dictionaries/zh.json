@@ -268,7 +268,7 @@
     },
     "pois": {
       "title": "不可错过",
-      "subtitle": "值得停留的地点与体验:点击地图标记即可跳转。",
+      "subtitle": "值得停留的地点与体验。点击地图上的标记即可跳转到对应卡片。",
       "categories": {
         "monument": "古迹",
         "quartier": "街区",

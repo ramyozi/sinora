@@ -23,6 +23,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 - Le bazar du dimanche de Kashgar et le spectacle Impression Liu Sanjie, rendez-vous permanents saisis comme des événements d'un an, n'apparaissent plus dans tous les voyages. Leurs anciennes adresses redirigent vers le calendrier.
 - Activités : 34 entrées qui n'en étaient pas retirées (personnes, plantes, manèges internes à un parc, événement historique, lieux sans nom traduit). Les textes tirés de Wikipédia perdent les transcriptions en chinois et les noms français absents reprennent l'anglais plutôt que le chinois. Coquilles corrigées (« thé », « où », « artère ») et sous-catégories accentuées.
+- Page ville sur mobile : le lien de retour ne chevauche plus le badge de région et reste lisible sur la photo, jours de la météo sur une ligne, population au format de la langue (« 21,9 M hab. »), texte d'aide de la carte réécrit.
 - Photos de la concession française : la photo du drapeau est remplacée par une vue du quartier.
 - Photos : les vignettes Wikimedia remplacent les fichiers originaux (plusieurs Mo chacun). Plus aucune image cassée sur les pages Événements, Activités et villes, et le poids des images est divisé par dix (52 Mo à 4,8 Mo sur le calendrier). Une image qui ne charge pas laisse place au fond de la carte au lieu de son texte alternatif.
 

@@ -268,7 +268,7 @@
     },
     "pois": {
       "title": "À ne pas rater",
-      "subtitle": "Lieux et expériences a vivre : clic carte = focus sur la fiche.",
+      "subtitle": "Lieux et expériences à vivre. Touchez un repère de la carte pour retrouver sa fiche.",
       "categories": {
         "monument": "Monument",
         "quartier": "Quartier",

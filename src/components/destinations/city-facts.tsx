@@ -1,20 +1,27 @@
 import { CalendarRange, Sun, Users, Wallet } from "lucide-react";
+import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { localeMeta } from "@/i18n/config";
 import type { City } from "@/data/cities";
 
 // Repères clés d'une ville, présentés en cartes synthétiques.
 export function CityFacts({
   city,
+  locale,
   dict,
 }: {
   city: City;
+  locale: Locale;
   dict: Dictionary;
 }) {
+  const population = new Intl.NumberFormat(localeMeta[locale].htmlLang, {
+    maximumFractionDigits: 1,
+  }).format(city.population);
   const facts = [
     {
       icon: Users,
       label: dict.destinations.populationLabel,
-      value: `${city.population} ${dict.destinations.millionShort}`,
+      value: `${population} ${dict.destinations.millionShort}`,
     },
     {
       icon: CalendarRange,
@@ -40,13 +47,13 @@ export function CityFacts({
       {facts.map((fact) => (
         <div
           key={fact.label}
-          className="rounded-card border border-border bg-surface p-5"
+          className="rounded-card border-border bg-surface border p-5"
         >
-          <fact.icon className="size-5 text-accent" />
-          <div className="mt-3 text-xs uppercase tracking-wide text-muted">
+          <fact.icon className="text-accent size-5" />
+          <div className="text-muted mt-3 text-xs tracking-wide uppercase">
             {fact.label}
           </div>
-          <div className="mt-1 text-base font-semibold text-foreground">
+          <div className="text-foreground mt-1 text-base font-semibold">
             {fact.value}
           </div>
         </div>

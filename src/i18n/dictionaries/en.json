@@ -268,7 +268,7 @@
     },
     "pois": {
       "title": "Don't miss",
-      "subtitle": "Spots and experiences worth your time: tap a marker to jump to its card.",
+      "subtitle": "Spots and experiences worth your time. Tap a marker on the map to jump to its card.",
       "categories": {
         "monument": "Landmark",
         "quartier": "District",

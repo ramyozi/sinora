@@ -51,13 +51,17 @@ export function CityHero({
       >
         <Link
           href={localizedPath("/destinations", locale)}
-          className="text-muted hover:text-foreground inline-flex items-center gap-1.5 text-sm transition-colors"
+          className={`hover:text-foreground inline-flex items-center gap-1.5 text-sm transition-colors ${
+            image
+              ? "bg-background/85 text-foreground rounded-full px-3 py-1 backdrop-blur"
+              : "text-muted"
+          }`}
         >
           <ArrowLeft className="size-4" />
           {dict.destinations.back}
         </Link>
 
-        <span className="bg-background/85 text-foreground mt-6 inline-block rounded-full px-3 py-1 text-xs font-medium backdrop-blur">
+        <span className="bg-background/85 text-foreground mt-6 block w-fit rounded-full px-3 py-1 text-xs font-medium backdrop-blur">
           {dict.labels.regions[city.region]}
         </span>
         <h1 className="text-foreground mt-3 text-4xl font-semibold tracking-tight text-balance sm:text-6xl">

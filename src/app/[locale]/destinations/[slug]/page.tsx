@@ -85,7 +85,7 @@ export default async function CityPage({
       <CityHero city={city} locale={locale} dict={dict} image={image} />
 
       <Container className="space-y-12 py-12 sm:py-16">
-        <CityFacts city={city} dict={dict} />
+        <CityFacts city={city} locale={locale} dict={dict} />
 
         <WeatherCard weather={weather} locale={locale} dict={dict} />
 

@@ -13,6 +13,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Activités : 26 lieux de Kinmen, île administrée par Taïwan à quelques kilomètres de Xiamen (parc national, musées militaires, une école primaire), n'apparaissent plus parmi les activités de Xiamen : ils ne se visitent pas lors d'un voyage en Chine continentale.
 - Mobile : les pages ville ne défilent plus en largeur. Le graphique climat tient dans l'écran d'un téléphone, le tableau lu par les lecteurs d'écran ne déborde plus et le bouton « Ajouter à mon itinéraire » se raccourcit sur les petits écrans. Un test vérifie désormais l'absence de défilement horizontal à 320 px.
 
 ## [1.5.0] - 2027-08-08

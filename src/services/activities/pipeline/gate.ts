@@ -16,6 +16,26 @@ const CJK = /[\u4e00-\u9fff]/;
 const LATIN = /[a-z]/i;
 const TRANSCRIPTION = /chinois simplifi|chinese:|pinyin/i;
 
+// Zones proches d'une ville mais hors de Chine continentale : leurs lieux
+// ne se visitent pas depuis la ville (Kinmen, administree par Taiwan, est a
+// quelques kilometres de Xiamen).
+const OUTSIDE_ZONES = [
+  {
+    name: "Kinmen",
+    latMin: 24.35,
+    latMax: 24.53,
+    lngMin: 118.2,
+    lngMax: 118.5,
+  },
+];
+
+function outsideMainland({ lat, lng }: { lat: number; lng: number }): boolean {
+  return OUTSIDE_ZONES.some(
+    (z) =>
+      lat >= z.latMin && lat <= z.latMax && lng >= z.lngMin && lng <= z.lngMax,
+  );
+}
+
 function hasLatinName(text: string): boolean {
   return LATIN.test(text) && !mostlyCjk(text);
 }
@@ -28,6 +48,7 @@ export function gateCityActivities(
   const out: Activity[] = [];
   for (const raw of list) {
     if (isExcludedGenerated(raw.slug)) continue;
+    if (outsideMainland(raw.coordinates)) continue;
     // Sans nom en alphabet latin, le lieu n'a ni titre francais ni anglais
     // lisible (slug "gen--1234567") : on l'ecarte.
     if (!hasLatinName(raw.title.en) || raw.slug.startsWith("gen--")) continue;

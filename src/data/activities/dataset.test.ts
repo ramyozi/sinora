@@ -118,3 +118,13 @@ describe("fiches remplacees", () => {
     }
   });
 });
+
+describe("lieux visitables depuis la ville", () => {
+  it("n'inclut pas Kinmen, administrée par Taïwan, dans les activités de Xiamen", () => {
+    const kinmen = getAllActivities().filter(
+      ({ coordinates: { lat, lng } }) =>
+        lat >= 24.35 && lat <= 24.53 && lng >= 118.2 && lng <= 118.5,
+    );
+    expect(kinmen.map((a) => a.slug)).toEqual([]);
+  });
+});

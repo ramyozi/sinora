@@ -14,6 +14,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
+- Accueil : hero avec mosaïque de photos des villes et raccourci pour reprendre le voyage du carnet, section « Bientôt en Chine » avec les trois prochains temps forts en photo, étapes Avant / Pendant / Après reliées directement aux outils (la grille de fonctionnalités en double disparaît), thèmes d'activités en cartes photo limités aux thèmes d'au moins dix activités.
+- Cartes de destination : voile sombre sous le nom de la ville au lieu d'un dégradé clair qui délavait les photos.
 - Préparer : le hub ouvre sur un tableau de bord (compte à rebours du prochain voyage, étape du calendrier à faire ou à rattraper, avancement de la valise et du calendrier) et met en avant les trois outils interactifs. Les émojis laissent place à des icônes, les badges « Disponible » et le bloc en double avec les modules disparaissent.
 
 ### Corrigé

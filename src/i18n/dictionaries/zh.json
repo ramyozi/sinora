@@ -32,10 +32,14 @@
     "cards": {
       "next": "下一个精彩活动",
       "month": "本月中国",
-      "monthValue": "{n} 场活动",
-      "cities": "城市页面",
-      "citiesValue": "{n} 座城市",
-      "citiesNote": "当日天气与空气质量"
+      "monthValue": "{n} 场活动"
+    },
+    "resume": {
+      "label": "继续你的旅行",
+      "inDays": "{n} 天后出发",
+      "tomorrow": "明天出发",
+      "ongoing": "旅行进行中",
+      "noDates": "日期待定"
     }
   },
   "how": {
@@ -45,53 +49,65 @@
       {
         "tag": "出发前",
         "title": "准备",
-        "text": "签证、预算、应用、常用语和行李:清晰的清单和办事时间表。"
+        "text": "签证、预算、应用、常用语和行李:清晰的清单和办事时间表。",
+        "links": [
+          {
+            "icon": "luggage",
+            "href": "/preparer",
+            "title": "出发准备",
+            "text": "办事日程、行李、应用"
+          },
+          {
+            "icon": "stamp",
+            "href": "/preparer/visa",
+            "title": "签证与预算",
+            "text": "查询签证，估算花费"
+          }
+        ]
       },
       {
         "tag": "旅途中",
         "title": "出行",
-        "text": "逐日行程、当天所在城市附近的活动,以及周边的体验推荐。"
+        "text": "逐日行程、当天所在城市附近的活动,以及周边的体验推荐。",
+        "links": [
+          {
+            "icon": "calendar-days",
+            "href": "/route-planner?mode=base",
+            "title": "逐日行程",
+            "text": "城市、交通和推荐自动排好"
+          },
+          {
+            "icon": "party-popper",
+            "href": "/events",
+            "title": "活动",
+            "text": "你旅行期间的节庆"
+          },
+          {
+            "icon": "compass",
+            "href": "/activites",
+            "title": "体验",
+            "text": "按城市和兴趣筛选"
+          }
+        ]
       },
       {
         "tag": "回来后",
         "title": "留存",
-        "text": "你的旅行和笔记保存在本机的旅行手册中,下次继续使用。"
-      }
-    ]
-  },
-  "features": {
-    "title": "一站式工具",
-    "subtitle": "顺利游中国所需的工具,无需注册。",
-    "items": [
-      {
-        "icon": "calendar-days",
-        "title": "逐日行程",
-        "text": "以一座城市为基地设定探索半径,或串联多站:日程、交通和推荐自动排好。"
-      },
-      {
-        "icon": "party-popper",
-        "title": "活动日历",
-        "text": "节庆、花期、假日和大型活动,可按日期、区域和类型筛选。未确认的日期会标注。"
-      },
-      {
-        "icon": "compass",
-        "title": "体验活动",
-        "text": "数百项体验按城市和兴趣分类,附时长、预算和最佳时间。"
-      },
-      {
-        "icon": "map",
-        "title": "城市页面",
-        "text": "每座城市的当日天气与空气质量、地图、必去景点和实用信息。"
-      },
-      {
-        "icon": "luggage",
-        "title": "出发准备",
-        "text": "签证、预算、应用、常用语、安全和行李,并附出发前的办事时间表。"
-      },
-      {
-        "icon": "calendar-arrow-down",
-        "title": "导出到日历",
-        "text": "一键将行程导入 Google 日历、Apple 日历或 Outlook,使用中国时间。"
+        "text": "你的旅行和笔记保存在本机的旅行手册中,下次继续使用。",
+        "links": [
+          {
+            "icon": "notebook",
+            "href": "/journal",
+            "title": "旅行手册",
+            "text": "行程、笔记和花销保存在本机"
+          },
+          {
+            "icon": "calendar-arrow-down",
+            "href": "/journal",
+            "title": "导出日历",
+            "text": "Google、Apple 日历、Outlook"
+          }
+        ]
       }
     ]
   },
@@ -1597,8 +1613,9 @@
   },
   "themes": {
     "title": "这次旅行想做什么?",
-    "subtitle": "从一个主题出发,Sinora 为你列出相应的体验。",
-    "count": "{n} 项体验"
+    "subtitle": "内容最丰富的主题，各附精选体验。",
+    "count": "{n} 项体验",
+    "explore": "查看体验"
   },
   "legal": {
     "about": {
@@ -1697,6 +1714,13 @@
       "update": "更新",
       "failed": "有 {n} 项未能保存。",
       "unsupported": "此浏览器不支持离线查看。"
+    }
+  },
+  "home": {
+    "upcoming": {
+      "title": "中国近期活动",
+      "subtitle": "接下来的精彩活动，可安排进你的行程。",
+      "all": "全部活动"
     }
   }
 }

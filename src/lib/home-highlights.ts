@@ -51,3 +51,36 @@ export function upcomingEventCount(
 ): number {
   return events.filter((e) => e.occurrences.some((o) => o.end >= today)).length;
 }
+
+/**
+ * Prochains temps forts pour la page d'accueil : occurrences en cours ou qui
+ * commencent dans `horizonDays` jours, un seul créneau par événement, triées
+ * par date de début. Les événements de toute une saison sont écartés.
+ */
+export function upcomingHighlights(
+  events: SinoraEvent[],
+  today: string,
+  limit = 3,
+  horizonDays = 120,
+): Highlight[] {
+  const end = new Date(`${today}T00:00:00Z`);
+  end.setUTCDate(end.getUTCDate() + horizonDays);
+  const horizon = end.toISOString().slice(0, 10);
+  const picks: Highlight[] = [];
+  for (const event of events) {
+    const occurrence = event.occurrences
+      .filter((o) => o.end >= today && o.start <= horizon)
+      .filter(
+        (o) => (Date.parse(o.end) - Date.parse(o.start)) / 86_400_000 <= 62,
+      )
+      .sort((a, b) => a.start.localeCompare(b.start))[0];
+    if (occurrence) picks.push({ event, occurrence });
+  }
+  return picks
+    .sort(
+      (a, b) =>
+        a.occurrence.start.localeCompare(b.occurrence.start) ||
+        (b.event.popularityScore ?? 0) - (a.event.popularityScore ?? 0),
+    )
+    .slice(0, limit);
+}

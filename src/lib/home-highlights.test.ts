@@ -3,6 +3,7 @@ import type { SinoraEvent } from "@/data/events";
 import {
   eventsInMonth,
   nextHighlight,
+  upcomingHighlights,
   upcomingEventCount,
 } from "./home-highlights";
 
@@ -59,5 +60,24 @@ describe("compteurs", () => {
 
   it("compte les evenements a venir", () => {
     expect(upcomingEventCount(events, "2027-01-10")).toBe(3);
+  });
+});
+
+describe("upcomingHighlights", () => {
+  it("trie par date et écarte les événements de saison et lointains", () => {
+    const slugs = upcomingHighlights(events, "2027-01-10").map(
+      (h) => h.event.slug,
+    );
+    expect(slugs).toEqual(["marathon", "lanternes"]);
+  });
+
+  it("garde un événement en cours", () => {
+    expect(
+      upcomingHighlights(events, "2027-02-10").map((h) => h.event.slug),
+    ).toEqual(["lanternes", "lointain"]);
+  });
+
+  it("respecte la limite", () => {
+    expect(upcomingHighlights(events, "2027-01-10", 1)).toHaveLength(1);
   });
 });

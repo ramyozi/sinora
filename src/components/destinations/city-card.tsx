@@ -43,14 +43,18 @@ export function CityCard({
             />
             <div
               aria-hidden
-              className="from-background via-background/40 absolute inset-0 bg-gradient-to-t to-transparent"
+              className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent"
             />
           </>
         )}
         <span className="bg-background/80 text-muted absolute top-4 right-4 rounded-full px-2.5 py-1 text-xs font-medium backdrop-blur">
           {dict.labels.regions[city.region]}
         </span>
-        <h2 className="text-foreground text-2xl font-semibold tracking-tight drop-shadow">
+        <h2
+          className={`text-2xl font-semibold tracking-tight drop-shadow ${
+            image ? "relative text-white" : "text-foreground"
+          }`}
+        >
           {city.name[locale]}
         </h2>
       </div>

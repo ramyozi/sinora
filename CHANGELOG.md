@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.0.0] - 2027-09-18
+
 ### Ajouté
 
 - Interface 2.0 en bêta : chacun choisit de l'essayer depuis un bandeau sous l'en-tête, le pied de page ou un lien `?ui=beta`, et revient à l'interface actuelle d'un clic depuis le menu. Le choix est mémorisé. La bêta a son propre habillage, en clair comme en sombre : en-tête, onglets en bas de l'écran sur mobile, menu complet.
@@ -372,7 +374,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.9.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/ramyozi/sinora/compare/v1.9.0...v2.0.0
 [1.9.0]: https://github.com/ramyozi/sinora/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/ramyozi/sinora/compare/v1.7.1...v1.8.0
 [1.7.1]: https://github.com/ramyozi/sinora/compare/v1.7.0...v1.7.1

@@ -5,6 +5,11 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Événements pour des mois encore vides : défilé de nuit du Nouvel An chinois (Hong Kong, février), lanternes de la Mi-Automne du parc culturel (Canton, septembre), pruniers de Xiangxuehai et salon floral du mont Shangfang (Suzhou, février et avril). Suzhou passe à 11 mois couverts, Canton et Hong Kong à 10.
+- Fêtes agricoles des rizières de Longji (Guilin, mai et juin).
+
 ## [1.1.0] - 2027-06-01
 
 Mises à jour de fond, sans changement visible pour la plupart des visiteurs. Seule perte : les rares appareils sans WebGL2 n'affichent plus les cartes, que MapLibre 6 ne sait plus dessiner sans lui ; un message l'explique et le reste de la page fonctionne. Embarque aussi les événements de la 1.0.1.

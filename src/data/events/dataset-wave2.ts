@@ -1499,4 +1499,187 @@ export const eventsWave2: SinoraEvent[] = [
       lastUpdated: "2027-05-15",
     },
   ),
+
+  // Quatrième passe (#262) : Hong Kong Tourism Board et RTHK (défilé du
+  // 17 février 2026), Dayoo (灯会 du parc culturel, 58e édition, 25
+  // septembre au 7 octobre 2026), Yangtse Evening Post (香雪海, février
+  // 2026), The Paper (苏州花展, 20 mars au 20 avril 2026).
+  wave2(
+    "hk-cny-night-parade",
+    "hong-kong",
+    "festival",
+    {
+      fr: "Défilé de nuit du Nouvel An chinois",
+      en: "Chinese New Year Night Parade",
+      zh: "新春国际汇演之夜",
+    },
+    {
+      fr: "Le soir du premier jour de l'année lunaire, chars illuminés et troupes du monde entier défilent à Tsim Sha Tsui ; le lendemain, feu d'artifice sur le port Victoria.",
+      en: "On the evening of the first day of the lunar year, lit floats and troupes from around the world parade through Tsim Sha Tsui; fireworks follow over Victoria Harbour the next night.",
+      zh: "农历正月初一晚,花车与世界各地表演团体巡游尖沙咀;初二晚维多利亚港燃放烟花。",
+    },
+    [on("2026-02-17", "2026-02-18"), est("2027-02-06", "2027-02-07")],
+    {
+      venue: { fr: "Tsim Sha Tsui", en: "Tsim Sha Tsui", zh: "尖沙咀" },
+      crowd: "dense",
+      eventPriority: "medium",
+      travelImpact: "none",
+      recommendedStayExtensionDays: 0,
+      wikiTitle: "Tsim Sha Tsui",
+      niche: ["tradition"],
+      isVerified: true,
+      popularityScore: 65,
+      lastUpdated: "2027-06-07",
+      practicalTips: [
+        {
+          fr: "Places gratuites le long de Canton Road, Haiphong Road et Nathan Road : arriver tôt. Les rues sont fermées à la circulation en soirée.",
+          en: "Free viewing along Canton Road, Haiphong Road and Nathan Road: arrive early. Streets close to traffic in the evening.",
+          zh: "广东道、海防道、弥敦道沿线可免费观看,宜提早到场;当晚相关道路封闭。",
+        },
+      ],
+    },
+  ),
+  wave2(
+    "guangzhou-cultural-park-mid-autumn-lanterns",
+    "guangzhou",
+    "festival",
+    {
+      fr: "Lanternes de la Mi-Automne du parc culturel",
+      en: "Cultural Park Mid-Autumn lantern fair",
+      zh: "广州文化公园中秋灯会",
+    },
+    {
+      fr: "Créée en 1956, la plus ancienne fête des lanternes de Canton expose chaque soir de grandes lanternes faites main, dans le style cantonais, autour de la Mi-Automne ; entrée libre.",
+      en: "Founded in 1956, Guangzhou's oldest lantern fair shows large handmade Cantonese-style lanterns every evening around Mid-Autumn; free entry.",
+      zh: "创办于1956年,是广州历史最悠久的中秋灯会,中秋前后每晚免费展出岭南风格的大型彩灯。",
+    },
+    [on("2026-09-25", "2026-10-07"), est("2027-09-12", "2027-10-07")],
+    {
+      venue: {
+        fr: "Parc culturel, Liwan",
+        en: "Cultural Park, Liwan",
+        zh: "荔湾文化公园",
+      },
+      crowd: "dense",
+      eventPriority: "low",
+      travelImpact: "none",
+      recommendedStayExtensionDays: 0,
+      wikiTitle: "Mid-Autumn Festival",
+      niche: ["tradition", "photography"],
+      isVerified: true,
+      popularityScore: 45,
+      lastUpdated: "2027-06-07",
+    },
+  ),
+  wave2(
+    "suzhou-xiangxuehai-plum",
+    "suzhou",
+    "festival",
+    {
+      fr: "Pruniers en fleur de Xiangxuehai",
+      en: "Xiangxuehai plum blossoms",
+      zh: "光福香雪海梅花季",
+    },
+    {
+      fr: "À Guangfu, au bord du lac Tai, l'un des quatre grands sites de prunus de Chine, où venaient déjà les empereurs Kangxi et Qianlong : une vingtaine de variétés fleurissent de fin janvier à début mars.",
+      en: "At Guangfu on Lake Tai, one of China's four great plum-blossom sites, once visited by the Kangxi and Qianlong emperors: some twenty varieties bloom from late January to early March.",
+      zh: "太湖边的光福香雪海为全国四大赏梅胜地之一,康熙、乾隆曾在此赏梅,二十余种梅花一月下旬至三月初次第开放。",
+    },
+    [on("2026-02-01", "2026-03-05"), est("2027-02-01", "2027-03-05")],
+    {
+      venue: {
+        fr: "Xiangxuehai, Guangfu",
+        en: "Xiangxuehai, Guangfu",
+        zh: "光福香雪海",
+      },
+      crowd: "modere",
+      eventPriority: "low",
+      travelImpact: "detour",
+      recommendedStayExtensionDays: 0,
+      wikiTitle: "Prunus mume",
+      niche: ["nature", "photography"],
+      isVerified: true,
+      popularityScore: 40,
+      lastUpdated: "2027-06-07",
+    },
+  ),
+  wave2(
+    "suzhou-flower-show",
+    "suzhou",
+    "festival",
+    {
+      fr: "Salon floral de Suzhou au mont Shangfang",
+      en: "Suzhou Flower Show at Shangfang Hill",
+      zh: "苏州花展(上方山)",
+    },
+    {
+      fr: "Un mois de floraisons au jardin botanique du mont Shangfang : tulipes, cerisiers, jardins de créateurs et bassin de nymphéas façon Monet.",
+      en: "A month of spring blooms at the Shangfang Hill botanical garden: tulips, cherry trees, designer gardens and a Monet-style water-lily pond.",
+      zh: "上方山国家森林公园(苏州市植物园)为期一个月的春季花展,有郁金香、樱花、设计师花园和莫奈风格的睡莲景观。",
+    },
+    [on("2026-03-20", "2026-04-20"), est("2027-03-20", "2027-04-20")],
+    {
+      venue: {
+        fr: "Mont Shangfang, jardin botanique de Suzhou",
+        en: "Shangfang Hill, Suzhou Botanical Garden",
+        zh: "上方山苏州市植物园",
+      },
+      crowd: "modere",
+      eventPriority: "low",
+      travelImpact: "none",
+      recommendedStayExtensionDays: 0,
+      wikiTitle: "Suzhou",
+      niche: ["nature", "photography"],
+      isVerified: true,
+      popularityScore: 32,
+      lastUpdated: "2027-06-07",
+    },
+  ),
+
+  // Rizières de Longji : China News (开耕节, 2 mai 2026 ; 梳秧节, 19 et
+  // 20 juin 2026), Xinhua (fêtes agricoles tenues chaque année).
+  wave2(
+    "guilin-longji-terrace-festivals",
+    "guilin",
+    "festival",
+    {
+      fr: "Fêtes agricoles des rizières de Longji",
+      en: "Longji rice terrace farming festivals",
+      zh: "龙脊梯田开耕节与梳秧节",
+    },
+    {
+      fr: "Dans les rizières en terrasses de Longsheng, les villages zhuang ouvrent la saison début mai par la fête du labour (douze gestes agricoles traditionnels), puis fêtent le repiquage en juin, avec défilé et feu de torches le soir.",
+      en: "In Longsheng's terraced paddies, Zhuang villages open the season in early May with the ploughing festival (twelve traditional farm tasks), then celebrate transplanting in June with a parade and an evening torch show.",
+      zh: "龙胜龙脊梯田的壮族村寨五月初举行开耕节,展示十二道传统农事;六月梳秧节有抬秧母巡游和夜间火把表演。",
+    },
+    [
+      on("2026-05-02", "2026-05-02"),
+      on("2026-06-19", "2026-06-20"),
+      est("2027-05-02", "2027-05-02"),
+      est("2027-06-19", "2027-06-20"),
+    ],
+    {
+      venue: {
+        fr: "Rizières de Longji, Longsheng",
+        en: "Longji Rice Terraces, Longsheng",
+        zh: "龙胜龙脊梯田",
+      },
+      crowd: "modere",
+      eventPriority: "low",
+      travelImpact: "detour",
+      recommendedStayExtensionDays: 1,
+      wikiTitle: "Longji Rice Terraces",
+      niche: ["tradition", "nature", "photography"],
+      isVerified: true,
+      popularityScore: 40,
+      lastUpdated: "2027-06-07",
+      practicalTips: [
+        {
+          fr: "Environ deux heures de route depuis Guilin ; dormir sur place à Ping'an ou Dazhai pour voir les terrasses au lever du jour.",
+          en: "About two hours by road from Guilin; stay overnight in Ping'an or Dazhai to see the terraces at sunrise.",
+          zh: "从桂林驱车约两小时;建议住在平安寨或大寨,清晨看梯田。",
+        },
+      ],
+    },
+  ),
 ];

@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Modifié
+
+- Mobile : les cartes d'événements et d'activités deviennent horizontales et compactes sur téléphone (vignette à gauche, titre, dates et ville). Une page d'événements passe de 16 à 7 écrans de haut, une page d'activités de 14 à 6. Rien ne change à partir de la tablette.
+
 ### Corrigé
 
 - Mobile : les pages ville ne défilent plus en largeur. Le graphique climat tient dans l'écran d'un téléphone, le tableau lu par les lecteurs d'écran ne déborde plus et le bouton « Ajouter à mon itinéraire » se raccourcit sur les petits écrans. Un test vérifie désormais l'absence de défilement horizontal à 320 px.

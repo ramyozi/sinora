@@ -70,6 +70,8 @@ export interface SinoraEvent {
   imageUrl?: string;
   /** Auteur et licence de la photo `imageUrl`, quand on les connaît. */
   imageCredit?: string;
+  /** `imageUrl` montre le même sujet ailleurs, pas cet événement. */
+  imageIllustration?: boolean;
   /**
    * `false` quand l'image de l'article Wikipédia ne montre pas l'événement
    * (carte, satellite, mauvaise saison) : on passe à la photo de la ville.

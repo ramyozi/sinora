@@ -1,0 +1,256 @@
+{
+  "datong-lantern": [
+    "Datong lanterns city wall",
+    "大同 灯会",
+    "大同古城墙 花灯"
+  ],
+  "shanghai-tech-summit": [
+    "World Artificial Intelligence Conference Shanghai",
+    "世界人工智能大会"
+  ],
+  "beijing-longqing-gorge-ice-lantern": [
+    "Longqing Gorge ice lantern",
+    "龙庆峡 冰灯",
+    "Longqing Gorge winter ice"
+  ],
+  "beijing-fragrant-hills-red-leaves": [
+    "Fragrant Hills autumn red leaves",
+    "香山 红叶",
+    "Xiangshan Park autumn"
+  ],
+  "xian-beer-music-carnival": ["Xi'an beer festival", "西安 啤酒节"],
+  "chengdu-open-tennis": ["Chengdu Open tennis", "成都网球公开赛"],
+  "chengdu-ginkgo-season": [
+    "Chengdu ginkgo autumn",
+    "成都 银杏",
+    "ginkgo street Chengdu"
+  ],
+  "tianjin-happy-valley-ice-snow": [
+    "Tianjin Happy Valley snow",
+    "天津欢乐谷 冰雪"
+  ],
+  "chongqing-womens-half-marathon": [
+    "Chongqing half marathon runners",
+    "重庆 半程马拉松"
+  ],
+  "chongqing-urban-art-festival": [
+    "Chongqing graffiti street art",
+    "重庆 涂鸦 艺术"
+  ],
+  "chongqing-wushan-red-leaves": [
+    "Wushan red leaves Three Gorges",
+    "巫山 红叶",
+    "Three Gorges autumn red leaves"
+  ],
+  "tianjin-beer-festival": ["Tianjin beer festival", "天津 啤酒节"],
+  "harbin-beer-festival": [
+    "Harbin beer festival",
+    "哈尔滨 啤酒节",
+    "Harbin beer"
+  ],
+  "hk-stanley-dragon-boat": ["Stanley dragon boat race", "赤柱 龙舟"],
+  "suzhou-jinji-lake-half-marathon": [
+    "Suzhou Jinji Lake half marathon",
+    "金鸡湖 马拉松"
+  ],
+  "suzhou-dragon-boat-jinji": [
+    "Jinji Lake dragon boat",
+    "金鸡湖 龙舟",
+    "Suzhou dragon boat race"
+  ],
+  "guilin-half-marathon": ["Guilin marathon runners", "桂林 马拉松"],
+  "guilin-sanyuesan": [
+    "Zhuang Sanyuesan festival",
+    "壮族三月三",
+    "Zhuang people festival Guangxi"
+  ],
+  "guilin-marathon": ["Guilin marathon runners", "桂林 马拉松"],
+  "xiamen-golden-rooster-film-festival": [
+    "Golden Rooster Awards ceremony",
+    "金鸡百花电影节",
+    "Golden Rooster and Hundred Flowers Film Festival"
+  ],
+  "harbin-river-thaw-week": [
+    "Songhua River ice breaking spring",
+    "松花江 开江",
+    "Songhua River ice floes"
+  ],
+  "nanjing-forest-music": ["Nanjing Forest Music Festival", "南京森林音乐会"],
+  "suzhou-flower-show": [
+    "Shangfang Mountain tulips",
+    "上方山 花展",
+    "Shangfangshan Suzhou flowers"
+  ],
+  "zhuhai-airshow-china": [
+    "Airshow China Zhuhai",
+    "珠海航展",
+    "Zhuhai airshow aircraft"
+  ],
+  "changsha-yuelu-autumn": [
+    "Yuelu Mountain autumn maple",
+    "岳麓山 红叶",
+    "Aiwan Pavilion autumn"
+  ],
+  "lanzhou-anning-peach-blossoms": [
+    "Lanzhou peach blossoms",
+    "安宁 桃花",
+    "兰州 桃花"
+  ],
+  "fuzhou-sanfang-lanterns": [
+    "Sanfang Qixiang lanterns",
+    "三坊七巷 灯会",
+    "三坊七巷 花灯"
+  ],
+  "kunming-black-headed-gulls": [
+    "Kunming black-headed gulls",
+    "滇池 红嘴鸥",
+    "Dianchi gulls"
+  ],
+  "kunming-yuantong-blossoms": [
+    "Yuantong Temple cherry blossoms",
+    "圆通山 樱花",
+    "Kunming cherry blossom"
+  ],
+  "kunming-wild-mushroom-season": [
+    "Yunnan wild mushrooms market",
+    "野生菌 昆明",
+    "Kunming mushroom market"
+  ],
+  "kashgar-apricot-blossoms": [
+    "Xinjiang apricot blossoms",
+    "新疆 杏花",
+    "喀什 杏花"
+  ],
+  "datong-yunzhou-daylilies": [
+    "Datong daylily fields",
+    "云州 黄花",
+    "大同 黄花菜"
+  ],
+  "huangshan-winter-rime": [
+    "Huangshan snow",
+    "黄山 雪景",
+    "黄山 雾凇",
+    "Huangshan winter"
+  ],
+  "dunhuang-li-guang-apricots": [
+    "Li Guang apricot Dunhuang",
+    "李广杏",
+    "Dunhuang apricots"
+  ],
+  "zhangjiajie-baishou-dance": [
+    "Tujia hand-waving dance",
+    "土家族 摆手舞",
+    "Tujia people dance"
+  ],
+  "zhangjiajie-winter-snow": [
+    "Tianmen Mountain snow",
+    "天门山 雪",
+    "Zhangjiajie snow"
+  ],
+  "wuzhou-liubao-tea": ["Liubao tea", "六堡茶", "Liubao tea plantation"],
+  "foshan-spring-flower-fair": [
+    "Foshan flower market Spring Festival",
+    "佛山 花市",
+    "Guangdong flower fair Chinese New Year"
+  ],
+  "zhuhai-spring-flower-fair": [
+    "Zhuhai flower market",
+    "珠海 花市",
+    "Guangdong flower fair Chinese New Year"
+  ],
+  "changsha-liuyang-fireworks": ["Liuyang fireworks", "浏阳 烟花", "浏阳 花炮"],
+  "chengde-autumn-colors": [
+    "Chengde autumn",
+    "承德 秋色",
+    "Chengde Eight Outer Temples autumn"
+  ],
+  "dalian-acacia-festival": [
+    "Dalian acacia blossom",
+    "大连 槐花",
+    "Robinia blossom Dalian"
+  ],
+  "hohhot-xilamuren-summer": [
+    "Xilamuren grassland",
+    "希拉穆仁 草原",
+    "Inner Mongolia grassland summer yurts"
+  ],
+  "hohhot-marathon": ["Hohhot marathon", "呼和浩特 马拉松"],
+  "urumqi-ski-season": [
+    "Xinjiang ski resort",
+    "乌鲁木齐 滑雪",
+    "Tianshan snow skiing"
+  ],
+  "yinchuan-helan-wine-harvest": [
+    "Helan Mountain vineyard",
+    "贺兰山 葡萄园",
+    "Ningxia winery vineyard"
+  ],
+  "nanchang-poyang-birds": [
+    "Poyang Lake cranes",
+    "鄱阳湖 候鸟",
+    "Poyang Lake migratory birds"
+  ],
+  "nanchang-wanshou-temple-fair": [
+    "Xishan Wanshou Palace",
+    "西山万寿宫",
+    "万寿宫 庙会"
+  ],
+  "fuzhou-jasmine-season": [
+    "Fuzhou jasmine",
+    "福州 茉莉花",
+    "jasmine tea flowers Fujian"
+  ],
+  "fuzhou-lychee-season": [
+    "Fuzhou lychee",
+    "福州 荔枝",
+    "lychee tree fruit Fujian"
+  ],
+  "jiuzhaigou-winter-ice": [
+    "Jiuzhaigou winter",
+    "九寨沟 冰瀑",
+    "九寨沟 冬季",
+    "Jiuzhaigou snow"
+  ],
+  "yangshuo-osmanthus": [
+    "Guilin osmanthus",
+    "桂林 桂花",
+    "osmanthus tree blossom"
+  ],
+  "yangshuo-li-river-dragon-boats": [
+    "Li River dragon boat",
+    "漓江 龙舟",
+    "Guilin dragon boat race"
+  ],
+  "beijing-marathon": ["Beijing Marathon runners", "北京马拉松 选手"],
+  "dalian-international-marathon": ["Dalian marathon", "大连马拉松"],
+  "chengdu-marathon": ["Chengdu marathon", "成都马拉松"],
+  "tianjin-marathon": ["Tianjin marathon", "天津马拉松"],
+  "chongqing-marathon": ["Chongqing marathon", "重庆马拉松"],
+  "harbin-marathon": ["Harbin marathon", "哈尔滨马拉松"],
+  "hangzhou-womens-half-marathon": [
+    "Hangzhou half marathon",
+    "杭州 半程马拉松"
+  ],
+  "hangzhou-xianghu-half-marathon": [
+    "Xianghu half marathon",
+    "湘湖 半程马拉松"
+  ],
+  "nanjing-xianlin-half-marathon": ["Nanjing half marathon", "仙林 半程马拉松"],
+  "nanjing-marathon": ["Nanjing marathon", "南京马拉松"],
+  "shenzhen-marathon": ["Shenzhen marathon", "深圳马拉松"],
+  "shenzhen-nanshan-half-marathon": [
+    "Shenzhen Nanshan half marathon",
+    "南山 半程马拉松"
+  ],
+  "lanzhou-marathon": ["Lanzhou marathon", "兰州马拉松"],
+  "nanchang-marathon": ["Nanchang marathon", "南昌马拉松"],
+  "fuzhou-marathon": ["Fuzhou marathon", "福州马拉松"],
+  "taiyuan-marathon": ["Taiyuan marathon", "太原马拉松"],
+  "hefei-marathon": ["Hefei marathon", "合肥马拉松"],
+  "xiangyang-marathon": ["Xiangyang marathon", "襄阳马拉松"],
+  "dunhuang-marathon": ["Dunhuang marathon", "敦煌 马拉松"],
+  "qingdao-marathon": ["Qingdao marathon", "青岛马拉松"],
+  "wuhan-marathon": ["Wuhan marathon", "武汉马拉松"],
+  "zhengzhou-marathon": ["Zhengzhou marathon", "郑州马拉松"],
+  "nanning-marathon": ["Nanning marathon", "南宁马拉松"]
+}

@@ -178,6 +178,7 @@
     },
     "detail": {
       "backToList": "All events",
+      "illustrationNote": "Illustrative photo: it shows this kind of event, not this one.",
       "nextDate": "Next edition",
       "popularity": "Popularity",
       "about": "About",

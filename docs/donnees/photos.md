@@ -49,11 +49,20 @@ Une photo Flickr ne peut pas être affichée depuis Flickr : le site est bloqué
 
 ### Événements
 
-1. Mode `events`. Il ne traite que les événements encore sans photo propre : on peut le relancer sans risque.
+1. Mode `events`. Il traite les événements encore sans photo propre qui prennent la photo de leur ville, et ceux listés dans `scripts/photos/event-photo-subjects.json`. Ce fichier sert quand la photo actuelle (Wikipédia, jeu de données ou ville) montre le lieu sans le sujet, ou à la mauvaise saison : chaque événement y reçoit des recherches qui décrivent ce qu'on veut voir (`黄山 雪景`, « Songhua River ice floes », « Harbin marathon »...). Elles passent avant les autres, sur Commons comme sur Openverse. On peut relancer sans risque.
 2. Ouvrir les planches `sheets/lot-NN.jpg` : une ligne par événement, six photos au plus. La correspondance ligne et événement est dans `event-photos-sheets.json`.
-3. Garder une photo si elle montre l'événement lui-même, ou son lieu dans la bonne ville. Écarter une autre ville, une autre fête, une mauvaise saison, des gros plans de personnes, une marque en avant.
+3. Garder une photo si elle montre l'événement lui-même, ou son sujet à la bonne saison (la montagne enneigée pour le givre, les arbres en fleurs pour une floraison, des coureurs pour un marathon). Le lieu seul ne suffit que pour une fête qui n'a pas d'image propre à elle. Écarter une autre ville, une autre fête, une mauvaise saison, des gros plans de personnes, une marque en avant.
 4. Ajouter l'entrée dans `src/data/events/photos.json` : `url` au format `Special:FilePath`, `page`, `license`, `artist`.
 5. Quand je reprends la photo d'un lieu du catalogue, je laisse `license` et `artist` vides, je relance le mode `events` avec `none` dans **slugs**, et je reporte `event-photos-credits.json`.
+
+#### Photos d'illustration
+
+Quand aucune photo libre ne montre l'événement, une photo du même sujet prise ailleurs vaut mieux qu'une vue de la ville ou du lieu à la mauvaise saison : des coureurs pour un marathon, des pêchers en fleurs pour une floraison, des lanternes pour une fête des lanternes.
+
+- Les photos par thème sont dans `src/data/events/illustrations.json` (`course`, `lanternes`, `glace`, `neige`, `pechers`, `feuilles-rouges`, `bateaux-dragons`...), le thème de chaque événement dans `src/data/events/illustrations.ts`.
+- Une photo propre de `photos.json` passe toujours avant.
+- La fiche affiche « Photo d'illustration : elle montre ce type de fête, pas cet événement ».
+- Pour une nouvelle photo de thème, laisser `license` et `artist` vides, lancer le mode `events` avec `none` dans **slugs**, et reporter les clés `illustration:<thème>:<rang>` de `event-photos-credits.json`.
 
 `photos.test.ts` vérifie que chaque photo vise un événement existant et porte un crédit. La fiche de l'événement affiche l'auteur et la licence sur la photo.
 

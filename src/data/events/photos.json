@@ -304,5 +304,65 @@
     "page": "https://commons.wikimedia.org/wiki/File:Dali_2007_182.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "G41rn8"
+  },
+  "beijing-fragrant-hills-red-leaves": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8C%97%E4%BA%AC%EF%BC%8C%E9%A6%99%E5%B1%B1%E7%BA%A2%E5%8F%B6_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%EF%BC%8C%E9%A6%99%E5%B1%B1%E7%BA%A2%E5%8F%B6_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "zengsx"
+  },
+  "changsha-yuelu-autumn": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%88%B1%E6%99%9A%E4%BA%AD%28%E7%A7%8B-%E6%AD%A3%E9%9D%A2%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%88%B1%E6%99%9A%E4%BA%AD(%E7%A7%8B-%E6%AD%A3%E9%9D%A2).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Junchong"
+  },
+  "hk-stanley-dragon-boat": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon_Boat_Races_Stanley_HK_b.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dragon_Boat_Races_Stanley_HK_b.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "UJIMAIJIM"
+  },
+  "hohhot-xilamuren-summer": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B8%8C%E6%8B%89%E7%A9%86%E4%BB%81%E8%8D%89%E5%8E%9F_%E4%BF%9D%E6%8A%A4%E5%8C%BA_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%B8%8C%E6%8B%89%E7%A9%86%E4%BB%81%E8%8D%89%E5%8E%9F_%E4%BF%9D%E6%8A%A4%E5%8C%BA_-_panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nyx Ning"
+  },
+  "huangshan-winter-rime": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/China_Post%27s_Delivery_staff_walking_on_Huangshan_Mountain%2C_China.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:China_Post%27s_Delivery_staff_walking_on_Huangshan_Mountain,_China.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "HCCB3947"
+  },
+  "kunming-black-headed-gulls": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Black_Headed_Gull_In_Kunming_China_%28102447763%29.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Headed_Gull_In_Kunming_China_(102447763).jpeg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Charrine Liu"
+  },
+  "kunming-wild-mushroom-season": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/2010-08-23_Boletus_sinicus_100594.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2010-08-23_Boletus_sinicus_100594.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Ryane Snow (Mushroom Observer)"
+  },
+  "nanchang-poyang-birds": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Siberian_Crane_%2815852227496%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Siberian_Crane_(15852227496).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Alastair Rae from London, United Kingdom"
+  },
+  "urumqi-ski-season": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%8E%BF_China_Xinjiang_Urumqi_County%2C_China_Xinjiang_-_panoramio_%2812%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%8E%BF_China_Xinjiang_Urumqi_County,_China_Xinjiang_-_panoramio_(12).jpg",
+    "license": "CC BY 3.0",
+    "artist": "罗布泊"
+  },
+  "zhuhai-airshow-china": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/WZ-7_at_Airshow_China_Zhuhai_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WZ-7_at_Airshow_China_Zhuhai_2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Infinty 0"
   }
 }

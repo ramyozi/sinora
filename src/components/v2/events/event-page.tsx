@@ -166,6 +166,7 @@ export function V2EventPage({
     <article className="pb-8">
       <PhotoHero
         image={cover}
+        caption={event.imageIllustration ? d.illustrationNote : undefined}
         credit={
           event.imageCredit && event.imageUrl
             ? { text: event.imageCredit, href: commonsPage(event.imageUrl) }

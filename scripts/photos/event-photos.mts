@@ -33,14 +33,27 @@ if (!out) throw new Error("Usage : event-photos.mts <sortie.json> [slug ...]");
 const only = new Set(process.argv.slice(3));
 
 const cityName = new Map(getAllCities().map((c) => [c.slug, c.name]));
+// Événements dont la photo actuelle (Wikipédia, jeu de données ou ville)
+// montre le lieu sans le sujet, ou à la mauvaise saison : on les cherche
+// aussi, avec des requêtes qui décrivent le sujet (neige, fleurs, coureurs...).
+const subjects = JSON.parse(
+  readFileSync("scripts/photos/event-photo-subjects.json", "utf8"),
+) as Record<string, string[]>;
+const own = new Set(
+  Object.keys(
+    JSON.parse(readFileSync("src/data/events/photos.json", "utf8")) as object,
+  ),
+);
 const targets = events.filter(
   (e) =>
     !e.edition &&
-    !e.imageUrl &&
-    e.wikiImage === false &&
+    !own.has(e.slug) &&
+    ((!e.imageUrl && e.wikiImage === false) || e.slug in subjects) &&
     (only.size === 0 || only.has(e.slug)),
 );
-console.log(`${targets.length} événements sans photo propre`);
+console.log(
+  `${targets.length} événements à chercher, dont ${targets.filter((e) => e.slug in subjects).length} avec un sujet décrit`,
+);
 
 async function search(q: string): Promise<string[]> {
   const json = await mediawiki<SearchResponse>("commons.wikimedia.org", {
@@ -59,7 +72,9 @@ async function search(q: string): Promise<string[]> {
 const found = new Map<string, { title: string; query: string }[]>();
 for (const e of targets) {
   const city = cityName.get(e.citySlug);
+  const hints = subjects[e.slug] ?? [];
   const queries = [
+    ...hints,
     e.title.en,
     e.title.zh,
     e.venue?.en && city ? `${e.venue.en} ${city.en}` : "",
@@ -75,21 +90,23 @@ for (const e of targets) {
     }
     if (picks.length >= 12) break;
   }
-  const openQueries = [
-    e.title.en,
-    e.venue?.en && city ? `${e.venue.en} ${city.en}` : "",
-  ].filter(Boolean);
+  const openQueries = hints.length
+    ? hints
+    : [
+        e.title.en,
+        e.venue?.en && city ? `${e.venue.en} ${city.en}` : "",
+      ].filter(Boolean);
   // En tête : la recherche Commons a déjà été relue lors des passes
   // précédentes, les trouvailles d'Openverse sont les nouveautés.
   const fresh: typeof picks = [];
-  // Le lieu n'est cherché que si le titre ne donne rien : un appel de moins.
+  // Sans sujet décrit, le lieu n'est cherché que si le titre ne donne rien.
   for (const q of openQueries) {
     for (const f of (await openverseSearch(q, 1)).values()) {
       const title = commonsTitle(f.url);
       if (title && isPhotoUrl(title) && !fresh.some((p) => p.title === title))
         fresh.push({ title, query: `openverse: ${q}` });
     }
-    if (fresh.length) break;
+    if (fresh.length && !hints.length) break;
   }
   picks.splice(
     0,
@@ -152,7 +169,17 @@ writeFileSync(
 const kept = JSON.parse(
   readFileSync("src/data/events/photos.json", "utf8"),
 ) as Record<string, { page: string; license?: string }>;
-const missing = Object.entries(kept).filter(([, p]) => !p.license);
+// Les photos d'illustration (src/data/events/illustrations.json) aussi,
+// sous la clé « illustration:<thème>:<rang> ».
+const illustrations = JSON.parse(
+  readFileSync("src/data/events/illustrations.json", "utf8"),
+) as Record<string, { page: string; license?: string }[]>;
+const missing = [
+  ...Object.entries(kept),
+  ...Object.entries(illustrations).flatMap(([theme, pool]) =>
+    pool.map((p, i) => [`illustration:${theme}:${i}`, p] as const),
+  ),
+].filter(([, p]) => !p.license);
 // Commons renvoie les titres avec des espaces, pas des soulignés.
 const fileTitle = (page: string) =>
   decodeURIComponent(page.split("/wiki/")[1]).replace(/_/g, " ");

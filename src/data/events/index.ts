@@ -1,5 +1,6 @@
 import { events as core } from "./dataset";
 import eventPhotos from "./photos.json";
+import { illustrationForEvent } from "./illustrations";
 import { eventsAdditions } from "./dataset-additions";
 import { eventsSeasonal } from "./dataset-seasonal";
 import { eventsWave2 } from "./dataset-wave2";
@@ -39,14 +40,19 @@ export const events: SinoraEvent[] = [
  * photo de leur ville (scripts/photos/event-photos.mts, issue #455).
  */
 function withPhoto(event: SinoraEvent): SinoraEvent {
-  const photo = (eventPhotos as Record<string, EventPhoto>)[event.slug];
-  if (!photo || event.imageUrl) return event;
+  const own = (eventPhotos as Record<string, EventPhoto>)[event.slug];
+  // Sans photo propre, une photo d'illustration du même sujet remplace une
+  // photo qui ne montrait que le lieu, ou la mauvaise saison.
+  const illustration = own ? undefined : illustrationForEvent(event.slug);
+  const photo = own ?? illustration;
+  if (!photo || (own && event.imageUrl)) return event;
   const credit = [photo.artist, photo.license].filter(Boolean).join(", ");
   return {
     ...event,
     imageUrl: photo.url,
     wikiImage: undefined,
-    ...(credit ? { imageCredit: credit } : {}),
+    imageCredit: credit || undefined,
+    ...(illustration ? { imageIllustration: true } : {}),
   };
 }
 

@@ -1791,6 +1791,13 @@
             "licence": "",
             "url": "https://www.banque-france.fr/",
             "urlLabel": "banque-france.fr"
+          },
+          {
+            "name": "Flux d'agenda",
+            "licence": "iCalendar",
+            "text": "Chaque ville a son flux d'abonnement : les événements des douze prochains mois s'ajoutent à votre agenda et se mettent à jour chaque jour. Le flux de toute la Chine est ici.",
+            "url": "/api/calendar/all?lang=fr",
+            "urlLabel": "Flux de toute la Chine"
           }
         ]
       },
@@ -2065,6 +2072,16 @@
       "open": "Voir l'ancienne interface",
       "banner": "Ancienne interface de Sinora, conservée pour mémoire et plus mise à jour.",
       "back": "Revenir à la nouvelle interface"
+    },
+    "subscribe": {
+      "button": "S'abonner",
+      "title": "Suivre l'agenda de {city} dans votre calendrier",
+      "titleAll": "Suivre l'agenda dans votre calendrier",
+      "apple": "Apple Calendrier, Outlook",
+      "google": "Google Agenda",
+      "copy": "Copier le lien",
+      "copied": "Lien copié",
+      "hint": "Les événements se mettent à jour chaque jour."
     }
   }
 }

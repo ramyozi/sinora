@@ -16,6 +16,7 @@ import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import type { WeatherSnapshot } from "@/lib/api/providers/weather";
 import { localizedPath } from "@/lib/navigation";
 import { ChineseCardButton } from "@/components/trip/chinese-card";
+import { SubscribeCalendar } from "@/components/v2/ui/subscribe-calendar";
 import { fmt, formatIsoDate } from "@/lib/format";
 import { haversineKm } from "@/lib/geo";
 import {
@@ -198,6 +199,12 @@ export function V2CityPage({
                 dict={dict}
                 className="s-btn2"
                 label={dict.beta.showInChinese}
+              />
+              <SubscribeCalendar
+                city={city.slug}
+                cityName={city.name[locale]}
+                locale={locale}
+                dict={dict}
               />
             </div>
           </section>

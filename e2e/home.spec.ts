@@ -5,11 +5,14 @@ test("la page À propos liste les sources avec leur licence", async ({
 }) => {
   await page.goto("/fr/a-propos");
   const sources = page.getByRole("region", { name: "Sources et licences" });
-  await expect(sources.getByRole("listitem")).toHaveCount(6);
+  await expect(sources.getByRole("listitem")).toHaveCount(7);
   await expect(sources.getByText("ODbL")).toBeVisible();
   await expect(
     sources.getByRole("link", { name: /open-meteo\.com/ }),
   ).toHaveAttribute("href", "https://open-meteo.com/");
+  await expect(
+    sources.getByRole("link", { name: /Flux de toute la Chine/ }),
+  ).toHaveAttribute("href", "/api/calendar/all?lang=fr");
 });
 
 test("l'accueil propose de reprendre le voyage du carnet", async ({ page }) => {

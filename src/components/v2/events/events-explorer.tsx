@@ -31,6 +31,7 @@ import { useToday } from "@/components/trip/trip-phase";
 import { isIsoDate } from "@/features/travel-journal/lib/day-plan";
 import { CompactRow, EventRow, Tile } from "@/components/v2/ui/primitives";
 import { ViewSwitch } from "@/components/v2/ui/view-switch";
+import { SubscribeCalendar } from "@/components/v2/ui/subscribe-calendar";
 import type { ListView } from "@/lib/list-view/views";
 import { EventsCalendar } from "./events-calendar";
 import { monthCounts, monthRange } from "./months";
@@ -481,6 +482,16 @@ export function V2EventsExplorer({
             className="mt-3"
           />
 
+          {state.cities.length === 1 && cityBySlug[state.cities[0]] ? (
+            <div className="mt-3">
+              <SubscribeCalendar
+                city={state.cities[0]}
+                cityName={cityBySlug[state.cities[0]].name[locale]}
+                locale={locale}
+                dict={dict}
+              />
+            </div>
+          ) : null}
           <div className="mt-3 flex items-center justify-between gap-3">
             <span className="s-sm s-b" aria-live="polite">
               {countLabel}

@@ -1791,6 +1791,13 @@
             "licence": "",
             "url": "https://www.banque-france.fr/",
             "urlLabel": "banque-france.fr"
+          },
+          {
+            "name": "日历订阅",
+            "licence": "iCalendar",
+            "text": "每座城市都有订阅源：未来十二个月的活动会加入您的日历，并每天自动更新。全国活动订阅源在此。",
+            "url": "/api/calendar/all?lang=zh",
+            "urlLabel": "全国活动订阅源"
           }
         ]
       },
@@ -2063,6 +2070,16 @@
       "open": "查看旧版界面",
       "banner": "Sinora 旧版界面，留作纪念，不再更新。",
       "back": "返回新版界面"
+    },
+    "subscribe": {
+      "button": "订阅",
+      "title": "在日历中关注{city}的活动",
+      "titleAll": "在日历中关注活动",
+      "apple": "Apple 日历、Outlook",
+      "google": "Google 日历",
+      "copy": "复制链接",
+      "copied": "链接已复制",
+      "hint": "活动每天自动更新。"
     }
   }
 }

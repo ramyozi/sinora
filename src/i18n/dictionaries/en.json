@@ -1791,6 +1791,13 @@
             "licence": "",
             "url": "https://www.banque-france.fr/",
             "urlLabel": "banque-france.fr"
+          },
+          {
+            "name": "Calendar feed",
+            "licence": "iCalendar",
+            "text": "Every city has a subscription feed: events for the next twelve months appear in your calendar and update daily. The feed for all of China is here.",
+            "url": "/api/calendar/all?lang=en",
+            "urlLabel": "Feed for all of China"
           }
         ]
       },
@@ -2065,6 +2072,16 @@
       "open": "View the previous interface",
       "banner": "Sinora's previous interface, kept for the record and no longer updated.",
       "back": "Back to the new interface"
+    },
+    "subscribe": {
+      "button": "Subscribe",
+      "title": "Follow {city} events in your calendar",
+      "titleAll": "Follow events in your calendar",
+      "apple": "Apple Calendar, Outlook",
+      "google": "Google Calendar",
+      "copy": "Copy link",
+      "copied": "Link copied",
+      "hint": "Events update every day."
     }
   }
 }

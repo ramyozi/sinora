@@ -41,6 +41,7 @@ export function normalizePoi(
     lng: poi.lng,
     tags: poi.tags,
     labels,
+    descriptions: entity?.descriptions ?? {},
     instanceOf: entity?.instanceOf ?? [],
     summaries,
     imageUrl: cover?.url,

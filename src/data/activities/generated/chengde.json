@@ -1,0 +1,606 @@
+[
+  {
+    "slug": "gen-putuo-zongcheng-temple-3208173",
+    "source": "generated",
+    "title": {
+      "en": "Putuo Zongcheng Temple",
+      "fr": "Temple de Putuo Zongcheng",
+      "zh": "普陀宗乘之庙"
+    },
+    "summary": {
+      "fr": "Le temple de Putuo Zongcheng de Chengde, dans la province du Hebei, en Chine est un temple de l'école gelug du bouddhisme tibétain, construit entre 1767 et 1771, sous le règne de l'empereur Qianlong (1735-1796) de la la dynastie Qing. Il est voisin de la Résidence de montagne de Chengde, qui s'étend au sud. Avec l'également célèbre temple de Puning, c'est l'un des huit temples extérieurs de Chengde.",
+      "en": "The Putuo Zongcheng Temple of Chengde, Hebei, China is a Buddhist temple complex built between 1767 and 1771. It is located near the Chengde Mountain Resort, which is south of the Putuo Zongcheng.",
+      "zh": "普陀宗乘之庙（滿文：ᠪᡠᡩᠠᠯᠠ ᡳ ᡨᠣᠪᡧᠠᠴᡳᠨ ᡳ ᠮᡠᡴ᠋ᡨᡝᡥᡝᠨ；漢文：普陀宗乘之廟；蒙古文：ᠪᠤᠳᠠᠯᠠ ᠶᠢᠨ ᠲᠥᡋᠱᠠᠰᠢᠨ ᠤ…"
+    },
+    "longDescription": {
+      "fr": "Le temple de Putuo Zongcheng de Chengde, dans la province du Hebei, en Chine est un temple de l'école gelug du bouddhisme tibétain, construit entre 1767 et 1771, sous le règne de l'empereur Qianlong (1735-1796) de la la dynastie Qing. Il est voisin de la Résidence de montagne de Chengde, qui s'étend au sud. Avec l'également célèbre temple de Puning, c'est l'un des huit temples extérieurs de Chengde.",
+      "en": "The Putuo Zongcheng Temple of Chengde, Hebei, China is a Buddhist temple complex built between 1767 and 1771. It is located near the Chengde Mountain Resort, which is south of the Putuo Zongcheng. Along with the equally famed Puning Temple, it is one of the Eight Outer Temples of Chengde. The temple was modeled after the Potala Palace of Tibet, the residence of the Dalai Lama built a century earlier.",
+      "zh": "普陀宗乘之庙（滿文：ᠪᡠᡩᠠᠯᠠ ᡳ ᡨᠣᠪᡧᠠᠴᡳᠨ ᡳ ᠮᡠᡴ᠋ᡨᡝᡥᡝᠨ；漢文：普陀宗乘之廟；蒙古文：ᠪᠤᠳᠠᠯᠠ ᠶᠢᠨ ᠲᠥᡋᠱᠠᠰᠢᠨ ᠤ ᠰᠦᠮ᠎ᠡ᠃；藏語：གྲུ་འཛིན་་་བསྟན་པའི་རྩ་བའི་ལྷ་ཁང༌།，藏语拼音：Chunzin Dainbaiza Pailhakang），俗称小布达拉宫，位于河北省承德市双桥区，是一座藏传佛教格鲁派寺院，为“外八庙”之一。"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 41.0116452,
+      "lng": 117.9276572
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Chengde_view_from_mountain_top.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_de_Putuo_Zongcheng",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-puning-temple-3208174",
+    "source": "generated",
+    "title": {
+      "en": "Puning Temple",
+      "fr": "Temple de Puning",
+      "zh": "普宁寺"
+    },
+    "summary": {
+      "fr": "Le temple de Puning, ou Temple de la Paix Universelle, qui se trouve à Chengde, province du Hebei, Chine (parfois appelé Temple du Grand Bouddha) est un grand temple bouddhiste de la dynastie Qing construit en 1755, pendant le règne de l'empereur Qianlong (1735-1796 AD). Il est voisin de la Résidence de montagne de Chengde, et du célèbre Temple de Putuo Zongcheng. C'est l'un des huit temples extérieurs de Chengde.",
+      "en": "The Puning Temple, commonly called the Big Buddha Temple, is a Buddhist temple complex in Chengde, Hebei province, China. It was built in 1755 during the reign of the Qianlong Emperor in the Qing dynasty.",
+      "zh": "普宁寺，俗称大佛寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，也是“外八庙”之一。普宁寺现为宗教活动场所。"
+    },
+    "longDescription": {
+      "fr": "Le temple de Puning, ou Temple de la Paix Universelle, qui se trouve à Chengde, province du Hebei, Chine (parfois appelé Temple du Grand Bouddha) est un grand temple bouddhiste de la dynastie Qing construit en 1755, pendant le règne de l'empereur Qianlong (1735-1796 AD). Il est voisin de la Résidence de montagne de Chengde, et du célèbre Temple de Putuo Zongcheng. C'est l'un des huit temples extérieurs de Chengde. Tout comme le temple Putuo Zongcheng fut construit à l'image du Palais du Potala, au Tibet, le temple de Puning est à l'image du monastère de Samyé, le premier…",
+      "en": "The Puning Temple, commonly called the Big Buddha Temple, is a Buddhist temple complex in Chengde, Hebei province, China. It was built in 1755 during the reign of the Qianlong Emperor in the Qing dynasty. It is near the Chengde Mountain Resort and alongside the equally famed Putuo Zongcheng Temple.",
+      "zh": "普宁寺，俗称大佛寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，也是“外八庙”之一。普宁寺现为宗教活动场所。"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 41.0147418,
+      "lng": 117.9462499
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Chengde%2C_China_-_022.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_de_Puning",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chengde-mountain-resort-8008566",
+    "source": "generated",
+    "title": {
+      "en": "Chengde Mountain Resort",
+      "fr": "Résidence de montagne de Chengde",
+      "zh": "承德避暑山庄和外八庙"
+    },
+    "summary": {
+      "fr": "La résidence de montagne de Chengde ou Ligong, était le palais d'été de la dynastie Qing.",
+      "en": "Chengde Mountain Resort is a large complex of imperial palaces and gardens situated in the Shuangqiao District of Chengde in northeastern Hebei province, northern China, about 225 kilometres (140 mi) northeast of China's capital Beijing. This resort was frequently used as a summer vacation place before the Kuomintang Republic of China.",
+      "zh": "承德避暑山庄及其周围寺庙（滿語：ᡥᠠᠯᡥᡡᠨ ᠪᡝᠵᠠᡳ᠌ᠯᠠᡵᠠᡤᡠᡵᡠᠩ，穆麟德轉寫：Halhūn be jailara gurung[Halhūn be jailara…"
+    },
+    "longDescription": {
+      "fr": "La résidence de montagne de Chengde ou Ligong, était le palais d'été de la dynastie Qing. Située dans la ville de Chengde, dans la province chinoise du Hebei, elle constitue le plus grand jardin impérial existant au monde.\nSa construction dura 89 ans, de 1703 à 1792. Elle couvre une superficie totale de 5,6 km2, pratiquement la moitié de la superficie de la ville.",
+      "en": "Chengde Mountain Resort is a large complex of imperial palaces and gardens situated in the Shuangqiao District of Chengde in northeastern Hebei province, northern China, about 225 kilometres (140 mi) northeast of China's capital Beijing. This resort was frequently used as a summer vacation place before the Kuomintang Republic of China. Because of its vast and rich collection of Chinese landscapes and architecture, Chengde Mountain Resort in many ways is a culmination of all the variety of gardens, pagodas, temples and palaces from…",
+      "zh": "承德避暑山庄及其周围寺庙（滿語：ᡥᠠᠯᡥᡡᠨ ᠪᡝᠵᠠᡳ᠌ᠯᠠᡵᠠᡤᡠᡵᡠᠩ，穆麟德轉寫：Halhūn be jailara gurung[Halhūn be jailara gurung]）是被联合国教科文组织评定为世界遗产时使用的登录名称（The Mountain Resort and its Outlying Temples,…"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 40.993579,
+      "lng": 117.9276153
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chengde_Mountain_Resort_22944-Chengde_%2844830038471%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/R%C3%A9sidence_de_montagne_de_Chengde",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xumi-fushou-temple-3208175",
+    "source": "generated",
+    "title": {
+      "en": "Xumi Fushou Temple",
+      "fr": "Xumi Fushou Temple",
+      "zh": "須彌福壽之廟"
+    },
+    "summary": {
+      "fr": "Bâtiment de Hebei, à Chengde.",
+      "en": "The Xumi Fushou Temple is one of the Eight Outer Temples in Chengde, Hebei, China.",
+      "zh": "须弥福寿之庙，俗称班禅行宫，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八廟”之一。1961年被列为第一批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "The Xumi Fushou Temple is one of the Eight Outer Temples in Chengde, Hebei, China. This Buddhist temple is in the north of the park complex of the Chengde Mountain Resort, to the east of Putuo Zongcheng Temple on the north side of a slightly upward slope hill. The temple covers an area of 37,900 m2 (408,000 ft2).",
+      "en": "The Xumi Fushou Temple is one of the Eight Outer Temples in Chengde, Hebei, China. This Buddhist temple is in the north of the park complex of the Chengde Mountain Resort, to the east of Putuo Zongcheng Temple on the north side of a slightly upward slope hill. The temple covers an area of 37,900 m2 (408,000 ft2).",
+      "zh": "须弥福寿之庙，俗称班禅行宫，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八廟”之一。1961年被列为第一批全国重点文物保护单位。"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 41.0088706,
+      "lng": 117.935874
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E9%A1%BB%E5%BC%A5%E7%A6%8F%E5%AF%BF%E4%B9%8B%E5%BA%99.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xumi_Fushou_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pule-temple-3206523",
+    "source": "generated",
+    "title": {
+      "en": "Pule Temple",
+      "fr": "Pule Temple",
+      "zh": "普乐寺"
+    },
+    "summary": {
+      "fr": "Bâtiment de Hebei, à Chengde.",
+      "en": "Building in Chengde, China.",
+      "zh": "普樂寺，俗称圆亭子，位于河北省承德市双桥区，是一座佛教寺院。现为全国重点文物保护单位。该寺从建成以来，从无驻寺僧人。"
+    },
+    "longDescription": {
+      "fr": "普樂寺，俗称圆亭子，位于河北省承德市双桥区，是一座佛教寺院。现为全国重点文物保护单位。该寺从建成以来，从无驻寺僧人。",
+      "en": "普樂寺，俗称圆亭子，位于河北省承德市双桥区，是一座佛教寺院。现为全国重点文物保护单位。该寺从建成以来，从无驻寺僧人。",
+      "zh": "普樂寺，俗称圆亭子，位于河北省承德市双桥区，是一座佛教寺院。现为全国重点文物保护单位。该寺从建成以来，从无驻寺僧人。"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 40.9960698,
+      "lng": 117.9553831
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Pule_Temple.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%A8%82%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-anyuan-temple-3206524",
+    "source": "generated",
+    "title": {
+      "en": "Anyuan Temple",
+      "fr": "Anyuan Temple",
+      "zh": "安远庙"
+    },
+    "summary": {
+      "fr": "Bâtiment de Hebei, à Chengde.",
+      "en": "Temple.",
+      "zh": "安远庙，俗称伊犁庙、金顶寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八庙”之一。1988年被列为第三批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "安远庙，俗称伊犁庙、金顶寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八庙”之一。1988年被列为第三批全国重点文物保护单位。",
+      "en": "安远庙，俗称伊犁庙、金顶寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八庙”之一。1988年被列为第三批全国重点文物保护单位。",
+      "zh": "安远庙，俗称伊犁庙、金顶寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八庙”之一。1988年被列为第三批全国重点文物保护单位。"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 41.0025166,
+      "lng": 117.9518997
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Anyuan_Temple_20160905_%286%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%89%E8%BF%9C%E5%BA%99",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-puyou-temple-1089580",
+    "source": "generated",
+    "title": {
+      "en": "Puyou Temple",
+      "fr": "Puyou Temple",
+      "zh": "普佑寺"
+    },
+    "summary": {
+      "fr": "Bâtiment de Hebei, à Chengde.",
+      "en": "Building in Chengde, China.",
+      "zh": "普佑寺，位于中国河北省承德市市区内，是一座藏传佛教格鲁派寺院，为“外八庙”之一。"
+    },
+    "longDescription": {
+      "fr": "普佑寺，位于中国河北省承德市市区内，是一座藏传佛教格鲁派寺院，为“外八庙”之一。",
+      "en": "普佑寺，位于中国河北省承德市市区内，是一座藏传佛教格鲁派寺院，为“外八庙”之一。",
+      "zh": "普佑寺，位于中国河北省承德市市区内，是一座藏传佛教格鲁派寺院，为“外八庙”之一。"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 41.014613,
+      "lng": 117.94762
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Puyousi.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%99%AE%E4%BD%91%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-puren-temple-6868464",
+    "source": "generated",
+    "title": {
+      "en": "Puren Temple",
+      "fr": "Puren Temple",
+      "zh": "溥仁寺"
+    },
+    "summary": {
+      "fr": "Bâtiment de Hebei, à Chengde.",
+      "en": "Building in Chengde, China.",
+      "zh": "溥仁寺，俗称前寺，位于中国河北省承德市狮子沟镇喇嘛寺村，是一座藏传佛教格鲁派寺院，为“外八庙”之一，2001年被列为第五批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "溥仁寺，俗称前寺，位于中国河北省承德市狮子沟镇喇嘛寺村，是一座藏传佛教格鲁派寺院，为“外八庙”之一，2001年被列为第五批全国重点文物保护单位。",
+      "en": "溥仁寺，俗称前寺，位于中国河北省承德市狮子沟镇喇嘛寺村，是一座藏传佛教格鲁派寺院，为“外八庙”之一，2001年被列为第五批全国重点文物保护单位。",
+      "zh": "溥仁寺，俗称前寺，位于中国河北省承德市狮子沟镇喇嘛寺村，是一座藏传佛教格鲁派寺院，为“外八庙”之一，2001年被列为第五批全国重点文物保护单位。"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 40.991,
+      "lng": 117.9509
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/%E8%A1%8C%E6%91%84%E6%A2%93%E5%9C%B0_www.hiroko.cn_20130920_103331.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%81%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shuxiang-temple-9841433",
+    "source": "generated",
+    "title": {
+      "en": "Shuxiang Temple",
+      "fr": "Shuxiang Temple",
+      "zh": "殊像寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Chengde.",
+      "en": "Building in Chengde.",
+      "zh": "殊像寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八庙”之一。"
+    },
+    "longDescription": {
+      "fr": "殊像寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八庙”之一。",
+      "en": "殊像寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八庙”之一。",
+      "zh": "殊像寺，位于河北省承德市，是一座藏传佛教格鲁派寺院，为“外八庙”之一。"
+    },
+    "citySlug": "chengde",
+    "district": {
+      "fr": "Chengde",
+      "en": "Chengde",
+      "zh": "承德"
+    },
+    "coordinates": {
+      "lat": 41.01163,
+      "lng": 117.91896
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Shuxiang_Temple%2C_seen_from_the_Mountain_Resort%2C_2016-09-05.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%AE%8A%E5%83%8F%E5%AF%BA_(%E6%89%BF%E5%BE%B7)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

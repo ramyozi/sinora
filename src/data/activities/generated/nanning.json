@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "gen-nanning-mosque-3139461",
+    "source": "generated",
+    "title": {
+      "en": "Nanning Mosque",
+      "fr": "Mosquée de Nanning",
+      "zh": "南宁清真寺"
+    },
+    "summary": {
+      "fr": "Mosquée située à Nanning, dans la région autonome du Guangxi, à Nanning.",
+      "en": "The Nanning Mosque is a mosque in Xingning District, Nanning City, in the Guangxi autonomous region of China.",
+      "zh": "南宁清真寺是位于中华人民共和国广西自治区南宁市兴宁区的一家清真寺。"
+    },
+    "longDescription": {
+      "fr": "The Nanning Mosque is a mosque in Xingning District, Nanning City, in the Guangxi autonomous region of China.",
+      "en": "The Nanning Mosque is a mosque in Xingning District, Nanning City, in the Guangxi autonomous region of China.",
+      "zh": "南宁清真寺是位于中华人民共和国广西自治区南宁市兴宁区的一家清真寺。"
+    },
+    "citySlug": "nanning",
+    "district": {
+      "fr": "Nanning",
+      "en": "Nanning",
+      "zh": "南宁"
+    },
+    "coordinates": {
+      "lat": 22.817763,
+      "lng": 108.3141466
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Nanning.Qingzhensi.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_de_Nanning",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingxiu-mountain-9649267",
+    "source": "generated",
+    "title": {
+      "en": "Qingxiu Mountain",
+      "fr": "Qingxiu Mountain",
+      "zh": "青秀山"
+    },
+    "summary": {
+      "fr": "Réserve naturelle à Nanning.",
+      "en": "Park in People's Republic of China.",
+      "zh": "青秀山（又名泰青峰，俗称青山），是中国广西壮族自治区首府南宁市青秀区境内的一片丘陵，围绕其建有青秀山风景区。青秀山位于邕江江畔，包括青山岭、凤凰岭、凤翼岭、子岭、佛子岭、雷劈岭等18座大小山岭，面积791公顷。"
+    },
+    "longDescription": {
+      "fr": "青秀山（又名泰青峰，俗称青山），是中国广西壮族自治区首府南宁市青秀区境内的一片丘陵，围绕其建有青秀山风景区。青秀山位于邕江江畔，包括青山岭、凤凰岭、凤翼岭、子岭、佛子岭、雷劈岭等18座大小山岭，面积791公顷。风景区规划保护面积13.54平方公里，核心景区面积6.43平方公里，其中水面面积14667平方米，绿地面积25000平方米。景区现有热带、亚热带植物1116种，隶属162科644属，珍稀濒危植物，如苏铁类植物、桫椤、鹿角蕨、见血封喉等61种。",
+      "en": "青秀山（又名泰青峰，俗称青山），是中国广西壮族自治区首府南宁市青秀区境内的一片丘陵，围绕其建有青秀山风景区。青秀山位于邕江江畔，包括青山岭、凤凰岭、凤翼岭、子岭、佛子岭、雷劈岭等18座大小山岭，面积791公顷。风景区规划保护面积13.54平方公里，核心景区面积6.43平方公里，其中水面面积14667平方米，绿地面积25000平方米。景区现有热带、亚热带植物1116种，隶属162科644属，珍稀濒危植物，如苏铁类植物、桫椤、鹿角蕨、见血封喉等61种。",
+      "zh": "青秀山（又名泰青峰，俗称青山），是中国广西壮族自治区首府南宁市青秀区境内的一片丘陵，围绕其建有青秀山风景区。青秀山位于邕江江畔，包括青山岭、凤凰岭、凤翼岭、子岭、佛子岭、雷劈岭等18座大小山岭，面积791公顷。风景区规划保护面积13.54平方公里，核心景区面积6.43平方公里，其中水面面积14667平方米，绿地面积25000平方米。景区现有热带、亚热带植物1116种，隶属162科644属，珍稀濒危植物，如苏铁类植物、桫椤、鹿角蕨、见血封喉等61种。"
+    },
+    "citySlug": "nanning",
+    "district": {
+      "fr": "青秀区",
+      "en": "青秀区",
+      "zh": "青秀区"
+    },
+    "coordinates": {
+      "lat": 22.7874731,
+      "lng": 108.3891347
+    },
+    "category": "nature",
+    "subCategory": {
+      "fr": "Réserve naturelle",
+      "en": "Nature reserve",
+      "zh": "自然保护区"
+    },
+    "difficulty": "moderate",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 180,
+      "maxMinutes": 360
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E4%B8%9C%E7%9B%9F%E5%8F%8B%E8%B0%8A%E9%95%BF%E5%BB%8A_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guangxi-zhuang-autonomous-region-museum-5915608",
+    "source": "generated",
+    "title": {
+      "en": "Guangxi Zhuang Autonomous Region Museum",
+      "fr": "Guangxi Zhuang Autonomous Region Museum",
+      "zh": "广西壮族自治区博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Nanning.",
+      "en": "Museum in Nanning.",
+      "zh": "广西壮族自治区博物馆（壯語：Gvangjsih Bouxcuengh Swcigih Bozvuzgvanj），简称广西博物馆或桂博，是位于中华人民共和国广西壮族自治区南宁市民族广场东侧的综合性历史和艺术博物馆。"
+    },
+    "longDescription": {
+      "fr": "广西壮族自治区博物馆（壯語：Gvangjsih Bouxcuengh Swcigih Bozvuzgvanj），简称广西博物馆或桂博，是位于中华人民共和国广西壮族自治区南宁市民族广场东侧的综合性历史和艺术博物馆。博物馆现有总建筑面积约4.2万平方米，展陈面积约1万平方米。馆藏文物近十万件（套），涵盖青铜器、陶瓷器、书画、古籍、民族文物等门类。其前身为1934年设立的广西省立博物馆，1956年在南宁建立首座馆舍，2023年新馆建成并正式开放。",
+      "en": "广西壮族自治区博物馆（壯語：Gvangjsih Bouxcuengh Swcigih Bozvuzgvanj），简称广西博物馆或桂博，是位于中华人民共和国广西壮族自治区南宁市民族广场东侧的综合性历史和艺术博物馆。博物馆现有总建筑面积约4.2万平方米，展陈面积约1万平方米。馆藏文物近十万件（套），涵盖青铜器、陶瓷器、书画、古籍、民族文物等门类。其前身为1934年设立的广西省立博物馆，1956年在南宁建立首座馆舍，2023年新馆建成并正式开放。",
+      "zh": "广西壮族自治区博物馆（壯語：Gvangjsih Bouxcuengh Swcigih Bozvuzgvanj），简称广西博物馆或桂博，是位于中华人民共和国广西壮族自治区南宁市民族广场东侧的综合性历史和艺术博物馆。博物馆现有总建筑面积约4.2万平方米，展陈面积约1万平方米。馆藏文物近十万件（套），涵盖青铜器、陶瓷器、书画、古籍、民族文物等门类。其前身为1934年设立的广西省立博物馆，1956年在南宁建立首座馆舍，2023年新馆建成并正式开放。"
+    },
+    "citySlug": "nanning",
+    "district": {
+      "fr": "Nanning",
+      "en": "Nanning",
+      "zh": "南宁"
+    },
+    "coordinates": {
+      "lat": 22.81382,
+      "lng": 108.333298
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Guangxi_Museum.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E5%A3%AE%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

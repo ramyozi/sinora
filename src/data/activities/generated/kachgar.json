@@ -1,0 +1,329 @@
+[
+  {
+    "slug": "gen-id-kah-mosque-3318111",
+    "source": "generated",
+    "title": {
+      "en": "Id Kah Mosque",
+      "fr": "Mosquée Id Kah",
+      "zh": "艾提尕尔清真寺"
+    },
+    "summary": {
+      "fr": "La mosquée Id Kah (ouïghour : ھېيتگاھ مەسچىتى, transl. : Hëytgah Meschiti) est la plus grande mosquée de Chine.",
+      "en": "The Id Kah Mosque is a mosque in Kashgar, Xinjiang, China. With the capacity of 20,000 worshipers inside the mosque and its sahn, it is the largest mosque in China.",
+      "zh": "艾提尕（gǎ）尔清真寺（维吾尔老文字：ھېيتگاھ مەسچىتى，拉丁维吾尔文：Hëytgah…"
+    },
+    "longDescription": {
+      "fr": "La mosquée Id Kah (ouïghour : ھېيتگاھ مەسچىتى, transl. : Hëytgah Meschiti) est la plus grande mosquée de Chine. Elle est située sur la place centrale de Kashi (Kashgar), et s'étend sur 16 800 m2 ce qui permet à 10 000 personnes d'y effectuer la prière du vendredi. Elle fut construite en 1442 par Saqsiz Mirza, émir de Yarkand (Khanat de Yarkand) afin de prier pour ses parents et amis disparus.",
+      "en": "The Id Kah Mosque is a mosque in Kashgar, Xinjiang, China. With the capacity of 20,000 worshipers inside the mosque and its sahn, it is the largest mosque in China.\nCompleted in the 15th century with subsequent renovations, during the 20th and 21st centuries the mosque was a key focal point for civil unrest centered on the Uyghurs, including the Xinjiang conflict and ongoing human rights abuses. The mosque has been mostly closed for…",
+      "zh": "艾提尕（gǎ）尔清真寺（维吾尔老文字：ھېيتگاھ مەسچىتى，拉丁维吾尔文：Hëytgah…"
+    },
+    "citySlug": "kachgar",
+    "district": {
+      "fr": "Kachgar",
+      "en": "Kashgar",
+      "zh": "喀什"
+    },
+    "coordinates": {
+      "lat": 39.4722215,
+      "lng": 75.9841003
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/H%C3%ABytgah_Mosque%2C_Kashi_%2820230923100109%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_Id_Kah",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-afaq-khoja-mausoleum-3318848",
+    "source": "generated",
+    "title": {
+      "en": "Afaq Khoja Mausoleum",
+      "fr": "Mausolée d'Abakh Khoja",
+      "zh": "阿巴和加麻札"
+    },
+    "summary": {
+      "fr": "Le mausolée d'Abakh Khoja est un mausolée ouïgour de la région du Xinjiang, situé à quelques kilomètres de Kashgar.",
+      "en": "The Afaq Khoja Mausoleum is a mausoleum in Xinjiang, China; it is the holiest Muslim site in the region.",
+      "zh": "阿巴和加麻札（维吾尔语：ئاپاق خوجا مازار，拉丁维文：Apakh Khoja Mazar），即伊达雅图勒拉之墓，是新疆维吾尔自治区喀什地区喀什市的一座伊斯兰式家族陵墓，位于喀什市东北5公里处的艾孜热特村。"
+    },
+    "longDescription": {
+      "fr": "Le mausolée d'Abakh Khoja est un mausolée ouïgour de la région du Xinjiang, situé à quelques kilomètres de Kashgar. Dans ce mausolée sont enterrés les membres de la famille d'Abakh Khoja, soit 72 personnes sur 5 générations.",
+      "en": "The Afaq Khoja Mausoleum is a mausoleum in Xinjiang, China; it is the holiest Muslim site in the region. It is located some 5 km northeast from the centre of Kashgar, in Haohan Village (浩罕村; Ayziret in Uyghur), which is also known as Yaghdu. The shrine is visited by sightseers and has been designated as a tourist attraction by Chinese officials.",
+      "zh": "阿巴和加麻札（维吾尔语：ئاپاق خوجا مازار，拉丁维文：Apakh Khoja Mazar），即伊达雅图勒拉之墓，是新疆维吾尔自治区喀什地区喀什市的一座伊斯兰式家族陵墓，位于喀什市东北5公里处的艾孜热特村。“麻札”（维吾尔语：مازار，拉丁维文：Mazar）是维吾尔语“陵墓”的意思。始建于1640年，后世因为香妃传说的缘故，被外界称为香妃墓。1988年，公布为第三批全国重点文物保护单位。"
+    },
+    "citySlug": "kachgar",
+    "district": {
+      "fr": "Kachgar",
+      "en": "Kashgar",
+      "zh": "喀什"
+    },
+    "coordinates": {
+      "lat": 39.4907193,
+      "lng": 76.023037
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Afaq_Khoja_Mausoleum_in_Kashgar%2C_11_October_2005.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mausol%C3%A9e_d%27Abakh_Khoja",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-people-s-park-3315537",
+    "source": "generated",
+    "title": {
+      "en": "People's Park",
+      "fr": "People's Park",
+      "zh": "人民公园"
+    },
+    "summary": {
+      "fr": "Parc à Kachgar.",
+      "en": "People's Park is an urban public park in the city of Kashgar in Xinjiang Uyghur Autonomous Region, western China. The 24-hectare (59-acre) park is one of the largest in Kashgar.",
+      "zh": "喀什公园"
+    },
+    "longDescription": {
+      "fr": "People's Park is an urban public park in the city of Kashgar in Xinjiang Uyghur Autonomous Region, western China. The 24-hectare (59-acre) park is one of the largest in Kashgar.\nLocated in the center of Kashgar, south of the People's Square, People's Park is one of the main recreational places in the city. It has more than 26,000 trees of more than 50 species, and 4,000 metres (13,000 ft) of trails.",
+      "en": "People's Park is an urban public park in the city of Kashgar in Xinjiang Uyghur Autonomous Region, western China. The 24-hectare (59-acre) park is one of the largest in Kashgar.\nLocated in the center of Kashgar, south of the People's Square, People's Park is one of the main recreational places in the city. It has more than 26,000 trees of more than 50 species, and 4,000 metres (13,000 ft) of trails.",
+      "zh": "People's Park (Chinese: 人民公园; pinyin: Rénmín Gōngyuán) is an urban public park in the city of Kashgar in Xinjiang Uyghur Autonomous Region, western China. The 24-hectare (59-acre) park is one of the largest in Kashgar.\nLocated in the center of Kashgar, south of the People's Square, People's Park is one of the main…"
+    },
+    "citySlug": "kachgar",
+    "district": {
+      "fr": "Kachgar",
+      "en": "Kashgar",
+      "zh": "喀什"
+    },
+    "coordinates": {
+      "lat": 39.4636436,
+      "lng": 75.9902231
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mao_statue_in_Kashgar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/People%27s_Park_(Kashgar)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-kashgar-old-city-5877720",
+    "source": "generated",
+    "title": {
+      "en": "Kashgar Old City",
+      "fr": "Kashgar Old City",
+      "zh": "喀什噶尔老城"
+    },
+    "summary": {
+      "fr": "Site archéologique à Kachgar.",
+      "en": "Old town of Kashi City, Xinjiang, China.",
+      "zh": "喀什噶尔老城，也称喀什老城等，是位于新疆维吾尔自治区喀什市中心城区的一处国家5A级旅游景区。 喀什噶尔老城面积4.25平方公里，城区内分布着大量土木、砖石结构的伊斯兰传统民居，城区居民约有12.68万人（2015年）。"
+    },
+    "longDescription": {
+      "fr": "喀什噶尔老城，也称喀什老城等，是位于新疆维吾尔自治区喀什市中心城区的一处国家5A级旅游景区。\n喀什噶尔老城面积4.25平方公里，城区内分布着大量土木、砖石结构的伊斯兰传统民居，城区居民约有12.68万人（2015年）。喀什噶尔老城是中国唯一的，以伊斯兰文化为特色的迷宫式城市街区。\n老城见证了喀什市的历史变迁，喀什噶尔老城的历史，就是喀什噶尔历史的浓缩。",
+      "en": "喀什噶尔老城，也称喀什老城等，是位于新疆维吾尔自治区喀什市中心城区的一处国家5A级旅游景区。\n喀什噶尔老城面积4.25平方公里，城区内分布着大量土木、砖石结构的伊斯兰传统民居，城区居民约有12.68万人（2015年）。喀什噶尔老城是中国唯一的，以伊斯兰文化为特色的迷宫式城市街区。\n老城见证了喀什市的历史变迁，喀什噶尔老城的历史，就是喀什噶尔历史的浓缩。",
+      "zh": "喀什噶尔老城，也称喀什老城等，是位于新疆维吾尔自治区喀什市中心城区的一处国家5A级旅游景区。\n喀什噶尔老城面积4.25平方公里，城区内分布着大量土木、砖石结构的伊斯兰传统民居，城区居民约有12.68万人（2015年）。喀什噶尔老城是中国唯一的，以伊斯兰文化为特色的迷宫式城市街区。\n老城见证了喀什市的历史变迁，喀什噶尔老城的历史，就是喀什噶尔历史的浓缩。"
+    },
+    "citySlug": "kachgar",
+    "district": {
+      "fr": "Kachgar",
+      "en": "Kashgar",
+      "zh": "喀什"
+    },
+    "coordinates": {
+      "lat": 39.470369444,
+      "lng": 75.989136111
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/East_gate_of_the_Ancient_City_of_Kashi_%2820230923104429%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%96%80%E4%BB%80%E5%99%B6%E5%B0%94%E8%80%81%E5%9F%8E",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-mao-zedong-statue-in-kashgar-4855851",
+    "source": "generated",
+    "title": {
+      "en": "Mao Zedong statue in Kashgar",
+      "fr": "Mao Zedong statue in Kashgar",
+      "zh": "毛主席雕像"
+    },
+    "summary": {
+      "fr": "Mémorial à Kachgar.",
+      "en": "Monument in Kashgar.",
+      "zh": "喀什纪念馆"
+    },
+    "citySlug": "kachgar",
+    "district": {
+      "fr": "Kachgar",
+      "en": "Kashgar",
+      "zh": "喀什"
+    },
+    "coordinates": {
+      "lat": 39.4676775,
+      "lng": 75.9899496
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mémorial",
+      "en": "Memorial",
+      "zh": "纪念馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 54,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao%20statue%20in%20Kashgar.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Mao%20statue%20in%20Kashgar.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

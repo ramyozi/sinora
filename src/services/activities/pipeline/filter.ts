@@ -20,6 +20,7 @@ const EXCLUDED_INSTANCE_OF = new Set<string>([
   "Q11707", // restaurant (trop volatil sans avis)
   "Q3918", // universite
   "Q16917", // hopital
+  "Q5", // personne (lieu relie a la fiche de quelqu'un : photo portrait)
 ]);
 
 // Valeurs OSM dont on ne veut pas, meme avec un wikidata.

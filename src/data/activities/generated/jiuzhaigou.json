@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "gen-jiuzhaigou-4111",
+    "source": "generated",
+    "title": {
+      "en": "Jiuzhaigou",
+      "fr": "Vallée de Jiuzhaigou",
+      "zh": "九寨沟风景名胜区"
+    },
+    "summary": {
+      "fr": "La réserve naturelle de la vallée de Jiuzhaigou est située dans le Xian de Jiuzhaigou placé sous la juridiction de la préfecture autonome tibétaine et qiang d'Aba dans la province chinoise du Sichuan.",
+      "en": "Jiuzhaigou is a nature reserve and national park located in the north of Sichuan Province in southwestern China.",
+      "zh": "九寨沟风景名胜区，简称九寨溝，位于中国四川省北部阿坝藏族羌族自治州九寨沟县（原南坪县）。域跨东经103°46'~104°4'；北纬32°54'~33°19'。"
+    },
+    "longDescription": {
+      "fr": "La réserve naturelle de la vallée de Jiuzhaigou est située dans le Xian de Jiuzhaigou placé sous la juridiction de la préfecture autonome tibétaine et qiang d'Aba dans la province chinoise du Sichuan. Elle doit son nom (ravin aux neuf villages) aux neuf villages tibétains qui y sont disséminés. Elle est particulièrement renommée pour la beauté de ses chutes d'eau et de ses lacs. Selon la tradition tibétaine, un dieu offrit un miroir à la déesse qu'il aimait.",
+      "en": "Jiuzhaigou is a nature reserve and national park located in the north of Sichuan Province in southwestern China. A long valley running north to south, Jiuzhaigou was inscribed by UNESCO as a World Heritage Site in 1992 and a World Biosphere Reserve in 1997. It belongs to the category V (Protected Landscape) in the IUCN system of protected area categorization.\nThe Jiuzhaigou valley is part of the Min Mountains on the edge of the Tibetan Plateau and stretches over 72,000 hectares (180,000 acres).",
+      "zh": "九寨沟风景名胜区，简称九寨溝，位于中国四川省北部阿坝藏族羌族自治州九寨沟县（原南坪县）。域跨东经103°46'~104°4'；北纬32°54'~33°19'。因沟中有树正、荷叶、则查洼、盘信、黑果、盘亚助、故洼、彭布、尖盘九个藏族村寨而得名。九寨溝水系流經白河、白水江、嘉陵江，最後流入長江。"
+    },
+    "citySlug": "jiuzhaigou",
+    "district": {
+      "fr": "Jiuzhaigou",
+      "en": "Jiuzhaigou",
+      "zh": "九寨沟"
+    },
+    "coordinates": {
+      "lat": 33.2,
+      "lng": 103.9
+    },
+    "category": "nature",
+    "subCategory": {
+      "fr": "Réserve naturelle",
+      "en": "Nature reserve",
+      "zh": "自然保护区"
+    },
+    "difficulty": "moderate",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 180,
+      "maxMinutes": 360
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_de_Jiuzhaigou",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pearl-shoal-waterfall-4741726",
+    "source": "generated",
+    "title": {
+      "en": "Pearl Shoal Waterfall",
+      "fr": "Pearl Shoal Waterfall",
+      "zh": "珍珠滩瀑布"
+    },
+    "summary": {
+      "fr": "Site touristique à Jiuzhaigou.",
+      "en": "Pearl Shoal Waterfall is a waterfall located in Jiuzhaigou, Aba-Ngawa Tibetan and Qiang Autonomous Prefecture in northern Sichuan Province, China.",
+      "zh": "珍珠滩瀑布是一个位于中国四川省阿坝藏族羌族自治州的瀑布。\n珍珠滩瀑布是九寨沟内典型的组合景观之一。瀑布海拔2433米，瀑布高21米，瀑布顶端宽162.5米，最大落差可达40米。"
+    },
+    "longDescription": {
+      "fr": "Pearl Shoal Waterfall is a waterfall located in Jiuzhaigou, Aba-Ngawa Tibetan and Qiang Autonomous Prefecture in northern Sichuan Province, China. Located at an altitude of 2,433 metres (7,982 ft), the top of the waterfall is 310 metres (1,020 ft) in width. It has a fall of 40 metres (130 ft). The waterfall exists on one of the tributaries of the Bailong River.",
+      "en": "Pearl Shoal Waterfall is a waterfall located in Jiuzhaigou, Aba-Ngawa Tibetan and Qiang Autonomous Prefecture in northern Sichuan Province, China. Located at an altitude of 2,433 metres (7,982 ft), the top of the waterfall is 310 metres (1,020 ft) in width. It has a fall of 40 metres (130 ft). The waterfall exists on one of the tributaries of the Bailong River.",
+      "zh": "珍珠滩瀑布是一个位于中国四川省阿坝藏族羌族自治州的瀑布。\n珍珠滩瀑布是九寨沟内典型的组合景观之一。瀑布海拔2433米，瀑布高21米，瀑布顶端宽162.5米，最大落差可达40米。"
+    },
+    "citySlug": "jiuzhaigou",
+    "district": {
+      "fr": "Jiuzhaigou",
+      "en": "Jiuzhaigou",
+      "zh": "九寨沟"
+    },
+    "coordinates": {
+      "lat": 33.16861111,
+      "lng": 103.885
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Pearl_Waterfall_JZG.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Pearl_Shoal_Waterfall",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-nuorilang-waterfall-0530884",
+    "source": "generated",
+    "title": {
+      "en": "Nuorilang Waterfall",
+      "fr": "Nuorilang Waterfall",
+      "zh": "诺日朗瀑布"
+    },
+    "summary": {
+      "fr": "Site touristique à Jiuzhaigou.",
+      "en": "Nuorilang Waterfall, also spelled as Norilang Waterfall, is a waterfall located in the middle of Jiuzhaigou, Sichuan Province, 2365 meters in elevation, 320 meters wide and 24.5 meters high.",
+      "zh": "诺日朗瀑布位于中国四川省的九寨沟，海拔2365米，瀑宽270米，落差20米，是大型石灰华钙华瀑布之一，是九寨沟众多瀑布中最宽阔的一个，也是中国最宽的瀑布。“诺日朗”三个字为藏语的译音，翻译过来是男神的意思，象征高大雄伟。"
+    },
+    "longDescription": {
+      "fr": "Nuorilang Waterfall, also spelled as Norilang Waterfall, is a waterfall located in the middle of Jiuzhaigou, Sichuan Province, 2365 meters in elevation, 320 meters wide and 24.5 meters high. It is one of the large calcified waterfalls in China.\nIn the noun \"Nuorilang Waterfall\", \"Nuorilang\" is the transliteration of the Tibetan, which means \"majestic and sublime or male god\" in Tibetan.",
+      "en": "Nuorilang Waterfall, also spelled as Norilang Waterfall, is a waterfall located in the middle of Jiuzhaigou, Sichuan Province, 2365 meters in elevation, 320 meters wide and 24.5 meters high. It is one of the large calcified waterfalls in China.\nIn the noun \"Nuorilang Waterfall\", \"Nuorilang\" is the transliteration of the Tibetan, which means \"majestic and sublime or male god\" in Tibetan.",
+      "zh": "诺日朗瀑布位于中国四川省的九寨沟，海拔2365米，瀑宽270米，落差20米，是大型石灰华钙华瀑布之一，是九寨沟众多瀑布中最宽阔的一个，也是中国最宽的瀑布。“诺日朗”三个字为藏语的译音，翻译过来是男神的意思，象征高大雄伟。\n2017年8月，诺日朗瀑布因九寨沟地震发生垮塌，原来的水流变成了泥浆。\n截至2019年8月，诺日朗瀑布恢复情况良好。"
+    },
+    "citySlug": "jiuzhaigou",
+    "district": {
+      "fr": "Jiuzhaigou",
+      "en": "Jiuzhaigou",
+      "zh": "九寨沟"
+    },
+    "coordinates": {
+      "lat": 33.1656,
+      "lng": 103.9054
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Nuorilang-Waterfall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Nuorilang_Waterfall",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

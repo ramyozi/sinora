@@ -1,0 +1,3554 @@
+[
+  {
+    "slug": "gen-mawangdui-9104893",
+    "source": "generated",
+    "title": {
+      "en": "Mawangdui",
+      "fr": "Mawangdui",
+      "zh": "马王堆汉墓"
+    },
+    "summary": {
+      "fr": "Site archéologique à Changsha (Hunan, Chine).",
+      "en": "Mawangdui is an archaeological site located in Changsha, China.",
+      "zh": "马王堆汉墓位于中國湖南省长沙市芙蓉区东屯渡乡（今芙蓉区马王堆街道），临浏阳河，为西汉时期长沙国丞相利蒼、利蒼妻子辛追（有说法称其为“避”）及其子利豨或兄弟三座墓葬。"
+    },
+    "longDescription": {
+      "fr": "Mawangdui is an archaeological site located in Changsha, China. The site consists of two saddle-shaped hills and contained the tombs of three people from the Changsha Kingdom during the western Han dynasty (206 BC - 9 AD): the Chancellor Li Cang, his wife Xin Zhui, and a male believed to have been their son. The site was excavated from 1972 to 1974.",
+      "en": "Mawangdui is an archaeological site located in Changsha, China. The site consists of two saddle-shaped hills and contained the tombs of three people from the Changsha Kingdom during the western Han dynasty (206 BC - 9 AD): the Chancellor Li Cang, his wife Xin Zhui, and a male believed to have been their son. The site was excavated from 1972 to 1974.",
+      "zh": "马王堆汉墓位于中國湖南省长沙市芙蓉区东屯渡乡（今芙蓉区马王堆街道），临浏阳河，为西汉时期长沙国丞相利蒼、利蒼妻子辛追（有说法称其为“避”）及其子利豨或兄弟三座墓葬。\n1972年1月，湖南省博物馆开始对该墓葬的一号墓进行发掘，并于1973年至1974年对二号墓和三号墓进行发掘。在这几次发掘中，墓葬内出土了辛追尸體和众多陪葬品。这些出土文物使这次发掘于2009年被列为“近年来长沙市十大考古发现”。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2085479,
+      "lng": 113.021833
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mawangduihanmu.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mawangdui",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yuelu-academy-2516791",
+    "source": "generated",
+    "title": {
+      "en": "Yuelu Academy",
+      "fr": "Académie Yuelu",
+      "zh": "岳麓书院"
+    },
+    "summary": {
+      "fr": "L'académie Yuelu, aussi appelée académie Yuelu des études classiques, est l'une des quatre plus prestigieuses académies chinoises des dernières 1 000 années.",
+      "en": "The Yuelu Academy is on the east side of Yuelu Mountain in Yuelu District, Changsha, Hunan province, on the west bank of the Xiang River.",
+      "zh": "岳麓书院位于中国湖南省长沙市岳麓区岳麓山东麓，是中国古代四大书院之一，始建于北宋开宝九年（976年），历经宋、元、明、清各代。"
+    },
+    "longDescription": {
+      "fr": "L'académie Yuelu, aussi appelée académie Yuelu des études classiques, est l'une des quatre plus prestigieuses académies chinoises des dernières 1 000 années. Située à Changsha au Hunan, l'académie est un centre culturel et intellectuel depuis sa fondation en 976 durant la dynastie des Song du Nord. L'académie devient l'institut des hautes études du Hunan en 1903. Elle est plus tard renommée collège normal du Hunan, école polytechnique publique du Hunan, et finalement université du Hunan en 1926.",
+      "en": "The Yuelu Academy is on the east side of Yuelu Mountain in Yuelu District, Changsha, Hunan province, on the west bank of the Xiang River. As one of the four most prestigious academies over the last 1000 years in China, Yuelu Academy has been a famous institution of higher learning as well as a centre of academic activities and cultures since it was formally set up during the Northern Song Dynasty. The academy was converted into the Hunan Institute of Higher Learning in 1903. It was…",
+      "zh": "岳麓书院位于中国湖南省长沙市岳麓区岳麓山东麓，是中国古代四大书院之一，始建于北宋开宝九年（976年），历经宋、元、明、清各代。迨及清光緒三十一年（1903年）改为湖南高等学堂，至今仍为湖南大学下属的办学机构，历史已逾千年，是世所罕见的“千年学府”。文化大革命期间岳麓书院以及岳麓山上一些其他文化遗迹遭到严重损毁，文革后修复。1988年被国务院批准为第三批全国重点文物保护单位，为嶽麓山風景名勝區重要观光点。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.183923,
+      "lng": 112.9351693
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Yuelu-Academy-Gate.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_Yuelu",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-window-of-the-world-6708169",
+    "source": "generated",
+    "title": {
+      "en": "Window of the World",
+      "fr": "Window of the World",
+      "zh": "世界之窗 (长沙)"
+    },
+    "summary": {
+      "fr": "Parc d'attractions à Changsha.",
+      "en": "The Window of the World is a theme park located in Changsha, Hunan, China. It has about 50 reproductions of some of the most famous tourist attractions in the world located on 40 hectares of land.",
+      "zh": "世界之窗是坐落在湖南省长沙市的大型文化主题公园，是湖南省最大的旅游、影视、文化、娱乐基地。"
+    },
+    "longDescription": {
+      "fr": "The Window of the World is a theme park located in Changsha, Hunan, China. It has about 50 reproductions of some of the most famous tourist attractions in the world located on 40 hectares of land.",
+      "en": "The Window of the World is a theme park located in Changsha, Hunan, China. It has about 50 reproductions of some of the most famous tourist attractions in the world located on 40 hectares of land.",
+      "zh": "世界之窗是坐落在湖南省长沙市的大型文化主题公园，是湖南省最大的旅游、影视、文化、娱乐基地。公园位于长沙城以北星沙镇，毗邻开福区，处开元路以南、三一大道以北、万家丽路以东、锦绣路以西，与金鹰影视文化城连成一片；占地40公顷。长沙世界之窗由湖南电广传媒股份有限公司、深圳华侨城控股股份有限公司和香港中旅集团共同投资修建，累计投资3亿元；1997年10月1日建成试营业，1997年10月16日正式投入运营。长沙世界之窗是继北京世界公园和深圳世界之窗之后的各地名胜景观为主的多功能园林景观建筑。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2402954,
+      "lng": 113.0488855
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc d'attractions",
+      "en": "Theme park",
+      "zh": "主题公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E4%B8%96%E7%95%8C%E4%B9%8B%E7%AA%97_%E7%9C%8B%E5%8F%B0_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Window_of_the_World_(Changsha)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-ecological-zoo-9255587",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Ecological Zoo",
+      "fr": "Changsha Ecological Zoo",
+      "zh": "长沙生态动物园"
+    },
+    "summary": {
+      "fr": "Parc animalier à Changsha.",
+      "en": "Changsha Ecological Zoo is a zoo in Muyun, Changsha, Hunan, China.",
+      "zh": "长沙生态动物园位于中华人民共和国湖南省长沙市天心区芙蓉南路（暮云镇），该园2003年底开始筹建，2010年9月自烈士公园原长沙动物园完成整体迁入，2010年10月1日正式对外开放。"
+    },
+    "longDescription": {
+      "fr": "Changsha Ecological Zoo is a zoo in Muyun, Changsha, Hunan, China.\nCovering an area of 100 hectares (250 acres), the zoo includes a walking zone, driving zone, education zone, ecological scenic zone, leisure zone and a service zone. It hosts over 300 animal species, and more than 5,000 animals.",
+      "en": "Changsha Ecological Zoo is a zoo in Muyun, Changsha, Hunan, China.\nCovering an area of 100 hectares (250 acres), the zoo includes a walking zone, driving zone, education zone, ecological scenic zone, leisure zone and a service zone. It hosts over 300 animal species, and more than 5,000 animals.",
+      "zh": "长沙生态动物园位于中华人民共和国湖南省长沙市天心区芙蓉南路（暮云镇），该园2003年底开始筹建，2010年9月自烈士公园原长沙动物园完成整体迁入，2010年10月1日正式对外开放。 长沙生态动物园总面积近1500亩，分为步行游览区、车行游览区、科普教育文化区、生态景观区、休闲娱乐区、后勤服务区、入口广场区7大区域，共建有动物笼舍、场馆（区）37个，展示动物350余种类，4000余头（羽），为集动物保护、展示、科普和休闲于一体的大型动物园；也是湖南省唯一一家获准引进饲养一、二类水陆野生动物的专业野生动物饲养和展示单位。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.039034,
+      "lng": 113.010648
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc animalier",
+      "en": "Zoo",
+      "zh": "动物园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 67,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Changsha_Ecological_Zoo1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Changsha_Ecological_Zoo",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-orange-isle-1318540",
+    "source": "generated",
+    "title": {
+      "en": "Orange Isle",
+      "fr": "Orange Isle",
+      "zh": "橘子洲"
+    },
+    "summary": {
+      "fr": "Site touristique à Changsha.",
+      "en": "Orange Isle is an isle in Xiang River, Changsha, Hunan, China. It also known by other names, such as Ju Isle (橘洲; Jú Zhōu) and Shuilu Isle (水陆洲; 水陸洲; Shuǐlù Zhōu; 'Water-and-land Isle').",
+      "zh": "橘子洲坐落在湖南省长沙市岳麓区湘江中央，是一个狭长的沙洲，又名桔子洲、桔洲、橘洲、水陆洲。南北全长约5公里；东西最宽处约320米，最窄约170米。洲上有居民居住，现因为整体规划已迁出许多。"
+    },
+    "longDescription": {
+      "fr": "Orange Isle is an isle in Xiang River, Changsha, Hunan, China. It also known by other names, such as Ju Isle (橘洲; Jú Zhōu) and Shuilu Isle (水陆洲; 水陸洲; Shuǐlù Zhōu; 'Water-and-land Isle'). It has a length of 5 kilometres (3.1 mi), a width of 40 to 140 metres (130 to 460 ft) and a total area of 370,900 square metres (91.64 acres). It was also a national AAAAA (5A) level tourist attraction and a national key scenic spot.",
+      "en": "Orange Isle is an isle in Xiang River, Changsha, Hunan, China. It also known by other names, such as Ju Isle (橘洲; Jú Zhōu) and Shuilu Isle (水陆洲; 水陸洲; Shuǐlù Zhōu; 'Water-and-land Isle'). It has a length of 5 kilometres (3.1 mi), a width of 40 to 140 metres (130 to 460 ft) and a total area of 370,900 square metres (91.64 acres). It was also a national AAAAA (5A) level tourist attraction and a national key scenic spot.",
+      "zh": "橘子洲坐落在湖南省长沙市岳麓区湘江中央，是一个狭长的沙洲，又名桔子洲、桔洲、橘洲、水陆洲。南北全长约5公里；东西最宽处约320米，最窄约170米。洲上有居民居住，现因为整体规划已迁出许多。橘子洲于2001年成为长沙岳麓山风景名胜区橘子洲景区。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1701708,
+      "lng": 112.9548198
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Orange_Isle%2C_Changsha_8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Orange_Isle",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-autumn-admiring-pavilion-4591392",
+    "source": "generated",
+    "title": {
+      "en": "Autumn-Admiring Pavilion",
+      "fr": "Autumn-Admiring Pavilion",
+      "zh": "爱晚亭"
+    },
+    "summary": {
+      "fr": "Édifice historique à Changsha.",
+      "en": "Autumn-Admiring Pavilion or Aiwan Pavilion is a Chinese pavilion on Mount Yuelu, in Yuelu District, Changsha, Hunan.",
+      "zh": "爱晚亭坐落在中国湖南省长沙市岳麓区岳麓山清风峡，同安徽省醉翁亭、杭州市湖心亭、北京市陶然亭并称“中国四大名亭”，是岳麓山风景名胜区重要观光点。"
+    },
+    "longDescription": {
+      "fr": "Autumn-Admiring Pavilion or Aiwan Pavilion is a Chinese pavilion on Mount Yuelu, in Yuelu District, Changsha, Hunan. Alongside the Zuiweng Pavilion, Taoran Pavilion and Huxin Pavilion, it is one of the Four Great Pavilions of Jiangnan.",
+      "en": "Autumn-Admiring Pavilion or Aiwan Pavilion is a Chinese pavilion on Mount Yuelu, in Yuelu District, Changsha, Hunan. Alongside the Zuiweng Pavilion, Taoran Pavilion and Huxin Pavilion, it is one of the Four Great Pavilions of Jiangnan.",
+      "zh": "爱晚亭坐落在中国湖南省长沙市岳麓区岳麓山清风峡，同安徽省醉翁亭、杭州市湖心亭、北京市陶然亭并称“中国四大名亭”，是岳麓山风景名胜区重要观光点。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1840081,
+      "lng": 112.9321703
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Changsha_Yuelu_Shan_Aiwan_Ting_2014.03.04_09-26-32.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Autumn-Admiring_Pavilion",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-tongguan-kiln-site-4015969",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Tongguan Kiln Site",
+      "fr": "Changsha Tongguan Kiln Site",
+      "zh": "长沙铜官窑遗址"
+    },
+    "summary": {
+      "fr": "Site archéologique à Changsha.",
+      "en": "The Tongguan Kiln, also called the Changsha Kiln, is located in Wazhaping (瓦渣坪), Tongguan Subdistrict, Changsha, Hunan, China. It is one of the major kiln sites in Tongguan to be protected at the national level.",
+      "zh": "长沙铜官窑，又称长沙窑，唐五代时期南方民窑，出产青瓷，同时运用多种装饰技法，品类繁多。长沙窑窑址坐落在湖南省长沙市望城区丁字湾街道内，因为最初发现地在铜官镇瓦渣坪，又称铜官窑、望成窑、瓦渣坪窑，与后世官窑并无联系。"
+    },
+    "longDescription": {
+      "fr": "The Tongguan Kiln, also called the Changsha Kiln, is located in Wazhaping (瓦渣坪), Tongguan Subdistrict, Changsha, Hunan, China. It is one of the major kiln sites in Tongguan to be protected at the national level. The place was a historical kiln site of potteries in the Tang (618-907 AD) and Five Dynasties periods (907-960 AD). The site covers about 68 hectares and found in 1956, it was the source place of underglaze by the Palace Museum's identification in 1957.",
+      "en": "The Tongguan Kiln, also called the Changsha Kiln, is located in Wazhaping (瓦渣坪), Tongguan Subdistrict, Changsha, Hunan, China. It is one of the major kiln sites in Tongguan to be protected at the national level. The place was a historical kiln site of potteries in the Tang (618-907 AD) and Five Dynasties periods (907-960 AD). The site covers about 68 hectares and found in 1956, it was the source place of underglaze by the Palace Museum's identification in 1957.",
+      "zh": "长沙铜官窑，又称长沙窑，唐五代时期南方民窑，出产青瓷，同时运用多种装饰技法，品类繁多。长沙窑窑址坐落在湖南省长沙市望城区丁字湾街道内，因为最初发现地在铜官镇瓦渣坪，又称铜官窑、望成窑、瓦渣坪窑，与后世官窑并无联系。该窑已被废弃千年，也未见相关文字记录。根据遗址地层推断，窑场创烧于中唐，晚唐、五代为其极盛期，其后衰落。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.4185732,
+      "lng": 112.82517
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Tang_earthenware_fragment_with_sancai_glaze_end_of_7th_early_8th_century_excavated_in_Nishapur_Iran.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tongguan_Kiln",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hunan-museum-9856520",
+    "source": "generated",
+    "title": {
+      "en": "Hunan Museum",
+      "fr": "Musée du Hunan",
+      "zh": "湖南省博物馆‌"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "The Hunan Museum is the provincial museum of Hunan, China. It was built in 1951 and opened to the public in July 1956. It is located in the provincial capital Changsha at No.",
+      "zh": "湖南省博物馆位于中华人民共和国湖南省长沙市开福区清水塘街道东风路50号，占地4.9万平方米，是湖南省最大的历史文化博物馆，曾用名「湖南博物院」。"
+    },
+    "longDescription": {
+      "fr": "The Hunan Museum is the provincial museum of Hunan, China. It was built in 1951 and opened to the public in July 1956. It is located in the provincial capital Changsha at No. 50, Dongfeng Lu next to the Revolutionary Martyr's Park.",
+      "en": "The Hunan Museum is the provincial museum of Hunan, China. It was built in 1951 and opened to the public in July 1956. It is located in the provincial capital Changsha at No. 50, Dongfeng Lu next to the Revolutionary Martyr's Park.",
+      "zh": "湖南省博物馆位于中华人民共和国湖南省长沙市开福区清水塘街道东风路50号，占地4.9万平方米，是湖南省最大的历史文化博物馆，曾用名「湖南博物院」。其初建于1951年3月，1956年7月正式建馆，1974年7月长沙马王堆汉墓出土文物陈列馆建成开放。2003年1月13日新陈列大楼建成开放。2008年5月18日，湖南省博物馆被中国文物局列为首批“国家一级博物馆”。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2153133,
+      "lng": 112.9882414
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Entrance_of_Hunan_Museum%2C_2018-09-28.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Hunan_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-concert-hall-6202944",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Concert Hall",
+      "fr": "Changsha Concert Hall",
+      "zh": "长沙音乐厅"
+    },
+    "summary": {
+      "fr": "Théâtre à Changsha.",
+      "en": "Changsha Concert Hall is located at Beichen Delta in Kaifu District of Changsha, Hunan. It is adjacent to the Changsha Museum, Changsha Planning Exhibition Hall and Changsha Library.",
+      "zh": "长沙音乐厅，位于中华人民共和国湖南省长沙市开福区长沙滨江文化园，和毗邻的长沙图书馆、长沙博物馆、长沙市规划展示馆合称为“三馆一厅”。总建筑面积为28161平方米。"
+    },
+    "longDescription": {
+      "fr": "Changsha Concert Hall is located at Beichen Delta in Kaifu District of Changsha, Hunan. It is adjacent to the Changsha Museum, Changsha Planning Exhibition Hall and Changsha Library. It has a constructed area of 28,161 square metres (303,120 sq ft).",
+      "en": "Changsha Concert Hall is located at Beichen Delta in Kaifu District of Changsha, Hunan. It is adjacent to the Changsha Museum, Changsha Planning Exhibition Hall and Changsha Library. It has a constructed area of 28,161 square metres (303,120 sq ft).",
+      "zh": "长沙音乐厅，位于中华人民共和国湖南省长沙市开福区长沙滨江文化园，和毗邻的长沙图书馆、长沙博物馆、长沙市规划展示馆合称为“三馆一厅”。总建筑面积为28161平方米。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2462756,
+      "lng": 112.9737602
+    },
+    "category": "show",
+    "subCategory": {
+      "fr": "Théâtre",
+      "en": "Theatre",
+      "zh": "剧院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Far_view_of_Changsha_Concert_Hall%2C_picture2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Changsha_Concert_Hall",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-museum-6202947",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Museum",
+      "fr": "Changsha Museum",
+      "zh": "长沙博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "The Changsha Museum is a history museum located at Beichen Delta in Kaifu District, Changsha, Hunan, China. It is adjacent to the Changsha Concert Hall, Changsha Planning Exhibition Hall and Changsha Library.",
+      "zh": "长沙博物馆是长沙市一所综合性博物馆，主要功能包括文物收集、展示宣传、保护研究、教育服务等，2009年进入首批国家二级博物馆名录。"
+    },
+    "longDescription": {
+      "fr": "The Changsha Museum is a history museum located at Beichen Delta in Kaifu District, Changsha, Hunan, China. It is adjacent to the Changsha Concert Hall, Changsha Planning Exhibition Hall and Changsha Library. It has a constructed area of 24,000 square metres (260,000 sq ft).",
+      "en": "The Changsha Museum is a history museum located at Beichen Delta in Kaifu District, Changsha, Hunan, China. It is adjacent to the Changsha Concert Hall, Changsha Planning Exhibition Hall and Changsha Library. It has a constructed area of 24,000 square metres (260,000 sq ft).",
+      "zh": "长沙博物馆是长沙市一所综合性博物馆，主要功能包括文物收集、展示宣传、保护研究、教育服务等，2009年进入首批国家二级博物馆名录。长沙博物馆新馆层高5层，建筑面积2.4万平方米，位于湖南省长沙市开福区长沙滨江文化园，毗邻长沙音乐厅、长沙市规划展示馆和长沙图书馆。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2452495,
+      "lng": 112.975061
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Far_view_of_Changsha_Museum%2C_picture2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Changsha_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tianxin-pavilion-1120086",
+    "source": "generated",
+    "title": {
+      "en": "Tianxin Pavilion",
+      "fr": "Pavillon Tianxin",
+      "zh": "天心阁"
+    },
+    "summary": {
+      "fr": "Ancien pavillon chinois situé sur la muraille de Changsha, province du Hunan, Chine.",
+      "en": "Tianxin Pavilion is a historic Chinese pavilion located on the ancient city wall of Changsha, Hunan.",
+      "zh": "天心阁，原名天星阁，坐落在中国湖南省长沙市天心区城南，地处贺龙体育文化中心西北面，紧邻蔡锷南路和城南路，阁楼与城墙、天心公园及其他建筑融为一体，为长沙重要古建筑之一。"
+    },
+    "longDescription": {
+      "fr": "Tianxin Pavilion is a historic Chinese pavilion located on the ancient city wall of Changsha, Hunan. The pavilion was first established in the 14th century, at the dawn of Ming dynasty (1368-1644), but because of war and natural disasters has been restored and renovated numerous times since then. The present version was completed in 1984. Tianxin Pavilion is composed of three pavilions, the three-stories main pavilion and the two-stories auxiliary pavilions.",
+      "en": "Tianxin Pavilion is a historic Chinese pavilion located on the ancient city wall of Changsha, Hunan. The pavilion was first established in the 14th century, at the dawn of Ming dynasty (1368-1644), but because of war and natural disasters has been restored and renovated numerous times since then. The present version was completed in 1984. Tianxin Pavilion is composed of three pavilions, the three-stories main pavilion and the two-stories auxiliary pavilions.",
+      "zh": "天心阁，原名天星阁，坐落在中国湖南省长沙市天心区城南，地处贺龙体育文化中心西北面，紧邻蔡锷南路和城南路，阁楼与城墙、天心公园及其他建筑融为一体，为长沙重要古建筑之一。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1871805,
+      "lng": 112.9757513
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Changsha_Tianxin_Pavilion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tianxin_Pavilion",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hunan-museum-of-geology-2256966",
+    "source": "generated",
+    "title": {
+      "en": "Hunan Museum of Geology",
+      "fr": "Hunan Museum of Geology",
+      "zh": "湖南省地质博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "Hunan Museum of Geology is a geology museum located in Tianxin District, Changsha, Hunan, China. It is adjacent to the Hunan Youth Activity Center, Hunan Mass Art Museum, and Hunan Science and Technology Museum.",
+      "zh": "湖南省地质博物馆坐落在中华人民共和国湖南省长沙市天心区杉木冲路49号，是是湖南省最大的自然类博物馆。湖南省地质博物馆毗邻湖南省青少年活动中心、湖南省群众艺术馆、湖南省科学技术馆。"
+    },
+    "longDescription": {
+      "fr": "Hunan Museum of Geology is a geology museum located in Tianxin District, Changsha, Hunan, China.\nIt is adjacent to the Hunan Youth Activity Center, Hunan Mass Art Museum, and Hunan Science and Technology Museum.",
+      "en": "Hunan Museum of Geology is a geology museum located in Tianxin District, Changsha, Hunan, China.\nIt is adjacent to the Hunan Youth Activity Center, Hunan Mass Art Museum, and Hunan Science and Technology Museum.",
+      "zh": "湖南省地质博物馆坐落在中华人民共和国湖南省长沙市天心区杉木冲路49号，是是湖南省最大的自然类博物馆。湖南省地质博物馆毗邻湖南省青少年活动中心、湖南省群众艺术馆、湖南省科学技术馆。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "天心区",
+      "en": "天心区",
+      "zh": "天心区"
+    },
+    "coordinates": {
+      "lat": 28.1108452,
+      "lng": 112.9767075
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Hunan_Museum_of_Geology4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Hunan_Museum_of_Geology",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-south-suburban-park-6822136",
+    "source": "generated",
+    "title": {
+      "en": "South Suburban Park",
+      "fr": "South Suburban Park",
+      "zh": "长沙南郊公园"
+    },
+    "summary": {
+      "fr": "Parc à Changsha.",
+      "en": "South Suburban Park is a mountainous urban park located in Tianxin District of Changsha, Hunan, China.",
+      "zh": "长沙南郊公园位于中华人民共和国湖南省长沙市天心区湘江以东新开铺，处猴子石大桥以东、东二环以北、书院路以西，占地37公顷，紧邻湘江。"
+    },
+    "longDescription": {
+      "fr": "South Suburban Park is a mountainous urban park located in Tianxin District of Changsha, Hunan, China. Situated adjacent to the Xiang River and facing Yuelu Mountain across the water, it spans approximately 0.365-square-kilometre (0.141 sq mi) and is renowned for its lush forest coverage, which reaches 93.7%, earning it the nickname \"Green Pearl of the East Xiang River\".",
+      "en": "South Suburban Park is a mountainous urban park located in Tianxin District of Changsha, Hunan, China. Situated adjacent to the Xiang River and facing Yuelu Mountain across the water, it spans approximately 0.365-square-kilometre (0.141 sq mi) and is renowned for its lush forest coverage, which reaches 93.7%, earning it the nickname \"Green Pearl of the East Xiang River\".",
+      "zh": "长沙南郊公园位于中华人民共和国湖南省长沙市天心区湘江以东新开铺，处猴子石大桥以东、东二环以北、书院路以西，占地37公顷，紧邻湘江。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1443878,
+      "lng": 112.9598107
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/A_lawn_in_South_Suburban_Park_2021120201.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/South_Suburban_Park_(Changsha)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-cathedral-of-the-immaculate-conception-4951305",
+    "source": "generated",
+    "title": {
+      "en": "Cathedral of the Immaculate Conception",
+      "fr": "Cathedral of the Immaculate Conception",
+      "zh": "长沙圣母无染原罪主教座堂"
+    },
+    "summary": {
+      "fr": "Bâtiment à Changsha.",
+      "en": "The Cathedral of the Immaculate Conception is a 20th-century English Gothic revival church that serves as the cathedral of the Roman Catholic Archdiocese of Changsha.",
+      "zh": "长沙圣母无染原罪主教座堂，为天主教长沙总教区的主教座堂，位于中国湖南省长沙市开福区湘春巷8号。 长沙圣母无染原罪主教座堂由意大利方济各会会士翁明德主教始建于1902年。1910年毁于抢米风潮。"
+    },
+    "longDescription": {
+      "fr": "The Cathedral of the Immaculate Conception is a 20th-century English Gothic revival church that serves as the cathedral of the Roman Catholic Archdiocese of Changsha. It is located in the Xiangchun Street, Kaifu District of Changsha, Hunan, China.",
+      "en": "The Cathedral of the Immaculate Conception is a 20th-century English Gothic revival church that serves as the cathedral of the Roman Catholic Archdiocese of Changsha. It is located in the Xiangchun Street, Kaifu District of Changsha, Hunan, China.",
+      "zh": "长沙圣母无染原罪主教座堂，为天主教长沙总教区的主教座堂，位于中国湖南省长沙市开福区湘春巷8号。\n长沙圣母无染原罪主教座堂由意大利方济各会会士翁明德主教始建于1902年。1910年毁于抢米风潮。1911年重建教堂，哥特式风格，内部装饰华丽，钟楼高22米。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2138937,
+      "lng": 112.9739143
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Cathedral_of_the_Immaculate_Conception_%28Changsha%298.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Cathedral_of_the_Immaculate_Conception_(Changsha)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-young-mao-zedong-statue-5042478",
+    "source": "generated",
+    "title": {
+      "en": "Young Mao Zedong Statue",
+      "fr": "Statue du jeune Mao Zedong",
+      "zh": "毛泽东青年艺术雕塑"
+    },
+    "summary": {
+      "fr": "Œuvre d'art à Changsha.",
+      "en": "The Young Mao Zedong statue or statue of Young Mao Zedong is located on Orange Isle in Changsha, Hunan. The monument stands 32 metres (105 ft) tall and depicts Mao Zedong's head.",
+      "zh": "毛泽东青年艺术雕塑位于中华人民共和国湖南省长沙市橘子洲头，以1925年青年时期的毛泽东形象为基础设计建造。该雕塑由广州美术学院黎明创作，湖南省建筑设计院有限公司设计。"
+    },
+    "longDescription": {
+      "fr": "The Young Mao Zedong statue or statue of Young Mao Zedong is located on Orange Isle in Changsha, Hunan. The monument stands 32 metres (105 ft) tall and depicts Mao Zedong's head. The Hunan People's Government began building it in 2007 and it was completed two years later, in 2009. It took more than 800 tons of granite mined from Fujian to complete.",
+      "en": "The Young Mao Zedong statue or statue of Young Mao Zedong is located on Orange Isle in Changsha, Hunan. The monument stands 32 metres (105 ft) tall and depicts Mao Zedong's head. The Hunan People's Government began building it in 2007 and it was completed two years later, in 2009. It took more than 800 tons of granite mined from Fujian to complete.",
+      "zh": "毛泽东青年艺术雕塑位于中华人民共和国湖南省长沙市橘子洲头，以1925年青年时期的毛泽东形象为基础设计建造。该雕塑由广州美术学院黎明创作，湖南省建筑设计院有限公司设计。于2007年开工建造，2009年12月20日完工，26日（毛泽东诞辰）举行落成典礼。该雕塑是中国目前唯一的青年毛泽东雕塑，它不仅突破了国内常见的站像惯例设计成半身像，也是中国现有毛泽东雕像中体量最大的。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.171082,
+      "lng": 112.9547925
+    },
+    "category": "photo-spot",
+    "subCategory": {
+      "fr": "Œuvre d'art",
+      "en": "Public artwork",
+      "zh": "公共艺术"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 60
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Mao_Zedong_youth_art_sculpture_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Young_Mao_Zedong_statue",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-church-christianity-9404518",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Church Christianity",
+      "fr": "Changsha Church Christianity",
+      "zh": "长沙市城北堂"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Changsha.",
+      "en": "The Changsha Church Christianity is a 20th-century Chinese traditional architecture church. It is located in the Xiangchun Street, Kaifu District of Changsha, Hunan, China.",
+      "zh": "长沙市城北堂，原名中华基督教会永仁堂，是中国湖南省长沙市的一座古老教堂，湖南省最大的基督教堂，位于开福区外湘春街80号。 该堂由英国伦敦会开辟于1902年，1912年移交给美北长老会。1917年重建。"
+    },
+    "longDescription": {
+      "fr": "The Changsha Church Christianity is a 20th-century Chinese traditional architecture church. It is located in the Xiangchun Street, Kaifu District of Changsha, Hunan, China.",
+      "en": "The Changsha Church Christianity is a 20th-century Chinese traditional architecture church. It is located in the Xiangchun Street, Kaifu District of Changsha, Hunan, China.",
+      "zh": "长沙市城北堂，原名中华基督教会永仁堂，是中国湖南省长沙市的一座古老教堂，湖南省最大的基督教堂，位于开福区外湘春街80号。\n该堂由英国伦敦会开辟于1902年，1912年移交给美北长老会。1917年重建。这座教堂采用中国传统的庑殿顶和歇山顶，可容纳700多人。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2147405,
+      "lng": 112.972693
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Changsha_Church_Christianity_222.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Changsha_Church_Christianity",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-beizhengjie-christian-church-2659653",
+    "source": "generated",
+    "title": {
+      "en": "Beizhengjie Christian Church",
+      "fr": "Beizhengjie Christian Church",
+      "zh": "北正街基督教堂"
+    },
+    "summary": {
+      "fr": "Église du Hunan, à Changsha.",
+      "en": "The Beizhengjie Christian Church, formerly known as Trinity Church, is a neo-Gothic Protestant church located on Huangxing North Road of Changsha, Hunan province, China, formerly belonging to the Episcopal Church of the United States.",
+      "zh": "北正街基督教堂，原名圣公会三一堂（英語：Trinity Church），是中国湖南省长沙市的一座古老石砌教堂，位于开福区黄兴北路76号（北正街）。"
+    },
+    "longDescription": {
+      "fr": "The Beizhengjie Christian Church, formerly known as Trinity Church, is a neo-Gothic Protestant church located on Huangxing North Road of Changsha, Hunan province, China, formerly belonging to the Episcopal Church of the United States.",
+      "en": "The Beizhengjie Christian Church, formerly known as Trinity Church, is a neo-Gothic Protestant church located on Huangxing North Road of Changsha, Hunan province, China, formerly belonging to the Episcopal Church of the United States.",
+      "zh": "北正街基督教堂，原名圣公会三一堂（英語：Trinity Church），是中国湖南省长沙市的一座古老石砌教堂，位于开福区黄兴北路76号（北正街）。\n三一堂由美国圣公会差会始建于1905年，1910年毁于抢米风潮，1911年到1915年重建。这座教堂完全用花岗石砌筑，哥特式风格，设计者为孟良佐主教。\n三一堂于1950年代关闭，被改作百货公司火柴仓库。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2069241,
+      "lng": 112.9705594
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Beizhengjie_Christ_Church_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Beizhengjie_Christian_Church",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-li-zijian-art-museum-2447369",
+    "source": "generated",
+    "title": {
+      "en": "Li Zijian Art Museum",
+      "fr": "Li Zijian Art Museum",
+      "zh": "李自健美术馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "The Li Zijian Art Museum is an art museum located in Yuelu District of Changsha, Hunan, China. It is adjacent to Yanghu Wetland Park and Xiangjiang New Area Planning Exhibition Hall.",
+      "zh": "李自健美术馆位于中华人民共和国湖南省长沙市岳麓区洋湖湿地公园片区的湘江之滨，由旅美画家李自健、丹慧夫妇独立投资建立的现代化公益美术馆。"
+    },
+    "longDescription": {
+      "fr": "The Li Zijian Art Museum is an art museum located in Yuelu District of Changsha, Hunan, China. It is adjacent to Yanghu Wetland Park and Xiangjiang New Area Planning Exhibition Hall. Li Zijian Art Museum is the largest private art museum in Hunan. It covers an area of 120,000-square-metre (1,300,000 sq ft) and a building area of 25,000-square-metre (270,000 sq ft), comprises the Li Zijian Oil Painting Exhibition Hall (李自健油画展厅), Chen Xichuan Sketch Exhibition Hall (陈西川素描展厅), Venerable Master Hsing Yun One-stroke Calligraphy Exhibition Hall (星云大师一笔字书法展厅), and Water Music Hall.",
+      "en": "The Li Zijian Art Museum is an art museum located in Yuelu District of Changsha, Hunan, China. It is adjacent to Yanghu Wetland Park and Xiangjiang New Area Planning Exhibition Hall. Li Zijian Art Museum is the largest private art museum in Hunan. It covers an area of 120,000-square-metre (1,300,000 sq ft) and a building area of 25,000-square-metre (270,000 sq ft), comprises the Li Zijian Oil Painting Exhibition Hall (李自健油画展厅), Chen Xichuan Sketch Exhibition Hall (陈西川素描展厅), Venerable Master Hsing Yun One-stroke Calligraphy Exhibition Hall (星云大师一笔字书法展厅), and Water Music Hall.",
+      "zh": "李自健美术馆位于中华人民共和国湖南省长沙市岳麓区洋湖湿地公园片区的湘江之滨，由旅美画家李自健、丹慧夫妇独立投资建立的现代化公益美术馆。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1224948,
+      "lng": 112.9439611
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Li_Zijian_Art_Museum_2023040113.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Li_Zijian_Art_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xie-zilong-photography-museum-2447370",
+    "source": "generated",
+    "title": {
+      "en": "Xie Zilong Photography Museum",
+      "fr": "Xie Zilong Photography Museum",
+      "zh": "谢子龙影像艺术馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "The Xie Zilong Photography Museum is a photography museum in Yuelu District of Changsha, Hunan, China.",
+      "zh": "谢子龙影像艺术馆，又名湖南谢子龙摄影博物馆，位于中国湖南省长沙市岳麓区潇湘南路一段387号洋湖湿地公园D区，于2017年开放，是一座以影像为主题的艺术馆。"
+    },
+    "longDescription": {
+      "fr": "The Xie Zilong Photography Museum is a photography museum in Yuelu District of Changsha, Hunan, China. It covers an area of approximately 6,666.67-square-metre (71,759.4 sq ft) and has a construction area of approximately 10,000-square-metre (110,000 sq ft). It is adjacent to Yanghu Wetland Park and Li Zijian Art Museum.",
+      "en": "The Xie Zilong Photography Museum is a photography museum in Yuelu District of Changsha, Hunan, China. It covers an area of approximately 6,666.67-square-metre (71,759.4 sq ft) and has a construction area of approximately 10,000-square-metre (110,000 sq ft). It is adjacent to Yanghu Wetland Park and Li Zijian Art Museum.",
+      "zh": "谢子龙影像艺术馆，又名湖南谢子龙摄影博物馆，位于中国湖南省长沙市岳麓区潇湘南路一段387号洋湖湿地公园D区，于2017年开放，是一座以影像为主题的艺术馆。\n艺术馆由中国摄影家协会副主席、老百姓大药房董事长谢子龙创建，投资1.5亿，是中国最大的公益影像艺术馆。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.121327,
+      "lng": 112.9416952
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Xie_Zilong_Photography_Museum_2023040111.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xie_Zilong_Photography_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dufu-jiangge-4229071",
+    "source": "generated",
+    "title": {
+      "en": "Dufu Jiangge",
+      "fr": "Dufu Jiangge",
+      "zh": "杜甫江阁"
+    },
+    "summary": {
+      "fr": "Site touristique à Changsha.",
+      "en": "Du Fu River Pavilion is a Chinese pavilion located on the bank of Xiang River, in Tianxin District of Changsha, Hunan, China, built in memory of the Tang (618-907) poet Du Fu (712-770).",
+      "zh": "杜甫江阁位于湖南长沙河东城区西湖桥，地处湘江路中段和西湖路交界处，临湘江，属于园林仿古建筑，为湘江风光带的一部分，与橘子洲、岳麓山隔江相望，距天心阁不足一千米。2005年10月正式对公众开放。"
+    },
+    "longDescription": {
+      "fr": "Du Fu River Pavilion is a Chinese pavilion located on the bank of Xiang River, in Tianxin District of Changsha, Hunan, China, built in memory of the Tang (618-907) poet Du Fu (712-770). It is a part of Xiang River Scenery Belt. The pavilion occupies a building area of 3,800 square metres (41,000 sq ft) and the total area is over 6,000 square metres (65,000 sq ft). It is adjacent to Orange Isle and Yuelu Mountain.",
+      "en": "Du Fu River Pavilion is a Chinese pavilion located on the bank of Xiang River, in Tianxin District of Changsha, Hunan, China, built in memory of the Tang (618-907) poet Du Fu (712-770). It is a part of Xiang River Scenery Belt. The pavilion occupies a building area of 3,800 square metres (41,000 sq ft) and the total area is over 6,000 square metres (65,000 sq ft). It is adjacent to Orange Isle and Yuelu Mountain.",
+      "zh": "杜甫江阁位于湖南长沙河东城区西湖桥，地处湘江路中段和西湖路交界处，临湘江，属于园林仿古建筑，为湘江风光带的一部分，与橘子洲、岳麓山隔江相望，距天心阁不足一千米。2005年10月正式对公众开放。江阁园林区占地6000多平方米，建筑面积3800多平方米，主阁共分四层，高18米。\n江阁为仿唐建筑，为纪念唐朝诗人杜甫所建。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1884571,
+      "lng": 112.9630603
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Changsha_Dufu_Pavilion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-jiandu-museum-7082008",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Jiandu Museum",
+      "fr": "Changsha Jiandu Museum",
+      "zh": "长沙简牍博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "The Changsha Jiandu Museum is a history museum located at No. 92 of Baisha Road in Tianxin District, Changsha, Hunan, China. It is adjacent to Baisha Well in the south and Tianxin Pavilion in the west.",
+      "zh": "长沙简牍博物馆位于中华人民共和国湖南省长沙市天心区白沙路92号，是中国第一座集简牍收藏、保护、整理、研究、陈列展示于一体的专题博物馆，是副县级全额拨款事业单位，隶属长沙市文化广电新闻出版局。"
+    },
+    "longDescription": {
+      "fr": "The Changsha Jiandu Museum is a history museum located at No. 92 of Baisha Road in Tianxin District, Changsha, Hunan, China. It is adjacent to Baisha Well in the south and Tianxin Pavilion in the west. Changsha Jiandu Museum is currently a large-scale modern themed museum dedicated to the collection, preservation, arrangement, study, and exhibition of bamboo and wooden slips (Jiandu).",
+      "en": "The Changsha Jiandu Museum is a history museum located at No. 92 of Baisha Road in Tianxin District, Changsha, Hunan, China. It is adjacent to Baisha Well in the south and Tianxin Pavilion in the west. Changsha Jiandu Museum is currently a large-scale modern themed museum dedicated to the collection, preservation, arrangement, study, and exhibition of bamboo and wooden slips (Jiandu).",
+      "zh": "长沙简牍博物馆位于中华人民共和国湖南省长沙市天心区白沙路92号，是中国第一座集简牍收藏、保护、整理、研究、陈列展示于一体的专题博物馆，是副县级全额拨款事业单位，隶属长沙市文化广电新闻出版局。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1883204,
+      "lng": 112.9775543
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Changsha_Jiandu_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Changsha_Jiandu_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yanghu-wetland-park-5867482",
+    "source": "generated",
+    "title": {
+      "en": "Yanghu Wetland Park",
+      "fr": "Yanghu Wetland Park",
+      "zh": "洋湖湿地公园"
+    },
+    "summary": {
+      "fr": "Parc à Changsha.",
+      "en": "Yanghu Wetland Park is a public wetland park in China, located at the western Changsha, Hunan. Covering an area of 0.53 square kilometres (0.20 sq mi), the park was established in 2010 and opened to the public in 2011.",
+      "zh": "洋湖国家湿地公园坐落在中国湖南省长沙市岳麓区，是一座公立湿地公园。洋湖国家湿地公园占地面积0.53平方公里，2010年建立，2011年对外开放参观。"
+    },
+    "longDescription": {
+      "fr": "Yanghu Wetland Park is a public wetland park in China, located at the western Changsha, Hunan. Covering an area of 0.53 square kilometres (0.20 sq mi), the park was established in 2010 and opened to the public in 2011. Located in the subdistrict of Yanghu, Yuelu District, Yanghu Wetland Park is bordered by Jin River on the South and east, South Xiaoxiang Avenue on the West, and Yanghu Avenue on the North.",
+      "en": "Yanghu Wetland Park is a public wetland park in China, located at the western Changsha, Hunan. Covering an area of 0.53 square kilometres (0.20 sq mi), the park was established in 2010 and opened to the public in 2011. Located in the subdistrict of Yanghu, Yuelu District, Yanghu Wetland Park is bordered by Jin River on the South and east, South Xiaoxiang Avenue on the West, and Yanghu Avenue on the North.",
+      "zh": "洋湖国家湿地公园坐落在中国湖南省长沙市岳麓区，是一座公立湿地公园。洋湖国家湿地公园占地面积0.53平方公里，2010年建立，2011年对外开放参观。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1296645,
+      "lng": 112.924498
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Export_of_Yanghu_Wetland_Park%2C_picture1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Yanghu_Wetland_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xiang-river-scenic-belt-9927896",
+    "source": "generated",
+    "title": {
+      "en": "Xiang River Scenic Belt",
+      "fr": "Xiang River Scenic Belt",
+      "zh": "湘江风光带"
+    },
+    "summary": {
+      "fr": "Parc à Changsha.",
+      "en": "The Xiang River Scenic Belt is a prominent waterfront area in Changsha, Hunan, China, stretching approximately 26-kilometre (16 mi) along the banks of the Xiang River.",
+      "zh": "湘江风光带，广义上指湘江沿岸的自然风光与人文景观。根据2004年2月11日湖南省政府发布的《湘江长沙株洲湘潭段生态经济带开发建设总体规划》（简称《湘江生态经济带开发建设总体规划》），“湘江风光带”为长株潭经济一体化（长株…"
+    },
+    "longDescription": {
+      "fr": "The Xiang River Scenic Belt is a prominent waterfront area in Changsha, Hunan, China, stretching approximately 26-kilometre (16 mi) along the banks of the Xiang River. It serves as a key recreational, cultural, and ecological corridor for Changsha.",
+      "en": "The Xiang River Scenic Belt is a prominent waterfront area in Changsha, Hunan, China, stretching approximately 26-kilometre (16 mi) along the banks of the Xiang River. It serves as a key recreational, cultural, and ecological corridor for Changsha.",
+      "zh": "湘江风光带，广义上指湘江沿岸的自然风光与人文景观。根据2004年2月11日湖南省政府发布的《湘江长沙株洲湘潭段生态经济带开发建设总体规划》（简称《湘江生态经济带开发建设总体规划》），“湘江风光带”为长株潭经济一体化（长株潭城市群）之湘江生态经济带的重要组成部分，又被称为“长株潭防洪景观道路工程”，整个工程以湘江为纽带，集防洪、生态绿化、旅游为一体的道路与景观。主体工程位于湘江东岸，分布于长沙、湘潭和株洲三市辖境内，全长约为72公里。据计划安排，整个工程于2008年底完工。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1284012,
+      "lng": 112.9454674
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Changsha_view6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xiang_River_Scenic_Belt",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lushan-temple-1175199",
+    "source": "generated",
+    "title": {
+      "en": "Lushan Temple",
+      "fr": "Lushan Temple",
+      "zh": "麓山寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Changsha.",
+      "en": "Lushan Temple, is a Buddhist temple at Yuelu Mountain, Changsha, Hunan, China. It includes the Entrance, Hall of Great Heroes, Zazen room, and dining room, etc.",
+      "zh": "麓山寺位于湖南省长沙市岳麓区岳麓山的半山腰，左临清风峡和白鹤泉，背靠碧虚峰，寺庙包括山门、主殿和后殿三部分，现存主体建筑为1986年以后重修，属于明朝风格；现为岳麓山风景名胜区重要观光点。"
+    },
+    "longDescription": {
+      "fr": "Lushan Temple, is a Buddhist temple at Yuelu Mountain, Changsha, Hunan, China. It includes the Entrance, Hall of Great Heroes, Zazen room, and dining room, etc.",
+      "en": "Lushan Temple, is a Buddhist temple at Yuelu Mountain, Changsha, Hunan, China. It includes the Entrance, Hall of Great Heroes, Zazen room, and dining room, etc.",
+      "zh": "麓山寺位于湖南省长沙市岳麓区岳麓山的半山腰，左临清风峡和白鹤泉，背靠碧虚峰，寺庙包括山门、主殿和后殿三部分，现存主体建筑为1986年以后重修，属于明朝风格；现为岳麓山风景名胜区重要观光点。寺庙为佛教传入湖南保存最古老的一座寺庙。1983年被评为汉族地区佛教全国重点寺院。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1804,
+      "lng": 112.944
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Changsha_Yuelu_Shan_Lushan_Si_2014.03.04_11-09-11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Lushan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-kaifu-temple-changsha-1065820",
+    "source": "generated",
+    "title": {
+      "en": "Kaifu Temple (Changsha)",
+      "fr": "Kaifu Temple (Changsha)",
+      "zh": "开福寺"
+    },
+    "summary": {
+      "fr": "Bâtiment du Hunan, à Changsha.",
+      "en": "Kaifu Temple is a Buddhist temple located in Kaifu District of Changsha City, Hunan province in the People's Republic of China. It includes Entrance, Hall of the Great Heroes, Assisted dnyana, Dining Room, etc.",
+      "zh": "开福寺坐落在湖南省长沙市开福区之城北新河，临湘江，主体建筑南北朝向，是佛教禅宗临济宗杨岐派的著名寺院。"
+    },
+    "longDescription": {
+      "fr": "Kaifu Temple is a Buddhist temple located in Kaifu District of Changsha City, Hunan province in the People's Republic of China. It includes Entrance, Hall of the Great Heroes, Assisted dnyana, Dining Room, etc. Kaifu Temple belongs to the Yangqi sect and Linji school of Buddhism. The temple is built within 16,000 square metres (170,000 sq ft) of land.",
+      "en": "Kaifu Temple is a Buddhist temple located in Kaifu District of Changsha City, Hunan province in the People's Republic of China. It includes Entrance, Hall of the Great Heroes, Assisted dnyana, Dining Room, etc. Kaifu Temple belongs to the Yangqi sect and Linji school of Buddhism. The temple is built within 16,000 square metres (170,000 sq ft) of land.",
+      "zh": "开福寺坐落在湖南省长沙市开福区之城北新河，临湘江，主体建筑南北朝向，是佛教禅宗临济宗杨岐派的著名寺院。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.228428689,
+      "lng": 112.972391648
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/KaiFuSi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Kaifu_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-da-an-temple-9375089",
+    "source": "generated",
+    "title": {
+      "en": "Da'an Temple",
+      "fr": "Da'an Temple",
+      "zh": "大安寺 (长沙市)"
+    },
+    "summary": {
+      "fr": "Temple à Changsha.",
+      "en": "Da'an Temple is a Buddhist temple located in Yuhua District, Changsha, Hunan, China.",
+      "zh": "大安寺，原名新安寺，坐落在中华人民共和国湖南省长沙市雨花区跳马镇，是一座禅宗比丘尼寺院。"
+    },
+    "longDescription": {
+      "fr": "Da'an Temple is a Buddhist temple located in Yuhua District, Changsha, Hunan, China.",
+      "en": "Da'an Temple is a Buddhist temple located in Yuhua District, Changsha, Hunan, China.",
+      "zh": "大安寺，原名新安寺，坐落在中华人民共和国湖南省长沙市雨花区跳马镇，是一座禅宗比丘尼寺院。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.074322222,
+      "lng": 113.08145
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Da%27an_Temple%2C_Changsha%2C_Hunan%2C_China_202111023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Da%27an_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zeng-guofan-tomb-7482443",
+    "source": "generated",
+    "title": {
+      "en": "Zeng Guofan Tomb",
+      "fr": "Zeng Guofan Tomb",
+      "zh": "曾国藩墓"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "The Tomb of Zeng Guofan is the tomb of Zeng Guofan, a Chinese statesman and military leader of the late Qing dynasty.",
+      "zh": "曾国藩墓位于湖南省长沙市岳麓区坪塘街道伏龙山，为晚清湘军首领、两江总督-曾国藩和妻子欧阳氏合葬墓。"
+    },
+    "longDescription": {
+      "fr": "The Tomb of Zeng Guofan is the tomb of Zeng Guofan, a Chinese statesman and military leader of the late Qing dynasty. The tomb dates from 1873, and is located in Pingtang Subdistrict, Yuelu District of Changsha, Hunan, China. In 2013 it has been the focus of the State Council of China as a National Historical and Cultural Site.",
+      "en": "The Tomb of Zeng Guofan is the tomb of Zeng Guofan, a Chinese statesman and military leader of the late Qing dynasty. The tomb dates from 1873, and is located in Pingtang Subdistrict, Yuelu District of Changsha, Hunan, China. In 2013 it has been the focus of the State Council of China as a National Historical and Cultural Site.",
+      "zh": "曾国藩墓位于湖南省长沙市岳麓区坪塘街道伏龙山，为晚清湘军首领、两江总督-曾国藩和妻子欧阳氏合葬墓。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.082029,
+      "lng": 112.895894
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tomb_of_Zeng_Guofan_2022011304.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tomb_of_Zeng_Guofan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-huang-xing-s-former-residence-1177085",
+    "source": "generated",
+    "title": {
+      "en": "Huang Xing's Former Residence",
+      "fr": "Huang Xing's Former Residence",
+      "zh": "黄兴故居"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "The Former Residence of Huang Xing or Huang Xing's Former Residence is where Huang Xing was born and lived from 1874 to 1893. It is located in Huangxing Town of Changsha County, Hunan.",
+      "zh": "黄兴故居坐落在中国湖南省长沙县黄兴镇杨坨村凉塘，距长沙市区东南方向10公里。故居始建于清朝同治三年（1864年）（另一说为同治元年），是一座典型的清代湖南民居。原有房间32间，今存12间。"
+    },
+    "longDescription": {
+      "fr": "The Former Residence of Huang Xing or Huang Xing's Former Residence is where Huang Xing was born and lived from 1874 to 1893. It is located in Huangxing Town of Changsha County, Hunan. Covering an area of 4,300-square-metre (46,000 sq ft), it has a total of 12 rooms, including Milling Room, Rice Milling Room, Grain Storehouse, Rice Storehouse, Kitchen, Reception Room, Bed Room, etc.",
+      "en": "The Former Residence of Huang Xing or Huang Xing's Former Residence is where Huang Xing was born and lived from 1874 to 1893. It is located in Huangxing Town of Changsha County, Hunan. Covering an area of 4,300-square-metre (46,000 sq ft), it has a total of 12 rooms, including Milling Room, Rice Milling Room, Grain Storehouse, Rice Storehouse, Kitchen, Reception Room, Bed Room, etc.",
+      "zh": "黄兴故居坐落在中国湖南省长沙县黄兴镇杨坨村凉塘，距长沙市区东南方向10公里。故居始建于清朝同治三年（1864年）（另一说为同治元年），是一座典型的清代湖南民居。原有房间32间，今存12间。上厅左边是黄兴居室，右边正房是其父母居室，下厅正房及耳房现已经改造为陈列室，介绍黄兴生平事迹。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.12016,
+      "lng": 113.09891
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Former_Residence_of_Huang_Xing%2C_picture4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Former_Residence_of_Huang_Xing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-xiao-jinguang-5253310",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Xiao Jinguang",
+      "fr": "Former Residence of Xiao Jinguang",
+      "zh": "肖劲光故居"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "The Former Residence of Xiao Jinguang is located in front of the Tianma Mountain, in Changsha, Hunan, China.",
+      "zh": "肖劲光故居又名萧劲光故居，坐落在中国湖南省长沙市岳麓区天马山赵洲港，是开国十大将之一萧劲光的出生地，是一座典型的江南民居。"
+    },
+    "longDescription": {
+      "fr": "The Former Residence of Xiao Jinguang is located in front of the Tianma Mountain, in Changsha, Hunan, China. It has a building area of about 350-square-metre (3,800 sq ft), embodies buildings such as central room, wing rooms, and utility rooms.",
+      "en": "The Former Residence of Xiao Jinguang is located in front of the Tianma Mountain, in Changsha, Hunan, China. It has a building area of about 350-square-metre (3,800 sq ft), embodies buildings such as central room, wing rooms, and utility rooms.",
+      "zh": "肖劲光故居又名萧劲光故居，坐落在中国湖南省长沙市岳麓区天马山赵洲港，是开国十大将之一萧劲光的出生地，是一座典型的江南民居。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.17578,
+      "lng": 112.94671
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Former_Residence_of_Xiao_Jinguang_2023090403.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Former_Residence_of_Xiao_Jinguang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yunlu-palace-0881377",
+    "source": "generated",
+    "title": {
+      "en": "Yunlu Palace",
+      "fr": "Yunlu Palace",
+      "zh": "云麓宫"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Changsha.",
+      "en": "Yunlu Palace is a Taoist temple located on the south side of Yuelu Mountain, in Yuelu District of Changsha, Hunan, China.",
+      "zh": "雲麓宮，是位於中華人民共和國湖南省長沙市的一座道观，在道教第二十三福地岳麓山（洞真墟）上，始建于明成化十四年（1478年），今為長沙市市級文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "Yunlu Palace is a Taoist temple located on the south side of Yuelu Mountain, in Yuelu District of Changsha, Hunan, China. It was originally built in 1478, but because of war has been rebuilt numerous times since then, with the last major one done in 1976.",
+      "en": "Yunlu Palace is a Taoist temple located on the south side of Yuelu Mountain, in Yuelu District of Changsha, Hunan, China. It was originally built in 1478, but because of war has been rebuilt numerous times since then, with the last major one done in 1976.",
+      "zh": "雲麓宮，是位於中華人民共和國湖南省長沙市的一座道观，在道教第二十三福地岳麓山（洞真墟）上，始建于明成化十四年（1478年），今為長沙市市級文物保護單位。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.18342,
+      "lng": 112.939938
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Yunlu_Palace2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Yunlu_Palace",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hunan-martyrs-park-5909796",
+    "source": "generated",
+    "title": {
+      "en": "Hunan Martyrs Park",
+      "fr": "Hunan Martyrs Park",
+      "zh": "湖南烈士公园"
+    },
+    "summary": {
+      "fr": "Parc à Changsha, Hunan, Chine.",
+      "en": "Hunan Martyr's Park is an urban park and the largest park in Changsha, Hunan, China. Covering 118 hectares (290 acres), the park opened to the public in 1953.",
+      "zh": "湖南烈士公园是湖南省长沙市面积最大，集纪念、游览和娱乐的综合性公园。位于长沙市东北，地属开福区，面积118公顷，其中水面约占40%。西到东风路，东临浏阳河，南至营盘路，北抵丝茅冲。"
+    },
+    "longDescription": {
+      "fr": "Hunan Martyr's Park is an urban park and the largest park in Changsha, Hunan, China. Covering 118 hectares (290 acres), the park opened to the public in 1953. It contains memorial sites alongside recreational and tourist areas. Hunan Martyr's Park has been designated as a \"Provincial Key Cultural Protection Unit\" by the Hunan government and a \"National Patriotic Education Base\" by the Propaganda Department of the Chinese Communist Party.",
+      "en": "Hunan Martyr's Park is an urban park and the largest park in Changsha, Hunan, China. Covering 118 hectares (290 acres), the park opened to the public in 1953. It contains memorial sites alongside recreational and tourist areas. Hunan Martyr's Park has been designated as a \"Provincial Key Cultural Protection Unit\" by the Hunan government and a \"National Patriotic Education Base\" by the Propaganda Department of the Chinese Communist Party.",
+      "zh": "湖南烈士公园是湖南省长沙市面积最大，集纪念、游览和娱乐的综合性公园。位于长沙市东北，地属开福区，面积118公顷，其中水面约占40%。西到东风路，东临浏阳河，南至营盘路，北抵丝茅冲。1950年，为纪念近百年为人民解放事业献身的革命先烈，湖南省省政府决定在此修建烈士公园。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.214581,
+      "lng": 112.999764
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E6%B9%96%E5%8D%97%E7%83%88%E5%A3%AB%E5%85%AC%E5%9B%AD%E7%BA%AA%E5%BF%B5%E7%A2%91.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Hunan_Martyr%27s_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yuquan-temple-changsha-5552884",
+    "source": "generated",
+    "title": {
+      "en": "Yuquan Temple (Changsha)",
+      "fr": "Yuquan Temple (Changsha)",
+      "zh": "玉泉寺 (长沙市)"
+    },
+    "summary": {
+      "fr": "Temple à Changsha.",
+      "en": "Yuquan Temple, formerly known as Palace of the Goddess, is a Buddhist temple located in Tianxin District of Changsha, Hunan.",
+      "zh": "玉泉寺，位于中国湖南省长沙市天心区，是一座汉传佛教临济宗寺院。"
+    },
+    "longDescription": {
+      "fr": "Yuquan Temple, formerly known as Palace of the Goddess, is a Buddhist temple located in Tianxin District of Changsha, Hunan.",
+      "en": "Yuquan Temple, formerly known as Palace of the Goddess, is a Buddhist temple located in Tianxin District of Changsha, Hunan.",
+      "zh": "玉泉寺，位于中国湖南省长沙市天心区，是一座汉传佛教临济宗寺院。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.161941,
+      "lng": 112.976114
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Changsha_Yuquan_Temple1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Yuquan_Temple_(Changsha)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xixin-chan-temple-8791961",
+    "source": "generated",
+    "title": {
+      "en": "Xixin Chan Temple",
+      "fr": "Xixin Chan Temple",
+      "zh": "洗心禅寺"
+    },
+    "summary": {
+      "fr": "Temple à Changsha.",
+      "en": "Xixin Chan Temple or Soul Refreshing Chan Temple is a Buddhist temple located at the foot of Mount Gaoding (高顶山), Wangcheng District, which is 8-square-kilometre (3.1 sq mi) north of Changsha.",
+      "zh": "洗心禅寺是中国湖南省长沙市望城区的一座汉传佛教禅宗临济宗的寺院。"
+    },
+    "longDescription": {
+      "fr": "Xixin Chan Temple or Soul Refreshing Chan Temple is a Buddhist temple located at the foot of Mount Gaoding (高顶山), Wangcheng District, which is 8-square-kilometre (3.1 sq mi) north of Changsha.",
+      "en": "Xixin Chan Temple or Soul Refreshing Chan Temple is a Buddhist temple located at the foot of Mount Gaoding (高顶山), Wangcheng District, which is 8-square-kilometre (3.1 sq mi) north of Changsha.",
+      "zh": "洗心禅寺是中国湖南省长沙市望城区的一座汉传佛教禅宗临济宗的寺院。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2845,
+      "lng": 112.86469722
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Shanmen%2C_Xixin_Chan_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xixin_Chan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-songbai-temple-5551429",
+    "source": "generated",
+    "title": {
+      "en": "Songbai Temple",
+      "fr": "Songbai Temple",
+      "zh": "松柏寺"
+    },
+    "summary": {
+      "fr": "Temple à Changsha.",
+      "en": "Songbai Temple is a Buddhist temple located in Changsha County, Hunan, China.",
+      "zh": "松柏寺位于中华人民共和国湖南省长沙县，是一座汉传佛教临济宗寺院。"
+    },
+    "longDescription": {
+      "fr": "Songbai Temple is a Buddhist temple located in Changsha County, Hunan, China.",
+      "en": "Songbai Temple is a Buddhist temple located in Changsha County, Hunan, China.",
+      "zh": "松柏寺位于中华人民共和国湖南省长沙县，是一座汉传佛教临济宗寺院。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.241122,
+      "lng": 113.068078
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Shanmen%2C_Songbai_Temple2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Songbai_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hongshan-temple-7450091",
+    "source": "generated",
+    "title": {
+      "en": "Hongshan Temple",
+      "fr": "Hongshan Temple",
+      "zh": "洪山寺"
+    },
+    "summary": {
+      "fr": "Temple à Changsha.",
+      "en": "Hongshan Temple is a Buddhist temple located in Hongshan Subdistrict, Kaifu District of Changsha, Hunan, China.",
+      "zh": "洪山寺坐落在中国湖南省长沙市开福区洪山街道麓峰山，是一座汉传佛教临济宗寺院。"
+    },
+    "longDescription": {
+      "fr": "Hongshan Temple is a Buddhist temple located in Hongshan Subdistrict, Kaifu District of Changsha, Hunan, China.",
+      "en": "Hongshan Temple is a Buddhist temple located in Hongshan Subdistrict, Kaifu District of Changsha, Hunan, China.",
+      "zh": "洪山寺坐落在中国湖南省长沙市开福区洪山街道麓峰山，是一座汉传佛教临济宗寺院。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.265585,
+      "lng": 113.036554
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Shanmen%2C_Hongshan_Temple_2023040101.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Hongshan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hunan-provincial-science-and-technology-museum-6684577",
+    "source": "generated",
+    "title": {
+      "en": "Hunan Provincial Science and Technology Museum",
+      "fr": "Hunan Provincial Science and Technology Museum",
+      "zh": "湖南省科学技术馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "Hunan Science and Technology Museum is a museum located in Tianxin District, Changsha, Hunan, China. It is adjacent to the Hunan Youth Activity Center, Hunan Mass Art Museum, and Hunan Museum of Geology.",
+      "zh": "湖南省科学技术馆坐落在中华人民共和国湖南省长沙市天心区杉木冲西路9号。湖南省科学技术馆毗邻湖南省青少年活动中心、湖南省群众艺术馆、湖南省地质博物馆。"
+    },
+    "longDescription": {
+      "fr": "Hunan Science and Technology Museum is a museum located in Tianxin District, Changsha, Hunan, China.\nIt is adjacent to the Hunan Youth Activity Center, Hunan Mass Art Museum, and Hunan Museum of Geology.",
+      "en": "Hunan Science and Technology Museum is a museum located in Tianxin District, Changsha, Hunan, China.\nIt is adjacent to the Hunan Youth Activity Center, Hunan Mass Art Museum, and Hunan Museum of Geology.",
+      "zh": "湖南省科学技术馆坐落在中华人民共和国湖南省长沙市天心区杉木冲西路9号。湖南省科学技术馆毗邻湖南省青少年活动中心、湖南省群众艺术馆、湖南省地质博物馆。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.113364,
+      "lng": 112.992521
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Hunan_Science_and_Technology_Museum10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Hunan_Science_and_Technology_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-ferris-wheel-1023056",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Ferris Wheel",
+      "fr": "Changsha Ferris Wheel",
+      "zh": "长沙摩天轮"
+    },
+    "summary": {
+      "fr": "Site touristique à Changsha.",
+      "en": "Changsha Ferris Wheel is a 120-meter (390 ft)-tall giant Ferris wheel in Changsha, Hunan, China that has a diameter of 99 meters (325 ft). It is adjacent to Helong Stadium.",
+      "zh": "长沙景点"
+    },
+    "longDescription": {
+      "fr": "Changsha Ferris Wheel is a 120-meter (390 ft)-tall giant Ferris wheel in Changsha, Hunan, China that has a diameter of 99 meters (325 ft). It is adjacent to Helong Stadium.\nIt was completed on September 30, 2004, and officially opened to the public on October 1, 2004.\nChangsha Ferris Wheel is one of four 120 m Ferris wheels in China, the other three being Suzhou Ferris Wheel (completed 2009), Tianjin Eye (completed 2008), and Zhengzhou Ferris Wheel (completed 2003).",
+      "en": "Changsha Ferris Wheel is a 120-meter (390 ft)-tall giant Ferris wheel in Changsha, Hunan, China that has a diameter of 99 meters (325 ft). It is adjacent to Helong Stadium.\nIt was completed on September 30, 2004, and officially opened to the public on October 1, 2004.\nChangsha Ferris Wheel is one of four 120 m Ferris wheels in China, the other three being Suzhou Ferris Wheel (completed 2009), Tianjin Eye (completed 2008), and Zhengzhou Ferris Wheel (completed 2003).",
+      "zh": "Changsha Ferris Wheel is a 120-meter (390 ft)-tall giant Ferris wheel in Changsha, Hunan, China that has a diameter of 99 meters (325 ft). It is adjacent to Helong Stadium.\nIt was completed on September 30, 2004, and officially opened to the public on October 1, 2004.\nChangsha Ferris Wheel is one of four 120 m Ferris…"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1822125,
+      "lng": 112.9800027
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Changsha_Ferris_Wheel_in_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Changsha_Ferris_Wheel",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-huang-xing-0794224",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Huang Xing",
+      "fr": "Tombeau de Huang Xing",
+      "zh": "黄兴墓"
+    },
+    "summary": {
+      "fr": "Tombeau à Changsha.",
+      "en": "Tomb in Changsha.",
+      "zh": "黄兴墓，位于中华人民共和国湖南省长沙市岳麓区的岳麓山上，全国重点文物保护单位。该墓葬是辛亥革命领导人之一黄兴的墓葬。该墓葬于1917年正式建成，为此北洋政府还为黄兴举行了国葬。"
+    },
+    "longDescription": {
+      "fr": "黄兴墓，位于中华人民共和国湖南省长沙市岳麓区的岳麓山上，全国重点文物保护单位。该墓葬是辛亥革命领导人之一黄兴的墓葬。该墓葬于1917年正式建成，为此北洋政府还为黄兴举行了国葬。黄兴墓前建有一座黄兴墓庐，供游人了解黄兴的事迹。",
+      "en": "黄兴墓，位于中华人民共和国湖南省长沙市岳麓区的岳麓山上，全国重点文物保护单位。该墓葬是辛亥革命领导人之一黄兴的墓葬。该墓葬于1917年正式建成，为此北洋政府还为黄兴举行了国葬。黄兴墓前建有一座黄兴墓庐，供游人了解黄兴的事迹。",
+      "zh": "黄兴墓，位于中华人民共和国湖南省长沙市岳麓区的岳麓山上，全国重点文物保护单位。该墓葬是辛亥革命领导人之一黄兴的墓葬。该墓葬于1917年正式建成，为此北洋政府还为黄兴举行了国葬。黄兴墓前建有一座黄兴墓庐，供游人了解黄兴的事迹。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.183986,
+      "lng": 112.92661
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Changsha_Yuelu_Shan_Huang_Xing_Mu_2014.03.04_10-44-07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%85%B4%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-mosque-1684606",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Mosque",
+      "fr": "Changsha Mosque",
+      "zh": "长沙清真寺"
+    },
+    "summary": {
+      "fr": "Bâtiment du Hunan, à Changsha.",
+      "en": "The Changsha Mosque is a mosque located on Mount Huilong (回龙山) in the Tianxin District of Changsha, in the Hunan province of China. The Changsha Mosque is the site of Changsha Islamic Association.",
+      "zh": "长沙宗教场所"
+    },
+    "longDescription": {
+      "fr": "The Changsha Mosque is a mosque located on Mount Huilong (回龙山) in the Tianxin District of Changsha, in the Hunan province of China. The Changsha Mosque is the site of Changsha Islamic Association.",
+      "en": "The Changsha Mosque is a mosque located on Mount Huilong (回龙山) in the Tianxin District of Changsha, in the Hunan province of China. The Changsha Mosque is the site of Changsha Islamic Association.",
+      "zh": "The Changsha Mosque (simplified Chinese: 长沙清真寺; traditional Chinese: 長沙清真寺; pinyin: Chángshā Qīngzhēnsì) is a mosque located on Mount Huilong (回龙山) in the Tianxin District of Changsha, in the Hunan province of China. The Changsha Mosque is the site of Changsha Islamic Association."
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.1836623,
+      "lng": 112.9772049
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Entrance_of_the_Changsha_Mosque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Changsha_Mosque",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chaozongjie-christian-church-2659651",
+    "source": "generated",
+    "title": {
+      "en": "Chaozongjie Christian Church",
+      "fr": "Chaozongjie Christian Church",
+      "zh": "潮宗街教堂"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Changsha.",
+      "en": "Church building in People's Republic of China.",
+      "zh": "潮宗街教堂，原名真耶稣教会长沙分会，是中国湖南省长沙市的一座古老教堂，位于开福区潮宗街。 该堂由真耶稣教会兴建于1924年，二层半建筑，青、红砖外墙，规模较大。"
+    },
+    "longDescription": {
+      "fr": "潮宗街教堂，原名真耶稣教会长沙分会，是中国湖南省长沙市的一座古老教堂，位于开福区潮宗街。\n该堂由真耶稣教会兴建于1924年，二层半建筑，青、红砖外墙，规模较大。该堂悬挂有几处中式对联，大门对联为“行所当行行真道，信以致信信福音”；二楼礼拜堂对联为“活水出锡安，澎湃分流东西海；灵恩先中土，丰盈普招亿兆民。”\n文化大革命期间，教堂关闭，为商标线带厂占用。",
+      "en": "潮宗街教堂，原名真耶稣教会长沙分会，是中国湖南省长沙市的一座古老教堂，位于开福区潮宗街。\n该堂由真耶稣教会兴建于1924年，二层半建筑，青、红砖外墙，规模较大。该堂悬挂有几处中式对联，大门对联为“行所当行行真道，信以致信信福音”；二楼礼拜堂对联为“活水出锡安，澎湃分流东西海；灵恩先中土，丰盈普招亿兆民。”\n文化大革命期间，教堂关闭，为商标线带厂占用。",
+      "zh": "潮宗街教堂，原名真耶稣教会长沙分会，是中国湖南省长沙市的一座古老教堂，位于开福区潮宗街。\n该堂由真耶稣教会兴建于1924年，二层半建筑，青、红砖外墙，规模较大。该堂悬挂有几处中式对联，大门对联为“行所当行行真道，信以致信信福音”；二楼礼拜堂对联为“活水出锡安，澎湃分流东西海；灵恩先中土，丰盈普招亿兆民。”\n文化大革命期间，教堂关闭，为商标线带厂占用。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2064935,
+      "lng": 112.9669971
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Chaozongjie_church.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BD%AE%E5%AE%97%E8%A1%97%E6%95%99%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-riverside-culture-park-6731302",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Riverside Culture Park",
+      "fr": "Changsha Riverside Culture Park",
+      "zh": "长沙滨江文化园"
+    },
+    "summary": {
+      "fr": "Centre culturel à Changsha.",
+      "en": "Arts centre in Changsha.",
+      "zh": "长沙滨江文化园位于长沙市湘江与浏阳河交汇处的北辰三角洲上，紧邻湘江大道北段，园内分布有长沙博物馆、长沙市规划展示馆、长沙图书馆、长沙音乐厅等文化场馆及景观塔等周边设施，合称“三馆一厅”。"
+    },
+    "longDescription": {
+      "fr": "长沙滨江文化园位于长沙市湘江与浏阳河交汇处的北辰三角洲上，紧邻湘江大道北段，园内分布有长沙博物馆、长沙市规划展示馆、长沙图书馆、长沙音乐厅等文化场馆及景观塔等周边设施，合称“三馆一厅”。长沙滨江文化园景区为国家4A级旅游景区。\n文化园区占地总面积为186亩，原为长沙化工厂所在地。工程总建筑面积约15.5万平方米，其中：博物馆3.42万平方米，图书馆3.13万平方米，音乐厅2.76万平方米，景观塔650平方米，地下架空层6.11万平方米，原核定概算总投资为13.76亿元。",
+      "en": "长沙滨江文化园位于长沙市湘江与浏阳河交汇处的北辰三角洲上，紧邻湘江大道北段，园内分布有长沙博物馆、长沙市规划展示馆、长沙图书馆、长沙音乐厅等文化场馆及景观塔等周边设施，合称“三馆一厅”。长沙滨江文化园景区为国家4A级旅游景区。\n文化园区占地总面积为186亩，原为长沙化工厂所在地。工程总建筑面积约15.5万平方米，其中：博物馆3.42万平方米，图书馆3.13万平方米，音乐厅2.76万平方米，景观塔650平方米，地下架空层6.11万平方米，原核定概算总投资为13.76亿元。",
+      "zh": "长沙滨江文化园位于长沙市湘江与浏阳河交汇处的北辰三角洲上，紧邻湘江大道北段，园内分布有长沙博物馆、长沙市规划展示馆、长沙图书馆、长沙音乐厅等文化场馆及景观塔等周边设施，合称“三馆一厅”。长沙滨江文化园景区为国家4A级旅游景区。\n文化园区占地总面积为186亩，原为长沙化工厂所在地。工程总建筑面积约15.5万平方米，其中：博物馆3.42万平方米，图书馆3.13万平方米，音乐厅2.76万平方米，景观塔650平方米，地下架空层6.11万平方米，原核定概算总投资为13.76亿元。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.2455177,
+      "lng": 112.9739422
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Centre culturel",
+      "en": "Arts centre",
+      "zh": "艺术中心"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E4%B8%89%E9%A6%86%E4%B8%80%E5%8E%85.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E6%BB%A8%E6%B1%9F%E6%96%87%E5%8C%96%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-cai-e-4192022",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Cai E",
+      "fr": "Tomb of Cai E",
+      "zh": "蔡锷墓"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "Heritage site in Changsha.",
+      "zh": "蔡锷墓坐落在中华人民共和国湖南省长沙市岳麓区岳麓山白鹤泉左后方山腰，现在是全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "蔡锷墓坐落在中华人民共和国湖南省长沙市岳麓区岳麓山白鹤泉左后方山腰，现在是全国重点文物保护单位。",
+      "en": "蔡锷墓坐落在中华人民共和国湖南省长沙市岳麓区岳麓山白鹤泉左后方山腰，现在是全国重点文物保护单位。",
+      "zh": "蔡锷墓坐落在中华人民共和国湖南省长沙市岳麓区岳麓山白鹤泉左后方山腰，现在是全国重点文物保护单位。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.18391,
+      "lng": 112.92778
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Cai_e%27s_tomb.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%94%A1%E9%94%B7%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-the-site-of-xinmin-society-1083063",
+    "source": "generated",
+    "title": {
+      "en": "The Site of Xinmin Society",
+      "fr": "The Site of Xinmin Society",
+      "zh": "新民学会成立会旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "Heritage site in Changsha.",
+      "zh": "新民學會成立會舊址，位於現湖南省長沙市桔子洲街道新民路社区（溁灣鎮），为蔡和森故居，新民学会成立会的召开地。"
+    },
+    "longDescription": {
+      "fr": "新民學會成立會舊址，位於現湖南省長沙市桔子洲街道新民路社区（溁灣鎮），为蔡和森故居，新民学会成立会的召开地。",
+      "en": "新民學會成立會舊址，位於現湖南省長沙市桔子洲街道新民路社区（溁灣鎮），为蔡和森故居，新民学会成立会的召开地。",
+      "zh": "新民學會成立會舊址，位於現湖南省長沙市桔子洲街道新民路社区（溁灣鎮），为蔡和森故居，新民学会成立会的召开地。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.19687,
+      "lng": 112.94676
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Site_of_Xinmin_Society4.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B0%91%E5%AD%A6%E4%BC%9A%E6%88%90%E7%AB%8B%E4%BC%9A%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-tsinghua-changsha-provisional-uni-0301917",
+    "source": "generated",
+    "title": {
+      "en": "Former Site of Tsinghua Changsha Provisional University",
+      "fr": "Former Site of Tsinghua Changsha Provisional University",
+      "zh": "清华长沙临时大学旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "Heritage site in Changsha.",
+      "zh": "清华长沙临时大学旧址，位于中国湖南省长沙市岳麓区今中南大学岳麓山校区内，是国立清华大学于抗战时期在岳麓山下左家垅修建的校舍。"
+    },
+    "longDescription": {
+      "fr": "清华长沙临时大学旧址，位于中国湖南省长沙市岳麓区今中南大学岳麓山校区内，是国立清华大学于抗战时期在岳麓山下左家垅修建的校舍。",
+      "en": "清华长沙临时大学旧址，位于中国湖南省长沙市岳麓区今中南大学岳麓山校区内，是国立清华大学于抗战时期在岳麓山下左家垅修建的校舍。",
+      "zh": "清华长沙临时大学旧址，位于中国湖南省长沙市岳麓区今中南大学岳麓山校区内，是国立清华大学于抗战时期在岳麓山下左家垅修建的校舍。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.174171903,
+      "lng": 112.926473698
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Heping_Hall%2C_Central_South_University%2C_Changsha%2C_Hunan%2C_China.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B8%85%E5%8D%8E%E9%95%BF%E6%B2%99%E4%B8%B4%E6%97%B6%E5%A4%A7%E5%AD%A6%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-fang-shuzhang-1221888",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Fang Shuzhang",
+      "fr": "Tomb of Fang Shuzhang",
+      "zh": "方叔章墓"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "Heritage site in Changsha.",
+      "zh": "方叔章墓坐落在中国湖南省长沙市岳麓区桃花岭山腰，是湖南和平解放主要推动者方叔章的坟墓，现为长沙市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "方叔章墓坐落在中国湖南省长沙市岳麓区桃花岭山腰，是湖南和平解放主要推动者方叔章的坟墓，现为长沙市文物保护单位。",
+      "en": "方叔章墓坐落在中国湖南省长沙市岳麓区桃花岭山腰，是湖南和平解放主要推动者方叔章的坟墓，现为长沙市文物保护单位。",
+      "zh": "方叔章墓坐落在中国湖南省长沙市岳麓区桃花岭山腰，是湖南和平解放主要推动者方叔章的坟墓，现为长沙市文物保护单位。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.185555555,
+      "lng": 112.899666666
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Fang_Biao%27s_tomb.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%96%B9%E5%8F%94%E7%AB%A0%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-hunan-first-normal-university-6952101",
+    "source": "generated",
+    "title": {
+      "en": "Site of Hunan First Normal University",
+      "fr": "Site of Hunan First Normal University",
+      "zh": "湖南省立第一师范学校旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "Heritage site in Changsha.",
+      "zh": "湖南省立第一师范学校旧址，又名毛泽东与第一师范纪念馆，位于中国湖南省长沙市天心区。 曾国藩、左宗棠、黄兴、徐特立、杨昌济、李达、田汉、毛泽东、任弼时、李维汉等曾在此（城南书院及以后各时期）求学或任教。"
+    },
+    "longDescription": {
+      "fr": "湖南省立第一师范学校旧址，又名毛泽东与第一师范纪念馆，位于中国湖南省长沙市天心区。\n曾国藩、左宗棠、黄兴、徐特立、杨昌济、李达、田汉、毛泽东、任弼时、李维汉等曾在此（城南书院及以后各时期）求学或任教。",
+      "en": "湖南省立第一师范学校旧址，又名毛泽东与第一师范纪念馆，位于中国湖南省长沙市天心区。\n曾国藩、左宗棠、黄兴、徐特立、杨昌济、李达、田汉、毛泽东、任弼时、李维汉等曾在此（城南书院及以后各时期）求学或任教。",
+      "zh": "湖南省立第一师范学校旧址，又名毛泽东与第一师范纪念馆，位于中国湖南省长沙市天心区。\n曾国藩、左宗棠、黄兴、徐特立、杨昌济、李达、田汉、毛泽东、任弼时、李维汉等曾在此（城南书院及以后各时期）求学或任教。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.17948,
+      "lng": 112.96665
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Site_of_Hunan_First_Normal_University%2C_2018-09-27_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8D%97%E7%9C%81%E7%AB%8B%E7%AC%AC%E4%B8%80%E5%B8%88%E8%8C%83%E5%AD%A6%E6%A0%A1%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yu-stele-in-mount-yuelu-8704273",
+    "source": "generated",
+    "title": {
+      "en": "Yu Stele in Mount Yuelu",
+      "fr": "Yu Stele in Mount Yuelu",
+      "zh": "岳麓山禹王碑"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "Heritage site in Changsha.",
+      "zh": "岳麓山禹王碑位于中国湖南省长沙市岳麓山云麓峰，刻于南宋嘉定五年（1212年），属摩崖石刻。1983年被列为湖南省文物保护单位，2013年被列为第七批全国重点文物保护单位。 禹王碑原刻于湖南衡山岣嵝峰，故称“岣嵝碑”。"
+    },
+    "longDescription": {
+      "fr": "岳麓山禹王碑位于中国湖南省长沙市岳麓山云麓峰，刻于南宋嘉定五年（1212年），属摩崖石刻。1983年被列为湖南省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n禹王碑原刻于湖南衡山岣嵝峰，故称“岣嵝碑”。相传此碑为颂扬夏禹遗迹，故又称“禹碑”、“大禹功德碑”。",
+      "en": "岳麓山禹王碑位于中国湖南省长沙市岳麓山云麓峰，刻于南宋嘉定五年（1212年），属摩崖石刻。1983年被列为湖南省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n禹王碑原刻于湖南衡山岣嵝峰，故称“岣嵝碑”。相传此碑为颂扬夏禹遗迹，故又称“禹碑”、“大禹功德碑”。",
+      "zh": "岳麓山禹王碑位于中国湖南省长沙市岳麓山云麓峰，刻于南宋嘉定五年（1212年），属摩崖石刻。1983年被列为湖南省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n禹王碑原刻于湖南衡山岣嵝峰，故称“岣嵝碑”。相传此碑为颂扬夏禹遗迹，故又称“禹碑”、“大禹功德碑”。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.18833333,
+      "lng": 112.92861111
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Changsha_Yuelu_Shan_Yu_Bei_2014.03.04_10-25-01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%BA%93%E5%B1%B1%E7%A6%B9%E7%8E%8B%E7%A2%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-mount-yuelu-martyrs-shrine-1818224",
+    "source": "generated",
+    "title": {
+      "en": "Mount Yuelu Martyrs' Shrine",
+      "fr": "Mount Yuelu Martyrs' Shrine",
+      "zh": "岳麓山忠烈祠"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Changsha.",
+      "en": "Heritage site in Changsha.",
+      "zh": "岳麓山忠烈祠位于中国湖南省长沙市岳麓区岳麓山赫石坡，坐落在湖南师范大学校园内，与岳王亭、爱国诗词碑廊、七十三军抗战阵亡将士墓等组成了岳麓山抗战文化园。 忠烈祠占地303.5平方米，祠内面积l34.59平方米。"
+    },
+    "longDescription": {
+      "fr": "岳麓山忠烈祠位于中国湖南省长沙市岳麓区岳麓山赫石坡，坐落在湖南师范大学校园内，与岳王亭、爱国诗词碑廊、七十三军抗战阵亡将士墓等组成了岳麓山抗战文化园。\n忠烈祠占地303.5平方米，祠内面积l34.59平方米。祠内现存“允武且仁”额，为刘建绪题，谭延闿书，正面檐柱镌联。祠的左侧壁上有刘建绪撰书的第四路军阵亡将士麓山忠烈祠记。",
+      "en": "岳麓山忠烈祠位于中国湖南省长沙市岳麓区岳麓山赫石坡，坐落在湖南师范大学校园内，与岳王亭、爱国诗词碑廊、七十三军抗战阵亡将士墓等组成了岳麓山抗战文化园。\n忠烈祠占地303.5平方米，祠内面积l34.59平方米。祠内现存“允武且仁”额，为刘建绪题，谭延闿书，正面檐柱镌联。祠的左侧壁上有刘建绪撰书的第四路军阵亡将士麓山忠烈祠记。",
+      "zh": "岳麓山忠烈祠位于中国湖南省长沙市岳麓区岳麓山赫石坡，坐落在湖南师范大学校园内，与岳王亭、爱国诗词碑廊、七十三军抗战阵亡将士墓等组成了岳麓山抗战文化园。\n忠烈祠占地303.5平方米，祠内面积l34.59平方米。祠内现存“允武且仁”额，为刘建绪题，谭延闿书，正面檐柱镌联。祠的左侧壁上有刘建绪撰书的第四路军阵亡将士麓山忠烈祠记。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.19258,
+      "lng": 112.94028
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mount_Yuelu_Martyrs%27_Shrine_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B6%BD%E9%BA%93%E5%B1%B1%E5%BF%A0%E7%83%88%E7%A5%A0",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lei-feng-memorial-hall-0394649",
+    "source": "generated",
+    "title": {
+      "en": "Lei Feng Memorial Hall",
+      "fr": "Lei Feng Memorial Hall",
+      "zh": "湖南雷锋纪念馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "Museum in Changsha.",
+      "zh": "湖南雷锋纪念馆位于中華人民共和國湖南省长沙市望城区雷锋街道，是纪念雷锋的场馆，被评为国家4A级旅游景区。"
+    },
+    "longDescription": {
+      "fr": "湖南雷锋纪念馆位于中華人民共和國湖南省长沙市望城区雷锋街道，是纪念雷锋的场馆，被评为国家4A级旅游景区。",
+      "en": "湖南雷锋纪念馆位于中華人民共和國湖南省长沙市望城区雷锋街道，是纪念雷锋的场馆，被评为国家4A级旅游景区。",
+      "zh": "湖南雷锋纪念馆位于中華人民共和國湖南省长沙市望城区雷锋街道，是纪念雷锋的场馆，被评为国家4A级旅游景区。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.20737,
+      "lng": 112.83964
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Lei_Feng_Memorial.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8D%97%E9%9B%B7%E9%94%8B%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-history-museum-of-the-chinese-communist-6011879",
+    "source": "generated",
+    "title": {
+      "en": "Changsha History Museum of the Chinese Communist Party",
+      "fr": "Changsha History Museum of the Chinese Communist Party",
+      "zh": "中国共产党长沙历史馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "Museum in Changsha.",
+      "zh": "中国共产党长沙历史馆又名长沙党史馆，位于中华人民共和国湖南省长沙市开福区八一路538号，是一座博物馆，负责中共长沙历史资料和文物的征集、研究、保管并开展陈列展览和宣传教育等工作。"
+    },
+    "longDescription": {
+      "fr": "中国共产党长沙历史馆又名长沙党史馆，位于中华人民共和国湖南省长沙市开福区八一路538号，是一座博物馆，负责中共长沙历史资料和文物的征集、研究、保管并开展陈列展览和宣传教育等工作。\n馆内包括中共湘区委员会旧址暨毛泽东杨开慧故居、毛泽东塑像广场、毛泽东诗词对联书法艺术碑廊、中国共产党长沙历史陈列大楼等部分。2024年度，党史馆的一般公共预算拨款为979.32万元。",
+      "en": "中国共产党长沙历史馆又名长沙党史馆，位于中华人民共和国湖南省长沙市开福区八一路538号，是一座博物馆，负责中共长沙历史资料和文物的征集、研究、保管并开展陈列展览和宣传教育等工作。\n馆内包括中共湘区委员会旧址暨毛泽东杨开慧故居、毛泽东塑像广场、毛泽东诗词对联书法艺术碑廊、中国共产党长沙历史陈列大楼等部分。2024年度，党史馆的一般公共预算拨款为979.32万元。",
+      "zh": "中国共产党长沙历史馆又名长沙党史馆，位于中华人民共和国湖南省长沙市开福区八一路538号，是一座博物馆，负责中共长沙历史资料和文物的征集、研究、保管并开展陈列展览和宣传教育等工作。\n馆内包括中共湘区委员会旧址暨毛泽东杨开慧故居、毛泽东塑像广场、毛泽东诗词对联书法艺术碑廊、中国共产党长沙历史陈列大楼等部分。2024年度，党史馆的一般公共预算拨款为979.32万元。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.20166,
+      "lng": 112.98337
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Changsha_City_Museum_%2810114079594%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E9%95%BF%E6%B2%99%E5%8E%86%E5%8F%B2%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-museum-of-chinese-academies-5911985",
+    "source": "generated",
+    "title": {
+      "en": "Museum of Chinese Academies",
+      "fr": "Museum of Chinese Academies",
+      "zh": "中国书院博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "Museum in Changsha, China.",
+      "zh": "中国书院博物馆位于中华人民共和国湖南省长沙市岳麓区麓山南路湖南大学内，设立于2002年，是全国唯一的书院专题博物馆。"
+    },
+    "longDescription": {
+      "fr": "中国书院博物馆位于中华人民共和国湖南省长沙市岳麓区麓山南路湖南大学内，设立于2002年，是全国唯一的书院专题博物馆。\n中国书院博物馆包含岳麓书院和中国书院博物馆陈列馆两部分，后者总投资人民币5000多万元，建筑总面积4768平方米，由湖南大学魏春雨教授设计。",
+      "en": "中国书院博物馆位于中华人民共和国湖南省长沙市岳麓区麓山南路湖南大学内，设立于2002年，是全国唯一的书院专题博物馆。\n中国书院博物馆包含岳麓书院和中国书院博物馆陈列馆两部分，后者总投资人民币5000多万元，建筑总面积4768平方米，由湖南大学魏春雨教授设计。",
+      "zh": "中国书院博物馆位于中华人民共和国湖南省长沙市岳麓区麓山南路湖南大学内，设立于2002年，是全国唯一的书院专题博物馆。\n中国书院博物馆包含岳麓书院和中国书院博物馆陈列馆两部分，后者总投资人民币5000多万元，建筑总面积4768平方米，由湖南大学魏春雨教授设计。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.18306,
+      "lng": 112.93579
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E4%B8%AD%E5%9B%BD%E4%B9%A6%E9%99%A2%E5%8D%9A%E7%89%A9%E9%A6%86.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%B9%A6%E9%99%A2%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chu-tomb-at-liuchengqiao-1645758",
+    "source": "generated",
+    "title": {
+      "en": "Chu Tomb at Liuchengqiao",
+      "fr": "Chu Tomb at Liuchengqiao",
+      "zh": "浏城桥楚墓"
+    },
+    "summary": {
+      "fr": "Tombeau à Changsha.",
+      "en": "Tomb in Changsha.",
+      "zh": "浏城桥楚墓是位于中国湖南省长沙市老城城东浏城桥的战国楚墓，为战国时期楚国某大夫级官员之墓，于1982年11月9日被列为长沙市文物保护单位。这座墓葬，是长沙市规模较大、陪葬品最丰富的战国楚墓。"
+    },
+    "longDescription": {
+      "fr": "浏城桥楚墓是位于中国湖南省长沙市老城城东浏城桥的战国楚墓，为战国时期楚国某大夫级官员之墓，于1982年11月9日被列为长沙市文物保护单位。这座墓葬，是长沙市规模较大、陪葬品最丰富的战国楚墓。",
+      "en": "浏城桥楚墓是位于中国湖南省长沙市老城城东浏城桥的战国楚墓，为战国时期楚国某大夫级官员之墓，于1982年11月9日被列为长沙市文物保护单位。这座墓葬，是长沙市规模较大、陪葬品最丰富的战国楚墓。",
+      "zh": "浏城桥楚墓是位于中国湖南省长沙市老城城东浏城桥的战国楚墓，为战国时期楚国某大夫级官员之墓，于1982年11月9日被列为长沙市文物保护单位。这座墓葬，是长沙市规模较大、陪葬品最丰富的战国楚墓。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.19466667,
+      "lng": 112.98114722
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Relic_of_Liuchengqiao.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B5%8F%E5%9F%8E%E6%A1%A5%E6%A5%9A%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changsha-planning-exhibition-hall-5960455",
+    "source": "generated",
+    "title": {
+      "en": "Changsha Planning Exhibition Hall",
+      "fr": "Changsha Planning Exhibition Hall",
+      "zh": "长沙规划展示馆"
+    },
+    "summary": {
+      "fr": "Musée à Changsha.",
+      "en": "Museum in Changsha.",
+      "zh": "长沙规划展示馆位于中华人民共和国湖南省长沙市开福区滨江文化园，是集规划展示、科普教育、公众参与等功能于一体的专业展馆。"
+    },
+    "longDescription": {
+      "fr": "长沙规划展示馆位于中华人民共和国湖南省长沙市开福区滨江文化园，是集规划展示、科普教育、公众参与等功能于一体的专业展馆。",
+      "en": "长沙规划展示馆位于中华人民共和国湖南省长沙市开福区滨江文化园，是集规划展示、科普教育、公众参与等功能于一体的专业展馆。",
+      "zh": "长沙规划展示馆位于中华人民共和国湖南省长沙市开福区滨江文化园，是集规划展示、科普教育、公众参与等功能于一体的专业展馆。"
+    },
+    "citySlug": "changsha",
+    "district": {
+      "fr": "Changsha",
+      "en": "Changsha",
+      "zh": "长沙"
+    },
+    "coordinates": {
+      "lat": 28.24523,
+      "lng": 112.97514
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Changsha_Planning_Exhibition_Hall_20230330.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E8%A7%84%E5%88%92%E5%B1%95%E7%A4%BA%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

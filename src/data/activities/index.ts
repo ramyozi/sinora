@@ -3,7 +3,7 @@ import { shanghaiActivities } from "./dataset/shanghai";
 import { chengduActivities } from "./dataset/chengdu";
 import { xianActivities } from "./dataset/xian";
 import { generatedActivities } from "./generated";
-import { EXCLUDED_GENERATED_SLUGS } from "./excluded";
+import { isExcludedGenerated, REPLACED_GENERATED_SLUGS } from "./excluded";
 import { computeEditorialScore } from "./scoring";
 import type { Activity } from "./types";
 
@@ -81,7 +81,7 @@ const curatedSlugs = new Set(curatedActivities.map((a) => a.slug));
 export const activities: Activity[] = [
   ...curatedActivities,
   ...generatedActivities.filter(
-    (a) => !curatedSlugs.has(a.slug) && !EXCLUDED_GENERATED_SLUGS.has(a.slug),
+    (a) => !curatedSlugs.has(a.slug) && !isExcludedGenerated(a.slug),
   ),
 ];
 
@@ -94,6 +94,28 @@ export function getAllActivities(): Activity[] {
 
 export function getActivityBySlug(slug: string): Activity | undefined {
   return bySlug.get(slug);
+}
+
+// Lieux generes par racine de slug (sans l'identifiant final), pour les
+// adresses d'une generation precedente.
+const byStem = new Map<string, Activity[]>();
+for (const a of activities) {
+  if (!a.slug.startsWith("gen-")) continue;
+  const stem = a.slug.replace(/-\d+$/, "");
+  byStem.set(stem, [...(byStem.get(stem) ?? []), a]);
+}
+
+/**
+ * Slug actuel d'une ancienne adresse : fiche remplacee, ou meme lieu revenu
+ * avec un autre identifiant OSM ou Wikidata. Null si rien ne correspond.
+ */
+export function resolveActivitySlug(slug: string): string | null {
+  if (bySlug.has(slug)) return slug;
+  const replaced = REPLACED_GENERATED_SLUGS[slug];
+  if (replaced && replaced !== slug) return resolveActivitySlug(replaced);
+  if (!slug.startsWith("gen-")) return null;
+  const same = byStem.get(slug.replace(/-\d+$/, ""));
+  return same?.length === 1 ? same[0]!.slug : null;
 }
 
 export function getActivitiesByCity(citySlug: string): Activity[] {

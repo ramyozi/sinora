@@ -1,0 +1,4463 @@
+[
+  {
+    "slug": "gen-tower-of-the-yellow-crane-1641900",
+    "source": "generated",
+    "title": {
+      "en": "Tower of the Yellow Crane",
+      "fr": "Tour de la Grue jaune",
+      "zh": "黄鹤楼"
+    },
+    "summary": {
+      "fr": "La tour de la Grue jaune, est un bâtiment de cinq étages de grande importance pour l'histoire de l'art chinois, édifié sur la colline du Serpent, dans le district de Wuchang, à Wuhan, province de Hubei, en République populaire de Chine. Son plus haut balcon offre une belle vue sur le fleuve Yangtze à l'Ouest. À l'Est de la colline on peut également, pour quelques yuans, faire sonner la grande cloche du temple.",
+      "en": "Yellow Crane Tower is a traditional Chinese tower located in Wuhan. The current structure was built from 1981 to 1985, but the tower has existed in various forms from as early as AD 223.",
+      "zh": "黄鹤楼位于中华人民共和国湖北省武汉市武昌蛇山上，与湖南岳阳楼、江西滕王阁合称江南三大名楼，是中国国家旅游胜地四十佳之一。黄鹤楼被称为“天下绝景”，这一称谓源自宋徽宗的一幅画“天下绝景黄鹤楼”。"
+    },
+    "longDescription": {
+      "fr": "La tour de la Grue jaune, est un bâtiment de cinq étages de grande importance pour l'histoire de l'art chinois, édifié sur la colline du Serpent, dans le district de Wuchang, à Wuhan, province de Hubei, en République populaire de Chine. Son plus haut balcon offre une belle vue sur le fleuve Yangtze à l'Ouest. À l'Est de la colline on peut également, pour quelques yuans, faire sonner la grande cloche du temple.",
+      "en": "Yellow Crane Tower is a traditional Chinese tower located in Wuhan. The current structure was built from 1981 to 1985, but the tower has existed in various forms from as early as AD 223. The current Yellow Crane Tower is 51.4 m (169 ft) high and covers an area of 3,219 m2 (34,650 sq ft). It is situated on Snake Hill (蛇山), one kilometer away from the original site, on the banks of the Yangtze River in Wuchang District.",
+      "zh": "黄鹤楼位于中华人民共和国湖北省武汉市武昌蛇山上，与湖南岳阳楼、江西滕王阁合称江南三大名楼，是中国国家旅游胜地四十佳之一。黄鹤楼被称为“天下绝景”，这一称谓源自宋徽宗的一幅画“天下绝景黄鹤楼”。始建于三国时代吴黄武二年（公元223年），自初代開始，距今已有1800年历史，历代屡修屡毁，上一代為三層式，毀於1884年，黄鹤楼原址靠近江边，被选用为武汉长江公铁两用大桥的引桥起点，现在的黄鹤楼是于1985年异址重建的。最新一代版黄鹤楼共5层，高51.4米。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "武昌区",
+      "en": "武昌区",
+      "zh": "武昌区"
+    },
+    "coordinates": {
+      "lat": 30.5470776,
+      "lng": 114.2970471
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/CN_-_Hubei_-_Wuhan_-_Kranichpagode.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Tour_de_la_Grue_jaune",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guiyuan-temple-2728732",
+    "source": "generated",
+    "title": {
+      "en": "Guiyuan Temple",
+      "fr": "Temple Guiyuanshen",
+      "zh": "归元寺"
+    },
+    "summary": {
+      "fr": "Temple bouddhiste datant de la dynastie Yuan et situé à Wuhan, province de Hubei, Chine.",
+      "en": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China.",
+      "zh": "归元寺，位于汉阳区翠微路和歸元寺路交界，是中国湖北省武汉市的一座著名佛教曹洞宗寺院，武汉的佛教四大丛林（还包括宝通寺、莲溪寺、正觉寺）之一。湖北省佛教协会和武汉市佛教协会的所在地,湖北省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "Le temple Guiyuanshen…",
+      "en": "Guiyuan Temple is a Buddhist temple located on Cuiwei Road in Hanyang District of Wuhan, Hubei, China.\nIt was built in the 15th year of Shunzhi period (1658) of the Qing dynasty (1644-1911), and has a land area of 4.67 acres (1.89 ha). The New Pavilion built in 1922 is the treasury of the temple.",
+      "zh": "归元寺，位于汉阳区翠微路和歸元寺路交界，是中国湖北省武汉市的一座著名佛教曹洞宗寺院，武汉的佛教四大丛林（还包括宝通寺、莲溪寺、正觉寺）之一。湖北省佛教协会和武汉市佛教协会的所在地,湖北省文物保护单位。中国国务院首批公布的开展宗教活动的重点寺庙。寺名取佛经“归元性不二，方便有多门”之语意。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5477502,
+      "lng": 114.2537114
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Guiyuan_temple_Wuhan2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_Guiyuan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hubei-provincial-museum-3656371",
+    "source": "generated",
+    "title": {
+      "en": "Hubei Provincial Museum",
+      "fr": "Musée provincial du Hubei",
+      "zh": "湖北省博物馆"
+    },
+    "summary": {
+      "fr": "Musée situé à Wuhan, dans la province du Hubei, à Wuhan.",
+      "en": "The Hubei Provincial Museum is a first class museum in China, with a large amount of state-level historic and cultural relics.",
+      "zh": "湖北省博物馆位于中华人民共和国湖北省武汉市武昌区东湖路160号，是湖北省唯一的省级综合性博物馆，也是国家一级博物馆、中央和地方共建的八家国家级重点博物馆之一，国家文物局挂牌的饱水漆木器保护基地，中国博物馆协会乐器专委会主…"
+    },
+    "longDescription": {
+      "fr": "Musée provincial du Hubei…",
+      "en": "The Hubei Provincial Museum is a first class museum in China, with a large amount of state-level historic and cultural relics. Established in 1953, the museum moved to its present location in 1960 and gained its present name in 1963. Since 1999 a number of new buildings have been added. The museum received 1,992,512 visitors in 2017.",
+      "zh": "湖北省博物馆位于中华人民共和国湖北省武汉市武昌区东湖路160号，是湖北省唯一的省级综合性博物馆，也是国家一级博物馆、中央和地方共建的八家国家级重点博物馆之一，国家文物局挂牌的饱水漆木器保护基地，中国博物馆协会乐器专委会主任委员单位，主要承担着全省文物的收藏、保管、保护、陈列展览及藏品的研究工作。该馆是国家旅游局命名的国家5A级旅游景区东湖的重要组成部分。\n湖北省博物馆现有藏品48万余件，国家一级文物近千件。以屈家岭文化、石家河文化为代表的史前陶器，盘龙城和曾侯乙墓为代表的青铜器，春秋中期楚墓到汉墓出土的大量漆器，曾侯乙墓、郭店楚墓、望山楚墓、包山楚墓、云梦秦墓出土的大量竹简，梁庄王墓、郢靖王墓出土的藩王文物最具特色，是馆藏文物的代表…"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "武昌区",
+      "en": "武昌区",
+      "zh": "武昌区"
+    },
+    "coordinates": {
+      "lat": 30.5637405,
+      "lng": 114.3597263
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Hubei_Provincial_Museum.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_provincial_du_Hubei",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-huanan-seafood-wholesale-market-4859133",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan Huanan Seafood Wholesale Market",
+      "fr": "Marché de gros de fruits de mer de Huanan",
+      "zh": "武汉华南海鲜批发市场"
+    },
+    "summary": {
+      "fr": "Le marché de gros de fruits de mer de Huanan est un marché de fruits de mer et d'autres animaux vivants (yewei) situé dans le district de Jianghan de la ville de Wuhan, province du Hubei, en Chine.",
+      "en": "The Wuhan Huanan Seafood Wholesale Market, also known as the Huanan Seafood Market (Huanan means 'South China') was a seafood market in Jianghan District, Wuhan, the capital of Hubei Province, in Central China.",
+      "zh": "武汉华南海鲜批发市场，又名华南海鲜市场，是中华人民共和国湖北省武汉市的一个海鲜专业批发市场。"
+    },
+    "longDescription": {
+      "fr": "Le marché de gros de fruits de mer de Huanan est un marché de fruits de mer et d'autres animaux vivants (yewei) situé dans le district de Jianghan de la ville de Wuhan, province du Hubei, en Chine. Ce type de marché est dit marché humide.\nIl a attiré l'attention des médias après que l'Organisation mondiale de la santé a été informée le 31 décembre 2019 d'une épidémie de pneumonie à Wuhan, qui y était potentiellement centrée. Sur les 41 patients initialement hospitalisés pour une pneumonie, qui…",
+      "en": "The Wuhan Huanan Seafood Wholesale Market, also known as the Huanan Seafood Market (Huanan means 'South China') was a seafood market in Jianghan District, Wuhan, the capital of Hubei Province, in Central China. The market opened on 19 June 2002.\nThe market became widely known worldwide after being identified by some sources as the epicenter site of SARS-CoV-2 (COVID-19) and the resulting pandemic. It is still one of the most likely points of origin for the disease.",
+      "zh": "武汉华南海鲜批发市场，又名华南海鲜市场，是中华人民共和国湖北省武汉市的一个海鲜专业批发市场。位于江汉区汉口金家墩地区，发展大道（二环线）、新華路交界，汉口火车站附近，临近同为武汉华南置业集团有限公司隶属的华南果批（华南果品批发市场），是武汉也是华中地区规模最大的海鲜水产批发交易市场。市场总建筑面积5万平方米，投资金额近人民幣5000万元，有经营户1000余户。由于被认为是2019冠状病毒病疫情的最初爆发地点，武汉华南海鲜批发市场成为了舆论焦点。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.6196997,
+      "lng": 114.2573838
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Huanan_Seafood_Wholesale_Market.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/March%C3%A9_de_gros_de_fruits_de_mer_de_Huanan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-revolution-museum-3665742",
+    "source": "generated",
+    "title": {
+      "en": "Revolution Museum",
+      "fr": "Musée de la révolution de 1911",
+      "zh": "辛亥革命博物馆"
+    },
+    "summary": {
+      "fr": "Le musée de la révolution de 1911 (辛亥革命博物馆), aussi appelé musée la révolution Xinhan de Wuhan, est un musée thématique construit à Wuhan à l'occasion du centenaire de la révolution chinoise de 1911.",
+      "en": "The Xinhai Revolution Museum, fully named as Wuhan Xinhai Revolution Museum, also known as the Revolution of 1911 Museum, 1911 Revolution Museum, is a Wuhan-based thematic museum built to commemorate the 100th anniversary of the \"Wuchang First Uprising of the Xinhai Revolution\" (辛亥革命武昌首義). The museum is located in the Wuchang District, Wuhan City, with a total construction area of 22,142 square meters.",
+      "zh": "辛亥革命博物馆位于中华人民共和国湖北省武汉市武昌区彭刘杨路258号，是一座国有专题性博物馆，为纪念辛亥革命百年而建。该馆位于武昌区首义广场之南，建筑面积22,142平方米，用地50,000平方米。"
+    },
+    "longDescription": {
+      "fr": "Le musée de la révolution de 1911 (辛亥革命博物馆), aussi appelé musée la révolution Xinhan de Wuhan, est un musée thématique construit à Wuhan à l'occasion du centenaire de la révolution chinoise de 1911.\nSa construction a duré d'août 2009 à septembre 2011 et il a été ouvert le 15 octobre 2011.",
+      "en": "The Xinhai Revolution Museum, fully named as Wuhan Xinhai Revolution Museum, also known as the Revolution of 1911 Museum, 1911 Revolution Museum, is a Wuhan-based thematic museum built to commemorate the 100th anniversary of the \"Wuchang First Uprising of the Xinhai Revolution\" (辛亥革命武昌首義). The museum is located in the Wuchang District, Wuhan City, with a total construction area of 22,142 square meters.\nThe construction of the Xinhai Revolution Museum started in August 2009 and was completed…",
+      "zh": "辛亥革命博物馆位于中华人民共和国湖北省武汉市武昌区彭刘杨路258号，是一座国有专题性博物馆，为纪念辛亥革命百年而建。该馆位于武昌区首义广场之南，建筑面积22,142平方米，用地50,000平方米。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5393406,
+      "lng": 114.300274
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/The_1911_Revolution_Museum.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_la_r%C3%A9volution_de_1911",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-yangtze-river-bridge-9787453",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan Yangtze River Bridge",
+      "fr": "Pont de Wuhan",
+      "zh": "武汉长江大桥"
+    },
+    "summary": {
+      "fr": "Le pont de Wuhan est un pont en treillis de république populaire de Chine situé à Wuhan dans la province de Hubei.",
+      "en": "The Wuhan Yangtze Great Bridge, commonly known as Wuhan First Yangtze Bridge, is a double-deck road and rail bridge across the Yangtze River in Wuhan, in Central China.",
+      "zh": "武汉长江大桥是长江上的一座铁路、公路两用桥，位于中华人民共和国湖北省武汉市。大桥横卧于汉阳龜山和武昌蛇山之间的长江江面之上，为长江上第一座永久性桥梁，因此又被称为“万里长江第一桥”。"
+    },
+    "longDescription": {
+      "fr": "Le pont de Wuhan est un pont en treillis de république populaire de Chine situé à Wuhan dans la province de Hubei. Construit avec l'aide d'ingénieurs soviétiques et inauguré le 15 octobre 1957, il fut le premier pont jamais construit sur le Yangzi Jiang. Il comporte deux niveaux de circulation : le niveau supérieur étant réservé au trafic routier, tandis qu'une voie ferrée utilise le niveau inférieur.",
+      "en": "The Wuhan Yangtze Great Bridge, commonly known as Wuhan First Yangtze Bridge, is a double-deck road and rail bridge across the Yangtze River in Wuhan, in Central China. At its completion in 1957, the bridge was the easternmost crossing of the Yangtze, and was often referred to as the \"First Bridge of the Yangtze\".\nThe bridge extends 1.6 kilometers (1 mile) from Turtle Hill in Hanyang, on the northern bank of the Yangtze, to Snake Hill in Wuchang, on the southern bank of the Yangtze. Plans for the bridge's construction…",
+      "zh": "武汉长江大桥是长江上的一座铁路、公路两用桥，位于中华人民共和国湖北省武汉市。大桥横卧于汉阳龜山和武昌蛇山之间的长江江面之上，为长江上第一座永久性桥梁，因此又被称为“万里长江第一桥”。武汉长江大桥的建设规划始于清末，1913年至1948年间曾先后四次进行勘测、选址和设计，但几次规划都因经济、战乱等原因而被搁置。中华人民共和国成立以后，从1950年起开始测量和设计武汉长江大桥，后于1955年9月动工建造。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5526188,
+      "lng": 114.2820135
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Wuhan_Yangtze_River_Bridge-1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pont_de_Wuhan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-panlongcheng-217684",
+    "source": "generated",
+    "title": {
+      "en": "Panlongcheng",
+      "fr": "Panlongcheng",
+      "zh": "盘龙城遗址"
+    },
+    "summary": {
+      "fr": "Panlongcheng est un site archéologique de l'Âge du bronze chinois. C'est le plus grand site connu de la culture d'Erligang.",
+      "en": "Panlongcheng or Panlong City is an archaeological site associated with the Erligang culture (c. 1500-1300 BCE) during the Shang dynasty period (c. 1600-1046 BCE).",
+      "zh": "盘龙城遗址是湖北省武汉市境内的一处商代遗址，位于武汉市东北郊黄陂区境内的盘龙湖畔，南隔府河与汉口相望。遗址发现于1954年，经过考古发掘，先后发现城址、宫殿建筑、高等级墓葬、铸铜遗址等遗迹。"
+    },
+    "longDescription": {
+      "fr": "Panlongcheng est un site archéologique de l'Âge du bronze chinois. C'est le plus grand site connu de la culture d'Erligang. Il est situé près du confluent du Yangtsé et de la rivière Han, dans le district de Huangpi, à Wuhan, dans la province du Hubei.",
+      "en": "Panlongcheng or Panlong City is an archaeological site associated with the Erligang culture (c. 1500-1300 BCE) during the Shang dynasty period (c. 1600-1046 BCE). The site is located just north of the Yangtze river, on the bank of the Panlong lake, and is surrounded by the Fushui river in Huangpi, Wuhan, Hubei, China. Panlongcheng is the largest excavated Erligang site (1 square kilometre or 0.39 mi2 at its greatest), showing the southernmost reach of the Erligang culture at its peak. It was discovered in 1954, and excavated in 1974 and…",
+      "zh": "盘龙城遗址是湖北省武汉市境内的一处商代遗址，位于武汉市东北郊黄陂区境内的盘龙湖畔，南隔府河与汉口相望。遗址发现于1954年，经过考古发掘，先后发现城址、宫殿建筑、高等级墓葬、铸铜遗址等遗迹。经鉴定，遗址年代为公元前1600年至1300年，至21世纪初为长江流域已发现规模最大的夏商时期城邑遗址，为该时期中原文化在长江流域的中心，被媒体誉为“武汉城市之根”。遗址为《考古》杂志评选的“中国20世纪100项考古大发现”之一，1988年被列入全国重点文物保护单位，2017年成为国家考古遗址公园，入选2024年度全国十大考古新发现。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.694444444,
+      "lng": 114.265555555
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E9%93%9C%E5%B0%8A_%E7%9B%98%E9%BE%99%E5%9F%8E%E6%9D%A8%E5%AE%B6%E6%B9%BE_01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Panlongcheng",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-east-lake-845631",
+    "source": "generated",
+    "title": {
+      "en": "East Lake",
+      "fr": "Lac de l'Est",
+      "zh": "武汉东湖"
+    },
+    "summary": {
+      "fr": "Le lac de l'Est se situe dans l'arrondissement de Wuchang de la ville-préfecture de Wuhan, la province chinoise du Hubei.",
+      "en": "East Lake is a large freshwater lake within the city limits of Wuhan, China, the largest or the second largest urban lake in China.",
+      "zh": "东湖，位于中国武汉市武昌区东部，故得此名。东湖水域面积达33平方公里，是杭州西湖的六倍，曾为中国最大的城中湖（随着武汉城区向南扩展，江夏区的汤逊湖成为了现在最大的城中湖）。"
+    },
+    "longDescription": {
+      "fr": "Le lac de l'Est se situe dans l'arrondissement de Wuchang de la ville-préfecture de Wuhan, la province chinoise du Hubei.",
+      "en": "East Lake is a large freshwater lake within the city limits of Wuhan, China, the largest or the second largest urban lake in China. Wuhan's East Lake covers an area of 88 square kilometers (33 square kilometers of water area). It is one of the 5A tourist zones of China, and admits over a million people yearly. It is one of the largest sites in Huazhong District.",
+      "zh": "东湖，位于中国武汉市武昌区东部，故得此名。东湖水域面积达33平方公里，是杭州西湖的六倍，曾为中国最大的城中湖（随着武汉城区向南扩展，江夏区的汤逊湖成为了现在最大的城中湖）。东湖是以大型自然湖泊为核心，湖光山色为特色，近现代历史为依托，集旅游观光、休闲度假、科普教育为主要功能的旅游景区，现在是国家5A级旅游景区、全国文明风景旅游区示范点、首批国家重点风景名胜区。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.56666667,
+      "lng": 114.38333333
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ostsee_Wuhan_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Lac_de_l%27Est_(Wuhan)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-mount-mo-8779104",
+    "source": "generated",
+    "title": {
+      "en": "Mount Mo",
+      "fr": "Mount Mo",
+      "zh": "磨山"
+    },
+    "summary": {
+      "fr": "Sommet à Wuhan.",
+      "en": "Mount Mo (variously translated as Mo Hill, Moshan etc.), historically Mount Mo'er and Mount Long, is a mountain of historical and cultural significance located on the southern shore of East Lake, a AAAAA Tourist Attraction of China in Hongshan District, Wuhan, Hubei.",
+      "zh": "磨山又称磨儿山，位于湖北省武汉市洪山区境内，东、西、北三面被东湖环绕，南面与喻家山相望。东西长约2200米，南北宽约500米。有6座山峰，最高点东峰海拔116.3米。因山形圆如磨而得名。"
+    },
+    "longDescription": {
+      "fr": "Mount Mo (variously translated as Mo Hill, Moshan etc.), historically Mount Mo'er and Mount Long, is a mountain of historical and cultural significance located on the southern shore of East Lake, a AAAAA Tourist Attraction of China in Hongshan District, Wuhan, Hubei.",
+      "en": "Mount Mo (variously translated as Mo Hill, Moshan etc.), historically Mount Mo'er and Mount Long, is a mountain of historical and cultural significance located on the southern shore of East Lake, a AAAAA Tourist Attraction of China in Hongshan District, Wuhan, Hubei.",
+      "zh": "磨山又称磨儿山，位于湖北省武汉市洪山区境内，东、西、北三面被东湖环绕，南面与喻家山相望。东西长约2200米，南北宽约500米。有6座山峰，最高点东峰海拔116.3米。因山形圆如磨而得名。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5530565,
+      "lng": 114.4115762
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/%E7%A3%A8%E5%B1%B1%E6%A5%9A%E5%A4%A9%E5%8F%B0_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Mount_Mo",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuying-pagoda-2290164",
+    "source": "generated",
+    "title": {
+      "en": "Wuying Pagoda",
+      "fr": "Wuying Pagoda",
+      "zh": "无影塔"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "The Wuying Pagoda, also known as the Xingfu Temple Pagoda and The Thousand Year-Old Pagoda of Wuhan, is a Buddhist pagoda in Wuchang, Wuhan, Hubei Province, China.",
+      "zh": "无影塔位于中国湖北省武汉市武昌区洪山西南麓，又称兴福寺塔，是一座南宋所建的石砌仿木构楼阁式塔，1956年被列为湖北省文物保护单位，2013年被列为第七批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "The Wuying Pagoda, also known as the Xingfu Temple Pagoda and The Thousand Year-Old Pagoda of Wuhan, is a Buddhist pagoda in Wuchang, Wuhan, Hubei Province, China. Built of stone 750 years ago during the final years of the Southern Song Dynasty, it is the oldest standing architectural feature in Wuhan. Wuying Pagoda is a Major Historical and Cultural Site…",
+      "en": "The Wuying Pagoda, also known as the Xingfu Temple Pagoda and The Thousand Year-Old Pagoda of Wuhan, is a Buddhist pagoda in Wuchang, Wuhan, Hubei Province, China. Built of stone 750 years ago during the final years of the Southern Song Dynasty, it is the oldest standing architectural feature in Wuhan. Wuying Pagoda is a Major Historical and Cultural Site…",
+      "zh": "无影塔位于中国湖北省武汉市武昌区洪山西南麓，又称兴福寺塔，是一座南宋所建的石砌仿木构楼阁式塔，1956年被列为湖北省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n无影塔原在洪山东麓兴福寺内（今湖北省军区大院），始建于南宋咸淳六年（1270年），传说夏至中午时分，此塔无影，故称“无影塔”。太平天国时期兴福寺被毁，仅存石塔。1963年因塔身倾斜从洪山东麓移至西南麓现址。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5358097,
+      "lng": 114.329621
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Wuhan_Wuying_Ta_2012.11.21_10-44-59.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Wuying_Pagoda",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shengxiang-pagoda-3612794",
+    "source": "generated",
+    "title": {
+      "en": "Shengxiang Pagoda",
+      "fr": "Stupa Shengxiang",
+      "zh": "胜像宝塔"
+    },
+    "summary": {
+      "fr": "Stupa (ou plutôt chörten) située en bas de la tour de la Grue jaune, à Wuhan, dans le Hubei, à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "胜像宝塔，位于中华人民共和国湖北省武汉市武昌区黄鹤楼街道黄鹤楼景区内，是一座覆钵式佛塔，也是武汉市现存的唯一一座覆钵式佛塔。该塔始建于元至正三年（1343年），原位于蛇山一侧的黄鹄矶，1955年迁至蛇山山顶。"
+    },
+    "longDescription": {
+      "fr": "La stupa Shengxiang ou pagode Shengxiang est un chörten (stüpa dans le style tibétain), construite en 1343, sous la dynastie Yuan (dynastie mongole), et situé en bas de la tour de la Grue jaune, dans le district de Wuchang, à Wuhan, province de Hubei, en Chine. Elle est située, comme la tour, sur la colline du Serpent et a été classée sur la liste des sites historiques et culturels majeurs protégés au niveau national en 1995.",
+      "en": "胜像宝塔，位于中华人民共和国湖北省武汉市武昌区黄鹤楼街道黄鹤楼景区内，是一座覆钵式佛塔，也是武汉市现存的唯一一座覆钵式佛塔。该塔始建于元至正三年（1343年），原位于蛇山一侧的黄鹄矶，1955年迁至蛇山山顶。2013年，胜像宝塔被列为全国重点文物保护单位。",
+      "zh": "胜像宝塔，位于中华人民共和国湖北省武汉市武昌区黄鹤楼街道黄鹤楼景区内，是一座覆钵式佛塔，也是武汉市现存的唯一一座覆钵式佛塔。该塔始建于元至正三年（1343年），原位于蛇山一侧的黄鹄矶，1955年迁至蛇山山顶。2013年，胜像宝塔被列为全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5475354,
+      "lng": 114.295461
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/%E8%83%9C%E5%83%8F%E5%AE%9D%E5%A1%94.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pagode_Shengxiang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-baotong-temple-0855838",
+    "source": "generated",
+    "title": {
+      "en": "Baotong Temple",
+      "fr": "Baotong Temple",
+      "zh": "宝通寺"
+    },
+    "summary": {
+      "fr": "Bâtiment de Hubei, à Wuhan.",
+      "en": "Baotong Temple is a Buddhist temple located on the south hillside of Mount Hong, in Wuchang District of Wuhan, Hubei, China. It is one of the \"Four Buddhist Temples\" in Wuhan.",
+      "zh": "宝通寺，又名宝通禅寺，位于武汉市武昌区洪山南麓，为武汉四大佛教丛林之一。1959年被列为武汉市文物保护单位，1992年被列为湖北省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "Baotong Temple is a Buddhist temple located on the south hillside of Mount Hong, in Wuchang District of Wuhan, Hubei, China. It is one of the \"Four Buddhist Temples\" in Wuhan.",
+      "en": "Baotong Temple is a Buddhist temple located on the south hillside of Mount Hong, in Wuchang District of Wuhan, Hubei, China. It is one of the \"Four Buddhist Temples\" in Wuhan.",
+      "zh": "宝通寺，又名宝通禅寺，位于武汉市武昌区洪山南麓，为武汉四大佛教丛林之一。1959年被列为武汉市文物保护单位，1992年被列为湖北省文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5345487,
+      "lng": 114.3356948
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Wuhan_Baotong_Si_2012.11.21_11-20-00.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Baotong_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-saint-joseph-s-cathedral-1085743",
+    "source": "generated",
+    "title": {
+      "en": "Saint Joseph's Cathedral",
+      "fr": "Saint Joseph's Cathedral",
+      "zh": "汉口圣若瑟主教座堂"
+    },
+    "summary": {
+      "fr": "Église de Hubei, à Wuhan.",
+      "en": "St. Joseph's Cathedral is a Catholic cathedral located in Wuhan, Hubei, China. It was completed in 1876, shut down during the Cultural Revolution, and re-opened in 1980.",
+      "zh": "汉口圣若瑟主教座堂（英語：St. Joseph's Cathedral, Wuhan）是位于中国湖北省武汉市江岸区上海路的一座大型天主教堂，天主教汉口教区主教座堂。"
+    },
+    "longDescription": {
+      "fr": "St. Joseph's Cathedral is a Catholic cathedral located in Wuhan, Hubei, China. It was completed in 1876, shut down during the Cultural Revolution, and re-opened in 1980. The cathedral is located at 16 Shanghai Road, Wuhan.",
+      "en": "St. Joseph's Cathedral is a Catholic cathedral located in Wuhan, Hubei, China. It was completed in 1876, shut down during the Cultural Revolution, and re-opened in 1980. The cathedral is located at 16 Shanghai Road, Wuhan.",
+      "zh": "汉口圣若瑟主教座堂（英語：St. Joseph's Cathedral, Wuhan）是位于中国湖北省武汉市江岸区上海路的一座大型天主教堂，天主教汉口教区主教座堂。\n1866年，当时鄂东代牧区的主教、意大利方济各会的明位笃主教将其在汉口英租界内买下的一块面积5080平方的沼泽地填平，1875年－1876年，在这块地基上建造了该堂。建筑面积1024平方米，进深40米，横26米，高22米。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5827325,
+      "lng": 114.2904742
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/%E4%B8%8A%E6%B5%B7%E8%B7%AF%E5%A4%A9%E4%B8%BB%E5%A0%82.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/St._Joseph%27s_Cathedral,_Wuhan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongzhen-church-1294118",
+    "source": "generated",
+    "title": {
+      "en": "Chongzhen Church",
+      "fr": "Église Chongzhen de Wuhan",
+      "zh": "崇真堂"
+    },
+    "summary": {
+      "fr": "Plus ancienne église de Wuhan.",
+      "en": "Chongzhen Church, full name Christian Chongzhen Church, is the oldest Christian Protestant church in Wuhan, China. It was designed in a Gothic style and can accommodate 400 people in its main sanctuary.",
+      "zh": "崇真堂是中国武汉现存最古老的基督教堂。 崇真堂位于武昌区戈甲营44号，由伦敦会传教士杨格非兴建于1864年，为省城武昌的第一座基督教堂。哥特式风格，开尖券窗，可容200人。"
+    },
+    "longDescription": {
+      "fr": "Chongzhen Church, full name Christian Chongzhen Church, is the oldest Christian Protestant church in Wuhan, China. It was designed in a Gothic style and can accommodate 400 people in its main sanctuary.",
+      "en": "Chongzhen Church, full name Christian Chongzhen Church, is the oldest Christian Protestant church in Wuhan, China. It was designed in a Gothic style and can accommodate 400 people in its main sanctuary.",
+      "zh": "崇真堂是中国武汉现存最古老的基督教堂。\n崇真堂位于武昌区戈甲营44号，由伦敦会传教士杨格非兴建于1864年，为省城武昌的第一座基督教堂。哥特式风格，开尖券窗，可容200人。\n1958年实行联合礼拜，戈甲营崇真堂人员并入汉阳门生命堂，房屋改为纸厂仓库。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5551605,
+      "lng": 114.3007949
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%E5%9F%BA%E7%9D%A3%E6%95%99%E5%B4%87%E7%9C%9F%E5%A0%82-%E6%98%99.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chongzhen_Church",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dazhimen-railway-station-9238582",
+    "source": "generated",
+    "title": {
+      "en": "Dazhimen railway station",
+      "fr": "Dazhimen",
+      "zh": "大智门火车站"
+    },
+    "summary": {
+      "fr": "Ancienne gare ferroviaire chinoise et site historique et culturel national majeur à Wuhan.",
+      "en": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing-Hankou railway.",
+      "zh": "大智门火车站，曾称汉口站或京汉火车站，所在站场曾称汉口车站汉口场，位于湖北省武汉市江岸区京汉大道与车站路交汇处，站场中心位于京广铁路K1190+450处。"
+    },
+    "longDescription": {
+      "fr": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing-Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou. It was built in 1900-1903 and closed in 1991, when the new Hankou railway station opened. In 2001 it was named a Major National Historical and Cultural Site.",
+      "en": "Dazhimen or Ta-chih-men railway station in Wuhan, China, was the southern terminus of the Beijing-Hankou railway. It is located at the intersection of Jinghan Road and Chezhan Road in Jiang'an District, part of the former city of Hankou. It was built in 1900-1903 and closed in 1991, when the new Hankou railway station opened. In 2001 it was named a Major National Historical and Cultural Site.",
+      "zh": "大智门火车站，曾称汉口站或京汉火车站，所在站场曾称汉口车站汉口场，位于湖北省武汉市江岸区京汉大道与车站路交汇处，站场中心位于京广铁路K1190+450处。车站于1902年6月建成投入使用，1991年10月1日新汉口站建成通车后停止运营并改为乘降所，1996年后随京广附属线废线拆除而拆除站台。其为中国第一条长距离准轨铁路-京汉铁路最南端的大型车站。其中，车站站房为中国早期建成并保存至今的著名火车站建筑之一。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.596553,
+      "lng": 114.2917125
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/A_Postcard_of_Hankow_Station_from_1927.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Dazhimen_railway_station",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-east-lake-cherry-blossom-park-9067357",
+    "source": "generated",
+    "title": {
+      "en": "East Lake Cherry Blossom Park",
+      "fr": "East Lake Cherry Blossom Park",
+      "zh": "东湖樱花园"
+    },
+    "summary": {
+      "fr": "Jardin à Wuhan.",
+      "en": "East Lake Cherry Blossom Park, also called Wuhan Moshan Cherry Blossom Park, is a park in the East Lake area of Wuchang District, Wuhan City, Hubei Province, China.",
+      "zh": "东湖樱花园，又称武汉磨山樱花园，是中国湖北省武汉市武昌区东湖区的一个公园。日本樱花树是在日军占领武汉期间在武汉大学附近的这一带种植的，二战后继续种植。中国最著名的两个樱花公园之一，另一个是辽宁省大连市的旅顺龙王塘樱花园。"
+    },
+    "longDescription": {
+      "fr": "East Lake Cherry Blossom Park, also called Wuhan Moshan Cherry Blossom Park, is a park in the East Lake area of Wuchang District, Wuhan City, Hubei Province, China. The Japanese cherry trees were planted in this area near Wuhan University during the Japanese Army's occupation of Wuhan, and were continued to be planted after the Second World War. It is one of the two most famous cherry blossom parks in China, the other being Longwangtang Cherry Blossom Park in Lushunkou District, Dalian, Liaoning.",
+      "en": "East Lake Cherry Blossom Park, also called Wuhan Moshan Cherry Blossom Park, is a park in the East Lake area of Wuchang District, Wuhan City, Hubei Province, China. The Japanese cherry trees were planted in this area near Wuhan University during the Japanese Army's occupation of Wuhan, and were continued to be planted after the Second World War. It is one of the two most famous cherry blossom parks in China, the other being Longwangtang Cherry Blossom Park in Lushunkou District, Dalian, Liaoning.",
+      "zh": "东湖樱花园，又称武汉磨山樱花园，是中国湖北省武汉市武昌区东湖区的一个公园。日本樱花树是在日军占领武汉期间在武汉大学附近的这一带种植的，二战后继续种植。中国最著名的两个樱花公园之一，另一个是辽宁省大连市的旅顺龙王塘樱花园。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5483227,
+      "lng": 114.4052258
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Jardin",
+      "en": "Garden",
+      "zh": "园林"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Wuhan_east_lake_sakura_garden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/East_Lake_Cherry_Blossom_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-early-buildings-of-wuhan-university-9735702",
+    "source": "generated",
+    "title": {
+      "en": "Early buildings of Wuhan University",
+      "fr": "Early buildings of Wuhan University",
+      "zh": "武汉大学早期建筑"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "The early buildings of Wuhan University are representative of modern university architecture in China.",
+      "zh": "武汉大学早期建筑是中国近代大学建筑，它与清华大学早期建筑和北京大学未名湖燕园建筑一起作为首批中国大学校园内历史建筑群现址，于2001年6月25日被中华人民共和国国务院正式列为第五批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "The early buildings of Wuhan University are representative of modern university architecture in China. The early buildings of Wuhan University have high architectural art, humanistic historical and scientific values, and the international symposium considers that these buildings are expected to become a new world cultural heritage.\nDue to their high historical, artistic, and scientific value, they were listed by the State Council of China on June 25, 2001, as the fifth batch of national key cultural relics protection units and the first batch of historical building complexes in Chinese university campuses,…",
+      "en": "The early buildings of Wuhan University are representative of modern university architecture in China. The early buildings of Wuhan University have high architectural art, humanistic historical and scientific values, and the international symposium considers that these buildings are expected to become a new world cultural heritage.\nDue to their high historical, artistic, and scientific value, they were listed by the State Council of China on June 25, 2001, as the fifth batch of national key cultural relics protection units and the first batch of historical building complexes in Chinese university campuses,…",
+      "zh": "武汉大学早期建筑是中国近代大学建筑，它与清华大学早期建筑和北京大学未名湖燕园建筑一起作为首批中国大学校园内历史建筑群现址，于2001年6月25日被中华人民共和国国务院正式列为第五批全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5367269,
+      "lng": 114.3565724
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Wuhan_University_Sakura_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Early_buildings_of_Wuhan_University",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-museum-8039084",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan Museum",
+      "fr": "Wuhan Museum",
+      "zh": "武汉博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Wuhan.",
+      "en": "Wuhan Museum is a museum in Wuhan, Hubei, China. Construction began in 1984 and it was opened in 1986. In 2001, a new building was completed and opened to the public.",
+      "zh": "武汉博物馆是以展示武汉地区历史文化为主的地志类综合性博物馆，位于中華人民共和國湖北省武漢市江汉区常青街道青年路373号，建筑面积17834平方米，展示面积6000平方米，库房面积4000平方米。"
+    },
+    "longDescription": {
+      "fr": "Wuhan Museum is a museum in Wuhan, Hubei, China. Construction began in 1984 and it was opened in 1986. In 2001, a new building was completed and opened to the public. It has a total built-up area of 17,834 square metres (191,960 sq ft).",
+      "en": "Wuhan Museum is a museum in Wuhan, Hubei, China. Construction began in 1984 and it was opened in 1986. In 2001, a new building was completed and opened to the public. It has a total built-up area of 17,834 square metres (191,960 sq ft).",
+      "zh": "武汉博物馆是以展示武汉地区历史文化为主的地志类综合性博物馆，位于中華人民共和國湖北省武漢市江汉区常青街道青年路373号，建筑面积17834平方米，展示面积6000平方米，库房面积4000平方米。2008年5月被评为首批国家一级博物馆。馆内基本陈列包括地方史陈列《武汉古代历史》、《武汉近现代历史》以及专题艺术陈列《历代文物珍藏》、《古代陶瓷艺术》和《明清书画艺术》。2005年被国家旅游局评定为中国国家4A级旅游景区。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.61387,
+      "lng": 114.25106
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Wuhan_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Wuhan_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-botanical-garden-0874031",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan Botanical Garden",
+      "fr": "Wuhan Botanical Garden",
+      "zh": "中国科学院武汉植物园"
+    },
+    "summary": {
+      "fr": "Jardin à Wuhan.",
+      "en": "Wuhan Botanical Garden, or WBG, is a research institution under the Chinese Academy of Sciences (CAS), located in Wuhan, Hubei, China.",
+      "zh": "中国科学院武汉植物园，简称武汉植物园、武汉园、武植等，位于中国湖北省武汉市，在武昌磨山和武汉东湖新技术开发区分别建有磨山园区和光谷园区，始建于1956年，为中国三大核心科学植物园之一，包含光谷、磨山、中-非联合研究中心-…"
+    },
+    "longDescription": {
+      "fr": "Wuhan Botanical Garden, or WBG, is a research institution under the Chinese Academy of Sciences (CAS), located in Wuhan, Hubei, China. It specializes in plant conservation, biodiversity research, and agricultural innovation, including the breeding of improved kiwifruit cultivars.\nEstablished in 1956, and opened to the public in 1958, WBG is one of China's three research-oriented botanical gardens and houses a collection of more than 4000 species of flora. It conducts public education programs to raise awareness about plant life and…",
+      "en": "Wuhan Botanical Garden, or WBG, is a research institution under the Chinese Academy of Sciences (CAS), located in Wuhan, Hubei, China. It specializes in plant conservation, biodiversity research, and agricultural innovation, including the breeding of improved kiwifruit cultivars.\nEstablished in 1956, and opened to the public in 1958, WBG is one of China's three research-oriented botanical gardens and houses a collection of more than 4000 species of flora. It conducts public education programs to raise awareness about plant life and…",
+      "zh": "中国科学院武汉植物园，简称武汉植物园、武汉园、武植等，位于中国湖北省武汉市，在武昌磨山和武汉东湖新技术开发区分别建有磨山园区和光谷园区，始建于1956年，为中国三大核心科学植物园之一，包含光谷、磨山、中-非联合研究中心-肯尼亚园区，新洲、江夏两个基地及多个野外观测台站。现有物种8000余种。是「国家4A级旅游景区」。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5444,
+      "lng": 114.412
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Jardin",
+      "en": "Garden",
+      "zh": "园林"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Wuhan_Botanical_Garden.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E6%AD%A6%E6%B1%89%E6%A4%8D%E7%89%A9%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-south-lake-7375245",
+    "source": "generated",
+    "title": {
+      "en": "South Lake",
+      "fr": "South Lake",
+      "zh": "南湖"
+    },
+    "summary": {
+      "fr": "Lac à Wuhan.",
+      "en": "South Lake is a subtropical shallow freshwater lake located in Nanhu Subdistrict, in the southern suburbs of Wuchang, Wuhan, Hubei Province, China.",
+      "zh": "武汉南湖位于中国湖北省武汉市，因位于武昌之南而得名，是因河流淤塞形成的淡水湖。古时南湖水域辽阔，与长江连通。明代以后因为淤积和围湖造田等原因逐渐缩小。在武汉近几十年的发展中，填湖开发房地产项目成为风潮，近些年才停止。"
+    },
+    "longDescription": {
+      "fr": "South Lake is a subtropical shallow freshwater lake located in Nanhu Subdistrict, in the southern suburbs of Wuchang, Wuhan, Hubei Province, China. It has an average depth of 1.6 metres, lake bottom elevation 18 m, the\nwidth of the lake is about 15.4 km long, the length of the lake is about 5.4 km wide, area of 5 km².",
+      "en": "South Lake is a subtropical shallow freshwater lake located in Nanhu Subdistrict, in the southern suburbs of Wuchang, Wuhan, Hubei Province, China. It has an average depth of 1.6 metres, lake bottom elevation 18 m, the\nwidth of the lake is about 15.4 km long, the length of the lake is about 5.4 km wide, area of 5 km².",
+      "zh": "武汉南湖位于中国湖北省武汉市，因位于武昌之南而得名，是因河流淤塞形成的淡水湖。古时南湖水域辽阔，与长江连通。明代以后因为淤积和围湖造田等原因逐渐缩小。在武汉近几十年的发展中，填湖开发房地产项目成为风潮，近些年才停止。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.48777778,
+      "lng": 114.36055556
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wuhan_South_Lake_in_SCUEC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/South_Lake_(Wuhan)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-art-museum-0368220",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan Art Museum",
+      "fr": "Wuhan Art Museum",
+      "zh": "武汉美术馆"
+    },
+    "summary": {
+      "fr": "Musée à Wuhan.",
+      "en": "Wuhan Art Museum is a publicly-run art museum in Wuhan, Hubei, China, covering Chinese contemporary art and modern art.",
+      "zh": "武汉美术馆是一家公立美术馆，位于中华人民共和国湖北省武汉市江岸区中山大道保华街2号。美术馆是在武汉市优秀历史建筑-原汉口金城银行建筑群基础上改建，整体为中庭环廊式格局，呈三角形布局。"
+    },
+    "longDescription": {
+      "fr": "Wuhan Art Museum is a publicly-run art museum in Wuhan, Hubei, China, covering Chinese contemporary art and modern art.",
+      "en": "Wuhan Art Museum is a publicly-run art museum in Wuhan, Hubei, China, covering Chinese contemporary art and modern art.",
+      "zh": "武汉美术馆是一家公立美术馆，位于中华人民共和国湖北省武汉市江岸区中山大道保华街2号。美术馆是在武汉市优秀历史建筑-原汉口金城银行建筑群基础上改建，整体为中庭环廊式格局，呈三角形布局。该馆目前共有7个展厅，总建筑面积12139平方米，其中展厅面积约2600平方米，展线总长度超过1100米。现任馆长樊枫为武汉画院专业画家，国家一级美术师。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.58652778,
+      "lng": 114.28761111
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%E5%8E%9F%E9%87%91%E5%9F%8E%E9%93%B6%E8%A1%8C.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Wuhan_Art_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-zoo-9465606",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan Zoo",
+      "fr": "Wuhan Zoo",
+      "zh": "武汉动物园"
+    },
+    "summary": {
+      "fr": "Parc animalier à Wuhan.",
+      "en": "Zoo in Wuhan.",
+      "zh": "武汉动物园位于中华人民共和国湖北省武汉市汉阳区墨水湖畔。园内以观赏动物为基础，以发展灵长类尤其是以神农架亚种金丝猴为特色。"
+    },
+    "longDescription": {
+      "fr": "武汉动物园位于中华人民共和国湖北省武汉市汉阳区墨水湖畔。园内以观赏动物为基础，以发展灵长类尤其是以神农架亚种金丝猴为特色。",
+      "en": "武汉动物园位于中华人民共和国湖北省武汉市汉阳区墨水湖畔。园内以观赏动物为基础，以发展灵长类尤其是以神农架亚种金丝猴为特色。",
+      "zh": "武汉动物园位于中华人民共和国湖北省武汉市汉阳区墨水湖畔。园内以观赏动物为基础，以发展灵长类尤其是以神农架亚种金丝猴为特色。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5447779,
+      "lng": 114.2363495
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc animalier",
+      "en": "Zoo",
+      "zh": "动物园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 62,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%E6%AD%A6%E6%B1%89%E5%8A%A8%E7%89%A9%E5%9B%AD_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%B1%89%E5%8A%A8%E7%89%A9%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-luojiashan-8771734",
+    "source": "generated",
+    "title": {
+      "en": "Luojiashan",
+      "fr": "Luojiashan",
+      "zh": "珞珈山"
+    },
+    "summary": {
+      "fr": "Colline à Wuhan.",
+      "en": "Mountain peak in Wuhan.",
+      "zh": "珞珈山，是位于中华人民共和国湖北省武汉市的一座山。位于武汉大学校园内。"
+    },
+    "longDescription": {
+      "fr": "珞珈山，是位于中华人民共和国湖北省武汉市的一座山。位于武汉大学校园内。",
+      "en": "珞珈山，是位于中华人民共和国湖北省武汉市的一座山。位于武汉大学校园内。",
+      "zh": "珞珈山，是位于中华人民共和国湖北省武汉市的一座山。位于武汉大学校园内。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5369429,
+      "lng": 114.3646204
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Luojiashan.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%8F%9E%E7%8F%88%E5%B1%B1",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tortoise-hill-5679354",
+    "source": "generated",
+    "title": {
+      "en": "Tortoise Hill",
+      "fr": "Tortoise Hill",
+      "zh": "龜山"
+    },
+    "summary": {
+      "fr": "Sommet à Wuhan.",
+      "en": "Mountain peak in Wuhan.",
+      "zh": "龟山或鲁山是中国湖北省武汉市市内名胜古迹较多的山。古时，此山被名为翼际山。龟山主要以山上史上留下的名胜古迹而著名。"
+    },
+    "longDescription": {
+      "fr": "龟山或鲁山是中国湖北省武汉市市内名胜古迹较多的山。古时，此山被名为翼际山。龟山主要以山上史上留下的名胜古迹而著名。这主要包括关王庙、藏马洞、磨刀石、太平兴国寺、桂月亭状元石、禹王宫、月树亭、桃花洞罗汉寺、龙祥寺、鲁肃墓、向警予烈士陵园和红色战士公墓等等。",
+      "en": "龟山或鲁山是中国湖北省武汉市市内名胜古迹较多的山。古时，此山被名为翼际山。龟山主要以山上史上留下的名胜古迹而著名。这主要包括关王庙、藏马洞、磨刀石、太平兴国寺、桂月亭状元石、禹王宫、月树亭、桃花洞罗汉寺、龙祥寺、鲁肃墓、向警予烈士陵园和红色战士公墓等等。",
+      "zh": "龟山或鲁山是中国湖北省武汉市市内名胜古迹较多的山。古时，此山被名为翼际山。龟山主要以山上史上留下的名胜古迹而著名。这主要包括关王庙、藏马洞、磨刀石、太平兴国寺、桂月亭状元石、禹王宫、月树亭、桃花洞罗汉寺、龙祥寺、鲁肃墓、向警予烈士陵园和红色战士公墓等等。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5578913,
+      "lng": 114.2748201
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/%E9%95%BF%E6%B1%9F%E6%A1%A5%E7%9C%BA%E9%BE%9F%E5%B1%B1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%BE%9C%E5%B1%B1_(%E6%AD%A6%E6%BC%A2)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wanlin-art-museum-3752732",
+    "source": "generated",
+    "title": {
+      "en": "Wanlin Art Museum",
+      "fr": "Wanlin Art Museum",
+      "zh": "万林艺术博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Wuhan.",
+      "en": "Art museum in Wuhan, Hubei, China.",
+      "zh": "万林艺术博物馆，是武汉大学校内的一座艺术博物馆，位于图书馆与中心湖之间，由校友陈东升捐资建造。2012年10月动工，2015年5月9日开馆。"
+    },
+    "longDescription": {
+      "fr": "万林艺术博物馆，是武汉大学校内的一座艺术博物馆，位于图书馆与中心湖之间，由校友陈东升捐资建造。2012年10月动工，2015年5月9日开馆。",
+      "en": "万林艺术博物馆，是武汉大学校内的一座艺术博物馆，位于图书馆与中心湖之间，由校友陈东升捐资建造。2012年10月动工，2015年5月9日开馆。",
+      "zh": "万林艺术博物馆，是武汉大学校内的一座艺术博物馆，位于图书馆与中心湖之间，由校友陈东升捐资建造。2012年10月动工，2015年5月9日开馆。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5389304,
+      "lng": 114.3576006
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Wanlin_Art_Museum.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%87%E6%9E%97%E8%89%BA%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-the-nationalist-government-in-wuhan-8479563",
+    "source": "generated",
+    "title": {
+      "en": "Site of the Nationalist Government in Wuhan",
+      "fr": "Site of the Nationalist Government in Wuhan",
+      "zh": "武汉国民政府旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "武汉国民政府旧址，即南洋大楼，位于中华人民共和国湖北省武汉市江汉区中山大道708号，由主楼和副楼两部分组成，主楼是一座五层钢筋混凝土框架结构的建筑。"
+    },
+    "longDescription": {
+      "fr": "武汉国民政府旧址，即南洋大楼，位于中华人民共和国湖北省武汉市江汉区中山大道708号，由主楼和副楼两部分组成，主楼是一座五层钢筋混凝土框架结构的建筑。该建筑建成于1921年，原为南洋兄弟烟草公司的经营者简照南、简照强兄弟所建，1926年12月至1927年3月间将主楼借予武汉国民政府作为办公用楼。此后该楼几经外借，1951年起由武汉市财政经济委员会管理。1988年，楼内第三层恢复了武汉国民政府时期的部分陈设，并作为展览对外开放。",
+      "en": "武汉国民政府旧址，即南洋大楼，位于中华人民共和国湖北省武汉市江汉区中山大道708号，由主楼和副楼两部分组成，主楼是一座五层钢筋混凝土框架结构的建筑。该建筑建成于1921年，原为南洋兄弟烟草公司的经营者简照南、简照强兄弟所建，1926年12月至1927年3月间将主楼借予武汉国民政府作为办公用楼。此后该楼几经外借，1951年起由武汉市财政经济委员会管理。1988年，楼内第三层恢复了武汉国民政府时期的部分陈设，并作为展览对外开放。",
+      "zh": "武汉国民政府旧址，即南洋大楼，位于中华人民共和国湖北省武汉市江汉区中山大道708号，由主楼和副楼两部分组成，主楼是一座五层钢筋混凝土框架结构的建筑。该建筑建成于1921年，原为南洋兄弟烟草公司的经营者简照南、简照强兄弟所建，1926年12月至1927年3月间将主楼借予武汉国民政府作为办公用楼。此后该楼几经外借，1951年起由武汉市财政经济委员会管理。1988年，楼内第三层恢复了武汉国民政府时期的部分陈设，并作为展览对外开放。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5782444,
+      "lng": 114.2812633
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/%E5%8D%97%E6%B4%8B%E5%A4%A7%E6%A5%BC1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%B4%8B%E5%A4%A7%E6%A5%BC",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hubei-museum-of-art-3656367",
+    "source": "generated",
+    "title": {
+      "en": "Hubei Museum of Art",
+      "fr": "Hubei Museum of Art",
+      "zh": "湖北美术馆"
+    },
+    "summary": {
+      "fr": "Centre culturel à Wuhan.",
+      "en": "Arts centre in Wuhan.",
+      "zh": "湖北美术馆位于中华人民共和国湖北省武汉市武昌区东湖路三官殿1号，为国家重点美术馆。"
+    },
+    "longDescription": {
+      "fr": "湖北美术馆位于中华人民共和国湖北省武汉市武昌区东湖路三官殿1号，为国家重点美术馆。",
+      "en": "湖北美术馆位于中华人民共和国湖北省武汉市武昌区东湖路三官殿1号，为国家重点美术馆。",
+      "zh": "湖北美术馆位于中华人民共和国湖北省武汉市武昌区东湖路三官殿1号，为国家重点美术馆。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5663073,
+      "lng": 114.3601319
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Centre culturel",
+      "en": "Arts centre",
+      "zh": "艺术中心"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/20230208_Hubei_Museum_of_Art.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8C%97%E7%BE%8E%E6%9C%AF%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhongshan-park-wuhan-china-8164612",
+    "source": "generated",
+    "title": {
+      "en": "Zhongshan Park (Wuhan, China)",
+      "fr": "Zhongshan Park (Wuhan, China)",
+      "zh": "武汉中山公园"
+    },
+    "summary": {
+      "fr": "Parc à Wuhan.",
+      "en": "Zhongshan Park (Wuhan) is located in Jiefang Road, Hankou, covering 32,800 square meters.",
+      "zh": "武汉中山公园位于中华人民共和国湖北省武汉市江汉区解放大道1265号，是全国百家历史名园之一，始建于二十世纪初。公园占地32.8万平方米，其中陆地26.8万平方米，水面6万平方米，绿化覆盖率达到93%。"
+    },
+    "longDescription": {
+      "fr": "武汉中山公园位于中华人民共和国湖北省武汉市江汉区解放大道1265号，是全国百家历史名园之一，始建于二十世纪初。公园占地32.8万平方米，其中陆地26.8万平方米，水面6万平方米，绿化覆盖率达到93%。公园内有中山公园游乐场、武汉受降堂、武汉受降纪念碑、张公亭、日晷台遗址、四顾轩等建筑和设施。",
+      "en": "武汉中山公园位于中华人民共和国湖北省武汉市江汉区解放大道1265号，是全国百家历史名园之一，始建于二十世纪初。公园占地32.8万平方米，其中陆地26.8万平方米，水面6万平方米，绿化覆盖率达到93%。公园内有中山公园游乐场、武汉受降堂、武汉受降纪念碑、张公亭、日晷台遗址、四顾轩等建筑和设施。",
+      "zh": "武汉中山公园位于中华人民共和国湖北省武汉市江汉区解放大道1265号，是全国百家历史名园之一，始建于二十世纪初。公园占地32.8万平方米，其中陆地26.8万平方米，水面6万平方米，绿化覆盖率达到93%。公园内有中山公园游乐场、武汉受降堂、武汉受降纪念碑、张公亭、日晷台遗址、四顾轩等建筑和设施。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "汉口",
+      "en": "汉口",
+      "zh": "汉口"
+    },
+    "coordinates": {
+      "lat": 30.5886599,
+      "lng": 114.2659184
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/%E6%AD%A6%E6%B1%89%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD%E5%AD%99%E4%B8%AD%E5%B1%B1%E5%AE%8B%E5%BA%86%E9%BE%84%E5%83%8F.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%B1%89%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-peasant-movement-school-3293315",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan Peasant Movement School",
+      "fr": "Wuhan Peasant Movement School",
+      "zh": "中央农民运动讲习所旧址纪念馆"
+    },
+    "summary": {
+      "fr": "Musée à Wuhan.",
+      "en": "Museum in Wuhan.",
+      "zh": "武汉农民运动讲习所旧址，或名武昌农民运动讲习所旧址、中央農民運動講習所舊址，位于中国湖北省武汉市武昌区中华路街道解放路红巷，是第一次国共合作时期农民运动讲习所在武昌的校址。"
+    },
+    "longDescription": {
+      "fr": "武汉农民运动讲习所旧址，或名武昌农民运动讲习所旧址、中央農民運動講習所舊址，位于中国湖北省武汉市武昌区中华路街道解放路红巷，是第一次国共合作时期农民运动讲习所在武昌的校址。本地现为武汉市革命博物馆，並列入全国重点文物保护单位。",
+      "en": "武汉农民运动讲习所旧址，或名武昌农民运动讲习所旧址、中央農民運動講習所舊址，位于中国湖北省武汉市武昌区中华路街道解放路红巷，是第一次国共合作时期农民运动讲习所在武昌的校址。本地现为武汉市革命博物馆，並列入全国重点文物保护单位。",
+      "zh": "武汉农民运动讲习所旧址，或名武昌农民运动讲习所旧址、中央農民運動講習所舊址，位于中国湖北省武汉市武昌区中华路街道解放路红巷，是第一次国共合作时期农民运动讲习所在武昌的校址。本地现为武汉市革命博物馆，並列入全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "中华路街道",
+      "en": "中华路街道",
+      "zh": "中华路街道"
+    },
+    "coordinates": {
+      "lat": 30.5560989,
+      "lng": 114.295105
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%B0%91%E8%BF%90%E5%8A%A8%E8%AE%B2%E4%B9%A0%E6%89%80%E6%97%A7%E5%9D%80%E7%BA%AA%E5%BF%B5%E9%A6%86.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%B1%89%E5%86%9C%E6%B0%91%E8%BF%90%E5%8A%A8%E8%AE%B2%E4%B9%A0%E6%89%80%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-german-consulate-wuhan-6549506",
+    "source": "generated",
+    "title": {
+      "en": "German Consulate, Wuhan",
+      "fr": "German Consulate, Wuhan",
+      "zh": "德国驻汉口领事馆"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Building in Wuhan.",
+      "zh": "德国驻汉口领事馆是德国曾派驻中国汉口（今武汉）的领事级别外交代表机构，最初在1898年起设立，1917年撤出；1925年又重开馆，1941年再次关闭。"
+    },
+    "longDescription": {
+      "fr": "德国驻汉口领事馆是德国曾派驻中国汉口（今武汉）的领事级别外交代表机构，最初在1898年起设立，1917年撤出；1925年又重开馆，1941年再次关闭。领事馆原址位于一元路2号，自2006年起作为汉口近代建筑群的组成部分被收录为全国重点文物保护单位。",
+      "en": "德国驻汉口领事馆是德国曾派驻中国汉口（今武汉）的领事级别外交代表机构，最初在1898年起设立，1917年撤出；1925年又重开馆，1941年再次关闭。领事馆原址位于一元路2号，自2006年起作为汉口近代建筑群的组成部分被收录为全国重点文物保护单位。",
+      "zh": "德国驻汉口领事馆是德国曾派驻中国汉口（今武汉）的领事级别外交代表机构，最初在1898年起设立，1917年撤出；1925年又重开馆，1941年再次关闭。领事馆原址位于一元路2号，自2006年起作为汉口近代建筑群的组成部分被收录为全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5951368,
+      "lng": 114.2994108
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/0964.a.1877.tif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9B%BD%E9%A9%BB%E6%B1%89%E5%8F%A3%E9%A2%86%E4%BA%8B%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-hsbc-building-hankou-7972188",
+    "source": "generated",
+    "title": {
+      "en": "Former HSBC Building (Hankou)",
+      "fr": "Former HSBC Building (Hankou)",
+      "zh": "汇丰银行大楼"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Building in Wuhan.",
+      "zh": "汉口滙豐银行大楼是香港上海滙豐银行在中国汉口建造的分行大楼，现位于武汉市江岸区沿江大道143－144号。"
+    },
+    "longDescription": {
+      "fr": "汉口滙豐银行大楼是香港上海滙豐银行在中国汉口建造的分行大楼，现位于武汉市江岸区沿江大道143－144号。",
+      "en": "汉口滙豐银行大楼是香港上海滙豐银行在中国汉口建造的分行大楼，现位于武汉市江岸区沿江大道143－144号。",
+      "zh": "汉口滙豐银行大楼是香港上海滙豐银行在中国汉口建造的分行大楼，现位于武汉市江岸区沿江大道143－144号。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5836365,
+      "lng": 114.2940761
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/HSBC_building_in_Hankou_4.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E6%B1%87%E4%B8%B0%E9%93%B6%E8%A1%8C%E5%A4%A7%E6%A5%BC",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-national-city-bank-of-new-york-building-h-7972189",
+    "source": "generated",
+    "title": {
+      "en": "Former National City Bank of New York Building, Hankou",
+      "fr": "Former National City Bank of New York Building, Hankou",
+      "zh": "汉口花旗银行大楼旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Historic building in Wuhan.",
+      "zh": "花旗银行大楼是美资花旗银行在中国汉口建造的分行大楼，位于汉口英租界华昌街（青岛路）江滩，西侧紧邻太古洋行大楼，东侧隔路就是汇丰银行大楼。"
+    },
+    "longDescription": {
+      "fr": "花旗银行大楼是美资花旗银行在中国汉口建造的分行大楼，位于汉口英租界华昌街（青岛路）江滩，西侧紧邻太古洋行大楼，东侧隔路就是汇丰银行大楼。这幢大楼建造于1919-1922年，地面有5层，钢筋混凝土结构，建筑面积6153平方米。设计者是美国建筑师亨利·墨菲（Henry Murphy）。建筑风格属于简化的古典主义式样，立面三段式构图，2-4层为中段，设贯通3层的6根大型圆柱。",
+      "en": "花旗银行大楼是美资花旗银行在中国汉口建造的分行大楼，位于汉口英租界华昌街（青岛路）江滩，西侧紧邻太古洋行大楼，东侧隔路就是汇丰银行大楼。这幢大楼建造于1919-1922年，地面有5层，钢筋混凝土结构，建筑面积6153平方米。设计者是美国建筑师亨利·墨菲（Henry Murphy）。建筑风格属于简化的古典主义式样，立面三段式构图，2-4层为中段，设贯通3层的6根大型圆柱。",
+      "zh": "花旗银行大楼是美资花旗银行在中国汉口建造的分行大楼，位于汉口英租界华昌街（青岛路）江滩，西侧紧邻太古洋行大楼，东侧隔路就是汇丰银行大楼。这幢大楼建造于1919-1922年，地面有5层，钢筋混凝土结构，建筑面积6153平方米。设计者是美国建筑师亨利·墨菲（Henry Murphy）。建筑风格属于简化的古典主义式样，立面三段式构图，2-4层为中段，设贯通3层的6根大型圆柱。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5830151,
+      "lng": 114.293801
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Citibank_in_Hankou_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E8%8A%B1%E6%97%97%E9%93%B6%E8%A1%8C%E5%A4%A7%E6%A5%BC%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-zhan-tianyou-7972192",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Zhan Tianyou",
+      "fr": "Former Residence of Zhan Tianyou",
+      "zh": "詹天佑故居"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "詹天佑故居，位于中华人民共和国湖北省武汉市江岸区洞庭街51号，是詹天佑在汉口工作时的住所。该建筑建成于1913年，詹天佑在此居住至1919年去世。此后这座房屋几经转手，最终作为詹天佑故居陈列室对外开放。"
+    },
+    "longDescription": {
+      "fr": "詹天佑故居，位于中华人民共和国湖北省武汉市江岸区洞庭街51号，是詹天佑在汉口工作时的住所。该建筑建成于1913年，詹天佑在此居住至1919年去世。此后这座房屋几经转手，最终作为詹天佑故居陈列室对外开放。该房屋为二层西洋式砖混建筑，坐西朝东。",
+      "en": "詹天佑故居，位于中华人民共和国湖北省武汉市江岸区洞庭街51号，是詹天佑在汉口工作时的住所。该建筑建成于1913年，詹天佑在此居住至1919年去世。此后这座房屋几经转手，最终作为詹天佑故居陈列室对外开放。该房屋为二层西洋式砖混建筑，坐西朝东。",
+      "zh": "詹天佑故居，位于中华人民共和国湖北省武汉市江岸区洞庭街51号，是詹天佑在汉口工作时的住所。该建筑建成于1913年，詹天佑在此居住至1919年去世。此后这座房屋几经转手，最终作为詹天佑故居陈列室对外开放。该房屋为二层西洋式砖混建筑，坐西朝东。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5877353,
+      "lng": 114.2938965
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/20240622_Former_Residence_of_Jeme_Tien_Yow_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A4%A9%E4%BD%91%E6%95%85%E5%B1%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-the-5th-national-congress-of-the-chinese-7269321",
+    "source": "generated",
+    "title": {
+      "en": "Site of the 5th National Congress of the Chinese Communist Party",
+      "fr": "Site of the 5th National Congress of the Chinese Communist Party",
+      "zh": "中国共产党第五次全国代表大会旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Building in Wuhan.",
+      "zh": "中国共产党第五次全国代表大会旧址，位于中华人民共和国湖北省武汉市武昌区中华路街道都府堤二十号，是一组革命纪念建筑。这组建筑原为一所小学，1927年，中国共产党第五次全国代表大会的开幕式在该小学的风雨操场召开。"
+    },
+    "longDescription": {
+      "fr": "中国共产党第五次全国代表大会旧址，位于中华人民共和国湖北省武汉市武昌区中华路街道都府堤二十号，是一组革命纪念建筑。这组建筑原为一所小学，1927年，中国共产党第五次全国代表大会的开幕式在该小学的风雨操场召开。2007年，该小学被还原为1927年的建筑布局，并改建为纪念馆。2013年，中共五大旧址被列为全国重点文物保护单位。",
+      "en": "中国共产党第五次全国代表大会旧址，位于中华人民共和国湖北省武汉市武昌区中华路街道都府堤二十号，是一组革命纪念建筑。这组建筑原为一所小学，1927年，中国共产党第五次全国代表大会的开幕式在该小学的风雨操场召开。2007年，该小学被还原为1927年的建筑布局，并改建为纪念馆。2013年，中共五大旧址被列为全国重点文物保护单位。",
+      "zh": "中国共产党第五次全国代表大会旧址，位于中华人民共和国湖北省武汉市武昌区中华路街道都府堤二十号，是一组革命纪念建筑。这组建筑原为一所小学，1927年，中国共产党第五次全国代表大会的开幕式在该小学的风雨操场召开。2007年，该小学被还原为1927年的建筑布局，并改建为纪念馆。2013年，中共五大旧址被列为全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.553443,
+      "lng": 114.2929613
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/20240621_Former_Site_of_5th_National_Congress_of_the_Communist_Party_of_China_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E7%AC%AC%E4%BA%94%E6%AC%A1%E5%85%A8%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%A4%A7%E4%BC%9A%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changchun-temple-0832318",
+    "source": "generated",
+    "title": {
+      "en": "Changchun Temple",
+      "fr": "Temple Changchun",
+      "zh": "长春观"
+    },
+    "summary": {
+      "fr": "Temple taoïste de Wuhan dans la province de Hubei, à Wuhan.",
+      "en": "Taoist temple in Wuhan, Hubei Province, China.",
+      "zh": "长春观是一座位于湖北省武汉市武昌区蛇山东部双峰山南坡的道教宫观，属于道教全国重点宫观之一，亦为武汉市境内现存最为完整的道教建筑群。"
+    },
+    "longDescription": {
+      "fr": "长春观是一座位于湖北省武汉市武昌区蛇山东部双峰山南坡的道教宫观，属于道教全国重点宫观之一，亦为武汉市境内现存最为完整的道教建筑群。",
+      "en": "长春观是一座位于湖北省武汉市武昌区蛇山东部双峰山南坡的道教宫观，属于道教全国重点宫观之一，亦为武汉市境内现存最为完整的道教建筑群。",
+      "zh": "长春观是一座位于湖北省武汉市武昌区蛇山东部双峰山南坡的道教宫观，属于道教全国重点宫观之一，亦为武汉市境内现存最为完整的道教建筑群。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5426802,
+      "lng": 114.3154576
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Changchun-Taoist-Temple.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%98%A5%E8%A7%82_(%E6%AD%A6%E6%B1%89%E5%B8%82)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-cathedral-of-the-holy-family-wuhan-1114138",
+    "source": "generated",
+    "title": {
+      "en": "Cathedral of the Holy Family, Wuhan",
+      "fr": "Cathedral of the Holy Family, Wuhan",
+      "zh": "花园山圣家堂"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Wuhan.",
+      "en": "Catholic church in Wuhan.",
+      "zh": "花园山圣家堂是位于湖北省武汉市武昌区花园山的一座19世纪建造的天主教堂，也是天主教武昌教区的主教座堂。"
+    },
+    "longDescription": {
+      "fr": "花园山圣家堂是位于湖北省武汉市武昌区花园山的一座19世纪建造的天主教堂，也是天主教武昌教区的主教座堂。1862年，湖北代牧区的主教、意大利方济各会的明位笃（Eustachics Zanoli）主教将主教府、修院从应城乡下迁到省会武昌的花园山，明就任主教后，在武昌花园山购置大片土地，修建颇具规模的主教公署，扩建大修院。\n1889年，继任的江德成（Epiphanus Caitassace）主教建造了华丽的主教座堂，长36米，宽18米，高20米，可容500人。\n1923年12月12日，湖北東境代牧区分为汉口代牧区、武昌监牧区和汉阳监牧区，管理武昌、咸宁、通山、鄂城、大冶、阳新等县教务。",
+      "en": "花园山圣家堂是位于湖北省武汉市武昌区花园山的一座19世纪建造的天主教堂，也是天主教武昌教区的主教座堂。1862年，湖北代牧区的主教、意大利方济各会的明位笃（Eustachics Zanoli）主教将主教府、修院从应城乡下迁到省会武昌的花园山，明就任主教后，在武昌花园山购置大片土地，修建颇具规模的主教公署，扩建大修院。\n1889年，继任的江德成（Epiphanus Caitassace）主教建造了华丽的主教座堂，长36米，宽18米，高20米，可容500人。\n1923年12月12日，湖北東境代牧区分为汉口代牧区、武昌监牧区和汉阳监牧区，管理武昌、咸宁、通山、鄂城、大冶、阳新等县教务。",
+      "zh": "花园山圣家堂是位于湖北省武汉市武昌区花园山的一座19世纪建造的天主教堂，也是天主教武昌教区的主教座堂。1862年，湖北代牧区的主教、意大利方济各会的明位笃（Eustachics Zanoli）主教将主教府、修院从应城乡下迁到省会武昌的花园山，明就任主教后，在武昌花园山购置大片土地，修建颇具规模的主教公署，扩建大修院。\n1889年，继任的江德成（Epiphanus Caitassace）主教建造了华丽的主教座堂，长36米，宽18米，高20米，可容500人。\n1923年12月12日，湖北東境代牧区分为汉口代牧区、武昌监牧区和汉阳监牧区，管理武昌、咸宁、通山、鄂城、大冶、阳新等县教务。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5537066,
+      "lng": 114.3024061
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/%E8%8A%B1%E5%9B%AD%E5%B1%B1%E5%9C%A3%E5%AE%B6%E5%A0%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8A%B1%E5%9B%AD%E5%B1%B1%E5%9C%A3%E5%AE%B6%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-colombo-cathedral-1153589",
+    "source": "generated",
+    "title": {
+      "en": "St. Colombo Cathedral",
+      "fr": "St. Colombo Cathedral",
+      "zh": "汉阳圣高隆庞主教座堂"
+    },
+    "summary": {
+      "fr": "Bâtiment à Wuhan.",
+      "en": "Building in Wuhan.",
+      "zh": "汉阳圣高隆庞主教座堂是天主教汉阳教区的主教座堂，位于湖北省武汉市汉阳区显正街。也是汉阳规模最大的一座教堂。 该天主教堂由爱尔兰圣高隆庞外方传教会创建。"
+    },
+    "longDescription": {
+      "fr": "汉阳圣高隆庞主教座堂是天主教汉阳教区的主教座堂，位于湖北省武汉市汉阳区显正街。也是汉阳规模最大的一座教堂。\n该天主教堂由爱尔兰圣高隆庞外方传教会创建。圣高隆庞外方传教会于1919年创立于爱尔兰，次年就来到中国汉阳，该传教会在中国创建了2个教区：湖北汉阳和江西南城。",
+      "en": "汉阳圣高隆庞主教座堂是天主教汉阳教区的主教座堂，位于湖北省武汉市汉阳区显正街。也是汉阳规模最大的一座教堂。\n该天主教堂由爱尔兰圣高隆庞外方传教会创建。圣高隆庞外方传教会于1919年创立于爱尔兰，次年就来到中国汉阳，该传教会在中国创建了2个教区：湖北汉阳和江西南城。",
+      "zh": "汉阳圣高隆庞主教座堂是天主教汉阳教区的主教座堂，位于湖北省武汉市汉阳区显正街。也是汉阳规模最大的一座教堂。\n该天主教堂由爱尔兰圣高隆庞外方传教会创建。圣高隆庞外方传教会于1919年创立于爱尔兰，次年就来到中国汉阳，该传教会在中国创建了2个教区：湖北汉阳和江西南城。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5494502,
+      "lng": 114.2659398
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%E6%B1%89%E9%98%B3%E5%9C%A3%E9%AB%98%E9%9A%86%E5%BA%9E%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E9%98%B3%E5%9C%A3%E9%AB%98%E9%9A%86%E5%BA%9E%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-immaculate-conception-cathedral-1302673",
+    "source": "generated",
+    "title": {
+      "en": "Immaculate Conception Cathedral",
+      "fr": "Immaculate Conception Cathedral",
+      "zh": "汉口圣母无原罪堂"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Wuhan.",
+      "en": "Church building in French concession of Hankou, People's Republic of China.",
+      "zh": "汉口圣母无原罪堂，又名汉口“法国堂”。是位于汉口法租界内的专供外侨使用的小型天主教堂。 该堂建于1910年，奉无染原罪圣母为主保圣人，位于汉口法租界内的大法总理街（今车站路25号）。堂区占地面积2000余平方米。"
+    },
+    "longDescription": {
+      "fr": "汉口圣母无原罪堂，又名汉口“法国堂”。是位于汉口法租界内的专供外侨使用的小型天主教堂。\n该堂建于1910年，奉无染原罪圣母为主保圣人，位于汉口法租界内的大法总理街（今车站路25号）。堂区占地面积2000余平方米。",
+      "en": "汉口圣母无原罪堂，又名汉口“法国堂”。是位于汉口法租界内的专供外侨使用的小型天主教堂。\n该堂建于1910年，奉无染原罪圣母为主保圣人，位于汉口法租界内的大法总理街（今车站路25号）。堂区占地面积2000余平方米。",
+      "zh": "汉口圣母无原罪堂，又名汉口“法国堂”。是位于汉口法租界内的专供外侨使用的小型天主教堂。\n该堂建于1910年，奉无染原罪圣母为主保圣人，位于汉口法租界内的大法总理街（今车站路25号）。堂区占地面积2000余平方米。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5920327,
+      "lng": 114.2955307
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%E6%B1%89%E5%8F%A3%E5%9C%A3%E6%AF%8D%E6%97%A0%E5%8E%9F%E7%BD%AA%E5%A0%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%9C%A3%E6%AF%8D%E6%97%A0%E5%8E%9F%E7%BD%AA%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-gude-temple-1544924",
+    "source": "generated",
+    "title": {
+      "en": "Gude Temple",
+      "fr": "Gude Temple",
+      "zh": "古德寺"
+    },
+    "summary": {
+      "fr": "Bâtiment de Hubei, à Wuhan.",
+      "en": "Building in Jiang'an District, China.",
+      "zh": "古德寺，又名古德禅寺，是湖北省武漢市的一間佛寺，为武汉地区四大丛林之一。其位於江岸区二七街道黄埔路上滑坡（門牌）74号。"
+    },
+    "longDescription": {
+      "fr": "古德寺，又名古德禅寺，是湖北省武漢市的一間佛寺，为武汉地区四大丛林之一。其位於江岸区二七街道黄埔路上滑坡（門牌）74号。寺庙几经战火，兴盛时期占地达30000多平方米，目前仅存天王殿、大雄宝殿等建筑，四圍被二炮部隊駐地、空軍醫院與其他民居包围。",
+      "en": "古德寺，又名古德禅寺，是湖北省武漢市的一間佛寺，为武汉地区四大丛林之一。其位於江岸区二七街道黄埔路上滑坡（門牌）74号。寺庙几经战火，兴盛时期占地达30000多平方米，目前仅存天王殿、大雄宝殿等建筑，四圍被二炮部隊駐地、空軍醫院與其他民居包围。",
+      "zh": "古德寺，又名古德禅寺，是湖北省武漢市的一間佛寺，为武汉地区四大丛林之一。其位於江岸区二七街道黄埔路上滑坡（門牌）74号。寺庙几经战火，兴盛时期占地达30000多平方米，目前仅存天王殿、大雄宝殿等建筑，四圍被二炮部隊駐地、空軍醫院與其他民居包围。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.6211607,
+      "lng": 114.3016577
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/%E5%8F%A4%E5%BE%B7%E5%AF%BA%E5%9C%86%E9%80%9A%E6%AE%BF2023.4_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%BE%B7%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hankou-water-tower-3208646",
+    "source": "generated",
+    "title": {
+      "en": "Hankou Water Tower",
+      "fr": "Hankou Water Tower",
+      "zh": "汉口水塔"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Building in Wuhan.",
+      "zh": "汉口水塔，是位于武汉市江汉区中山大道前进四路路口的一座水塔。其为既济水厂（今宗关水厂）的配套设施，于1909年建成，主体6层，日供水量27000吨。"
+    },
+    "longDescription": {
+      "fr": "汉口水塔，是位于武汉市江汉区中山大道前进四路路口的一座水塔。其为既济水厂（今宗关水厂）的配套设施，于1909年建成，主体6层，日供水量27000吨。另外其也是汉口近代消防标志性建筑物，历史上还承担着消防给水和消防瞭望的任务。2006年被列入全国重点文物保护单位。",
+      "en": "汉口水塔，是位于武汉市江汉区中山大道前进四路路口的一座水塔。其为既济水厂（今宗关水厂）的配套设施，于1909年建成，主体6层，日供水量27000吨。另外其也是汉口近代消防标志性建筑物，历史上还承担着消防给水和消防瞭望的任务。2006年被列入全国重点文物保护单位。",
+      "zh": "汉口水塔，是位于武汉市江汉区中山大道前进四路路口的一座水塔。其为既济水厂（今宗关水厂）的配套设施，于1909年建成，主体6层，日供水量27000吨。另外其也是汉口近代消防标志性建筑物，历史上还承担着消防给水和消防瞭望的任务。2006年被列入全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.581527,
+      "lng": 114.2847143
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/20240512-%E6%B1%89%E5%8F%A3%E6%B0%B4%E5%A1%94-%E6%AD%A3%E9%9D%A2.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E6%B0%B4%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-uprising-gate-5891197",
+    "source": "generated",
+    "title": {
+      "en": "Uprising Gate",
+      "fr": "Uprising Gate",
+      "zh": "起义门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Wuhan.",
+      "en": "City gate in Wuhan.",
+      "zh": "起义门原称中和门，位于湖北省武汉市武昌区首义路与津水路交汇处，因在1911年见证了其脚下打响了辛亥革命的武昌起义第一枪而蜚声中外。"
+    },
+    "longDescription": {
+      "fr": "起义门原称中和门，位于湖北省武汉市武昌区首义路与津水路交汇处，因在1911年见证了其脚下打响了辛亥革命的武昌起义第一枪而蜚声中外。2011年正值辛亥革命100周年纪念，武汉市人民政府斥巨资将起义门修葺一新，同时增加辛亥革命碑林、风雨长廊、楚望亭、首义烽火石刻等景点，扩大为红色旅游景区。",
+      "en": "起义门原称中和门，位于湖北省武汉市武昌区首义路与津水路交汇处，因在1911年见证了其脚下打响了辛亥革命的武昌起义第一枪而蜚声中外。2011年正值辛亥革命100周年纪念，武汉市人民政府斥巨资将起义门修葺一新，同时增加辛亥革命碑林、风雨长廊、楚望亭、首义烽火石刻等景点，扩大为红色旅游景区。",
+      "zh": "起义门原称中和门，位于湖北省武汉市武昌区首义路与津水路交汇处，因在1911年见证了其脚下打响了辛亥革命的武昌起义第一枪而蜚声中外。2011年正值辛亥革命100周年纪念，武汉市人民政府斥巨资将起义门修葺一新，同时增加辛亥革命碑林、风雨长廊、楚望亭、首义烽火石刻等景点，扩大为红色旅游景区。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5280816,
+      "lng": 114.3019549
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Gate_of_Uprising_in_Wuchang.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%B5%B7%E4%B9%89%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-russo-chinese-bank-building-wuhan-1893007",
+    "source": "generated",
+    "title": {
+      "en": "Russo-Chinese Bank Building, Wuhan",
+      "fr": "Russo-Chinese Bank Building, Wuhan",
+      "zh": "汉口华俄道胜银行旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Historic building in Wuhan.",
+      "zh": "华俄道胜银行汉口分行大楼是华俄道胜银行在中国汉口的分行大楼，该分行开设于1896年，坐落在汉口俄租界江滩，今沿江大道162號（与黎黃陂路的拐角處），是一幢造型简洁明快的古典建築。"
+    },
+    "longDescription": {
+      "fr": "华俄道胜银行汉口分行大楼是华俄道胜银行在中国汉口的分行大楼，该分行开设于1896年，坐落在汉口俄租界江滩，今沿江大道162號（与黎黃陂路的拐角處），是一幢造型简洁明快的古典建築。地面4層，1-3楼均设内廊，但每层楼的窗户造型各异，使得整座楼显得富于变化。1926年华俄道胜银行宣布全面停业，不久北伐军进占武汉三镇，此樓成為国民政府的中央银行大楼，宋慶齡曾住在二樓。中华人民共和国成立后，成为武汉军区胜利文工团驻地。",
+      "en": "华俄道胜银行汉口分行大楼是华俄道胜银行在中国汉口的分行大楼，该分行开设于1896年，坐落在汉口俄租界江滩，今沿江大道162號（与黎黃陂路的拐角處），是一幢造型简洁明快的古典建築。地面4層，1-3楼均设内廊，但每层楼的窗户造型各异，使得整座楼显得富于变化。1926年华俄道胜银行宣布全面停业，不久北伐军进占武汉三镇，此樓成為国民政府的中央银行大楼，宋慶齡曾住在二樓。中华人民共和国成立后，成为武汉军区胜利文工团驻地。",
+      "zh": "华俄道胜银行汉口分行大楼是华俄道胜银行在中国汉口的分行大楼，该分行开设于1896年，坐落在汉口俄租界江滩，今沿江大道162號（与黎黃陂路的拐角處），是一幢造型简洁明快的古典建築。地面4層，1-3楼均设内廊，但每层楼的窗户造型各异，使得整座楼显得富于变化。1926年华俄道胜银行宣布全面停业，不久北伐军进占武汉三镇，此樓成為国民政府的中央银行大楼，宋慶齡曾住在二樓。中华人民共和国成立后，成为武汉军区胜利文工团驻地。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5889792,
+      "lng": 114.2967953
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/20240526-%E5%8D%8E%E4%BF%84%E9%81%93%E8%83%9C%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%80-%E6%AD%A3%E9%9D%A2.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%8D%8E%E4%BF%84%E9%81%93%E8%83%9C%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-xintai-building-1893008",
+    "source": "generated",
+    "title": {
+      "en": "Former Xintai Building",
+      "fr": "Former Xintai Building",
+      "zh": "汉口新泰大楼旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Historic building in Wuhan.",
+      "zh": "汉口新泰大楼旧址，位于中华人民共和国湖北省武漢市江岸区沿江大道158号兰陵路口，原为俄国商人所开办的新泰洋行大楼，竣工于1924年。现为国家粮食和物资储备局湖北局办公大楼，并于2019年列为全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "汉口新泰大楼旧址，位于中华人民共和国湖北省武漢市江岸区沿江大道158号兰陵路口，原为俄国商人所开办的新泰洋行大楼，竣工于1924年。现为国家粮食和物资储备局湖北局办公大楼，并于2019年列为全国重点文物保护单位。",
+      "en": "汉口新泰大楼旧址，位于中华人民共和国湖北省武漢市江岸区沿江大道158号兰陵路口，原为俄国商人所开办的新泰洋行大楼，竣工于1924年。现为国家粮食和物资储备局湖北局办公大楼，并于2019年列为全国重点文物保护单位。",
+      "zh": "汉口新泰大楼旧址，位于中华人民共和国湖北省武漢市江岸区沿江大道158号兰陵路口，原为俄国商人所开办的新泰洋行大楼，竣工于1924年。现为国家粮食和物资储备局湖北局办公大楼，并于2019年列为全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5871944,
+      "lng": 114.2961574
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20240622_Former_Office_Building_of_Asiatic_Trading_Co.%2C_Ltd._01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E6%96%B0%E6%B3%B0%E5%A4%A7%E6%A5%BC%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hankou-british-lamp-company-former-site-2815751",
+    "source": "generated",
+    "title": {
+      "en": "Hankou British Lamp Company Former Site",
+      "fr": "Hankou British Lamp Company Former Site",
+      "zh": "汉口英商电灯公司旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Historic building in Wuhan.",
+      "zh": "汉口电灯公司（英語：Hankow Light & Power Co. Ltd.），又称英商汉口电厂、合作路电厂，为1906年英商在汉口英租界集资创办的电厂，现址为中华人民共和国湖北省武汉市江岸区合作路22号。"
+    },
+    "longDescription": {
+      "fr": "汉口电灯公司（英語：Hankow Light & Power Co. Ltd.），又称英商汉口电厂、合作路电厂，为1906年英商在汉口英租界集资创办的电厂，现址为中华人民共和国湖北省武汉市江岸区合作路22号。开办后公司一度成为全国最大的直流发电厂，1941年公司停办，前后开办35年，为汉口租界区域内存在时间最长且规模最大的电厂。抗战后电厂设施为既济水电公司接收，1949年后电厂设施逐步退出运营，后成为武汉供电局下辖的变压器修造厂。",
+      "en": "汉口电灯公司（英語：Hankow Light & Power Co. Ltd.），又称英商汉口电厂、合作路电厂，为1906年英商在汉口英租界集资创办的电厂，现址为中华人民共和国湖北省武汉市江岸区合作路22号。开办后公司一度成为全国最大的直流发电厂，1941年公司停办，前后开办35年，为汉口租界区域内存在时间最长且规模最大的电厂。抗战后电厂设施为既济水电公司接收，1949年后电厂设施逐步退出运营，后成为武汉供电局下辖的变压器修造厂。",
+      "zh": "汉口电灯公司（英語：Hankow Light & Power Co. Ltd.），又称英商汉口电厂、合作路电厂，为1906年英商在汉口英租界集资创办的电厂，现址为中华人民共和国湖北省武汉市江岸区合作路22号。开办后公司一度成为全国最大的直流发电厂，1941年公司停办，前后开办35年，为汉口租界区域内存在时间最长且规模最大的电厂。抗战后电厂设施为既济水电公司接收，1949年后电厂设施逐步退出运营，后成为武汉供电局下辖的变压器修造厂。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5876833,
+      "lng": 114.293031
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/20240519-%E6%B1%89%E5%8F%A3%E8%8B%B1%E5%95%86%E7%94%B5%E7%81%AF%E5%85%AC%E5%8F%B8%E6%97%A7%E5%9D%80-%E6%80%BB%E8%A7%88.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E7%94%B5%E7%81%AF%E5%85%AC%E5%8F%B8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-the-building-of-hemmings-berkley-co-2815752",
+    "source": "generated",
+    "title": {
+      "en": "The Building of Hemmings ＆ Berkley Co.",
+      "fr": "The Building of Hemmings ＆ Berkley Co.",
+      "zh": "景明大楼"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Historic building in Wuhan.",
+      "zh": "景明大楼，又称景明楼，位于中华人民共和国湖北省武汉市江岸区鄱阳街53号青岛路口，为当时汉口一大建筑设计机构英资景明洋行（英語：Hemmings ＆ Berkley Co.）为自己设计建造的大楼。"
+    },
+    "longDescription": {
+      "fr": "景明大楼，又称景明楼，位于中华人民共和国湖北省武汉市江岸区鄱阳街53号青岛路口，为当时汉口一大建筑设计机构英资景明洋行（英語：Hemmings ＆ Berkley Co.）为自己设计建造的大楼。1948年在此处发生有景明楼事件。现建筑为全国重点文物保护单位。",
+      "en": "景明大楼，又称景明楼，位于中华人民共和国湖北省武汉市江岸区鄱阳街53号青岛路口，为当时汉口一大建筑设计机构英资景明洋行（英語：Hemmings ＆ Berkley Co.）为自己设计建造的大楼。1948年在此处发生有景明楼事件。现建筑为全国重点文物保护单位。",
+      "zh": "景明大楼，又称景明楼，位于中华人民共和国湖北省武汉市江岸区鄱阳街53号青岛路口，为当时汉口一大建筑设计机构英资景明洋行（英語：Hemmings ＆ Berkley Co.）为自己设计建造的大楼。1948年在此处发生有景明楼事件。现建筑为全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5852063,
+      "lng": 114.2912228
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20240526-%E6%99%AF%E6%98%8E%E5%A4%A7%E6%A5%BC-%E6%80%BB%E8%A7%88.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%99%AF%E6%98%8E%E5%A4%A7%E6%A5%BC",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yokohama-specie-bank-building-4546679",
+    "source": "generated",
+    "title": {
+      "en": "Yokohama Specie Bank Building",
+      "fr": "Yokohama Specie Bank Building",
+      "zh": "横滨正金银行大楼 (汉口)"
+    },
+    "summary": {
+      "fr": "Édifice historique à Wuhan.",
+      "en": "Building in Hankou, China.",
+      "zh": "横滨正金银行大楼，是原日资横滨正金银行在中国汉口建造的分行大楼。"
+    },
+    "longDescription": {
+      "fr": "横滨正金银行大楼，是原日资横滨正金银行在中国汉口建造的分行大楼。1894年，横滨正金银行在汉口英租界江滩开设汉口分行（现门牌号码沿江大道129号、南京路2号），1921年拆除旧屋，建造4层大楼，由景明洋行设计，建筑面积5632平方米，属于简化的古典主义风格，麻石外墙一直到顶。主入口设在转角处。沿两条马路的2个立面柱廊采用爱奥尼柱式的双柱排列。",
+      "en": "横滨正金银行大楼，是原日资横滨正金银行在中国汉口建造的分行大楼。1894年，横滨正金银行在汉口英租界江滩开设汉口分行（现门牌号码沿江大道129号、南京路2号），1921年拆除旧屋，建造4层大楼，由景明洋行设计，建筑面积5632平方米，属于简化的古典主义风格，麻石外墙一直到顶。主入口设在转角处。沿两条马路的2个立面柱廊采用爱奥尼柱式的双柱排列。",
+      "zh": "横滨正金银行大楼，是原日资横滨正金银行在中国汉口建造的分行大楼。1894年，横滨正金银行在汉口英租界江滩开设汉口分行（现门牌号码沿江大道129号、南京路2号），1921年拆除旧屋，建造4层大楼，由景明洋行设计，建筑面积5632平方米，属于简化的古典主义风格，麻石外墙一直到顶。主入口设在转角处。沿两条马路的2个立面柱廊采用爱奥尼柱式的双柱排列。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5821398,
+      "lng": 114.293227
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Yokohama_Specie_Bank_in_Hankou_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E6%A8%AA%E6%BB%A8%E6%AD%A3%E9%87%91%E9%93%B6%E8%A1%8C%E5%A4%A7%E6%A5%BC",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-the-august-7-conference-6143710",
+    "source": "generated",
+    "title": {
+      "en": "Site of the August 7 Conference",
+      "fr": "Site of the August 7 Conference",
+      "zh": "八七会议会址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "八七会议会址位于中华人民共和国湖北省武汉市江岸区鄱阳街139号，1927年八七会议在此秘密召开。会址建筑原为高级公寓楼“怡和新房”的一部分，在开会当时为苏联人住所。会址被会议亲历者确定后辟为八七会议会址纪念馆。"
+    },
+    "longDescription": {
+      "fr": "八七会议会址位于中华人民共和国湖北省武汉市江岸区鄱阳街139号，1927年八七会议在此秘密召开。会址建筑原为高级公寓楼“怡和新房”的一部分，在开会当时为苏联人住所。会址被会议亲历者确定后辟为八七会议会址纪念馆。会址现为全国重点文物保护单位。",
+      "en": "八七会议会址位于中华人民共和国湖北省武汉市江岸区鄱阳街139号，1927年八七会议在此秘密召开。会址建筑原为高级公寓楼“怡和新房”的一部分，在开会当时为苏联人住所。会址被会议亲历者确定后辟为八七会议会址纪念馆。会址现为全国重点文物保护单位。",
+      "zh": "八七会议会址位于中华人民共和国湖北省武汉市江岸区鄱阳街139号，1927年八七会议在此秘密召开。会址建筑原为高级公寓楼“怡和新房”的一部分，在开会当时为苏联人住所。会址被会议亲历者确定后辟为八七会议会址纪念馆。会址现为全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5890322,
+      "lng": 114.2944707
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/20240622_Site_of_the_August_7_Conference_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%AB%E4%B8%83%E4%BC%9A%E8%AE%AE%E4%BC%9A%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuchang-uprising-memorial-6234331",
+    "source": "generated",
+    "title": {
+      "en": "Wuchang Uprising Memorial",
+      "fr": "Wuchang Uprising Memorial",
+      "zh": "武昌起义军政府旧址"
+    },
+    "summary": {
+      "fr": "Musée à Wuhan.",
+      "en": "Museum in Wuhan.",
+      "zh": "武昌起义军政府旧址，为中华民国军政府鄂军都督府原所在地，位于中国武汉市武昌区蛇山南麓的武珞路1号，阅马场的北端。现辟为辛亥革命武昌起义纪念馆，为国家一级博物馆、国家4A级旅游景区、全国爱国主义教育示范基地。"
+    },
+    "longDescription": {
+      "fr": "武昌起义军政府旧址，为中华民国军政府鄂军都督府原所在地，位于中国武汉市武昌区蛇山南麓的武珞路1号，阅马场的北端。现辟为辛亥革命武昌起义纪念馆，为国家一级博物馆、国家4A级旅游景区、全国爱国主义教育示范基地。",
+      "en": "武昌起义军政府旧址，为中华民国军政府鄂军都督府原所在地，位于中国武汉市武昌区蛇山南麓的武珞路1号，阅马场的北端。现辟为辛亥革命武昌起义纪念馆，为国家一级博物馆、国家4A级旅游景区、全国爱国主义教育示范基地。",
+      "zh": "武昌起义军政府旧址，为中华民国军政府鄂军都督府原所在地，位于中国武汉市武昌区蛇山南麓的武珞路1号，阅马场的北端。现辟为辛亥革命武昌起义纪念馆，为国家一级博物馆、国家4A级旅游景区、全国爱国主义教育示范基地。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5447118,
+      "lng": 114.3009009
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/WuchangUprising.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%98%8C%E8%B5%B7%E4%B9%89%E5%86%9B%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-all-china-federation-of-trade-unions-in-hankou-3922754",
+    "source": "generated",
+    "title": {
+      "en": "All-China Federation of Trade Unions in Hankou",
+      "fr": "All-China Federation of Trade Unions in Hankou",
+      "zh": "汉口中华全国总工会旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "汉口中华全国总工会旧址，位于中华人民共和国湖北省武汉市江岸区车站街道友益街16号，由两栋西洋式建筑组成。这两栋建筑由叶凤池出资修建，1926年被武汉国民政府充公，并于当年作为中华全国总工会驻武汉办事处的办公场所。"
+    },
+    "longDescription": {
+      "fr": "汉口中华全国总工会旧址，位于中华人民共和国湖北省武汉市江岸区车站街道友益街16号，由两栋西洋式建筑组成。这两栋建筑由叶凤池出资修建，1926年被武汉国民政府充公，并于当年作为中华全国总工会驻武汉办事处的办公场所。1927年中华全国总工会自广州迁入此地，七一五事变后迁往上海。这两栋建筑自1963年起一度作为纪念馆开放，1966年被迫关闭。",
+      "en": "汉口中华全国总工会旧址，位于中华人民共和国湖北省武汉市江岸区车站街道友益街16号，由两栋西洋式建筑组成。这两栋建筑由叶凤池出资修建，1926年被武汉国民政府充公，并于当年作为中华全国总工会驻武汉办事处的办公场所。1927年中华全国总工会自广州迁入此地，七一五事变后迁往上海。这两栋建筑自1963年起一度作为纪念馆开放，1966年被迫关闭。",
+      "zh": "汉口中华全国总工会旧址，位于中华人民共和国湖北省武汉市江岸区车站街道友益街16号，由两栋西洋式建筑组成。这两栋建筑由叶凤池出资修建，1926年被武汉国民政府充公，并于当年作为中华全国总工会驻武汉办事处的办公场所。1927年中华全国总工会自广州迁入此地，七一五事变后迁往上海。这两栋建筑自1963年起一度作为纪念馆开放，1966年被迫关闭。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.593283,
+      "lng": 114.2900475
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Hankou_Zhonghua_Quanguo_Zonggonghui_Jiuzhi_Jinianguan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BD%E6%80%BB%E5%B7%A5%E4%BC%9A%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-cpc-central-committee-bureau-at-wuhan-8779319",
+    "source": "generated",
+    "title": {
+      "en": "Site of CPC Central Committee Bureau at Wuhan",
+      "fr": "Site of CPC Central Committee Bureau at Wuhan",
+      "zh": "武汉中共中央机关旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "武汉中共中央机关旧址，位于中华人民共和国湖北省武汉市江岸区胜利街165、167、169号，是一幢三层砖木结构楼房。该建筑始建于20世纪初，1927年被中共中央租用作为办公和居住地点，并于同年搬离。"
+    },
+    "longDescription": {
+      "fr": "武汉中共中央机关旧址，位于中华人民共和国湖北省武汉市江岸区胜利街165、167、169号，是一幢三层砖木结构楼房。该建筑始建于20世纪初，1927年被中共中央租用作为办公和居住地点，并于同年搬离。2013年，武汉中共中央机关旧址被列为全国重点文物保护单位，并于次年开始整修。2016年9月30日，该旧址连同相邻的另两座建筑作为纪念馆正式对外开放。",
+      "en": "武汉中共中央机关旧址，位于中华人民共和国湖北省武汉市江岸区胜利街165、167、169号，是一幢三层砖木结构楼房。该建筑始建于20世纪初，1927年被中共中央租用作为办公和居住地点，并于同年搬离。2013年，武汉中共中央机关旧址被列为全国重点文物保护单位，并于次年开始整修。2016年9月30日，该旧址连同相邻的另两座建筑作为纪念馆正式对外开放。",
+      "zh": "武汉中共中央机关旧址，位于中华人民共和国湖北省武汉市江岸区胜利街165、167、169号，是一幢三层砖木结构楼房。该建筑始建于20世纪初，1927年被中共中央租用作为办公和居住地点，并于同年搬离。2013年，武汉中共中央机关旧址被列为全国重点文物保护单位，并于次年开始整修。2016年9月30日，该旧址连同相邻的另两座建筑作为纪念馆正式对外开放。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.590348,
+      "lng": 114.2930637
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%E6%AD%A6%E6%B1%89%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E6%97%A7%E5%9D%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%B1%89%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%9C%BA%E5%85%B3%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hankou-site-of-central-propaganda-department-of--3776439",
+    "source": "generated",
+    "title": {
+      "en": "Hankou site of Central Propaganda Department of the Chinese Communist Party",
+      "fr": "Hankou site of Central Propaganda Department of the Chinese Communist Party",
+      "zh": "汉口中共中央宣传部旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "汉口中共中央宣传部旧址，位于中华人民共和国湖北省武汉市江岸区大智街道吉庆街116-126号，是1927年3月-9月中共中央宣传部的驻地，当时的门牌号为辅义里27号。"
+    },
+    "longDescription": {
+      "fr": "汉口中共中央宣传部旧址，位于中华人民共和国湖北省武汉市江岸区大智街道吉庆街116-126号，是1927年3月-9月中共中央宣传部的驻地，当时的门牌号为辅义里27号。2010年，该旧址在革命遗址普查中得到确认，此后得到修复并改建为“汉口中共中央宣传部旧址暨瞿秋白旧居陈列馆”。2013年，该旧址被列为全国重点文物保护单位。",
+      "en": "汉口中共中央宣传部旧址，位于中华人民共和国湖北省武汉市江岸区大智街道吉庆街116-126号，是1927年3月-9月中共中央宣传部的驻地，当时的门牌号为辅义里27号。2010年，该旧址在革命遗址普查中得到确认，此后得到修复并改建为“汉口中共中央宣传部旧址暨瞿秋白旧居陈列馆”。2013年，该旧址被列为全国重点文物保护单位。",
+      "zh": "汉口中共中央宣传部旧址，位于中华人民共和国湖北省武汉市江岸区大智街道吉庆街116-126号，是1927年3月-9月中共中央宣传部的驻地，当时的门牌号为辅义里27号。2010年，该旧址在革命遗址普查中得到确认，此后得到修复并改建为“汉口中共中央宣传部旧址暨瞿秋白旧居陈列馆”。2013年，该旧址被列为全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5888879,
+      "lng": 114.2872432
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%E6%B1%89%E5%8F%A3%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E5%AE%A3%E4%BC%A0%E9%83%A8%E6%97%A7%E5%9D%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E5%AE%A3%E4%BC%A0%E9%83%A8%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-residence-of-cpc-central-committee-leaders-at-ha-9557278",
+    "source": "generated",
+    "title": {
+      "en": "Residence of CPC Central Committee Leaders at Hankou",
+      "fr": "Residence of CPC Central Committee Leaders at Hankou",
+      "zh": "中共中央领导人汉口住地旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "中共中央领导人汉口住地旧址，位于中华人民共和国湖北省武汉市江岸区一元街道天津街12号，是部分中共中央领导人于七一五事变后的临时住所。该旧址所属建筑原名德林公寓，于1925年建成，是一幢西式公寓楼房，底层商用，楼上为公寓。"
+    },
+    "longDescription": {
+      "fr": "中共中央领导人汉口住地旧址，位于中华人民共和国湖北省武汉市江岸区一元街道天津街12号，是部分中共中央领导人于七一五事变后的临时住所。该旧址所属建筑原名德林公寓，于1925年建成，是一幢西式公寓楼房，底层商用，楼上为公寓。2013年，中共中央领导人汉口住地旧址被列为全国重点文物保护单位。",
+      "en": "中共中央领导人汉口住地旧址，位于中华人民共和国湖北省武汉市江岸区一元街道天津街12号，是部分中共中央领导人于七一五事变后的临时住所。该旧址所属建筑原名德林公寓，于1925年建成，是一幢西式公寓楼房，底层商用，楼上为公寓。2013年，中共中央领导人汉口住地旧址被列为全国重点文物保护单位。",
+      "zh": "中共中央领导人汉口住地旧址，位于中华人民共和国湖北省武汉市江岸区一元街道天津街12号，是部分中共中央领导人于七一五事变后的临时住所。该旧址所属建筑原名德林公寓，于1925年建成，是一幢西式公寓楼房，底层商用，楼上为公寓。2013年，中共中央领导人汉口住地旧址被列为全国重点文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.5878804,
+      "lng": 114.2913933
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/20240719-%E6%B1%89%E5%8F%A3%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BD%8F%E5%9C%B0%E6%97%A7%E5%9D%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%B1%89%E5%8F%A3%E4%BD%8F%E5%9C%B0%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tombs-of-ming-princes-of-chu-3110676",
+    "source": "generated",
+    "title": {
+      "en": "Tombs of Ming Princes of Chu",
+      "fr": "Tombs of Ming Princes of Chu",
+      "zh": "明楚王墓"
+    },
+    "summary": {
+      "fr": "Cimetière de Hubei, à Wuhan.",
+      "en": "Cemetery in Wuhan, China.",
+      "zh": "明楚王墓位于中國湖北省武汉市江夏区龙泉街道龙泉山，是明朝九位楚藩王的陵寝。"
+    },
+    "longDescription": {
+      "fr": "明楚王墓位于中國湖北省武汉市江夏区龙泉街道龙泉山，是明朝九位楚藩王的陵寝。",
+      "en": "明楚王墓位于中國湖北省武汉市江夏区龙泉街道龙泉山，是明朝九位楚藩王的陵寝。",
+      "zh": "明楚王墓位于中國湖北省武汉市江夏区龙泉街道龙泉山，是明朝九位楚藩王的陵寝。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.4057064,
+      "lng": 114.5163213
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%E6%98%8E%E6%A5%9A%E7%8E%8B%E5%A2%9303.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%A5%9A%E7%8E%8B%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-statue-of-sun-yat-sen-sanmin-road-wuhan-5132068",
+    "source": "generated",
+    "title": {
+      "en": "Statue of Sun Yat-sen, Sanmin Road, Wuhan",
+      "fr": "Statue de Sun Yat-sen",
+      "zh": "孙中山铜像"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "孙中山铜像，又称三民路孙中山铜像，当地人俗称铜人像，位于湖北省武汉市江汉区三民路南端，落成于1933年（民国22年）6月1日。这座孙中山雕像建成至今一直是汉口老城区的地标之一，并先后被列为武汉市及湖北省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "孙中山铜像，又称三民路孙中山铜像，当地人俗称铜人像，位于湖北省武汉市江汉区三民路南端，落成于1933年（民国22年）6月1日。这座孙中山雕像建成至今一直是汉口老城区的地标之一，并先后被列为武汉市及湖北省文物保护单位。",
+      "en": "孙中山铜像，又称三民路孙中山铜像，当地人俗称铜人像，位于湖北省武汉市江汉区三民路南端，落成于1933年（民国22年）6月1日。这座孙中山雕像建成至今一直是汉口老城区的地标之一，并先后被列为武汉市及湖北省文物保护单位。",
+      "zh": "孙中山铜像，又称三民路孙中山铜像，当地人俗称铜人像，位于湖北省武汉市江汉区三民路南端，落成于1933年（民国22年）6月1日。这座孙中山雕像建成至今一直是汉口老城区的地标之一，并先后被列为武汉市及湖北省文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.574861111,
+      "lng": 114.280166666
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/20240321-%E5%85%AD%E6%B8%A1%E6%A1%A5%E7%A3%A8%E7%9B%98%E4%B8%8A%E7%9A%84%E5%AD%99%E4%B8%AD%E5%B1%B1%E9%93%9C%E5%83%8F-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AD%99%E4%B8%AD%E5%B1%B1%E9%93%9C%E5%83%8F_(%E6%AD%A6%E6%B1%89%E5%B8%82%E4%B8%89%E6%B0%91%E8%B7%AF)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hankow-customs-house-1134638",
+    "source": "generated",
+    "title": {
+      "en": "Hankow Customs House",
+      "fr": "Hankow Customs House",
+      "zh": "江汉关大楼"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Museum in Wuhan.",
+      "zh": "江汉关大楼是武汉市的标志性建筑之一，位于江汉区花楼街道沿江大道129号。其正门朝东，左侧与沿江大道平行。"
+    },
+    "longDescription": {
+      "fr": "江汉关大楼是武汉市的标志性建筑之一，位于江汉区花楼街道沿江大道129号。其正门朝东，左侧与沿江大道平行。",
+      "en": "江汉关大楼是武汉市的标志性建筑之一，位于江汉区花楼街道沿江大道129号。其正门朝东，左侧与沿江大道平行。",
+      "zh": "江汉关大楼是武汉市的标志性建筑之一，位于江汉区花楼街道沿江大道129号。其正门朝东，左侧与沿江大道平行。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.578736,
+      "lng": 114.292079
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/%E6%B1%9F%E6%B1%89%E5%85%B3%E6%AD%A3%E7%AB%8B%E9%9D%A2%E4%BE%A7%E5%90%912023.4_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%B1%89%E5%85%B3%E5%A4%A7%E6%A5%BC",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingchuan-pavilion-1090196",
+    "source": "generated",
+    "title": {
+      "en": "Qingchuan Pavilion",
+      "fr": "Qingchuan Pavilion",
+      "zh": "晴川閣"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "晴川閣位於武漢市漢陽區龜山東麓、洗馬長街的禹功磯上，北為漢水，東為長江，與黃鶴樓隔江相望。 晴川閣景區的整体建設從1984年開始復建，歷5年而完成，是武漢市著名的文物旅游景觀。"
+    },
+    "longDescription": {
+      "fr": "晴川閣位於武漢市漢陽區龜山東麓、洗馬長街的禹功磯上，北為漢水，東為長江，與黃鶴樓隔江相望。\n晴川閣景區的整体建設從1984年開始復建，歷5年而完成，是武漢市著名的文物旅游景觀。整個晴川閣佔地約8000平方米，主要由晴川樓、禹稷行宮、鐵門關三大主體建築和其他附屬建築群組成。 1992年，禹稷行宮被湖北省政府公佈為省級文物保護單位。",
+      "en": "晴川閣位於武漢市漢陽區龜山東麓、洗馬長街的禹功磯上，北為漢水，東為長江，與黃鶴樓隔江相望。\n晴川閣景區的整体建設從1984年開始復建，歷5年而完成，是武漢市著名的文物旅游景觀。整個晴川閣佔地約8000平方米，主要由晴川樓、禹稷行宮、鐵門關三大主體建築和其他附屬建築群組成。 1992年，禹稷行宮被湖北省政府公佈為省級文物保護單位。",
+      "zh": "晴川閣位於武漢市漢陽區龜山東麓、洗馬長街的禹功磯上，北為漢水，東為長江，與黃鶴樓隔江相望。\n晴川閣景區的整体建設從1984年開始復建，歷5年而完成，是武漢市著名的文物旅游景觀。整個晴川閣佔地約8000平方米，主要由晴川樓、禹稷行宮、鐵門關三大主體建築和其他附屬建築群組成。 \n1992年，禹稷行宮被湖北省政府公佈為省級文物保護單位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.558671,
+      "lng": 114.279798
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Qingchuan_Ge_-_bixi_-_P1130420.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%99%B4%E5%B7%9D%E9%96%A3",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-1954-flood-memorial-1124754",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan 1954 Flood Memorial",
+      "fr": "Wuhan 1954 Flood Memorial",
+      "zh": "武汉防汛纪念碑"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "武汉防汛纪念碑也称武汉防洪纪念碑，位于中国湖北省武汉市江岸区汉口江滩的江堤上，是为纪念1954年长江洪水期间的防汛工作而于1969年9月建成的一座纪念碑。"
+    },
+    "longDescription": {
+      "fr": "武汉防汛纪念碑也称武汉防洪纪念碑，位于中国湖北省武汉市江岸区汉口江滩的江堤上，是为纪念1954年长江洪水期间的防汛工作而于1969年9月建成的一座纪念碑。\n2008年3月27日，湖北省人民政府将武汉防汛纪念碑列为第五批湖北省文物保护单位。亦是湖北省爱国主义教育基地。",
+      "en": "武汉防汛纪念碑也称武汉防洪纪念碑，位于中国湖北省武汉市江岸区汉口江滩的江堤上，是为纪念1954年长江洪水期间的防汛工作而于1969年9月建成的一座纪念碑。\n2008年3月27日，湖北省人民政府将武汉防汛纪念碑列为第五批湖北省文物保护单位。亦是湖北省爱国主义教育基地。",
+      "zh": "武汉防汛纪念碑也称武汉防洪纪念碑，位于中国湖北省武汉市江岸区汉口江滩的江堤上，是为纪念1954年长江洪水期间的防汛工作而于1969年9月建成的一座纪念碑。\n2008年3月27日，湖北省人民政府将武汉防汛纪念碑列为第五批湖北省文物保护单位。亦是湖北省爱国主义教育基地。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.59394565,
+      "lng": 114.300106017
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Denkmal_Mao_Wuhan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%B1%89%E9%98%B2%E6%B1%9B%E7%BA%AA%E5%BF%B5%E7%A2%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-new-fourth-army-headquarters-site-in-hankou-5909833",
+    "source": "generated",
+    "title": {
+      "en": "New Fourth Army Headquarters Site in Hankou",
+      "fr": "New Fourth Army Headquarters Site in Hankou",
+      "zh": "汉口新四军军部旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "汉口新四军军部旧址位于湖北省武汉市江岸区胜利街332-352号，是新四军第一个军部所在地。汉口新四军军部挂牌地点是原汉口大和街26号，抗日战争中被炸毁。存留下来的是34-44号两栋房子，即今胜利街332-352号。"
+    },
+    "longDescription": {
+      "fr": "汉口新四军军部旧址位于湖北省武汉市江岸区胜利街332-352号，是新四军第一个军部所在地。汉口新四军军部挂牌地点是原汉口大和街26号，抗日战争中被炸毁。存留下来的是34-44号两栋房子，即今胜利街332-352号。军部不仅有办公开会的地方，还有训练、招待之所。",
+      "en": "汉口新四军军部旧址位于湖北省武汉市江岸区胜利街332-352号，是新四军第一个军部所在地。汉口新四军军部挂牌地点是原汉口大和街26号，抗日战争中被炸毁。存留下来的是34-44号两栋房子，即今胜利街332-352号。军部不仅有办公开会的地方，还有训练、招待之所。",
+      "zh": "汉口新四军军部旧址位于湖北省武汉市江岸区胜利街332-352号，是新四军第一个军部所在地。汉口新四军军部挂牌地点是原汉口大和街26号，抗日战争中被炸毁。存留下来的是34-44号两栋房子，即今胜利街332-352号。军部不仅有办公开会的地方，还有训练、招待之所。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.60888,
+      "lng": 114.30568
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/%E6%B1%89%E5%8F%A3%E6%96%B0%E5%9B%9B%E5%86%9B%E5%86%9B%E9%83%A8%E6%97%A7%E5%9D%80%E4%B8%BB%E4%BD%93.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E6%96%B0%E5%9B%9B%E5%86%9B%E5%86%9B%E9%83%A8%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hongshan-pagoda-5942324",
+    "source": "generated",
+    "title": {
+      "en": "Hongshan Pagoda",
+      "fr": "Hongshan Pagoda",
+      "zh": "洪山宝塔"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "洪山宝塔位于湖北省武汉市武昌区洪山南坡，宝通寺东北，是一座元代所建的砖石结构仿木楼阁式塔。1956年，列为第一批湖北省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "洪山宝塔位于湖北省武汉市武昌区洪山南坡，宝通寺东北，是一座元代所建的砖石结构仿木楼阁式塔。1956年，列为第一批湖北省文物保护单位。\n洪山宝塔始建于元至元十七年（1280年），至元二十八年竣工，是为纪念灵济慈忍大师所建，初名灵济塔。明成化二十一年（1485年），塔随寺改名为宝通塔。",
+      "en": "洪山宝塔位于湖北省武汉市武昌区洪山南坡，宝通寺东北，是一座元代所建的砖石结构仿木楼阁式塔。1956年，列为第一批湖北省文物保护单位。\n洪山宝塔始建于元至元十七年（1280年），至元二十八年竣工，是为纪念灵济慈忍大师所建，初名灵济塔。明成化二十一年（1485年），塔随寺改名为宝通塔。",
+      "zh": "洪山宝塔位于湖北省武汉市武昌区洪山南坡，宝通寺东北，是一座元代所建的砖石结构仿木楼阁式塔。1956年，列为第一批湖北省文物保护单位。\n洪山宝塔始建于元至元十七年（1280年），至元二十八年竣工，是为纪念灵济慈忍大师所建，初名灵济塔。明成化二十一年（1485年），塔随寺改名为宝通塔。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.536028,
+      "lng": 114.33625
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Wuhan_Hongshan_Baota_2012.11.21_11-35-10.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%B1%B1%E5%AE%9D%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-hankou-yiyong-fire-association-5835726",
+    "source": "generated",
+    "title": {
+      "en": "Former site of Hankou Yiyong Fire Association",
+      "fr": "Former site of Hankou Yiyong Fire Association",
+      "zh": "汉口义勇消防联合会旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "汉口义勇消防联合会旧址，位于中华人民共和国湖北省武汉市硚口区汉正街道，是湖北省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "汉口义勇消防联合会旧址，位于中华人民共和国湖北省武汉市硚口区汉正街道，是湖北省文物保护单位。",
+      "en": "汉口义勇消防联合会旧址，位于中华人民共和国湖北省武汉市硚口区汉正街道，是湖北省文物保护单位。",
+      "zh": "汉口义勇消防联合会旧址，位于中华人民共和国湖北省武汉市硚口区汉正街道，是湖北省文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.573862,
+      "lng": 114.274917
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/20240506-%E6%B1%89%E5%8F%A3%E4%B9%89%E5%8B%87%E6%B6%88%E9%98%B2%E8%81%94%E5%90%88%E4%BC%9A%E6%97%A7%E5%9D%80-%E4%BE%A7%E8%A7%86.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E4%B9%89%E5%8B%87%E6%B6%88%E9%98%B2%E8%81%94%E5%90%88%E4%BC%9A%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-1911-revolution-martyr-cemetery-qiaokou-5926862",
+    "source": "generated",
+    "title": {
+      "en": "1911 Revolution Martyr Cemetery, Qiaokou",
+      "fr": "1911 Revolution Martyr Cemetery, Qiaokou",
+      "zh": "辛亥首义烈士陵园 (武汉市硚口区)"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuhan.",
+      "en": "Heritage site in Wuhan.",
+      "zh": "硚口区辛亥首义烈士陵园是位于湖北省武汉市硚口区利济北路的一座辛亥革命烈士陵园，园中葬有民军烈士遗体2000余具。"
+    },
+    "longDescription": {
+      "fr": "硚口区辛亥首义烈士陵园是位于湖北省武汉市硚口区利济北路的一座辛亥革命烈士陵园，园中葬有民军烈士遗体2000余具。",
+      "en": "硚口区辛亥首义烈士陵园是位于湖北省武汉市硚口区利济北路的一座辛亥革命烈士陵园，园中葬有民军烈士遗体2000余具。",
+      "zh": "硚口区辛亥首义烈士陵园是位于湖北省武汉市硚口区利济北路的一座辛亥革命烈士陵园，园中葬有民军烈士遗体2000余具。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.57465,
+      "lng": 114.26548
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/20240404-%E7%A1%9A%E5%8F%A3%E8%BE%9B%E4%BA%A5%E7%83%88%E5%A3%AB%E9%99%B5%E5%9B%AD-%E4%B8%BB%E4%BD%93.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%A1%9A%E5%8F%A3%E5%8C%BA%E8%BE%9B%E4%BA%A5%E9%A6%96%E4%B9%89%E7%83%88%E5%A3%AB%E9%99%B5%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-soviet-aviators-monument-in-wuhan-5941959",
+    "source": "generated",
+    "title": {
+      "en": "Soviet Aviators Monument in Wuhan",
+      "fr": "Soviet Aviators Monument in Wuhan",
+      "zh": "苏联空军志愿队烈士墓"
+    },
+    "summary": {
+      "fr": "Cimetière à Wuhan.",
+      "en": "Cemetery in Wuhan.",
+      "zh": "苏联空军志愿队烈士墓位于湖北省武汉市江岸区解放公园内，安葬有15位在抗日战争中牺牲的苏联空军志愿队烈士的遗骨。"
+    },
+    "longDescription": {
+      "fr": "苏联空军志愿队烈士墓位于湖北省武汉市江岸区解放公园内，安葬有15位在抗日战争中牺牲的苏联空军志愿队烈士的遗骨。",
+      "en": "苏联空军志愿队烈士墓位于湖北省武汉市江岸区解放公园内，安葬有15位在抗日战争中牺牲的苏联空军志愿队烈士的遗骨。",
+      "zh": "苏联空军志愿队烈士墓位于湖北省武汉市江岸区解放公园内，安葬有15位在抗日战争中牺牲的苏联空军志愿队烈士的遗骨。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.612,
+      "lng": 114.2953
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/20240404-%E8%8B%8F%E8%81%94%E7%A9%BA%E5%86%9B%E5%BF%97%E6%84%BF%E9%98%9F%E7%83%88%E5%A3%AB%E5%A2%93-%E7%BA%AA%E5%BF%B5%E7%A2%91%E6%AD%A3%E9%9D%A2.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E8%81%94%E7%A9%BA%E5%86%9B%E5%BF%97%E6%84%BF%E9%98%9F%E7%83%88%E5%A3%AB%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-paul-s-cathedral-hankou-1133143",
+    "source": "generated",
+    "title": {
+      "en": "St. Paul's Cathedral, Hankou",
+      "fr": "St. Paul's Cathedral, Hankou",
+      "zh": "汉口圣保罗座堂"
+    },
+    "summary": {
+      "fr": "Bâtiment à Wuhan.",
+      "en": "Building in Wuhan.",
+      "zh": "圣保罗座堂（英語：St. Paul’s Cathedral, Wuhan）是过去中华圣公会鄂湘教区的主教座堂，位于汉口鄱阳街32号（北京路口）。1890年，美国圣公会中国差会在汉口英租界内兴建。"
+    },
+    "longDescription": {
+      "fr": "圣保罗座堂（英語：St. Paul’s Cathedral, Wuhan）是过去中华圣公会鄂湘教区的主教座堂，位于汉口鄱阳街32号（北京路口）。1890年，美国圣公会中国差会在汉口英租界内兴建。1902年，圣公会鄂湘皖赣教区成立，主教驻节此堂。",
+      "en": "圣保罗座堂（英語：St. Paul’s Cathedral, Wuhan）是过去中华圣公会鄂湘教区的主教座堂，位于汉口鄱阳街32号（北京路口）。1890年，美国圣公会中国差会在汉口英租界内兴建。1902年，圣公会鄂湘皖赣教区成立，主教驻节此堂。",
+      "zh": "圣保罗座堂（英語：St. Paul’s Cathedral, Wuhan）是过去中华圣公会鄂湘教区的主教座堂，位于汉口鄱阳街32号（北京路口）。1890年，美国圣公会中国差会在汉口英租界内兴建。1902年，圣公会鄂湘皖赣教区成立，主教驻节此堂。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.585638888,
+      "lng": 114.292611111
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/20231201-%E5%8F%B2%E6%B2%AB%E7%89%B9%E8%8E%B1%E6%97%A7%E5%B1%85.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3%E5%9C%A3%E4%BF%9D%E7%BD%97%E5%BA%A7%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shiliuhua-pagoda-6000103",
+    "source": "generated",
+    "title": {
+      "en": "Shiliuhua Pagoda",
+      "fr": "Shiliuhua Pagoda",
+      "zh": "石榴花塔"
+    },
+    "summary": {
+      "fr": "Pagode à Wuhan.",
+      "en": "Pagoda in Wuhan.",
+      "zh": "石榴花塔，位于中华人民共和国湖北省武汉市汉阳区建桥街道，是武汉市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "石榴花塔，位于中华人民共和国湖北省武汉市汉阳区建桥街道，是武汉市文物保护单位。",
+      "en": "石榴花塔，位于中华人民共和国湖北省武汉市汉阳区建桥街道，是武汉市文物保护单位。",
+      "zh": "石榴花塔，位于中华人民共和国湖北省武汉市汉阳区建桥街道，是武汉市文物保护单位。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.55412,
+      "lng": 114.26343
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Pagode",
+      "en": "Pagoda",
+      "zh": "宝塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/%E7%9F%B3%E6%A6%B4%E8%8A%B1%E5%A1%94.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A6%B4%E8%8A%B1%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-catholic-church-of-baiquan-0298171",
+    "source": "generated",
+    "title": {
+      "en": "Catholic Church of Baiquan",
+      "fr": "Catholic Church of Baiquan",
+      "zh": "柏泉天主堂"
+    },
+    "summary": {
+      "fr": "Église à Wuhan.",
+      "en": "Church in Wuhan.",
+      "zh": "柏泉天主堂，是一处天主教活动场所，位于湖北省武汉市东西湖区柏泉街道刘家咀。该天主堂原隶属于清末在柏泉地区创建的天主教修道院柏泉小修院（全称：汉口柏泉圣安多尼小修院）。"
+    },
+    "longDescription": {
+      "fr": "柏泉天主堂，是一处天主教活动场所，位于湖北省武汉市东西湖区柏泉街道刘家咀。该天主堂原隶属于清末在柏泉地区创建的天主教修道院柏泉小修院（全称：汉口柏泉圣安多尼小修院）。内有多处建筑设施，现为武汉市文物保护单位，董光清亦葬于此。",
+      "en": "柏泉天主堂，是一处天主教活动场所，位于湖北省武汉市东西湖区柏泉街道刘家咀。该天主堂原隶属于清末在柏泉地区创建的天主教修道院柏泉小修院（全称：汉口柏泉圣安多尼小修院）。内有多处建筑设施，现为武汉市文物保护单位，董光清亦葬于此。",
+      "zh": "柏泉天主堂，是一处天主教活动场所，位于湖北省武汉市东西湖区柏泉街道刘家咀。该天主堂原隶属于清末在柏泉地区创建的天主教修道院柏泉小修院（全称：汉口柏泉圣安多尼小修院）。内有多处建筑设施，现为武汉市文物保护单位，董光清亦葬于此。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.729375,
+      "lng": 114.13648
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/20240831-%E6%9F%8F%E6%B3%89%E5%B0%8F%E4%BF%AE%E9%99%A2-%E5%A4%A9%E4%B8%BB%E5%A0%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%B3%89%E5%A4%A9%E4%B8%BB%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-the-monument-of-dongxihu-embankment-0298050",
+    "source": "generated",
+    "title": {
+      "en": "The Monument of Dongxihu Embankment",
+      "fr": "The Monument of Dongxihu Embankment",
+      "zh": "东西湖大堤纪念碑"
+    },
+    "summary": {
+      "fr": "Monument à Wuhan.",
+      "en": "Monument in Wuhan.",
+      "zh": "东西湖围垦工程是位于湖北省武汉市东西湖区的一项围垦工程。包含全长59.59公里（含筑堤53.57公里及柏泉山地公路6.02公里）的东西湖大堤及位于李家墩的闸站等设施。"
+    },
+    "longDescription": {
+      "fr": "东西湖围垦工程是位于湖北省武汉市东西湖区的一项围垦工程。包含全长59.59公里（含筑堤53.57公里及柏泉山地公路6.02公里）的东西湖大堤及位于李家墩的闸站等设施。工程建成后，东西湖境内汛期不再为洪水所淹没，大片湿地开垦为田亩，此后武汉市在境内广设农场，奠定了今日东西湖区的发展基础。",
+      "en": "东西湖围垦工程是位于湖北省武汉市东西湖区的一项围垦工程。包含全长59.59公里（含筑堤53.57公里及柏泉山地公路6.02公里）的东西湖大堤及位于李家墩的闸站等设施。工程建成后，东西湖境内汛期不再为洪水所淹没，大片湿地开垦为田亩，此后武汉市在境内广设农场，奠定了今日东西湖区的发展基础。",
+      "zh": "东西湖围垦工程是位于湖北省武汉市东西湖区的一项围垦工程。包含全长59.59公里（含筑堤53.57公里及柏泉山地公路6.02公里）的东西湖大堤及位于李家墩的闸站等设施。工程建成后，东西湖境内汛期不再为洪水所淹没，大片湿地开垦为田亩，此后武汉市在境内广设农场，奠定了今日东西湖区的发展基础。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.6743814,
+      "lng": 114.2276478
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/20240408-%E4%B8%9C%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%A0%A4-%E6%9D%8E%E5%AE%B6%E5%A2%A9%E9%99%84%E8%BF%91.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E8%A5%BF%E6%B9%96%E5%9B%B4%E5%9E%A6%E5%B7%A5%E7%A8%8B",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wuhan-erqi-memorial-hall-5217263",
+    "source": "generated",
+    "title": {
+      "en": "Wuhan Erqi Memorial Hall",
+      "fr": "Wuhan Erqi Memorial Hall",
+      "zh": "武汉二七纪念馆"
+    },
+    "summary": {
+      "fr": "Musée à Wuhan.",
+      "en": "Museum in Wuhan.",
+      "zh": "武汉二七纪念馆，是位于中华人民共和国湖北省武汉市江岸区解放大道2499号的一座社会科学类历史专题纪念馆。纪念馆开办于1960年2月7日，毗邻江岸站、江岸车辆厂及京汉铁路总工会旧址，用以纪念二七大罢工。"
+    },
+    "longDescription": {
+      "fr": "武汉二七纪念馆，是位于中华人民共和国湖北省武汉市江岸区解放大道2499号的一座社会科学类历史专题纪念馆。纪念馆开办于1960年2月7日，毗邻江岸站、江岸车辆厂及京汉铁路总工会旧址，用以纪念二七大罢工。原馆址位于江岸区二七路10号（解放大道2229号），1987年2月7日搬至现址，原纪念馆建筑群辟为江岸铁路文化宫。现新老馆址皆由中国铁路武汉局集团有限公司管理，纪念馆行政组织由武汉局集团直属。",
+      "en": "武汉二七纪念馆，是位于中华人民共和国湖北省武汉市江岸区解放大道2499号的一座社会科学类历史专题纪念馆。纪念馆开办于1960年2月7日，毗邻江岸站、江岸车辆厂及京汉铁路总工会旧址，用以纪念二七大罢工。原馆址位于江岸区二七路10号（解放大道2229号），1987年2月7日搬至现址，原纪念馆建筑群辟为江岸铁路文化宫。现新老馆址皆由中国铁路武汉局集团有限公司管理，纪念馆行政组织由武汉局集团直属。",
+      "zh": "武汉二七纪念馆，是位于中华人民共和国湖北省武汉市江岸区解放大道2499号的一座社会科学类历史专题纪念馆。纪念馆开办于1960年2月7日，毗邻江岸站、江岸车辆厂及京汉铁路总工会旧址，用以纪念二七大罢工。原馆址位于江岸区二七路10号（解放大道2229号），1987年2月7日搬至现址，原纪念馆建筑群辟为江岸铁路文化宫。现新老馆址皆由中国铁路武汉局集团有限公司管理，纪念馆行政组织由武汉局集团直属。"
+    },
+    "citySlug": "wuhan",
+    "district": {
+      "fr": "Wuhan",
+      "en": "Wuhan",
+      "zh": "武汉"
+    },
+    "coordinates": {
+      "lat": 30.637145474,
+      "lng": 114.318688769
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/20240329-%E6%AD%A6%E6%B1%89%E4%BA%8C%E4%B8%83%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%8F%8A%E7%BA%AA%E5%BF%B5%E7%A2%91.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%B1%89%E4%BA%8C%E4%B8%83%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

@@ -2,12 +2,13 @@ import type { LocalizedText } from "../../data/cities/types";
 import type { Activity } from "../../data/activities/types";
 import { bboxAround, fetchCityPois, type BBox } from "./api/overpass";
 import { fetchEntities } from "./api/wikidata";
+import { fetchWikidataNearby } from "./api/wikidata-nearby";
 import { fetchSummaries } from "./api/wikipedia";
 import { normalizePoi } from "./pipeline/normalize";
 import { filterPois } from "./pipeline/filter";
 import { enrichPoi } from "./pipeline/enrich";
 import type { NormalizedPoi, PipelineLang, WikiSummary } from "./types";
-import { EXCLUDED_GENERATED_SLUGS } from "../../data/activities/excluded";
+import { isExcludedGenerated } from "../../data/activities/excluded";
 import { polishTexts, tidySummary } from "./pipeline/polish";
 
 // ============================================================================
@@ -48,6 +49,11 @@ export interface GenerateOptions {
   curatedRefs?: CuratedRef[];
   /** Logger optionnel pour suivre l'avancement. */
   onProgress?: (message: string) => void;
+  /**
+   * Centres des autres villes : un lieu plus proche d'une autre ville lui
+   * revient (Macao et Zhuhai, Hong Kong et Shenzhen partageaient leurs lieux).
+   */
+  otherCenters?: { lat: number; lng: number }[];
 }
 
 // Distance approximative en metres (equirectangulaire).
@@ -74,13 +80,36 @@ export async function generateCityActivities(
     limit = 120,
     curatedRefs = [],
     onProgress = () => {},
+    otherCenters = [],
   } = options;
 
   const bbox: BBox = bboxAround(center.lat, center.lng);
 
+  // Deux sources : OpenStreetMap et Wikidata autour du centre. Une source
+  // indisponible n'arrete pas la ville ; les deux, si.
   onProgress(`[${citySlug}] requete Overpass...`);
-  const pois = await fetchCityPois(citySlug, bbox);
-  onProgress(`[${citySlug}] ${pois.length} POIs bruts`);
+  const [osm, wd] = await Promise.allSettled([
+    fetchCityPois(citySlug, bbox),
+    fetchWikidataNearby(citySlug, center),
+  ]);
+  if (osm.status === "rejected" && wd.status === "rejected") {
+    throw new Error(`${osm.reason} ; ${wd.reason}`);
+  }
+  const osmPois = osm.status === "fulfilled" ? osm.value : [];
+  const wdPois = wd.status === "fulfilled" ? wd.value : [];
+  const osmIds = new Set(osmPois.map((p) => p.tags.wikidata).filter(Boolean));
+  const merged = [
+    ...osmPois,
+    ...wdPois.filter((p) => !osmIds.has(p.tags.wikidata)),
+  ];
+  // Un lieu plus proche du centre d'une autre ville appartient a celle-ci.
+  const pois = merged.filter((p) => {
+    const own = distanceMeters(center, p);
+    return otherCenters.every((c) => distanceMeters(c, p) >= own);
+  });
+  onProgress(
+    `[${citySlug}] ${pois.length} POIs bruts (OSM ${osmPois.length}, Wikidata ${wdPois.length}, ${merged.length - pois.length} rendus a une ville voisine)`,
+  );
 
   // Resolution Wikidata groupee (labels multilingues + liens Wikipedia).
   const wikidataIds = pois
@@ -165,7 +194,7 @@ export async function generateCityActivities(
     );
     if (nearCurated) continue;
     if (seenSlugs.has(activity.slug)) continue;
-    if (EXCLUDED_GENERATED_SLUGS.has(activity.slug)) continue;
+    if (isExcludedGenerated(activity.slug)) continue;
     seenSlugs.add(activity.slug);
     activities.push(tidySummary(polishTexts(activity)));
   }

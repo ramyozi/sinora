@@ -3,6 +3,14 @@
 // concept, marche de gros et attractions internes a un parc a theme (le parc
 // lui-meme reste), et lieux sans nom ni en francais ni en anglais. Ecartees a la generation et a la lecture du dataset.
 export const EXCLUDED_GENERATED_SLUGS = new Set<string>([
+  // Personnes : OSM relie parfois un lieu a la fiche de la personne, dont
+  // la photo est alors un portrait.
+  "gen-chen-cheng-3565425",
+  "gen-chiang-kai-shek-9109945",
+  "gen-li-wenliang-4792369",
+  "gen-xin-qiji-2646152",
+  "gen-jing-hengyi-2510399",
+  "gen-tsai-chih-chung-2057585",
   // Batiments et portes internes a la Cite interdite et au parc culturel de
   // Chengdu : la visite editoriale « forbidden-city-imperial-walk » et le
   // parc lui-meme les couvrent. Tombe de Xu Guangqi : meme lieu que le parc.
@@ -73,7 +81,24 @@ export const REPLACED_GENERATED_SLUGS: Record<string, string> = {
   "gen-palace-of-earthly-tranquility-9012193": FORBIDDEN_CITY,
   "gen-imperial-garden-of-the-forbidden-city-0802178": FORBIDDEN_CITY,
   "gen-hall-of-ancestral-worship-forbidden-city-3525082": FORBIDDEN_CITY,
-  "gen-tomb-of-xu-guangqi-1009183": "gen-guangqi-park-6259778",
   "gen-chengdu-twelve-bridge-martyrs-tombs-1920948":
     "gen-chengdu-culture-park-8440093",
 };
+
+// Racine d'un slug genere, sans l'identifiant final : le meme lieu peut
+// revenir avec un autre identifiant (OSM ou Wikidata) d'une generation a
+// l'autre.
+function slugStem(slug: string): string {
+  return slug.replace(/-\d+$/, "");
+}
+
+const EXCLUDED_STEMS = new Set(
+  [...EXCLUDED_GENERATED_SLUGS].map(slugStem).filter((stem) => stem !== "gen-"),
+);
+
+/** Lieu genere ecarte, quel que soit son identifiant. */
+export function isExcludedGenerated(slug: string): boolean {
+  return (
+    EXCLUDED_GENERATED_SLUGS.has(slug) || EXCLUDED_STEMS.has(slugStem(slug))
+  );
+}

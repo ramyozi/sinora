@@ -1,0 +1,4725 @@
+[
+  {
+    "slug": "gen-st-michael-s-cathedral-qingdao-3905023",
+    "source": "generated",
+    "title": {
+      "en": "St. Michael's Cathedral, Qingdao",
+      "fr": "Cathédrale Saint-Michel de Qingdao",
+      "zh": "圣弥爱尔大教堂"
+    },
+    "summary": {
+      "fr": "La cathédrale Saint-Michel est une cathédrale catholique, siège du diocèse de Qingdao, à Qingdao (autrefois : Tsingtao), dans la province du Shandong, en Chine, bâtie par les missionnaires allemands.",
+      "en": "St. Michael's Cathedral, also called the Zhejiang Road Catholic Church, is a Catholic church in Qingdao (Tsingtao), Shandong Province, China, and is the seat of the bishop of the Diocese of Qingdao (Tsingtao).",
+      "zh": "青島聖彌額爾主教座堂（德語：Kathedrale St. Michael），又稱浙江路天主教堂，位於中國青島市市南區浙江路15號，是天主教青島教區的主教座堂，主保為總領天使彌額爾。"
+    },
+    "longDescription": {
+      "fr": "La cathédrale Saint-Michel est une cathédrale catholique, siège du diocèse de Qingdao, à Qingdao (autrefois : Tsingtao), dans la province du Shandong, en Chine, bâtie par les missionnaires allemands. Elle est située dans l'ancien quartier allemand du district de Shinan, au 15 rue Zhejiang (ancienne Bremen Straße).",
+      "en": "St. Michael's Cathedral, also called the Zhejiang Road Catholic Church, is a Catholic church in Qingdao (Tsingtao), Shandong Province, China, and is the seat of the bishop of the Diocese of Qingdao (Tsingtao). It is located in the oldest part of Qingdao, at 15 Zhejiang Road (formerly Bremen Straße), on the east side of Zhongshan Road (formerly Friedrich Straße) in Shinan District.",
+      "zh": "青島聖彌額爾主教座堂（德語：Kathedrale St. Michael），又稱浙江路天主教堂，位於中國青島市市南區浙江路15號，是天主教青島教區的主教座堂，主保為總領天使彌額爾。教堂建於青島舊城區的山丘頂部，主立面平行於浙江路並遠望青島灣，與棧橋形成對景。設計出自德國聖言會神父阿爾弗雷德·弗萊波爾，工程設計與監造由德籍建築工程師亞瑟·畢婁哈主持，1931年5月5日動工，1934年10月28日祝聖。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0679913,
+      "lng": 120.3155999
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/St_Michaels_Cathedral_West_Front.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Michel_de_Qingdao",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-christ-church-2996771",
+    "source": "generated",
+    "title": {
+      "en": "Christ Church",
+      "fr": "Église de la route du Jiangsu",
+      "zh": "江苏路基督教堂"
+    },
+    "summary": {
+      "fr": "L'église de la route du Jiangsu à Qingdao est une église luthérienne, crée par l'Empire allemand, à Qingdao, pendant la concession de Kiautschou (1998-1914).",
+      "en": "Christ's Church, Qingdao, locally known as Christ's Church, Jiangsu Road (江苏路基督教堂), is a Protestant church located in Shinan District, Qingdao, Shandong, China.",
+      "zh": "江苏路基督教堂是中华人民共和国山东省青岛市的一座新教教堂，这幢具有德国青年派风格的优美建筑，是青岛最具有代表性的德国建筑之一。"
+    },
+    "longDescription": {
+      "fr": "L'église de la route du Jiangsu à Qingdao est une église luthérienne, crée par l'Empire allemand, à Qingdao, pendant la concession de Kiautschou (1998-1914).\nConçue par l'architecte Kurt Rothkegel, sa construction dura de 1908 à 1910. Elle fut inaugurée le 23 octobre 1910.\nElle est depuis 2006, inscrite sur la 6e liste des sites historiques et culturels majeurs protégés au niveau national.",
+      "en": "Christ's Church, Qingdao, locally known as Christ's Church, Jiangsu Road (江苏路基督教堂), is a Protestant church located in Shinan District, Qingdao, Shandong, China.",
+      "zh": "江苏路基督教堂是中华人民共和国山东省青岛市的一座新教教堂，这幢具有德国青年派风格的优美建筑，是青岛最具有代表性的德国建筑之一。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0651041,
+      "lng": 120.323111
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E9%9D%92%E5%B2%9B%E6%B1%9F%E8%8B%8F%E8%B7%AF%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A0%82_2014-01-23.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/%C3%89glise_de_la_route_du_Jiangsu_%C3%A0_Qingdao",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-aquarium-5582944",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Aquarium",
+      "fr": "Qingdao Aquarium",
+      "zh": "青岛水族馆"
+    },
+    "summary": {
+      "fr": "Bâtiment à Qingdao.",
+      "en": "The Qingdao Aquarium also known as the Qingdao Underwater World is the oldest public aquarium in China. It is located in the city of Qingdao, Shandong Province.",
+      "zh": "青岛水族馆，也称青岛海产博物馆、青岛海洋科技馆，位于中国山东省青岛市市南区莱阳路4号，海滨公园（今鲁迅公园）内，主入口面对汇泉湾，是一所创办于1930年代的水族馆。"
+    },
+    "longDescription": {
+      "fr": "The Qingdao Aquarium also known as the Qingdao Underwater World is the oldest public aquarium in China. It is located in the city of Qingdao, Shandong Province. The aquarium originated from an initiative launched by the educator Cai Yuanpei in 1930 and was first opened to the public on May 8, 1932. As of 2013, the aquarium consists of four main exhibition halls that are connected by tunnels and provides nearly 10,000 square meters of total exhibition area.",
+      "en": "The Qingdao Aquarium also known as the Qingdao Underwater World is the oldest public aquarium in China. It is located in the city of Qingdao, Shandong Province. The aquarium originated from an initiative launched by the educator Cai Yuanpei in 1930 and was first opened to the public on May 8, 1932. As of 2013, the aquarium consists of four main exhibition halls that are connected by tunnels and provides nearly 10,000 square meters of total exhibition area.",
+      "zh": "青岛水族馆，也称青岛海产博物馆、青岛海洋科技馆，位于中国山东省青岛市市南区莱阳路4号，海滨公园（今鲁迅公园）内，主入口面对汇泉湾，是一所创办于1930年代的水族馆。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0557798,
+      "lng": 120.3294894
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Aquarium",
+      "en": "Aquarium",
+      "zh": "水族馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/The_Public_Aquarium_of_Qingdao_2007-04.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Qingdao_Aquarium",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-mount-lao-1698782",
+    "source": "generated",
+    "title": {
+      "en": "Mount Lao",
+      "fr": "Mont Lao",
+      "zh": "崂山"
+    },
+    "summary": {
+      "fr": "Le mont Láo est une montagne située dans le district de Laoshan à environ 40 km à l'est de la ville de Qingdao, dans le Shandong en Chine.",
+      "en": "Mount Lao, or Laoshan, is a mountain located near the East China Sea on the southeastern coastline of the Shandong Peninsula in China.",
+      "zh": "崂山，古稱勞山、牢山，是位於中华人民共和国山东省青岛市，黄海之滨的山，主峰巨峰（崂顶）海拔1132.7米，为山东省第三高峰。1982年被国务院設為中国名胜景区之一。其上道教宫观太清宫1983年获称道教全国重点宫观。"
+    },
+    "longDescription": {
+      "fr": "Le mont Láo est une montagne située dans le district de Laoshan à environ 40 km à l'est de la ville de Qingdao, dans le Shandong en Chine.",
+      "en": "Mount Lao, or Laoshan, is a mountain located near the East China Sea on the southeastern coastline of the Shandong Peninsula in China. The mountain is culturally significant due to its long affiliation with Taoism and is often regarded as one of the \"cradles of Taoism\". It is the highest coastal mountain in China and the second highest mountain in Shandong, with the highest peak (Jufeng) reaching 1,132.7 metres (3,716 ft). The mountain lies about 30 kilometres (19 mi) to the northeast of the downtown area of the city of Qingdao…",
+      "zh": "崂山，古稱勞山、牢山，是位於中华人民共和国山东省青岛市，黄海之滨的山，主峰巨峰（崂顶）海拔1132.7米，为山东省第三高峰。1982年被国务院設為中国名胜景区之一。其上道教宫观太清宫1983年获称道教全国重点宫观。\n由崂山风景区管委会负责管理，其下的崂山国家森林公园与崂山林场为一套班子两块牌子。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.191666666,
+      "lng": 120.591666666
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Laoshan-mountain-with-rocks.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mont_Lao",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhanshan-temple-3158500",
+    "source": "generated",
+    "title": {
+      "en": "Zhanshan Temple",
+      "fr": "Zhanshan Temple",
+      "zh": "湛山寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Qingdao.",
+      "en": "Zhanshan Temple is a Buddhist temple in Shinan District of Qingdao, Shandong, China. It is located on the southern side of Zhanshan (literally 'clear' or 'deep mountain'), facing the sea.",
+      "zh": "湛山寺位在中國青岛市湛山南麓、太平山东麓，南面面向黄海，风景宜人。1933年筹建，1945年落成。殿后有藏经楼。面积23亩。"
+    },
+    "longDescription": {
+      "fr": "Zhanshan Temple is a Buddhist temple in Shinan District of Qingdao, Shandong, China. It is located on the southern side of Zhanshan (literally 'clear' or 'deep mountain'), facing the sea.\nIn 2004 a major renovation was initiated. As of June 2009, the renovation remains in progress.",
+      "en": "Zhanshan Temple is a Buddhist temple in Shinan District of Qingdao, Shandong, China. It is located on the southern side of Zhanshan (literally 'clear' or 'deep mountain'), facing the sea.\nIn 2004 a major renovation was initiated. As of June 2009, the renovation remains in progress.",
+      "zh": "湛山寺位在中國青岛市湛山南麓、太平山东麓，南面面向黄海，风景宜人。1933年筹建，1945年落成。殿后有藏经楼。面积23亩。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0643801,
+      "lng": 120.3593572
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E9%9D%92%E5%B2%9B%E6%B9%9B%E5%B1%B1%E5%AF%BA%E5%B1%B1%E9%97%A8_2018-08-11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Zhanshan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-international-sailing-centre-9362105",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao International Sailing Centre",
+      "fr": "Centre international de voile de Qingdao",
+      "zh": "青岛奥林匹克帆船中心"
+    },
+    "summary": {
+      "fr": "Équipement sportif à Qingdao.",
+      "en": "The Qingdao International Sailing Centre is a sailing center located in Qingdao, China with events taking place on the Yellow Sea.",
+      "zh": "青岛奥林匹克帆船中心（简称“奥帆中心”）於位中华人民共和国山东省青島市黄海近岸的市南区浮山湾畔，原本為北海船廠的廠區，現時已改建為用於國際或國內賽事之用的帆船比賽場地。"
+    },
+    "longDescription": {
+      "fr": "The Qingdao International Sailing Centre is a sailing center located in Qingdao, China with events taking place on the Yellow Sea. It was built to host sailing events at the 2008 Summer Olympics and Paralympics, with construction beginning in 2004.\nSince the Olympics in 2008, it has acted as a stopover port for both the Volvo Ocean Race and the Clipper Race, as well has hosting World Championships and ISAF Sailing World Cup events between the 2013-14 and 2016 seasons.",
+      "en": "The Qingdao International Sailing Centre is a sailing center located in Qingdao, China with events taking place on the Yellow Sea. It was built to host sailing events at the 2008 Summer Olympics and Paralympics, with construction beginning in 2004.\nSince the Olympics in 2008, it has acted as a stopover port for both the Volvo Ocean Race and the Clipper Race, as well has hosting World Championships and ISAF Sailing World Cup events between the 2013-14 and 2016 seasons.",
+      "zh": "青岛奥林匹克帆船中心（简称“奥帆中心”）於位中华人民共和国山东省青島市黄海近岸的市南区浮山湾畔，原本為北海船廠的廠區，現時已改建為用於國際或國內賽事之用的帆船比賽場地。該中心投資達人民币33億元，總用地面積達45公頃，並分為水上及陆上兩部分，前者如兩個防波堤、突堤碼頭和奧運紀念牆碼頭。有個防波堤名為情人壩，全长534米；後者有行政與比賽管理中心、運動員公寓、運動員中心、媒體中心、後勤保障與功能中心。奧帆中心建成後，首個比賽為2007年8月舉行的“好运北京”2007青岛国际帆船赛，翌年即用於2008年北京奧運會與殘奧會中帆船比賽項目。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0557034,
+      "lng": 120.3911399
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Qingdao_International_Sailing_Centre_from_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Qingdao_International_Sailing_Centre",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-signal-hill-2499445",
+    "source": "generated",
+    "title": {
+      "en": "Signal Hill",
+      "fr": "Signal Hill",
+      "zh": "信号山"
+    },
+    "summary": {
+      "fr": "Colline à Qingdao.",
+      "en": "The Xinhao or Signal Hill, located to the south of Guanxiang Hill and to the southwest of Qingdao Hill, is a landmark of Qingdao, China, well known for its three torch-like towers.",
+      "zh": "信号山位于中华人民共和国山东省青岛市市南区龙山路17号，是一座山头公园。海拔98米，1984年开辟为公园，山顶修建3幢红色的蘑菇楼，1989年建6层旋转观景楼，为登高观赏青岛建筑及海景的佳处。"
+    },
+    "longDescription": {
+      "fr": "The Xinhao or Signal Hill, located to the south of Guanxiang Hill and to the southwest of Qingdao Hill, is a landmark of Qingdao, China, well known for its three torch-like towers. It is one of the best locations to get a good view of both the sea and downtown area.",
+      "en": "The Xinhao or Signal Hill, located to the south of Guanxiang Hill and to the southwest of Qingdao Hill, is a landmark of Qingdao, China, well known for its three torch-like towers. It is one of the best locations to get a good view of both the sea and downtown area.",
+      "zh": "信号山位于中华人民共和国山东省青岛市市南区龙山路17号，是一座山头公园。海拔98米，1984年开辟为公园，山顶修建3幢红色的蘑菇楼，1989年建6层旋转观景楼，为登高观赏青岛建筑及海景的佳处。\n信号山原名“龙山”（俗称“大石头山”），德国租借时期以舰队司令命名为迪德里希斯山（德語：Diederichs-Berg），又名信号山（德語：Signal-Berg），日本占领时期更名为神尾山（日語：神尾山）。1922年，中国政府接收青岛后，定名为信号山。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0667459,
+      "lng": 120.3263577
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/XinHaoShan_Park_of_Qingdao.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xinhao_Hill",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-german-imperial-post-office-qingdao-3383393",
+    "source": "generated",
+    "title": {
+      "en": "Former German Imperial Post Office, Qingdao",
+      "fr": "Former German Imperial Post Office, Qingdao",
+      "zh": "青岛邮电博物馆"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Former Kiautschou Imperial Post Office (German: Kaiserliches Postamt Kiautschou), also known as the Kiautschou Imperial Post Office or the Qingdao German Imperial Post Office, was the postal administration office of the Kiautschou Bay Leased Territory. Its former site is located at No. 5 Anhui Road (including No. 3A Anhui Road and No.",
+      "zh": "胶澳皇家邮政局，或称德国胶州邮政局、青岛德意志帝国邮局，为德属胶澳租借地的邮政机构，其旧址位于现中华人民共和国山东省青岛市市南区安徽路5号（含3号甲、广西路21号）、广西路、安徽路与莒县路路口处，建于1900年－1901…"
+    },
+    "longDescription": {
+      "fr": "Former Kiautschou Imperial Post Office (German: Kaiserliches Postamt Kiautschou), also known as the Kiautschou Imperial Post Office or the Qingdao German Imperial Post Office, was the postal administration office of the Kiautschou Bay Leased Territory. Its former site is located at No. 5 Anhui Road (including No. 3A Anhui Road and No.",
+      "en": "Former Kiautschou Imperial Post Office (German: Kaiserliches Postamt Kiautschou), also known as the Kiautschou Imperial Post Office or the Qingdao German Imperial Post Office, was the postal administration office of the Kiautschou Bay Leased Territory. Its former site is located at No. 5 Anhui Road (including No. 3A Anhui Road and No.",
+      "zh": "胶澳皇家邮政局，或称德国胶州邮政局、青岛德意志帝国邮局，为德属胶澳租借地的邮政机构，其旧址位于现中华人民共和国山东省青岛市市南区安徽路5号（含3号甲、广西路21号）、广西路、安徽路与莒县路路口处，建于1900年－1901年。该楼此后长期为邮政通讯机构所使用，因此有“广西路邮局”、“广西路邮电局”的俗称。该楼现为山东省文物保护单位“德國膠州郵政局舊址”，楼内开辟了青岛邮电博物馆。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0633476,
+      "lng": 120.3167859
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%E9%9D%92%E5%B2%9B%E9%82%AE%E7%94%B5%E5%8D%9A%E7%89%A9%E9%A6%86%E8%83%B6%E6%BE%B3%E5%B8%9D%E5%9B%BD%E9%82%AE%E5%B1%80%E6%97%A7%E5%9D%80.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Former_Kiautschou_Imperial_Post_Office",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jiaozhou-governor-s-hall-3383420",
+    "source": "generated",
+    "title": {
+      "en": "Jiaozhou Governor's Hall",
+      "fr": "Jiaozhou Governor's Hall",
+      "zh": "胶澳总督府旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Kiautschou Governor's Hall is the former German colonial government building at Qingdao, China.",
+      "zh": "胶澳总督府（英語：Kiautschou Governor's Hall），又称青岛德国总督府、提督府，是位于今中华人民共和国山东省青岛市市南区沂水路11号的一座德式近代建筑，由德国建筑师弗里德里希·马尔克（Friedri…"
+    },
+    "longDescription": {
+      "fr": "Kiautschou Governor's Hall is the former German colonial government building at Qingdao, China.",
+      "en": "Kiautschou Governor's Hall is the former German colonial government building at Qingdao, China.",
+      "zh": "胶澳总督府（英語：Kiautschou Governor's Hall），又称青岛德国总督府、提督府，是位于今中华人民共和国山东省青岛市市南区沂水路11号的一座德式近代建筑，由德国建筑师弗里德里希·马尔克（Friedrich Mahlke）于1901－1902年根据19世纪欧洲公共建筑的艺术形式设计，具有中轴对称的平面和略为突出的四角与中间的特点。该建筑由广包公司（Baufirma…"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0646214,
+      "lng": 120.3194343
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Former_city_hall_of_Qingdao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Kiautschou_Governor%27s_Hall",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-paul-s-church-qingdao-3383426",
+    "source": "generated",
+    "title": {
+      "en": "St. Paul's Church Qingdao",
+      "fr": "Église Saint-Paul de Qingdao",
+      "zh": "青岛圣保罗堂"
+    },
+    "summary": {
+      "fr": "Église protestante à Qingdao, province du Shandong à Qingdao.",
+      "en": "Building in Qingdao.",
+      "zh": "青岛圣保罗堂又名观象二路基督教堂，位于青岛市市南区观象二路1号，坐落于观象山北坡，靠近胶州路、江苏路、热河路、上海路、观象二路5条道路的交汇处，建于1940-1941年，为青岛市内一座重要的新教教堂，也是青岛市区内第三大…"
+    },
+    "longDescription": {
+      "fr": "l'église Saint-Paul de Qingdao est une église protestante construite en 1940-1941 par l'architecte Wladimir Yourieff, architecte de plus de 400 bâtiments de la ville dans les années 1930 et 1940.",
+      "en": "青岛圣保罗堂又名观象二路基督教堂，位于青岛市市南区观象二路1号，坐落于观象山北坡，靠近胶州路、江苏路、热河路、上海路、观象二路5条道路的交汇处，建于1940-1941年，为青岛市内一座重要的新教教堂，也是青岛市区内第三大基督教教堂。",
+      "zh": "青岛圣保罗堂又名观象二路基督教堂，位于青岛市市南区观象二路1号，坐落于观象山北坡，靠近胶州路、江苏路、热河路、上海路、观象二路5条道路的交汇处，建于1940-1941年，为青岛市内一座重要的新教教堂，也是青岛市区内第三大基督教教堂。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0723511,
+      "lng": 120.3231926
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E9%9D%92%E5%B2%9B%E5%9C%A3%E4%BF%9D%E7%BD%97%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A0%821Saint_Paul%E2%80%99s_Church%EF%BC%8CQingdao.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Paul_de_Qingdao",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-observatory-5717632",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Observatory",
+      "fr": "Qingdao Observatory",
+      "zh": "青岛观象台"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "The Qingdao Observatory is located on the summit of Guanxiang Mountain in the Shinan District of Qingdao, China. The existing building complex was originally built in 1905.",
+      "zh": "青岛观象台位于中国山东省青岛市市南区观象山山顶，现存建筑群始建于1905年。"
+    },
+    "longDescription": {
+      "fr": "The Qingdao Observatory is located on the summit of Guanxiang Mountain in the Shinan District of Qingdao, China. The existing building complex was originally built in 1905. Qingdao Observatory was once an important scientific research institute in Qingdao, and also played an important role in the development of modern meteorology and marine science in China. Together with Shanghai Xujiahui Observatory and Hong Kong Observatory, they once were known as the \"Three Observatory in the Far East\".",
+      "en": "The Qingdao Observatory is located on the summit of Guanxiang Mountain in the Shinan District of Qingdao, China. The existing building complex was originally built in 1905. Qingdao Observatory was once an important scientific research institute in Qingdao, and also played an important role in the development of modern meteorology and marine science in China. Together with Shanghai Xujiahui Observatory and Hong Kong Observatory, they once were known as the \"Three Observatory in the Far East\".",
+      "zh": "青岛观象台位于中国山东省青岛市市南区观象山山顶，现存建筑群始建于1905年。青岛观象台曾是青岛市的重要科研机构，同时在中国近代气象学、海洋科学发展史上占有重要地位，曾与上海徐家汇观象台与香港天文台并称为“远东三大观象台”，也曾以“穹台窥象”之名列入“青岛十景”之一。其建筑群现分属中国人民解放军海军北海舰队和中国科学院紫金山天文台，为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0696438,
+      "lng": 120.3229106
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E9%9D%92%E5%B2%9B%E8%A7%82%E8%B1%A1%E5%8F%B0%E5%A4%A9%E6%96%87%E5%9C%86%E9%A1%B6%E5%AE%A4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Qingdao_Observatory",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ba-da-guan-4256063",
+    "source": "generated",
+    "title": {
+      "en": "Ba Da Guan",
+      "fr": "Ba Da Guan",
+      "zh": "八大关"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Badaguan is a historical mansion area located near the coastline in the city of Qingdao, Shandong, China. Badaguan is made up of streets named after great military forts of the ancient times.",
+      "zh": "八大关位于中华人民共和国山东省青岛市市南区太平山南麓太平角、汇泉角之间，是首批中国历史文化名街和青岛的风景区。 八大关建于20世纪30年代，占地面积66.6万平方米，因修筑八条以中国古代军事关隘命名的街道而得名。"
+    },
+    "longDescription": {
+      "fr": "Badaguan is a historical mansion area located near the coastline in the city of Qingdao, Shandong, China.\nBadaguan is made up of streets named after great military forts of the ancient times. It was originally a residential area for the Germans built when Qingdao was a German protectorate (1897-1914).",
+      "en": "Badaguan is a historical mansion area located near the coastline in the city of Qingdao, Shandong, China.\nBadaguan is made up of streets named after great military forts of the ancient times. It was originally a residential area for the Germans built when Qingdao was a German protectorate (1897-1914).",
+      "zh": "八大关位于中华人民共和国山东省青岛市市南区太平山南麓太平角、汇泉角之间，是首批中国历史文化名街和青岛的风景区。\n八大关建于20世纪30年代，占地面积66.6万平方米，因修筑八条以中国古代军事关隘命名的街道而得名。包括纵向连接香港西路的紫荆关路、宁武关路和韶关路，以及横向交织的武胜关路、嘉峪关路、函谷关路、正阳关路、临淮关路、居庸关路和山海关路。\n2001年，八大关近现代建筑群被国务院公布为全国重点文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0534333,
+      "lng": 120.3458323
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Badaguan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-may-fourth-square-3269023",
+    "source": "generated",
+    "title": {
+      "en": "May Fourth Square",
+      "fr": "Place du Quatre mai",
+      "zh": "五四广场"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "May Fourth Square is a large (10 hectares) public square in the central business district of Qingdao, Shandong Province.",
+      "zh": "五四广场，位于中华人民共和国山东省青岛市市南区东部，是1990年代末在青岛东部新建的中心商务区海滨建设的广场，因纪念五四运动学生捍卫青岛主权的爱国行为而得名。"
+    },
+    "longDescription": {
+      "fr": "May Fourth Square is a large (10 hectares) public square in the central business district of Qingdao, Shandong Province. It is located between the new municipal government building and Fushan Bay and is composed of Shizhengting Square, the central square and the coastal park. Named after the nationwide protest May Fourth Movement that started in Qingdao, the square is best recognized by the large \"Wind of May\" (五月的风) sculpture near the seaside. The square is a popular tourist destination, and is bordered by the city government to the north, the sea to the south.",
+      "en": "May Fourth Square is a large (10 hectares) public square in the central business district of Qingdao, Shandong Province. It is located between the new municipal government building and Fushan Bay and is composed of Shizhengting Square, the central square and the coastal park. Named after the nationwide protest May Fourth Movement that started in Qingdao, the square is best recognized by the large \"Wind of May\" (五月的风) sculpture near the seaside. The square is a popular tourist destination, and is bordered by the city government to the north, the sea to the south.",
+      "zh": "五四广场，位于中华人民共和国山东省青岛市市南区东部，是1990年代末在青岛东部新建的中心商务区海滨建设的广场，因纪念五四运动学生捍卫青岛主权的爱国行为而得名。广场被东海西路分为南北两部分，南部分是1994年填海形成，雕塑“五月的风”即位于南部分。\n五四广场外围海面为2008年夏季奥运会水上帆船项目的赛场，而五四广场的内陆外围是青岛新东部商圈，北面是青岛市人民政府所在地，西北方向路口处有地铁五四广场站。在晴朗的日子，广场上经常聚集许多年轻的情侣，天空中飘扬着风筝。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.061213888,
+      "lng": 120.380188888
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/51367-Qingdao_%28xiquinhosilva%29_-_Flickr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/May_Fourth_Square",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lu-xun-park-1057710",
+    "source": "generated",
+    "title": {
+      "en": "Lu Xun Park",
+      "fr": "Lu Xun Park",
+      "zh": "鲁迅公园"
+    },
+    "summary": {
+      "fr": "Parc à Qingdao.",
+      "en": "Park in Qingdao.",
+      "zh": "青岛鲁迅公园位于中华人民共和国山东省青岛市市南区琴屿路1号汇泉湾海滨，原名海滨公园，始建于1930年代，是一个公园。"
+    },
+    "longDescription": {
+      "fr": "Lu Xun Park (Chinese: 鲁迅公园 (青岛), Lǔxùn gōngyuán (qīngdǎo)) is a park in Qingdao, Shandong, China, dedicated to the memory of Lu Xun, a famous writer during the May Fourth Movement.\nThe park stretches for nearly a kilometer along the Huiquan Bay, and covers four hectares with a combination of natural setting and cultural sites. Popular places like Number One Bathing Beach, Small Qingdao Island and Little Fish Hill are in the park's neighborhood.",
+      "en": "Lu Xun Park (Chinese: 鲁迅公园 (青岛), Lǔxùn gōngyuán (qīngdǎo)) is a park in Qingdao, Shandong, China, dedicated to the memory of Lu Xun, a famous writer during the May Fourth Movement.\nThe park stretches for nearly a kilometer along the Huiquan Bay, and covers four hectares with a combination of natural setting and cultural sites. Popular places like Number One Bathing Beach, Small Qingdao Island and Little Fish Hill are in the park's neighborhood.",
+      "zh": "青岛鲁迅公园位于中华人民共和国山东省青岛市市南区琴屿路1号汇泉湾海滨，原名海滨公园，始建于1930年代，是一个公园。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.05472222,
+      "lng": 120.32727778
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Lu_Xun_Park%2C_Qingdao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Lu_Xun_Park_(Qingdao)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-diederichs-s-stone-2676264",
+    "source": "generated",
+    "title": {
+      "en": "Diederichs's stone",
+      "fr": "Diederichs's stone",
+      "zh": "棣德利石"
+    },
+    "summary": {
+      "fr": "Monument à Qingdao.",
+      "en": "The Diederichs's stone was a German monument in the city of Qingdao to commemorate Admiral Otto von Diederichs and the German occupation of the Kiautschou Bay concession on 14 November 1897.",
+      "zh": "棣德利石（德語：Diederichsstein，又称迪特里希碑），是一座位于中国山东省青岛市的纪念碑，是德国殖民者为纪念德国海军少将棣德利及其1897年11月14日占领胶州湾的行动而建立的，于1898年11月14日落成。"
+    },
+    "longDescription": {
+      "fr": "The Diederichs's stone was a German monument in the city of Qingdao to commemorate Admiral Otto von Diederichs and the German occupation of the Kiautschou Bay concession on 14 November 1897. The monument was dedicated on 21 November 1898 by Prince Henry of Prussia. It was located at an elevation of 98 m, about halfway up the southwestern slope of the Signal Hill, the official German name of the mountain at the time was \"Diederichsberg\". Its most prominent feature was a plate decorated with the imperial eagle of the German Empire and the inscription…",
+      "en": "The Diederichs's stone was a German monument in the city of Qingdao to commemorate Admiral Otto von Diederichs and the German occupation of the Kiautschou Bay concession on 14 November 1897. The monument was dedicated on 21 November 1898 by Prince Henry of Prussia. It was located at an elevation of 98 m, about halfway up the southwestern slope of the Signal Hill, the official German name of the mountain at the time was \"Diederichsberg\". Its most prominent feature was a plate decorated with the imperial eagle of the German Empire and the inscription…",
+      "zh": "棣德利石（德語：Diederichsstein，又称迪特里希碑），是一座位于中国山东省青岛市的纪念碑，是德国殖民者为纪念德国海军少将棣德利及其1897年11月14日占领胶州湾的行动而建立的，于1898年11月14日落成。纪念碑坐落于信号山（当时德文名称为“Diederichsberg”，以棣德利的名字命名）西南半山腰处 。今已不存在。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.06694444,
+      "lng": 120.32555556
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Qingdao_Diederichsstein.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Diederichs%27s_stone",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-china-cinema-qingdao-9752464",
+    "source": "generated",
+    "title": {
+      "en": "China Cinema, Qingdao",
+      "fr": "China Cinema, Qingdao",
+      "zh": "中国电影院"
+    },
+    "summary": {
+      "fr": "Cinéma à Qingdao.",
+      "en": "Cinema in Qingdao.",
+      "zh": "中国电影院，又称中国剧院，原名山东大戏院，位于中华人民共和国山东省青岛市市南区中山路97号，建于1930－1931年，是青岛市第一座由中国人开办、专门播放中国电影的影院，也是青岛市建于清末、民国时期的影院、戏院建筑中唯一…"
+    },
+    "longDescription": {
+      "fr": "中国电影院，又称中国剧院，原名山东大戏院，位于中华人民共和国山东省青岛市市南区中山路97号，建于1930－1931年，是青岛市第一座由中国人开办、专门播放中国电影的影院，也是青岛市建于清末、民国时期的影院、戏院建筑中唯一保存至今者，现为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "en": "中国电影院，又称中国剧院，原名山东大戏院，位于中华人民共和国山东省青岛市市南区中山路97号，建于1930－1931年，是青岛市第一座由中国人开办、专门播放中国电影的影院，也是青岛市建于清末、民国时期的影院、戏院建筑中唯一保存至今者，现为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "zh": "中国电影院，又称中国剧院，原名山东大戏院，位于中华人民共和国山东省青岛市市南区中山路97号，建于1930－1931年，是青岛市第一座由中国人开办、专门播放中国电影的影院，也是青岛市建于清末、民国时期的影院、戏院建筑中唯一保存至今者，现为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0687901,
+      "lng": 120.313758
+    },
+    "category": "cinema",
+    "subCategory": {
+      "fr": "Cinéma",
+      "en": "Cinema",
+      "zh": "电影院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E9%9D%92%E5%B2%9B%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%BD%B1%E9%99%A2_2019-12-27.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%BD%B1%E9%99%A2_(%E9%9D%92%E5%B2%9B)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-bismarckberg-battery-5746380",
+    "source": "generated",
+    "title": {
+      "en": "Bismarckberg Battery",
+      "fr": "Bismarckberg Battery",
+      "zh": "青岛山炮台"
+    },
+    "summary": {
+      "fr": "Musée à Qingdao.",
+      "en": "Museum in Qingdao.",
+      "zh": "青岛山炮台，或称京山炮台，是位于中华人民共和国山东省青岛市市北区与市南区交界处青岛山上两座青岛德占时期德军炮台的总称，包含海防炮台俾斯麦山炮台（德語：Bismarckberg-Batterie），日军称为俾斯麦山南炮台（…"
+    },
+    "longDescription": {
+      "fr": "青岛山炮台，或称京山炮台，是位于中华人民共和国山东省青岛市市北区与市南区交界处青岛山上两座青岛德占时期德军炮台的总称，包含海防炮台俾斯麦山炮台（德語：Bismarckberg-Batterie），日军称为俾斯麦山南炮台（ビスマルク山南砲台），以及陆防炮台12号炮台（Batterie XII），日军称为俾斯麦山北炮台（ビスマルク山北砲台）。该炮台曾参与第一次世界大战青岛战役，战后其火炮及火炮残骸被拆除，但仍为军用。1997年，青岛山炮台遗址经整修向游客开放，是青岛市内现今唯一作为景点对外开放的德军要塞遗迹，现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "青岛山炮台，或称京山炮台，是位于中华人民共和国山东省青岛市市北区与市南区交界处青岛山上两座青岛德占时期德军炮台的总称，包含海防炮台俾斯麦山炮台（德語：Bismarckberg-Batterie），日军称为俾斯麦山南炮台（ビスマルク山南砲台），以及陆防炮台12号炮台（Batterie XII），日军称为俾斯麦山北炮台（ビスマルク山北砲台）。该炮台曾参与第一次世界大战青岛战役，战后其火炮及火炮残骸被拆除，但仍为军用。1997年，青岛山炮台遗址经整修向游客开放，是青岛市内现今唯一作为景点对外开放的德军要塞遗迹，现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "青岛山炮台，或称京山炮台，是位于中华人民共和国山东省青岛市市北区与市南区交界处青岛山上两座青岛德占时期德军炮台的总称，包含海防炮台俾斯麦山炮台（德語：Bismarckberg-Batterie），日军称为俾斯麦山南炮台（ビスマルク山南砲台），以及陆防炮台12号炮台（Batterie XII），日军称为俾斯麦山北炮台（ビスマルク山北砲台）。该炮台曾参与第一次世界大战青岛战役，战后其火炮及火炮残骸被拆除，但仍为军用。1997年，青岛山炮台遗址经整修向游客开放，是青岛市内现今唯一作为景点对外开放的德军要塞遗迹，现为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0692242,
+      "lng": 120.3379105
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E9%9D%92%E5%B2%9B%E5%B1%B1%E7%82%AE%E5%8F%B0%E5%9C%B0%E4%B8%8B%E6%8E%A9%E8%94%BD%E9%83%A8%E5%85%A5%E5%8F%A3_2020-01-01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%B1%B1%E7%82%AE%E5%8F%B0",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-mountain-5746382",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Mountain",
+      "fr": "Qingdao Mountain",
+      "zh": "青岛山"
+    },
+    "summary": {
+      "fr": "Sommet à Qingdao.",
+      "en": "Mountain peak in Qingdao.",
+      "zh": "青岛山是中华人民共和国山东省青岛市的“十大山头公园”之一，海拔高度128.5米。位于今青岛市南区中部偏北与市北区交界处，在贮水山与太平山之间。 德国占领青岛期间，该山被命名为俾斯麦山，1899年，山上兴建了俾斯麦炮台。"
+    },
+    "longDescription": {
+      "fr": "青岛山是中华人民共和国山东省青岛市的“十大山头公园”之一，海拔高度128.5米。位于今青岛市南区中部偏北与市北区交界处，在贮水山与太平山之间。\n德国占领青岛期间，该山被命名为俾斯麦山，1899年，山上兴建了俾斯麦炮台。1914年日本攻占青岛，更名为万年山。",
+      "en": "青岛山是中华人民共和国山东省青岛市的“十大山头公园”之一，海拔高度128.5米。位于今青岛市南区中部偏北与市北区交界处，在贮水山与太平山之间。\n德国占领青岛期间，该山被命名为俾斯麦山，1899年，山上兴建了俾斯麦炮台。1914年日本攻占青岛，更名为万年山。",
+      "zh": "青岛山是中华人民共和国山东省青岛市的“十大山头公园”之一，海拔高度128.5米。位于今青岛市南区中部偏北与市北区交界处，在贮水山与太平山之间。\n德国占领青岛期间，该山被命名为俾斯麦山，1899年，山上兴建了俾斯麦炮台。1914年日本攻占青岛，更名为万年山。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0696113,
+      "lng": 120.3379565
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bundesarchiv_Bild_102-16334%2C_Tsingtau%2C_Festung%2C_gepanzerter_Gesch%C3%BCtzturm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%B1%B1",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-post-and-telecommunications-museum-8974496",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Post and Telecommunications Museum",
+      "fr": "Qingdao Post and Telecommunications Museum",
+      "zh": "青岛邮电博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Qingdao.",
+      "en": "Museum in Qingdao.",
+      "zh": "青岛邮电博物馆位于中华人民共和国山东省青岛市市南区安徽路5号胶澳皇家邮政局旧址楼内，为中国联通青岛分公司运营的一家半公益邮电主题博物馆，2010年开馆。"
+    },
+    "longDescription": {
+      "fr": "青岛邮电博物馆位于中华人民共和国山东省青岛市市南区安徽路5号胶澳皇家邮政局旧址楼内，为中国联通青岛分公司运营的一家半公益邮电主题博物馆，2010年开馆。",
+      "en": "青岛邮电博物馆位于中华人民共和国山东省青岛市市南区安徽路5号胶澳皇家邮政局旧址楼内，为中国联通青岛分公司运营的一家半公益邮电主题博物馆，2010年开馆。",
+      "zh": "青岛邮电博物馆位于中华人民共和国山东省青岛市市南区安徽路5号胶澳皇家邮政局旧址楼内，为中国联通青岛分公司运营的一家半公益邮电主题博物馆，2010年开馆。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0633265,
+      "lng": 120.3166137
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%E9%9D%92%E5%B2%9B%E9%82%AE%E7%94%B5%E5%8D%9A%E7%89%A9%E9%A6%86%E8%83%B6%E6%BE%B3%E5%B8%9D%E5%9B%BD%E9%82%AE%E5%B1%80%E6%97%A7%E5%9D%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E9%82%AE%E7%94%B5%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-huilan-pavilion-1985941",
+    "source": "generated",
+    "title": {
+      "en": "Huilan Pavilion",
+      "fr": "Huilan Pavilion",
+      "zh": "回澜阁"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "回澜阁（日占时期称作海瀾亭，一作海欄亭），位于中国山东省青岛市市南区太平路10号，1992年1月16日被公布为青岛市文物保护单位，2006年12月7日被公布为山东省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "回澜阁（日占时期称作海瀾亭，一作海欄亭），位于中国山东省青岛市市南区太平路10号，1992年1月16日被公布为青岛市文物保护单位，2006年12月7日被公布为山东省文物保护单位。\n1892年，清政府青岛驻军在此搭起了一座铁木结构、以木铺面的栈桥，长约200米，专供装卸军用物资之用。德国侵占青岛后，对栈桥加以改建，桥身延长至350米，并在桥上铺设了轻便铁轨，专事运输由德国运来的军需物资、大港码头建成后，栈桥遂向市民开放。\n1931年，青岛市政府为适应旅游需要，投资25.8万元，由德商信利洋行承包重建，桥身延长至400米，全部改用水泥铺面，并设有排水设备，桥南端增建半园形防波堤，堤上新建一座中国传统风格的双层飞檐八角亭阁，由建筑师刘铨法和孙旭春设计，名“回澜阁”。",
+      "en": "回澜阁（日占时期称作海瀾亭，一作海欄亭），位于中国山东省青岛市市南区太平路10号，1992年1月16日被公布为青岛市文物保护单位，2006年12月7日被公布为山东省文物保护单位。\n1892年，清政府青岛驻军在此搭起了一座铁木结构、以木铺面的栈桥，长约200米，专供装卸军用物资之用。德国侵占青岛后，对栈桥加以改建，桥身延长至350米，并在桥上铺设了轻便铁轨，专事运输由德国运来的军需物资、大港码头建成后，栈桥遂向市民开放。\n1931年，青岛市政府为适应旅游需要，投资25.8万元，由德商信利洋行承包重建，桥身延长至400米，全部改用水泥铺面，并设有排水设备，桥南端增建半园形防波堤，堤上新建一座中国传统风格的双层飞檐八角亭阁，由建筑师刘铨法和孙旭春设计，名“回澜阁”。",
+      "zh": "回澜阁（日占时期称作海瀾亭，一作海欄亭），位于中国山东省青岛市市南区太平路10号，1992年1月16日被公布为青岛市文物保护单位，2006年12月7日被公布为山东省文物保护单位。\n1892年，清政府青岛驻军在此搭起了一座铁木结构、以木铺面的栈桥，长约200米，专供装卸军用物资之用。德国侵占青岛后，对栈桥加以改建，桥身延长至350米，并在桥上铺设了轻便铁轨，专事运输由德国运来的军需物资、大港码头建成后，栈桥遂向市民开放。\n1931年，青岛市政府为适应旅游需要，投资25.8万元，由德商信利洋行承包重建，桥身延长至400米，全部改用水泥铺面，并设有排水设备，桥南端增建半园形防波堤，堤上新建一座中国传统风格的双层飞檐八角亭阁，由建筑师刘铨法…"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0582895,
+      "lng": 120.315396
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Hweylan_Pavilion.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%BE%9C%E9%98%81",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-municipal-auditorium-1481757",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Municipal Auditorium",
+      "fr": "Qingdao Municipal Auditorium",
+      "zh": "青岛市礼堂"
+    },
+    "summary": {
+      "fr": "Théâtre à Qingdao.",
+      "en": "Theatre in Qingdao.",
+      "zh": "青岛市礼堂，现名青岛音乐厅，位于中国山东省青岛市市南区兰山路1号，建于1934年－1935年間，由建筑师郑德鹏设计，现為青岛市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "青岛市礼堂，现名青岛音乐厅，位于中国山东省青岛市市南区兰山路1号，建于1934年－1935年間，由建筑师郑德鹏设计，现為青岛市文物保护单位。",
+      "en": "青岛市礼堂，现名青岛音乐厅，位于中国山东省青岛市市南区兰山路1号，建于1934年－1935年間，由建筑师郑德鹏设计，现為青岛市文物保护单位。",
+      "zh": "青岛市礼堂，现名青岛音乐厅，位于中国山东省青岛市市南区兰山路1号，建于1934年－1935年間，由建筑师郑德鹏设计，现為青岛市文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Shinan",
+      "en": "Shinan",
+      "zh": "Shinan"
+    },
+    "coordinates": {
+      "lat": 36.0627209,
+      "lng": 120.3148084
+    },
+    "category": "show",
+    "subCategory": {
+      "fr": "Théâtre",
+      "en": "Theatre",
+      "zh": "剧院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E9%9D%92%E5%B2%9B%E5%B8%82%E7%A4%BC%E5%A0%82_03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%B8%82%E7%A4%BC%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-european-prison-of-qingdao-3383419",
+    "source": "generated",
+    "title": {
+      "en": "Former site of European Prison of Qingdao",
+      "fr": "Former site of European Prison of Qingdao",
+      "zh": "胶澳欧人监狱"
+    },
+    "summary": {
+      "fr": "Musée à Qingdao.",
+      "en": "Museum in Qingdao.",
+      "zh": "青岛欧人监狱，又称青岛德国监狱，旧址位于中华人民共和国山东省青岛市市南区常州路25号，青岛天后宫东侧，建成于1900年8月前，并于当年11月投入使用，其作为监狱（看守所）的历史一直延续至1995年，为中国目前保存的最早的…"
+    },
+    "longDescription": {
+      "fr": "青岛欧人监狱，又称青岛德国监狱，旧址位于中华人民共和国山东省青岛市市南区常州路25号，青岛天后宫东侧，建成于1900年8月前，并于当年11月投入使用，其作为监狱（看守所）的历史一直延续至1995年，为中国目前保存的最早的殖民地监狱。\n该建筑群以德国古堡式建筑（仁字号监房）为主体，包括伙房、浴室、马房、义字号监房、水井、了望台、监狱工场等26栋建筑，占地面积11.8亩，建筑面积8297.5平方米，现为集监狱建筑群和司法文物收藏为一体的青岛德国监狱旧址博物馆。",
+      "en": "青岛欧人监狱，又称青岛德国监狱，旧址位于中华人民共和国山东省青岛市市南区常州路25号，青岛天后宫东侧，建成于1900年8月前，并于当年11月投入使用，其作为监狱（看守所）的历史一直延续至1995年，为中国目前保存的最早的殖民地监狱。\n该建筑群以德国古堡式建筑（仁字号监房）为主体，包括伙房、浴室、马房、义字号监房、水井、了望台、监狱工场等26栋建筑，占地面积11.8亩，建筑面积8297.5平方米，现为集监狱建筑群和司法文物收藏为一体的青岛德国监狱旧址博物馆。",
+      "zh": "青岛欧人监狱，又称青岛德国监狱，旧址位于中华人民共和国山东省青岛市市南区常州路25号，青岛天后宫东侧，建成于1900年8月前，并于当年11月投入使用，其作为监狱（看守所）的历史一直延续至1995年，为中国目前保存的最早的殖民地监狱。\n该建筑群以德国古堡式建筑（仁字号监房）为主体，包括伙房、浴室、马房、义字号监房、水井、了望台、监狱工场等26栋建筑，占地面积11.8亩，建筑面积8297.5平方米，现为集监狱建筑群和司法文物收藏为一体的青岛德国监狱旧址博物馆。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Shinan",
+      "en": "Shinan",
+      "zh": "Shinan"
+    },
+    "coordinates": {
+      "lat": 36.061437,
+      "lng": 120.3237461
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jiaoao_European_Prison_2007-04.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E6%AC%A7%E4%BA%BA%E7%9B%91%E7%8B%B1",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-taihsitschen-battery-3807561",
+    "source": "generated",
+    "title": {
+      "en": "Taihsitschen Battery",
+      "fr": "Taihsitschen Battery",
+      "zh": "台西镇炮台旧址"
+    },
+    "summary": {
+      "fr": "Fort à Qingdao.",
+      "en": "Fort in Qingdao.",
+      "zh": "台西镇炮台，德军称为小泥洼炮台（德語：Batterie Hsiauniwa），中文、日文资料称为“台西镇炮台”，是青岛德占时期驻青德军的一座海防炮台，现地址位于中华人民共和国山东省青岛市市南区团岛山公园，现为青岛市文物保…"
+    },
+    "longDescription": {
+      "fr": "台西镇炮台，德军称为小泥洼炮台（德語：Batterie Hsiauniwa），中文、日文资料称为“台西镇炮台”，是青岛德占时期驻青德军的一座海防炮台，现地址位于中华人民共和国山东省青岛市市南区团岛山公园，现为青岛市文物保护单位。",
+      "en": "台西镇炮台，德军称为小泥洼炮台（德語：Batterie Hsiauniwa），中文、日文资料称为“台西镇炮台”，是青岛德占时期驻青德军的一座海防炮台，现地址位于中华人民共和国山东省青岛市市南区团岛山公园，现为青岛市文物保护单位。",
+      "zh": "台西镇炮台，德军称为小泥洼炮台（德語：Batterie Hsiauniwa），中文、日文资料称为“台西镇炮台”，是青岛德占时期驻青德军的一座海防炮台，现地址位于中华人民共和国山东省青岛市市南区团岛山公园，现为青岛市文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0576706,
+      "lng": 120.2888676
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Fort",
+      "en": "Fort",
+      "zh": "要塞"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E9%9D%92%E5%B2%9B%E5%8F%B0%E8%A5%BF%E9%95%87%E7%82%AE%E5%8F%B0%E4%B8%9C%E6%8E%A9%E8%94%BD%E9%83%A8%E5%85%A5%E5%8F%A3_2024-01-30.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E8%A5%BF%E9%95%87%E7%82%AE%E5%8F%B0",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-guest-house-2996775",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Guest House",
+      "fr": "Qingdao Guest House",
+      "zh": "胶澳总督官邸"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "胶澳总督官邸，又称青岛德国总督楼、迎宾馆、提督楼，旧址位于中华人民共和国山东省青岛市市南区江苏路街道龙山路26号，整个建筑坐落在信号山脚下，依山面海，整个建筑将德国威廉时代的建筑式样与德国青年派手法相结合，又融合多个欧洲…"
+    },
+    "longDescription": {
+      "fr": "胶澳总督官邸，又称青岛德国总督楼、迎宾馆、提督楼，旧址位于中华人民共和国山东省青岛市市南区江苏路街道龙山路26号，整个建筑坐落在信号山脚下，依山面海，整个建筑将德国威廉时代的建筑式样与德国青年派手法相结合，又融合多个欧洲建筑风格的装饰元素。建筑原是德租青岛时期胶澳总督官邸，现辟为青岛德国总督楼旧址博物馆。",
+      "en": "胶澳总督官邸，又称青岛德国总督楼、迎宾馆、提督楼，旧址位于中华人民共和国山东省青岛市市南区江苏路街道龙山路26号，整个建筑坐落在信号山脚下，依山面海，整个建筑将德国威廉时代的建筑式样与德国青年派手法相结合，又融合多个欧洲建筑风格的装饰元素。建筑原是德租青岛时期胶澳总督官邸，现辟为青岛德国总督楼旧址博物馆。",
+      "zh": "胶澳总督官邸，又称青岛德国总督楼、迎宾馆、提督楼，旧址位于中华人民共和国山东省青岛市市南区江苏路街道龙山路26号，整个建筑坐落在信号山脚下，依山面海，整个建筑将德国威廉时代的建筑式样与德国青年派手法相结合，又融合多个欧洲建筑风格的装饰元素。建筑原是德租青岛时期胶澳总督官邸，现辟为青岛德国总督楼旧址博物馆。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0647362,
+      "lng": 120.3279321
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Qingdao_02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E6%80%BB%E7%9D%A3%E5%AE%98%E9%82%B8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-municipal-museum-9263574",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Municipal Museum",
+      "fr": "Qingdao Municipal Museum",
+      "zh": "青岛市博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Qingdao.",
+      "en": "Museum in Qingdao.",
+      "zh": "青岛市博物馆，位于中华人民共和国山东省青岛市崂山区梅岭东路51号，南临青岛大剧院、北临青岛国际会展中心。"
+    },
+    "longDescription": {
+      "fr": "青岛市博物馆，位于中华人民共和国山东省青岛市崂山区梅岭东路51号，南临青岛大剧院、北临青岛国际会展中心。全馆占地面积7万余平方米，总建筑面积2万平方米，是一座集历史、艺术、人文为一体的综合性、多功能、现代化博物馆，新馆于2001年6月24日全面开放。",
+      "en": "青岛市博物馆，位于中华人民共和国山东省青岛市崂山区梅岭东路51号，南临青岛大剧院、北临青岛国际会展中心。全馆占地面积7万余平方米，总建筑面积2万平方米，是一座集历史、艺术、人文为一体的综合性、多功能、现代化博物馆，新馆于2001年6月24日全面开放。",
+      "zh": "青岛市博物馆，位于中华人民共和国山东省青岛市崂山区梅岭东路51号，南临青岛大剧院、北临青岛国际会展中心。全馆占地面积7万余平方米，总建筑面积2万平方米，是一座集历史、艺术、人文为一体的综合性、多功能、现代化博物馆，新馆于2001年6月24日全面开放。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.1016154,
+      "lng": 120.4680619
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E9%9D%92%E5%B2%9B%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86_2019-12-26.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pla-naval-museum-6300283",
+    "source": "generated",
+    "title": {
+      "en": "PLA Naval Museum",
+      "fr": "PLA Naval Museum",
+      "zh": "中国人民解放军海军博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Qingdao.",
+      "en": "Museum in Qingdao.",
+      "zh": "中国人民解放军海军博物馆，通称中国海军博物馆、青岛海军博物馆，位于中国山东省青岛市市南区八大关街道莱阳路8号。临近鲁迅公园、小青岛公园，与青岛栈桥隔海相望。"
+    },
+    "longDescription": {
+      "fr": "中国人民解放军海军博物馆，通称中国海军博物馆、青岛海军博物馆，位于中国山东省青岛市市南区八大关街道莱阳路8号。临近鲁迅公园、小青岛公园，与青岛栈桥隔海相望。",
+      "en": "中国人民解放军海军博物馆，通称中国海军博物馆、青岛海军博物馆，位于中国山东省青岛市市南区八大关街道莱阳路8号。临近鲁迅公园、小青岛公园，与青岛栈桥隔海相望。",
+      "zh": "中国人民解放军海军博物馆，通称中国海军博物馆、青岛海军博物馆，位于中国山东省青岛市市南区八大关街道莱阳路8号。临近鲁迅公园、小青岛公园，与青岛栈桥隔海相望。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0547934,
+      "lng": 120.3238996
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Naval_Museum_of_China.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E6%B5%B7%E5%86%9B%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-german-naval-officer-s-casino-qingdao-9443950",
+    "source": "generated",
+    "title": {
+      "en": "Former German Naval Officer's Casino, Qingdao",
+      "fr": "Former German Naval Officer's Casino, Qingdao",
+      "zh": "青岛德国海军军官俱乐部"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "青岛德国海军军官俱乐部旧址位于中国山东省青岛市市南区莱阳路8号院内，建于1907年至1909年，由德国建筑师舒备德设计。"
+    },
+    "longDescription": {
+      "fr": "青岛德国海军军官俱乐部旧址位于中国山东省青岛市市南区莱阳路8号院内，建于1907年至1909年，由德国建筑师舒备德设计。舊址曾為驻青岛德国海军军官俱乐部、北洋政府渤海舰队司令部、东北海军总司令公署、中央海军训练团、中华民国中央海军军官学校、中國人民解放軍海軍快艇學校、海軍快艇第一支隊司令部、北海艦隊青島基地修理部所用。现位于中国人民解放军海军博物馆院内，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "青岛德国海军军官俱乐部旧址位于中国山东省青岛市市南区莱阳路8号院内，建于1907年至1909年，由德国建筑师舒备德设计。舊址曾為驻青岛德国海军军官俱乐部、北洋政府渤海舰队司令部、东北海军总司令公署、中央海军训练团、中华民国中央海军军官学校、中國人民解放軍海軍快艇學校、海軍快艇第一支隊司令部、北海艦隊青島基地修理部所用。现位于中国人民解放军海军博物馆院内，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "青岛德国海军军官俱乐部旧址位于中国山东省青岛市市南区莱阳路8号院内，建于1907年至1909年，由德国建筑师舒备德设计。舊址曾為驻青岛德国海军军官俱乐部、北洋政府渤海舰队司令部、东北海军总司令公署、中央海军训练团、中华民国中央海军军官学校、中國人民解放軍海軍快艇學校、海軍快艇第一支隊司令部、北海艦隊青島基地修理部所用。现位于中国人民解放军海军博物馆院内，为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0548505,
+      "lng": 120.3246697
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/%E9%9D%92%E5%B2%9B%E5%BE%B7%E5%9B%BD%E6%B5%B7%E5%86%9B%E5%86%9B%E5%AE%98%E4%BF%B1%E4%B9%90%E9%83%A8%E6%97%A7%E5%9D%80_2022-02-25.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%BE%B7%E5%9B%BD%E6%B5%B7%E5%86%9B%E5%86%9B%E5%AE%98%E4%BF%B1%E4%B9%90%E9%83%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-matsu-temple-6466072",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Matsu Temple",
+      "fr": "Qingdao Matsu Temple",
+      "zh": "青岛天后宫"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "青岛天后宫（青岛市民俗博物馆）位于中国山东省青岛市市南区太平路19号，创建于明成化三年（1467年），现有建筑群为明清砖木结构，为青岛市区中现存最早并且唯一保存至今的古建筑。"
+    },
+    "longDescription": {
+      "fr": "青岛天后宫（青岛市民俗博物馆）位于中国山东省青岛市市南区太平路19号，创建于明成化三年（1467年），现有建筑群为明清砖木结构，为青岛市区中现存最早并且唯一保存至今的古建筑。",
+      "en": "青岛天后宫（青岛市民俗博物馆）位于中国山东省青岛市市南区太平路19号，创建于明成化三年（1467年），现有建筑群为明清砖木结构，为青岛市区中现存最早并且唯一保存至今的古建筑。",
+      "zh": "青岛天后宫（青岛市民俗博物馆）位于中国山东省青岛市市南区太平路19号，创建于明成化三年（1467年），现有建筑群为明清砖木结构，为青岛市区中现存最早并且唯一保存至今的古建筑。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Shinan",
+      "en": "Shinan",
+      "zh": "Shinan"
+    },
+    "coordinates": {
+      "lat": 36.0614722,
+      "lng": 120.3222445
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/%E9%9D%92%E5%B2%9B%E5%A4%A9%E5%90%8E%E5%AE%AB.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%A4%A9%E5%90%8E%E5%AE%AB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-german-consulate-qingdao-6466073",
+    "source": "generated",
+    "title": {
+      "en": "German Consulate, Qingdao",
+      "fr": "German Consulate, Qingdao",
+      "zh": "德国驻青岛领事馆旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "德国驻青岛领事馆旧址位于中国山东省青岛市市南区青岛路1号，青岛路广西路路口东北角处，邻近胶澳总督府旧址，建于1912年，最初为俄侨马克·齐默尔曼的私人宅第，现为青岛市政协用房，为全国重点文物保护单位青岛德国建筑群的一部分…"
+    },
+    "longDescription": {
+      "fr": "德国驻青岛领事馆旧址位于中国山东省青岛市市南区青岛路1号，青岛路广西路路口东北角处，邻近胶澳总督府旧址，建于1912年，最初为俄侨马克·齐默尔曼的私人宅第，现为青岛市政协用房，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "德国驻青岛领事馆旧址位于中国山东省青岛市市南区青岛路1号，青岛路广西路路口东北角处，邻近胶澳总督府旧址，建于1912年，最初为俄侨马克·齐默尔曼的私人宅第，现为青岛市政协用房，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "德国驻青岛领事馆旧址位于中国山东省青岛市市南区青岛路1号，青岛路广西路路口东北角处，邻近胶澳总督府旧址，建于1912年，最初为俄侨马克·齐默尔曼的私人宅第，现为青岛市政协用房，为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0628693,
+      "lng": 120.3193139
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E9%9D%92%E5%B2%9B%E5%BE%B7%E5%9B%BD%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%80_2016-11-13.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9B%BD%E9%A9%BB%E9%9D%92%E5%B2%9B%E9%A2%86%E4%BA%8B%E9%A6%86%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-german-police-bureau-of-qingdao-4636699",
+    "source": "generated",
+    "title": {
+      "en": "Former German Police Bureau of Qingdao",
+      "fr": "Former German Police Bureau of Qingdao",
+      "zh": "膠澳警察公署"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "胶澳警察公署为青岛德占时期胶澳总督府下属的警务机构，其旧址位于中华人民共和国山东省青岛市市南区湖北路29号，建于1904-1905年，现为青岛市公安局办公场所，为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "longDescription": {
+      "fr": "胶澳警察公署为青岛德占时期胶澳总督府下属的警务机构，其旧址位于中华人民共和国山东省青岛市市南区湖北路29号，建于1904-1905年，现为青岛市公安局办公场所，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "胶澳警察公署为青岛德占时期胶澳总督府下属的警务机构，其旧址位于中华人民共和国山东省青岛市市南区湖北路29号，建于1904-1905年，现为青岛市公安局办公场所，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "胶澳警察公署为青岛德占时期胶澳总督府下属的警务机构，其旧址位于中华人民共和国山东省青岛市市南区湖北路29号，建于1904-1905年，现为青岛市公安局办公场所，为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Shinan",
+      "en": "Shinan",
+      "zh": "Shinan"
+    },
+    "coordinates": {
+      "lat": 36.0658354,
+      "lng": 120.3106376
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%E9%9D%92%E5%B2%9B%E8%83%B6%E6%BE%B3%E8%AD%A6%E5%AF%9F%E5%85%AC%E7%BD%B2%E6%97%A7%E5%9D%80_2022-01-27.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%86%A0%E6%BE%B3%E8%AD%A6%E5%AF%9F%E5%85%AC%E7%BD%B2",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-shandong-mining-company-and-shandong-rail-4636711",
+    "source": "generated",
+    "title": {
+      "en": "Former Shandong Mining Company and Shandong Railway Company Qingdao",
+      "fr": "Former Shandong Mining Company and Shandong Railway Company Qingdao",
+      "zh": "山东路矿公司旧址"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "山东路矿公司旧址位于中国山东省青岛市市南区广西路14号，是全国文物保护单位青岛德国建筑群中的一处文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "山东路矿公司旧址位于中国山东省青岛市市南区广西路14号，是全国文物保护单位青岛德国建筑群中的一处文物保护单位。",
+      "en": "山东路矿公司旧址位于中国山东省青岛市市南区广西路14号，是全国文物保护单位青岛德国建筑群中的一处文物保护单位。",
+      "zh": "山东路矿公司旧址位于中国山东省青岛市市南区广西路14号，是全国文物保护单位青岛德国建筑群中的一处文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Shinan",
+      "en": "Shinan",
+      "zh": "Shinan"
+    },
+    "coordinates": {
+      "lat": 36.0614152,
+      "lng": 120.3208821
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%E9%9D%92%E5%B2%9B%E5%B1%B1%E4%B8%9C%E7%9F%BF%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%97%A7%E5%9D%80_Ehemalige_Schantung-Bergbau-Gesellschaft.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E8%B7%AF%E7%9F%BF%E5%85%AC%E5%8F%B8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-deutsch-asiatische-bank-in-qingdao-4636718",
+    "source": "generated",
+    "title": {
+      "en": "Former Deutsch-Asiatische Bank in Qingdao",
+      "fr": "Former Deutsch-Asiatische Bank in Qingdao",
+      "zh": "德華銀行青島分行"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "德华银行青岛分行为德华银行在青岛的分支机构，是青岛市近代历史上第一家银行，其旧址位于中国山东省青岛市市南区太平路与青岛路口东北角、广西路14号院内，建于1899-1901年，其设计者为锡乐巴。"
+    },
+    "longDescription": {
+      "fr": "德华银行青岛分行为德华银行在青岛的分支机构，是青岛市近代历史上第一家银行，其旧址位于中国山东省青岛市市南区太平路与青岛路口东北角、广西路14号院内，建于1899-1901年，其设计者为锡乐巴。1922年至1938年曾作为日本驻青岛总领事馆馆址，现为民居。该建筑为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "德华银行青岛分行为德华银行在青岛的分支机构，是青岛市近代历史上第一家银行，其旧址位于中国山东省青岛市市南区太平路与青岛路口东北角、广西路14号院内，建于1899-1901年，其设计者为锡乐巴。1922年至1938年曾作为日本驻青岛总领事馆馆址，现为民居。该建筑为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "德华银行青岛分行为德华银行在青岛的分支机构，是青岛市近代历史上第一家银行，其旧址位于中国山东省青岛市市南区太平路与青岛路口东北角、广西路14号院内，建于1899-1901年，其设计者为锡乐巴。1922年至1938年曾作为日本驻青岛总领事馆馆址，现为民居。该建筑为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Shinan",
+      "en": "Shinan",
+      "zh": "Shinan"
+    },
+    "coordinates": {
+      "lat": 36.0619029,
+      "lng": 120.3190668
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E5%BE%B7%E5%8D%8E%E9%93%B6%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C%E6%97%A7%E5%9D%80_2019-12-31.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%8D%8E%E9%93%B6%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-imperial-court-of-kiaochow-qingdao-4782696",
+    "source": "generated",
+    "title": {
+      "en": "Former Imperial Court of Kiaochow, Qingdao",
+      "fr": "Former Imperial Court of Kiaochow, Qingdao",
+      "zh": "胶州帝国法院"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "胶澳皇家法院，又译胶州帝国法院、胶澳帝国法院，为德属胶澳租借地的司法机构，其旧址位于中国山东省青岛市市南区德县路2号，胶澳总督府旧址西南侧，建于1912-1914年，汉斯·费特考设计，现为市南区人民检察院办公楼，为全国重…"
+    },
+    "longDescription": {
+      "fr": "胶澳皇家法院，又译胶州帝国法院、胶澳帝国法院，为德属胶澳租借地的司法机构，其旧址位于中国山东省青岛市市南区德县路2号，胶澳总督府旧址西南侧，建于1912-1914年，汉斯·费特考设计，现为市南区人民检察院办公楼，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "胶澳皇家法院，又译胶州帝国法院、胶澳帝国法院，为德属胶澳租借地的司法机构，其旧址位于中国山东省青岛市市南区德县路2号，胶澳总督府旧址西南侧，建于1912-1914年，汉斯·费特考设计，现为市南区人民检察院办公楼，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "胶澳皇家法院，又译胶州帝国法院、胶澳帝国法院，为德属胶澳租借地的司法机构，其旧址位于中国山东省青岛市市南区德县路2号，胶澳总督府旧址西南侧，建于1912-1914年，汉斯·费特考设计，现为市南区人民检察院办公楼，为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Shinan",
+      "en": "Shinan",
+      "zh": "Shinan"
+    },
+    "coordinates": {
+      "lat": 36.0640025,
+      "lng": 120.3184698
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E9%9D%92%E5%B2%9B%E5%BB%BA%E7%AD%91_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E7%9A%87%E5%AE%B6%E6%B3%95%E9%99%A2",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-lodging-house-of-hotel-prinz-heinrich-4810178",
+    "source": "generated",
+    "title": {
+      "en": "Former lodging house of Hotel Prinz Heinrich",
+      "fr": "Former lodging house of Hotel Prinz Heinrich",
+      "zh": "海因里希亲王饭店"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "海因里希亲王饭店（德語：Hotel Prinz Heinrich），又译亨利亲王饭店、亨利王子饭店，为青岛德占时期的饭店，位于今中国山东省青岛市市南区太平路，始建于1899年，以时任德国海军东亚分舰队司令普鲁士王子海因里…"
+    },
+    "longDescription": {
+      "fr": "海因里希亲王饭店（德語：Hotel Prinz Heinrich），又译亨利亲王饭店、亨利王子饭店，为青岛德占时期的饭店，位于今中国山东省青岛市市南区太平路，始建于1899年，以时任德国海军东亚分舰队司令普鲁士王子海因里希命名，先后建有饭店、音乐厅、旅馆部三座建筑，为青岛第一座大型饭店。日本占领青岛后改为日资青岛大饭店的一部分，抗战以后各建筑逐渐改为政军机关办公楼，改革开放后旅馆部旧址恢复饭店用途并保存至今，而饭店与音乐厅旧址于1998年拆除。",
+      "en": "海因里希亲王饭店（德語：Hotel Prinz Heinrich），又译亨利亲王饭店、亨利王子饭店，为青岛德占时期的饭店，位于今中国山东省青岛市市南区太平路，始建于1899年，以时任德国海军东亚分舰队司令普鲁士王子海因里希命名，先后建有饭店、音乐厅、旅馆部三座建筑，为青岛第一座大型饭店。日本占领青岛后改为日资青岛大饭店的一部分，抗战以后各建筑逐渐改为政军机关办公楼，改革开放后旅馆部旧址恢复饭店用途并保存至今，而饭店与音乐厅旧址于1998年拆除。",
+      "zh": "海因里希亲王饭店（德語：Hotel Prinz Heinrich），又译亨利亲王饭店、亨利王子饭店，为青岛德占时期的饭店，位于今中国山东省青岛市市南区太平路，始建于1899年，以时任德国海军东亚分舰队司令普鲁士王子海因里希命名，先后建有饭店、音乐厅、旅馆部三座建筑，为青岛第一座大型饭店。日本占领青岛后改为日资青岛大饭店的一部分，抗战以后各建筑逐渐改为政军机关办公楼，改革开放后旅馆部旧址恢复饭店用途并保存至今，而饭店与音乐厅旧址于1998年拆除。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.062202,
+      "lng": 120.317467
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bundesarchiv_Bild_116-126-31%2C_China%2C_Tsingtau_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%9B%A0%E9%87%8C%E5%B8%8C%E4%BA%B2%E7%8E%8B%E9%A5%AD%E5%BA%97",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-bishop-anzer-apartment-4927734",
+    "source": "generated",
+    "title": {
+      "en": "Former \"Bishop Anzer\" Apartment",
+      "fr": "Former \"Bishop Anzer\" Apartment",
+      "zh": "安治泰主教公寓"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "安治泰主教公寓位于中国山东省青岛市市南区湖南路6-8号，建于1899年，为青岛现存最早的德占时期建筑之一。该建筑最初为天主教圣言会建设的出租公寓，现为市南区文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "安治泰主教公寓位于中国山东省青岛市市南区湖南路6-8号，建于1899年，为青岛现存最早的德占时期建筑之一。该建筑最初为天主教圣言会建设的出租公寓，现为市南区文物保护单位。",
+      "en": "安治泰主教公寓位于中国山东省青岛市市南区湖南路6-8号，建于1899年，为青岛现存最早的德占时期建筑之一。该建筑最初为天主教圣言会建设的出租公寓，现为市南区文物保护单位。",
+      "zh": "安治泰主教公寓位于中国山东省青岛市市南区湖南路6-8号，建于1899年，为青岛现存最早的德占时期建筑之一。该建筑最初为天主教圣言会建设的出租公寓，现为市南区文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0630315,
+      "lng": 120.321233
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E9%9D%92%E5%B2%9B%E5%AE%89%E6%B2%BB%E6%B3%B0%E4%B8%BB%E6%95%99%E5%85%AC%E5%AF%93%E6%97%A7%E5%9D%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%B2%BB%E6%B3%B0%E4%B8%BB%E6%95%99%E5%85%AC%E5%AF%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-wen-yiduo-in-qingdao-1881283",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Wen Yiduo in Qingdao",
+      "fr": "Former Residence of Wen Yiduo in Qingdao",
+      "zh": "闻一多故居"
+    },
+    "summary": {
+      "fr": "Musée à Qingdao.",
+      "en": "Museum in Qingdao.",
+      "zh": "闻一多故居又称“一多楼”，位于中国山东省青岛市市南区鱼山路5号中国海洋大学鱼山校区内，为诗人、学者闻一多在国立青岛大学（1932年改称国立山东大学）任教时的故居，现为山东省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "闻一多故居又称“一多楼”，位于中国山东省青岛市市南区鱼山路5号中国海洋大学鱼山校区内，为诗人、学者闻一多在国立青岛大学（1932年改称国立山东大学）任教时的故居，现为山东省文物保护单位。",
+      "en": "闻一多故居又称“一多楼”，位于中国山东省青岛市市南区鱼山路5号中国海洋大学鱼山校区内，为诗人、学者闻一多在国立青岛大学（1932年改称国立山东大学）任教时的故居，现为山东省文物保护单位。",
+      "zh": "闻一多故居又称“一多楼”，位于中国山东省青岛市市南区鱼山路5号中国海洋大学鱼山校区内，为诗人、学者闻一多在国立青岛大学（1932年改称国立山东大学）任教时的故居，现为山东省文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0675569,
+      "lng": 120.3328913
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E9%9D%92%E5%B2%9B%E9%97%BB%E4%B8%80%E5%A4%9A%E6%95%85%E5%B1%85.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%97%BB%E4%B8%80%E5%A4%9A%E6%95%85%E5%B1%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-holy-ghost-convent-2438435",
+    "source": "generated",
+    "title": {
+      "en": "Holy Ghost Convent",
+      "fr": "Holy Ghost Convent",
+      "zh": "圣神修女院"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "圣神修女院（德語：Heilig Geist Kloster，英語：Holy Ghost…"
+    },
+    "longDescription": {
+      "fr": "圣神修女院（德語：Heilig Geist Kloster，英語：Holy Ghost Convent），又译圣神院、圣灵女修道院，1990年代后文献多误译为“圣心修道院”，是位于中国山东省青岛市市南区浙江路28号的一处天主教修道院旧址，建于1901-1902年，建筑大部分保存至今，现为市南区一般不可移动文物。",
+      "en": "圣神修女院（德語：Heilig Geist Kloster，英語：Holy Ghost Convent），又译圣神院、圣灵女修道院，1990年代后文献多误译为“圣心修道院”，是位于中国山东省青岛市市南区浙江路28号的一处天主教修道院旧址，建于1901-1902年，建筑大部分保存至今，现为市南区一般不可移动文物。",
+      "zh": "圣神修女院（德語：Heilig Geist Kloster，英語：Holy Ghost Convent），又译圣神院、圣灵女修道院，1990年代后文献多误译为“圣心修道院”，是位于中国山东省青岛市市南区浙江路28号的一处天主教修道院旧址，建于1901-1902年，建筑大部分保存至今，现为市南区一般不可移动文物。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0681484,
+      "lng": 120.3149342
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%E9%9D%92%E5%B2%9B%E5%9C%A3%E5%BF%83%E4%BF%AE%E9%81%93%E9%99%A2%E6%97%A7%E5%9D%8001.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E7%A5%9E%E4%BF%AE%E5%A5%B3%E9%99%A2",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-steyler-mission-qingdao-2451655",
+    "source": "generated",
+    "title": {
+      "en": "Former site of Steyler Mission, Qingdao",
+      "fr": "Former site of Steyler Mission, Qingdao",
+      "zh": "圣言会会馆"
+    },
+    "summary": {
+      "fr": "Édifice historique à Qingdao.",
+      "en": "Historic building in Qingdao.",
+      "zh": "圣言会会馆旧址位于今中华人民共和国山东省青岛市市南区浙江路15号甲、曲阜路1号，最初为天主教圣言会在青岛的传教会所在地，建于1899-1902年，现为市南区一般不可移动文物。"
+    },
+    "longDescription": {
+      "fr": "圣言会会馆旧址位于今中华人民共和国山东省青岛市市南区浙江路15号甲、曲阜路1号，最初为天主教圣言会在青岛的传教会所在地，建于1899-1902年，现为市南区一般不可移动文物。",
+      "en": "圣言会会馆旧址位于今中华人民共和国山东省青岛市市南区浙江路15号甲、曲阜路1号，最初为天主教圣言会在青岛的传教会所在地，建于1899-1902年，现为市南区一般不可移动文物。",
+      "zh": "圣言会会馆旧址位于今中华人民共和国山东省青岛市市南区浙江路15号甲、曲阜路1号，最初为天主教圣言会在青岛的传教会所在地，建于1899-1902年，现为市南区一般不可移动文物。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0673644,
+      "lng": 120.3161492
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E9%9D%92%E5%B2%9B%E5%9C%A3%E8%A8%80%E4%BC%9A%E4%BC%9A%E9%A6%86%E6%97%A7%E5%9D%8001.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E8%A8%80%E4%BC%9A%E4%BC%9A%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-national-industrial-bank-of-china-qingdao-2537823",
+    "source": "generated",
+    "title": {
+      "en": "Former National Industrial Bank of China Qingdao branch",
+      "fr": "Former National Industrial Bank of China Qingdao branch",
+      "zh": "中国实业银行青岛分行旧址"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Building in Qingdao.",
+      "zh": "中国实业银行青岛分行旧址位于中国山东省青岛市市南区河南路13号、河南路曲阜路路口东北角，建于1933-1934年，建筑师许守忠设计，1952年以后由中国人民银行使用至今，现为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "longDescription": {
+      "fr": "中国实业银行青岛分行旧址位于中国山东省青岛市市南区河南路13号、河南路曲阜路路口东北角，建于1933-1934年，建筑师许守忠设计，1952年以后由中国人民银行使用至今，现为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "en": "中国实业银行青岛分行旧址位于中国山东省青岛市市南区河南路13号、河南路曲阜路路口东北角，建于1933-1934年，建筑师许守忠设计，1952年以后由中国人民银行使用至今，现为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "zh": "中国实业银行青岛分行旧址位于中国山东省青岛市市南区河南路13号、河南路曲阜路路口东北角，建于1933-1934年，建筑师许守忠设计，1952年以后由中国人民银行使用至今，现为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0668484,
+      "lng": 120.3127195
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/%E4%B8%AD%E5%9B%BD%E5%AE%9E%E4%B8%9A%E9%93%B6%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C_1080318.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%AE%9E%E4%B8%9A%E9%93%B6%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-german-navy-club-qingdao-2540347",
+    "source": "generated",
+    "title": {
+      "en": "Former site of German Navy Club, Qingdao",
+      "fr": "Former site of German Navy Club, Qingdao",
+      "zh": "水师饭店"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "水师饭店旧址，又名德国海军士兵俱乐部，位于中国山东省青岛市市南区湖北路17号，中山路与湖北路交口处的东北角（原弗里德里希大街与皇储大街街口），建于1899-1902年，是青岛早期德国建筑的代表作之一。"
+    },
+    "longDescription": {
+      "fr": "水师饭店旧址，又名德国海军士兵俱乐部，位于中国山东省青岛市市南区湖北路17号，中山路与湖北路交口处的东北角（原弗里德里希大街与皇储大街街口），建于1899-1902年，是青岛早期德国建筑的代表作之一。建筑属德国新文艺复兴式风格，这一风格主要表现在高耸的塔楼、横跨正门的前里面山墙及木质外廊等方面。",
+      "en": "水师饭店旧址，又名德国海军士兵俱乐部，位于中国山东省青岛市市南区湖北路17号，中山路与湖北路交口处的东北角（原弗里德里希大街与皇储大街街口），建于1899-1902年，是青岛早期德国建筑的代表作之一。建筑属德国新文艺复兴式风格，这一风格主要表现在高耸的塔楼、横跨正门的前里面山墙及木质外廊等方面。",
+      "zh": "水师饭店旧址，又名德国海军士兵俱乐部，位于中国山东省青岛市市南区湖北路17号，中山路与湖北路交口处的东北角（原弗里德里希大街与皇储大街街口），建于1899-1902年，是青岛早期德国建筑的代表作之一。建筑属德国新文艺复兴式风格，这一风格主要表现在高耸的塔楼、横跨正门的前里面山墙及木质外廊等方面。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0660062,
+      "lng": 120.3141807
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E9%9D%92%E5%B2%9B%E5%BE%B7%E5%9B%BD%E6%B0%B4%E5%85%B5%E4%BF%B1%E4%B9%90%E9%83%A8%E6%97%A7%E5%9D%80_Ehemaliges_Seemannshaus_Tsingtau.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E5%B8%88%E9%A5%AD%E5%BA%97",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-licun-protestant-church-qingdao-3671538",
+    "source": "generated",
+    "title": {
+      "en": "Licun Protestant Church, Qingdao",
+      "fr": "Licun Protestant Church, Qingdao",
+      "zh": "李村基督教堂"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Qingdao.",
+      "en": "Place of worship in Qingdao.",
+      "zh": "李村基督教堂是位于中国山东省青岛市李沧区滨河路1183号的一座新教教堂，建于1904年，是青岛市区现存建造年代最早的德占时期教堂，也是李村地区为数不多的德占时期建筑之一，现为山东省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "李村基督教堂是位于中国山东省青岛市李沧区滨河路1183号的一座新教教堂，建于1904年，是青岛市区现存建造年代最早的德占时期教堂，也是李村地区为数不多的德占时期建筑之一，现为山东省文物保护单位。",
+      "en": "李村基督教堂是位于中国山东省青岛市李沧区滨河路1183号的一座新教教堂，建于1904年，是青岛市区现存建造年代最早的德占时期教堂，也是李村地区为数不多的德占时期建筑之一，现为山东省文物保护单位。",
+      "zh": "李村基督教堂是位于中国山东省青岛市李沧区滨河路1183号的一座新教教堂，建于1904年，是青岛市区现存建造年代最早的德占时期教堂，也是李村地区为数不多的德占时期建筑之一，现为山东省文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.1568144,
+      "lng": 120.4208713
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%E6%9D%8E%E6%9D%91%E4%BF%A1%E4%B9%89%E4%BC%9A%E5%A0%82_Evangelische_Kapelle_Licun%EF%BC%88Litsun%EF%BC%89%EF%BC%8CQingdao%EF%BC%88Tsingtau%EF%BC%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%9D%91%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tsingtao-brewery-museum-4250276",
+    "source": "generated",
+    "title": {
+      "en": "Tsingtao Brewery Museum",
+      "fr": "Musée de la bière de Qīngdǎo",
+      "zh": "青岛啤酒博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Qingdao.",
+      "en": "Beer museum in Shibei, Qingdao.",
+      "zh": "青岛啤酒博物馆，位于中华人民共和国山东省青岛市市北区登州路，是在国家重点文物保护单位青岛啤酒厂早期建筑的基础上建设而成的中国第一家以啤酒为主题的的博物馆，同时是国家4A级旅游景区、国家一级博物馆、国家首批工农业旅游示范点…"
+    },
+    "longDescription": {
+      "fr": "青岛啤酒博物馆，位于中华人民共和国山东省青岛市市北区登州路，是在国家重点文物保护单位青岛啤酒厂早期建筑的基础上建设而成的中国第一家以啤酒为主题的的博物馆，同时是国家4A级旅游景区、国家一级博物馆、国家首批工农业旅游示范点。",
+      "en": "青岛啤酒博物馆，位于中华人民共和国山东省青岛市市北区登州路，是在国家重点文物保护单位青岛啤酒厂早期建筑的基础上建设而成的中国第一家以啤酒为主题的的博物馆，同时是国家4A级旅游景区、国家一级博物馆、国家首批工农业旅游示范点。",
+      "zh": "青岛啤酒博物馆，位于中华人民共和国山东省青岛市市北区登州路，是在国家重点文物保护单位青岛啤酒厂早期建筑的基础上建设而成的中国第一家以啤酒为主题的的博物馆，同时是国家4A级旅游景区、国家一级博物馆、国家首批工农业旅游示范点。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0789716,
+      "lng": 120.3419778
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Tsingdao_Brewery.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-yokohama-specie-bank-in-qingdao-4910614",
+    "source": "generated",
+    "title": {
+      "en": "Former Yokohama Specie Bank in Qingdao",
+      "fr": "Former Yokohama Specie Bank in Qingdao",
+      "zh": "横滨正金银行大楼"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "横滨正金银行青岛分行，或称横滨正金银行青岛支店，是日本半官方性质的外汇专业银行横滨正金银行在中国青岛所建的分行，其旧址位于今日山东省青岛市市北区馆陶路1号，建于1919年，由日本建筑师长野宇平治设计，1945年以后曾先后…"
+    },
+    "longDescription": {
+      "fr": "横滨正金银行青岛分行，或称横滨正金银行青岛支店，是日本半官方性质的外汇专业银行横滨正金银行在中国青岛所建的分行，其旧址位于今日山东省青岛市市北区馆陶路1号，建于1919年，由日本建筑师长野宇平治设计，1945年以后曾先后为中央信托局青岛分局、青岛市房产管理局、青岛市商业银行所使用。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。",
+      "en": "横滨正金银行青岛分行，或称横滨正金银行青岛支店，是日本半官方性质的外汇专业银行横滨正金银行在中国青岛所建的分行，其旧址位于今日山东省青岛市市北区馆陶路1号，建于1919年，由日本建筑师长野宇平治设计，1945年以后曾先后为中央信托局青岛分局、青岛市房产管理局、青岛市商业银行所使用。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。",
+      "zh": "横滨正金银行青岛分行，或称横滨正金银行青岛支店，是日本半官方性质的外汇专业银行横滨正金银行在中国青岛所建的分行，其旧址位于今日山东省青岛市市北区馆陶路1号，建于1919年，由日本建筑师长野宇平治设计，1945年以后曾先后为中央信托局青岛分局、青岛市房产管理局、青岛市商业银行所使用。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市北区",
+      "en": "市北区",
+      "zh": "市北区"
+    },
+    "coordinates": {
+      "lat": 36.0755544,
+      "lng": 120.3148894
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Former_Yokohama_Specie_Bank_in_Qingdao_2007-04.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%A8%AA%E6%BB%A8%E6%AD%A3%E9%87%91%E9%93%B6%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-suzuki-co-qingdao-branch-4910617",
+    "source": "generated",
+    "title": {
+      "en": "Former Suzuki & Co. Qingdao branch",
+      "fr": "Former Suzuki & Co. Qingdao branch",
+      "zh": "铃木洋行青岛分行"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "铃木洋行青岛分行，或称铃木洋行青岛支店，其旧址位于中国山东省青岛市市北区馆陶路3号，建于1921年，为日商铃木洋行在青岛分支机构的办公楼旧址，抗战结束后长期由青岛地方纺织工业管理机构所使用，现为山东省文物保护单位青岛馆陶…"
+    },
+    "longDescription": {
+      "fr": "铃木洋行青岛分行，或称铃木洋行青岛支店，其旧址位于中国山东省青岛市市北区馆陶路3号，建于1921年，为日商铃木洋行在青岛分支机构的办公楼旧址，抗战结束后长期由青岛地方纺织工业管理机构所使用，现为山东省文物保护单位青岛馆陶路近代建筑的一部分。部分资料将其认定为三菱洋行旧址。",
+      "en": "铃木洋行青岛分行，或称铃木洋行青岛支店，其旧址位于中国山东省青岛市市北区馆陶路3号，建于1921年，为日商铃木洋行在青岛分支机构的办公楼旧址，抗战结束后长期由青岛地方纺织工业管理机构所使用，现为山东省文物保护单位青岛馆陶路近代建筑的一部分。部分资料将其认定为三菱洋行旧址。",
+      "zh": "铃木洋行青岛分行，或称铃木洋行青岛支店，其旧址位于中国山东省青岛市市北区馆陶路3号，建于1921年，为日商铃木洋行在青岛分支机构的办公楼旧址，抗战结束后长期由青岛地方纺织工业管理机构所使用，现为山东省文物保护单位青岛馆陶路近代建筑的一部分。部分资料将其认定为三菱洋行旧址。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市北区",
+      "en": "市北区",
+      "zh": "市北区"
+    },
+    "coordinates": {
+      "lat": 36.0759536,
+      "lng": 120.3152731
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E9%88%B4%E6%9C%A8%E6%B4%8B%E8%A1%8C%E9%9D%92%E5%B3%B6%E5%88%86%E8%A1%8C.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%93%83%E6%9C%A8%E6%B4%8B%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-japanese-exchange-building-of-qingdao-4910637",
+    "source": "generated",
+    "title": {
+      "en": "Former Japanese Exchange Building of Qingdao",
+      "fr": "Former Japanese Exchange Building of Qingdao",
+      "zh": "青岛取引所"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "青岛取引所是青岛第一次日据时期（1914-1922）由日本人设立的一家证券交易所，于1920年至1942年间营业。"
+    },
+    "longDescription": {
+      "fr": "青岛取引所是青岛第一次日据时期（1914-1922）由日本人设立的一家证券交易所，于1920年至1942年间营业。其原址位于山东省青岛市市北区馆陶路22号，建于1921-1926年，设计师为三井幸次郎，曾是馆陶路一带的地标性建筑，2006年列入山东省文物保护单位。",
+      "en": "青岛取引所是青岛第一次日据时期（1914-1922）由日本人设立的一家证券交易所，于1920年至1942年间营业。其原址位于山东省青岛市市北区馆陶路22号，建于1921-1926年，设计师为三井幸次郎，曾是馆陶路一带的地标性建筑，2006年列入山东省文物保护单位。",
+      "zh": "青岛取引所是青岛第一次日据时期（1914-1922）由日本人设立的一家证券交易所，于1920年至1942年间营业。其原址位于山东省青岛市市北区馆陶路22号，建于1921-1926年，设计师为三井幸次郎，曾是馆陶路一带的地标性建筑，2006年列入山东省文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市北区",
+      "en": "市北区",
+      "zh": "市北区"
+    },
+    "coordinates": {
+      "lat": 36.0791547,
+      "lng": 120.3158448
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E9%9D%92%E5%B2%9B%E5%8F%96%E5%BC%95%E6%89%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%8F%96%E5%BC%95%E6%89%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-qingdao-japanese-chamber-of-commerce-and--4910645",
+    "source": "generated",
+    "title": {
+      "en": "Former Qingdao Japanese Chamber of Commerce and Industry",
+      "fr": "Former Qingdao Japanese Chamber of Commerce and Industry",
+      "zh": "青岛日本商工会议所"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "青岛日本商工会议所旧址位于中国山东省青岛市市北区馆陶路24号，现为山东省文物保护单位青岛馆陶路近代建筑的一部分。"
+    },
+    "longDescription": {
+      "fr": "青岛日本商工会议所旧址位于中国山东省青岛市市北区馆陶路24号，现为山东省文物保护单位青岛馆陶路近代建筑的一部分。",
+      "en": "青岛日本商工会议所旧址位于中国山东省青岛市市北区馆陶路24号，现为山东省文物保护单位青岛馆陶路近代建筑的一部分。",
+      "zh": "青岛日本商工会议所旧址位于中国山东省青岛市市北区馆陶路24号，现为山东省文物保护单位青岛馆陶路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市北区",
+      "en": "市北区",
+      "zh": "市北区"
+    },
+    "coordinates": {
+      "lat": 36.0796797,
+      "lng": 120.3163231
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E9%9D%92%E5%B3%B6%E6%97%A5%E6%9C%AC%E5%95%86%E5%B7%A5%E6%9C%83%E8%AD%B0%E6%89%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E6%97%A5%E6%9C%AC%E5%95%86%E5%B7%A5%E4%BC%9A%E8%AE%AE%E6%89%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-danish-consulate-in-qingdao-4910654",
+    "source": "generated",
+    "title": {
+      "en": "Former Danish Consulate in Qingdao",
+      "fr": "Former Danish Consulate in Qingdao",
+      "zh": "利康洋行青岛分行"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "利康洋行青岛分行旧址，又称宝隆洋行旧址、丹麦驻青岛领事馆旧址，位于中国山东省青岛市市北区馆陶路28号，约建于1911年，最初为德商利康洋行在青岛分支机构的办公楼旧址，后来曾为青岛总商会会址，1930年代至1950年代初为…"
+    },
+    "longDescription": {
+      "fr": "利康洋行青岛分行旧址，又称宝隆洋行旧址、丹麦驻青岛领事馆旧址，位于中国山东省青岛市市北区馆陶路28号，约建于1911年，最初为德商利康洋行在青岛分支机构的办公楼旧址，后来曾为青岛总商会会址，1930年代至1950年代初为1930年代为丹麦公司宝隆洋行所使用，由于宝隆洋行青岛分行经理兼任丹麦驻青岛领事，该建筑因此也成为丹麦驻青岛领事馆馆址。1949年后曾为青岛市棉麻供应站所使用。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。",
+      "en": "利康洋行青岛分行旧址，又称宝隆洋行旧址、丹麦驻青岛领事馆旧址，位于中国山东省青岛市市北区馆陶路28号，约建于1911年，最初为德商利康洋行在青岛分支机构的办公楼旧址，后来曾为青岛总商会会址，1930年代至1950年代初为1930年代为丹麦公司宝隆洋行所使用，由于宝隆洋行青岛分行经理兼任丹麦驻青岛领事，该建筑因此也成为丹麦驻青岛领事馆馆址。1949年后曾为青岛市棉麻供应站所使用。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。",
+      "zh": "利康洋行青岛分行旧址，又称宝隆洋行旧址、丹麦驻青岛领事馆旧址，位于中国山东省青岛市市北区馆陶路28号，约建于1911年，最初为德商利康洋行在青岛分支机构的办公楼旧址，后来曾为青岛总商会会址，1930年代至1950年代初为1930年代为丹麦公司宝隆洋行所使用，由于宝隆洋行青岛分行经理兼任丹麦驻青岛领事，该建筑因此也成为丹麦驻青岛领事馆馆址。1949年后曾为青岛市棉麻供应站所使用。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0801673,
+      "lng": 120.3168098
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/%E9%9D%92%E5%B2%9B%E5%88%A9%E5%BA%B7%E6%B4%8B%E8%A1%8C%E6%97%A7%E5%9D%80_2015-02-19.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%88%A9%E5%BA%B7%E6%B4%8B%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-dairen-kisen-k-k-qingdao-branch-4910661",
+    "source": "generated",
+    "title": {
+      "en": "Former Dairen Kisen K.K. Qingdao Branch",
+      "fr": "Former Dairen Kisen K.K. Qingdao Branch",
+      "zh": "大连汽船株式会社青岛支店"
+    },
+    "summary": {
+      "fr": "Site touristique à Qingdao.",
+      "en": "Attraction in Qingdao.",
+      "zh": "大连汽船株式会社青岛支店，为日资大连汽船株式会社在青岛设立的分支机构，其旧址位于中国山东省青岛市市北区馆陶路37号、馆陶路广东路路口东北角，建于1927-1928年，抗战后曾为国营招商局青岛分局、中国外轮代理公司青岛分公…"
+    },
+    "longDescription": {
+      "fr": "大连汽船株式会社青岛支店，为日资大连汽船株式会社在青岛设立的分支机构，其旧址位于中国山东省青岛市市北区馆陶路37号、馆陶路广东路路口东北角，建于1927-1928年，抗战后曾为国营招商局青岛分局、中国外轮代理公司青岛分公司办公楼。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。",
+      "en": "大连汽船株式会社青岛支店，为日资大连汽船株式会社在青岛设立的分支机构，其旧址位于中国山东省青岛市市北区馆陶路37号、馆陶路广东路路口东北角，建于1927-1928年，抗战后曾为国营招商局青岛分局、中国外轮代理公司青岛分公司办公楼。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。",
+      "zh": "大连汽船株式会社青岛支店，为日资大连汽船株式会社在青岛设立的分支机构，其旧址位于中国山东省青岛市市北区馆陶路37号、馆陶路广东路路口东北角，建于1927-1928年，抗战后曾为国营招商局青岛分局、中国外轮代理公司青岛分公司办公楼。现为山东省文物保护单位青岛馆陶路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市南区",
+      "en": "市南区",
+      "zh": "市南区"
+    },
+    "coordinates": {
+      "lat": 36.0801722,
+      "lng": 120.3172816
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/%E5%A4%A7%E8%BF%9E%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%9D%92%E5%B2%9B%E6%94%AF%E5%BA%97%E6%97%A7%E5%9D%80.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E9%9D%92%E5%B2%9B%E6%94%AF%E5%BA%97",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xiao-qingdao-lighthouse-6703754",
+    "source": "generated",
+    "title": {
+      "en": "Xiao Qingdao Lighthouse",
+      "fr": "Xiao Qingdao Lighthouse",
+      "zh": "小青岛灯塔"
+    },
+    "summary": {
+      "fr": "Bâtiment à Qingdao.",
+      "en": "Lighthouse.",
+      "zh": "小青岛灯塔位于中华人民共和国山东省青岛市市南区八大关街道胶州湾口东侧青岛湾内的陆连岛小青岛上，始建于1904年，因青岛十景之一的“琴屿飘灯”而闻名，现为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "longDescription": {
+      "fr": "小青岛灯塔位于中华人民共和国山东省青岛市市南区八大关街道胶州湾口东侧青岛湾内的陆连岛小青岛上，始建于1904年，因青岛十景之一的“琴屿飘灯”而闻名，现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "小青岛灯塔位于中华人民共和国山东省青岛市市南区八大关街道胶州湾口东侧青岛湾内的陆连岛小青岛上，始建于1904年，因青岛十景之一的“琴屿飘灯”而闻名，现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "小青岛灯塔位于中华人民共和国山东省青岛市市南区八大关街道胶州湾口东侧青岛湾内的陆连岛小青岛上，始建于1904年，因青岛十景之一的“琴屿飘灯”而闻名，现为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0533032,
+      "lng": 120.318759
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%E5%B0%8F%E9%9D%92%E5%B2%9B%E7%81%AF%E5%A1%94%E8%BF%91%E6%99%AF.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%9D%92%E5%B2%9B%E7%81%AF%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-kang-youwei-9968328",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Kang Youwei",
+      "fr": "Tombe de Kang Youwei",
+      "zh": "康有为墓"
+    },
+    "summary": {
+      "fr": "Cimetière de tombe de Kang Youwei, à Qingdao.",
+      "en": "Cemetery in Tomb of Kang Youwei, China.",
+      "zh": "康有为墓位于中国山东省青岛市崂山区大麦岛村北山，为清末民初政治人物康有为的墓葬。现为山东省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "康有为墓位于中国山东省青岛市崂山区大麦岛村北山，为清末民初政治人物康有为的墓葬。现为山东省文物保护单位。",
+      "en": "康有为墓位于中国山东省青岛市崂山区大麦岛村北山，为清末民初政治人物康有为的墓葬。现为山东省文物保护单位。",
+      "zh": "康有为墓位于中国山东省青岛市崂山区大麦岛村北山，为清末民初政治人物康有为的墓葬。现为山东省文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0769123,
+      "lng": 120.4200329
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kang_Youwei_Tomb.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%9C%89%E4%B8%BA%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-world-war-i-relics-museum-6802553",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao World War I Relics Museum",
+      "fr": "Qingdao World War I Relics Museum",
+      "zh": "青岛一战遗址博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Qingdao.",
+      "en": "Museum in Qingdao, Shandong, China.",
+      "zh": "青岛一战遗址博物馆位于中国山东省青岛市市北区京山路26号、青岛山公园东侧，其前身为1998年开馆的青岛山炮台遗址展览馆，2016年重新改建，2018年重新开馆。2020年评定为国家一级博物馆。"
+    },
+    "longDescription": {
+      "fr": "青岛一战遗址博物馆位于中国山东省青岛市市北区京山路26号、青岛山公园东侧，其前身为1998年开馆的青岛山炮台遗址展览馆，2016年重新改建，2018年重新开馆。2020年评定为国家一级博物馆。该馆为中国唯一一座展现第一次世界大战对中国影响的博物馆。",
+      "en": "青岛一战遗址博物馆位于中国山东省青岛市市北区京山路26号、青岛山公园东侧，其前身为1998年开馆的青岛山炮台遗址展览馆，2016年重新改建，2018年重新开馆。2020年评定为国家一级博物馆。该馆为中国唯一一座展现第一次世界大战对中国影响的博物馆。",
+      "zh": "青岛一战遗址博物馆位于中国山东省青岛市市北区京山路26号、青岛山公园东侧，其前身为1998年开馆的青岛山炮台遗址展览馆，2016年重新改建，2018年重新开馆。2020年评定为国家一级博物馆。该馆为中国唯一一座展现第一次世界大战对中国影响的博物馆。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "市北区",
+      "en": "市北区",
+      "zh": "市北区"
+    },
+    "coordinates": {
+      "lat": 36.0686007,
+      "lng": 120.3399266
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/%E9%9D%92%E5%B2%9B%E4%B8%80%E6%88%98%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86_2020-01-01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E4%B8%80%E6%88%98%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-modern-architecture-in-qingdao-badaguan-9807499",
+    "source": "generated",
+    "title": {
+      "en": "Modern Architecture in Qingdao Badaguan",
+      "fr": "Modern Architecture in Qingdao Badaguan",
+      "zh": "青岛八大关近代建筑"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "本列表列出全国重点文物保护单位青岛八大关近代建筑的全部子项。2001年6月25日，青岛八大关近代建筑列入第五批全国重点文物保护单位，含子项（单体建筑）共236处。"
+    },
+    "longDescription": {
+      "fr": "本列表列出全国重点文物保护单位青岛八大关近代建筑的全部子项。2001年6月25日，青岛八大关近代建筑列入第五批全国重点文物保护单位，含子项（单体建筑）共236处。\n本表排序依照2018年市南区各级文物保护单位名录，因原表无文物子项名称，本表按照书籍等资料为有通用名称的子项（建筑）添加名称及条目链接。文物类别全部为近现代重要史迹及代表性建筑。",
+      "en": "本列表列出全国重点文物保护单位青岛八大关近代建筑的全部子项。2001年6月25日，青岛八大关近代建筑列入第五批全国重点文物保护单位，含子项（单体建筑）共236处。\n本表排序依照2018年市南区各级文物保护单位名录，因原表无文物子项名称，本表按照书籍等资料为有通用名称的子项（建筑）添加名称及条目链接。文物类别全部为近现代重要史迹及代表性建筑。",
+      "zh": "本列表列出全国重点文物保护单位青岛八大关近代建筑的全部子项。2001年6月25日，青岛八大关近代建筑列入第五批全国重点文物保护单位，含子项（单体建筑）共236处。\n本表排序依照2018年市南区各级文物保护单位名录，因原表无文物子项名称，本表按照书籍等资料为有通用名称的子项（建筑）添加名称及条目链接。文物类别全部为近现代重要史迹及代表性建筑。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.052286,
+      "lng": 120.3468158
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/%E9%9D%92%E5%B2%9B%E5%87%BD%E8%B0%B7%E5%85%B3%E8%B7%AF12%E5%8F%B7_2022-03-06.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%BF%91%E4%BB%A3%E5%BB%BA%E7%AD%91%E5%88%97%E8%A1%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-germany-buildings-in-qingdao-9807654",
+    "source": "generated",
+    "title": {
+      "en": "Germany Buildings in Qingdao",
+      "fr": "Germany Buildings in Qingdao",
+      "zh": "青岛德国建筑"
+    },
+    "summary": {
+      "fr": "Page de liste de Wikimédia.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "青岛德国建筑是位于中华人民共和国山东省青岛市的全国文物保护单位。按其类型、使用性质可分为行政性建筑、军事类建筑、公共设施类建筑、经济和文化类建筑、商业娱乐性建筑等。"
+    },
+    "longDescription": {
+      "fr": "青岛德国建筑是位于中华人民共和国山东省青岛市的全国文物保护单位。按其类型、使用性质可分为行政性建筑、军事类建筑、公共设施类建筑、经济和文化类建筑、商业娱乐性建筑等。",
+      "en": "青岛德国建筑是位于中华人民共和国山东省青岛市的全国文物保护单位。按其类型、使用性质可分为行政性建筑、军事类建筑、公共设施类建筑、经济和文化类建筑、商业娱乐性建筑等。",
+      "zh": "青岛德国建筑是位于中华人民共和国山东省青岛市的全国文物保护单位。按其类型、使用性质可分为行政性建筑、军事类建筑、公共设施类建筑、经济和文化类建筑、商业娱乐性建筑等。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0553542,
+      "lng": 120.3053155
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/%E6%97%A7%E9%9D%92%E5%B2%9B%E6%80%BB%E7%9D%A3%E5%BA%9C.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%BE%B7%E5%9B%BD%E5%BB%BA%E7%AD%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-custom-house-of-qingdao-5913517",
+    "source": "generated",
+    "title": {
+      "en": "Former Custom House of Qingdao",
+      "fr": "Former Custom House of Qingdao",
+      "zh": "胶澳海关旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "胶海关为青岛市1899年至1949年间的海关机构，其办公楼旧址位于中华人民共和国山东省青岛市市北区新疆路16号、18号，建于1913年8月至12月，设计师为汉斯·费特考（Hans…"
+    },
+    "longDescription": {
+      "fr": "胶海关为青岛市1899年至1949年间的海关机构，其办公楼旧址位于中华人民共和国山东省青岛市市北区新疆路16号、18号，建于1913年8月至12月，设计师为汉斯·费特考（Hans Fittkau），与胶澳皇家法院同属青岛德租时期完成的最后一批公共建筑，曾为青岛现代化程度最高的办公大楼。现已辟为青岛海关博物馆，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "胶海关为青岛市1899年至1949年间的海关机构，其办公楼旧址位于中华人民共和国山东省青岛市市北区新疆路16号、18号，建于1913年8月至12月，设计师为汉斯·费特考（Hans Fittkau），与胶澳皇家法院同属青岛德租时期完成的最后一批公共建筑，曾为青岛现代化程度最高的办公大楼。现已辟为青岛海关博物馆，为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "胶海关为青岛市1899年至1949年间的海关机构，其办公楼旧址位于中华人民共和国山东省青岛市市北区新疆路16号、18号，建于1913年8月至12月，设计师为汉斯·费特考（Hans Fittkau），与胶澳皇家法院同属青岛德租时期完成的最后一批公共建筑，曾为青岛现代化程度最高的办公大楼。现已辟为青岛海关博物馆，为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.08372,
+      "lng": 120.31909
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%E9%9D%92%E5%B2%9B%E8%83%B6%E6%B5%B7%E5%85%B3%E6%97%A7%E5%9D%80_Ehemaliges_chinesisches_Seezollamt_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%B5%B7%E5%85%B3",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-red-cross-pharmacy-qingdao-7320764",
+    "source": "generated",
+    "title": {
+      "en": "Former site of Red Cross Pharmacy, Qingdao",
+      "fr": "Former site of Red Cross Pharmacy, Qingdao",
+      "zh": "赉寿药行"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "赉寿药行旧址，又称医药商店旧址，俗称“红房子”，为位于中国山东省青岛市市南区广西路33号（含31号）的一栋商业建筑，建于1905年，被认为是青岛最漂亮的德国青年风格建筑，现为全国重点文物保护单位青岛德国建筑的一部分。"
+    },
+    "longDescription": {
+      "fr": "赉寿药行旧址，又称医药商店旧址，俗称“红房子”，为位于中国山东省青岛市市南区广西路33号（含31号）的一栋商业建筑，建于1905年，被认为是青岛最漂亮的德国青年风格建筑，现为全国重点文物保护单位青岛德国建筑的一部分。",
+      "en": "赉寿药行旧址，又称医药商店旧址，俗称“红房子”，为位于中国山东省青岛市市南区广西路33号（含31号）的一栋商业建筑，建于1905年，被认为是青岛最漂亮的德国青年风格建筑，现为全国重点文物保护单位青岛德国建筑的一部分。",
+      "zh": "赉寿药行旧址，又称医药商店旧址，俗称“红房子”，为位于中国山东省青岛市市南区广西路33号（含31号）的一栋商业建筑，建于1905年，被认为是青岛最漂亮的德国青年风格建筑，现为全国重点文物保护单位青岛德国建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.0634,
+      "lng": 120.31569
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/%E9%9D%92%E5%B2%9B%E8%B5%89%E5%AF%BF%E8%8D%AF%E6%88%BF%E6%97%A7%E5%9D%80_Ehemalige_Larz_Apotheke%EF%BC%8CQingdao.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%B5%89%E5%AF%BF%E8%8D%AF%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-36-yushan-road-qingdao-7051276",
+    "source": "generated",
+    "title": {
+      "en": "36 Yushan Road, Qingdao",
+      "fr": "36 Yushan Road, Qingdao",
+      "zh": "山东大学第一公舍"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "山东大学第一公舍位于中华人民共和国山东省青岛市市南区鱼山路36号（曾用门牌号大学路3号、鱼山路26号），建于1920年代，最初为东洋拓殖株式会社青岛出张所职员宿舍，1946年改为国立山东大学教职员宿舍，现为民居。"
+    },
+    "longDescription": {
+      "fr": "山东大学第一公舍位于中华人民共和国山东省青岛市市南区鱼山路36号（曾用门牌号大学路3号、鱼山路26号），建于1920年代，最初为东洋拓殖株式会社青岛出张所职员宿舍，1946年改为国立山东大学教职员宿舍，现为民居。该院落内现有冯沅君、陆侃如故居、童第周故居、束星北故居、丁西林故居共四处由青岛市人民政府认定的青岛名人故居，前三处现为青岛市文物保护单位，院落整体为市南区文物保护单位。",
+      "en": "山东大学第一公舍位于中华人民共和国山东省青岛市市南区鱼山路36号（曾用门牌号大学路3号、鱼山路26号），建于1920年代，最初为东洋拓殖株式会社青岛出张所职员宿舍，1946年改为国立山东大学教职员宿舍，现为民居。该院落内现有冯沅君、陆侃如故居、童第周故居、束星北故居、丁西林故居共四处由青岛市人民政府认定的青岛名人故居，前三处现为青岛市文物保护单位，院落整体为市南区文物保护单位。",
+      "zh": "山东大学第一公舍位于中华人民共和国山东省青岛市市南区鱼山路36号（曾用门牌号大学路3号、鱼山路26号），建于1920年代，最初为东洋拓殖株式会社青岛出张所职员宿舍，1946年改为国立山东大学教职员宿舍，现为民居。该院落内现有冯沅君、陆侃如故居、童第周故居、束星北故居、丁西林故居共四处由青岛市人民政府认定的青岛名人故居，前三处现为青岛市文物保护单位，院落整体为市南区文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.060417,
+      "lng": 120.32625
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/%E9%9D%92%E5%B2%9B%E9%B1%BC%E5%B1%B1%E8%B7%AF36%E5%8F%B7%E9%99%A2%E9%97%A8_2022-06-12.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%A4%A7%E5%AD%A6%E7%AC%AC%E4%B8%80%E5%85%AC%E8%88%8D",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ju-nui-san-lighthouse-5915601",
+    "source": "generated",
+    "title": {
+      "en": "Ju-Nui-San Lighthouse",
+      "fr": "Ju-Nui-San Lighthouse",
+      "zh": "团岛灯塔"
+    },
+    "summary": {
+      "fr": "Bâtiment à Qingdao.",
+      "en": "Lighthouse in Qingdao, China.",
+      "zh": "团岛灯塔，又称游内山灯塔（德語：Leuchtturm Yu-nui-san，日語：遊内山灯台〔遊內山燈臺〕），位于中华人民共和国山东省青岛市市南区团岛西南端，该灯塔最初建成于1900年，现存建筑建于1919年。"
+    },
+    "longDescription": {
+      "fr": "团岛灯塔，又称游内山灯塔（德語：Leuchtturm Yu-nui-san，日語：遊内山灯台〔遊內山燈臺〕），位于中华人民共和国山东省青岛市市南区团岛西南端，该灯塔最初建成于1900年，现存建筑建于1919年。现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "团岛灯塔，又称游内山灯塔（德語：Leuchtturm Yu-nui-san，日語：遊内山灯台〔遊內山燈臺〕），位于中华人民共和国山东省青岛市市南区团岛西南端，该灯塔最初建成于1900年，现存建筑建于1919年。现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "团岛灯塔，又称游内山灯塔（德語：Leuchtturm Yu-nui-san，日語：遊内山灯台〔遊內山燈臺〕），位于中华人民共和国山东省青岛市市南区团岛西南端，该灯塔最初建成于1900年，现存建筑建于1919年。现为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.04498,
+      "lng": 120.28265
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%E9%9D%92%E5%B2%9B%E5%9B%A2%E5%B2%9B%E7%81%AF%E5%A1%94.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9B%A2%E5%B2%9B%E7%81%AF%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-tsingtau-club-5915724",
+    "source": "generated",
+    "title": {
+      "en": "Former Tsingtau Club",
+      "fr": "Former Tsingtau Club",
+      "zh": "青岛国际俱乐部"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Building in Qingdao.",
+      "zh": "青岛俱乐部旧址，又称青岛国际俱乐部旧址，位于中华人民共和国山东省青岛市市南区中山路1号，地处中山路最南端与太平路、兰山路路口，建于1910-1911年，由德国建筑师罗克格设计，1914年日军占领后改为军事法庭，1921年…"
+    },
+    "longDescription": {
+      "fr": "青岛俱乐部旧址，又称青岛国际俱乐部旧址，位于中华人民共和国山东省青岛市市南区中山路1号，地处中山路最南端与太平路、兰山路路口，建于1910-1911年，由德国建筑师罗克格设计，1914年日军占领后改为军事法庭，1921年改为青岛国际俱乐部，1949年后曾先后为中苏友好馆、青岛市科技馆、青岛市科协办公楼，现为饭店。为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "青岛俱乐部旧址，又称青岛国际俱乐部旧址，位于中华人民共和国山东省青岛市市南区中山路1号，地处中山路最南端与太平路、兰山路路口，建于1910-1911年，由德国建筑师罗克格设计，1914年日军占领后改为军事法庭，1921年改为青岛国际俱乐部，1949年后曾先后为中苏友好馆、青岛市科技馆、青岛市科协办公楼，现为饭店。为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "青岛俱乐部旧址，又称青岛国际俱乐部旧址，位于中华人民共和国山东省青岛市市南区中山路1号，地处中山路最南端与太平路、兰山路路口，建于1910-1911年，由德国建筑师罗克格设计，1914年日军占领后改为军事法庭，1921年改为青岛国际俱乐部，1949年后曾先后为中苏友好馆、青岛市科技馆、青岛市科协办公楼，现为饭店。为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.06289,
+      "lng": 120.31422
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E9%9D%92%E5%B2%9B%E4%BF%B1%E4%B9%90%E9%83%A8%E6%97%A7%E5%9D%80_2019-12-27.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E4%BF%B1%E4%B9%90%E9%83%A8%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tai-tung-chen-protestant-church-9384042",
+    "source": "generated",
+    "title": {
+      "en": "Tai-tung-chen Protestant Church",
+      "fr": "Tai-tung-chen Protestant Church",
+      "zh": "东镇路德堂"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Church building in Shandong, People's Republic of China.",
+      "zh": "东镇路德堂又名清和路基督教堂，俗称“四路大庙”，位于中华人民共和国山东省青岛市市北区清和路44号，建于1940-1941年，是青岛的主要基督教教堂之一。现为市北区文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "东镇路德堂又名清和路基督教堂，俗称“四路大庙”，位于中华人民共和国山东省青岛市市北区清和路44号，建于1940-1941年，是青岛的主要基督教教堂之一。现为市北区文物保护单位。",
+      "en": "东镇路德堂又名清和路基督教堂，俗称“四路大庙”，位于中华人民共和国山东省青岛市市北区清和路44号，建于1940-1941年，是青岛的主要基督教教堂之一。现为市北区文物保护单位。",
+      "zh": "东镇路德堂又名清和路基督教堂，俗称“四路大庙”，位于中华人民共和国山东省青岛市市北区清和路44号，建于1940-1941年，是青岛的主要基督教教堂之一。现为市北区文物保护单位。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.085,
+      "lng": 120.34722
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Taidong_Lutheran_Church.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%95%87%E8%B7%AF%E5%BE%B7%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-strand-hotel-in-qingdao-0944632",
+    "source": "generated",
+    "title": {
+      "en": "Former Strand Hotel in Qingdao",
+      "fr": "Former Strand Hotel in Qingdao",
+      "zh": "海滨旅馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "海滨旅馆（德語：Strandhotel），又译“沙滩旅馆”、“海滨大饭店”，为青岛市内存在于二十世纪上半叶的一家滨海度假酒店，其旧址位于中国山东省青岛市市南区南海路23号，建造于1903-1904年，现为全国重点文物保护…"
+    },
+    "longDescription": {
+      "fr": "海滨旅馆（德語：Strandhotel），又译“沙滩旅馆”、“海滨大饭店”，为青岛市内存在于二十世纪上半叶的一家滨海度假酒店，其旧址位于中国山东省青岛市市南区南海路23号，建造于1903-1904年，现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "海滨旅馆（德語：Strandhotel），又译“沙滩旅馆”、“海滨大饭店”，为青岛市内存在于二十世纪上半叶的一家滨海度假酒店，其旧址位于中国山东省青岛市市南区南海路23号，建造于1903-1904年，现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "海滨旅馆（德語：Strandhotel），又译“沙滩旅馆”、“海滨大饭店”，为青岛市内存在于二十世纪上半叶的一家滨海度假酒店，其旧址位于中国山东省青岛市市南区南海路23号，建造于1903-1904年，现为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.05815,
+      "lng": 120.33609
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E9%9D%92%E5%B2%9B%E6%B5%B7%E6%BB%A8%E6%97%85%E9%A6%86%E6%97%A7%E5%9D%80_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E6%BB%A8%E6%97%85%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-bismarck-barrack-in-qingdao-0944635",
+    "source": "generated",
+    "title": {
+      "en": "Former Bismarck Barrack in Qingdao",
+      "fr": "Former Bismarck Barrack in Qingdao",
+      "zh": "俾斯麦兵营"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "俾斯麦兵营（德語：Bismarck-Kaserne），旧址位于中国山东省青岛市市南区鱼山路5号中国海洋大学鱼山路校区院内，靠近校园红岛路5号后门，是驻青德国海军于1903-1909年间建设的一座大型兵营建筑群。"
+    },
+    "longDescription": {
+      "fr": "俾斯麦兵营（德語：Bismarck-Kaserne），旧址位于中国山东省青岛市市南区鱼山路5号中国海洋大学鱼山路校区院内，靠近校园红岛路5号后门，是驻青德国海军于1903-1909年间建设的一座大型兵营建筑群。此后曾先后成为日军、北洋政府军兵营。1924年改为私立青岛大学校舍。后为国立山东大学所使用，期间曾在原兵营基础上扩建校舍。",
+      "en": "俾斯麦兵营（德語：Bismarck-Kaserne），旧址位于中国山东省青岛市市南区鱼山路5号中国海洋大学鱼山路校区院内，靠近校园红岛路5号后门，是驻青德国海军于1903-1909年间建设的一座大型兵营建筑群。此后曾先后成为日军、北洋政府军兵营。1924年改为私立青岛大学校舍。后为国立山东大学所使用，期间曾在原兵营基础上扩建校舍。",
+      "zh": "俾斯麦兵营（德語：Bismarck-Kaserne），旧址位于中国山东省青岛市市南区鱼山路5号中国海洋大学鱼山路校区院内，靠近校园红岛路5号后门，是驻青德国海军于1903-1909年间建设的一座大型兵营建筑群。此后曾先后成为日军、北洋政府军兵营。1924年改为私立青岛大学校舍。后为国立山东大学所使用，期间曾在原兵营基础上扩建校舍。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.06621,
+      "lng": 120.33368
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E9%9D%92%E5%B2%9B%E4%BF%BE%E6%96%AF%E9%BA%A6%E5%85%B5%E8%90%A5IV%E5%8F%B7%E8%90%A5%E6%88%BF%E6%97%A7%E5%9D%80_%E6%B5%B7%E5%A4%A7%E5%9C%B0%E8%B4%A8%E9%A6%86_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BF%BE%E6%96%AF%E9%BA%A6%E5%85%B5%E8%90%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-iltis-barrack-in-qingdao-0944643",
+    "source": "generated",
+    "title": {
+      "en": "Former Iltis Barrack in Qingdao",
+      "fr": "Former Iltis Barrack in Qingdao",
+      "zh": "伊尔蒂斯兵营"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "伊尔蒂斯兵营（德語：Iltis-Kaserne），旧址位于中国山东省青岛市市南区香港西路2号，是驻青德军于1899年在青岛市太平山南侧建设的一所兵营，也是德军在青岛修建的第一所永久性兵营。。"
+    },
+    "longDescription": {
+      "fr": "伊尔蒂斯兵营（德語：Iltis-Kaserne），旧址位于中国山东省青岛市市南区香港西路2号，是驻青德军于1899年在青岛市太平山南侧建设的一所兵营，也是德军在青岛修建的第一所永久性兵营。。\n现为全国文物保护单位青岛德国建筑群的一部分。",
+      "en": "伊尔蒂斯兵营（德語：Iltis-Kaserne），旧址位于中国山东省青岛市市南区香港西路2号，是驻青德军于1899年在青岛市太平山南侧建设的一所兵营，也是德军在青岛修建的第一所永久性兵营。。\n现为全国文物保护单位青岛德国建筑群的一部分。",
+      "zh": "伊尔蒂斯兵营（德語：Iltis-Kaserne），旧址位于中国山东省青岛市市南区香港西路2号，是驻青德军于1899年在青岛市太平山南侧建设的一所兵营，也是德军在青岛修建的第一所永久性兵营。。\n现为全国文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.05908,
+      "lng": 120.34733
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/%E9%9D%92%E5%B2%9B%E4%BC%8A%E5%B0%94%E8%92%82%E6%96%AF%E5%85%B5%E8%90%A5%E5%85%A8%E6%99%AF_Iltis_Kasernen_Tsingtau.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E5%B0%94%E8%92%82%E6%96%AF%E5%85%B5%E8%90%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-commander-of-iii-seebataillo-0943428",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Commander of III. Seebataillon",
+      "fr": "Former Residence of Commander of III. Seebataillon",
+      "zh": "德国海军第三营营长官邸"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "德国海军第三营营长官邸旧址位于中国山东省青岛市市南区沂水路9号，建于1899年，是青岛现存最早的德国建筑之一，现为全国文物保护单位青岛德国建筑群的一部分。"
+    },
+    "longDescription": {
+      "fr": "德国海军第三营营长官邸旧址位于中国山东省青岛市市南区沂水路9号，建于1899年，是青岛现存最早的德国建筑之一，现为全国文物保护单位青岛德国建筑群的一部分。",
+      "en": "德国海军第三营营长官邸旧址位于中国山东省青岛市市南区沂水路9号，建于1899年，是青岛现存最早的德国建筑之一，现为全国文物保护单位青岛德国建筑群的一部分。",
+      "zh": "德国海军第三营营长官邸旧址位于中国山东省青岛市市南区沂水路9号，建于1899年，是青岛现存最早的德国建筑之一，现为全国文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.06443,
+      "lng": 120.32037
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%E9%9D%92%E5%B2%9B%E6%B2%82%E6%B0%B4%E8%B7%AF9%E5%8F%B7_Ehgmaliges_Bataillonshaus_Tsingtau.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9B%BD%E6%B5%B7%E5%86%9B%E7%AC%AC%E4%B8%89%E8%90%A5%E8%90%A5%E9%95%BF%E5%AE%98%E9%82%B8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pension-luther-0944627",
+    "source": "generated",
+    "title": {
+      "en": "Pension Luther",
+      "fr": "Pension Luther",
+      "zh": "路德公寓"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Heritage site in Qingdao.",
+      "zh": "路德公寓为青岛德占时期的一处公寓式旅馆，其旧址位于今中国山东省青岛市市南区德县路4号，建于1905-1906年，建筑师罗克格设计，现为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "longDescription": {
+      "fr": "路德公寓为青岛德占时期的一处公寓式旅馆，其旧址位于今中国山东省青岛市市南区德县路4号，建于1905-1906年，建筑师罗克格设计，现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "en": "路德公寓为青岛德占时期的一处公寓式旅馆，其旧址位于今中国山东省青岛市市南区德县路4号，建于1905-1906年，建筑师罗克格设计，现为全国重点文物保护单位青岛德国建筑群的一部分。",
+      "zh": "路德公寓为青岛德占时期的一处公寓式旅馆，其旧址位于今中国山东省青岛市市南区德县路4号，建于1905-1906年，建筑师罗克格设计，现为全国重点文物保护单位青岛德国建筑群的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.06491,
+      "lng": 120.31793
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/%E9%9D%92%E5%B2%9B%E8%B7%AF%E5%BE%B7%E5%85%AC%E5%AF%93%E6%97%A7%E5%9D%80_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E5%85%AC%E5%AF%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-shanghai-commercial-and-savings-bank-qing-0946255",
+    "source": "generated",
+    "title": {
+      "en": "Former Shanghai Commercial and Savings Bank Qingdao branch",
+      "fr": "Former Shanghai Commercial and Savings Bank Qingdao branch",
+      "zh": "上海商业储蓄银行青岛分行"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Building in Qingdao.",
+      "zh": "上海商业储蓄银行青岛分行旧址位于中国山东省青岛市市南区中山路68号，建于1932-1934年，建筑师苏夏轩设计，现为中国银行所使用，为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "longDescription": {
+      "fr": "上海商业储蓄银行青岛分行旧址位于中国山东省青岛市市南区中山路68号，建于1932-1934年，建筑师苏夏轩设计，现为中国银行所使用，为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "en": "上海商业储蓄银行青岛分行旧址位于中国山东省青岛市市南区中山路68号，建于1932-1934年，建筑师苏夏轩设计，现为中国银行所使用，为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "zh": "上海商业储蓄银行青岛分行旧址位于中国山东省青岛市市南区中山路68号，建于1932-1934年，建筑师苏夏轩设计，现为中国银行所使用，为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.067222222,
+      "lng": 120.313083333
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/%E9%9D%92%E5%B2%9B%E4%B8%8A%E6%B5%B7%E5%95%86%E4%B8%9A%E5%82%A8%E8%93%84%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%80_2022-02-20.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E5%95%86%E4%B8%9A%E5%82%A8%E8%93%84%E9%93%B6%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-shanzuo-bank-qingdao-0946257",
+    "source": "generated",
+    "title": {
+      "en": "Former Shanzuo Bank, Qingdao",
+      "fr": "Former Shanzuo Bank, Qingdao",
+      "zh": "山左银行旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Building in Qingdao.",
+      "zh": "山左银行为20世纪上半叶曾经存在于青岛市的一家私营银行，其旧址位于中国山东省青岛市市南区中山路64-66号，建于1934年，设计者为建筑师刘铨法，现为中国银行所使用，为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "longDescription": {
+      "fr": "山左银行为20世纪上半叶曾经存在于青岛市的一家私营银行，其旧址位于中国山东省青岛市市南区中山路64-66号，建于1934年，设计者为建筑师刘铨法，现为中国银行所使用，为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "en": "山左银行为20世纪上半叶曾经存在于青岛市的一家私营银行，其旧址位于中国山东省青岛市市南区中山路64-66号，建于1934年，设计者为建筑师刘铨法，现为中国银行所使用，为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "zh": "山左银行为20世纪上半叶曾经存在于青岛市的一家私营银行，其旧址位于中国山东省青岛市市南区中山路64-66号，建于1934年，设计者为建筑师刘铨法，现为中国银行所使用，为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.067055555,
+      "lng": 120.313138888
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E9%9D%92%E5%B2%9B%E5%B1%B1%E5%B7%A6%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%80_2022-02-20.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E5%B7%A6%E9%93%B6%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-kincheng-bank-qingdao-branch-0946280",
+    "source": "generated",
+    "title": {
+      "en": "Former Kincheng Bank Qingdao branch",
+      "fr": "Former Kincheng Bank Qingdao branch",
+      "zh": "金城银行青岛分行旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Qingdao.",
+      "en": "Building in Qingdao.",
+      "zh": "金城银行青岛分行旧址位于中国山东省青岛市市南区河南路17号，河南路肥城路路口东南角，建成于1935年，建筑师陆谦受设计，现为市南区中山路街道河南路社区卫生服务中心，为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "longDescription": {
+      "fr": "金城银行青岛分行旧址位于中国山东省青岛市市南区河南路17号，河南路肥城路路口东南角，建成于1935年，建筑师陆谦受设计，现为市南区中山路街道河南路社区卫生服务中心，为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "en": "金城银行青岛分行旧址位于中国山东省青岛市市南区河南路17号，河南路肥城路路口东南角，建成于1935年，建筑师陆谦受设计，现为市南区中山路街道河南路社区卫生服务中心，为山东省文物保护单位青岛中山路近代建筑的一部分。",
+      "zh": "金城银行青岛分行旧址位于中国山东省青岛市市南区河南路17号，河南路肥城路路口东南角，建成于1935年，建筑师陆谦受设计，现为市南区中山路街道河南路社区卫生服务中心，为山东省文物保护单位青岛中山路近代建筑的一部分。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.067277777,
+      "lng": 120.312388888
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E9%87%91%E5%9F%8E%E9%93%B6%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C%E6%97%A7%E5%9D%80_2019-12-27.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%9F%8E%E9%93%B6%E8%A1%8C%E9%9D%92%E5%B2%9B%E5%88%86%E8%A1%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-german-lutheran-church-of-tapautau-0948662",
+    "source": "generated",
+    "title": {
+      "en": "German Lutheran Church of Tapautau",
+      "fr": "German Lutheran Church of Tapautau",
+      "zh": "大鲍岛信义会教堂"
+    },
+    "summary": {
+      "fr": "Église à Qingdao.",
+      "en": "Church in Qingdao.",
+      "zh": "大鲍岛信义会教堂是青岛德占时期的一座信义会教堂，原址位于今中国山东省青岛市市北区胶州路49号址，建于1899年，1936年拆除。"
+    },
+    "longDescription": {
+      "fr": "大鲍岛信义会教堂是青岛德占时期的一座信义会教堂，原址位于今中国山东省青岛市市北区胶州路49号址，建于1899年，1936年拆除。",
+      "en": "大鲍岛信义会教堂是青岛德占时期的一座信义会教堂，原址位于今中国山东省青岛市市北区胶州路49号址，建于1899年，1936年拆除。",
+      "zh": "大鲍岛信义会教堂是青岛德占时期的一座信义会教堂，原址位于今中国山东省青岛市市北区胶州路49号址，建于1899年，1936年拆除。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.071944,
+      "lng": 120.315833
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/%E9%9D%92%E5%B2%9B%E5%A4%A7%E9%B2%8D%E5%B2%9B%E4%BF%A1%E4%B9%89%E4%BC%9A%E6%95%99%E5%A0%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%B2%8D%E5%B2%9B%E4%BF%A1%E4%B9%89%E4%BC%9A%E6%95%99%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-church-of-christ-in-china-qingdao-0948192",
+    "source": "generated",
+    "title": {
+      "en": "Church of Christ in China, Qingdao",
+      "fr": "Church of Christ in China, Qingdao",
+      "zh": "中华基督教会同道堂"
+    },
+    "summary": {
+      "fr": "Église à Qingdao.",
+      "en": "Church in Qingdao.",
+      "zh": "中华基督教会同道堂旧址位于中国山东省青岛市市南区伏龙路4号，是原属于中华基督教会的一座教堂建筑。该教堂始建于1936年，由王德润牧师负责筹建，建筑师刘铨法设计，于1937年6月竣工，是青岛第一座由中国信徒筹资兴建的教堂。"
+    },
+    "longDescription": {
+      "fr": "中华基督教会同道堂旧址位于中国山东省青岛市市南区伏龙路4号，是原属于中华基督教会的一座教堂建筑。该教堂始建于1936年，由王德润牧师负责筹建，建筑师刘铨法设计，于1937年6月竣工，是青岛第一座由中国信徒筹资兴建的教堂。1950年代该堂停止宗教活动，现为民居。2006年列入青岛市第二批历史优秀建筑。",
+      "en": "中华基督教会同道堂旧址位于中国山东省青岛市市南区伏龙路4号，是原属于中华基督教会的一座教堂建筑。该教堂始建于1936年，由王德润牧师负责筹建，建筑师刘铨法设计，于1937年6月竣工，是青岛第一座由中国信徒筹资兴建的教堂。1950年代该堂停止宗教活动，现为民居。2006年列入青岛市第二批历史优秀建筑。",
+      "zh": "中华基督教会同道堂旧址位于中国山东省青岛市市南区伏龙路4号，是原属于中华基督教会的一座教堂建筑。该教堂始建于1936年，由王德润牧师负责筹建，建筑师刘铨法设计，于1937年6月竣工，是青岛第一座由中国信徒筹资兴建的教堂。1950年代该堂停止宗教活动，现为民居。2006年列入青岛市第二批历史优秀建筑。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.069333333,
+      "lng": 120.3255
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E9%9D%92%E5%B2%9B%E4%B8%AD%E5%8D%8E%E5%9F%BA%E7%9D%A3%E6%95%99%E4%BC%9A%E5%90%8C%E9%81%93%E5%A0%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E5%9F%BA%E7%9D%A3%E6%95%99%E4%BC%9A%E5%90%8C%E9%81%93%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-zhongshan-park-qingdao-china-6868545",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Zhongshan Park (Qingdao, China)",
+      "fr": "Qingdao Zhongshan Park (Qingdao, China)",
+      "zh": "青岛中山公园"
+    },
+    "summary": {
+      "fr": "Parc à Qingdao.",
+      "en": "Qingdao Zhongshan Park is located in Shinan district, covering 104 hectares. The park was established in 1901, and was originally a experimental site for plants built during the German occupation.",
+      "zh": "青島中山公園是位于中华人民共和国山东省青岛市市南区文登路28号的一座城市公园。"
+    },
+    "longDescription": {
+      "fr": "青島中山公園是位于中华人民共和国山东省青岛市市南区文登路28号的一座城市公园。该公园最初为德国殖民政府林业部门于1901年设立的植物试验场，1912年作为公园开放，1914年日本占领青岛后更名为“旭公園”，1922年青岛主权回归中国后，改名为“第一公园”，1929年改为现名。中山公园如今为青岛市最大的综合性公园，同时为青岛市内重要旅游景点。",
+      "en": "青島中山公園是位于中华人民共和国山东省青岛市市南区文登路28号的一座城市公园。该公园最初为德国殖民政府林业部门于1901年设立的植物试验场，1912年作为公园开放，1914年日本占领青岛后更名为“旭公園”，1922年青岛主权回归中国后，改名为“第一公园”，1929年改为现名。中山公园如今为青岛市最大的综合性公园，同时为青岛市内重要旅游景点。",
+      "zh": "青島中山公園是位于中华人民共和国山东省青岛市市南区文登路28号的一座城市公园。该公园最初为德国殖民政府林业部门于1901年设立的植物试验场，1912年作为公园开放，1914年日本占领青岛后更名为“旭公園”，1922年青岛主权回归中国后，改名为“第一公园”，1929年改为现名。中山公园如今为青岛市最大的综合性公园，同时为青岛市内重要旅游景点。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.063889,
+      "lng": 120.344444
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/%E9%9D%92%E5%B2%9B%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD%E6%AD%A3%E9%97%A8_2020-01-04.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingdao-mosque-changzhou-road-6705713",
+    "source": "generated",
+    "title": {
+      "en": "Qingdao Mosque (Changzhou Road)",
+      "fr": "Qingdao Mosque (Changzhou Road)",
+      "zh": "青岛清真寺 (常州路)"
+    },
+    "summary": {
+      "fr": "Mosquée à Qingdao.",
+      "en": "Mosque in Qingdao, Shandong, China.",
+      "zh": "青岛清真寺位于中华人民共和国山东省青岛市市南区常州路9号，其建筑初建于1898年，原为德商哈利洋行临时建筑，1929年改为清真寺，2007年新清真寺建成后停用。现为市南区一般不可移动文物。"
+    },
+    "longDescription": {
+      "fr": "青岛清真寺位于中华人民共和国山东省青岛市市南区常州路9号，其建筑初建于1898年，原为德商哈利洋行临时建筑，1929年改为清真寺，2007年新清真寺建成后停用。现为市南区一般不可移动文物。",
+      "en": "青岛清真寺位于中华人民共和国山东省青岛市市南区常州路9号，其建筑初建于1898年，原为德商哈利洋行临时建筑，1929年改为清真寺，2007年新清真寺建成后停用。现为市南区一般不可移动文物。",
+      "zh": "青岛清真寺位于中华人民共和国山东省青岛市市南区常州路9号，其建筑初建于1898年，原为德商哈利洋行临时建筑，1929年改为清真寺，2007年新清真寺建成后停用。现为市南区一般不可移动文物。"
+    },
+    "citySlug": "qingdao",
+    "district": {
+      "fr": "Qingdao",
+      "en": "Qingdao",
+      "zh": "青岛"
+    },
+    "coordinates": {
+      "lat": 36.06166667,
+      "lng": 120.325
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mosquée",
+      "en": "Mosque",
+      "zh": "清真寺"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E9%9D%92%E5%B2%9B%E5%B8%B8%E5%B7%9E%E8%B7%AF%E6%B8%85%E7%9C%9F%E5%AF%BA_108-03-23.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E6%B8%85%E7%9C%9F%E5%AF%BA_(%E5%B8%B8%E5%B7%9E%E8%B7%AF)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

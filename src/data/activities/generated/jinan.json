@@ -1,0 +1,1929 @@
+[
+  {
+    "slug": "gen-baotu-spring-0190301",
+    "source": "generated",
+    "title": {
+      "en": "Baotu Spring",
+      "fr": "Baotu Spring",
+      "zh": "趵突泉"
+    },
+    "summary": {
+      "fr": "Parc à Jinan.",
+      "en": "The Baotu Spring is a culturally significant artesian karst spring located in the city of Jinan, Shandong, China.",
+      "zh": "趵突泉又名槛泉，旧称泺，位于山东省济南市历下区趵突泉街道趵突泉南路1号，为古泺水的源头。"
+    },
+    "longDescription": {
+      "fr": "The Baotu Spring is a culturally significant artesian karst spring located in the city of Jinan, Shandong, China. It is mentioned in the Spring and Autumn Annals, one of the Five Classics of Chinese literature, and was declared the \"Number One Spring under the Heaven\" by the Qianlong Emperor in the Qing dynasty.\nThe Baotu Spring is the most renowned among the more than 70 named artesian springs in the downtown area of the city of Jinan. The water of all these springs…",
+      "en": "The Baotu Spring is a culturally significant artesian karst spring located in the city of Jinan, Shandong, China. It is mentioned in the Spring and Autumn Annals, one of the Five Classics of Chinese literature, and was declared the \"Number One Spring under the Heaven\" by the Qianlong Emperor in the Qing dynasty.\nThe Baotu Spring is the most renowned among the more than 70 named artesian springs in the downtown area of the city of Jinan. The water of all these springs…",
+      "zh": "趵突泉又名槛泉，旧称泺，位于山东省济南市历下区趵突泉街道趵突泉南路1号，为古泺水的源头。三股泉水成一线紧密排列，齐声迸发，声势浩大，因此被乾隆皇帝称为「天下第一泉」，是泉城济南七十二名泉之首，同时也是济南的三大名胜之一（此外有大明湖和千佛山）。“趵突腾空”被古人列为济南八景之一。\n趵突泉泉群及园林建筑2013年列入第四批山东省文物保护单位。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.6613405,
+      "lng": 117.0097634
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Baotu_Spring%2C_Jinan_in_Oct_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Source_de_Baotu",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-sacred-heart-cathedral-3814258",
+    "source": "generated",
+    "title": {
+      "en": "Sacred Heart Cathedral",
+      "fr": "Cathédrale du Sacré-Cœur de Jinan",
+      "zh": "洪家楼教堂"
+    },
+    "summary": {
+      "fr": "La cathédrale du Sacré-Cœur de Jinan (ou Tsinan) est une cathédrale catholique qui est le siège de l'archidiocèse de Jinan (province du Shandong) en Chine.",
+      "en": "The Sacred Heart Cathedral, commonly called the Hongjialou Cathedral, is the cathedral of the Roman Catholic Archdiocese of Jinan in the city of Jinan, the capital of Shandong Province, China.",
+      "zh": "洪家楼教堂（全称：洪家楼耶稣圣心主教座堂）是天主教济南总教区的主教座堂，位于山东省济南市，山东大学洪家楼校区西侧。全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "La cathédrale du Sacré-Cœur de Jinan (ou Tsinan) est une cathédrale catholique qui est le siège de l'archidiocèse de Jinan (province du Shandong) en Chine.",
+      "en": "The Sacred Heart Cathedral, commonly called the Hongjialou Cathedral, is the cathedral of the Roman Catholic Archdiocese of Jinan in the city of Jinan, the capital of Shandong Province, China. It is the largest church in the region and a landmark of Jinan.\nThe cathedral was constructed during the years 1901 to 1905 (and extended again in 1906). The building project was financed with funds from the indemnity that was stipulated by the Boxer Protocol.",
+      "zh": "洪家楼教堂（全称：洪家楼耶稣圣心主教座堂）是天主教济南总教区的主教座堂，位于山东省济南市，山东大学洪家楼校区西侧。全国重点文物保护单位。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.685766,
+      "lng": 117.0600012
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sacred-Heart-Cathedral-Jinan.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_du_Sacr%C3%A9-C%C5%93ur_de_Jinan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinan-great-southern-mosque-3639795",
+    "source": "generated",
+    "title": {
+      "en": "Jinan Great Southern Mosque",
+      "fr": "Grande mosquée du sud de Jinan",
+      "zh": "济南清真南大寺"
+    },
+    "summary": {
+      "fr": "Mosquée située à Jinan, dans la province du Shandong, à Jinan.",
+      "en": "The Jinan Great Southern Mosque is a mosque located in Lixia District in the city of Jinan, in the Shandong province of China. It was established in 1295 CE, during the Yuan dynasty.",
+      "zh": "济南清真南大寺，俗称礼拜寺，位于济南市市中区永长街（原济南旧城西关礼拜寺巷）南口，因别于位于同一条街的清真北大寺而名，是一组融合了中西建筑文化的大型伊斯兰教建筑群，为中国伊斯兰教早期著名的清真寺之一，也是济南市历史最为悠…"
+    },
+    "longDescription": {
+      "fr": "La grande mosquée du sud de Jinan est la plus ancienne mosquée de la ville de Jinan, la capitale de la province du Shandong, en Chine. Elle est fondée en 1295, pendant la dynastie Yuan; mais la plus grande partie des bâtiments actuels datent de la dynastie Ming. Le plan de base de la mosquée est celui d'un temple chinois, dans lequel les éléments nécessaires à sa fonction de mosquée ont été intégrés.",
+      "en": "The Jinan Great Southern Mosque is a mosque located in Lixia District in the city of Jinan, in the Shandong province of China. It was established in 1295 CE, during the Yuan dynasty. Most of the present structures were erected between 1436 and 1492, during the Ming dynasty. The mosque form is laid out similar to a Chinese temple into which the elements needed for its function as a mosque have been integrated.",
+      "zh": "济南清真南大寺，俗称礼拜寺，位于济南市市中区永长街（原济南旧城西关礼拜寺巷）南口，因别于位于同一条街的清真北大寺而名，是一组融合了中西建筑文化的大型伊斯兰教建筑群，为中国伊斯兰教早期著名的清真寺之一，也是济南市历史最为悠久的清真寺。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.6584211,
+      "lng": 117.0037123
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/The_South_Mosque_of_Jinan_2009-03.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Grande_mosqu%C3%A9e_du_sud_de_Jinan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chengziya-1070056",
+    "source": "generated",
+    "title": {
+      "en": "Chengziya",
+      "fr": "Chengziya",
+      "zh": "城子崖遗址"
+    },
+    "summary": {
+      "fr": "Chengziya, également orthographié Chengziyai, dans le petit village de Longshan, est un site archéologique de la culture de Longshan découvert en 1928.",
+      "en": "Chengziya, also spelled Chengziyai, is a Chinese archaeological site and the location of the first discovery of the Neolithic Longshan culture in 1928.",
+      "zh": "城子崖遗址是中国新石器时代的龙山文化的代表性遗址和命名遗址，位于山东省济南市所属的章丘区龙山街道武原河畔一片被称为“城子崖”的长方形高地上。"
+    },
+    "longDescription": {
+      "fr": "Chengziya, également orthographié Chengziyai, dans le petit village de Longshan, est un site archéologique de la culture de Longshan découvert en 1928. À ce jour, Chengziya est le deuxième plus grand site connu de cette culture après Shimao.",
+      "en": "Chengziya, also spelled Chengziyai, is a Chinese archaeological site and the location of the first discovery of the Neolithic Longshan culture in 1928. The discovery of the Longshan culture at Chengziya was a significant step towards understanding the origins of Chinese civilization. To date, Chengziya is the second largest known prehistorical settlement after Shimao. The site is located in Shandong province, about 25 kilometres (16 mi) to the east of the provincial capital Jinan.",
+      "zh": "城子崖遗址是中国新石器时代的龙山文化的代表性遗址和命名遗址，位于山东省济南市所属的章丘区龙山街道武原河畔一片被称为“城子崖”的长方形高地上。\n民国十七年（1928年），中国考古学者吴金鼎在城子崖发现了新石器时代晚期的文化遗址，并在其后的两年中进行了首次发掘，根据本地的名称将这一遗址代表的古文化命名为“龙山文化”。1961年，遗址被国务院公布为第一批全国重点文物保护单位。1990年，山东省文物考古研究所对遗址进行了第二次发掘，发现城子崖遗址具有三个不同时期的文化层。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.7358,
+      "lng": 117.35415
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Chengziya_marker_2009_03_08.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Chengziya",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-thousand-buddha-cliff-7797033",
+    "source": "generated",
+    "title": {
+      "en": "Thousand-Buddha Cliff",
+      "fr": "Falaise des Mille Bouddhas (Jinan)",
+      "zh": "千佛崖造像"
+    },
+    "summary": {
+      "fr": "La Falaise des Mille Bouddhas est un site historique situé dans le centre de la province du Shandong, en Chine, principalement composé de sculptures rupestres datant de la dynastie Tang.",
+      "en": "The Thousand-Buddha Cliff is a historical site of mostly Tang dynasty rock carvings in central Shandong Province, China. Along a cliff face of 63 meters length, over 210 statues and 43 inscriptions have been reported.",
+      "zh": "千佛崖造像，位于山东省济南市历城区，位于神通寺遗址白虎山腰的石壁上。现存石窟100余孔，210身佛像，分布在长100米的石壁之上，年代多为初唐。"
+    },
+    "longDescription": {
+      "fr": "La Falaise des Mille Bouddhas est un site historique situé dans le centre de la province du Shandong, en Chine, principalement composé de sculptures rupestres datant de la dynastie Tang. Sur une paroi rocheuse de 63 mètres de long, plus de 210 statues et 43 inscriptions ont été recensées. La majorité des statues ont été sculptées entre 618 et 684.",
+      "en": "The Thousand-Buddha Cliff is a historical site of mostly Tang dynasty rock carvings in central Shandong Province, China. Along a cliff face of 63 meters length, over 210 statues and 43 inscriptions have been reported. Most of the statues were carved during 618-684.",
+      "zh": "千佛崖造像，位于山东省济南市历城区，位于神通寺遗址白虎山腰的石壁上。现存石窟100余孔，210身佛像，分布在长100米的石壁之上，年代多为初唐。1988年1月13日和龙虎塔、九顶塔一道以千佛崖造像的名义列入第三批全国重点文物保护单位。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.45418,
+      "lng": 117.127236
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Thousand_buddha_cliff_shandong_2006_09_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Falaise_des_Mille_Bouddhas_(Jinan)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shandong-museum-4132844",
+    "source": "generated",
+    "title": {
+      "en": "Shandong Museum",
+      "fr": "Musée de Shandong",
+      "zh": "山东博物馆"
+    },
+    "summary": {
+      "fr": "Le musée du Shandong est le principal musée de la province de Shandong, en Chine. Situé à Jinan, il présente l'histoire et les arts de la province, ainsi qu'une collection d'histoire naturelle.",
+      "en": "The Shandong Museum is the principal museum of Shandong Province. It is located in the City of Jinan, Shandong, China. It is one of the largest museums in the country.",
+      "zh": "山东博物馆，原名山东省博物馆，中华人民共和国山东省济南市历下区经十路11899号，成立于1954年，自稱為中华人民共和国成立后建立的首座省级综合性地志博物馆，1956年地志性基本陈列筹备完成并对外开放，2010年11月1…"
+    },
+    "longDescription": {
+      "fr": "Le musée du Shandong est le principal musée de la province de Shandong, en Chine. Situé à Jinan, il présente l'histoire et les arts de la province, ainsi qu'une collection d'histoire naturelle. Sa collection de 210 000 objets en fait l'un des plus grands du pays. Fondé en 1887, il a emménagé dans son bâtiment actuel en 2010.",
+      "en": "The Shandong Museum is the principal museum of Shandong Province. It is located in the City of Jinan, Shandong, China. It is one of the largest museums in the country.\nThe Shandong Museum occupies a building with 82,900 square meters of space and houses a collection of more than 210,000 historical artifacts.",
+      "zh": "山东博物馆，原名山东省博物馆，中华人民共和国山东省济南市历下区经十路11899号，成立于1954年，自稱為中华人民共和国成立后建立的首座省级综合性地志博物馆，1956年地志性基本陈列筹备完成并对外开放，2010年11月16日新馆建成开放，并更为现名。\n山东博物馆现为山东省人民政府文化和旅游厅所所属社会公益一类正处级事业单位，加挂山东省石刻艺术博物馆牌子。宗旨及业务范围为：征集、收藏山东省内珍贵文物；开展对各类文物的研究、保护和有效利用；开展文物展示、宣传教育、文化交流等。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.65885,
+      "lng": 117.09613333
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E5%B1%B1%E6%9D%B1%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%AD%A3%E5%BB%B3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Shandong",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinan-zoo-9097826",
+    "source": "generated",
+    "title": {
+      "en": "Jinan Zoo",
+      "fr": "Jinan Zoo",
+      "zh": "济南动物园"
+    },
+    "summary": {
+      "fr": "Parc animalier à Jinan.",
+      "en": "Jinan Zoo, formerly known as Taurus Park, is a zoo located in the northern part of Jinan in Shandong province in Eastern China. Founded in October 1959, it opened 1 May 1960 and was renamed Jinan Zoo on 8 September 1989.",
+      "zh": "济南动物园位于中华人民共和国山东省济南市天桥区济泺路87号，是一座动物园。园区总面积60公顷，现任馆长是潘丕旗。"
+    },
+    "longDescription": {
+      "fr": "Jinan Zoo, formerly known as Taurus Park, is a zoo located in the northern part of Jinan in Shandong province in Eastern China. Founded in October 1959, it opened 1 May 1960 and was renamed Jinan Zoo on\n8 September 1989.",
+      "en": "Jinan Zoo, formerly known as Taurus Park, is a zoo located in the northern part of Jinan in Shandong province in Eastern China. Founded in October 1959, it opened 1 May 1960 and was renamed Jinan Zoo on\n8 September 1989.",
+      "zh": "济南动物园位于中华人民共和国山东省济南市天桥区济泺路87号，是一座动物园。园区总面积60公顷，现任馆长是潘丕旗。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.67485,
+      "lng": 117.01755
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc animalier",
+      "en": "Zoo",
+      "zh": "动物园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 67,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Jinan_Zoo_2008121144836470.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jinan_Zoo",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-black-tiger-spring-3607928",
+    "source": "generated",
+    "title": {
+      "en": "Black Tiger Spring",
+      "fr": "Black Tiger Spring",
+      "zh": "黑虎泉"
+    },
+    "summary": {
+      "fr": "Mémorial à Jinan.",
+      "en": "Black Tiger Spring is a culturally significant artesian karst spring located in the city of Jinan, Shandong Province, China.",
+      "zh": "黑虎泉位于山东省济南市历下区趵突泉街道环城公园东南隅（原济南内城东南护城河外侧），隔河北与解放阁相对，为金代《名泉碑》、明代晏璧《七十二泉诗》和清代郝植恭《七十二泉记》所著录的济南七十二名泉之一，亦作为黑虎泉泉群的主泉列…"
+    },
+    "longDescription": {
+      "fr": "Black Tiger Spring is a culturally significant artesian karst spring located in the city of Jinan, Shandong Province, China. The spring is ranked as the second most significant among the 72 named springs in Jinan (after the Baotu Spring). The water of the spring stems from moderately-deep circulation and emerges from a water-filled limestone cave in a steep cliff. From the mouth of the cave, the water is funneled to flow out of the mouths of three ornamental stone-carved tiger heads into a square-shaped spring pool.",
+      "en": "Black Tiger Spring is a culturally significant artesian karst spring located in the city of Jinan, Shandong Province, China. The spring is ranked as the second most significant among the 72 named springs in Jinan (after the Baotu Spring). The water of the spring stems from moderately-deep circulation and emerges from a water-filled limestone cave in a steep cliff. From the mouth of the cave, the water is funneled to flow out of the mouths of three ornamental stone-carved tiger heads into a square-shaped spring pool.",
+      "zh": "黑虎泉位于山东省济南市历下区趵突泉街道环城公园东南隅（原济南内城东南护城河外侧），隔河北与解放阁相对，为金代《名泉碑》、明代晏璧《七十二泉诗》和清代郝植恭《七十二泉记》所著录的济南七十二名泉之一，亦作为黑虎泉泉群的主泉列入2004年4月评选的新七十二名泉中。该泉群沿南护城河两岸分布，东起解放阁，向西延伸约700米，共有14处泉池，为济南第二大泉群。黑虎泉泉群及园林建筑于2013年列入第四批山东省文物保护单位。\n黑虎泉一名最早见于金代《名泉碑》，《历乘》亦载黑虎泉自“崖下水出，汇为一池，汩汩有声，流入城壕，其清可鉴眉须。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.6620803,
+      "lng": 117.0272205
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mémorial",
+      "en": "Memorial",
+      "zh": "纪念馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Black_Tiger_Spring_20250301.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Black_Tiger_Spring",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-que-hill-1201836",
+    "source": "generated",
+    "title": {
+      "en": "Que Hill",
+      "fr": "Que Hill",
+      "zh": "鹊山"
+    },
+    "summary": {
+      "fr": "Sommet à Jinan.",
+      "en": "Que Hill is a small elongated hill located on the western shore of the Yellow River in the City of Jinan, Shandong Province, China.",
+      "zh": "鹊山是中国山东省济南市北郊，黄河北岸的一座小山，属于齐烟九点之一。相传扁鹊曾经在山下炼丹，故名鹊山。元代著名画家赵孟頫的《鹊华秋色图》就是描绘的鹊山和华不注山一带的风景。"
+    },
+    "longDescription": {
+      "fr": "Que Hill is a small elongated hill located on the western shore of the Yellow River in the City of Jinan, Shandong Province, China. It is one of the solitary \"Nine Hills\" in the Yellow River valley within and to the north of Jinan City. Together with Hua Hill, which is today located on the opposite side of the Yellow River, Que Hill is depicted in a renowned painting by the Yuan-Dynasty era painter and calligrapher Zhao Mengfu entitled \"Autumn Colors on the Que and…",
+      "en": "Que Hill is a small elongated hill located on the western shore of the Yellow River in the City of Jinan, Shandong Province, China. It is one of the solitary \"Nine Hills\" in the Yellow River valley within and to the north of Jinan City. Together with Hua Hill, which is today located on the opposite side of the Yellow River, Que Hill is depicted in a renowned painting by the Yuan-Dynasty era painter and calligrapher Zhao Mengfu entitled \"Autumn Colors on the Que and…",
+      "zh": "鹊山是中国山东省济南市北郊，黄河北岸的一座小山，属于齐烟九点之一。相传扁鹊曾经在山下炼丹，故名鹊山。元代著名画家赵孟頫的《鹊华秋色图》就是描绘的鹊山和华不注山一带的风景。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.7396519,
+      "lng": 117.0000563
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Quehill_south_face.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Que_Hill",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinan-liberation-pavilion-1921280",
+    "source": "generated",
+    "title": {
+      "en": "Jinan Liberation Pavilion",
+      "fr": "Jinan Liberation Pavilion",
+      "zh": "解放阁"
+    },
+    "summary": {
+      "fr": "Site touristique à Jinan.",
+      "en": "The Liberation Pavilion is a monument commemorating the storming of the city of Jinan, Shandong by the People's Liberation Army during the Battle of Jinan in the Chinese Civil War.",
+      "zh": "解放阁，是中国山东省济南市的景点，在原济南城墙东南角。隔护城河与黑虎泉相望。解放阁是为纪念中国人民解放军在第二次国共内战的济南战役中攻占济南而建立的，其址即1948年9月24日解放军攻城的突破口。现为山东省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "The Liberation Pavilion is a monument commemorating the storming of the city of Jinan, Shandong by the People's Liberation Army during the Battle of Jinan in the Chinese Civil War. It stands in the inner south-eastern corner of the city moat near the site where the troops of People's Liberation Army breached the city wall on September 24, 1948. The city wall has since been removed. Construction of the pavilion was completed in September 1986.",
+      "en": "The Liberation Pavilion is a monument commemorating the storming of the city of Jinan, Shandong by the People's Liberation Army during the Battle of Jinan in the Chinese Civil War. It stands in the inner south-eastern corner of the city moat near the site where the troops of People's Liberation Army breached the city wall on September 24, 1948. The city wall has since been removed. Construction of the pavilion was completed in September 1986.",
+      "zh": "解放阁，是中国山东省济南市的景点，在原济南城墙东南角。隔护城河与黑虎泉相望。解放阁是为纪念中国人民解放军在第二次国共内战的济南战役中攻占济南而建立的，其址即1948年9月24日解放军攻城的突破口。现为山东省文物保护单位。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.6627223,
+      "lng": 117.0277169
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Jinan_Liberation_Pavilion.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Liberation_Pavilion",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-five-dragon-pool-0190302",
+    "source": "generated",
+    "title": {
+      "en": "Five Dragon Pool",
+      "fr": "Five Dragon Pool",
+      "zh": "五龙潭"
+    },
+    "summary": {
+      "fr": "Parc à Jinan.",
+      "en": "The Five Dragon Pool or Wulongtan is a culturally significant pond fed by artesian karst springs in the city of Jinan, Shandong province, China. It is one of the best known springs among the 72 famous springs of Jinan.",
+      "zh": "五龙潭位于山东省济南市天桥区筐市街18号，是济南四大泉群之一，与趵突泉景区仅一街之隔，亦是四大泉群中唯一不位于历下区者（其余的趵突泉、黑虎泉、珍珠泉都位于历下区）。"
+    },
+    "longDescription": {
+      "fr": "The Five Dragon Pool or Wulongtan is a culturally significant pond fed by artesian karst springs in the city of Jinan, Shandong province, China. It is one of the best known springs among the 72 famous springs of Jinan. The spring that supplies the water for the Five Dragon Pool belongs to a group of springs that also contains 28 other springs, such as the Tianjing Spring, Seventy-Third Spring, Ximizhi Spring, Dongmizhi Spring, Yueya Spring, Jing Spring, and the Congming Spring. The water of the Five Dragon Spring originates from the deepest circulation of all the springs in Jinan City.",
+      "en": "The Five Dragon Pool or Wulongtan is a culturally significant pond fed by artesian karst springs in the city of Jinan, Shandong province, China. It is one of the best known springs among the 72 famous springs of Jinan. The spring that supplies the water for the Five Dragon Pool belongs to a group of springs that also contains 28 other springs, such as the Tianjing Spring, Seventy-Third Spring, Ximizhi Spring, Dongmizhi Spring, Yueya Spring, Jing Spring, and the Congming Spring. The water of the Five Dragon Spring originates from the deepest circulation of all the springs in Jinan City.",
+      "zh": "五龙潭位于山东省济南市天桥区筐市街18号，是济南四大泉群之一，与趵突泉景区仅一街之隔，亦是四大泉群中唯一不位于历下区者（其余的趵突泉、黑虎泉、珍珠泉都位于历下区）。\n五龙潭又称龙居泉、灰湾泉，长约70米，宽约35米，深约6米，是济南最深的一处泉水。五龙潭与周围的古温泉、官家池、回马泉、月牙泉、濂泉、玉泉等构成五龙潭泉群。五龙潭边有名士阁，为二层仿古建筑，可站在二层眺望五龙潭全景。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.6656807,
+      "lng": 117.0086919
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Five_dragon_pool_2008_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Five_Dragon_Pool",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-four-gates-pagoda-1070358",
+    "source": "generated",
+    "title": {
+      "en": "Four Gates Pagoda",
+      "fr": "Four Gates Pagoda",
+      "zh": "四门塔"
+    },
+    "summary": {
+      "fr": "Bâtiment du Shandong, à Jinan.",
+      "en": "The Four Gates Pagoda is a Sui dynasty (581-618 AD) stone Chinese pagoda located in central Shandong Province, China. It is thought to be the oldest remaining pavilion-style stone pagoda in China.",
+      "zh": "四门塔，位于中国山东省济南市历城区柳埠镇东北，是一座单层亭阁式石塔。该塔始建于隋代大业七年（611年），但在直接证明其修建年代的刻字被发现之前，该塔一直被误认为是东魏年间建筑。"
+    },
+    "longDescription": {
+      "fr": "The Four Gates Pagoda is a Sui dynasty (581-618 AD) stone Chinese pagoda located in central Shandong Province, China. It is thought to be the oldest remaining pavilion-style stone pagoda in China.",
+      "en": "The Four Gates Pagoda is a Sui dynasty (581-618 AD) stone Chinese pagoda located in central Shandong Province, China. It is thought to be the oldest remaining pavilion-style stone pagoda in China.",
+      "zh": "四门塔，位于中国山东省济南市历城区柳埠镇东北，是一座单层亭阁式石塔。该塔始建于隋代大业七年（611年），但在直接证明其修建年代的刻字被发现之前，该塔一直被误认为是东魏年间建筑。该塔平面呈正方形，高15.04米，塔室内建有塔心柱，每面均安放有一座佛像。1961年，四门塔被列为全国重点文物保护单位。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.453014,
+      "lng": 117.129741
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Pagode",
+      "en": "Pagoda",
+      "zh": "宝塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Four_gates_pagoda_shandong_2006_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Four_Gates_Pagoda",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-daminghu-2616386",
+    "source": "generated",
+    "title": {
+      "en": "Daminghu",
+      "fr": "Daminghu",
+      "zh": "大明湖"
+    },
+    "summary": {
+      "fr": "Site touristique à Jinan.",
+      "en": "Daming Lake is the largest lake in the city of Jinan, capital of Shandong, China and one of city's main natural and cultural landmarks and tourist attraction.",
+      "zh": "大明湖位于中国山东省济南市历下区，是济南三大历史名胜之一。属于泉水型湖泊，主要由周围的黑虎泉、趵突泉、五龙潭泉群、珍珠泉群等泉水汇流而成，同时也接纳大气降水和西护城河汇集的地表径流。"
+    },
+    "longDescription": {
+      "fr": "Daming Lake is the largest lake in the city of Jinan, capital of Shandong, China and one of city's main natural and cultural landmarks and tourist attraction. Located to the north of the historical city center, the lake is fed by the artesian karst springs of the area and hence retains a fairly constant water level through the entire year.",
+      "en": "Daming Lake is the largest lake in the city of Jinan, capital of Shandong, China and one of city's main natural and cultural landmarks and tourist attraction. Located to the north of the historical city center, the lake is fed by the artesian karst springs of the area and hence retains a fairly constant water level through the entire year.",
+      "zh": "大明湖位于中国山东省济南市历下区，是济南三大历史名胜之一。属于泉水型湖泊，主要由周围的黑虎泉、趵突泉、五龙潭泉群、珍珠泉群等泉水汇流而成，同时也接纳大气降水和西护城河汇集的地表径流。湖泊面积在2010年经过疏浚工程后达到了0.58平方公里，平均水深2米，总蓄水量约为83万立方米。\n\n大明湖公园有郭沫若手书“大明湖”匾额，门首一副楹联“四面荷花三面柳，一城山色半城湖”。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.674444444,
+      "lng": 117.017777777
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E5%A4%A7%E6%98%8E%E6%B9%96%E5%8D%97%E9%96%80.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Daming_Lake",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-thousand-buddha-mountain-2208134",
+    "source": "generated",
+    "title": {
+      "en": "Thousand Buddha Mountain",
+      "fr": "Thousand Buddha Mountain",
+      "zh": "千佛山"
+    },
+    "summary": {
+      "fr": "Sommet à Jinan.",
+      "en": "The Thousand Buddha Mountain is a hill located about 2.5 kilometers southeast of the city of Jinan, the capital of Shandong Province, China.",
+      "zh": "千佛山位于中国山东省济南市南郊，是济南的名胜，是泰山的北端余脉，海拔285米。"
+    },
+    "longDescription": {
+      "fr": "The Thousand Buddha Mountain is a hill located about 2.5 kilometers southeast of the city of Jinan, the capital of Shandong Province, China. It covers 1.518 square kilometers (375 acres) and has a peak of 285 meters (935 feet) above sea level. It is renowned for its numerous Buddha images which have been carved out of the hill's rock faces or free-standing structures erect since the times of the Sui dynasty (581-618) and its Xingguochan Temple. It is considered one of the \"Three Greatest Attractions in Jinan\" together with Baotu Spring and Daming Lake.",
+      "en": "The Thousand Buddha Mountain is a hill located about 2.5 kilometers southeast of the city of Jinan, the capital of Shandong Province, China. It covers 1.518 square kilometers (375 acres) and has a peak of 285 meters (935 feet) above sea level. It is renowned for its numerous Buddha images which have been carved out of the hill's rock faces or free-standing structures erect since the times of the Sui dynasty (581-618) and its Xingguochan Temple. It is considered one of the \"Three Greatest Attractions in Jinan\" together with Baotu Spring and Daming Lake.",
+      "zh": "千佛山位于中国山东省济南市南郊，是济南的名胜，是泰山的北端余脉，海拔285米。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.645278,
+      "lng": 117.026944
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Mountain_of_One_Thousand_Buddhas-20150520-RM-110702.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Thousand_Buddha_Mountain",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-memorial-for-chairman-mao-s-inspection-of-the-no-1126348",
+    "source": "generated",
+    "title": {
+      "en": "Memorial for Chairman Mao's inspection of the North Park Commune",
+      "fr": "Memorial for Chairman Mao's inspection of the North Park Commune",
+      "zh": "毛主席视察北园公社纪念地"
+    },
+    "summary": {
+      "fr": "Monument à Jinan.",
+      "en": "The Memorial for Chairman Mao's Inspection of the North Park Commune is a historical site in the City of Jinan, Shandong, China.",
+      "zh": "毛主席视察北园公社纪念地位于中国山东省济南市北园街道水屯社区，今北园中学院内，总占地面积1.8万平方米。"
+    },
+    "longDescription": {
+      "fr": "The Memorial for Chairman Mao's Inspection of the North Park Commune is a historical site in the City of Jinan, Shandong, China. The memorial commemorates an inspection visit by Mao Zedong on August 9, 1958, during a tour of the provinces Hebei, Henan. The purpose of the tour was to promote the idea of the People's Commune. During this visit, Mao made the statement \"People's Communes are good\" which triggered the collectivization in the Great Leap Forward.",
+      "en": "The Memorial for Chairman Mao's Inspection of the North Park Commune is a historical site in the City of Jinan, Shandong, China. The memorial commemorates an inspection visit by Mao Zedong on August 9, 1958, during a tour of the provinces Hebei, Henan. The purpose of the tour was to promote the idea of the People's Commune. During this visit, Mao made the statement \"People's Communes are good\" which triggered the collectivization in the Great Leap Forward.",
+      "zh": "毛主席视察北园公社纪念地位于中国山东省济南市北园街道水屯社区，今北园中学院内，总占地面积1.8万平方米。时任中国共产党中央委员会主席毛泽东曾于1959年8月9日视察当地，并发出“还是办人民公社好”的号召，同月20日山东省内最早的人民公社-历城县北园人民公社创办，对人民公社化运动在全国范围内的开展产生了重要影响，该纪念地即为纪念这一历史事件而建。\n纪念地的主体部分为1970年所建的毛泽东塑像和其后刻有毛泽东手书“人民公社好”五个馏金大字的大型花岗岩坊，塑像南侧的学校操场原为可容纳万人的广场，塑像东西两侧原设有展示接待用房和花房、荷花池（今均已不存），除此之外场地上保留了当时的见证物“幸福槐”（因毛泽东曾在此槐树下同贫下中农交谈而得名）…"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.69422,
+      "lng": 117.02075
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Northpark_mao_memorial_jinan_sculpture_close.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Memorial_for_Chairman_Mao%27s_inspection_of_the_North_Park_Commune",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinan-confucian-temple-5974541",
+    "source": "generated",
+    "title": {
+      "en": "Jinan Confucian Temple",
+      "fr": "Jinan Confucian Temple",
+      "zh": "济南府学文庙"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Jinan.",
+      "en": "The Fuxue Confucian Temple of Jinan is located in the Lixia District of the Jinan Prefecture, Shandong Province, China, south of Daming Lake and near old city streets such as Furong Street.",
+      "zh": "济南府学文庙位于中国山东省济南市历下区泉城路街道大明湖路124号，北临大明湖，临近芙蓉街等老城街巷。北宋熙宁年间（1068～1077年）始建，明洪武二年（1369年）重建。到民国时期，不同规模增建、重修达三十余次。"
+    },
+    "longDescription": {
+      "fr": "The Fuxue Confucian Temple of Jinan is located in the Lixia District of the Jinan Prefecture, Shandong Province, China, south of Daming Lake and near old city streets such as Furong Street. It was first built during the Xining period of the Northern Song dynasty (1068-1077) and rebuilt in the second year of the Ming Hongwu era (1369). By the time of the Republic of China, it had been expanded and rebuilt more than thirty times. The architectural complex faces north and sits south, with a strict layout and grand scale.",
+      "en": "The Fuxue Confucian Temple of Jinan is located in the Lixia District of the Jinan Prefecture, Shandong Province, China, south of Daming Lake and near old city streets such as Furong Street. It was first built during the Xining period of the Northern Song dynasty (1068-1077) and rebuilt in the second year of the Ming Hongwu era (1369). By the time of the Republic of China, it had been expanded and rebuilt more than thirty times. The architectural complex faces north and sits south, with a strict layout and grand scale.",
+      "zh": "济南府学文庙位于中国山东省济南市历下区泉城路街道大明湖路124号，北临大明湖，临近芙蓉街等老城街巷。北宋熙宁年间（1068～1077年）始建，明洪武二年（1369年）重建。到民国时期，不同规模增建、重修达三十余次。建筑群坐北朝南，布局严整，规模宏大。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.6703,
+      "lng": 117.0171
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Confucian_temple_jinan_2008_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Fuxue_Confucian_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-daxinzhuang-site-0938119",
+    "source": "generated",
+    "title": {
+      "en": "Daxinzhuang Site",
+      "fr": "Daxinzhuang Site",
+      "zh": "大辛庄遗址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Jinan.",
+      "en": "Daxinzhuang is a Chinese archaeological site located near Daxinzhuang village in Licheng, Jinan, Shandong. Although early occupation in the vicinity has been dated to the Neolithic Longshan (c. 3000 - c.",
+      "zh": "大辛庄遗址，位于山东省济南市东郊历城区王舍人镇大辛庄村东南，为以商代遗存为主的文化遗址。其商代遗址面积约30余万平方米，在山东省内居于首位，除此之外也包含龙山文化和岳石文化的堆积。"
+    },
+    "longDescription": {
+      "fr": "Daxinzhuang is a Chinese archaeological site located near Daxinzhuang village in Licheng, Jinan, Shandong. Although early occupation in the vicinity has been dated to the Neolithic Longshan (c. 3000 - c. 1900 BCE) and Yueshi culture (c. 1900 - c. 1500 BCE), the site became an urban center during the late Erligang (early 13th century BCE), corresponding to a period of political and military expansion from the heartland of Henan into Shandong. It became the type site of the Daxinzhuang type, a material culture type shared by other settlements along the Ji River.\nDaxinzhuang continued to grow during the Late Shang,…",
+      "en": "Daxinzhuang is a Chinese archaeological site located near Daxinzhuang village in Licheng, Jinan, Shandong. Although early occupation in the vicinity has been dated to the Neolithic Longshan (c. 3000 - c. 1900 BCE) and Yueshi culture (c. 1900 - c. 1500 BCE), the site became an urban center during the late Erligang (early 13th century BCE), corresponding to a period of political and military expansion from the heartland of Henan into Shandong. It became the type site of the Daxinzhuang type, a material culture type shared by other settlements along the Ji River.\nDaxinzhuang continued to grow during the Late Shang,…",
+      "zh": "大辛庄遗址，位于山东省济南市东郊历城区王舍人镇大辛庄村东南，为以商代遗存为主的文化遗址。其商代遗址面积约30余万平方米，在山东省内居于首位，除此之外也包含龙山文化和岳石文化的堆积。\n该遗址最早由英国人林仰山（F.S.Drake）于1936年发现，五十年代后又陆续经过调查、勘探和试掘，1984年，在山东大学历史系考古专业与省市文博单位的联合发掘中清理出部分商代的房屋、墓葬和水井遗迹，并出土大量文物。2003年的发掘中发现商代刻辞卜甲，记录了当时对某位“母”进行祭祀占卜的内容，这是首次在殷墟之外发现商代甲骨文。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.71125,
+      "lng": 117.1065
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Daxinzhuang_Site_Museum1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Daxinzhuang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xingguo-temple-0894131",
+    "source": "generated",
+    "title": {
+      "en": "Xingguo Temple",
+      "fr": "Xingguo Temple",
+      "zh": "兴国禅寺"
+    },
+    "summary": {
+      "fr": "Bâtiment du Shandong, à Jinan.",
+      "en": "Xingguo Temple is a Buddhist temple located in Zhangqiu District of Jinan, Shandong, China.",
+      "zh": "兴国禅寺，又称兴国寺，位于山东省济南市正南的千佛山上，为汉族地区佛教全国重点寺院之一。现任住持为弘庵法师。"
+    },
+    "longDescription": {
+      "fr": "Xingguo Temple is a Buddhist temple located in Zhangqiu District of Jinan, Shandong, China.",
+      "en": "Xingguo Temple is a Buddhist temple located in Zhangqiu District of Jinan, Shandong, China.",
+      "zh": "兴国禅寺，又称兴国寺，位于山东省济南市正南的千佛山上，为汉族地区佛教全国重点寺院之一。现任住持为弘庵法师。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.63722222,
+      "lng": 117.03027778
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Qianfoshan_xingguochantemple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xingguo_Temple_(Jinan)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-luokou-yellow-river-railway-bridge-4629204",
+    "source": "generated",
+    "title": {
+      "en": "Luokou Yellow River Railway Bridge",
+      "fr": "Luokou Yellow River Railway Bridge",
+      "zh": "济南泺口黄河铁路大桥"
+    },
+    "summary": {
+      "fr": "Pont situé à Jinan.",
+      "en": "The Luokou Yellow River Railway Bridge is a railway bridge across the Yellow River in Jinan, Shandong, China, built in the early 20th century.",
+      "zh": "济南泺口黄河铁路大桥位于山东省济南市，是原津浦铁路和现邯济铁路跨越黄河的大桥，始建于1909年4月，1912年10月竣工，由德国奥格斯堡-纽伦堡机械制造股份有限公司古斯塔夫堡工厂承建，是当时全国孔径最大的铁路桥梁。"
+    },
+    "longDescription": {
+      "fr": "The Luokou Yellow River Railway Bridge is a railway bridge across the Yellow River in Jinan, Shandong, China, built in the early 20th century. The bridge represented a major engineering achievement that was unique in the region at the time. The bridge was of great strategic importance during the first half of the 20th century and was repeatedly damaged and repaired as a result.",
+      "en": "The Luokou Yellow River Railway Bridge is a railway bridge across the Yellow River in Jinan, Shandong, China, built in the early 20th century. The bridge represented a major engineering achievement that was unique in the region at the time. The bridge was of great strategic importance during the first half of the 20th century and was repeatedly damaged and repaired as a result.",
+      "zh": "济南泺口黄河铁路大桥位于山东省济南市，是原津浦铁路和现邯济铁路跨越黄河的大桥，始建于1909年4月，1912年10月竣工，由德国奥格斯堡-纽伦堡机械制造股份有限公司古斯塔夫堡工厂承建，是当时全国孔径最大的铁路桥梁。2013年被列为第七批全国重点文物保护单位。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.726582849,
+      "lng": 117.000629402
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Luokou_yellow_river_railway_bridge_south_shore_view_closeup_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Luokou_Yellow_River_Railway_Bridge",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hundred-flower-pond-5942212",
+    "source": "generated",
+    "title": {
+      "en": "Hundred Flower Pond",
+      "fr": "Hundred Flower Pond",
+      "zh": "百花洲 (济南)"
+    },
+    "summary": {
+      "fr": "Lac à Jinan.",
+      "en": "The Hundred Flower Pond is a small artificial lake in the historical center of the City of Jinan, Shandong Province, China. It is located east of the northern end of Qushuiting Street and south of Daming Lake Road.",
+      "zh": "百花洲，又名百花汀、百花池、小南湖，位于山东省济南市历下区，为大明湖畔的重要风景区。"
+    },
+    "longDescription": {
+      "fr": "The Hundred Flower Pond is a small artificial lake in the historical center of the City of Jinan, Shandong Province, China. It is located east of the northern end of Qushuiting Street and south of Daming Lake Road.",
+      "en": "The Hundred Flower Pond is a small artificial lake in the historical center of the City of Jinan, Shandong Province, China. It is located east of the northern end of Qushuiting Street and south of Daming Lake Road.",
+      "zh": "百花洲，又名百花汀、百花池、小南湖，位于山东省济南市历下区，为大明湖畔的重要风景区。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.67088889,
+      "lng": 117.01851944
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/%E8%80%81%E6%BF%9F%E5%8D%97%E5%9F%8E.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Hundred_Flower_Pond",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-spring-city-square-0379789",
+    "source": "generated",
+    "title": {
+      "en": "Spring City Square",
+      "fr": "Spring City Square",
+      "zh": "泉城广场"
+    },
+    "summary": {
+      "fr": "Site touristique à Jinan.",
+      "en": "The Quancheng (City of Springs) Square is a square in central Jinan, the capital of China's Shandong Province which is known as the \"City of Springs\".",
+      "zh": "泉城广场是位于中国山东省济南市市中心的大型公共广场。现已成为济南市的标志性建筑之一，广场中的大型雕塑「泉标」对泉城进行了抽象的诠释。"
+    },
+    "longDescription": {
+      "fr": "The Quancheng (City of Springs) Square is a square in central Jinan, the capital of China's Shandong Province which is known as the \"City of Springs\". The square has length of 790 metres (2,590 ft) and width of 280 metres (920 ft) which occupies about 220,000 square meters. The construction started on July 10, 1998, and finished on September 25, 1999. The square consists of Baotu Spring Square, Shandong Celebrities Memorial Hall, City of Springs Square, Binhe Square, Sofitel Silver Plaza, Lotus Musical Fountain, Four-Season Garden, Culture Gallery, Technology…",
+      "en": "The Quancheng (City of Springs) Square is a square in central Jinan, the capital of China's Shandong Province which is known as the \"City of Springs\". The square has length of 790 metres (2,590 ft) and width of 280 metres (920 ft) which occupies about 220,000 square meters. The construction started on July 10, 1998, and finished on September 25, 1999. The square consists of Baotu Spring Square, Shandong Celebrities Memorial Hall, City of Springs Square, Binhe Square, Sofitel Silver Plaza, Lotus Musical Fountain, Four-Season Garden, Culture Gallery, Technology…",
+      "zh": "泉城广场是位于中国山东省济南市市中心的大型公共广场。现已成为济南市的标志性建筑之一，广场中的大型雕塑「泉标」对泉城进行了抽象的诠释。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.661063888,
+      "lng": 117.015247222
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Spring_City_Square_20260422.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Spring_City_Square",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guangzhi-yuan-5613712",
+    "source": "generated",
+    "title": {
+      "en": "Guangzhi Yuan",
+      "fr": "Guangzhi Yuan",
+      "zh": "广智院"
+    },
+    "summary": {
+      "fr": "Musée à Jinan.",
+      "en": "The Guangzhi Yuan is a historical building in the City of Jinan, Shandong Province, China. In the early 20th century, it housed a museum that was the forerunner of the Shandong Provincial Museum.",
+      "zh": "广智院为基督教会英国浸礼会1905年至1952年在山东济南开办的一所著名的综合性博物馆，其旧址位于今济南广智院街146号，作为山东省科技文物保护中心使用。"
+    },
+    "longDescription": {
+      "fr": "The Guangzhi Yuan is a historical building in the City of Jinan, Shandong Province, China. In the early 20th century, it housed a museum that was the forerunner of the Shandong Provincial Museum. The Guangzhi Yuan is linked to Shandong's oldest museum, the Yidu Museum that was opened by the British Baptist missionary John Sutherland Whitewright in Qingzhou in 1887.",
+      "en": "The Guangzhi Yuan is a historical building in the City of Jinan, Shandong Province, China. In the early 20th century, it housed a museum that was the forerunner of the Shandong Provincial Museum. The Guangzhi Yuan is linked to Shandong's oldest museum, the Yidu Museum that was opened by the British Baptist missionary John Sutherland Whitewright in Qingzhou in 1887.",
+      "zh": "广智院为基督教会英国浸礼会1905年至1952年在山东济南开办的一所著名的综合性博物馆，其旧址位于今济南广智院街146号，作为山东省科技文物保护中心使用。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.65618056,
+      "lng": 117.01303056
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Guangzhi_Yuan_Jinan_2009_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Guangzhi_Yuan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinan-baihua-park-9519658",
+    "source": "generated",
+    "title": {
+      "en": "Jinan Baihua Park",
+      "fr": "Jinan Baihua Park",
+      "zh": "百花公园"
+    },
+    "summary": {
+      "fr": "Site touristique à Jinan.",
+      "en": "The Baihua Park is a public park in the City of Jinan, Shandong Province, China. The park covers an area of approximately 180,000 square meters, of which about 82% are covered with plantings.",
+      "zh": "济南景点"
+    },
+    "longDescription": {
+      "fr": "The Baihua Park is a public park in the City of Jinan, Shandong Province, China. The park covers an area of approximately 180,000 square meters, of which about 82% are covered with plantings. The main divisions of the park are: hundred flower spring viewing area (百花泉景区), landscape garden (山水园), peony garden (牡丹园), peony mountain (牡丹山), and aloe garden (芦花区).",
+      "en": "The Baihua Park is a public park in the City of Jinan, Shandong Province, China. The park covers an area of approximately 180,000 square meters, of which about 82% are covered with plantings. The main divisions of the park are: hundred flower spring viewing area (百花泉景区), landscape garden (山水园), peony garden (牡丹园), peony mountain (牡丹山), and aloe garden (芦花区).",
+      "zh": "The Baihua Park (Chinese: 济南市百花公园; pinyin: Jǐnán Shì Bǎihuā Gōngyuán; lit. 'Hundred Flower Park') is a public park in the City of Jinan, Shandong Province, China. The park covers an area of approximately 180,000 square meters, of which about 82% are covered with plantings. The main divisions of the park are: hundred…"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.6757733,
+      "lng": 117.0640421
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Baihuapark.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jinan_Baihua_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-north-mosque-of-jinan-1148191",
+    "source": "generated",
+    "title": {
+      "en": "North Mosque of Jinan",
+      "fr": "Grande mosquée du Nord de Jinan",
+      "zh": "济南清真北大寺"
+    },
+    "summary": {
+      "fr": "Mosquée située à Jinan, dans la province du Shandong, à Jinan.",
+      "en": "Mosque in Jinan, China.",
+      "zh": "济南清真北大寺为位于中国山东省济南市市中区回民小区内永长街上的一处清真寺建筑群，因别于位于同一条街的清真南大寺而名，始建于明弘治年间，清乾隆、嘉庆、道光、光绪和民国初年均有修扩。"
+    },
+    "longDescription": {
+      "fr": "济南清真北大寺为位于中国山东省济南市市中区回民小区内永长街上的一处清真寺建筑群，因别于位于同一条街的清真南大寺而名，始建于明弘治年间，清乾隆、嘉庆、道光、光绪和民国初年均有修扩。\n该寺建筑坐西向东，分为两进院落，中轴线上依次为影壁、大门、二门、大殿、望月楼和后配殿，一进院内设南北讲堂各三间，现分别作为阿訇室（其后跨院内设有沐浴室）和寺管委会办公室，二进院内设南北讲堂各五间和配房各两间，其中讲堂现分别作为接待室和教长室，配房现为阿訇居室。大殿前出卷棚顶抱厦（其中悬有李鸿章所书的“清真古教”匾额一方），纵深方向由前殿、中殿和后殿勾连搭组合而成，总面积约900平方米，以中殿顶端可登梯而上的亭阁式望月楼作为全殿中心。寺内后配殿现亦设有伊斯兰教职人员培训中心。",
+      "en": "济南清真北大寺为位于中国山东省济南市市中区回民小区内永长街上的一处清真寺建筑群，因别于位于同一条街的清真南大寺而名，始建于明弘治年间，清乾隆、嘉庆、道光、光绪和民国初年均有修扩。\n该寺建筑坐西向东，分为两进院落，中轴线上依次为影壁、大门、二门、大殿、望月楼和后配殿，一进院内设南北讲堂各三间，现分别作为阿訇室（其后跨院内设有沐浴室）和寺管委会办公室，二进院内设南北讲堂各五间和配房各两间，其中讲堂现分别作为接待室和教长室，配房现为阿訇居室。大殿前出卷棚顶抱厦（其中悬有李鸿章所书的“清真古教”匾额一方），纵深方向由前殿、中殿和后殿勾连搭组合而成，总面积约900平方米，以中殿顶端可登梯而上的亭阁式望月楼作为全殿中心。寺内后配殿现亦设有伊斯兰教职人员培训中心。",
+      "zh": "济南清真北大寺为位于中国山东省济南市市中区回民小区内永长街上的一处清真寺建筑群，因别于位于同一条街的清真南大寺而名，始建于明弘治年间，清乾隆、嘉庆、道光、光绪和民国初年均有修扩。\n该寺建筑坐西向东，分为两进院落，中轴线上依次为影壁、大门、二门、大殿、望月楼和后配殿，一进院内设南北讲堂各三间，现分别作为阿訇室（其后跨院内设有沐浴室）和寺管委会办公室，二进院内设南北讲堂各五间和配房各两间，其中讲堂现分别作为接待室和教长室，配房现为阿訇居室。大殿前出卷棚顶抱厦（其中悬有李鸿章所书的“清真古教”匾额一方），纵深方向由前殿、中殿和后殿勾连搭组合而成，总面积约900平方米，以中殿顶端可登梯而上的亭阁式望月楼作为全殿中心。寺内后配殿现亦设有伊斯兰…"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.66092778,
+      "lng": 117.00360556
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/The_North_Mosque_of_Jinan_2010-05.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%8D%97%E6%B8%85%E7%9C%9F%E5%8C%97%E5%A4%A7%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-modern-buildings-of-former-jiaoji-railway-jinan--5918408",
+    "source": "generated",
+    "title": {
+      "en": "Modern Buildings of Former Jiaoji Railway - Jinan Station",
+      "fr": "Modern Buildings of Former Jiaoji Railway - Jinan Station",
+      "zh": "胶济铁路济南车站旧址"
+    },
+    "summary": {
+      "fr": "Gare ferroviaire chinoise.",
+      "en": "Heritage site in Jinan.",
+      "zh": "胶济铁路济南车站旧址，位于山东省济南市天桥区车站街东侧，为欧式风格建筑。现时的站房大楼于1915年建成并投入使用。该建筑曾是胶济铁路济南站的站房和胶济铁路饭店的所在地，在济南站改造后成为了铁路部门的办公场所。"
+    },
+    "longDescription": {
+      "fr": "胶济铁路济南车站旧址，位于山东省济南市天桥区车站街东侧，为欧式风格建筑。现时的站房大楼于1915年建成并投入使用。该建筑曾是胶济铁路济南站的站房和胶济铁路饭店的所在地，在济南站改造后成为了铁路部门的办公场所。2013年，此建筑被列入全国重点文物保护单位，后成为胶济铁路博物馆的一部分。",
+      "en": "胶济铁路济南车站旧址，位于山东省济南市天桥区车站街东侧，为欧式风格建筑。现时的站房大楼于1915年建成并投入使用。该建筑曾是胶济铁路济南站的站房和胶济铁路饭店的所在地，在济南站改造后成为了铁路部门的办公场所。2013年，此建筑被列入全国重点文物保护单位，后成为胶济铁路博物馆的一部分。",
+      "zh": "胶济铁路济南车站旧址，位于山东省济南市天桥区车站街东侧，为欧式风格建筑。现时的站房大楼于1915年建成并投入使用。该建筑曾是胶济铁路济南站的站房和胶济铁路饭店的所在地，在济南站改造后成为了铁路部门的办公场所。2013年，此建筑被列入全国重点文物保护单位，后成为胶济铁路博物馆的一部分。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.66813,
+      "lng": 116.98607
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Former_Jinan_Railway_Station%2C_Jiaoji_Railway_Museum_20260503.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF%E6%B5%8E%E5%8D%97%E8%BD%A6%E7%AB%99%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-fohui-mountain-6734860",
+    "source": "generated",
+    "title": {
+      "en": "Fohui Mountain",
+      "fr": "Fohui Mountain",
+      "zh": "佛慧山"
+    },
+    "summary": {
+      "fr": "Sommet à Jinan.",
+      "en": "Mountain peak in Jinan.",
+      "zh": "佛慧山（又称大佛山，俗称大佛头）为位于中华人民共和国山东省济南市历下区千佛山南麓的一座山体公园，是济南千佛山风景名胜区核心景区的一部分。景区面积10.8公顷，主峰高460米，与千佛山隔空相对。"
+    },
+    "longDescription": {
+      "fr": "佛慧山（又称大佛山，俗称大佛头）为位于中华人民共和国山东省济南市历下区千佛山南麓的一座山体公园，是济南千佛山风景名胜区核心景区的一部分。景区面积10.8公顷，主峰高460米，与千佛山隔空相对。景区内包括山顶上的石佛及山脚下的开元寺遗址，后者为济南市文物保护单位及山东省文物保护单位。\n佛慧山是济南八景之一“佛山赏菊”的所在地。",
+      "en": "佛慧山（又称大佛山，俗称大佛头）为位于中华人民共和国山东省济南市历下区千佛山南麓的一座山体公园，是济南千佛山风景名胜区核心景区的一部分。景区面积10.8公顷，主峰高460米，与千佛山隔空相对。景区内包括山顶上的石佛及山脚下的开元寺遗址，后者为济南市文物保护单位及山东省文物保护单位。\n佛慧山是济南八景之一“佛山赏菊”的所在地。",
+      "zh": "佛慧山（又称大佛山，俗称大佛头）为位于中华人民共和国山东省济南市历下区千佛山南麓的一座山体公园，是济南千佛山风景名胜区核心景区的一部分。景区面积10.8公顷，主峰高460米，与千佛山隔空相对。景区内包括山顶上的石佛及山脚下的开元寺遗址，后者为济南市文物保护单位及山东省文物保护单位。\n佛慧山是济南八景之一“佛山赏菊”的所在地。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.635151,
+      "lng": 117.04172
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E4%BD%9B%E6%85%A7%E5%B1%B1%E5%85%A5%E5%8F%A3_20251108.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BD%9B%E6%85%A7%E5%B1%B1",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinan-museum-5951853",
+    "source": "generated",
+    "title": {
+      "en": "Jinan Museum",
+      "fr": "Jinan Museum",
+      "zh": "济南市博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Jinan.",
+      "en": "Museum in Jinan.",
+      "zh": "济南市博物馆是位于中国山东省济南市的一座地方综合性博物馆，国家一级博物馆，成立于1958年12月，主要担负济南市全市可移动文物的收藏保管、陈列宣传和科学研究工作。济南市博物馆属全额事业单位，隶属于济南市文化和旅游局。"
+    },
+    "longDescription": {
+      "fr": "济南市博物馆是位于中国山东省济南市的一座地方综合性博物馆，国家一级博物馆，成立于1958年12月，主要担负济南市全市可移动文物的收藏保管、陈列宣传和科学研究工作。济南市博物馆属全额事业单位，隶属于济南市文化和旅游局。",
+      "en": "济南市博物馆是位于中国山东省济南市的一座地方综合性博物馆，国家一级博物馆，成立于1958年12月，主要担负济南市全市可移动文物的收藏保管、陈列宣传和科学研究工作。济南市博物馆属全额事业单位，隶属于济南市文化和旅游局。",
+      "zh": "济南市博物馆是位于中国山东省济南市的一座地方综合性博物馆，国家一级博物馆，成立于1958年12月，主要担负济南市全市可移动文物的收藏保管、陈列宣传和科学研究工作。济南市博物馆属全额事业单位，隶属于济南市文化和旅游局。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.645135,
+      "lng": 117.026894
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Jinan_Municipal_Museum_%2810146176726%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%8D%97%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinan-han-meilin-art-museum-6683716",
+    "source": "generated",
+    "title": {
+      "en": "Jinan Han Meilin Art Museum",
+      "fr": "Jinan Han Meilin Art Museum",
+      "zh": "济南韩美林艺术馆"
+    },
+    "summary": {
+      "fr": "Musée à Jinan.",
+      "en": "Museum in Jinan.",
+      "zh": "济南韩美林艺术馆位于中华人民共和国山东省济南市历下区南门大街1号，为第五座韩美林艺术馆。其于2025年1月9日开馆。建筑面积约13300平方米，共设10个展厅。"
+    },
+    "longDescription": {
+      "fr": "济南韩美林艺术馆位于中华人民共和国山东省济南市历下区南门大街1号，为第五座韩美林艺术馆。其于2025年1月9日开馆。建筑面积约13300平方米，共设10个展厅。",
+      "en": "济南韩美林艺术馆位于中华人民共和国山东省济南市历下区南门大街1号，为第五座韩美林艺术馆。其于2025年1月9日开馆。建筑面积约13300平方米，共设10个展厅。",
+      "zh": "济南韩美林艺术馆位于中华人民共和国山东省济南市历下区南门大街1号，为第五座韩美林艺术馆。其于2025年1月9日开馆。建筑面积约13300平方米，共设10个展厅。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.660936,
+      "lng": 117.020246
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jinan_Han_Meilin_Art_Museum_20251016.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%8D%97%E9%9F%A9%E7%BE%8E%E6%9E%97%E8%89%BA%E6%9C%AF%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-memorial-hall-of-li-qingzhao-5223382",
+    "source": "generated",
+    "title": {
+      "en": "Memorial Hall of Li Qingzhao",
+      "fr": "Memorial Hall of Li Qingzhao",
+      "zh": "李清照纪念堂"
+    },
+    "summary": {
+      "fr": "Monument à Jinan.",
+      "en": "Monument in Jinan.",
+      "zh": "李清照纪念堂是中华人民共和国山东省济南市趵突泉公园内的一座纪念宋朝女词人李清照的纪念馆。"
+    },
+    "longDescription": {
+      "fr": "李清照纪念堂是中华人民共和国山东省济南市趵突泉公园内的一座纪念宋朝女词人李清照的纪念馆。",
+      "en": "李清照纪念堂是中华人民共和国山东省济南市趵突泉公园内的一座纪念宋朝女词人李清照的纪念馆。",
+      "zh": "李清照纪念堂是中华人民共和国山东省济南市趵突泉公园内的一座纪念宋朝女词人李清照的纪念馆。"
+    },
+    "citySlug": "jinan",
+    "district": {
+      "fr": "Jinan",
+      "en": "Jinan",
+      "zh": "济南"
+    },
+    "coordinates": {
+      "lat": 36.661422,
+      "lng": 117.010832
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Li_Qingzhao_Memorial.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%B8%85%E7%85%A7%E7%BA%AA%E5%BF%B5%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

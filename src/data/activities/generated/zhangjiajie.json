@@ -1,0 +1,403 @@
+[
+  {
+    "slug": "gen-wulingyuan-8536773",
+    "source": "generated",
+    "title": {
+      "en": "Wulingyuan",
+      "fr": "Wulingyuan",
+      "zh": "武陵源"
+    },
+    "summary": {
+      "fr": "Le Wulingyuan est une zone d'intérêt historique et paysager dans la province du Hunan en Chine, célèbre pour ses piliers de grès.",
+      "en": "Wulingyuan is a scenic and historical site in the Wulingyuan District of South Central China's Hunan Province.",
+      "zh": "武陵源风景名胜区，简称武陵源，地处湖南省西北部的武陵山脉中段桑植和慈利两县交界处，隶属张家界市。"
+    },
+    "longDescription": {
+      "fr": "Le Wulingyuan est une zone d'intérêt historique et paysager dans la province du Hunan en Chine, célèbre pour ses piliers de grès. Cette zone compte environ 3 100 piliers, dont certains atteignent plus de 200 m de hauteur.\nCe parc régional est situé dans le district de Wulingyuan de la ville de Zhangjiajie, à environ 270 km à l'est de la capitale de la province, Changsha. Ses coordonnées géographiques sont 29°16'-29°24'N, 110°22'-110°41'E.\nLa région a été ajoutée au patrimoine mondial de l'UNESCO en 1992.",
+      "en": "Wulingyuan is a scenic and historical site in the Wulingyuan District of South Central China's Hunan Province. It is noted for more than 3,000 quartzite sandstone pillars and peaks across most of the site, many over 200 metres (660 ft) in height, along with many ravines and gorges with picturesque streams, pools, lakes, rivers, and waterfalls. It features 40 caves, many with large calcite deposits and a natural bridge named Tianqiaoshengkong (meaning 'bridge across the sky'), which is one of the highest natural bridges in the world. The site also provides habitat for many vulnerable…",
+      "zh": "武陵源风景名胜区，简称武陵源，地处湖南省西北部的武陵山脉中段桑植和慈利两县交界处，隶属张家界市。武陵源由四大风景区组成，分别为张家界国家森林公园和张家界国家地质公园、索溪峪、天子山、杨家界三个自然保护区；总面积约391平方公里，核心景区面积超过250平方公里。武陵源具有比较原始的生态系统，有罕见的砂岩峰林地貌:丁工景观，有3000多座形状奇异的山峰、800多条溪涧，也有岩溶洞穴、瀑布群，并有天然森林，1980年代初被开辟为旅游景区，1988年被定为国家重点风景名胜区，并建立武陵源区政府。1992年12月，被联合国教科文组织作为自然遗产列入《世界遗产名录》。"
+    },
+    "citySlug": "zhangjiajie",
+    "district": {
+      "fr": "Zhangjiajie",
+      "en": "Zhangjiajie",
+      "zh": "张家界"
+    },
+    "coordinates": {
+      "lat": 29.3533076,
+      "lng": 110.4615438
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 74,
+    "badges": [
+      "unesco"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Wulingyuan_4.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Wulingyuan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tianmen-mountain-6159711",
+    "source": "generated",
+    "title": {
+      "en": "Tianmen Mountain",
+      "fr": "Mont Tianmen",
+      "zh": "天门山"
+    },
+    "summary": {
+      "fr": "Le mont Tianmen est une montagne du parc national du Mont Tianmen à Zhangjiajie, dans le Nord-Ouest de la province du Hunan en Chine.",
+      "en": "Tianmen Mountain is a mountain located within Tianmen Mountain National Park, Zhangjiajie, in the northwestern part of Hunan Province, China.",
+      "zh": "天门山（英語：Tianmen Mountain）坐落在中国湖南省张家界市永定区，因天门洞而得名，被稱为“湘西第一神山”、“武陵之魂”和“张家界之魂”。"
+    },
+    "longDescription": {
+      "fr": "Le mont Tianmen est une montagne du parc national du Mont Tianmen à Zhangjiajie, dans le Nord-Ouest de la province du Hunan en Chine.\nUn téléphérique a été construit par l'entreprise française Poma entre la proche station de chemin de fer de Zhangjiajie et le sommet de la montagne. Le téléphérique du mont Tianmen est réputé dans les guides touristiques comme le « plus long téléphérique de haute-montagne pour passagers du monde », avec 98 cabines et une longueur totale de 7 455 m et un dénivelé…",
+      "en": "Tianmen Mountain is a mountain located within Tianmen Mountain National Park, Zhangjiajie, in the northwestern part of Hunan Province, China.",
+      "zh": "天门山（英語：Tianmen Mountain）坐落在中国湖南省张家界市永定区，因天门洞而得名，被稱为“湘西第一神山”、“武陵之魂”和“张家界之魂”。"
+    },
+    "citySlug": "zhangjiajie",
+    "district": {
+      "fr": "Zhangjiajie",
+      "en": "Zhangjiajie",
+      "zh": "张家界"
+    },
+    "coordinates": {
+      "lat": 29.0498814,
+      "lng": 110.4788895
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Tian_Menshan_Mountain_10.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mont_Tianmen",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhangjiajie-national-forest-park-3895620",
+    "source": "generated",
+    "title": {
+      "en": "Zhangjiajie National Forest Park",
+      "fr": "Parc forestier national de Zhangjiajie",
+      "zh": "張家界國家森林公園"
+    },
+    "summary": {
+      "fr": "Le parc forestier national de Zhangjiajie est un parc forestier national situé dans la ville de Zhangjiajie, dans la province du Hunan, en Chine. C'est l'un des parcs nationaux de la région du Wulingyuan.",
+      "en": "Zhangjiajie National Forest Park is a national forest park located in Zhangjiajie, Hunan Province, China. It is one of several national parks within the Wulingyuan Scenic Area.",
+      "zh": "張家界國家森林公園是位于中华人民共和国湖南省张家界市的国家森林公园。它是武陵源風景名勝區内的几个国家公园之一。張家界國家森林公園面积一百三十平方公里，是中国第一个国家森林公园，建於1982年。"
+    },
+    "longDescription": {
+      "fr": "Le parc forestier national de Zhangjiajie est un parc forestier national situé dans la ville de Zhangjiajie, dans la province du Hunan, en Chine. C'est l'un des parcs nationaux de la région du Wulingyuan.\nL'ascenseur Bailong s'y trouve.\nCe parc a inspiré James Cameron pour son film Avatar.",
+      "en": "Zhangjiajie National Forest Park is a national forest park located in Zhangjiajie, Hunan Province, China. It is one of several national parks within the Wulingyuan Scenic Area.",
+      "zh": "張家界國家森林公園是位于中华人民共和国湖南省张家界市的国家森林公园。它是武陵源風景名勝區内的几个国家公园之一。張家界國家森林公園面积一百三十平方公里，是中国第一个国家森林公园，建於1982年。它地处武陵山中，有石峰2000多座，森林覆盖率达88％，四周山地环抱，气候暖湿。"
+    },
+    "citySlug": "zhangjiajie",
+    "district": {
+      "fr": "Zhangjiajie",
+      "en": "Zhangjiajie",
+      "zh": "张家界"
+    },
+    "coordinates": {
+      "lat": 29.3274,
+      "lng": 110.416
+    },
+    "category": "nature",
+    "subCategory": {
+      "fr": "Réserve naturelle",
+      "en": "Nature reserve",
+      "zh": "自然保护区"
+    },
+    "difficulty": "moderate",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 180,
+      "maxMinutes": 360
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Parc_forestier_national_de_Zhangjiajie",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tianmenshan-temple-6468460",
+    "source": "generated",
+    "title": {
+      "en": "Tianmenshan Temple",
+      "fr": "Tianmenshan Temple",
+      "zh": "天门山寺"
+    },
+    "summary": {
+      "fr": "Temple à Zhangjiajie.",
+      "en": "Tianmenshan Temple is a Buddhist temple located in Tianmen Mountain of Zhangjiajie, Hunan, China. The temple is built within grounds of some 20,000 square metres (220,000 sq ft) area.",
+      "zh": "天门山寺，位于湖南省张家界市天门山，始建于唐朝的灵泉院，属汉传佛教禅宗六祖惠能青源行思法脉，被誉为“湘西第一仙山神寺”。"
+    },
+    "longDescription": {
+      "fr": "Tianmenshan Temple is a Buddhist temple located in Tianmen Mountain of Zhangjiajie, Hunan, China. The temple is built within grounds of some 20,000 square metres (220,000 sq ft) area.",
+      "en": "Tianmenshan Temple is a Buddhist temple located in Tianmen Mountain of Zhangjiajie, Hunan, China. The temple is built within grounds of some 20,000 square metres (220,000 sq ft) area.",
+      "zh": "天门山寺，位于湖南省张家界市天门山，始建于唐朝的灵泉院，属汉传佛教禅宗六祖惠能青源行思法脉，被誉为“湘西第一仙山神寺”。"
+    },
+    "citySlug": "zhangjiajie",
+    "district": {
+      "fr": "Zhangjiajie",
+      "en": "Zhangjiajie",
+      "zh": "张家界"
+    },
+    "coordinates": {
+      "lat": 29.040726,
+      "lng": 110.4780173
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tian_Men_Shan_Temple_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tianmenshan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-puguang-temple-1089589",
+    "source": "generated",
+    "title": {
+      "en": "Puguang Temple",
+      "fr": "Puguang Temple",
+      "zh": "普光禅寺"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Zhangjiajie.",
+      "en": "Puguang Temple or Puguang Chan Temple is a Buddhist temple located in Yongding District of Zhangjiajie, Hunan, China.",
+      "zh": "普光禅寺坐落在中国湖南省张家界市永定区解放路，建于明永乐十一年（1413年），在其附近先后建有嵩梁书院、城隍庙、文庙、高贞观、武庙、牌坊等古建筑。1983年被列为第五批湖南省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "Puguang Temple or Puguang Chan Temple is a Buddhist temple located in Yongding District of Zhangjiajie, Hunan, China.",
+      "en": "Puguang Temple or Puguang Chan Temple is a Buddhist temple located in Yongding District of Zhangjiajie, Hunan, China.",
+      "zh": "普光禅寺坐落在中国湖南省张家界市永定区解放路，建于明永乐十一年（1413年），在其附近先后建有嵩梁书院、城隍庙、文庙、高贞观、武庙、牌坊等古建筑。1983年被列为第五批湖南省文物保护单位。2013年3月5日公布为第七批全国重点文物保护单位。"
+    },
+    "citySlug": "zhangjiajie",
+    "district": {
+      "fr": "Zhangjiajie",
+      "en": "Zhangjiajie",
+      "zh": "张家界"
+    },
+    "coordinates": {
+      "lat": 29.12818,
+      "lng": 110.48359
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Puguang_chansi_0184.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Puguang_Temple_(Zhangjiajie)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-baofeng-lake-4857450",
+    "source": "generated",
+    "title": {
+      "en": "Baofeng lake",
+      "fr": "Baofeng lake",
+      "zh": "宝峰湖"
+    },
+    "summary": {
+      "fr": "Lac à Zhangjiajie.",
+      "en": "Baofeng Lake, also spelled Baofeng Hu, is an artificial fresh-water lake in the Wulingyuan Scenic Area located on the south side of Suoxiyu Village, Wulingyuan District, Zhangjiajie City, Hunan, China.",
+      "zh": "中华人民共和国湖泊"
+    },
+    "longDescription": {
+      "fr": "Baofeng Lake, also spelled Baofeng Hu, is an artificial fresh-water lake in the Wulingyuan Scenic Area located on the south side of Suoxiyu Village, Wulingyuan District, Zhangjiajie City, Hunan, China. It was created in the 1970s.\nThe lake is an artificial reservoir that is created by blocking gorge and building dam, its average depth is 72 metres (236 ft), length is 2.5 kilometres (1.6 miles), and it is surrounded by forested stone peaks.\nBaofeng Lake is one of the filming locations for the TV series Journey to the West and Wulong Mountain Suppression of Bandits.",
+      "en": "Baofeng Lake, also spelled Baofeng Hu, is an artificial fresh-water lake in the Wulingyuan Scenic Area located on the south side of Suoxiyu Village, Wulingyuan District, Zhangjiajie City, Hunan, China. It was created in the 1970s.\nThe lake is an artificial reservoir that is created by blocking gorge and building dam, its average depth is 72 metres (236 ft), length is 2.5 kilometres (1.6 miles), and it is surrounded by forested stone peaks.\nBaofeng Lake is one of the filming locations for the TV series Journey to the West and Wulong Mountain Suppression of Bandits.",
+      "zh": "Baofeng Lake (Chinese: 宝峰湖), also spelled Baofeng Hu, is an artificial fresh-water lake in the Wulingyuan Scenic Area located on the south side of Suoxiyu Village, Wulingyuan District, Zhangjiajie City, Hunan, China. It was created in the 1970s.\nThe lake is an artificial reservoir that is created by blocking gorge and…"
+    },
+    "citySlug": "zhangjiajie",
+    "district": {
+      "fr": "Zhangjiajie",
+      "en": "Zhangjiajie",
+      "zh": "张家界"
+    },
+    "coordinates": {
+      "lat": 29.322527777,
+      "lng": 110.552805555
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E5%BC%A0%E5%AE%B6%E7%95%8C%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E5%AE%9D%E5%B3%B0%E6%B9%96_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Baofeng_Lake",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

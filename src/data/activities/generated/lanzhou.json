@@ -1,0 +1,734 @@
+[
+  {
+    "slug": "gen-zhongshan-bridge-3253546",
+    "source": "generated",
+    "title": {
+      "en": "Zhongshan Bridge",
+      "fr": "Zhongshan Bridge",
+      "zh": "中山桥"
+    },
+    "summary": {
+      "fr": "Pont ancien à Lanzhou.",
+      "en": "The Zhongshan Bridge is a steel truss bridge over the Yellow River in Lanzhou. Opened in 1909, it was the first permanent bridge over the Yellow River. The bridge is one of the most well-known landmarks of Lanzhou.",
+      "zh": "中山桥，旧名第一桥，又称兰州黄河铁桥，是位于中华人民共和国甘肃省兰州市城关区的一座钢桁架桥，坐落在白塔山下，横跨黄河两岸，是兰州市著名的旅游景点和地标之一。"
+    },
+    "longDescription": {
+      "fr": "The Zhongshan Bridge is a steel truss bridge over the Yellow River in Lanzhou. Opened in 1909, it was the first permanent bridge over the Yellow River. The bridge is one of the most well-known landmarks of Lanzhou. Construction of the bridge began in 1907 and the bridge was completed in 1909.",
+      "en": "The Zhongshan Bridge is a steel truss bridge over the Yellow River in Lanzhou. Opened in 1909, it was the first permanent bridge over the Yellow River. The bridge is one of the most well-known landmarks of Lanzhou. Construction of the bridge began in 1907 and the bridge was completed in 1909.",
+      "zh": "中山桥，旧名第一桥，又称兰州黄河铁桥，是位于中华人民共和国甘肃省兰州市城关区的一座钢桁架桥，坐落在白塔山下，横跨黄河两岸，是兰州市著名的旅游景点和地标之一。于清朝宣统元年七月初四（1909年8月19日）建成通行，成为兰州历史上第一座跨越黄河的永久性桥梁。\n大桥工程由清朝甘肃洋务总局与德商天津实业泰来洋行（Telge & Schroeter）于光绪三十二年九月十一（1906年10月28日）签订了包建合同，光绪三十四年四月初十（1908年5月9日）正式开工。中華民國17年(1928年)，为纪念孙中山先生，兰州黄河铁桥改名为“中山桥”。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.0648099,
+      "lng": 103.8145691
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Pont ancien",
+      "en": "Historic bridge",
+      "zh": "古桥"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Lanzhou_Zhongshan_Qiao_2013.12.28_17-26-24.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Zhongshan_Bridge",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-gansu-provincial-museum-5352719",
+    "source": "generated",
+    "title": {
+      "en": "Gansu Provincial Museum",
+      "fr": "Gansu Provincial Museum",
+      "zh": "甘肃省博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Lanzhou.",
+      "en": "The Gansu Provincial Museum is a museum in Lanzhou, China. Its collections include over 350,000 artefacts, in two main sections: history and natural science.",
+      "zh": "甘肃省博物馆（简称甘博）位于中华人民共和国甘肃省兰州市七里河区西津西路3号，是一座综合性地志博物馆，2012年11月被国家文物局核定为国家一级博物馆。"
+    },
+    "longDescription": {
+      "fr": "The Gansu Provincial Museum is a museum in Lanzhou, China. Its collections include over 350,000 artefacts, in two main sections: history and natural science. Since its foundation, the museum has held almost 300 exhibitions, and items from its collections have been exhibited worldwide. The museum was originally only for the history of Gansu itself, but was re-purposed in 1956 to be a natural history museum, after three years of renovations.",
+      "en": "The Gansu Provincial Museum is a museum in Lanzhou, China. Its collections include over 350,000 artefacts, in two main sections: history and natural science. Since its foundation, the museum has held almost 300 exhibitions, and items from its collections have been exhibited worldwide. The museum was originally only for the history of Gansu itself, but was re-purposed in 1956 to be a natural history museum, after three years of renovations.",
+      "zh": "甘肃省博物馆（简称甘博）位于中华人民共和国甘肃省兰州市七里河区西津西路3号，是一座综合性地志博物馆，2012年11月被国家文物局核定为国家一级博物馆。\n该馆历史可追溯到1939年组建的甘肃省科学教育馆，是中国西部地区最早成立的综合性地志博物馆之一。\n甘博拥有18个展厅，常设“甘肃彩陶”等5个常设主题展览，馆藏珍贵历史文物、自然标本共计35万余件，其中国宝级文物16件(组)，国家一级文物721件(组)，二级文物2637件(组)，三级文物48241件(组)，汇集了甘肃从远古时期到近现代的大量文化珍宝。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.0668147,
+      "lng": 103.7720067
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/New_Exhibition_Building_of_the_Gansu_Provincial_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Gansu_Provincial_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xiguan-mosque-6259936",
+    "source": "generated",
+    "title": {
+      "en": "Xiguan Mosque",
+      "fr": "Xiguan Mosque",
+      "zh": "西关清真寺"
+    },
+    "summary": {
+      "fr": "Bâtiment du Gansu, à Lanzhou.",
+      "en": "The Xiguan Mosque, also known as the West Cross Mosque Lanzhou, is a mosque in the Chengguan District of Lanzhou City, in the province of Gansu, China.",
+      "zh": "西关清真寺是一座清真寺，位于中国甘肃省兰州市城关区萃英门1号。"
+    },
+    "longDescription": {
+      "fr": "The Xiguan Mosque, also known as the West Cross Mosque Lanzhou, is a mosque in the Chengguan District of Lanzhou City, in the province of Gansu, China.",
+      "en": "The Xiguan Mosque, also known as the West Cross Mosque Lanzhou, is a mosque in the Chengguan District of Lanzhou City, in the province of Gansu, China.",
+      "zh": "西关清真寺是一座清真寺，位于中国甘肃省兰州市城关区萃英门1号。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.059961,
+      "lng": 103.8094881
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Night_View_of_the_Xiguan_Mosque%2C_Lanzhou%2C_China.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xiguan_Mosque",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dongfanghong-square-5609846",
+    "source": "generated",
+    "title": {
+      "en": "Dongfanghong Square",
+      "fr": "Dongfanghong Square",
+      "zh": "东方红广场"
+    },
+    "summary": {
+      "fr": "Site touristique à Lanzhou.",
+      "en": "Dongfanghong Square is a large square and park in Lanzhou, China. It is located centrally in the city. On the west side, a stadium is located and on the east side the Guofang Department Store mall is located.",
+      "zh": "东方红广场是兰州市的一处大型广场。它位于兰州市区的中心位置。西侧是体育场，东侧是国芳百货商场。"
+    },
+    "longDescription": {
+      "fr": "Dongfanghong Square is a large square and park in Lanzhou, China. It is located centrally in the city. On the west side, a stadium is located and on the east side the Guofang Department Store mall is located.\nThe square was given its current name 1968, with fountains and grass patches added in 1981.",
+      "en": "Dongfanghong Square is a large square and park in Lanzhou, China. It is located centrally in the city. On the west side, a stadium is located and on the east side the Guofang Department Store mall is located.\nThe square was given its current name 1968, with fountains and grass patches added in 1981.",
+      "zh": "东方红广场是兰州市的一处大型广场。它位于兰州市区的中心位置。西侧是体育场，东侧是国芳百货商场。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.05282,
+      "lng": 103.84055
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lanzhou_Dongfanghong_Square.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Dongfanghong_Square",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lanzhou-botanical-garden-5303467",
+    "source": "generated",
+    "title": {
+      "en": "Lanzhou Botanical Garden",
+      "fr": "Lanzhou Botanical Garden",
+      "zh": "兰州植物园"
+    },
+    "summary": {
+      "fr": "Jardin à Lanzhou.",
+      "en": "The Lanzhou Botanical Garden is a botanical garden located in north-western part of the city's Anning District, near the Science Park of Lanzhou Jiaotong University.",
+      "zh": "兰州园林"
+    },
+    "longDescription": {
+      "fr": "The Lanzhou Botanical Garden is a botanical garden located in north-western part of the city's Anning District, near the Science Park of Lanzhou Jiaotong University.",
+      "en": "The Lanzhou Botanical Garden is a botanical garden located in north-western part of the city's Anning District, near the Science Park of Lanzhou Jiaotong University.",
+      "zh": "The Lanzhou Botanical Garden (Chinese: 兰州植物园) is a botanical garden located in north-western part of the city's Anning District, near the Science Park of Lanzhou Jiaotong University."
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.1196523,
+      "lng": 103.7028868
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Jardin",
+      "en": "Garden",
+      "zh": "园林"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Lanzhou_Botanical_Garden_Pond.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Lanzhou_Botanical_Garden",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-baita-mountain-park-9963603",
+    "source": "generated",
+    "title": {
+      "en": "Baita Mountain Park",
+      "fr": "Baita Mountain Park",
+      "zh": "白塔山公园"
+    },
+    "summary": {
+      "fr": "Parc à Lanzhou.",
+      "en": "Park in Lanzhou.",
+      "zh": "白塔山公园，位于中华人民共和国甘肃省兰州市城关区黄河北岸的白塔山。"
+    },
+    "longDescription": {
+      "fr": "白塔山公园，位于中华人民共和国甘肃省兰州市城关区黄河北岸的白塔山。",
+      "en": "白塔山公园，位于中华人民共和国甘肃省兰州市城关区黄河北岸的白塔山。",
+      "zh": "白塔山公园，位于中华人民共和国甘肃省兰州市城关区黄河北岸的白塔山。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.0704023,
+      "lng": 103.8097387
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lanzhou_Ci%27en_Si_Ta_2013.12.29_10-49-12.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jintian-guan-1057509",
+    "source": "generated",
+    "title": {
+      "en": "Jintian Guan",
+      "fr": "Jintian Guan",
+      "zh": "金天观"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lanzhou.",
+      "en": "Heritage site in Lanzhou.",
+      "zh": "金天观位于中国甘肃省兰州市七里河区，现大部分场地被辟为兰州市工人文化宫。1984年被列为兰州市文物保护单位，1993年被列为甘肃省文物保护单位，2013年被列为第七批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "金天观位于中国甘肃省兰州市七里河区，现大部分场地被辟为兰州市工人文化宫。1984年被列为兰州市文物保护单位，1993年被列为甘肃省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n金天观始建于1400年，其位置在古兰州城的西门外、雷坛河西畔的坡地上，占地约20亩。建筑群原坐北朝南，因建设兰新铁路将山门由南侧移至北侧，形成坐南朝北的格局。",
+      "en": "金天观位于中国甘肃省兰州市七里河区，现大部分场地被辟为兰州市工人文化宫。1984年被列为兰州市文物保护单位，1993年被列为甘肃省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n金天观始建于1400年，其位置在古兰州城的西门外、雷坛河西畔的坡地上，占地约20亩。建筑群原坐北朝南，因建设兰新铁路将山门由南侧移至北侧，形成坐南朝北的格局。",
+      "zh": "金天观位于中国甘肃省兰州市七里河区，现大部分场地被辟为兰州市工人文化宫。1984年被列为兰州市文物保护单位，1993年被列为甘肃省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n金天观始建于1400年，其位置在古兰州城的西门外、雷坛河西畔的坡地上，占地约20亩。建筑群原坐北朝南，因建设兰新铁路将山门由南侧移至北侧，形成坐南朝北的格局。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.0600192,
+      "lng": 103.8037599
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Lanzhou_Jintian_Guan_2013.12.28_16-03-28.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%A4%A9%E8%A7%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lanzhou-fu-chenghuang-miao-0893615",
+    "source": "generated",
+    "title": {
+      "en": "Lanzhou Fu Chenghuang Miao",
+      "fr": "Lanzhou Fu Chenghuang Miao",
+      "zh": "兰州府城隍庙"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lanzhou.",
+      "en": "Heritage site in Lanzhou.",
+      "zh": "兰州府城隍庙位于中国甘肃省兰州市城关区张掖路中段，2013年被列为第七批全国重点文物保护单位。现已辟为兰州第一工人俱乐部。 兰州及周边地区如天水、青城等地供奉的城隍神是纪信。纪信是刘邦手下的大将。"
+    },
+    "longDescription": {
+      "fr": "兰州府城隍庙位于中国甘肃省兰州市城关区张掖路中段，2013年被列为第七批全国重点文物保护单位。现已辟为兰州第一工人俱乐部。\n兰州及周边地区如天水、青城等地供奉的城隍神是纪信。纪信是刘邦手下的大将。",
+      "en": "兰州府城隍庙位于中国甘肃省兰州市城关区张掖路中段，2013年被列为第七批全国重点文物保护单位。现已辟为兰州第一工人俱乐部。\n兰州及周边地区如天水、青城等地供奉的城隍神是纪信。纪信是刘邦手下的大将。",
+      "zh": "兰州府城隍庙位于中国甘肃省兰州市城关区张掖路中段，2013年被列为第七批全国重点文物保护单位。现已辟为兰州第一工人俱乐部。\n兰州及周边地区如天水、青城等地供奉的城隍神是纪信。纪信是刘邦手下的大将。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.06130302,
+      "lng": 103.820157032
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lanzhou_Fu_Chenghuang_Miao_2013.12.29_11-19-25.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lanzhou-chanyuan-0893624",
+    "source": "generated",
+    "title": {
+      "en": "Lanzhou Chanyuan",
+      "fr": "Lanzhou Chanyuan",
+      "zh": "兰州禅院"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lanzhou.",
+      "en": "Heritage site in Lanzhou.",
+      "zh": "兰州禅院，位于中国甘肃省兰州市城关区，又名文殊院，现为藏传佛教寺院。2003年被列为甘肃省文物保护单位。\n兰州禅院现有山门、前殿、正殿等建筑。"
+    },
+    "longDescription": {
+      "fr": "兰州禅院，位于中国甘肃省兰州市城关区，又名文殊院，现为藏传佛教寺院。2003年被列为甘肃省文物保护单位。\n兰州禅院现有山门、前殿、正殿等建筑。",
+      "en": "兰州禅院，位于中国甘肃省兰州市城关区，又名文殊院，现为藏传佛教寺院。2003年被列为甘肃省文物保护单位。\n兰州禅院现有山门、前殿、正殿等建筑。",
+      "zh": "兰州禅院，位于中国甘肃省兰州市城关区，又名文殊院，现为藏传佛教寺院。2003年被列为甘肃省文物保护单位。\n兰州禅院现有山门、前殿、正殿等建筑。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.061130944,
+      "lng": 103.82654513
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lanzhou_Chanyuan_2013.12.29_11-46-44.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E7%A6%85%E9%99%A2",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lanzhou-office-of-the-eighth-route-army-7488967",
+    "source": "generated",
+    "title": {
+      "en": "Lanzhou Office of the Eighth Route Army",
+      "fr": "Lanzhou Office of the Eighth Route Army",
+      "zh": "八路军兰州办事处旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lanzhou.",
+      "en": "Heritage site in Lanzhou.",
+      "zh": "八路军兰州办事处旧址位于中国甘肃省兰州市城关区，现拥有两处旧址，一处位于酒泉路314号，另一处位于甘南路700号，两处相距约220米。1937～1943年间八路军在此设立办事处。"
+    },
+    "longDescription": {
+      "fr": "八路军兰州办事处旧址位于中国甘肃省兰州市城关区，现拥有两处旧址，一处位于酒泉路314号，另一处位于甘南路700号，两处相距约220米。1937～1943年间八路军在此设立办事处。2013年被列为第七批全国重点文物保护单位。现已辟为八路军兰州办事处纪念馆。",
+      "en": "八路军兰州办事处旧址位于中国甘肃省兰州市城关区，现拥有两处旧址，一处位于酒泉路314号，另一处位于甘南路700号，两处相距约220米。1937～1943年间八路军在此设立办事处。2013年被列为第七批全国重点文物保护单位。现已辟为八路军兰州办事处纪念馆。",
+      "zh": "八路军兰州办事处旧址位于中国甘肃省兰州市城关区，现拥有两处旧址，一处位于酒泉路314号，另一处位于甘南路700号，两处相距约220米。1937～1943年间八路军在此设立办事处。2013年被列为第七批全国重点文物保护单位。现已辟为八路军兰州办事处纪念馆。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.05055556,
+      "lng": 103.82388889
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lanzhou_Balujun_Banshichu_Jiuzhi_2013.12.29_12-58-20.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%AB%E8%B7%AF%E5%86%9B%E5%85%B0%E5%B7%9E%E5%8A%9E%E4%BA%8B%E5%A4%84%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lanzhou-confucian-temple-0893616",
+    "source": "generated",
+    "title": {
+      "en": "Lanzhou Confucian Temple",
+      "fr": "Lanzhou Confucian Temple",
+      "zh": "兰州府文庙"
+    },
+    "summary": {
+      "fr": "Temple à Lanzhou.",
+      "en": "Temple in Lanzhou.",
+      "zh": "兰州府文庙是清代甘肃省兰州府的府学文庙，原址在今兰州市第二中学，占地面积约两万平方米。现仅存大成殿，是甘肃省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "兰州府文庙是清代甘肃省兰州府的府学文庙，原址在今兰州市第二中学，占地面积约两万平方米。现仅存大成殿，是甘肃省文物保护单位。",
+      "en": "兰州府文庙是清代甘肃省兰州府的府学文庙，原址在今兰州市第二中学，占地面积约两万平方米。现仅存大成殿，是甘肃省文物保护单位。",
+      "zh": "兰州府文庙是清代甘肃省兰州府的府学文庙，原址在今兰州市第二中学，占地面积约两万平方米。现仅存大成殿，是甘肃省文物保护单位。"
+    },
+    "citySlug": "lanzhou",
+    "district": {
+      "fr": "Lanzhou",
+      "en": "Lanzhou",
+      "zh": "兰州"
+    },
+    "coordinates": {
+      "lat": 36.056623563,
+      "lng": 103.824808062
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lanzhou_Fu_Wenmiao_2013.12.29_12-21-37.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E6%96%87%E5%BA%99",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

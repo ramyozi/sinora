@@ -7,11 +7,15 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Ajouté
 
+- Activités : plus de 2 100 activités dans les 52 villes, contre 265 dans 4 villes. Le pipeline OpenStreetMap, Wikidata, Wikipedia tourne pour toutes les villes, avec Wikidata comme seconde source (sites protégés, musées, temples), car OpenStreetMap relie rarement ses lieux chinois à Wikidata : Chongqing passe de 0 à 49 activités, Tianjin de 0 à 91.
+- Activités : la liste est filtrée et paginée par le serveur, tous les filtres et la recherche sont dans l'adresse. La page passe d'environ 1,2 Mo à 70 ko compressés, et un lien partagé garde ses filtres.
 - Événements : les grandes fêtes du calendrier chinois (Nouvel An, Lanternes, Qingming, Bateaux-dragons, Qixi, Mi-automne, Double Neuf) sont déclinées dans chacune des 52 villes, avec leurs dates de 2026 à 2028 et une photo de la fête. Elles apparaissent sur la page ville, avec le filtre ville et dans le carnet, mais pas dans la vue nationale. Les 20 villes qui n'avaient aucun événement en comptent désormais au moins cinq.
 - Événements : quand des filtres ne laissent qu'un ou deux résultats (une ville sur un mois précis, par exemple), la liste propose sous les cartes d'élargir la période, le rayon ou la ville, avec le nombre d'événements de chaque piste. Jusqu'ici, ces pistes n'apparaissaient que pour une liste vide.
 
 ### Corrigé
 
+- Activités : chaque lieu appartient à la ville la plus proche (Macao et Zhuhai partageaient les mêmes 120 lieux, Foshan reprenait Guangzhou), les types de lieux ne restent plus en anglais (« city gate », « place of worship »), aucun résumé français n'est en anglais ou en chinois, et les lieux reliés par erreur à la fiche d'une personne (photo portrait) sont écartés.
+- Activités : l'ancienne adresse d'un lieu revenu avec un autre identifiant redirige vers sa fiche actuelle.
 - Villes : Chongqing et Tianjin étaient placées à 41 et 26 km de leur centre-ville (le barycentre de la municipalité). Elles sont recentrées sur Yuzhong et Heping, ce qui corrige la carte, les distances entre villes et la recherche de lieux autour de la ville.
 - Événements : filtré sur une ville, le compteur en tête de page compte les événements de cette ville et non plus ceux de toute la Chine.
 

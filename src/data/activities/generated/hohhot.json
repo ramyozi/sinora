@@ -1,0 +1,870 @@
+[
+  {
+    "slug": "gen-zhaojun-tomb-6224632",
+    "source": "generated",
+    "title": {
+      "en": "Zhaojun Tomb",
+      "fr": "Tombe de Zhaojun",
+      "zh": "昭君墓"
+    },
+    "summary": {
+      "fr": "La tombe de Zhaojun est un parc situé au sud du district de Yuquan, à 9 km au sud du centre de Hohhot, capitale de la Région autonome de Mongolie-Intérieure, en Chine. Elle est la sépulture de Wang Zhaojun (née en 50 av.",
+      "en": "The Zhaojun Tomb, located by the Da Hi River nine kilometers south of Hohhot, Inner Mongolia, is said to be the resting place of Wang Zhaojun, a commoner woman from the Han dynasty who married a Xiongnu Chanyu, nomadic chieftain from the steppes. The tomb is also referred to by its Mongolian name, Temür Urkhu, meaning \"Iron Wall\".",
+      "zh": "昭君墓，又称青冢，位于内蒙古自治区呼和浩特市玉泉区南郊大黑河南岸，是王昭君的墓葬。蒙古语称“特木尔乌尔虎”，意为“铁垒”；相传秋季附近草木皆枯黄，唯昭君墓草色青翠，故又称“青冢”。"
+    },
+    "longDescription": {
+      "fr": "La tombe de Zhaojun est un parc situé au sud du district de Yuquan, à 9 km au sud du centre de Hohhot, capitale de la Région autonome de Mongolie-Intérieure, en Chine. Elle est la sépulture de Wang Zhaojun (née en 50 av. J.-C.), l'épouse de Hu Hanye, chanyu des Xiongnu.",
+      "en": "The Zhaojun Tomb, located by the Da Hi River nine kilometers south of Hohhot, Inner Mongolia, is said to be the resting place of Wang Zhaojun, a commoner woman from the Han dynasty who married a Xiongnu Chanyu, nomadic chieftain from the steppes. The tomb is also referred to by its Mongolian name, Temür Urkhu, meaning \"Iron Wall\". Another nickname, \"Green Mound\", refers to a legend that in autumn, when grass and trees wither, those plants on the cemetery mound continue to prosper.\nThe tomb, one of the major attractions in the…",
+      "zh": "昭君墓，又称青冢，位于内蒙古自治区呼和浩特市玉泉区南郊大黑河南岸，是王昭君的墓葬。蒙古语称“特木尔乌尔虎”，意为“铁垒”；相传秋季附近草木皆枯黄，唯昭君墓草色青翠，故又称“青冢”。\n除呼和浩特的昭君墓外，根据地方文献及民间传说，在内蒙古、山西、山东、河北等地另有十余处昭君墓。呼和浩特的昭君墓真伪虽无定论，但因其记载最早、历代文人墨客多有吟咏之作，故最具影响力。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.7085642,
+      "lng": 111.6764649
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Statue_at_the_Wang_Zhaojun_Tomb.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Tombe_de_Zhaojun",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-great-mosque-of-hohhot-1281714",
+    "source": "generated",
+    "title": {
+      "en": "Great Mosque of Hohhot",
+      "fr": "Grande mosquée de Hohhot",
+      "zh": "呼和浩特清真大寺"
+    },
+    "summary": {
+      "fr": "Mosquée de la ville de Hohhot, dans la région autonome de Mongolie-Intérieure, à Hohhot.",
+      "en": "The Great Mosque of Hohhot is a mosque in Huimin District, Hohhot, in the Inner Mongolia autonomous region of China. It is the oldest and largest mosque in Inner Mongolia.",
+      "zh": "呼和浩特清真大寺，位于内蒙古自治区呼和浩特市回民区，是一座清真寺。"
+    },
+    "longDescription": {
+      "fr": "La Grande mosquée de Hohhot est une mosquée située dans le district de Huimin à Hohhot, capitale de la Région autonome de Mongolie-Intérieure, en République populaire de Chine. Elle est classée depuis 2013 au catalogue des Sites historiques et culturels majeurs protégés au niveau national de Chine. C'est la plus vieille et la plus grande mosquée de Mongolie-Intérieure.",
+      "en": "The Great Mosque of Hohhot is a mosque in Huimin District, Hohhot, in the Inner Mongolia autonomous region of China. It is the oldest and largest mosque in Inner Mongolia.",
+      "zh": "呼和浩特清真大寺，位于内蒙古自治区呼和浩特市回民区，是一座清真寺。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.8085636,
+      "lng": 111.649064
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Hohhot.Batiment_principal.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Grande_mosqu%C3%A9e_de_Hohhot",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dazhao-temple-1281717",
+    "source": "generated",
+    "title": {
+      "en": "Dazhao Temple",
+      "fr": "Temple Dazhao",
+      "zh": "大召"
+    },
+    "summary": {
+      "fr": "Le temple Dazhao est un temple bouddhique mongol, de l'école Gelug du bouddhisme tibétain (Bouddhisme vajrayāna), situé dans l'ancien quartier de Hohhot, capitale de Mongolie-Intérieure, en République populaire de Chine.",
+      "en": "Dazhao Temple, also known as the Hongci or Wuliang Temple and as the Ih Juu (Mongolian: ᠶᠡᠬᠡᠵᠤᠤ Yeke Juu, SASM/GNC Ih Jûû, \"Great Temple\"), is a Tibetan Buddhist monastery of the Gelugpa order in the city of Hohhot in Inner Mongolia in North China. It is the oldest and largest temple in the city and is located West of Danan Street in the Yuquan District.",
+      "zh": "大召（蒙古語：ᠶᠡᠬᠡ ᠵᠤᠤ，西里尔字母：Их Зуу），称“伊克召”意为“大廟”，其中“召”為藏語“寺廟”之意。位于中华人民共和国内蒙古自治区呼和浩特市玉泉区大召前街，是一座藏傳佛教格鲁派寺院。"
+    },
+    "longDescription": {
+      "fr": "Le temple Dazhao est un temple bouddhique mongol, de l'école Gelug du bouddhisme tibétain (Bouddhisme vajrayāna), situé dans l'ancien quartier de Hohhot, capitale de Mongolie-Intérieure, en République populaire de Chine.",
+      "en": "Dazhao Temple, also known as the Hongci or Wuliang Temple and as the Ih Juu (Mongolian: ᠶᠡᠬᠡᠵᠤᠤ Yeke Juu, SASM/GNC Ih Jûû, \"Great Temple\"), is a Tibetan Buddhist monastery of the Gelugpa order in the city of Hohhot in Inner Mongolia in North China. It is the oldest and largest temple in the city and is located West of Danan Street in the Yuquan District.\nIn 1557, when the Tümed Mongol leader Altan Khan began its construction, it was the first building of Hohhot; the rest of the city subsequently growing around it. The temple is said to have been completed in 1579 during the Ming dynasty.",
+      "zh": "大召（蒙古語：ᠶᠡᠬᠡ ᠵᠤᠤ，西里尔字母：Их Зуу），称“伊克召”意为“大廟”，其中“召”為藏語“寺廟”之意。位于中华人民共和国内蒙古自治区呼和浩特市玉泉区大召前街，是一座藏傳佛教格鲁派寺院。大召居于明清时期呼和浩特地区“七大召”之首。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.7987492,
+      "lng": 111.6470661
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Da_Zhao_Temple_in_Hohhot3.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_Dazhao",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suiyuan-governor-1281743",
+    "source": "generated",
+    "title": {
+      "en": "Suiyuan Governor",
+      "fr": "Demeure du gouverneur général de Suiyuan",
+      "zh": "绥远城将军衙署"
+    },
+    "summary": {
+      "fr": "Siège du gouvernement de l'ancienne province de Suiyuan, dans l'actuelle Hohhot.",
+      "en": "The Residence of the General is the largest and best-preserved general office in China of the highest ranking frontier garrison in Qing Dynasty.",
+      "zh": "绥远城将军衙署，位于中国内蒙古自治区首府呼和浩特市新城区，是清朝绥远城驻防军事首领绥远城将军的府衙。现为国家二级博物馆。"
+    },
+    "longDescription": {
+      "fr": "The Residence of the General is the largest and best-preserved general office in China of the highest ranking frontier garrison in Qing Dynasty. It was set up by the Qing Dynasty to enhance the stability of the northwest frontier, prevent the Junggar Division of Mongolia from invading the northwest frontier of the Qing Dynasty again, and protect the subjects. It is an important part of the Eight Banners garrison system. Since it was the residence of the garrison generals in Suiyuan City, it is called the General's Bureau, which has a history of more than 270 years and…",
+      "en": "The Residence of the General is the largest and best-preserved general office in China of the highest ranking frontier garrison in Qing Dynasty. It was set up by the Qing Dynasty to enhance the stability of the northwest frontier, prevent the Junggar Division of Mongolia from invading the northwest frontier of the Qing Dynasty again, and protect the subjects. It is an important part of the Eight Banners garrison system. Since it was the residence of the garrison generals in Suiyuan City, it is called the General's Bureau, which has a history of more than 270 years and…",
+      "zh": "绥远城将军衙署，位于中国内蒙古自治区首府呼和浩特市新城区，是清朝绥远城驻防军事首领绥远城将军的府衙。现为国家二级博物馆。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.8250621,
+      "lng": 111.6800682
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Suiyuan_Governor_5.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Demeure_du_gouverneur_g%C3%A9n%C3%A9ral_de_Suiyuan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-five-pagoda-temple-of-hohhot-2160404",
+    "source": "generated",
+    "title": {
+      "en": "Five Pagoda Temple of Hohhot",
+      "fr": "Temple des cinq pagodes de Hohhot",
+      "zh": "慈灯寺塔"
+    },
+    "summary": {
+      "fr": "Le temple des cinq pagodes de Hohhot est un monastère du bouddhisme tibéto-mongol situé dans la ville de Hohhot en Mongolie-Intérieure en république populaire de Chine. Le monastère a été construit de 1727 à 1732.",
+      "en": "The Five Pagoda Temple, also known as the \"Precious Pagoda of the Buddhist Relics of the Diamond Throne\", is a Buddhist temple in the city of Hohhot in Inner Mongolia in north-west China.",
+      "zh": "慈灯寺，俗称“五塔寺”，位于内蒙古自治区呼和浩特市玉泉区东南部的五塔寺后街，是一座藏传佛教格鲁派寺院。"
+    },
+    "longDescription": {
+      "fr": "Le temple des cinq pagodes de Hohhot est un monastère du bouddhisme tibéto-mongol situé dans la ville de Hohhot en Mongolie-Intérieure en république populaire de Chine. Le monastère a été construit de 1727 à 1732. En 1732, lorsque le stupa fut achevé, la cour mandchoue de la dynastie Qing octroya au monastère le titre mongol de Gegen nigülesügei süme.\nLe stupa surmonté de cinq tours est une…",
+      "en": "The Five Pagoda Temple, also known as the \"Precious Pagoda of the Buddhist Relics of the Diamond Throne\", is a Buddhist temple in the city of Hohhot in Inner Mongolia in north-west China. It is located in the older part of the city in the vicinity of Qingcheng Park.\nThe construction of the pagoda by the Mongol monk Yangcarci began in 1727 and was completed in 1732.\nThe stupa, which is situated at the northernmost part of the temple complex, is surmounted by five pagodas and has 1,563 images of…",
+      "zh": "慈灯寺，俗称“五塔寺”，位于内蒙古自治区呼和浩特市玉泉区东南部的五塔寺后街，是一座藏传佛教格鲁派寺院。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.7983458,
+      "lng": 111.6575519
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Five_Pagoda_Temple%2C_Huhhot%2C_Inner_Mongolia.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_des_cinq_pagodes_de_Hohhot",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-residence-of-gurun-princess-kejing-1046616",
+    "source": "generated",
+    "title": {
+      "en": "Residence of Gurun Princess Kejing",
+      "fr": "Résidence de la princesse Gurun Kejing",
+      "zh": "和硕恪靖公主府"
+    },
+    "summary": {
+      "fr": "La Résidence de la princesse Gurun Kejing est une maison à cour carrée de la Dynastie Qing en Mongolie-Intérieure en Chine. Actuellement, ce lieu abrite le Musée municipal d'Hohhot.",
+      "en": "The Residence of Gurun Princess Kejing is a Qing dynasty courtyard house in Inner Mongolia, China. It currently houses the Hohhot Municipal Museum.",
+      "zh": "和硕恪靖公主府，又称固伦恪靖公主府，位于中华人民共和国内蒙古自治区呼和浩特市新城区，是清代康熙帝的第六个女儿，人称“四公主”的固伦恪靖公主的府第。1990年，公主府被辟为呼和浩特博物馆。呼和浩特博物馆现为国家二级博物馆。"
+    },
+    "longDescription": {
+      "fr": "La Résidence de la princesse Gurun Kejing est une maison à cour carrée de la Dynastie Qing en Mongolie-Intérieure en Chine. Actuellement, ce lieu abrite le Musée municipal d'Hohhot. Ce lieu est inscrit dans les Sites historiques et culturels majeurs protégés au niveau national.",
+      "en": "The Residence of Gurun Princess Kejing is a Qing dynasty courtyard house in Inner Mongolia, China. It currently houses the Hohhot Municipal Museum. It is listed as a Major Historical and Cultural Site Protected at the National Level.",
+      "zh": "和硕恪靖公主府，又称固伦恪靖公主府，位于中华人民共和国内蒙古自治区呼和浩特市新城区，是清代康熙帝的第六个女儿，人称“四公主”的固伦恪靖公主的府第。1990年，公主府被辟为呼和浩特博物馆。呼和浩特博物馆现为国家二级博物馆。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.8373243,
+      "lng": 111.6475427
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gongzhufu1.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/R%C3%A9sidence_de_la_princesse_Gurun_Kejing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-inner-mongolia-museum-3410768",
+    "source": "generated",
+    "title": {
+      "en": "Inner Mongolia Museum",
+      "fr": "Musée de Mongolie-Intérieure",
+      "zh": "内蒙古博物院"
+    },
+    "summary": {
+      "fr": "Le musée de Mongolie-Intérieure est un musée situé à Hohhot, capitale de la région autonome de Mongolie-Intérieure, en République populaire de Chine.",
+      "en": "The Inner Mongolia Museum is a regional museum in the city of Hohhot in Inner Mongolia, in north China.",
+      "zh": "内蒙古博物院，旧名内蒙古博物馆，位于中华人民共和国内蒙古自治区呼和浩特市赛罕区中专路街道新华东街76号，与内蒙古乌兰恰特大剧院毗邻。"
+    },
+    "longDescription": {
+      "fr": "Le musée de Mongolie-Intérieure est un musée situé à Hohhot, capitale de la région autonome de Mongolie-Intérieure, en République populaire de Chine.\nIl comporte les sections suivantes : Archéologie\nMinéraux\nConquête spatiale\nHistoire de la Mongolie-Intérieure\nArts et coutumes de Mongolie\nExpositions temporaires d'art\nEspace pour les enfants.",
+      "en": "The Inner Mongolia Museum is a regional museum in the city of Hohhot in Inner Mongolia, in north China.",
+      "zh": "内蒙古博物院，旧名内蒙古博物馆，位于中华人民共和国内蒙古自治区呼和浩特市赛罕区中专路街道新华东街76号，与内蒙古乌兰恰特大剧院毗邻。馆舍主体建筑面积5万余平方米，由陈列展厅区、文物库房区、观众服务区、业务科研区及多功能厅等各部分组成。\n博物院是内蒙古最大以及最重要的博物馆机构，兼具历史和自然博物馆的职能。院内收藏有古生物化石、历史文物、民族民俗文物15万余件组，其中珍贵文物5600余件套，国家一级文物650件套。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.840080555,
+      "lng": 111.758072222
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Inner_Mongolia_Museum.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_Mongolie-Int%C3%A9rieure",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wanbu-huayanjing-pagoda-2547801",
+    "source": "generated",
+    "title": {
+      "en": "Wanbu Huayanjing Pagoda",
+      "fr": "Pagode Wanbu-Huayanjing",
+      "zh": "万部华严经塔"
+    },
+    "summary": {
+      "fr": "Bâtiment de pagode Wanbu-Huayanjing, à Hohhot.",
+      "en": "Wanbu Huayanjing Pagoda, commonly referred to as Baita or White Pagoda is a large pagoda located in Saihan District, Hohhot, Inner Mongolia, China.",
+      "zh": "万部华严经塔，蒙古语名“查干·索布尔嘎”（蒙古語：ᠴᠠᠭᠠᠨᠰᠤᠪᠤᠷᠭ᠎ᠠ），位于中华人民共和国内蒙古自治区呼和浩特市赛罕区巴彦街道白塔村，因塔身曾通体被刷为白色而俗称为“白塔”。"
+    },
+    "longDescription": {
+      "fr": "Wanbu Huayanjing Pagoda, commonly referred to as Baita or White Pagoda is a large pagoda located in Saihan District, Hohhot, Inner Mongolia, China.\nBuilt during the Liao dynasty, the tower is octagonal in shape and contains 7 floors, and was an important feature of the city of Fengzhou. In the late Yuan dynasty the city was destroyed and the tower was badly damaged, though it has since been repaired to its original state.\nIn 1982, it was listed as a protected cultural site at the national level, the highest level of protection awarded…",
+      "en": "Wanbu Huayanjing Pagoda, commonly referred to as Baita or White Pagoda is a large pagoda located in Saihan District, Hohhot, Inner Mongolia, China.\nBuilt during the Liao dynasty, the tower is octagonal in shape and contains 7 floors, and was an important feature of the city of Fengzhou. In the late Yuan dynasty the city was destroyed and the tower was badly damaged, though it has since been repaired to its original state.\nIn 1982, it was listed as a protected cultural site at the national level, the highest level of protection awarded…",
+      "zh": "万部华严经塔，蒙古语名“查干·索布尔嘎”（蒙古語：ᠴᠠᠭᠠᠨᠰᠤᠪᠤᠷᠭ᠎ᠠ），位于中华人民共和国内蒙古自治区呼和浩特市赛罕区巴彦街道白塔村，因塔身曾通体被刷为白色而俗称为“白塔”。该塔为八角形塔，塔身共有7层，第七层有通道通至塔顶。该塔始建于辽代中晚期，但具体时间不详。该塔曾为丰州古城当中的重要建筑物，元代末年，丰州古城毁于战火，该塔也受到严重损坏，塔刹和塔顶完全损毁。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.836915243,
+      "lng": 111.879882419
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%942021_%282%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pagode_Wanbu-Huayanjing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qingcheng-park-5410780",
+    "source": "generated",
+    "title": {
+      "en": "Qingcheng Park",
+      "fr": "Qingcheng Park",
+      "zh": "青城公园"
+    },
+    "summary": {
+      "fr": "Parc à Hohhot.",
+      "en": "Qingcheng Park, formerly People's Park, is an urban public park in central Hohhot, the capital of Inner Mongolia Autonomous Region in North China.",
+      "zh": "青城公园，原名龙泉公园、人民公园，位于中华人民共和国内蒙古自治区呼和浩特市回民区内的一座市政公园，以中山西路和体育场路为界，占地面积44.82公顷 ，是呼和浩特市的主要旅游景点之一。"
+    },
+    "longDescription": {
+      "fr": "Qingcheng Park, formerly People's Park, is an urban public park in central Hohhot, the capital of Inner Mongolia Autonomous Region in North China. It is bounded by West Zhongshan Road and Tiyuchang Road, and covers an area of 48 hectares (120 acres). It is one of the major tourist sites in Hohhot.",
+      "en": "Qingcheng Park, formerly People's Park, is an urban public park in central Hohhot, the capital of Inner Mongolia Autonomous Region in North China. It is bounded by West Zhongshan Road and Tiyuchang Road, and covers an area of 48 hectares (120 acres). It is one of the major tourist sites in Hohhot.",
+      "zh": "青城公园，原名龙泉公园、人民公园，位于中华人民共和国内蒙古自治区呼和浩特市回民区内的一座市政公园，以中山西路和体育场路为界，占地面积44.82公顷 ，是呼和浩特市的主要旅游景点之一。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.8062726,
+      "lng": 111.6600902
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Qingcheng_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Qingcheng_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shiretu-juu-1281718",
+    "source": "generated",
+    "title": {
+      "en": "Shiretu Juu",
+      "fr": "Shiretu Juu",
+      "zh": "席力圖召"
+    },
+    "summary": {
+      "fr": "Bâtiment à Hohhot.",
+      "en": "The Xilitu Zhao, also known as Shiretu Juu or by formal Chinese name Yanshou Temple (延壽寺) is an ancient Tibetan Buddhist monastery of the Gelugpa sect in Hohhot, the capital of Inner Mongolia, China.",
+      "zh": "席力圖召（蒙古語：ᠰᠢᠷᠡᠭᠡᠲᠦ ᠵᠤᠤ，汉语拼音字母：Xireet Jûû），位于内蒙古自治区呼和浩特市玉泉区石头巷，是一座藏传佛教格鲁派寺院。席力圖召是呼和浩特市的“七大召”之一。"
+    },
+    "longDescription": {
+      "fr": "The Xilitu Zhao, also known as Shiretu Juu or by formal Chinese name Yanshou Temple (延壽寺) is an ancient Tibetan Buddhist monastery of the Gelugpa sect in Hohhot, the capital of Inner Mongolia, China. The original temple was built in 1585, but was later destroyed by fire and rebuilt in the 19th century. It is located East of Dana Street in the Yuquan District, just across the road from the Da Zhao Temple.\nThe monastery which covers an area of 13,160 square meters is a distinct blend of Han and Tibetan architecture, reflecting its intercultural…",
+      "en": "The Xilitu Zhao, also known as Shiretu Juu or by formal Chinese name Yanshou Temple (延壽寺) is an ancient Tibetan Buddhist monastery of the Gelugpa sect in Hohhot, the capital of Inner Mongolia, China. The original temple was built in 1585, but was later destroyed by fire and rebuilt in the 19th century. It is located East of Dana Street in the Yuquan District, just across the road from the Da Zhao Temple.\nThe monastery which covers an area of 13,160 square meters is a distinct blend of Han and Tibetan architecture, reflecting its intercultural…",
+      "zh": "席力圖召（蒙古語：ᠰᠢᠷᠡᠭᠡᠲᠦ ᠵᠤᠤ，汉语拼音字母：Xireet Jûû），位于内蒙古自治区呼和浩特市玉泉区石头巷，是一座藏传佛教格鲁派寺院。席力圖召是呼和浩特市的“七大召”之一。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.7998555,
+      "lng": 111.6494086
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%B8%AD%E5%8A%9B%E5%9B%BE%E5%8F%AC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xilitu_Zhao",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wusutu-zhao-monastery-9492445",
+    "source": "generated",
+    "title": {
+      "en": "Wusutu Zhao Monastery",
+      "fr": "Wusutu Zhao Monastery",
+      "zh": "乌素图召"
+    },
+    "summary": {
+      "fr": "Bâtiment de Hohhot, à Hohhot.",
+      "en": "Wusutu Zhao is a Tibetan Buddhist monastery in the city of Hohhot in Inner Mongolia in northern China. Built in 1606 the predominantly Mongol styled architecture includes some Chinese and Tibetan features.",
+      "zh": "乌素图召（蒙古語：ᠤᠰᠤᠲᠤ ᠵᠤᠤ，汉语拼音字母：Ûst Jûû），位于内蒙古自治区呼和浩特市回民区，是一座藏传佛教格鲁派寺院。乌素图召是呼和浩特地区的“八小召”之一。"
+    },
+    "longDescription": {
+      "fr": "Wusutu Zhao is a Tibetan Buddhist monastery in the city of Hohhot in Inner Mongolia in northern China.\nBuilt in 1606 the predominantly Mongol styled architecture includes some Chinese and Tibetan features. Inside the monastery there are Ming dynasty murals on display as well as intricate woodcarvings with imperial dragon motifs.\nThe name Wusutu means \"near to water\" in Mongolian.",
+      "en": "Wusutu Zhao is a Tibetan Buddhist monastery in the city of Hohhot in Inner Mongolia in northern China.\nBuilt in 1606 the predominantly Mongol styled architecture includes some Chinese and Tibetan features. Inside the monastery there are Ming dynasty murals on display as well as intricate woodcarvings with imperial dragon motifs.\nThe name Wusutu means \"near to water\" in Mongolian.",
+      "zh": "乌素图召（蒙古語：ᠤᠰᠤᠲᠤ ᠵᠤᠤ，汉语拼音字母：Ûst Jûû），位于内蒙古自治区呼和浩特市回民区，是一座藏传佛教格鲁派寺院。乌素图召是呼和浩特地区的“八小召”之一。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.8270303,
+      "lng": 111.5594016
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Wusutu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Wusutu_Zhao_Monastery",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-cathedral-of-the-sacred-heart-of-jesus-hohhot-1045531",
+    "source": "generated",
+    "title": {
+      "en": "Cathedral of the Sacred Heart of Jesus, Hohhot",
+      "fr": "Cathedral of the Sacred Heart of Jesus, Hohhot",
+      "zh": "呼和浩特天主教堂"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Hohhot.",
+      "en": "The Sacred Heart Cathedral is a Catholic cathedral in Hohhot, Inner Mongolia, China. It is the seat of the bishop of the Roman Catholic Archdiocese of Suiyuan.",
+      "zh": "呼和浩特耶稣圣心主教座堂是天主教绥远总教区的主教座堂，位于内蒙古自治区呼和浩特市回民区。 呼和浩特天主教堂建于1922-1924年，罗马式建筑风格，红色外墙，门窗为半圆拱形，十字平面。钟楼高30米。"
+    },
+    "longDescription": {
+      "fr": "The Sacred Heart Cathedral is a Catholic cathedral in Hohhot, Inner Mongolia, China. It is the seat of the bishop of the Roman Catholic Archdiocese of Suiyuan. The construction of the cathedral began in 1922 and it became the cathedral of the diocese in 1924. Currently, it is a Major Cultural Heritage Site under National-Level Protection in China.",
+      "en": "The Sacred Heart Cathedral is a Catholic cathedral in Hohhot, Inner Mongolia, China. It is the seat of the bishop of the Roman Catholic Archdiocese of Suiyuan. The construction of the cathedral began in 1922 and it became the cathedral of the diocese in 1924. Currently, it is a Major Cultural Heritage Site under National-Level Protection in China.",
+      "zh": "呼和浩特耶稣圣心主教座堂是天主教绥远总教区的主教座堂，位于内蒙古自治区呼和浩特市回民区。\n呼和浩特天主教堂建于1922-1924年，罗马式建筑风格，红色外墙，门窗为半圆拱形，十字平面。钟楼高30米。\n2006年9月4日，呼和浩特天主教堂公布为第四批内蒙古自治区文物保护单位。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.8106779,
+      "lng": 111.6467547
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E5%A4%A9%E4%B8%BB%E5%A0%82%E6%AD%A3%E9%9D%A2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral,_Hohhot",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suiyuan-city-5899086",
+    "source": "generated",
+    "title": {
+      "en": "Suiyuan City",
+      "fr": "Suiyuan City",
+      "zh": "绥远城"
+    },
+    "summary": {
+      "fr": "Bâtiment à Hohhot.",
+      "en": "Building in Hohhot.",
+      "zh": "绥远城（滿語：ᡤᠣᡵᠣᡴᡳᠪᡝ ᡝᠯᡥᡝᠣᠪᡠᡥᠠᡥᠣᡨᠣᠨ，羅馬化：goroki be elhe obuha hoton），俗称“满城”、“新城”，是清朝设置的一座八旗驻防城。"
+    },
+    "longDescription": {
+      "fr": "绥远城（滿語：ᡤᠣᡵᠣᡴᡳᠪᡝ ᡝᠯᡥᡝᠣᠪᡠᡥᠠᡥᠣᡨᠣᠨ，羅馬化：goroki be elhe obuha hoton），俗称“满城”、“新城”，是清朝设置的一座八旗驻防城。原址位于綏遠城廳，在绥远城的基础上，形成了如今內蒙古自治區呼和浩特市的新城区。",
+      "en": "绥远城（滿語：ᡤᠣᡵᠣᡴᡳᠪᡝ ᡝᠯᡥᡝᠣᠪᡠᡥᠠᡥᠣᡨᠣᠨ，羅馬化：goroki be elhe obuha hoton），俗称“满城”、“新城”，是清朝设置的一座八旗驻防城。原址位于綏遠城廳，在绥远城的基础上，形成了如今內蒙古自治區呼和浩特市的新城区。",
+      "zh": "绥远城（滿語：ᡤᠣᡵᠣᡴᡳᠪᡝ ᡝᠯᡥᡝᠣᠪᡠᡥᠠᡥᠣᡨᠣᠨ，羅馬化：goroki be elhe obuha hoton），俗称“满城”、“新城”，是清朝设置的一座八旗驻防城。原址位于綏遠城廳，在绥远城的基础上，形成了如今內蒙古自治區呼和浩特市的新城区。"
+    },
+    "citySlug": "hohhot",
+    "district": {
+      "fr": "Hohhot",
+      "en": "Hohhot",
+      "zh": "呼和浩特"
+    },
+    "coordinates": {
+      "lat": 40.82471,
+      "lng": 111.68023
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Suiyuan_Wall.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%BB%A5%E8%BF%9C%E5%9F%8E",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

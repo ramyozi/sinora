@@ -1,0 +1,466 @@
+[
+  {
+    "slug": "gen-longzhong-scenic-spot-1979921",
+    "source": "generated",
+    "title": {
+      "en": "Longzhong Scenic Spot",
+      "fr": "Longzhong Scenic Spot",
+      "zh": "隆中"
+    },
+    "summary": {
+      "fr": "Site touristique à Xiangyang.",
+      "en": "Longzhong is a scenic area with total area of 209 square kilometres (81 sq mi) located approximately 13 kilometres (8.1 mi) away from Xiangyang, Hubei, China.",
+      "zh": "襄阳“古隆中”是位于中华人民共和国湖北省襄阳市的一处明清古建筑遗产，于1996年11月20日被中华人民共和国国务院列入第四批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "Longzhong is a scenic area with total area of 209 square kilometres (81 sq mi) located approximately 13 kilometres (8.1 mi) away from Xiangyang, Hubei, China. It is known as the former home of the Three Kingdoms-era strategist Zhuge Liang.",
+      "en": "Longzhong is a scenic area with total area of 209 square kilometres (81 sq mi) located approximately 13 kilometres (8.1 mi) away from Xiangyang, Hubei, China. It is known as the former home of the Three Kingdoms-era strategist Zhuge Liang.",
+      "zh": "襄阳“古隆中”是位于中华人民共和国湖北省襄阳市的一处明清古建筑遗产，于1996年11月20日被中华人民共和国国务院列入第四批全国重点文物保护单位。\n1956年11月15日，以“隆中諸葛亮故居”的名义被湖北省人民委员会列为第一批湖北省文物保护单位。"
+    },
+    "citySlug": "xiangyang",
+    "district": {
+      "fr": "襄城区",
+      "en": "襄城区",
+      "zh": "襄城区"
+    },
+    "coordinates": {
+      "lat": 31.9968729,
+      "lng": 112.0215407
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E6%B9%96%E5%8C%97_%E8%A5%84%E9%98%B3%E5%B8%82_%E9%9A%86%E4%B8%AD%E6%99%AF%E5%8C%BA_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Longzhong",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-screen-wall-of-xiangyang-king-s-palace-0079175",
+    "source": "generated",
+    "title": {
+      "en": "Screen Wall of Xiangyang King's Palace",
+      "fr": "Screen Wall of Xiangyang King's Palace",
+      "zh": "襄阳王府绿影壁"
+    },
+    "summary": {
+      "fr": "Édifice historique à Xiangyang.",
+      "en": "Historic building in Xiangyang.",
+      "zh": "襄阳王府绿影壁为位于中华人民共和国湖北省襄阳市襄城区的襄阳王府内的全国重点文物保护单位。该影壁作为襄阳王府的一部分修建于正统十年（1438年），至崇祯十四年（1641年）襄阳王府被焚毁，仅余此影壁。"
+    },
+    "longDescription": {
+      "fr": "襄阳王府绿影壁为位于中华人民共和国湖北省襄阳市襄城区的襄阳王府内的全国重点文物保护单位。该影壁作为襄阳王府的一部分修建于正统十年（1438年），至崇祯十四年（1641年）襄阳王府被焚毁，仅余此影壁。该影壁因壁身以绿矾镶嵌而成，故通体呈墨绿色。其通长25.12米，厚1.6米，最高处6.6米，为中国现存最大的石雕龙壁。",
+      "en": "襄阳王府绿影壁为位于中华人民共和国湖北省襄阳市襄城区的襄阳王府内的全国重点文物保护单位。该影壁作为襄阳王府的一部分修建于正统十年（1438年），至崇祯十四年（1641年）襄阳王府被焚毁，仅余此影壁。该影壁因壁身以绿矾镶嵌而成，故通体呈墨绿色。其通长25.12米，厚1.6米，最高处6.6米，为中国现存最大的石雕龙壁。",
+      "zh": "襄阳王府绿影壁为位于中华人民共和国湖北省襄阳市襄城区的襄阳王府内的全国重点文物保护单位。该影壁作为襄阳王府的一部分修建于正统十年（1438年），至崇祯十四年（1641年）襄阳王府被焚毁，仅余此影壁。该影壁因壁身以绿矾镶嵌而成，故通体呈墨绿色。其通长25.12米，厚1.6米，最高处6.6米，为中国现存最大的石雕龙壁。"
+    },
+    "citySlug": "xiangyang",
+    "district": {
+      "fr": "Xiangyang",
+      "en": "Xiangyang",
+      "zh": "襄阳"
+    },
+    "coordinates": {
+      "lat": 32.0154936,
+      "lng": 112.1520891
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Xiangyang_Wangfu_Yingbi_2013.08.23_13-20-43.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%84%E9%98%B3%E7%8E%8B%E5%BA%9C%E7%BB%BF%E5%BD%B1%E5%A3%81",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-duobao-pagoda-of-the-guangde-temple-1744027",
+    "source": "generated",
+    "title": {
+      "en": "Duobao Pagoda of the Guangde Temple",
+      "fr": "Duobao Pagoda of the Guangde Temple",
+      "zh": "广德寺多宝塔"
+    },
+    "summary": {
+      "fr": "Pagode à Xiangyang.",
+      "en": "Pagoda in Xiangyang.",
+      "zh": "广德寺，原名云居寺，位于湖北省襄阳市襄城区，是湖北省佛教十方丛林。寺内广德寺多宝塔是全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "广德寺，原名云居寺，位于湖北省襄阳市襄城区，是湖北省佛教十方丛林。寺内广德寺多宝塔是全国重点文物保护单位。",
+      "en": "广德寺，原名云居寺，位于湖北省襄阳市襄城区，是湖北省佛教十方丛林。寺内广德寺多宝塔是全国重点文物保护单位。",
+      "zh": "广德寺，原名云居寺，位于湖北省襄阳市襄城区，是湖北省佛教十方丛林。寺内广德寺多宝塔是全国重点文物保护单位。"
+    },
+    "citySlug": "xiangyang",
+    "district": {
+      "fr": "Xiangyang",
+      "en": "Xiangyang",
+      "zh": "襄阳"
+    },
+    "coordinates": {
+      "lat": 32.0105369,
+      "lng": 112.0356524
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Pagode",
+      "en": "Pagoda",
+      "zh": "宝塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Xiangyang%20Guangde%20Si%202013.08.23%2011-05-51.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Xiangyang%20Guangde%20Si%202013.08.23%2011-05-51.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xijia-pond-0581081",
+    "source": "generated",
+    "title": {
+      "en": "Xijia Pond",
+      "fr": "Xijia Pond",
+      "zh": "习家池"
+    },
+    "summary": {
+      "fr": "Site touristique à Xiangyang.",
+      "en": "Attraction in Xiangyang.",
+      "zh": "习家池位于湖北省襄阳市，建于东汉，是习郁的私家园林。习郁後人、東晉史家習鑿齒亦曾在此隱居。歷代以來有不少文人至习家池遊覽，西晉鎮南將軍山簡時常到习家池飲酒，醉後自呼「高陽酒陡」，因此习家池又稱為「高陽池」。"
+    },
+    "longDescription": {
+      "fr": "习家池位于湖北省襄阳市，建于东汉，是习郁的私家园林。习郁後人、東晉史家習鑿齒亦曾在此隱居。歷代以來有不少文人至习家池遊覽，西晉鎮南將軍山簡時常到习家池飲酒，醉後自呼「高陽酒陡」，因此习家池又稱為「高陽池」。\n是中国现存最早的园林建筑之一。",
+      "en": "习家池位于湖北省襄阳市，建于东汉，是习郁的私家园林。习郁後人、東晉史家習鑿齒亦曾在此隱居。歷代以來有不少文人至习家池遊覽，西晉鎮南將軍山簡時常到习家池飲酒，醉後自呼「高陽酒陡」，因此习家池又稱為「高陽池」。\n是中国现存最早的园林建筑之一。",
+      "zh": "习家池位于湖北省襄阳市，建于东汉，是习郁的私家园林。习郁後人、東晉史家習鑿齒亦曾在此隱居。歷代以來有不少文人至习家池遊覽，西晉鎮南將軍山簡時常到习家池飲酒，醉後自呼「高陽酒陡」，因此习家池又稱為「高陽池」。\n是中国现存最早的园林建筑之一。"
+    },
+    "citySlug": "xiangyang",
+    "district": {
+      "fr": "襄城区",
+      "en": "襄城区",
+      "zh": "襄城区"
+    },
+    "coordinates": {
+      "lat": 31.9841279,
+      "lng": 112.1592299
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/20250525_Xijia_Chi.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B9%A0%E5%AE%B6%E6%B1%A0",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-city-wall-of-xiangyang-5920362",
+    "source": "generated",
+    "title": {
+      "en": "City Wall of Xiangyang",
+      "fr": "City Wall of Xiangyang",
+      "zh": "襄阳城"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Xiangyang.",
+      "en": "Heritage site in Xiangyang.",
+      "zh": "襄阳城位于湖北省西北部的襄阳市、汉水中游南岸。三面环水，一面靠山，城高池深，易守难攻，被誉为“铁打的襄阳”和“华夏第一城池”，故为历代兵家所看重。"
+    },
+    "longDescription": {
+      "fr": "襄阳城位于湖北省西北部的襄阳市、汉水中游南岸。三面环水，一面靠山，城高池深，易守难攻，被誉为“铁打的襄阳”和“华夏第一城池”，故为历代兵家所看重。2001年，襄阳城墙被中华人民共和国国务院公布为第五批全国重点文物保护单位之一。",
+      "en": "襄阳城位于湖北省西北部的襄阳市、汉水中游南岸。三面环水，一面靠山，城高池深，易守难攻，被誉为“铁打的襄阳”和“华夏第一城池”，故为历代兵家所看重。2001年，襄阳城墙被中华人民共和国国务院公布为第五批全国重点文物保护单位之一。",
+      "zh": "襄阳城位于湖北省西北部的襄阳市、汉水中游南岸。三面环水，一面靠山，城高池深，易守难攻，被誉为“铁打的襄阳”和“华夏第一城池”，故为历代兵家所看重。2001年，襄阳城墙被中华人民共和国国务院公布为第五批全国重点文物保护单位之一。"
+    },
+    "citySlug": "xiangyang",
+    "district": {
+      "fr": "Xiangyang",
+      "en": "Xiangyang",
+      "zh": "襄阳"
+    },
+    "coordinates": {
+      "lat": 32.025138,
+      "lng": 112.141631
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Xiangyang_City_Wall_06.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%84%E9%98%B3%E5%9F%8E",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-migong-temple-7004560",
+    "source": "generated",
+    "title": {
+      "en": "Migong Temple",
+      "fr": "Migong Temple",
+      "zh": "米公祠"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Xiangyang.",
+      "en": "Heritage site in Xiangyang.",
+      "zh": "米公祠位于中国湖北省襄阳市樊城区沿江路，是纪念北宋书法家、鉴赏家米芾的祠堂，是全国重点文物保护单位。 米公祠原称米家庵，始建于元，扩建于明，清康熙年间重建，并改庵为祠。"
+    },
+    "longDescription": {
+      "fr": "米公祠位于中国湖北省襄阳市樊城区沿江路，是纪念北宋书法家、鉴赏家米芾的祠堂，是全国重点文物保护单位。\n米公祠原称米家庵，始建于元，扩建于明，清康熙年间重建，并改庵为祠。祠坐北朝南，占地16000平方米，中轴对称，四进院落。祠内有拜殿、宝晋斋、仰高堂等纪念性建筑。",
+      "en": "米公祠位于中国湖北省襄阳市樊城区沿江路，是纪念北宋书法家、鉴赏家米芾的祠堂，是全国重点文物保护单位。\n米公祠原称米家庵，始建于元，扩建于明，清康熙年间重建，并改庵为祠。祠坐北朝南，占地16000平方米，中轴对称，四进院落。祠内有拜殿、宝晋斋、仰高堂等纪念性建筑。",
+      "zh": "米公祠位于中国湖北省襄阳市樊城区沿江路，是纪念北宋书法家、鉴赏家米芾的祠堂，是全国重点文物保护单位。\n米公祠原称米家庵，始建于元，扩建于明，清康熙年间重建，并改庵为祠。祠坐北朝南，占地16000平方米，中轴对称，四进院落。祠内有拜殿、宝晋斋、仰高堂等纪念性建筑。"
+    },
+    "citySlug": "xiangyang",
+    "district": {
+      "fr": "Xiangyang",
+      "en": "Xiangyang",
+      "zh": "襄阳"
+    },
+    "coordinates": {
+      "lat": 32.03166667,
+      "lng": 112.13861111
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/20260905_Mi_Gong_Temple_03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%85%AC%E7%A5%A0",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guangde-temple-476545",
+    "source": "generated",
+    "title": {
+      "en": "Guangde Temple",
+      "fr": "Guangde Temple",
+      "zh": "襄阳广德寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Xiangyang.",
+      "en": "Building in Guangde Temple, China.",
+      "zh": "广德寺，原名云居寺，位于湖北省襄阳市襄城区，是湖北省佛教十方丛林。寺内广德寺多宝塔是全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "广德寺，原名云居寺，位于湖北省襄阳市襄城区，是湖北省佛教十方丛林。寺内广德寺多宝塔是全国重点文物保护单位。",
+      "en": "广德寺，原名云居寺，位于湖北省襄阳市襄城区，是湖北省佛教十方丛林。寺内广德寺多宝塔是全国重点文物保护单位。",
+      "zh": "广德寺，原名云居寺，位于湖北省襄阳市襄城区，是湖北省佛教十方丛林。寺内广德寺多宝塔是全国重点文物保护单位。"
+    },
+    "citySlug": "xiangyang",
+    "district": {
+      "fr": "Xiangyang",
+      "en": "Xiangyang",
+      "zh": "襄阳"
+    },
+    "coordinates": {
+      "lat": 32.01055556,
+      "lng": 112.03555556
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Xiangyang%20Guangde%20Si%202013.08.23%2011-27-14.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Xiangyang%20Guangde%20Si%202013.08.23%2011-27-14.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

@@ -9,6 +9,17 @@ import {
   getAllActivities,
   sortByEditorialScore,
 } from "@/data/activities";
+import type { Activity } from "@/data/activities/types";
+import {
+  applyFilters,
+  sortActivities,
+  type ActivitySort,
+} from "@/data/activities/filters";
+import {
+  filtersFromParams,
+  getterFromSearchParams,
+} from "@/data/activities/url-state";
+import { clampPage, pageSlice } from "@/lib/pagination";
 import { getWikiLeadImage, imageFromUrl } from "@/lib/api/providers/wiki-image";
 import { Container } from "@/components/ui/container";
 import {
@@ -31,9 +42,16 @@ export async function generateMetadata({
   });
 }
 
-// Page exploration des activites : hero + explorateur filtrable. Les images
-// sont pre-fetchees cote serveur (Wikipedia) et passees a l'explorateur, qui
-// gere ensuite tout le filtrage cote client.
+const PAGE_SIZE = 24;
+const ACTIVITY_SORTS: ActivitySort[] = [
+  "editorial",
+  "rating",
+  "duration",
+  "budget",
+];
+
+// Page exploration des activites : hero + explorateur filtrable. Les filtres
+// sont lus dans l'URL ; la page filtre et pagine, l'explorateur affiche.
 export default async function ActivitiesPage({
   params,
   searchParams,
@@ -46,16 +64,31 @@ export default async function ActivitiesPage({
   // titre SEO et le hero "Activites a {ville}".
   const citySlug = typeof sp.city === "string" ? sp.city : null;
 
-  // Activites triees par score editorial : la grille s'ouvre sur les
-  // meilleures experiences.
-  const ranked = sortByEditorialScore(getAllActivities());
+  // Filtrage, tri et pagination côté serveur : plus de 2 000 activités, le
+  // navigateur ne reçoit que les 24 de la page affichée (et leurs images).
+  const all = getAllActivities();
+  const ranked = sortByEditorialScore(all);
+  const filters = filtersFromParams(getterFromSearchParams(sp));
+  const sortParam = typeof sp.sort === "string" ? sp.sort : null;
+  const sort: ActivitySort = ACTIVITY_SORTS.includes(sortParam as ActivitySort)
+    ? (sortParam as ActivitySort)
+    : "editorial";
+  const filtered = applyFilters(ranked, filters);
+  const results =
+    sort === "editorial" ? filtered : sortActivities(filtered, sort);
+  const totalPages = Math.ceil(results.length / PAGE_SIZE);
+  const page = clampPage(
+    typeof sp.page === "string" ? sp.page : null,
+    totalPages,
+  );
+  const visible = pageSlice(results, page, PAGE_SIZE);
 
-  // Resolution des images de couverture :
+  // Images de couverture de la page seulement :
   // - tier generated : URL deja resolue par le pipeline (coverImageUrl)
   // - tier curated : image en tete d'article Wikipedia, fetchee ici
   // L'echec retombe silencieusement sur le degrade de categorie de la carte.
   const images = await Promise.all(
-    ranked.map(async (activity) => {
+    visible.map(async (activity) => {
       if (activity.coverImageUrl) {
         return imageFromUrl(
           activity.coverImageUrl,
@@ -69,15 +102,20 @@ export default async function ActivitiesPage({
     }),
   );
 
-  const entries: ActivityEntry[] = ranked.map((activity, i) => ({
-    activity,
-    image: images[i] ?? null,
-    score: computeEditorialScore(activity),
-  }));
+  // Les cartes n'ont pas besoin de la description longue.
+  const entries: ActivityEntry[] = visible.map((activity, i) => {
+    const card: Activity = { ...activity };
+    delete card.longDescription;
+    return {
+      activity: card,
+      image: images[i] ?? null,
+      score: computeEditorialScore(activity),
+    };
+  });
 
   // Villes representees dans le dataset, pour le filtre par ville.
   const allCities = getAllCities();
-  const presentCitySlugs = new Set(ranked.map((a) => a.citySlug));
+  const presentCitySlugs = new Set(all.map((a) => a.citySlug));
   const cities = allCities
     .filter((c) => presentCitySlugs.has(c.slug))
     .map((c) => ({ slug: c.slug, name: c.name[locale] }))
@@ -95,7 +133,7 @@ export default async function ActivitiesPage({
     <Container className="py-6 sm:py-14">
       <header className="max-w-2xl">
         <span className="border-border bg-surface text-muted inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium">
-          {entries.length} {dict.activities.countLabel}
+          {all.length} {dict.activities.countLabel}
         </span>
         <h1 className="text-foreground mt-3 text-3xl font-semibold tracking-tight text-balance sm:mt-4 sm:text-5xl">
           {heroTitle}
@@ -108,6 +146,10 @@ export default async function ActivitiesPage({
       <div className="mt-8">
         <ActivitiesExplorer
           entries={entries}
+          total={results.length}
+          page={page}
+          totalPages={totalPages}
+          pageSize={PAGE_SIZE}
           cities={cities}
           locale={locale}
           dict={dict}

@@ -1,0 +1,537 @@
+[
+  {
+    "slug": "gen-huangshan-2063710",
+    "source": "generated",
+    "title": {
+      "en": "Huangshan",
+      "fr": "Monts Huang",
+      "zh": "黄山"
+    },
+    "summary": {
+      "fr": "Massif montagneux de l'est de la Chine, province de l'Anhui.",
+      "en": "Huangshan, literally meaning the Yellow Mountain(s), is a mountain range in southern Anhui province in eastern China.",
+      "zh": "黄山位于中国安徽省南部黄山市境内，南北长约40公里，东西宽约30公里，山脉面积1200平方公里，核心景区面积约160.6平方公里，主体由花岗岩构成，最高处莲花峰，海拔1864.8米。"
+    },
+    "longDescription": {
+      "fr": "Les monts Huang, ou Huangshan ou monts Jaunes sont un massif montagneux de l'Anhui méridional, province de l'est de la Chine. La région est connue pour sa beauté, qui repose sur la forme des pics de granite, sur celle tourmentée des conifères, et sur les nuages qui entourent fréquemment le massif. Cette montagne mythique change sans cesse de visage au gré des vents et des bruines...",
+      "en": "Huangshan, literally meaning the Yellow Mountain(s), is a mountain range in southern Anhui province in eastern China. It was originally called \"Yishan\", and it was renamed because of a legend that the Yellow Emperor once made alchemy here. Vegetation on the range is thickest below 1,100 meters (3,600 ft), with trees growing up to the treeline at 1,800 meters (5,900 ft).\nThe area is well known for its scenery, sunsets, peculiarly shaped granite peaks, Huangshan pine trees, hot springs, winter snow, and views of the clouds from above.",
+      "zh": "黄山位于中国安徽省南部黄山市境内，南北长约40公里，东西宽约30公里，山脉面积1200平方公里，核心景区面积约160.6平方公里，主体由花岗岩构成，最高处莲花峰，海拔1864.8米。\n黄山原名黟（yī）山，因峰岩青黑，遥望苍黛而名。后因传轩辕黄帝曾在此炼丹成仙，唐玄宗信奉道教，故于天宝六年（公元747年）六月十七日改为“黄山”。\n明朝旅行家、地理学家徐霞客两次登临黄山，赞叹说：“五嶽归来不看山，黄山归来不看嶽”。"
+    },
+    "citySlug": "huangshan",
+    "district": {
+      "fr": "Huangshan",
+      "en": "Huangshan",
+      "zh": "黄山"
+    },
+    "coordinates": {
+      "lat": 30.1285978,
+      "lng": 118.1641112
+    },
+    "category": "nature",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "moderate",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 180,
+      "maxMinutes": 360
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 74,
+    "badges": [
+      "unesco"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Eastern_China_blank_relief_map.svg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Monts_Huang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hongcun-4008",
+    "source": "generated",
+    "title": {
+      "en": "Hongcun",
+      "fr": "Hongcun",
+      "zh": "宏村村"
+    },
+    "summary": {
+      "fr": "Hongcun est un village du sud de la province chinoise de l'Anhui, situé à proximité des pentes sud-ouest du Mont Huangshan.",
+      "en": "Hongcun is a village in Hongcun Town, Yi County, Huangshan City in the historical Huizhou region of southern Anhui Province, China, near the southwest slope of Mount Huangshan.",
+      "zh": "宏村村是中华人民共和国安徽省黄山市黟县宏村鎮的行政村，位于安徽省南部的黄山脚下，是一座有着大量明清时期历史建筑的古村落。村中还构建了完善的水系和颇具特色的“牛”形布局，是徽州民居的典型代表。"
+    },
+    "longDescription": {
+      "fr": "Hongcun est un village du sud de la province chinoise de l'Anhui, situé à proximité des pentes sud-ouest du Mont Huangshan. Conjointement avec le village de Xidi, il a été inscrit en 2000 sur la liste du patrimoine mondial de l'UNESCO, sous la dénomination « anciens villages du sud du Anhui ».\nLe village fut fondé en 1131, sous la dynastie Song, par deux membres de la famille Wang. Cette famille, qui compta dans ses rangs de nombreux dignitaires et marchands, fut à l'origine de la prospérité du village, et y construisit de magnifiques édifices.",
+      "en": "Hongcun is a village in Hongcun Town, Yi County, Huangshan City in the historical Huizhou region of southern Anhui Province, China, near the southwest slope of Mount Huangshan.\nTogether with Xidi, the village became a UNESCO World Heritage Site in 2000, because of its exceptional preservation of the architecture and city plan of a rural village in feudal China. Scenes from the film Crouching Tiger, Hidden Dragon were filmed on location in Hongcun.",
+      "zh": "宏村村是中华人民共和国安徽省黄山市黟县宏村鎮的行政村，位于安徽省南部的黄山脚下，是一座有着大量明清时期历史建筑的古村落。村中还构建了完善的水系和颇具特色的“牛”形布局，是徽州民居的典型代表。2000年，包括宏村在内的皖南古村落在第24届世界遗产委员会上被列为世界文化遗产。2001年，宏村古建筑群被中华人民共和国国务院公布为第五批全国重点文物保护单位之一。"
+    },
+    "citySlug": "huangshan",
+    "district": {
+      "fr": "Huangshan",
+      "en": "Huangshan",
+      "zh": "黄山"
+    },
+    "coordinates": {
+      "lat": 30.003611111,
+      "lng": 117.981666666
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Hongcun.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Hongcun",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-luodongshu-temple-5549398",
+    "source": "generated",
+    "title": {
+      "en": "Luodongshu Temple",
+      "fr": "Luodongshu ci",
+      "zh": "羅東舒祠"
+    },
+    "summary": {
+      "fr": "Ensemble de temples situés dans le village de Chengkan, à Huangshan, province de l'Anhui, à Huangshan.",
+      "en": "Temple set, located in Changkan village, Huangshan, Anhui province, in Huangshan.",
+      "zh": "贞靖罗东舒先生祠，简称东舒公祠,位於中國安徽省黃山市徽州區呈坎镇呈坎村（原属歙縣），是该村前罗家族的众多支祠中规模最大的一座，紀念呈坎前罗第十三世祖罗东舒。"
+    },
+    "longDescription": {
+      "fr": "贞靖罗东舒先生祠，简称东舒公祠,位於中國安徽省黃山市徽州區呈坎镇呈坎村（原属歙縣），是该村前罗家族的众多支祠中规模最大的一座，紀念呈坎前罗第十三世祖罗东舒。",
+      "en": "贞靖罗东舒先生祠，简称东舒公祠,位於中國安徽省黃山市徽州區呈坎镇呈坎村（原属歙縣），是该村前罗家族的众多支祠中规模最大的一座，紀念呈坎前罗第十三世祖罗东舒。",
+      "zh": "贞靖罗东舒先生祠，简称东舒公祠,位於中國安徽省黃山市徽州區呈坎镇呈坎村（原属歙縣），是该村前罗家族的众多支祠中规模最大的一座，紀念呈坎前罗第十三世祖罗东舒。"
+    },
+    "citySlug": "huangshan",
+    "district": {
+      "fr": "Huangshan",
+      "en": "Huangshan",
+      "zh": "黄山"
+    },
+    "coordinates": {
+      "lat": 29.9252398,
+      "lng": 118.2802493
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Chengkan_5479.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%BE%85%E6%9D%B1%E8%88%92%E7%A5%A0",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-baolun-ge-5549399",
+    "source": "generated",
+    "title": {
+      "en": "Baolun ge",
+      "fr": "Baolunge",
+      "zh": "宝纶阁"
+    },
+    "summary": {
+      "fr": "Temple du village de Chengkan à Huangshan, Anhui, Chine.",
+      "en": "Temple at Chengkan village, Huangshan, Anhui province, China.",
+      "zh": "中国安徽省黄山市呈坎村的阁"
+    },
+    "longDescription": {
+      "fr": "Le Bao Lun Ge ou Pavillon Baolun est un temple dans le village de Chengkan à Huangshan, dans la province de l'Anhui.\nIl fait partie de Luodongshu ci (罗东舒祠, luódōngshū cí, « temple des ancêtres Luodongshu »), un site comportant un ensemble de bâtiments protégés sur la liste des sites historiques et culturels majeurs protégés au niveau national.",
+      "en": "Le Bao Lun Ge ou Pavillon Baolun est un temple dans le village de Chengkan à Huangshan, dans la province de l'Anhui.\nIl fait partie de Luodongshu ci (罗东舒祠, luódōngshū cí, « temple des ancêtres Luodongshu »), un site comportant un ensemble de bâtiments protégés sur la liste des sites historiques et culturels majeurs protégés au niveau national.",
+      "zh": "Le Bao Lun Ge (chinois : 宝纶阁) ou Pavillon Baolun est un temple dans le village de Chengkan à Huangshan, dans la province de l'Anhui.\nIl fait partie de Luodongshu ci (罗东舒祠, luódōngshū cí, « temple des ancêtres Luodongshu »), un site comportant un ensemble de bâtiments protégés sur la liste des sites historiques et…"
+    },
+    "citySlug": "huangshan",
+    "district": {
+      "fr": "Huangshan",
+      "en": "Huangshan",
+      "zh": "黄山"
+    },
+    "coordinates": {
+      "lat": 29.9252192,
+      "lng": 118.2801257
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Chengkan_2010.11.27_16-10-30.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Baolunge",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lianhua-peak-0508481",
+    "source": "generated",
+    "title": {
+      "en": "Lianhua Peak",
+      "fr": "Pic Lianhua",
+      "zh": "莲花峰"
+    },
+    "summary": {
+      "fr": "Montagne du Huangshan, Anhui, Chine.",
+      "en": "Mountain in the Huangshan range, Anhui, China.",
+      "zh": "莲花峰是中国安徽省黄山三大主峰（莲花峰、天都峰、光明顶）中的最高峰，海拔1864米。因其远观形似莲花，故名莲花峰。 莲花峰位于黄山风景区中部，东面与天都峰相对。"
+    },
+    "longDescription": {
+      "fr": "莲花峰是中国安徽省黄山三大主峰（莲花峰、天都峰、光明顶）中的最高峰，海拔1864米。因其远观形似莲花，故名莲花峰。\n莲花峰位于黄山风景区中部，东面与天都峰相对。根据黄山志记载，最早登上莲花峰的是南宋咸淳四年（1268年）的吴龙翰、鲍云龙、宋复一三人。",
+      "en": "莲花峰是中国安徽省黄山三大主峰（莲花峰、天都峰、光明顶）中的最高峰，海拔1864米。因其远观形似莲花，故名莲花峰。\n莲花峰位于黄山风景区中部，东面与天都峰相对。根据黄山志记载，最早登上莲花峰的是南宋咸淳四年（1268年）的吴龙翰、鲍云龙、宋复一三人。",
+      "zh": "莲花峰是中国安徽省黄山三大主峰（莲花峰、天都峰、光明顶）中的最高峰，海拔1864米。因其远观形似莲花，故名莲花峰。\n莲花峰位于黄山风景区中部，东面与天都峰相对。根据黄山志记载，最早登上莲花峰的是南宋咸淳四年（1268年）的吴龙翰、鲍云龙、宋复一三人。"
+    },
+    "citySlug": "huangshan",
+    "district": {
+      "fr": "Huangshan",
+      "en": "Huangshan",
+      "zh": "黄山"
+    },
+    "coordinates": {
+      "lat": 30.141,
+      "lng": 118.169
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/%E8%8E%B2%E8%8A%B1%E5%B3%B0%E9%A3%8E%E5%85%89_-_panoramio_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8E%B2%E8%8A%B1%E5%B3%B0",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ciguang-pavilion-4146150",
+    "source": "generated",
+    "title": {
+      "en": "Ciguang Pavilion",
+      "fr": "Ciguang Pavilion",
+      "zh": "慈光阁"
+    },
+    "summary": {
+      "fr": "Site touristique à Huangshan.",
+      "en": "Attraction in Huangshan.",
+      "zh": "慈光阁原系慈光寺藏经阁，位于中国安徽黄山南部，老人、朱砂两峰之间，是黄山重要的上山入口。"
+    },
+    "longDescription": {
+      "fr": "慈光阁原系慈光寺藏经阁，位于中国安徽黄山南部，老人、朱砂两峰之间，是黄山重要的上山入口。",
+      "en": "慈光阁原系慈光寺藏经阁，位于中国安徽黄山南部，老人、朱砂两峰之间，是黄山重要的上山入口。",
+      "zh": "慈光阁原系慈光寺藏经阁，位于中国安徽黄山南部，老人、朱砂两峰之间，是黄山重要的上山入口。"
+    },
+    "citySlug": "huangshan",
+    "district": {
+      "fr": "Huangshan",
+      "en": "Huangshan",
+      "zh": "黄山"
+    },
+    "coordinates": {
+      "lat": 30.107884,
+      "lng": 118.1674403
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ciguangge_5526.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%85%88%E5%85%89%E9%98%81",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-cliff-inscriptions-of-huangshan-1177395",
+    "source": "generated",
+    "title": {
+      "en": "Cliff inscriptions of Huangshan",
+      "fr": "Cliff inscriptions of Huangshan",
+      "zh": "黄山摩崖石刻"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Huangshan.",
+      "en": "Heritage site in Huangshan.",
+      "zh": "黄山摩崖石刻是指散布于中国安徽黄山的大量历代摩崖石刻，共约300处，其中碑刻40余处。历史上有记载，今已不复存在的有30余处。2004年被列为安徽省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "黄山摩崖石刻是指散布于中国安徽黄山的大量历代摩崖石刻，共约300处，其中碑刻40余处。历史上有记载，今已不复存在的有30余处。2004年被列为安徽省文物保护单位。\n众多题刻中，少则一字，多则上百字，以邹鲁所写最多，达200多字。",
+      "en": "黄山摩崖石刻是指散布于中国安徽黄山的大量历代摩崖石刻，共约300处，其中碑刻40余处。历史上有记载，今已不复存在的有30余处。2004年被列为安徽省文物保护单位。\n众多题刻中，少则一字，多则上百字，以邹鲁所写最多，达200多字。",
+      "zh": "黄山摩崖石刻是指散布于中国安徽黄山的大量历代摩崖石刻，共约300处，其中碑刻40余处。历史上有记载，今已不复存在的有30余处。2004年被列为安徽省文物保护单位。\n众多题刻中，少则一字，多则上百字，以邹鲁所写最多，达200多字。"
+    },
+    "citySlug": "huangshan",
+    "district": {
+      "fr": "Huangshan",
+      "en": "Huangshan",
+      "zh": "黄山"
+    },
+    "coordinates": {
+      "lat": 30.102577,
+      "lng": 118.169925
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Cliff_inscriptions_of_Wenquan_scenic_area%2C_Huangshan_2021-10-18_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%B1%B1%E6%91%A9%E5%B4%96%E7%9F%B3%E5%88%BB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-old-buildings-of-xucun-5937472",
+    "source": "generated",
+    "title": {
+      "en": "Old Buildings of Xucun",
+      "fr": "Old Buildings of Xucun",
+      "zh": "许村古建筑群"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Huangshan.",
+      "en": "Heritage site in Huangshan.",
+      "zh": "许村古建筑群包括中国安徽省黄山市歙县许村镇列为第六批全国重点文物保护单位的15处古建筑： 高阳廊桥 五马坊 薇省坊 双寿承恩坊 大邦伯祠 大墓祠 大郡伯第门楼 大宅祠（云溪堂） 三朝典翰坊 观察第 (歙县) 双节孝坊…"
+    },
+    "longDescription": {
+      "fr": "许村古建筑群包括中国安徽省黄山市歙县许村镇列为第六批全国重点文物保护单位的15处古建筑： 高阳廊桥\n五马坊\n薇省坊\n双寿承恩坊\n大邦伯祠\n大墓祠\n大郡伯第门楼\n大宅祠（云溪堂）\n三朝典翰坊\n观察第 (歙县)\n双节孝坊\n许社林宅\n许声远宅\n许有章宅\n大观亭\n许村的古村落风貌仍较完整，1500米长的老街上，保存近200幢明清建筑，包括牌坊、亭阁、廊桥、祠堂以及民居，木雕、砖雕和石雕颇为精美。\n1996年，许村成为安徽省历史文化保护区。1998年5月4日，大观亭列为安徽省文物保护单位。2004年10月28日，大邦伯祠列为安徽省文物保护单位。",
+      "en": "许村古建筑群包括中国安徽省黄山市歙县许村镇列为第六批全国重点文物保护单位的15处古建筑： 高阳廊桥\n五马坊\n薇省坊\n双寿承恩坊\n大邦伯祠\n大墓祠\n大郡伯第门楼\n大宅祠（云溪堂）\n三朝典翰坊\n观察第 (歙县)\n双节孝坊\n许社林宅\n许声远宅\n许有章宅\n大观亭\n许村的古村落风貌仍较完整，1500米长的老街上，保存近200幢明清建筑，包括牌坊、亭阁、廊桥、祠堂以及民居，木雕、砖雕和石雕颇为精美。\n1996年，许村成为安徽省历史文化保护区。1998年5月4日，大观亭列为安徽省文物保护单位。2004年10月28日，大邦伯祠列为安徽省文物保护单位。",
+      "zh": "许村古建筑群包括中国安徽省黄山市歙县许村镇列为第六批全国重点文物保护单位的15处古建筑：\n\n高阳廊桥\n五马坊\n薇省坊\n双寿承恩坊\n大邦伯祠\n大墓祠\n大郡伯第门楼\n大宅祠（云溪堂）\n三朝典翰坊\n观察第 (歙县)\n双节孝坊\n许社林宅\n许声远宅\n许有章宅\n大观亭\n许村的古村落风貌仍较完整，1500米长的老街上，保存近200幢明清建筑，包括牌坊、亭阁、廊桥、祠堂以及民居，木雕、砖雕和石雕颇为精美。\n1996年，许村成为安徽省历史文化保护区。1998年5月4日，大观亭列为安徽省文物保护单位。2004年10月28日，大邦伯祠列为安徽省文物保护单位。"
+    },
+    "citySlug": "huangshan",
+    "district": {
+      "fr": "Huangshan",
+      "en": "Huangshan",
+      "zh": "黄山"
+    },
+    "coordinates": {
+      "lat": 29.99837,
+      "lng": 118.31862
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Xucun_Village%2C_2021-09-26_22.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%AE%B8%E6%9D%91%E5%8F%A4%E5%BB%BA%E7%AD%91%E7%BE%A4",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

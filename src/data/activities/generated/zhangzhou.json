@@ -1,0 +1,398 @@
+[
+  {
+    "slug": "gen-nanshan-temple-6964235",
+    "source": "generated",
+    "title": {
+      "en": "Nanshan Temple",
+      "fr": "Nanshan Temple",
+      "zh": "南山寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Zhangzhou.",
+      "en": "Nanshan Temple is a Buddhist temple in the foothills of Mount Danxia (丹霞山) to the south of Zhangzhou City, Fujian Province, People's Republic of China. It is one of the most important Chinese Buddhism temples in China.",
+      "zh": "南山寺位于中国福建省漳州市芗城区，地处九龙江南岸的丹霞山山麓，1983年被列为汉族地区佛教全国重点寺院，1988年被列为漳州市文物保护单位，寺内的阿弥陀佛石造像于1996年被列为福建省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "Nanshan Temple is a Buddhist temple in the foothills of Mount Danxia (丹霞山) to the south of Zhangzhou City, Fujian Province, People's Republic of China. It is one of the most important Chinese Buddhism temples in China.",
+      "en": "Nanshan Temple is a Buddhist temple in the foothills of Mount Danxia (丹霞山) to the south of Zhangzhou City, Fujian Province, People's Republic of China. It is one of the most important Chinese Buddhism temples in China.",
+      "zh": "南山寺位于中国福建省漳州市芗城区，地处九龙江南岸的丹霞山山麓，1983年被列为汉族地区佛教全国重点寺院，1988年被列为漳州市文物保护单位，寺内的阿弥陀佛石造像于1996年被列为福建省文物保护单位。\n该寺原名为“报劬院”，是唐开元年间太子太傅陈邕所建，北宋乾德六年（968年）刺史陈文重修，改名“崇福寺”，漳州知州章大任题匾“南州法罄”，明朝改称南山寺。\n南山寺为典型的汉传佛教寺庙风格，中轴线分别为天王殿、大雄宝殿、藏经阁。藏经阁内有大石佛、白玉佛（清朝从缅甸传来）、大钟、明朝刺血书《华严经》、清朝光绪皇帝御赐贝叶经，合称南山寺五宝。"
+    },
+    "citySlug": "zhangzhou",
+    "district": {
+      "fr": "Zhangzhou",
+      "en": "Zhangzhou",
+      "zh": "漳州"
+    },
+    "coordinates": {
+      "lat": 24.5001,
+      "lng": 117.6417
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Zhangzhou_Nanshan_Si_20120225-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Nanshan_Temple_(Zhangzhou)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jiangdong-bridge-1133633",
+    "source": "generated",
+    "title": {
+      "en": "Jiangdong Bridge",
+      "fr": "Jiangdong Bridge",
+      "zh": "江东桥"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Zhangzhou.",
+      "en": "Bridge in Zhangzhou, Fujian province, China.",
+      "zh": "江東橋，又名虎渡橋或通濟橋，位於中國福建省漳州市龍文區境内，九龍江北溪下游324國道上。2001年被列為第五批全國重點文物保護單位。 江東橋始建於南宋紹熙元年（1190年），最初為浮橋。"
+    },
+    "longDescription": {
+      "fr": "江東橋，又名虎渡橋或通濟橋，位於中國福建省漳州市龍文區境内，九龍江北溪下游324國道上。2001年被列為第五批全國重點文物保護單位。\n江東橋始建於南宋紹熙元年（1190年），最初為浮橋。南宋嘉定三年（1210年），漳州郡守莊夏下令在此垒石築墩，建造木橋，當時命名為“通濟橋”。",
+      "en": "江東橋，又名虎渡橋或通濟橋，位於中國福建省漳州市龍文區境内，九龍江北溪下游324國道上。2001年被列為第五批全國重點文物保護單位。\n江東橋始建於南宋紹熙元年（1190年），最初為浮橋。南宋嘉定三年（1210年），漳州郡守莊夏下令在此垒石築墩，建造木橋，當時命名為“通濟橋”。",
+      "zh": "江東橋，又名虎渡橋或通濟橋，位於中國福建省漳州市龍文區境内，九龍江北溪下游324國道上。2001年被列為第五批全國重點文物保護單位。\n江東橋始建於南宋紹熙元年（1190年），最初為浮橋。南宋嘉定三年（1210年），漳州郡守莊夏下令在此垒石築墩，建造木橋，當時命名為“通濟橋”。"
+    },
+    "citySlug": "zhangzhou",
+    "district": {
+      "fr": "Zhangzhou",
+      "en": "Zhangzhou",
+      "zh": "漳州"
+    },
+    "coordinates": {
+      "lat": 24.5173,
+      "lng": 117.7852
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Zhangzhou_Jiangdong_Qiao_20120225-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E4%B8%9C%E6%A1%A5_(%E4%B8%AD%E5%9B%BD)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhangzhou-stone-arch-5920578",
+    "source": "generated",
+    "title": {
+      "en": "Zhangzhou Stone Arch",
+      "fr": "Zhangzhou Stone Arch",
+      "zh": "漳州石牌坊"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Zhangzhou.",
+      "en": "Heritage site in Zhangzhou.",
+      "zh": "漳州石牌坊位于中国福建省漳州市芗城区香港路（双门顶）和新华东路（岳口街），共有四座石牌坊，1996年被列为第四批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "漳州石牌坊位于中国福建省漳州市芗城区香港路（双门顶）和新华东路（岳口街），共有四座石牌坊，1996年被列为第四批全国重点文物保护单位。",
+      "en": "漳州石牌坊位于中国福建省漳州市芗城区香港路（双门顶）和新华东路（岳口街），共有四座石牌坊，1996年被列为第四批全国重点文物保护单位。",
+      "zh": "漳州石牌坊位于中国福建省漳州市芗城区香港路（双门顶）和新华东路（岳口街），共有四座石牌坊，1996年被列为第四批全国重点文物保护单位。"
+    },
+    "citySlug": "zhangzhou",
+    "district": {
+      "fr": "Zhangzhou",
+      "en": "Zhangzhou",
+      "zh": "漳州"
+    },
+    "coordinates": {
+      "lat": 24.50833333,
+      "lng": 117.64722222
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Zhangzhou_Shi_Paifang_20120225-26.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BC%B3%E5%B7%9E%E7%9F%B3%E7%89%8C%E5%9D%8A",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhangzhou-confucian-temple-5938492",
+    "source": "generated",
+    "title": {
+      "en": "Zhangzhou Confucian Temple",
+      "fr": "Zhangzhou Confucian Temple",
+      "zh": "漳州府文庙"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Zhangzhou.",
+      "en": "Heritage site in Zhangzhou.",
+      "zh": "漳州府文庙位于中国福建省漳州市芗城区，2001年被列为第五批全国重点文物保护单位。 漳州府文庙始建于南宋绍兴九年（1139年），明成化十八年（1482年）重建。"
+    },
+    "longDescription": {
+      "fr": "漳州府文庙位于中国福建省漳州市芗城区，2001年被列为第五批全国重点文物保护单位。\n漳州府文庙始建于南宋绍兴九年（1139年），明成化十八年（1482年）重建。现存仪门、大成门、两庑、丹墀、祭台、大成殿等建筑，整体建筑坐北朝南，占地面积2600平方米。大成殿面阔五间，进深六间，重檐歇山顶，具有闽南早期建筑特征。",
+      "en": "漳州府文庙位于中国福建省漳州市芗城区，2001年被列为第五批全国重点文物保护单位。\n漳州府文庙始建于南宋绍兴九年（1139年），明成化十八年（1482年）重建。现存仪门、大成门、两庑、丹墀、祭台、大成殿等建筑，整体建筑坐北朝南，占地面积2600平方米。大成殿面阔五间，进深六间，重檐歇山顶，具有闽南早期建筑特征。",
+      "zh": "漳州府文庙位于中国福建省漳州市芗城区，2001年被列为第五批全国重点文物保护单位。\n漳州府文庙始建于南宋绍兴九年（1139年），明成化十八年（1482年）重建。现存仪门、大成门、两庑、丹墀、祭台、大成殿等建筑，整体建筑坐北朝南，占地面积2600平方米。大成殿面阔五间，进深六间，重檐歇山顶，具有闽南早期建筑特征。"
+    },
+    "citySlug": "zhangzhou",
+    "district": {
+      "fr": "Zhangzhou",
+      "en": "Zhangzhou",
+      "zh": "漳州"
+    },
+    "coordinates": {
+      "lat": 24.50805556,
+      "lng": 117.64888889
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Zhangzhou_Wenmiao_20120225-04.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BC%B3%E5%B7%9E%E5%BA%9C%E6%96%87%E5%BA%99",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhangzhou-lin-ancestral-hall-5940028",
+    "source": "generated",
+    "title": {
+      "en": "Zhangzhou Lin Ancestral Hall",
+      "fr": "Zhangzhou Lin Ancestral Hall",
+      "zh": "漳州林氏宗祠"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Zhangzhou.",
+      "en": "Heritage site in Zhangzhou.",
+      "zh": "漳州林氏宗祠位于中国福建省漳州市芗城区振成巷，是漳州七县林氏宗族合建的大宗祠，因林氏尊比干为始祖，故又称比干庙，2006年被列为第六批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "漳州林氏宗祠位于中国福建省漳州市芗城区振成巷，是漳州七县林氏宗族合建的大宗祠，因林氏尊比干为始祖，故又称比干庙，2006年被列为第六批全国重点文物保护单位。\n林氏宗祠始建年代不详，现存四方殿（大殿）和东侧回廊，为明代建筑。四方殿为抬梁与穿斗共存的木构建筑，面阔三间，进深五间，重檐歇山顶，具有宋元时期的建筑风格。",
+      "en": "漳州林氏宗祠位于中国福建省漳州市芗城区振成巷，是漳州七县林氏宗族合建的大宗祠，因林氏尊比干为始祖，故又称比干庙，2006年被列为第六批全国重点文物保护单位。\n林氏宗祠始建年代不详，现存四方殿（大殿）和东侧回廊，为明代建筑。四方殿为抬梁与穿斗共存的木构建筑，面阔三间，进深五间，重檐歇山顶，具有宋元时期的建筑风格。",
+      "zh": "漳州林氏宗祠位于中国福建省漳州市芗城区振成巷，是漳州七县林氏宗族合建的大宗祠，因林氏尊比干为始祖，故又称比干庙，2006年被列为第六批全国重点文物保护单位。\n林氏宗祠始建年代不详，现存四方殿（大殿）和东侧回廊，为明代建筑。四方殿为抬梁与穿斗共存的木构建筑，面阔三间，进深五间，重檐歇山顶，具有宋元时期的建筑风格。"
+    },
+    "citySlug": "zhangzhou",
+    "district": {
+      "fr": "Zhangzhou",
+      "en": "Zhangzhou",
+      "zh": "漳州"
+    },
+    "coordinates": {
+      "lat": 24.50916667,
+      "lng": 117.64583333
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Zhangzhou_Linshi_Zongci_20120225-2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BC%B3%E5%B7%9E%E6%9E%97%E6%B0%8F%E5%AE%97%E7%A5%A0",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-western-yard-eco-park-9295723",
+    "source": "generated",
+    "title": {
+      "en": "Western Yard Eco. Park",
+      "fr": "Western Yard Eco. Park",
+      "zh": "西院湖生态园"
+    },
+    "summary": {
+      "fr": "Parc à Zhangzhou.",
+      "en": "Park in People's Republic of China.",
+      "zh": "西院湖生态园是一座生态公园，位于中华人民共和国福建省漳州市芗城区。公园分两期建设，总占地面积约380亩，是漳州“五湖四海”项目之一。"
+    },
+    "longDescription": {
+      "fr": "西院湖生态园是一座生态公园，位于中华人民共和国福建省漳州市芗城区。公园分两期建设，总占地面积约380亩，是漳州“五湖四海”项目之一。",
+      "en": "西院湖生态园是一座生态公园，位于中华人民共和国福建省漳州市芗城区。公园分两期建设，总占地面积约380亩，是漳州“五湖四海”项目之一。",
+      "zh": "西院湖生态园是一座生态公园，位于中华人民共和国福建省漳州市芗城区。公园分两期建设，总占地面积约380亩，是漳州“五湖四海”项目之一。"
+    },
+    "citySlug": "zhangzhou",
+    "district": {
+      "fr": "Zhangzhou",
+      "en": "Zhangzhou",
+      "zh": "漳州"
+    },
+    "coordinates": {
+      "lat": 24.51962138,
+      "lng": 117.61120726
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Zhangzhou_Western_Yard_Eco._Park_%286%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E9%99%A2%E6%B9%96%E7%94%9F%E6%80%81%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

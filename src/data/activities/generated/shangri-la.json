@@ -1,0 +1,521 @@
+[
+  {
+    "slug": "gen-ganden-sumtseling-monastery-7166845",
+    "source": "generated",
+    "title": {
+      "en": "Ganden Sumtseling Monastery",
+      "fr": "Monastère Ganden Sumtseling",
+      "zh": "噶丹松赞林"
+    },
+    "summary": {
+      "fr": "Monastère de Shangri-La et ancien palais du gouvernement local dans la province du Yunnan.",
+      "en": "The Ganden Somtseling Monastery, also known as Somtseling and Guihuasi, is a Tibetan Buddhist monastery situated 5 kilometres (3.1 mi) from the city of Shangri-La at elevation 3,380 metres (11,090 ft) in Diqing Tibetan Autonomous Prefecture, Yunnan. Built in 1679, the monastery is the largest Tibetan Buddhist monastery in Diqing and is sometimes referred to as the Little Potala Palace.",
+      "zh": "噶丹松贊林（藏語：དགའ་ལྡན་སུམ་རྩེན་གླིང་，威利转写：dga' ldan sum rtsen gling，THL：ganden…"
+    },
+    "longDescription": {
+      "fr": "Le monastère de Ganden Sumtseling, aussi appelé monastère de Gyeltang, est un monastère du bouddhisme tibétain situé dans la ville-district de Shangri-La, au nord de la province du Yunnan, en République populaire de Chine. Créé en 1679, il est le plus grand monastère bouddhiste tibétain du Yunnan.",
+      "en": "The Ganden Somtseling Monastery, also known as Somtseling and Guihuasi, is a Tibetan Buddhist monastery situated 5 kilometres (3.1 mi) from the city of Shangri-La at elevation 3,380 metres (11,090 ft) in Diqing Tibetan Autonomous Prefecture, Yunnan. Built in 1679, the monastery is the largest Tibetan Buddhist monastery in Diqing and is sometimes referred to as the Little Potala Palace. During the 9th century, high demand for trade goods on the path to Lhasa brought Naxi…",
+      "zh": "噶丹松贊林（藏語：དགའ་ལྡན་སུམ་རྩེན་གླིང་，威利转写：dga' ldan sum rtsen gling，THL：ganden sumtsenling），汉名“归化寺”，位于中华人民共和国雲南省迪慶藏族自治州香格里拉市建塘鎮以北约5公里处，海拔3380米，于1683年建成，为云南省最大的藏传佛教寺庙，属格鲁派。号称“小布达拉宫”。原建築物於1966年文化大革命時期被摧毀，1982年開始在廢墟原址重建。"
+    },
+    "citySlug": "shangri-la",
+    "district": {
+      "fr": "Shangri-La",
+      "en": "Shangri-La",
+      "zh": "香格里拉"
+    },
+    "coordinates": {
+      "lat": 27.8635702,
+      "lng": 99.704412
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monastère",
+      "en": "Monastery",
+      "zh": "寺院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E6%9D%BE%E8%B5%9E%E6%9E%97%E5%AF%BA_-_%E5%85%A8%E6%99%AF_-_2025-05-07_09_%28cropped%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Monast%C3%A8re_Ganden_Sumtseling",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pudacuo-national-park-2323147",
+    "source": "generated",
+    "title": {
+      "en": "Pudacuo National Park",
+      "fr": "Parc national du Pota tso",
+      "zh": "普达措国家公园"
+    },
+    "summary": {
+      "fr": "Parc naturel protége de la province du Yunnan, à Shangri-La.",
+      "en": "Potatso National Park (普达措国家公园) is a provincially-administered natural reserve in Shangri-la, Diqing, Yunnan, China. The park covers 1,300 square kilometres (500 square miles).",
+      "zh": "云南普达措国家公园是一座位于中国云南省迪庆藏族自治州香格里拉市境内的国家公园。该国家公园拥有湖泊湿地、森林草甸、河谷溪流、珍稀动植物等丰富的生态资源，原始生态环境保存完好。"
+    },
+    "longDescription": {
+      "fr": "Le parc national du Pota tso est un parc protégé situé dans le Xian de Shangri-La, dans la province du Yunnan, en Chine. Inauguré en juillet 2007, il est le premier parc naturel national de Chine continentale à se conformer aux normes de l'Union internationale pour la conservation de la nature. Situé à 22 km de Shangri-La, il s'étend sur environ 2 000 km2.",
+      "en": "Potatso National Park (普达措国家公园) is a provincially-administered natural reserve in Shangri-la, Diqing, Yunnan, China. The park covers 1,300 square kilometres (500 square miles). Despite the name, it is a national park trail site and is not part of the national park system of China.\nThe park was announced on June 25, 2007, and is notable as the first natural reserve park in China to meet International Union for Conservation of Nature standards.",
+      "zh": "云南普达措国家公园是一座位于中国云南省迪庆藏族自治州香格里拉市境内的国家公园。该国家公园拥有湖泊湿地、森林草甸、河谷溪流、珍稀动植物等丰富的生态资源，原始生态环境保存完好。\n普达措国家公园是中国云南省林业厅确立的第一个国家公园。国家发展改革委于2016年追认了其地位。"
+    },
+    "citySlug": "shangri-la",
+    "district": {
+      "fr": "Shangri-La",
+      "en": "Shangri-La",
+      "zh": "香格里拉"
+    },
+    "coordinates": {
+      "lat": 27.9137543,
+      "lng": 99.9214922
+    },
+    "category": "nature",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "moderate",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 180,
+      "maxMinutes": 360
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Meadow_in_Pudacuo.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Parc_national_du_Pota_tso",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shudu-lake-8664590",
+    "source": "generated",
+    "title": {
+      "en": "Shudu Lake",
+      "fr": "Lac Shudu",
+      "zh": "属都海"
+    },
+    "summary": {
+      "fr": "Le lac Shudu est un lac, situé à 3 700 mètres d'altitude, sur le plateau tibétain, dans le parc national Pota tso, sur le Xian de Shangri-La, dans la province du Yunnan, à l'Ouest de la république populaire de Chine.",
+      "en": "Shudu Lake is a plateau lake in Shangri-La County, Yunnan Province，southwest of China. The lake is located in Pudacuo National Park and has a total area of about 1.1 square kilometers, with an elevation of 3705 m.",
+      "zh": "属都海也作属都岗湖、属都错，位于中国云南省西北部香格里拉市境内，地处县城建塘镇东北方35公里，是普达措国家公园重要组成部分。湖面海拔3705米，面积1.1平方公里。湖水从西南岸出流汇入金沙江支流硕多岗河。"
+    },
+    "longDescription": {
+      "fr": "Le lac Shudu est un lac, situé à 3 700 mètres d'altitude, sur le plateau tibétain, dans le parc national Pota tso, sur le Xian de Shangri-La, dans la province du Yunnan, à l'Ouest de la république populaire de Chine.",
+      "en": "Shudu Lake is a plateau lake in Shangri-La County, Yunnan Province，southwest of China. The lake is located in Pudacuo National Park and has a total area of about 1.1 square kilometers, with an elevation of 3705 m.",
+      "zh": "属都海也作属都岗湖、属都错，位于中国云南省西北部香格里拉市境内，地处县城建塘镇东北方35公里，是普达措国家公园重要组成部分。湖面海拔3705米，面积1.1平方公里。湖水从西南岸出流汇入金沙江支流硕多岗河。"
+    },
+    "citySlug": "shangri-la",
+    "district": {
+      "fr": "Shangri-La",
+      "en": "Shangri-La",
+      "zh": "香格里拉"
+    },
+    "coordinates": {
+      "lat": 27.90833333,
+      "lng": 99.94166667
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Suduhu.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B1%9E%E9%83%BD%E6%B5%B7",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhongxin-assembly-hall-9829699",
+    "source": "generated",
+    "title": {
+      "en": "Zhongxin Assembly Hall",
+      "fr": "Zhongxin Assembly Hall",
+      "zh": "中心镇公堂"
+    },
+    "summary": {
+      "fr": "Temple à Shangri-La.",
+      "en": "Temple in Shangri-La.",
+      "zh": "中心镇公堂位于中国云南省迪庆藏族自治州香格里拉市（原中甸县）建塘镇（原中心镇），1987年被列为云南省文物保护单位，1996年被列为第四批全国重点文物保护单位。 公堂是藏族祭祀、集会、婚丧的场所。"
+    },
+    "longDescription": {
+      "fr": "中心镇公堂位于中国云南省迪庆藏族自治州香格里拉市（原中甸县）建塘镇（原中心镇），1987年被列为云南省文物保护单位，1996年被列为第四批全国重点文物保护单位。\n公堂是藏族祭祀、集会、婚丧的场所。中心镇公堂始建于清雍正二年，后被毁，光绪八年（1882年）重建。中心镇公堂坐北朝南，三重檐歇山顶，檐下使用了斗拱，这些都是汉式建筑风格，而其内部墙壁、梁柱绘有藏传佛教壁画170平方米，具有鲜明的藏式风格。",
+      "en": "中心镇公堂位于中国云南省迪庆藏族自治州香格里拉市（原中甸县）建塘镇（原中心镇），1987年被列为云南省文物保护单位，1996年被列为第四批全国重点文物保护单位。\n公堂是藏族祭祀、集会、婚丧的场所。中心镇公堂始建于清雍正二年，后被毁，光绪八年（1882年）重建。中心镇公堂坐北朝南，三重檐歇山顶，檐下使用了斗拱，这些都是汉式建筑风格，而其内部墙壁、梁柱绘有藏传佛教壁画170平方米，具有鲜明的藏式风格。",
+      "zh": "中心镇公堂位于中国云南省迪庆藏族自治州香格里拉市（原中甸县）建塘镇（原中心镇），1987年被列为云南省文物保护单位，1996年被列为第四批全国重点文物保护单位。\n公堂是藏族祭祀、集会、婚丧的场所。中心镇公堂始建于清雍正二年，后被毁，光绪八年（1882年）重建。中心镇公堂坐北朝南，三重檐歇山顶，檐下使用了斗拱，这些都是汉式建筑风格，而其内部墙壁、梁柱绘有藏传佛教壁画170平方米，具有鲜明的藏式风格。"
+    },
+    "citySlug": "shangri-la",
+    "district": {
+      "fr": "Shangri-La",
+      "en": "Shangri-La",
+      "zh": "香格里拉"
+    },
+    "coordinates": {
+      "lat": 27.8154018,
+      "lng": 99.706372
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%E4%B8%AD%E5%BF%83%E9%95%87%E5%85%AC%E5%A0%82_-_2025-05-08_04.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%BF%83%E9%95%87%E5%85%AC%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-napa-lake-6935582",
+    "source": "generated",
+    "title": {
+      "en": "Napa Lake",
+      "fr": "Napa Lake",
+      "zh": "纳帕海"
+    },
+    "summary": {
+      "fr": "Site touristique à Shangri-La.",
+      "en": "Attraction in Shangri-La.",
+      "zh": "纳帕海，又譯納帕錯（藏語：ནགས་པ་མཚོ，威利转写：nags pa mtsho，THL：Nakpa Tso，藏语拼音：Nagba…"
+    },
+    "longDescription": {
+      "fr": "纳帕海，又譯納帕錯（藏語：ནགས་པ་མཚོ，威利转写：nags pa mtsho，THL：Nakpa Tso，藏语拼音：Nagba Co）是中国云南省迪庆藏族自治州香格里拉市的一个季节性高原湖泊，位于县城西北方8千米，海拔3266米，周围三面环山，山峰海拔3800-4449米。夏季时积雪融化，形成湖泊，秋冬季节湖泊退化形成依拉草原。冬季，黑颈鹤、斑头雁、野鸭等来此越冬。目前这里是一个自然保护区。",
+      "en": "纳帕海，又譯納帕錯（藏語：ནགས་པ་མཚོ，威利转写：nags pa mtsho，THL：Nakpa Tso，藏语拼音：Nagba Co）是中国云南省迪庆藏族自治州香格里拉市的一个季节性高原湖泊，位于县城西北方8千米，海拔3266米，周围三面环山，山峰海拔3800-4449米。夏季时积雪融化，形成湖泊，秋冬季节湖泊退化形成依拉草原。冬季，黑颈鹤、斑头雁、野鸭等来此越冬。目前这里是一个自然保护区。",
+      "zh": "纳帕海，又譯納帕錯（藏語：ནགས་པ་མཚོ，威利转写：nags pa mtsho，THL：Nakpa Tso，藏语拼音：Nagba Co）是中国云南省迪庆藏族自治州香格里拉市的一个季节性高原湖泊，位于县城西北方8千米，海拔3266米，周围三面环山，山峰海拔3800-4449米。夏季时积雪融化，形成湖泊，秋冬季节湖泊退化形成依拉草原。冬季，黑颈鹤、斑头雁、野鸭等来此越冬。目前这里是一个自然保护区。"
+    },
+    "citySlug": "shangri-la",
+    "district": {
+      "fr": "Shangri-La",
+      "en": "Shangri-La",
+      "zh": "香格里拉"
+    },
+    "coordinates": {
+      "lat": 27.89111111,
+      "lng": 99.63277778
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%BA%B3%E5%B8%95%E6%B5%B7%20-%202025-05-07%2003.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E7%BA%B3%E5%B8%95%E6%B5%B7%20-%202025-05-07%2003.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-diqing-prefecture-people-s-government-site-8541156",
+    "source": "generated",
+    "title": {
+      "en": "Diqing Prefecture People's Government Site",
+      "fr": "Diqing Prefecture People's Government Site",
+      "zh": "迪庆州人民政府旧址"
+    },
+    "summary": {
+      "fr": "Monument à Shangri-La.",
+      "en": "Monument in Shangri-La.",
+      "zh": "香格里拉纪念碑"
+    },
+    "citySlug": "shangri-la",
+    "district": {
+      "fr": "Shangri-La",
+      "en": "Shangri-La",
+      "zh": "香格里拉"
+    },
+    "coordinates": {
+      "lat": 27.8383344,
+      "lng": 99.6976572
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 54,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%BF%AA%E5%BA%86%E5%B7%9E%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80%20-%202025-05-07%2003.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E8%BF%AA%E5%BA%86%E5%B7%9E%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80%20-%202025-05-07%2003.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-diqing-tibetan-autonomous-prefecture-museum-9492388",
+    "source": "generated",
+    "title": {
+      "en": "Diqing Tibetan Autonomous Prefecture Museum",
+      "fr": "Diqing Tibetan Autonomous Prefecture Museum",
+      "zh": "迪庆州博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Shangri-La.",
+      "en": "Museum in Shangri-La.",
+      "zh": "中国综合类博物馆，国家三级博物馆"
+    },
+    "citySlug": "shangri-la",
+    "district": {
+      "fr": "Shangri-La",
+      "en": "Shangri-La",
+      "zh": "香格里拉"
+    },
+    "coordinates": {
+      "lat": 27.8142319,
+      "lng": 99.7063823
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 54,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%BF%AA%E5%BA%86%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%20-%202025-05-09%2001.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E8%BF%AA%E5%BA%86%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%20-%202025-05-09%2001.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-diqing-red-army-long-march-museum-5583081",
+    "source": "generated",
+    "title": {
+      "en": "Diqing Red Army Long March Museum",
+      "fr": "Diqing Red Army Long March Museum",
+      "zh": "迪庆红军长征博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Shangri-La.",
+      "en": "Museum in Shangri-La.",
+      "zh": "香格里拉博物馆"
+    },
+    "citySlug": "shangri-la",
+    "district": {
+      "fr": "Shangri-La",
+      "en": "Shangri-La",
+      "zh": "香格里拉"
+    },
+    "coordinates": {
+      "lat": 27.8153214,
+      "lng": 99.7063964
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 54,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/57426-Shangri-La%20(28451169652).jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:57426-Shangri-La%20(28451169652).jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

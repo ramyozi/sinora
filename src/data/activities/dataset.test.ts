@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
   curatedActivities,
-  getActivityBySlug,
   getAllActivities,
+  resolveActivitySlug,
 } from "./index";
 import { EXCLUDED_GENERATED_SLUGS, REPLACED_GENERATED_SLUGS } from "./excluded";
 import { getCityBySlug } from "@/data/cities";
@@ -114,7 +114,7 @@ describe("fiches remplacees", () => {
   it("redirigent vers une fiche existante et sont bien ecartees", () => {
     for (const [from, to] of Object.entries(REPLACED_GENERATED_SLUGS)) {
       expect(EXCLUDED_GENERATED_SLUGS.has(from), from).toBe(true);
-      expect(getActivityBySlug(to), to).toBeTruthy();
+      expect(resolveActivitySlug(to), to).toBeTruthy();
     }
   });
 });

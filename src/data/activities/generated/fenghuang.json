@@ -1,0 +1,332 @@
+[
+  {
+    "slug": "gen-miaojiang-great-wall-4319496",
+    "source": "generated",
+    "title": {
+      "en": "Miaojiang Great Wall",
+      "fr": "Grande muraille du Sud de la Chine",
+      "zh": "苗疆长城"
+    },
+    "summary": {
+      "fr": "Muraille située à l'ouest de la province du Hunan.",
+      "en": "The Miaojiang Great Wall is a series of fortifications in Southern China. It is located in the present-day Xiangxi Autonomous Region of Tujia and Miao in the western province of Hunan, China.",
+      "zh": "苗疆长城，原稱苗疆邊牆，位于湖南省湘西自治州，由于其为中国南方的唯一的长城，所以又称中国南长城，简称南长城。"
+    },
+    "longDescription": {
+      "fr": "The Miaojiang Great Wall is a series of fortifications in Southern China. It is located in the present-day Xiangxi Autonomous Region of Tujia and Miao in the western province of Hunan, China. It is a 190-kilometre (120-mile) wall, the largest part of which is in Fenghuang County. It was built in 1554 during the Ming Dynasty to protect against the minorities in Southern China and was completed in 1662.",
+      "en": "The Miaojiang Great Wall is a series of fortifications in Southern China. It is located in the present-day Xiangxi Autonomous Region of Tujia and Miao in the western province of Hunan, China. It is a 190-kilometre (120-mile) wall, the largest part of which is in Fenghuang County. It was built in 1554 during the Ming Dynasty to protect against the minorities in Southern China and was completed in 1662.",
+      "zh": "苗疆长城，原稱苗疆邊牆，位于湖南省湘西自治州，由于其为中国南方的唯一的长城，所以又称中国南长城，简称南长城。"
+    },
+    "citySlug": "fenghuang",
+    "district": {
+      "fr": "Fenghuang",
+      "en": "Fenghuang",
+      "zh": "凤凰古城"
+    },
+    "coordinates": {
+      "lat": 27.9322912,
+      "lng": 109.4493356
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Fenghuang%2C_Xiangxi%2C_Hunan%2C_China_-_panoramio_%2819%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Grande_muraille_du_Sud_de_la_Chine",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-fenghuang-county-664864",
+    "source": "generated",
+    "title": {
+      "en": "Fenghuang County",
+      "fr": "Xian de Fenghuang",
+      "zh": "凤凰县"
+    },
+    "summary": {
+      "fr": "Le xian de Fenghuang est un district administratif de la province du Hunan en Chine. Il est placé sous la juridiction de la préfecture autonome tujia et miao de Xiangxi.",
+      "en": "Fenghuang County, named after the mythological birds Fenghuang, is a county of Hunan Province, China, under the administration of Xiangxi Autonomous Prefecture.",
+      "zh": "凤凰县，位于湖南省西部的湘西土家族苗族自治州，地处武陵山脉南部，云贵高原东侧。2001年被授予国家历史文化名城称号。该县在苗语湘西方言中称作“吉寨”，湘西方言苗文：Jib Zhes/tɕi35 tʂai42/。"
+    },
+    "longDescription": {
+      "fr": "Le xian de Fenghuang est un district administratif de la province du Hunan en Chine. Il est placé sous la juridiction de la préfecture autonome tujia et miao de Xiangxi.\nLe centre ancien a été proposé en 2008 pour une inscription au patrimoine mondial et figure sur la « liste indicative » de l’UNESCO dans la catégorie patrimoine culturel.",
+      "en": "Fenghuang County, named after the mythological birds Fenghuang, is a county of Hunan Province, China, under the administration of Xiangxi Autonomous Prefecture.\nLocated on the western margin of the province and the southern Xiangxi, it is immediately adjacent to the eastern edge of Guizhou Province. The county is bordered to the north by Huayuan County and Jishou City, to the east by Luxi County, to the southeast by Mayang County, and to the southwest and the west by Bijiang District of Tongren City and Songtao County of Guizhou.…",
+      "zh": "凤凰县，位于湖南省西部的湘西土家族苗族自治州，地处武陵山脉南部，云贵高原东侧。2001年被授予国家历史文化名城称号。该县在苗语湘西方言中称作“吉寨”，湘西方言苗文：Jib Zhes/tɕi35 tʂai42/。常住总人口約36万人，县人民政府驻沱江镇。"
+    },
+    "citySlug": "fenghuang",
+    "district": {
+      "fr": "Fenghuang",
+      "en": "Fenghuang",
+      "zh": "凤凰古城"
+    },
+    "coordinates": {
+      "lat": 27.95204,
+      "lng": 109.59158
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E5%87%A4%E5%87%B0-%E6%B5%81%E6%B5%AA%E7%9A%84%E7%8B%97%E7%8B%97.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Xian_de_Fenghuang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-shen-congwen-1198291",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Shen Congwen",
+      "fr": "Former Residence of Shen Congwen",
+      "zh": "沈从文故居"
+    },
+    "summary": {
+      "fr": "Site touristique à Fenghuang.",
+      "en": "Attraction in Fenghuang.",
+      "zh": "沈从文故居坐落在中国湖南省湘西土家族苗族自治州凤凰县沱江镇凤凰古城中营街，是一座典型的南方古四合院。"
+    },
+    "longDescription": {
+      "fr": "沈从文故居坐落在中国湖南省湘西土家族苗族自治州凤凰县沱江镇凤凰古城中营街，是一座典型的南方古四合院。",
+      "en": "沈从文故居坐落在中国湖南省湘西土家族苗族自治州凤凰县沱江镇凤凰古城中营街，是一座典型的南方古四合院。",
+      "zh": "沈从文故居坐落在中国湖南省湘西土家族苗族自治州凤凰县沱江镇凤凰古城中营街，是一座典型的南方古四合院。"
+    },
+    "citySlug": "fenghuang",
+    "district": {
+      "fr": "Fenghuang",
+      "en": "Fenghuang",
+      "zh": "凤凰古城"
+    },
+    "coordinates": {
+      "lat": 27.950633,
+      "lng": 109.59831
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%E6%B2%88%E4%BB%8E%E6%96%87%E6%95%85%E5%B1%85.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B2%88%E4%BB%8E%E6%96%87%E6%95%85%E5%B1%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shen-congwen-tomb-1244405",
+    "source": "generated",
+    "title": {
+      "en": "Shen Congwen Tomb",
+      "fr": "Shen Congwen Tomb",
+      "zh": "沈从文墓"
+    },
+    "summary": {
+      "fr": "Mémorial à Fenghuang.",
+      "en": "Memorial in Fenghuang.",
+      "zh": "沈从文墓位于沈从文的家乡湖南省湘西州凤凰县古城东郊南华山东北麓听涛山中。"
+    },
+    "longDescription": {
+      "fr": "沈从文墓位于沈从文的家乡湖南省湘西州凤凰县古城东郊南华山东北麓听涛山中。",
+      "en": "沈从文墓位于沈从文的家乡湖南省湘西州凤凰县古城东郊南华山东北麓听涛山中。",
+      "zh": "沈从文墓位于沈从文的家乡湖南省湘西州凤凰县古城东郊南华山东北麓听涛山中。"
+    },
+    "citySlug": "fenghuang",
+    "district": {
+      "fr": "Fenghuang",
+      "en": "Fenghuang",
+      "zh": "凤凰古城"
+    },
+    "coordinates": {
+      "lat": 27.9466383,
+      "lng": 109.6097961
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mémorial",
+      "en": "Memorial",
+      "zh": "纪念馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Shen_Congwen_Grave_in_Fenghuang_County.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B2%88%E4%BB%8E%E6%96%87%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ancient-city-of-fenghuang-2776323",
+    "source": "generated",
+    "title": {
+      "en": "Ancient City of Fenghuang",
+      "fr": "Ancient City of Fenghuang",
+      "zh": "凤凰古城"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Fenghuang.",
+      "en": "Heritage site in Fenghuang.",
+      "zh": "凤凰古城，或称凤凰县城，位于中国湖南省湘西土家族苗族自治州凤凰县沱江镇。\n凤凰古城所在的沱江镇古称镇竿。明清时，为五寨司城。是当时中国西南地区的交通要地。"
+    },
+    "longDescription": {
+      "fr": "凤凰古城，或称凤凰县城，位于中国湖南省湘西土家族苗族自治州凤凰县沱江镇。\n凤凰古城所在的沱江镇古称镇竿。明清时，为五寨司城。是当时中国西南地区的交通要地。",
+      "en": "凤凰古城，或称凤凰县城，位于中国湖南省湘西土家族苗族自治州凤凰县沱江镇。\n凤凰古城所在的沱江镇古称镇竿。明清时，为五寨司城。是当时中国西南地区的交通要地。",
+      "zh": "凤凰古城，或称凤凰县城，位于中国湖南省湘西土家族苗族自治州凤凰县沱江镇。\n凤凰古城所在的沱江镇古称镇竿。明清时，为五寨司城。是当时中国西南地区的交通要地。"
+    },
+    "citySlug": "fenghuang",
+    "district": {
+      "fr": "Fenghuang",
+      "en": "Fenghuang",
+      "zh": "凤凰古城"
+    },
+    "coordinates": {
+      "lat": 27.9525,
+      "lng": 109.6
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Fenghuang_County%2C_Hunan%2C_China%2C_21_December_2016a.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%87%A4%E5%87%B0%E5%8F%A4%E5%9F%8E",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

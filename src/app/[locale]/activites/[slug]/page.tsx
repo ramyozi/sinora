@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { withSocial } from "@/lib/page-metadata";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities } from "@/data/cities";
@@ -8,6 +8,7 @@ import {
   computeEditorialScore,
   curatedActivities,
   getActivityBySlug,
+  resolveActivitySlug,
   relatedFor,
 } from "@/data/activities";
 import {
@@ -71,7 +72,12 @@ export default async function ActivityPage({
   const { locale, slug } = await params;
   if (!isLocale(locale)) notFound();
   const activity = getActivityBySlug(slug);
-  if (!activity) notFound();
+  if (!activity) {
+    // Ancienne adresse (lieu revenu avec un autre identifiant) : redirection.
+    const current = resolveActivitySlug(slug);
+    if (current) permanentRedirect(`/${locale}/activites/${current}`);
+    notFound();
+  }
   const dict = await getDictionary(locale);
 
   const cityBySlug = new Map(getAllCities().map((c) => [c.slug, c]));

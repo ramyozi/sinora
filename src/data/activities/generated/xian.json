@@ -8,14 +8,14 @@
       "zh": "大明宫"
     },
     "summary": {
-      "fr": "The Daming Palace was the imperial palace complex of the Tang dynasty, located in its capital Chang'an. It served as the imperial residence of the Tang emperors for more than 220 years.",
+      "fr": "Le palais Daming(litt : palace de Grande Clarté) est le nom du complexe palatial ayant servi de résidence aux empereurs de la dynastie Tang.",
       "en": "The Daming Palace was the imperial palace complex of the Tang dynasty, located in its capital Chang'an. It served as the imperial residence of the Tang emperors for more than 220 years.",
       "zh": "大明宫又称东内，为唐长安城东北部的宫城。始建于唐太宗贞观八年（634年），是唐长安城的三座主要宫殿群中规模最大的一座。自唐高宗起，唐朝的帝王们大都在这里居住和处理朝政，作为国家的统治中心，历时达二百余年。"
     },
     "longDescription": {
-      "fr": "The Daming Palace was the imperial palace complex of the Tang dynasty, located in its capital Chang'an. It served as the imperial residence of the Tang emperors for more than 220 years. Today, it is designated as a national heritage site of China, and part of the UNESCO World Heritage Site \"Silk Roads: the Routes Network of Chang'an-Tianshan Corridor\". The area is located northeast of present-day Xi'an, Shaanxi Province.",
+      "fr": "Le palais Daming(litt : palace de Grande Clarté) est le nom du complexe palatial ayant servi de résidence aux empereurs de la dynastie Tang. Il se situait au nord-est de Chang'an, la capitale de l'empire, ce qui correspond actuellement à la ville-préfecture de Xi'an, dans la province du Shaanxi. Il a rempli ce rôle de résidence royale pendant plus de 220 ans. Aujourd'hui, le site de ce palais est classé héritage national de la Chine et un musée, le Daming Palace National Heritage Park…",
       "en": "The Daming Palace was the imperial palace complex of the Tang dynasty, located in its capital Chang'an. It served as the imperial residence of the Tang emperors for more than 220 years. Today, it is designated as a national heritage site of China, and part of the UNESCO World Heritage Site \"Silk Roads: the Routes Network of Chang'an-Tianshan Corridor\". The area is located northeast of present-day Xi'an, Shaanxi Province.",
-      "zh": "大明宫又称东内，为唐长安城东北部的宫城。始建于唐太宗贞观八年（634年），是唐长安城的三座主要宫殿群中规模最大的一座。自唐高宗起，唐朝的帝王们大都在这里居住和处理朝政，作为国家的统治中心，历时达二百余年。唐朝末期，整座宫殿毁于战火，其遗址位于今陕西省西安市城区的北郊。"
+      "zh": "大明宫又称东内，为唐长安城东北部的宫城。始建于唐太宗贞观八年（634年），是唐长安城的三座主要宫殿群中规模最大的一座。自唐高宗起，唐朝的帝王们大都在这里居住和处理朝政，作为国家的统治中心，历时达二百余年。唐朝末期，整座宫殿毁于战火其遗址位于今陕西省西安市城区的北郊。"
     },
     "citySlug": "xian",
     "district": {
@@ -29,9 +29,9 @@
     },
     "category": "monument",
     "subCategory": {
-      "fr": "heritage",
-      "en": "heritage",
-      "zh": "heritage"
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
     },
     "difficulty": "easy",
     "budget": "low",
@@ -62,10 +62,146 @@
     "badges": [
       "unesco"
     ],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Reconstructed_Danfeng_Men.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Reconstructed_Danfeng_Men.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/Palais_Daming",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-small-wild-goose-pagoda-4311674",
+    "source": "generated",
+    "title": {
+      "en": "Small Wild Goose Pagoda",
+      "fr": "Petite pagode de l'oie sauvage",
+      "zh": "小雁塔"
+    },
+    "summary": {
+      "fr": "La petite pagode de l'oie sauvage est une des deux principales pagodes de l'époque Tang de la ville de Xi'an, dans la province chinoise du Shaanxi.",
+      "en": "The Small Wild Goose Pagoda or Little Wild Goose Pagoda is a Tang-dynasty brick pagoda in the former Jianfu Temple precinct in Xi'an, Shaanxi, China.",
+      "zh": "小雁塔，又称荐福寺塔，是位于中华人民共和国陕西省西安市碑林区西安博物院院内的唐代密檐式砖塔。"
+    },
+    "longDescription": {
+      "fr": "La petite pagode de l'oie sauvage est une des deux principales pagodes de l'époque Tang de la ville de Xi'an, dans la province chinoise du Shaanxi. Elle a été construite entre 707 et 709, alors que la ville, connue sous le nom de Chang'an, était la plus peuplée de l'Empire. L'autre pagode notable est la grande pagode de l'oie sauvage, construite en 652 et restaurée en 704.",
+      "en": "The Small Wild Goose Pagoda or Little Wild Goose Pagoda is a Tang-dynasty brick pagoda in the former Jianfu Temple precinct in Xi'an, Shaanxi, China. It was built between 707 and 709, when the city was the imperial capital Chang'an, and was associated with the temple's translation of Buddhist texts brought from India.\nThe pagoda originally had fifteen storeys. Earthquake damage destroyed the upper two, leaving the present thirteen-storey structure, about 43.3 m (142 ft) high.",
+      "zh": "小雁塔，又称荐福寺塔，是位于中华人民共和国陕西省西安市碑林区西安博物院院内的唐代密檐式砖塔。塔始建于唐景龙年间（707年至709年），与荐福寺的佛经翻译活动有关，最初为十五层；明代地震损坏塔顶两层，现存十三层，高约43.3米。\n小雁塔保存了唐代长安佛塔的形制，也是唐代佛教经由陆上和海上交通传播的遗存。寺院钟声在清代被列入「关中八景」，称「雁塔晨钟」。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2408075,
+      "lng": 108.9373484
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 74,
+    "badges": [
+      "unesco"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Xiao_yan_ta.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Petite_pagode_de_l%27oie_sauvage",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-weiyang-palace-1251434",
+    "source": "generated",
+    "title": {
+      "en": "Weiyang Palace",
+      "fr": "Palais Weiyang",
+      "zh": "未央宫"
+    },
+    "summary": {
+      "fr": "Le Palais Weiyang était un complexe palatial situé près de la ville de Chang'an (actuelle Xi'an, province du Shaanxi, Chine). Construit en 200 av. J.-C.",
+      "en": "The Weiyang Palace was the principal imperial palace of the Western Han dynasty in Chang'an, now Xi'an, China. Emperor Gaozu of Han ordered its construction in 200 BC under the supervision of chancellor Xiao He.",
+      "zh": "未央宫是汉长安城的主要宫殿，遗址位于今中华人民共和国陕西省西安市未央区。宫城由汉高祖命丞相萧何主持营建，始建于汉高帝七年（前200年），西汉时期长期作为皇帝居所和中央政府所在地。"
+    },
+    "longDescription": {
+      "fr": "Le Palais Weiyang était un complexe palatial situé près de la ville de Chang'an (actuelle Xi'an, province du Shaanxi, Chine). Construit en 200 av. J.-C. sur ordre de l'empereur Han Gaozu et sous la supervision du premier ministre Xiao He, il servit de centre administratif et de résidence impériale sous la dynastie des Han occidentaux (206 av. J.-C.-9), puis plus tard sous les Jin occidentaux (265-316) et plusieurs autres États de la période des Dynasties du Nord et du Sud (420-589).",
+      "en": "The Weiyang Palace was the principal imperial palace of the Western Han dynasty in Chang'an, now Xi'an, China. Emperor Gaozu of Han ordered its construction in 200 BC under the supervision of chancellor Xiao He. The complex contained audience halls, government offices, residential quarters, gardens, and ritual spaces, and served as the political centre of the Western Han empire.\nLater dynasties continued to use or rebuild parts of the palace, including the Xin, Eastern Han, Western Jin, Former Zhao, Former Qin, Later Qin, Western Wei, Northern Zhou, and early Sui.",
+      "zh": "未央宫是汉长安城的主要宫殿，遗址位于今中华人民共和国陕西省西安市未央区。宫城由汉高祖命丞相萧何主持营建，始建于汉高帝七年（前200年），西汉时期长期作为皇帝居所和中央政府所在地。宫内设前殿、椒房殿、中央官署、少府、沧池等区域，宫墙设正门、掖门和角楼，整体范围约4.8平方公里。\n未央宫在西汉以后仍被新莽、东汉末年以及西晋、前赵、前秦、后秦、西魏、北周和隋初政权使用或改建，是中国古代宫城长期沿用的实例。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.302479,
+      "lng": 108.8571576
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 74,
+    "badges": [
+      "unesco"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Historic_Site_of_Weiyang_Palace_08_2013-09.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Palais_Weiyang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-qinglong-temple-0338331",
@@ -76,14 +212,14 @@
       "zh": "青龙寺"
     },
     "summary": {
-      "fr": "Qinglong Temple, also known as Shifo Temple, is a Buddhist temple located in Xi'an, Shaanxi, China.",
+      "fr": "Temple bouddhiste de Chang'an (Xi'an), au Shaanxi, à Xi'an.",
       "en": "Qinglong Temple, also known as Shifo Temple, is a Buddhist temple located in Xi'an, Shaanxi, China.",
-      "zh": "青龍寺，又名石佛寺，位於陕西省西安市雁塔区鐵爐廟村北樂游原。\n青龍寺是唐密的祖庭。該寺創建於隋文帝開皇二年（582年），初名靈感寺。唐睿宗景雲二年（711年），正式稱為青龍寺。"
+      "zh": "青龙寺，又名石佛寺，位于中华人民共和国陕西省西安市雁塔区乐游原，是隋唐长安城内的一座佛教寺院遗址。寺院创建于隋文帝开皇二年（582年），初名灵感寺；唐睿宗景云二年（711年）改称青龙寺。"
     },
     "longDescription": {
       "fr": "Qinglong Temple, also known as Shifo Temple, is a Buddhist temple located in Xi'an, Shaanxi, China. In the mid-Tang dynasty (618-907), Huiguo taught Vajrayana at the temple, his Japanese disciple Kūkai introduced it to Japan, since then, Qinglong Temple became the cradle of Vajrayana of both Chinese and Japanese Buddhism.",
       "en": "Qinglong Temple, also known as Shifo Temple, is a Buddhist temple located in Xi'an, Shaanxi, China. In the mid-Tang dynasty (618-907), Huiguo taught Vajrayana at the temple, his Japanese disciple Kūkai introduced it to Japan, since then, Qinglong Temple became the cradle of Vajrayana of both Chinese and Japanese Buddhism.",
-      "zh": "青龍寺，又名石佛寺，位於陕西省西安市雁塔区鐵爐廟村北樂游原。\n青龍寺是唐密的祖庭。該寺創建於隋文帝開皇二年（582年），初名靈感寺。唐睿宗景雲二年（711年），正式稱為青龍寺。"
+      "zh": "青龙寺，又名石佛寺，位于中华人民共和国陕西省西安市雁塔区乐游原，是隋唐长安城内的一座佛教寺院遗址。寺院创建于隋文帝开皇二年（582年），初名灵感寺；唐睿宗景云二年（711年）改称青龙寺。\n唐代中晚期，青龙寺是唐密传授和中日佛教交流的重要场所。僧人惠果在此传法，日本留学僧空海从其受学后回国创立真言宗；入唐八家中的空海、圆行、圆仁、惠运、圆珍和宗睿也曾先后来寺学习。"
     },
     "citySlug": "xian",
     "district": {
@@ -128,10 +264,10 @@
     "reviewCount": 0,
     "editorialScore": 70,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E8%A5%BF%E5%AE%89%E9%9D%92%E9%BE%99%E5%AF%BA-%E6%83%A0%E6%9E%9C%E7%A9%BA%E6%B5%B7%E7%BA%AA%E5%BF%B5%E5%A0%82_02.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E8%A5%BF%E5%AE%89%E9%9D%92%E9%BE%99%E5%AF%BA-%E6%83%A0%E6%9E%9C%E7%A9%BA%E6%B5%B7%E7%BA%AA%E5%BF%B5%E5%A0%82_02.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_Qinglong_(Xi%27an)",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-han-yang-ling-1757904",
@@ -194,10 +330,10 @@
     "reviewCount": 0,
     "editorialScore": 70,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Empress_Wang_burial_mound.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Empress_Wang_burial_mound.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/Han_Yang_Ling",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-great-mosque-of-xi-an-5010012",
@@ -209,12 +345,12 @@
     },
     "summary": {
       "fr": "La grande mosquée de Xi'an est la plus grande et mieux préservée des premières mosquées de la Chine.",
-      "en": "The Great Mosque of Xi'an, also known as the Huajue Xiang Mosque (化觉巷清真寺; Huàjué Xiàng Qīngzhēnsì) due to its location on 30 Huajue Lane, and is sometimes called the Great Eastern Mosque (东大寺; Dōng Dàsì), is a mosque…",
+      "en": "The Great Mosque of Xi'an, also known as the Huajue Xiang Mosque (化觉巷清真寺; Huàjué Xiàng Qīngzhēnsì) due to its location on 30 Huajue Lane, and is sometimes called the Great Eastern Mosque (东大寺; Dōng Dàsì), is a mosque located in the eastern segments of the Xi'an Muslim Quarter (回民街), Xi'an, in the Shaanxi province of China. It is one of the largest premodern mosques in China.",
       "zh": "西安清真大寺，位于中华人民共和国陕西省西安市西安鼓楼西北的化觉巷内，又称为化觉巷清真大寺、清真大寺，占地约一万三千多平方米，建筑面积六千多平方米。全寺院沿东西走向呈长方形，共分四进院落。"
     },
     "longDescription": {
       "fr": "La grande mosquée de Xi'an est la plus grande et mieux préservée des premières mosquées de la Chine. Localisée à Xi'an, capitale de la province de Shaanxi, elle est le signe de la très grande ouverture des Tang aux communautés étrangères. La mosquée mesure environ 248 × 48 m, occupant environ 12 000 m2. Une stèle d’époque Ming date la mosquée de 742.",
-      "en": "The Great Mosque of Xi'an, also known as the Huajue Xiang Mosque (化觉巷清真寺; Huàjué Xiàng Qīngzhēnsì) due to its location on 30 Huajue Lane, and is sometimes called the Great Eastern Mosque (东大寺; Dōng Dàsì), is a mosque located in the eastern segments of the Xi'an Muslim Quarter (回民街), Xi'an, in the Shaanxi province of China.\nIt is one of the largest premodern mosques in China. The mosque was built in 742 CE during the Tang dynasty, at the time when Xi'an (Chang'an) was the world's largest city, its current form was largely constructed in 1384 CE…",
+      "en": "The Great Mosque of Xi'an, also known as the Huajue Xiang Mosque (化觉巷清真寺; Huàjué Xiàng Qīngzhēnsì) due to its location on 30 Huajue Lane, and is sometimes called the Great Eastern Mosque (东大寺; Dōng Dàsì), is a mosque located in the eastern segments of the Xi'an Muslim Quarter (回民街), Xi'an, in the Shaanxi province of China.\nIt is one of the largest premodern mosques in China. Traditional accounts date the mosque's founding to 742 CE during the Tang dynasty, at the time when Xi'an (Chang'an) was the world's largest city, its current form was largely…",
       "zh": "西安清真大寺，位于中华人民共和国陕西省西安市西安鼓楼西北的化觉巷内，又称为化觉巷清真大寺、清真大寺，占地约一万三千多平方米，建筑面积六千多平方米。全寺院沿东西走向呈长方形，共分四进院落。西安清真大寺是中国四大清真寺之一，也是西安最早的一座清真寺，经历代修护保存至今。\n它与西安大学习巷清真寺并称为中国西安最古老的两座清真大寺，因其在大学习巷寺以东，故又叫东大寺。"
     },
     "citySlug": "xian",
@@ -262,142 +398,10 @@
     "reviewCount": 0,
     "editorialScore": 70,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Chinese-style_minaret_of_the_Great_Mosque.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Chinese-style_minaret_of_the_Great_Mosque.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/Grande_mosqu%C3%A9e_de_Xi%27an",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-weiyang-palace-1525318",
-    "source": "generated",
-    "title": {
-      "en": "Weiyang Palace",
-      "fr": "Palais Weiyang",
-      "zh": "未央宫"
-    },
-    "summary": {
-      "fr": "Le Palais Weiyang était un complexe palatial situé près de la ville de Chang'an (actuelle Xi'an, province du Shaanxi, Chine). Construit en 200 av. J.-C.",
-      "en": "The Weiyang Palace was the main imperial palace complex of the Han dynasty and numerous other Chinese dynasties, located in the city of Chang'an (modern-day Xi'an).",
-      "zh": "未央宫，位于中华人民共和国陕西省西安市未央区，是汉长安城的主要宫殿之一。该宫始建于汉高帝七年（前200年），建成于汉高帝九年（前198年）。"
-    },
-    "longDescription": {
-      "fr": "Le Palais Weiyang était un complexe palatial situé près de la ville de Chang'an (actuelle Xi'an, province du Shaanxi, Chine). Construit en 200 av. J.-C. sur ordre de l'empereur Han Gaozu et sous la supervision du premier ministre Xiao He, il servit de centre administratif et de résidence impériale sous la dynastie des Han occidentaux (206 av. J.-C.-9), puis plus tard sous les Jin occidentaux (265-316) et plusieurs autres États de la période des Dynasties du Nord et du Sud (420-589).",
-      "en": "The Weiyang Palace was the main imperial palace complex of the Han dynasty and numerous other Chinese dynasties, located in the city of Chang'an (modern-day Xi'an). It was built in 200 BC at the request of the Emperor Gaozu of Han, under the supervision of his prime minister Xiao He. It served as the administrative centre and imperial residence of the Western Han, the Xin dynasty, the Eastern Han (during the reign of the Emperor Xian of Han), the Western Jin (during the reign of the Emperor Min of Jin), the Han-Zhao, the Former Qin, the Later Qin, the Western Wei, the Northern Zhou, and the early…",
-      "zh": "未央宫，位于中华人民共和国陕西省西安市未央区，是汉长安城的主要宫殿之一。该宫始建于汉高帝七年（前200年），建成于汉高帝九年（前198年）。未央宫平面呈长方形，共分前殿、椒房殿、中央官署、少府、沧池等主要建筑，宫墙四周开有正门和掖门，宫墙四角建有角楼。西汉末年，未央宫一度被焚毁，东汉时得以重修。"
-    },
-    "citySlug": "xian",
-    "district": {
-      "fr": "Xi'an",
-      "en": "Xi'an",
-      "zh": "西安"
-    },
-    "coordinates": {
-      "lat": 34.302479,
-      "lng": 108.8571576
-    },
-    "category": "park",
-    "subCategory": {
-      "fr": "Site touristique",
-      "en": "Attraction",
-      "zh": "景点"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 60,
-      "maxMinutes": 120
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "automne"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 65,
-    "setting": "outdoor",
-    "weatherSensitivity": "moderate",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 70,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Historic_Site_of_Weiyang_Palace_08_2013-09.JPG",
-    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Palais_Weiyang",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-small-wild-goose-pagoda-4311674",
-    "source": "generated",
-    "title": {
-      "en": "Small Wild Goose Pagoda",
-      "fr": "Petite pagode de l'oie sauvage",
-      "zh": "小雁塔"
-    },
-    "summary": {
-      "fr": "La petite pagode de l'oie sauvage est une des deux principales pagodes de l'époque Tang de la ville de Xi'an, dans la province chinoise du Shaanxi.",
-      "en": "The Small or Little Wild Goose Pagoda is one of two significant Buddhist pagodas in Xi'an, Shaanxi, China, the site of the old Han and Tang capital Chang'an.",
-      "zh": "小雁塔，亦称荐福寺佛塔，位于中华人民共和国陕西省西安市，是一座砖木结构的佛塔。该塔始建于唐代景龙年间，初有15层，地基有地宫，相传塔體曾在歷代地震中三裂三合。清康熙年间，以小雁塔为主的“雁塔晨钟”被列为关中八景之一。"
-    },
-    "longDescription": {
-      "fr": "La petite pagode de l'oie sauvage est une des deux principales pagodes de l'époque Tang de la ville de Xi'an, dans la province chinoise du Shaanxi. Elle a été construite entre 707 et 709, alors que la ville, connue sous le nom de Chang'an, était la plus peuplée de l'Empire. L'autre pagode notable est la grande pagode de l'oie sauvage, construite en 652 et restaurée en 704.",
-      "en": "The Small or Little Wild Goose Pagoda is one of two significant Buddhist pagodas in Xi'an, Shaanxi, China, the site of the old Han and Tang capital Chang'an. The other notable pagoda is the Giant Wild Goose Pagoda, originally built in 652 and restored in 704. This pagoda, along with the Giant Wild Goose Pagoda and other sites along the Silk Road, was inscribed in 2014 on the UNESCO World Heritage List as the Silk Roads: the Routes Network of Chang'an-Tianshan Corridor World Heritage Site.",
-      "zh": "小雁塔，亦称荐福寺佛塔，位于中华人民共和国陕西省西安市，是一座砖木结构的佛塔。该塔始建于唐代景龙年间，初有15层，地基有地宫，相传塔體曾在歷代地震中三裂三合。清康熙年间，以小雁塔为主的“雁塔晨钟”被列为关中八景之一。1961年，小雁塔被列为全国重点文物保护单位。"
-    },
-    "citySlug": "xian",
-    "district": {
-      "fr": "Xi'an",
-      "en": "Xi'an",
-      "zh": "西安"
-    },
-    "coordinates": {
-      "lat": 34.2408075,
-      "lng": 108.9373484
-    },
-    "category": "monument",
-    "subCategory": {
-      "fr": "Site touristique",
-      "en": "Attraction",
-      "zh": "景点"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 60,
-      "maxMinutes": 120
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "automne"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 55,
-    "setting": "outdoor",
-    "weatherSensitivity": "moderate",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 70,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Xiao_yan_ta.jpg",
-    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Petite_pagode_de_l%27oie_sauvage",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-tang-paradise-8399358",
@@ -408,14 +412,14 @@
       "zh": "大唐芙蓉园"
     },
     "summary": {
-      "fr": "theme park - Xi'an",
-      "en": "Tang Paradise is a large theme park in the city of Xi'an, the capital of Shaanxi province, Northwest China.",
-      "zh": "大唐芙蓉园位于陕西省西安市雁塔区曲江新区，在大雁塔东的唐朝曲江池遗址以北，是一座仿照唐朝的皇家禁苑建造的主题公园。"
+      "fr": "Parc d'attractions à Xi'an.",
+      "en": "Tang Paradise is a modern cultural theme park in Yanta District, Xi'an, Shaanxi, China. It stands near the historic Qujiang Pool and Furong Garden area of Chang'an, the capital of the Tang dynasty.",
+      "zh": "大唐芙蓉园位于中华人民共和国陕西省西安市雁塔区曲江新区，是一座以唐朝文化为主题的现代园林和主题公园，邻近大雁塔及唐代曲江池、芙蓉园故址。"
     },
     "longDescription": {
-      "fr": "Tang Paradise is a large theme park in the city of Xi'an, the capital of Shaanxi province, Northwest China. The park is at or near the site of an earlier garden Furong Garden (芙蓉园) complex in the city of Chang'an, the capital of the Tang dynasty.\nThe park features numerous buildings, squares, and gardens, all incorporating features of traditional Tang Chinese architecture, such as eaves and cornices. Some features are named after historical sites or buildings.",
-      "en": "Tang Paradise is a large theme park in the city of Xi'an, the capital of Shaanxi province, Northwest China. The park is at or near the site of an earlier garden Furong Garden (芙蓉园) complex in the city of Chang'an, the capital of the Tang dynasty.\nThe park features numerous buildings, squares, and gardens, all incorporating features of traditional Tang Chinese architecture, such as eaves and cornices. Some features are named after historical sites or buildings.",
-      "zh": "大唐芙蓉园位于陕西省西安市雁塔区曲江新区，在大雁塔东的唐朝曲江池遗址以北，是一座仿照唐朝的皇家禁苑建造的主题公园。"
+      "fr": "Tang Paradise is a modern cultural theme park in Yanta District, Xi'an, Shaanxi, China. It stands near the historic Qujiang Pool and Furong Garden area of Chang'an, the capital of the Tang dynasty. The park is not a complete reconstruction of the ancient imperial garden; its layout and buildings are modern interpretations of Tang architectural and court culture.\nConstruction began in 2002 and the park opened in 2005.",
+      "en": "Tang Paradise is a modern cultural theme park in Yanta District, Xi'an, Shaanxi, China. It stands near the historic Qujiang Pool and Furong Garden area of Chang'an, the capital of the Tang dynasty. The park is not a complete reconstruction of the ancient imperial garden; its layout and buildings are modern interpretations of Tang architectural and court culture.\nConstruction began in 2002 and the park opened in 2005.",
+      "zh": "大唐芙蓉园位于中华人民共和国陕西省西安市雁塔区曲江新区，是一座以唐朝文化为主题的现代园林和主题公园，邻近大雁塔及唐代曲江池、芙蓉园故址。园区并非唐代皇家园林原址建筑的完整复原，而是依据唐代建筑、园林和宫廷文化元素进行的当代规划与营建。\n园区于2005年4月11日正式对外开放。"
     },
     "citySlug": "xian",
     "district": {
@@ -429,9 +433,9 @@
     },
     "category": "iconic",
     "subCategory": {
-      "fr": "theme park",
-      "en": "theme park",
-      "zh": "theme park"
+      "fr": "Parc d'attractions",
+      "en": "Theme park",
+      "zh": "主题公园"
     },
     "difficulty": "easy",
     "budget": "low",
@@ -460,10 +464,406 @@
     "reviewCount": 0,
     "editorialScore": 70,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/XiAn_qujiang.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/XiAn_qujiang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://en.wikipedia.org/wiki/Tang_Paradise",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chang-an-6501000",
+    "source": "generated",
+    "title": {
+      "en": "Chang'an",
+      "fr": "Chang'an",
+      "zh": "长安"
+    },
+    "summary": {
+      "fr": "Chang'an, aujourd'hui Xi'an dans la province du Shaanxi, fut la capitale de plus de dix dynasties durant toute l'histoire de la Chine.",
+      "en": "Chang'an, located in China's Shaanxi Province, was the capital city of several Chinese dynasties, including the Western Han and the Tang, from 202 BC to 907 AD. At various times, it was the largest city in the world.",
+      "zh": "长安（中古擬音：ɖjɑɴ ʔ̙ɑn，上古擬音：draŋ ʔˤan）是世界历史上举足轻重的著名都城，也是今西安市的古称，阿拉伯地区与拜占庭帝国旧称之为胡姆丹（Khumdan）。"
+    },
+    "longDescription": {
+      "fr": "Chang'an, aujourd'hui Xi'an dans la province du Shaanxi, fut la capitale de plus de dix dynasties durant toute l'histoire de la Chine. Son nom signifie « paix perpétuelle » en chinois classique, car cette capitale fut utilisée à plusieurs reprises par des nouveaux dirigeants chinois venant de fonder une dynastie. Pendant la courte dynastie Xin, la ville a été rebaptisée « Paix constante » ; mais elle a repris son ancien nom par la suite. À l'époque de la dynastie Ming, une nouvelle ville fortifiée nommée Xi'an, qui signifie «…",
+      "en": "Chang'an, located in China's Shaanxi Province, was the capital city of several Chinese dynasties, including the Western Han and the Tang, from 202 BC to 907 AD. At various times, it was the largest city in the world. Its name was subsequently changed, and during the Ming dynasty period its modern name of Xi'an was adopted. The site of Chang'an south of the Wei River in central Xi'an has been inhabited since Neolithic times, when the Yangshao culture had a major center at Banpo to its south during the 5th millennium BC. Fenghao, the twin capitals of the Western Zhou, straddled the Feng River to its southwest…",
+      "zh": "长安（中古擬音：ɖjɑɴ ʔ̙ɑn，上古擬音：draŋ ʔˤan）是世界历史上举足轻重的著名都城，也是今西安市的古称，阿拉伯地区与拜占庭帝国旧称之为胡姆丹（Khumdan）。其地点由于历史原因有过多次迁徙，但大致位于现在关中平原的西安和咸阳附近。四关拱护，八水环绕，农业上天府之国，军事上易守难攻。周、秦、汉、隋、唐等十余个朝代建都于此，是古中國的最重要的大都市。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.308333333,
+      "lng": 108.858333333
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Prince_Yide%27s_tomb%2C_towers.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Chang%27an",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-silk-roads-the-routes-network-of-chang-an-tiansh-7277933",
+    "source": "generated",
+    "title": {
+      "en": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
+      "fr": "Routes de la soie: le réseau de routes du corridor de Chang’an-Tian-shan",
+      "zh": "丝绸之路：长安-天山廊道的路网"
+    },
+    "summary": {
+      "fr": "« Routes de la soie : le réseau de routes du corridor de Chang'an-Tian-shan » est un site sériel transfrontalier du patrimoine mondial, réparti sur trois pays asiatiques : Chine, Kazakhstan et Kirghizistan.",
+      "en": "Silk Roads: The Routes Network of Chang'an-Tian Shan Corridor is a UNESCO World Heritage Site which covers the Chang'an-Tianshan portion of the ancient Silk Road and historical sites along the route.",
+      "zh": "絲綢之路：長安-天山廊道的路網是联合国教科文组织登記的世界遗产，包括丝绸之路上的一段路线及相关古遗址遗迹，其在古代东西文化交流上扮演了重要角色。"
+    },
+    "longDescription": {
+      "fr": "« Routes de la soie : le réseau de routes du corridor de Chang'an-Tian-shan » est un site sériel transfrontalier du patrimoine mondial, réparti sur trois pays asiatiques : Chine, Kazakhstan et Kirghizistan.",
+      "en": "Silk Roads: The Routes Network of Chang'an-Tian Shan Corridor is a UNESCO World Heritage Site which covers the Chang'an-Tianshan portion of the ancient Silk Road and historical sites along the route. On June 22, 2014, UNESCO designated a 5,000 km (3,100 mi) stretch of the Silk Road network from Central China to the Zhetysu region of Central Asia as a World Heritage site. The corridor spans China, Kazakhstan and Kyrgyzstan and includes 33 new sites and several previously designated heritage sites.",
+      "zh": "絲綢之路：長安-天山廊道的路網是联合国教科文组织登記的世界遗产，包括丝绸之路上的一段路线及相关古遗址遗迹，其在古代东西文化交流上扮演了重要角色。\n2014年6月22日，联合国教科文组织认定自中国中原地区至中亚七河地区这段5000公里路网为新的世界遗产，并以“丝绸之路：长安－天山廊道的路网”来命名。遗产点包括重点城镇遗迹、商贸城市、交通遗迹、宗教遗迹及相关遗迹等5类代表性遗迹共计33处。联合国教科文组织预计丝绸之路的其他路网及古遗址遗迹会在未来几年纳入世界遗产。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.3044,
+      "lng": 108.8572
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Yumen_Guan_Dunhuang_Jiuquan_Gansu_China_%E6%95%A6%E7%85%8C_%E7%8E%89%E9%97%A8%E5%85%B3%E9%81%97%E5%9D%80_-_panoramio_%281%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Routes_de_la_soie_:_le_r%C3%A9seau_de_routes_du_corridor_de_Chang%27an-Tian-shan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-epang-palace-1073538",
+    "source": "generated",
+    "title": {
+      "en": "Epang Palace",
+      "fr": "Palais Epang",
+      "zh": "阿房宮"
+    },
+    "summary": {
+      "fr": "Le palais Epang était un complexe palatial Chinois construit pendant le règne de l'empereur Qin Shi Huang, premier empereur de Chine et fondateur de l'éphémère dynastie Qin.",
+      "en": "The Epang or Efang Palace was a Chinese palace complex built during the reign of Qin Shi Huang, the first emperor of China and the founder of the short-lived Qin dynasty. It is located in western Xi'an, Shaanxi.",
+      "zh": "阿房（Ēpáng）宫，是一组始建于秦朝的未完工宫殿，始建于秦始皇三十五年（公元前212年），秦朝灭亡前后废弃，相传其被项羽纵火焚毁。"
+    },
+    "longDescription": {
+      "fr": "Le palais Epang était un complexe palatial Chinois construit pendant le règne de l'empereur Qin Shi Huang, premier empereur de Chine et fondateur de l'éphémère dynastie Qin. Il est situé à l'ouest de Xi'an, la capitale de la province de Shaanxi. Les archéologues pensent que seule la salle correspondant au hall d'entrée a été achevé avant que la capitale ne soit mise à sac en 206 avant notre ère.",
+      "en": "The Epang or Efang Palace was a Chinese palace complex built during the reign of Qin Shi Huang, the first emperor of China and the founder of the short-lived Qin dynasty. It is located in western Xi'an, Shaanxi.",
+      "zh": "阿房（Ēpáng）宫，是一组始建于秦朝的未完工宫殿，始建于秦始皇三十五年（公元前212年），秦朝灭亡前后废弃，相传其被项羽纵火焚毁。1923年，考古工作者开始寻找阿房宫遗址，并最终确认一组位于今中华人民共和国陕西省西安市长安区和未央区交界处的夯土基址为阿房宫遗址，这些基址主要位于阿房村的周围，其中主要遗迹包括前殿、上天台、磁石门等遗址。1961年，阿房宫遗址被列为全国重点文物保护单位。\n在2002年的考古发掘中，考古工作人员发现该建筑并没有被火焚烧过的痕迹，而整个阿房宫在被毁之前并未建成。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.26327,
+      "lng": 108.8089
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/%E9%98%BF%E6%88%BF%E5%AE%AB%E9%81%97%E5%9D%80%E5%A4%A7%E9%97%A8.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Palais_Epang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-stele-forest-641427",
+    "source": "generated",
+    "title": {
+      "en": "Stele Forest",
+      "fr": "Forêt de stèles",
+      "zh": "西安碑林博物馆"
+    },
+    "summary": {
+      "fr": "La forêt de stèles, ou musée Beilin de Xi'an, est un musée d'histoire rassemblant des stèles et des sculptures de pierre principalement bouddhistes, situé à Xi'an, dans la province chinoise du Shaanxi.",
+      "en": "The Xi'an Beilin Museum, commonly known as the Stele Forest, is a museum of inscribed stone monuments and stone sculpture in Beilin District, Xi'an.",
+      "zh": "西安碑林位于中华人民共和国陕西省西安市三学街西安府文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆，是西安碑林博物馆的主体。碑林中荟萃了中国古代精美碑石艺术，石碑众多，还有丰富的碑石墓志、石刻艺术品。"
+    },
+    "longDescription": {
+      "fr": "La forêt de stèles, ou musée Beilin de Xi'an, est un musée d'histoire rassemblant des stèles et des sculptures de pierre principalement bouddhistes, situé à Xi'an, dans la province chinoise du Shaanxi.\nLe musée est installé dans les bâtiments d'un temple confucianiste fondé au XIe siècle. En 1992, en raison du grand nombre de stèles présentes, il a été officiellement renommé « forêt de stèles ».",
+      "en": "The Xi'an Beilin Museum, commonly known as the Stele Forest, is a museum of inscribed stone monuments and stone sculpture in Beilin District, Xi'an. Its historical collection was established at the local Confucian temple and prefectural school in 1087. The museum preserves texts and sculptures dating from the Han dynasty to the Qing dynasty, including Confucian classics, major works of Chinese calligraphy, religious inscriptions and funerary sculpture.",
+      "zh": "西安碑林位于中华人民共和国陕西省西安市三学街西安府文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆，是西安碑林博物馆的主体。碑林中荟萃了中国古代精美碑石艺术，石碑众多，还有丰富的碑石墓志、石刻艺术品。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.255729214,
+      "lng": 108.948201394
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Xi%27anviewpic9.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/For%C3%AAt_de_st%C3%A8les",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-francis-cathedral-of-xi-an-2942334",
+    "source": "generated",
+    "title": {
+      "en": "St. Francis Cathedral of Xi'an",
+      "fr": "Cathédrale Saint-François de Xi'an",
+      "zh": "西安方济各主教座堂"
+    },
+    "summary": {
+      "fr": "Église du Shaanxi, à Xi'an.",
+      "en": "St. Francis Cathedral is a Catholic cathedral located in Xi'an, Shaanxi, China. Its construction began in 1716 and was completed in 1727.",
+      "zh": "西安方济各主教座堂又称天主教西安南堂，是天主教西安教区的主教座堂，位于中国陕西省西安市莲湖区北院门街道五星街（旧地名土地庙十字）17号，是一座起源于1716年的古老的天主教堂。"
+    },
+    "longDescription": {
+      "fr": "St. Francis Cathedral is a Catholic cathedral located in Xi'an, Shaanxi, China. Its construction began in 1716 and was completed in 1727. Since 1930, the church has been the cathedral of the Roman Catholic Archdiocese of Xi'an.",
+      "en": "St. Francis Cathedral is a Catholic cathedral located in Xi'an, Shaanxi, China. Its construction began in 1716 and was completed in 1727. Since 1930, the church has been the cathedral of the Roman Catholic Archdiocese of Xi'an.",
+      "zh": "西安方济各主教座堂又称天主教西安南堂，是天主教西安教区的主教座堂，位于中国陕西省西安市莲湖区北院门街道五星街（旧地名土地庙十字）17号，是一座起源于1716年的古老的天主教堂。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.257950035,
+      "lng": 108.929130849
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E8%A5%BF%E5%AE%89%E5%8D%97%E5%A0%82.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Fran%C3%A7ois_de_Xi%27an",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guangren-temple-1061833",
+    "source": "generated",
+    "title": {
+      "en": "Guangren Temple",
+      "fr": "Temple Guangren",
+      "zh": "广仁寺"
+    },
+    "summary": {
+      "fr": "Temple du bouddhisme tibétain à Xi'an, province du Shaanxi, à Xi'an.",
+      "en": "Guangren Temple, also called Guangren Lama Temple, is a Buddhist temple located in Lianhu District of Xi'an, Shaanxi, China. It is the only Tibetan Buddhist temple in Shaanxi.",
+      "zh": "广仁寺位于中华人民共和国陕西省西安市莲湖区，靠近西安城墙西北角，是一座藏传佛教格鲁派寺院。"
+    },
+    "longDescription": {
+      "fr": "Le temple Guangren est un temple lamaïque de la ville de Xi'an, dans la province du Shaanxi, en République populaire de Chine, crée aux environs de 1703 à 1705, par l'empereur Kangxi.",
+      "en": "Guangren Temple, also called Guangren Lama Temple, is a Buddhist temple located in Lianhu District of Xi'an, Shaanxi, China. It is the only Tibetan Buddhist temple in Shaanxi.",
+      "zh": "广仁寺位于中华人民共和国陕西省西安市莲湖区，靠近西安城墙西北角，是一座藏传佛教格鲁派寺院。寺院由康熙帝敕建于1703年至1705年，是清朝中央政府联系西北、西藏和蒙古地区宗教人士的重要场所，也是陕西省现存唯一仍作为宗教活动场所使用的藏传佛教寺院。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.27642353,
+      "lng": 108.92108583
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Guangren_Temple_09_2011-07.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_Guangren",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-xiangji-temple-5229729",
@@ -474,7 +874,7 @@
       "zh": "香积寺"
     },
     "summary": {
-      "fr": "Temple - Xi'an",
+      "fr": "Bâtiment du Shaanxi, à Xi'an.",
       "en": "Xiangji Temple is a Buddhist temple located in Chang'an District of Xi'an, Shaanxi. The temple is regarded as the cradle of Pure Land Buddhism.",
       "zh": "香积寺，曾用名开利寺。是一座佛教寺院，坐落于中华人民共和国陕西省西安市长安区郭杜街道香积寺村，为中国佛教净土宗的祖庭，也是唐代知名的樊川八大寺之一。"
     },
@@ -528,10 +928,10 @@
     "reviewCount": 0,
     "editorialScore": 66,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Xiangji_Temple_2018-5.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Xiangji_Temple_2018-5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://en.wikipedia.org/wiki/Xiangji_Temple_(Shaanxi)",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-daxingshan-temple-2281883",
@@ -542,14 +942,14 @@
       "zh": "大兴善寺"
     },
     "summary": {
-      "fr": "Temple - Xi'an",
+      "fr": "Bâtiment du Shaanxi, à Xi'an.",
       "en": "Daxingshan Temple is a Buddhist temple located in Yanta District of Xi'an, Shaanxi.",
-      "zh": "大兴善寺，位于中國陕西省西安市城南的小寨区域，是一座汉传佛教密宗寺院。"
+      "zh": "大兴善寺位于中华人民共和国陕西省西安市雁塔区小寨路街道，是一座汉传佛教寺院。其前身可追溯至西晋泰始二年（266年）创建的遵善寺，以及西魏大统五年（539年）建立的陟岵寺。"
     },
     "longDescription": {
       "fr": "Daxingshan Temple is a Buddhist temple located in Yanta District of Xi'an, Shaanxi.\nThe temple had reached unprecedented heyday in the Tang dynasty (618-907), when Śubhakarasiṃha, Vajrabodhi and Amoghavajra taught Chinese Esoteric Buddhism in the temple, known as the \"Three Prominent Buddhist Monks in the Kaiyuan Period\" (开元三大士). Then Japanese Buddhist monks Ennin and Enchin introduced it to Japan, since then, Daxingshan Temple became the cradle of Chinese Esoteric Buddhism. Daxingshan Temple, Daci'en Temple and Jianfu Temple became the…",
       "en": "Daxingshan Temple is a Buddhist temple located in Yanta District of Xi'an, Shaanxi.\nThe temple had reached unprecedented heyday in the Tang dynasty (618-907), when Śubhakarasiṃha, Vajrabodhi and Amoghavajra taught Chinese Esoteric Buddhism in the temple, known as the \"Three Prominent Buddhist Monks in the Kaiyuan Period\" (开元三大士). Then Japanese Buddhist monks Ennin and Enchin introduced it to Japan, since then, Daxingshan Temple became the cradle of Chinese Esoteric Buddhism. Daxingshan Temple, Daci'en Temple and Jianfu Temple became the…",
-      "zh": "大兴善寺，位于中國陕西省西安市城南的小寨区域，是一座汉传佛教密宗寺院。"
+      "zh": "大兴善寺位于中华人民共和国陕西省西安市雁塔区小寨路街道，是一座汉传佛教寺院。其前身可追溯至西晋泰始二年（266年）创建的遵善寺，以及西魏大统五年（539年）建立的陟岵寺。隋文帝开皇年间在该两寺故址上扩建新寺，因寺址位于长安城靖善坊，遂取寺院所在的“大兴”城之首字与“靖善”之次字，赐名大兴善寺。该寺在隋代为最高宗教管理机构与国立译经道场；唐代开元年间，天竺僧人善无畏、金刚智与不空（佛教史上合称为“开元三大士”）在大兴善寺传授密法，该寺也因此被后世视为中国佛教宗派密宗的祖庭。"
     },
     "citySlug": "xian",
     "district": {
@@ -596,10 +996,10 @@
     "reviewCount": 0,
     "editorialScore": 66,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Xingshan_Temple.JPG",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Xingshan_Temple.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://en.wikipedia.org/wiki/Daxingshan_Temple",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-daci-en-temple-6050971",
@@ -610,14 +1010,14 @@
       "zh": "大慈恩寺"
     },
     "summary": {
-      "fr": "Temple - Xi'an",
+      "fr": "Temple bouddhiste situé dans le district de Yanta, Xi'an, province du Shaanxi, Chine.",
       "en": "Daci'en Temple is a Buddhist temple located in Yanta District, Xi'an, Shaanxi. The temple is the cradle of East Asian Yogācāra in China. It is notable for the Giant Wild Goose Pagoda.",
-      "zh": "大慈恩寺，位于中國陝西省西安市雁塔区，著名的佛教历史遗迹大雁塔位于寺中，其南北分别被大雁塔北、南广场所围。大慈恩寺是唐代長安的四大譯經場之一，中國佛教法相唯識宗的祖庭，亦是唐武宗会昌毀佛时，少數被敕令保留的佛寺。"
+      "zh": "大慈恩寺是位于中华人民共和国陕西省西安市雁塔区的汉传佛教寺院。唐贞观二十二年（648年），太子李治为追念其母文德皇后，在隋代无漏寺旧址扩建寺院并赐名「大慈恩寺」。"
     },
     "longDescription": {
       "fr": "Daci'en Temple is a Buddhist temple located in Yanta District, Xi'an, Shaanxi. The temple is the cradle of East Asian Yogācāra in China. It is notable for the Giant Wild Goose Pagoda. The pagoda was originally built under the supervision of the monk Xuanzang, whose pilgrimage to India inspired the novel Journey to the West.",
       "en": "Daci'en Temple is a Buddhist temple located in Yanta District, Xi'an, Shaanxi. The temple is the cradle of East Asian Yogācāra in China. It is notable for the Giant Wild Goose Pagoda. The pagoda was originally built under the supervision of the monk Xuanzang, whose pilgrimage to India inspired the novel Journey to the West.",
-      "zh": "大慈恩寺，位于中國陝西省西安市雁塔区，著名的佛教历史遗迹大雁塔位于寺中，其南北分别被大雁塔北、南广场所围。大慈恩寺是唐代長安的四大譯經場之一，中國佛教法相唯識宗的祖庭，亦是唐武宗会昌毀佛时，少數被敕令保留的佛寺。其迄今已有近1400年歷史。"
+      "zh": "大慈恩寺是位于中华人民共和国陕西省西安市雁塔区的汉传佛教寺院。唐贞观二十二年（648年），太子李治为追念其母文德皇后，在隋代无漏寺旧址扩建寺院并赐名「大慈恩寺」。寺院是唐长安的皇家寺院和佛经译场，玄奘曾在此主持译经，窥基等僧人由此发展唯识宗，因而被奉为中国佛教唯识宗祖庭。\n寺内的大雁塔始建于652年，用于保存玄奘从印度带回的佛经和佛像。"
     },
     "citySlug": "xian",
     "district": {
@@ -664,10 +1064,1600 @@
     "reviewCount": 0,
     "editorialScore": 66,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/DaCiEnSi.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/DaCiEnSi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://en.wikipedia.org/wiki/Daci%27en_Temple",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-haojing-3818368",
+    "source": "generated",
+    "title": {
+      "en": "Haojing",
+      "fr": "Haojing",
+      "zh": "鎬京"
+    },
+    "summary": {
+      "fr": "Site archéologique à Xi'an.",
+      "en": "Hao or Haojing, also called Zongzhou, was one of the two settlements comprising the capital of the Western Zhou dynasty (c. 1046 - c. 771 BCE), the other being Feng or Fengjing (豐京).",
+      "zh": "鎬（hào）京（宗周），与丰京合称豐鎬。考古发现指出，镐京的遗址大约位于今西安市长安区斗门街道以北，灃河东岸。是西周的政治中心。周武王灭商后，定都镐京。"
+    },
+    "longDescription": {
+      "fr": "Hao or Haojing, also called Zongzhou, was one of the two settlements comprising the capital of the Western Zhou dynasty (c. 1046 - c. 771 BCE), the other being Feng or Fengjing (豐京). They stood on opposite banks of the Feng River (灃河), Feng on the west bank and Hao on the east, and were together known as Fenghao. Archaeological discoveries indicate that the ruins of Haojing lie next to the Feng River around the north end of Doumen Subdistrict (斗门街道) in present-day Xi'an, Shaanxi Province.",
+      "en": "Hao or Haojing, also called Zongzhou, was one of the two settlements comprising the capital of the Western Zhou dynasty (c. 1046 - c. 771 BCE), the other being Feng or Fengjing (豐京). They stood on opposite banks of the Feng River (灃河), Feng on the west bank and Hao on the east, and were together known as Fenghao. Archaeological discoveries indicate that the ruins of Haojing lie next to the Feng River around the north end of Doumen Subdistrict (斗门街道) in present-day Xi'an, Shaanxi Province.",
+      "zh": "鎬（hào）京（宗周），与丰京合称豐鎬。考古发现指出，镐京的遗址大约位于今西安市长安区斗门街道以北，灃河东岸。是西周的政治中心。周武王灭商后，定都镐京。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.233333333,
+      "lng": 108.75
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zongzhou%20bell.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Zongzhou%20bell.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-huaqing-chi-4133842",
+    "source": "generated",
+    "title": {
+      "en": "Huaqing Chi",
+      "fr": "Huaqing Chi",
+      "zh": "华清池"
+    },
+    "summary": {
+      "fr": "Site archéologique à Xi'an.",
+      "en": "The Huaqing Pool (华清池), also known as the Huaqing Palace (华清宫), is a complex of imperial gardens known for its hot springs at the northern foot of Mount Li, Qinling, approximately 25 kilometers (16 mi) east of Xi'an, Shaanxi, China.",
+      "zh": "華清池位於中華人民共和國陝西省西安臨潼區驪山北麓，是唐代華清宮內的溫泉浴池，以溫泉和風景秀麗著稱，更因唐玄宗和楊貴妃的愛情故事而著称于世。华清池是中国国家5A级旅游景区。景区内有唐代华清宫御汤遗址博物馆、西安事变旧址。"
+    },
+    "longDescription": {
+      "fr": "The Huaqing Pool (华清池), also known as the Huaqing Palace (华清宫), is a complex of imperial gardens known for its hot springs at the northern foot of Mount Li, Qinling, approximately 25 kilometers (16 mi) east of Xi'an, Shaanxi, China.",
+      "en": "The Huaqing Pool (华清池), also known as the Huaqing Palace (华清宫), is a complex of imperial gardens known for its hot springs at the northern foot of Mount Li, Qinling, approximately 25 kilometers (16 mi) east of Xi'an, Shaanxi, China.",
+      "zh": "華清池位於中華人民共和國陝西省西安臨潼區驪山北麓，是唐代華清宮內的溫泉浴池，以溫泉和風景秀麗著稱，更因唐玄宗和楊貴妃的愛情故事而著称于世。华清池是中国国家5A级旅游景区。景区内有唐代华清宫御汤遗址博物馆、西安事变旧址。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.365,
+      "lng": 109.207222222
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Huaqingchi_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Huaqing_Pool",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jiangzhai-site-1688891",
+    "source": "generated",
+    "title": {
+      "en": "Jiangzhai site",
+      "fr": "Jiangzhai site",
+      "zh": "姜寨遗址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Xi'an.",
+      "en": "Jiangzhai is a Banpo phase Yangshao culture archaeological site in the east of Xi'an, where the earliest copper artifacts in China were found.",
+      "zh": "姜寨遗址位于中华人民共和国陕西省西安市临潼区骊山北麓，临河与渭河交汇处，是一处重要的新石器时代史前文化遗址。"
+    },
+    "longDescription": {
+      "fr": "Jiangzhai is a Banpo phase Yangshao culture archaeological site in the east of Xi'an, where the earliest copper artifacts in China were found.",
+      "en": "Jiangzhai is a Banpo phase Yangshao culture archaeological site in the east of Xi'an, where the earliest copper artifacts in China were found.",
+      "zh": "姜寨遗址位于中华人民共和国陕西省西安市临潼区骊山北麓，临河与渭河交汇处，是一处重要的新石器时代史前文化遗址。遗址的主要文化遗存属于仰韶文化半坡类型及庙底沟类型，并出土了大量房址、墓葬、陶器和其他生活用具，反映了距今约6000年的氏族聚落生活与社会组织结构。\n姜寨遗址于1972年至1979年间进行了系统的考古发掘，总揭露面积逾1.7万平方米，全面清理了聚落址、墓地和陶窑等重要遗迹。发掘结果确立了五期文化堆积，其中以姜寨一期和二期的文化遗存最为丰富，内涵也最为深厚。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.380713055,
+      "lng": 109.207851111
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Jiangzhai_settlement_model%2C_Yangshao_culture%2C_Lintong%2C_Shaanxi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jiangzhai",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changling-mausoleum-1062077",
+    "source": "generated",
+    "title": {
+      "en": "Changling Mausoleum",
+      "fr": "Changling Mausoleum",
+      "zh": "漢長陵"
+    },
+    "summary": {
+      "fr": "Bâtiment à Xi'an.",
+      "en": "The Changling or Chang Mausoleum is the mausoleum of the Han dynasty Emperor Gaozu (256-195 BCE), and for his wife Empress Lü (241-180 BC).",
+      "zh": "汉长陵是中国汉朝高祖皇帝刘邦及其皇后吕雉同茔异穴的合葬陵园，位于陕西省咸阳市渭城区正阳镇毛厐村。又称“长山”、“长陵山”，陵园平面呈方形。南北长885米，东西宽816米。高祖陵位于西侧，吕后陵居东南，间距约280米。"
+    },
+    "longDescription": {
+      "fr": "The Changling or Chang Mausoleum is the mausoleum of the Han dynasty Emperor Gaozu (256-195 BCE), and for his wife Empress Lü (241-180 BC). The Chang Mausoleum is located in the north of Sanyi Village in Yaodian Town in Weicheng District east of Xianyang in Shaanxi, China, about 20 km to the north of the provincial capital of Xi'an. Changling is one of the eleven Western Han dynasty imperial tombs located in the area around today's Xi'an.\nEmperor Gaozu, also known as Liu Bang, was the founder of the Western Han dynasty and reigned from 202 BC until he died of illness in 195…",
+      "en": "The Changling or Chang Mausoleum is the mausoleum of the Han dynasty Emperor Gaozu (256-195 BCE), and for his wife Empress Lü (241-180 BC). The Chang Mausoleum is located in the north of Sanyi Village in Yaodian Town in Weicheng District east of Xianyang in Shaanxi, China, about 20 km to the north of the provincial capital of Xi'an. Changling is one of the eleven Western Han dynasty imperial tombs located in the area around today's Xi'an.\nEmperor Gaozu, also known as Liu Bang, was the founder of the Western Han dynasty and reigned from 202 BC until he died of illness in 195…",
+      "zh": "汉长陵是中国汉朝高祖皇帝刘邦及其皇后吕雉同茔异穴的合葬陵园，位于陕西省咸阳市渭城区正阳镇毛厐村。又称“长山”、“长陵山”，陵园平面呈方形。南北长885米，东西宽816米。高祖陵位于西侧，吕后陵居东南，间距约280米。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.43416667,
+      "lng": 108.87907222
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Changling_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Han_Changling",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wolong-temple-8030399",
+    "source": "generated",
+    "title": {
+      "en": "Wolong Temple",
+      "fr": "Wolong Temple",
+      "zh": "卧龙寺"
+    },
+    "summary": {
+      "fr": "Bâtiment du Shaanxi, à Xi'an.",
+      "en": "Wolong Temple is located on Baishulin St., Beilin District, Xi'an, Shaanxi Province of China. It is the earliest Buddhist temple in Shaanxi. And one of the national key monasteries of Buddhism in the Han region.",
+      "zh": "卧龙寺，又称观音寺、福应禅院，位于西安市碑林区柏树林街，为陕西最早的佛教寺庙。汉族地区佛教全国重点寺院之一。"
+    },
+    "longDescription": {
+      "fr": "Wolong Temple is located on Baishulin St., Beilin District, Xi'an, Shaanxi Province of China. It is the earliest Buddhist temple in Shaanxi. And one of the national key monasteries of Buddhism in the Han region.",
+      "en": "Wolong Temple is located on Baishulin St., Beilin District, Xi'an, Shaanxi Province of China. It is the earliest Buddhist temple in Shaanxi. And one of the national key monasteries of Buddhism in the Han region.",
+      "zh": "卧龙寺，又称观音寺、福应禅院，位于西安市碑林区柏树林街，为陕西最早的佛教寺庙。汉族地区佛教全国重点寺院之一。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.256056958,
+      "lng": 108.950209796
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Wolong_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Wolong_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jianfu-temple-836192",
+    "source": "generated",
+    "title": {
+      "en": "Jianfu Temple",
+      "fr": "Jianfu Temple",
+      "zh": "荐福寺"
+    },
+    "summary": {
+      "fr": "Temple à Xi'an.",
+      "en": "Jianfu Temple is a Chinese Buddhist temple located at West Youyi Rd. outside the south gate of Xi'an, Shaanxi Province, China. It hosts the famous Small Wild Goose Pagoda.",
+      "zh": "荐福寺，又称大荐福寺，位于中华人民共和国陕西省西安市碑林区友谊西路，是一座始建于唐朝的佛教寺院，寺内的小雁塔是唐长安城保存至今的重要佛教建筑。寺院现与小雁塔院落、荐福寺古钟等文物共同构成西安博物院的历史景区。"
+    },
+    "longDescription": {
+      "fr": "Jianfu Temple is a Chinese Buddhist temple located at West Youyi Rd. outside the south gate of Xi'an, Shaanxi Province, China. It hosts the famous Small Wild Goose Pagoda.",
+      "en": "Jianfu Temple is a Chinese Buddhist temple located at West Youyi Rd. outside the south gate of Xi'an, Shaanxi Province, China. It hosts the famous Small Wild Goose Pagoda.",
+      "zh": "荐福寺，又称大荐福寺，位于中华人民共和国陕西省西安市碑林区友谊西路，是一座始建于唐朝的佛教寺院，寺内的小雁塔是唐长安城保存至今的重要佛教建筑。寺院现与小雁塔院落、荐福寺古钟等文物共同构成西安博物院的历史景区。\n寺院初建于唐睿宗文明元年（684年），原名献福寺，武周天授元年（690年）改名荐福寺。唐代僧人义净曾在此译经；景龙年间（707年至710年），寺内建成小雁塔，用于保存由印度带回的佛经和佛教文物。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.24008,
+      "lng": 108.93734
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/20230923_South_gate_of_Jianfu_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jianfu_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xingqinggong-park-0894249",
+    "source": "generated",
+    "title": {
+      "en": "Xingqinggong Park",
+      "fr": "Xingqinggong Park",
+      "zh": "兴庆宫"
+    },
+    "summary": {
+      "fr": "Site archéologique à Xi'an.",
+      "en": "Xingqinggong Park is a city park in Xi'an, the capital of Shaanxi Province, China. With an area of 743 acres, it is the largest park in Xi'an's city proper.",
+      "zh": "兴庆宫位于唐代都城长安（今属中华人民共和国陕西省西安市碑林区），为唐长安城核心宫殿群之一，也是唐玄宗时期的主要政治活动场所与游乐苑囿。该宫址原为唐玄宗藩王时期的邸宅，即位后更名为兴庆坊，开元二年（714年）升格为宫。"
+    },
+    "longDescription": {
+      "fr": "Xingqinggong Park is a city park in Xi'an, the capital of Shaanxi Province, China. With an area of 743 acres, it is the largest park in Xi'an's city proper. Meanwhile, Xingqing Palace was a famous palace in the Tang Dynasty and was the center of political gravity during the reign of Emperor Xuanzong of the Tang Dynasty, known as \"Nannei\"(南内).",
+      "en": "Xingqinggong Park is a city park in Xi'an, the capital of Shaanxi Province, China. With an area of 743 acres, it is the largest park in Xi'an's city proper. Meanwhile, Xingqing Palace was a famous palace in the Tang Dynasty and was the center of political gravity during the reign of Emperor Xuanzong of the Tang Dynasty, known as \"Nannei\"(南内).",
+      "zh": "兴庆宫位于唐代都城长安（今属中华人民共和国陕西省西安市碑林区），为唐长安城核心宫殿群之一，也是唐玄宗时期的主要政治活动场所与游乐苑囿。该宫址原为唐玄宗藩王时期的邸宅，即位后更名为兴庆坊，开元二年（714年）升格为宫。兴庆宫通过夹城复道与大明宫、曲江池相连，形成了唐廷重要的政治与交通轴线。安史之亂之后，兴庆宫的政治功能逐渐衰减，唐末战乱中建筑多被拆毁，清代以后该地块基本变为耕地与遗址。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.255,
+      "lng": 108.978888888
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/%E5%85%B4%E5%BA%86%E5%AE%AB%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_the_east_gate_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xingqinggong_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xi-an-museum-5928831",
+    "source": "generated",
+    "title": {
+      "en": "Xi'an Museum",
+      "fr": "Xi'an Museum",
+      "zh": "西安博物院"
+    },
+    "summary": {
+      "fr": "Musée à Xi'an.",
+      "en": "Xi'an Museum is a museum on Youyi West Road, Beilin District, Xi'an, Shaanxi Province, China.",
+      "zh": "西安博物院位于中华人民共和国陕西省西安市碑林区朱雀大街东侧，是一座集文物保护和陈列展示于一体的地方综合性博物馆。该馆为国家一级博物馆、国家AAAA级旅游景区，于2007年5月18日正式对外开放。"
+    },
+    "longDescription": {
+      "fr": "Xi'an Museum is a museum on Youyi West Road, Beilin District, Xi'an, Shaanxi Province, China. Xi'an Museum had its official opening on 18 May 2007, \"International Museum Day\", with a total investment of 220 million RMB and a total area of 160,000 square meters. The complex includes three parts: the museum proper, the Tang-era Small Wild Goose Pagoda and Jianfu Temple historic area, and the museum gardens.\nIn 2012, Xi'an Museum was appraised by the National Cultural Heritage Administration and included in batch two of the national first-grade museums of China.",
+      "en": "Xi'an Museum is a museum on Youyi West Road, Beilin District, Xi'an, Shaanxi Province, China. Xi'an Museum had its official opening on 18 May 2007, \"International Museum Day\", with a total investment of 220 million RMB and a total area of 160,000 square meters. The complex includes three parts: the museum proper, the Tang-era Small Wild Goose Pagoda and Jianfu Temple historic area, and the museum gardens.\nIn 2012, Xi'an Museum was appraised by the National Cultural Heritage Administration and included in batch two of the national first-grade museums of China.",
+      "zh": "西安博物院位于中华人民共和国陕西省西安市碑林区朱雀大街东侧，是一座集文物保护和陈列展示于一体的地方综合性博物馆。该馆为国家一级博物馆、国家AAAA级旅游景区，于2007年5月18日正式对外开放。全院占地面积16万平方米，博物馆建筑面积1.6万平方米，馆藏文物11万余件，其中国家三级以上文物1.4万余件。馆址依托唐代荐福寺而建，院内坐落有小雁塔，后者为全国重点文物保护单位，于2014年作为“丝绸之路：长安-天山廊道的路网”的遗产点之一被列入世界文化遺產名錄。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.239,
+      "lng": 108.936
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Xi%27an_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xi%27an_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tang-west-market-museum-5919802",
+    "source": "generated",
+    "title": {
+      "en": "Tang West Market Museum",
+      "fr": "Tang West Market Museum",
+      "zh": "大唐西市博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Xi'an.",
+      "en": "The Tang West Market Museum (大唐西市博物館) is a museum in the city of Xi'an, Shanxi, China. It houses many artifacts from the Tang dynasty period and the Silk Road.",
+      "zh": "大唐西市博物馆位于中华人民共和国陕西省西安市莲湖区劳动南路118号，是由陕西佳鑫集团投资设立的民营博物馆，是西安“唐皇城复兴计划”大唐西市文化产业项目的组成部分。"
+    },
+    "longDescription": {
+      "fr": "The Tang West Market Museum (大唐西市博物館) is a museum in the city of Xi'an, Shanxi, China. It houses many artifacts from the Tang dynasty period and the Silk Road. Part of the base of the tomb as well as the epitaph Tomb of An Bei, a Sogdian merchant and official in China in the 6th century CE, are now in the Tang West Market Museum. An Bei followed the Confucian moral principles of filial piety, and practiced Zoroastrianism.",
+      "en": "The Tang West Market Museum (大唐西市博物館) is a museum in the city of Xi'an, Shanxi, China. It houses many artifacts from the Tang dynasty period and the Silk Road. Part of the base of the tomb as well as the epitaph Tomb of An Bei, a Sogdian merchant and official in China in the 6th century CE, are now in the Tang West Market Museum. An Bei followed the Confucian moral principles of filial piety, and practiced Zoroastrianism.",
+      "zh": "大唐西市博物馆位于中华人民共和国陕西省西安市莲湖区劳动南路118号，是由陕西佳鑫集团投资设立的民营博物馆，是西安“唐皇城复兴计划”大唐西市文化产业项目的组成部分。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.247061,
+      "lng": 108.908346
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/The_Tang_West_Market_Museum_02_2011-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tang_West_Market_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-an-jia-5816434",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of An Jia",
+      "fr": "Tomb of An Jia",
+      "zh": "安伽墓"
+    },
+    "summary": {
+      "fr": "Tombeau à Xi'an.",
+      "en": "The Tomb of Ān Jiā, also sometimes read Ān Qié, is a Northern Zhou period (557-581 CE) funeral monument to a Sogdian nobleman named \"An Jia\" in the Chinese epitaph.",
+      "zh": "安伽墓是一座位於西安未央區大明宮鄉炕底寨村的北周粟特人古墓葬，於2000年5月至7月間發掘出土，同北周史君墓相距約2.5千米。"
+    },
+    "longDescription": {
+      "fr": "The Tomb of Ān Jiā, also sometimes read Ān Qié, is a Northern Zhou period (557-581 CE) funeral monument to a Sogdian nobleman named \"An Jia\" in the Chinese epitaph. The tomb was excavated in the city of Xi'an, then capital of Northern Zhou. It is now located in the collections of the Shaanxi Provincial Institute of Archaeology.",
+      "en": "The Tomb of Ān Jiā, also sometimes read Ān Qié, is a Northern Zhou period (557-581 CE) funeral monument to a Sogdian nobleman named \"An Jia\" in the Chinese epitaph. The tomb was excavated in the city of Xi'an, then capital of Northern Zhou. It is now located in the collections of the Shaanxi Provincial Institute of Archaeology.",
+      "zh": "安伽墓是一座位於西安未央區大明宮鄉炕底寨村的北周粟特人古墓葬，於2000年5月至7月間發掘出土，同北周史君墓相距約2.5千米。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.306,
+      "lng": 108.952
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tomb_of_An_Jia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tomb_of_An_Jia",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jianguomen-xi-an-1065242",
+    "source": "generated",
+    "title": {
+      "en": "Jianguomen (Xi'an)",
+      "fr": "Jianguomen (Xi'an)",
+      "zh": "建国门 (西安)"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "Jianguomen is a gate of the historic city wall of Xi'an, China.",
+      "zh": "建国门，是西安城墙南侧的一座城门，位于永宁门以东，建国路南端，1939年开辟，1984年重建。1986年，以建国路命名“建国门”。"
+    },
+    "longDescription": {
+      "fr": "Jianguomen is a gate of the historic city wall of Xi'an, China.",
+      "en": "Jianguomen is a gate of the historic city wall of Xi'an, China.",
+      "zh": "建国门，是西安城墙南侧的一座城门，位于永宁门以东，建国路南端，1939年开辟，1984年重建。1986年，以建国路命名“建国门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.25373,
+      "lng": 108.96228
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/%E8%A5%BF%E5%AE%89%E5%BB%BA%E5%9B%BD%E9%97%A82009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jianguomen_(Xi%27an)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shaanxi-provincial-tv-tower-1658092",
+    "source": "generated",
+    "title": {
+      "en": "Shaanxi Provincial TV Tower",
+      "fr": "Shaanxi Provincial TV Tower",
+      "zh": "陕西广播电视塔"
+    },
+    "summary": {
+      "fr": "Tour à Xi'an.",
+      "en": "Shaanxi Radio & TV Tower (陕西广播电视塔) or Shaanxi TV Tower is a free standing concrete telecommunications tower built in 1987 in Xi'an, Shaanxi Province, China. It is 245 metres (804 ft) tall.",
+      "zh": "陕西广播电视塔位于陕西省西安市长安南路88号，1984年5月動工興建，1987年落成，塔高249米。\n塔上有觀光台。"
+    },
+    "longDescription": {
+      "fr": "Shaanxi Radio & TV Tower (陕西广播电视塔) or Shaanxi TV Tower is a free standing concrete telecommunications tower built in 1987 in Xi'an, Shaanxi Province, China. It is 245 metres (804 ft) tall.",
+      "en": "Shaanxi Radio & TV Tower (陕西广播电视塔) or Shaanxi TV Tower is a free standing concrete telecommunications tower built in 1987 in Xi'an, Shaanxi Province, China. It is 245 metres (804 ft) tall.",
+      "zh": "陕西广播电视塔位于陕西省西安市长安南路88号，1984年5月動工興建，1987年落成，塔高249米。\n塔上有觀光台。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.197611111,
+      "lng": 108.941805555
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tour",
+      "en": "Tower",
+      "zh": "塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Shaanxi_TV_Tower_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Shaanxi_Provincial_TV_Tower",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hanguangmen-5980892",
+    "source": "generated",
+    "title": {
+      "en": "Hanguangmen",
+      "fr": "Hanguangmen",
+      "zh": "含光门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "含光门，是西安城墙南侧的一座城门，位于永宁门以西，甜水井街南端。原为隋唐长安皇城南面偏西门，唐末韩建改筑新城时保留。1950年代以前，发现唐含光门遗址。2004年，于遗址两侧开辟城门，各砌两个券洞，沿袭“含光门”之名。"
+    },
+    "longDescription": {
+      "fr": "含光门，是西安城墙南侧的一座城门，位于永宁门以西，甜水井街南端。原为隋唐长安皇城南面偏西门，唐末韩建改筑新城时保留。1950年代以前，发现唐含光门遗址。2004年，于遗址两侧开辟城门，各砌两个券洞，沿袭“含光门”之名。",
+      "en": "含光门，是西安城墙南侧的一座城门，位于永宁门以西，甜水井街南端。原为隋唐长安皇城南面偏西门，唐末韩建改筑新城时保留。1950年代以前，发现唐含光门遗址。2004年，于遗址两侧开辟城门，各砌两个券洞，沿袭“含光门”之名。",
+      "zh": "含光门，是西安城墙南侧的一座城门，位于永宁门以西，甜水井街南端。原为隋唐长安皇城南面偏西门，唐末韩建改筑新城时保留。1950年代以前，发现唐含光门遗址。2004年，于遗址两侧开辟城门，各砌两个券洞，沿袭“含光门”之名。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2534302,
+      "lng": 108.927685
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/%E4%B8%AD%E9%97%B4%E5%B0%8F%E9%97%A8%E4%B8%BA%E5%94%90%E7%9A%87%E5%9F%8E%E5%90%AB%E5%85%89%E9%97%A8%E9%81%97%E5%9D%80_Hanguang_Gate_of_the_Royal_Palace_in_Tang_Dynasty_%28Small_one_in_the_center%29_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%90%AB%E5%85%89%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhuquemen-5324193",
+    "source": "generated",
+    "title": {
+      "en": "Zhuquemen",
+      "fr": "Zhuquemen",
+      "zh": "朱雀门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "朱雀门，是西安城墙南侧的一座城门，位于永宁门以西，南广济街南端，1986年开辟。因门址位于隋唐长安城朱雀门西侧，故名“朱雀门”。"
+    },
+    "longDescription": {
+      "fr": "朱雀门，是西安城墙南侧的一座城门，位于永宁门以西，南广济街南端，1986年开辟。因门址位于隋唐长安城朱雀门西侧，故名“朱雀门”。",
+      "en": "朱雀门，是西安城墙南侧的一座城门，位于永宁门以西，南广济街南端，1986年开辟。因门址位于隋唐长安城朱雀门西侧，故名“朱雀门”。",
+      "zh": "朱雀门，是西安城墙南侧的一座城门，位于永宁门以西，南广济街南端，1986年开辟。因门址位于隋唐长安城朱雀门西侧，故名“朱雀门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2533957,
+      "lng": 108.9344947
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%991.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E9%9B%80%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-andingmen-8827133",
+    "source": "generated",
+    "title": {
+      "en": "Andingmen",
+      "fr": "Andingmen",
+      "zh": "安定门 (西安)"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "安定门，是西安城墙正西门，位于西城墙中部偏南。原为隋唐长安皇城西面中门“顺义门”，唐末韩建改筑新城时保留。明洪武初，扩建西安府城，此门沿用为西门，易名“安定门”。"
+    },
+    "longDescription": {
+      "fr": "安定门，是西安城墙正西门，位于西城墙中部偏南。原为隋唐长安皇城西面中门“顺义门”，唐末韩建改筑新城时保留。明洪武初，扩建西安府城，此门沿用为西门，易名“安定门”。安定门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。",
+      "en": "安定门，是西安城墙正西门，位于西城墙中部偏南。原为隋唐长安皇城西面中门“顺义门”，唐末韩建改筑新城时保留。明洪武初，扩建西安府城，此门沿用为西门，易名“安定门”。安定门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。",
+      "zh": "安定门，是西安城墙正西门，位于西城墙中部偏南。原为隋唐长安皇城西面中门“顺义门”，唐末韩建改筑新城时保留。明洪武初，扩建西安府城，此门沿用为西门，易名“安定门”。安定门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2609882,
+      "lng": 108.9204633
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/%E5%B7%A1%E9%81%93%E5%B7%A5%E5%87%BA%E5%93%81_Photo_by_Xundaogong_210%E5%9B%BD%E9%81%93%E9%AA%91%E8%A1%8C%E5%8C%85%E5%A4%B4-%E5%8D%97%E5%AE%81_Cycling_G210_Baotou_-_Nanning_-_panoramio_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%AE%9A%E9%97%A8_(%E8%A5%BF%E5%AE%89)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yongningmen-7037487",
+    "source": "generated",
+    "title": {
+      "en": "Yongningmen",
+      "fr": "Yongningmen",
+      "zh": "永宁门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "永宁门，是西安城墙正南门，位于南城墙中部偏西。原为隋唐长安皇城南面偏东之“安上门”，唐末韩建改筑新城时保留。明洪武初，扩建西安府城，沿用为南门，易名“永宁门”。"
+    },
+    "longDescription": {
+      "fr": "永宁门，是西安城墙正南门，位于南城墙中部偏西。原为隋唐长安皇城南面偏东之“安上门”，唐末韩建改筑新城时保留。明洪武初，扩建西安府城，沿用为南门，易名“永宁门”。民国元年6月（1912年），陕西都督张凤翙曾为永宁门题写门楣。",
+      "en": "永宁门，是西安城墙正南门，位于南城墙中部偏西。原为隋唐长安皇城南面偏东之“安上门”，唐末韩建改筑新城时保留。明洪武初，扩建西安府城，沿用为南门，易名“永宁门”。民国元年6月（1912年），陕西都督张凤翙曾为永宁门题写门楣。",
+      "zh": "永宁门，是西安城墙正南门，位于南城墙中部偏西。原为隋唐长安皇城南面偏东之“安上门”，唐末韩建改筑新城时保留。明洪武初，扩建西安府城，沿用为南门，易名“永宁门”。民国元年6月（1912年），陕西都督张凤翙曾为永宁门题写门楣。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2531039,
+      "lng": 108.9423179
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Yongningmen_2016.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%AE%81%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yuxiangmen-1178977",
+    "source": "generated",
+    "title": {
+      "en": "Yuxiangmen",
+      "fr": "Yuxiangmen",
+      "zh": "玉祥门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "玉祥门，是西安城墙西侧的一座城门，位于安定门以北，莲湖路西端。1928年开辟，以纪念冯玉祥平镇嵩军围困西安得名。"
+    },
+    "longDescription": {
+      "fr": "玉祥门，是西安城墙西侧的一座城门，位于安定门以北，莲湖路西端。1928年开辟，以纪念冯玉祥平镇嵩军围困西安得名。",
+      "en": "玉祥门，是西安城墙西侧的一座城门，位于安定门以北，莲湖路西端。1928年开辟，以纪念冯玉祥平镇嵩军围困西安得名。",
+      "zh": "玉祥门，是西安城墙西侧的一座城门，位于安定门以北，莲湖路西端。1928年开辟，以纪念冯玉祥平镇嵩军围困西安得名。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2712499,
+      "lng": 108.9207403
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E7%8E%89%E7%A5%A5%E9%97%A8_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%8E%89%E7%A5%A5%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shangwumen-8449737",
+    "source": "generated",
+    "title": {
+      "en": "Shangwumen",
+      "fr": "Shangwumen",
+      "zh": "尚武门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "尚武门，是西安城墙北侧的一座城门，位于安远门以西，西北三路北端，1939年开辟，1996年重建。因门内西侧为清代习武园，故名“尚武门”。"
+    },
+    "longDescription": {
+      "fr": "尚武门，是西安城墙北侧的一座城门，位于安远门以西，西北三路北端，1939年开辟，1996年重建。因门内西侧为清代习武园，故名“尚武门”。",
+      "en": "尚武门，是西安城墙北侧的一座城门，位于安远门以西，西北三路北端，1939年开辟，1996年重建。因门内西侧为清代习武园，故名“尚武门”。",
+      "zh": "尚武门，是西安城墙北侧的一座城门，位于安远门以西，西北三路北端，1939年开辟，1996年重建。因门内西侧为清代习武园，故名“尚武门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2772797,
+      "lng": 108.9283633
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E8%8E%B2%E6%B9%96_%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%99%E5%B0%9A%E6%AD%A6%E9%97%A8_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%9A%E6%AD%A6%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-anyuanmen-8449738",
+    "source": "generated",
+    "title": {
+      "en": "Anyuanmen",
+      "fr": "Anyuanmen",
+      "zh": "安远门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "安远门，是西安城墙正北门，位于北城墙中部偏西。其位置原为唐长安太极宫与东宫交界的宫墙中段，唐末韩建改筑新城时被隔在北城墙之外。明洪武初，向北扩建西安府城时新建安远门，后历清代、民国，沿袭至今。"
+    },
+    "longDescription": {
+      "fr": "安远门，是西安城墙正北门，位于北城墙中部偏西。其位置原为唐长安太极宫与东宫交界的宫墙中段，唐末韩建改筑新城时被隔在北城墙之外。明洪武初，向北扩建西安府城时新建安远门，后历清代、民国，沿袭至今。安远门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。",
+      "en": "安远门，是西安城墙正北门，位于北城墙中部偏西。其位置原为唐长安太极宫与东宫交界的宫墙中段，唐末韩建改筑新城时被隔在北城墙之外。明洪武初，向北扩建西安府城时新建安远门，后历清代、民国，沿袭至今。安远门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。",
+      "zh": "安远门，是西安城墙正北门，位于北城墙中部偏西。其位置原为唐长安太极宫与东宫交界的宫墙中段，唐末韩建改筑新城时被隔在北城墙之外。明洪武初，向北扩建西安府城时新建安远门，后历清代、民国，沿袭至今。安远门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2775695,
+      "lng": 108.9426256
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E6%96%B0%E5%9F%8E_%E5%9C%A8%E4%BA%91%E5%B3%B0%E5%A4%A7%E5%8E%A6%E4%B8%8A%E5%90%91%E5%8D%97%E6%9C%9B%E8%A5%BF%E5%AE%89%E5%9F%8E_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%89%E8%BF%9C%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shangdemen-8449739",
+    "source": "generated",
+    "title": {
+      "en": "Shangdemen",
+      "fr": "Shangdemen",
+      "zh": "尚德门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "尚德门，是西安城墙北侧的一座城门，位于安远门以东，尚德路北端，1986年开辟，以尚德路名“尚德门”。"
+    },
+    "longDescription": {
+      "fr": "尚德门，是西安城墙北侧的一座城门，位于安远门以东，尚德路北端，1986年开辟，以尚德路名“尚德门”。",
+      "en": "尚德门，是西安城墙北侧的一座城门，位于安远门以东，尚德路北端，1986年开辟，以尚德路名“尚德门”。",
+      "zh": "尚德门，是西安城墙北侧的一座城门，位于安远门以东，尚德路北端，1986年开辟，以尚德路名“尚德门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2776517,
+      "lng": 108.9559076
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Shangdemen_IMG_9508_%287927673392%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%9A%E5%BE%B7%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jiefangmen-8449740",
+    "source": "generated",
+    "title": {
+      "en": "Jiefangmen",
+      "fr": "Jiefangmen",
+      "zh": "解放门 (西安)"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "解放门，原名“中正门”，是西安城墙北侧的一座城门，位于安远门以东，解放路北端，西安火车站南侧，1934年开辟。"
+    },
+    "longDescription": {
+      "fr": "解放门，原名“中正门”，是西安城墙北侧的一座城门，位于安远门以东，解放路北端，西安火车站南侧，1934年开辟。",
+      "en": "解放门，原名“中正门”，是西安城墙北侧的一座城门，位于安远门以东，解放路北端，西安火车站南侧，1934年开辟。",
+      "zh": "解放门，原名“中正门”，是西安城墙北侧的一座城门，位于安远门以东，解放路北端，西安火车站南侧，1934年开辟。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2776754,
+      "lng": 108.9581529
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/VM_5489_Xian_Station_plaza.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E9%97%A8_(%E8%A5%BF%E5%AE%89)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shangjianmen-8449741",
+    "source": "generated",
+    "title": {
+      "en": "Shangjianmen",
+      "fr": "Shangjianmen",
+      "zh": "尚俭门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "尚俭门，是西安城墙北侧的一座城门，位于安远门以东，尚俭路北端，2004年开辟，以尚俭路名“尚俭门”。"
+    },
+    "longDescription": {
+      "fr": "尚俭门，是西安城墙北侧的一座城门，位于安远门以东，尚俭路北端，2004年开辟，以尚俭路名“尚俭门”。",
+      "en": "尚俭门，是西安城墙北侧的一座城门，位于安远门以东，尚俭路北端，2004年开辟，以尚俭路名“尚俭门”。",
+      "zh": "尚俭门，是西安城墙北侧的一座城门，位于安远门以东，尚俭路北端，2004年开辟，以尚俭路名“尚俭门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2777089,
+      "lng": 108.9605785
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%E5%B0%9A%E4%BF%AD%E9%97%A8_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%9A%E4%BF%AD%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shangqinmen-8449742",
+    "source": "generated",
+    "title": {
+      "en": "Shangqinmen",
+      "fr": "Shangqinmen",
+      "zh": "尚勤门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "尚勤门，是西安城墙北侧的一座城门，位于安远门以东，尚勤路北端，2004年开辟，以尚勤路名“尚勤门”。"
+    },
+    "longDescription": {
+      "fr": "尚勤门，是西安城墙北侧的一座城门，位于安远门以东，尚勤路北端，2004年开辟，以尚勤路名“尚勤门”。",
+      "en": "尚勤门，是西安城墙北侧的一座城门，位于安远门以东，尚勤路北端，2004年开辟，以尚勤路名“尚勤门”。",
+      "zh": "尚勤门，是西安城墙北侧的一座城门，位于安远门以东，尚勤路北端，2004年开辟，以尚勤路名“尚勤门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2777252,
+      "lng": 108.9622677
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E5%B0%9A%E5%8B%A4%E9%97%A8_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%9A%E5%8B%A4%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wumumen-8449746",
+    "source": "generated",
+    "title": {
+      "en": "Wumumen",
+      "fr": "Wumumen",
+      "zh": "勿幕门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "勿幕门，原名“井上将门”，是西安城墙南侧的一座城门，位于永宁门以北，四府街南端。1939年开辟，以纪念国民革命先驱井勿幕而得名。"
+    },
+    "longDescription": {
+      "fr": "勿幕门，原名“井上将门”，是西安城墙南侧的一座城门，位于永宁门以北，四府街南端。1939年开辟，以纪念国民革命先驱井勿幕而得名。",
+      "en": "勿幕门，原名“井上将门”，是西安城墙南侧的一座城门，位于永宁门以北，四府街南端。1939年开辟，以纪念国民革命先驱井勿幕而得名。",
+      "zh": "勿幕门，原名“井上将门”，是西安城墙南侧的一座城门，位于永宁门以北，四府街南端。1939年开辟，以纪念国民革命先驱井勿幕而得名。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2533796,
+      "lng": 108.9314181
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/%E5%B0%8F%E5%8D%97%E9%97%A8_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8B%BF%E5%B9%95%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-xi-an-botanical-garden-5397975",
@@ -678,14 +2668,14 @@
       "zh": "西安植物园"
     },
     "summary": {
-      "fr": "Parc - Xi'an",
-      "en": "Park - Xi'an",
-      "zh": "西安植物园是位于中华人民共和国陕西省西安市的植物园之一，属于社会公益类事业单位，同时也是省级科研院所。植物园主要从事植物资源迁地保育、植物科学研究、科普教育工作。"
+      "fr": "Parc à Xi'an.",
+      "en": "Botanical garden in Yanta, Xi'an, Shaanxi.",
+      "zh": "西安植物园位于中华人民共和国陕西省西安市雁塔区曲江新区翠华南路17号，是一个植物园，属于社会公益类事业单位，同时也是省级科研院所。植物园主要从事植物资源迁地保育、植物科学研究、科普教育工作。"
     },
     "longDescription": {
-      "fr": "西安植物园是位于中华人民共和国陕西省西安市的植物园之一，属于社会公益类事业单位，同时也是省级科研院所。植物园主要从事植物资源迁地保育、植物科学研究、科普教育工作。植物园收集保存植物3400余种，保存国家重点保护的珍稀濒危植物70余种。西安植物园自2006年与陕西省植物研究所合署办公。",
-      "en": "西安植物园是位于中华人民共和国陕西省西安市的植物园之一，属于社会公益类事业单位，同时也是省级科研院所。植物园主要从事植物资源迁地保育、植物科学研究、科普教育工作。植物园收集保存植物3400余种，保存国家重点保护的珍稀濒危植物70余种。西安植物园自2006年与陕西省植物研究所合署办公。",
-      "zh": "西安植物园是位于中华人民共和国陕西省西安市的植物园之一，属于社会公益类事业单位，同时也是省级科研院所。植物园主要从事植物资源迁地保育、植物科学研究、科普教育工作。植物园收集保存植物3400余种，保存国家重点保护的珍稀濒危植物70余种。西安植物园自2006年与陕西省植物研究所合署办公。"
+      "fr": "西安植物园位于中华人民共和国陕西省西安市雁塔区曲江新区翠华南路17号，是一个植物园，属于社会公益类事业单位，同时也是省级科研院所。植物园主要从事植物资源迁地保育、植物科学研究、科普教育工作。植物园收集保存植物3400余种，保存国家重点保护的珍稀濒危植物70余种。西安植物园自2006年与陕西省植物研究所合署办公。",
+      "en": "西安植物园位于中华人民共和国陕西省西安市雁塔区曲江新区翠华南路17号，是一个植物园，属于社会公益类事业单位，同时也是省级科研院所。植物园主要从事植物资源迁地保育、植物科学研究、科普教育工作。植物园收集保存植物3400余种，保存国家重点保护的珍稀濒危植物70余种。西安植物园自2006年与陕西省植物研究所合署办公。",
+      "zh": "西安植物园位于中华人民共和国陕西省西安市雁塔区曲江新区翠华南路17号，是一个植物园，属于社会公益类事业单位，同时也是省级科研院所。植物园主要从事植物资源迁地保育、植物科学研究、科普教育工作。植物园收集保存植物3400余种，保存国家重点保护的珍稀濒危植物70余种。西安植物园自2006年与陕西省植物研究所合署办公。"
     },
     "citySlug": "xian",
     "district": {
@@ -730,10 +2720,76 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%E8%A5%BF%E5%AE%89%E6%A4%8D%E7%89%A9%E5%9B%AD_-_panoramio.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%E8%A5%BF%E5%AE%89%E6%A4%8D%E7%89%A9%E5%9B%AD_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E6%A4%8D%E7%89%A9%E5%9B%AD",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-revolution-park-5283775",
+    "source": "generated",
+    "title": {
+      "en": "Revolution Park",
+      "fr": "Revolution Park",
+      "zh": "革命公园"
+    },
+    "summary": {
+      "fr": "Parc à Xi'an.",
+      "en": "Park in Xi'an.",
+      "zh": "革命公园位于中华人民共和国陕西省西安市新城区西五路53号，是一座公园，是西安市最古老的公园（1927年）之一。革命公园是为了纪念二虎守长安事件中死难的军民而建立的。"
+    },
+    "longDescription": {
+      "fr": "革命公园位于中华人民共和国陕西省西安市新城区西五路53号，是一座公园，是西安市最古老的公园（1927年）之一。革命公园是为了纪念二虎守长安事件中死难的军民而建立的。革命公园在文革期间也曾改名为东风公园，划归新城区综合办管理，1972年恢复原名革命公园。\n2003年9月24日，革命公园被列为第四批陕西省文物保护单位。",
+      "en": "革命公园位于中华人民共和国陕西省西安市新城区西五路53号，是一座公园，是西安市最古老的公园（1927年）之一。革命公园是为了纪念二虎守长安事件中死难的军民而建立的。革命公园在文革期间也曾改名为东风公园，划归新城区综合办管理，1972年恢复原名革命公园。\n2003年9月24日，革命公园被列为第四批陕西省文物保护单位。",
+      "zh": "革命公园位于中华人民共和国陕西省西安市新城区西五路53号，是一座公园，是西安市最古老的公园（1927年）之一。革命公园是为了纪念二虎守长安事件中死难的军民而建立的。革命公园在文革期间也曾改名为东风公园，划归新城区综合办管理，1972年恢复原名革命公园。\n2003年9月24日，革命公园被列为第四批陕西省文物保护单位。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "新城区",
+      "en": "新城区",
+      "zh": "新城区"
+    },
+    "coordinates": {
+      "lat": 34.2730989,
+      "lng": 108.9535452
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/%E8%A5%BF%E5%AE%89%E9%9D%A9%E5%91%BD%E5%85%AC%E5%9B%AD.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%A9%E5%91%BD%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-xi-an-beilin-museum-6711574",
@@ -744,14 +2800,14 @@
       "zh": "西安碑林博物馆"
     },
     "summary": {
-      "fr": "Musee - Xi'an",
-      "en": "Museum - Xi'an",
-      "zh": "西安碑林博物馆，位于中华人民共和国陕西省西安市碑林区三学街文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆。荟萃中国古代精美碑石艺术，石碑众多，犹如“碑林”，因此得名。"
+      "fr": "Musée à Xi'an.",
+      "en": "History museum in Beilin, Xi'an.",
+      "zh": "西安碑林博物馆，位于中华人民共和国陕西省西安市碑林区柏树林街道三学街文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆。荟萃中国古代精美碑石艺术，石碑众多，犹如“碑林”，因此得名。"
     },
     "longDescription": {
-      "fr": "西安碑林博物馆，位于中华人民共和国陕西省西安市碑林区三学街文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆。荟萃中国古代精美碑石艺术，石碑众多，犹如“碑林”，因此得名。碑林内有丰富的碑石墓志、石刻艺术以及文庙古代建筑的部分遗存。始建于1944年，是陕西最早创建的博物馆。",
-      "en": "西安碑林博物馆，位于中华人民共和国陕西省西安市碑林区三学街文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆。荟萃中国古代精美碑石艺术，石碑众多，犹如“碑林”，因此得名。碑林内有丰富的碑石墓志、石刻艺术以及文庙古代建筑的部分遗存。始建于1944年，是陕西最早创建的博物馆。",
-      "zh": "西安碑林博物馆，位于中华人民共和国陕西省西安市碑林区三学街文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆。荟萃中国古代精美碑石艺术，石碑众多，犹如“碑林”，因此得名。碑林内有丰富的碑石墓志、石刻艺术以及文庙古代建筑的部分遗存。始建于1944年，是陕西最早创建的博物馆。"
+      "fr": "西安碑林博物馆，位于中华人民共和国陕西省西安市碑林区柏树林街道三学街文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆。荟萃中国古代精美碑石艺术，石碑众多，犹如“碑林”，因此得名。碑林内有丰富的碑石墓志、石刻艺术以及文庙古代建筑的部分遗存。始建于1944年，是陕西最早创建的博物馆。",
+      "en": "西安碑林博物馆，位于中华人民共和国陕西省西安市碑林区柏树林街道三学街文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆。荟萃中国古代精美碑石艺术，石碑众多，犹如“碑林”，因此得名。碑林内有丰富的碑石墓志、石刻艺术以及文庙古代建筑的部分遗存。始建于1944年，是陕西最早创建的博物馆。",
+      "zh": "西安碑林博物馆，位于中华人民共和国陕西省西安市碑林区柏树林街道三学街文庙旧址，是一座收藏、研究碑石墓志及其它古代石刻艺术品的博物馆。荟萃中国古代精美碑石艺术，石碑众多，犹如“碑林”，因此得名。碑林内有丰富的碑石墓志、石刻艺术以及文庙古代建筑的部分遗存。始建于1944年，是陕西最早创建的博物馆。"
     },
     "citySlug": "xian",
     "district": {
@@ -798,28 +2854,28 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A4%A7%E9%97%A8_2023-09-29.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A4%A7%E9%97%A8_2023-09-29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
-    "slug": "gen-daxuexixiang-mosque-7049841",
+    "slug": "gen-danfeng-gate-0412702",
     "source": "generated",
     "title": {
-      "en": "Daxuexixiang Mosque",
-      "fr": "Mosquée Daxue-Xixiang",
-      "zh": "大学习巷清真寺"
+      "en": "Danfeng Gate",
+      "fr": "Danfeng Gate",
+      "zh": "丹凤门"
     },
     "summary": {
-      "fr": "place of worship - Xi'an",
-      "en": "place of worship - Xi'an",
-      "zh": "大学习巷清真寺位于陕西省西安市莲湖区北院门街道西大街大学习巷内北侧，与化觉巷清真大寺东西遥遥相对。该寺建筑规模较大，仅次于位于其东侧的化觉巷清真大寺，二者和称东西两大清真寺。 据寺内现存石碑记载，该寺创建于公元705年。"
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate in Xi'an.",
+      "zh": "丹凤门是大明宫的正门，建成于公元646年。丹凤门也同时是是长安外郭城的北门。"
     },
     "longDescription": {
-      "fr": "大学习巷清真寺位于陕西省西安市莲湖区北院门街道西大街大学习巷内北侧，与化觉巷清真大寺东西遥遥相对。该寺建筑规模较大，仅次于位于其东侧的化觉巷清真大寺，二者和称东西两大清真寺。 据寺内现存石碑记载，该寺创建于公元705年。赐名清教寺，玄宗朝改名唐明寺，元中统间赐名回四万善寺，及明洪武时赐名清真寺。",
-      "en": "大学习巷清真寺位于陕西省西安市莲湖区北院门街道西大街大学习巷内北侧，与化觉巷清真大寺东西遥遥相对。该寺建筑规模较大，仅次于位于其东侧的化觉巷清真大寺，二者和称东西两大清真寺。 据寺内现存石碑记载，该寺创建于公元705年。赐名清教寺，玄宗朝改名唐明寺，元中统间赐名回四万善寺，及明洪武时赐名清真寺。",
-      "zh": "大学习巷清真寺位于陕西省西安市莲湖区北院门街道西大街大学习巷内北侧，与化觉巷清真大寺东西遥遥相对。该寺建筑规模较大，仅次于位于其东侧的化觉巷清真大寺，二者和称东西两大清真寺。 据寺内现存石碑记载，该寺创建于公元705年。赐名清教寺，玄宗朝改名唐明寺，元中统间赐名回四万善寺，及明洪武时赐名清真寺。"
+      "fr": "丹凤门是大明宫的正门，建成于公元646年。丹凤门也同时是是长安外郭城的北门。",
+      "en": "丹凤门是大明宫的正门，建成于公元646年。丹凤门也同时是是长安外郭城的北门。",
+      "zh": "丹凤门是大明宫的正门，建成于公元646年。丹凤门也同时是是长安外郭城的北门。"
     },
     "citySlug": "xian",
     "district": {
@@ -828,150 +2884,14 @@
       "zh": "西安"
     },
     "coordinates": {
-      "lat": 34.2637356,
-      "lng": 108.9311083
-    },
-    "category": "spiritual",
-    "subCategory": {
-      "fr": "place of worship",
-      "en": "place of worship",
-      "zh": "place of worship"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 90,
-      "maxMinutes": 150
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "ete",
-      "automne",
-      "hiver"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 72,
-    "setting": "outdoor",
-    "weatherSensitivity": "low",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 58,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Daxuexixiang_Mosque.JPG",
-    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%AD%A6%E4%B9%A0%E5%B7%B7%E6%B8%85%E7%9C%9F%E5%AF%BA",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-xi-an-city-god-temple-7051723",
-    "source": "generated",
-    "title": {
-      "en": "Xi'an City God Temple",
-      "fr": "Temple des dieux de Xi'an",
-      "zh": "西安城隍庙"
-    },
-    "summary": {
-      "fr": "place of worship - Xi'an",
-      "en": "place of worship - Xi'an",
-      "zh": "西安都城隍庙位于中国陕西省西安市莲湖区北院门街道西大街129号，是陕西和中国西北最大的城隍庙，统辖西北各省城隍。其中大殿是陕西唯一的庑殿式建筑。据说都城隍庙供奉的城隍爷是汉刘邦手下的大将纪信。"
-    },
-    "longDescription": {
-      "fr": "西安都城隍庙位于中国陕西省西安市莲湖区北院门街道西大街129号，是陕西和中国西北最大的城隍庙，统辖西北各省城隍。其中大殿是陕西唯一的庑殿式建筑。据说都城隍庙供奉的城隍爷是汉刘邦手下的大将纪信。\n2001年，西安都城隍庙被列为第五批全国重点文物保护单位。",
-      "en": "西安都城隍庙位于中国陕西省西安市莲湖区北院门街道西大街129号，是陕西和中国西北最大的城隍庙，统辖西北各省城隍。其中大殿是陕西唯一的庑殿式建筑。据说都城隍庙供奉的城隍爷是汉刘邦手下的大将纪信。\n2001年，西安都城隍庙被列为第五批全国重点文物保护单位。",
-      "zh": "西安都城隍庙位于中国陕西省西安市莲湖区北院门街道西大街129号，是陕西和中国西北最大的城隍庙，统辖西北各省城隍。其中大殿是陕西唯一的庑殿式建筑。据说都城隍庙供奉的城隍爷是汉刘邦手下的大将纪信。\n2001年，西安都城隍庙被列为第五批全国重点文物保护单位。"
-    },
-    "citySlug": "xian",
-    "district": {
-      "fr": "Xi'an",
-      "en": "Xi'an",
-      "zh": "西安"
-    },
-    "coordinates": {
-      "lat": 34.2624406,
-      "lng": 108.9326759
-    },
-    "category": "spiritual",
-    "subCategory": {
-      "fr": "place of worship",
-      "en": "place of worship",
-      "zh": "place of worship"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 90,
-      "maxMinutes": 150
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "ete",
-      "automne",
-      "hiver"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 72,
-    "setting": "outdoor",
-    "weatherSensitivity": "low",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 58,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Xi%27an_Chenghuang_Temple.JPG",
-    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E9%83%BD%E5%9F%8E%E9%9A%8D%E5%BA%99",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-site-of-huanqiu-1637853",
-    "source": "generated",
-    "title": {
-      "en": "Site of Huanqiu",
-      "fr": "Site of Huanqiu",
-      "zh": "圜丘遗址"
-    },
-    "summary": {
-      "fr": "heritage - Xi'an",
-      "en": "heritage - Xi'an",
-      "zh": "圜丘遗址，也称唐天坛，始建于隋朝，为隋唐两朝皇帝祭天的场所，位于长安之南。唐亡以后，天坛废弃，坛体遗址犹存。现位于陕西省西安市雁塔区长延堡街道天坛路天坛遗址公园内。"
-    },
-    "longDescription": {
-      "fr": "圜丘遗址，也称唐天坛，始建于隋朝，为隋唐两朝皇帝祭天的场所，位于长安之南。唐亡以后，天坛废弃，坛体遗址犹存。现位于陕西省西安市雁塔区长延堡街道天坛路天坛遗址公园内。",
-      "en": "圜丘遗址，也称唐天坛，始建于隋朝，为隋唐两朝皇帝祭天的场所，位于长安之南。唐亡以后，天坛废弃，坛体遗址犹存。现位于陕西省西安市雁塔区长延堡街道天坛路天坛遗址公园内。",
-      "zh": "圜丘遗址，也称唐天坛，始建于隋朝，为隋唐两朝皇帝祭天的场所，位于长安之南。唐亡以后，天坛废弃，坛体遗址犹存。现位于陕西省西安市雁塔区长延堡街道天坛路天坛遗址公园内。"
-    },
-    "citySlug": "xian",
-    "district": {
-      "fr": "Xi'an",
-      "en": "Xi'an",
-      "zh": "西安"
-    },
-    "coordinates": {
-      "lat": 34.2026767,
-      "lng": 108.9453457
+      "lat": 34.2828277,
+      "lng": 108.959503
     },
     "category": "monument",
     "subCategory": {
-      "fr": "heritage",
-      "en": "heritage",
-      "zh": "heritage"
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
     },
     "difficulty": "easy",
     "budget": "low",
@@ -1000,10 +2920,410 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E5%9C%9C%E4%B8%98%E9%81%97%E5%9D%802020_%281%29.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Daming_Palace_National_Heritage_Park_-_Danfeng_Gate_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%87%A4%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changlemen-3874161",
+    "source": "generated",
+    "title": {
+      "en": "Changlemen",
+      "fr": "Changlemen",
+      "zh": "长乐门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "长乐门，是西安城墙正东门，位于东城墙中部偏南。明洪武初扩建西安府城时新建长乐门。长乐门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。"
+    },
+    "longDescription": {
+      "fr": "长乐门，是西安城墙正东门，位于东城墙中部偏南。明洪武初扩建西安府城时新建长乐门。长乐门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。",
+      "en": "长乐门，是西安城墙正东门，位于东城墙中部偏南。明洪武初扩建西安府城时新建长乐门。长乐门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。",
+      "zh": "长乐门，是西安城墙正东门，位于东城墙中部偏南。明洪武初扩建西安府城时新建长乐门。长乐门正楼门洞，现存民国元年6月（1912年），陕西都督张凤翙所题写的门楣。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2608459,
+      "lng": 108.9664684
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Xiancitywallinnercourtyard.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%95%BF%E4%B9%90%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chaoyangmen-7563407",
+    "source": "generated",
+    "title": {
+      "en": "Chaoyangmen",
+      "fr": "Chaoyangmen",
+      "zh": "朝阳门 (西安)"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "朝阳门，是西安城墙东侧的一座城门，位于长乐门以北，东五路东端，1939年开辟，1992年重建。因其地处城东，故取“迎着太阳升起”之意命名为“朝阳门”。"
+    },
+    "longDescription": {
+      "fr": "朝阳门，是西安城墙东侧的一座城门，位于长乐门以北，东五路东端，1939年开辟，1992年重建。因其地处城东，故取“迎着太阳升起”之意命名为“朝阳门”。",
+      "en": "朝阳门，是西安城墙东侧的一座城门，位于长乐门以北，东五路东端，1939年开辟，1992年重建。因其地处城东，故取“迎着太阳升起”之意命名为“朝阳门”。",
+      "zh": "朝阳门，是西安城墙东侧的一座城门，位于长乐门以北，东五路东端，1939年开辟，1992年重建。因其地处城东，故取“迎着太阳升起”之意命名为“朝阳门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2715383,
+      "lng": 108.9665627
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%99%E6%9C%9D%E9%98%B3%E9%97%A8_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%98%B3%E9%97%A8_(%E8%A5%BF%E5%AE%89)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhongshanmen-7244544",
+    "source": "generated",
+    "title": {
+      "en": "Zhongshanmen",
+      "fr": "Zhongshanmen",
+      "zh": "中山门 (西安)"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "中山门，是西安城墙东侧的一座城门，俗称“小东门”，位于长乐门以北，东新街东端。1927年开辟，以纪念国民革命领袖孙中山而得名。"
+    },
+    "longDescription": {
+      "fr": "中山门，是西安城墙东侧的一座城门，俗称“小东门”，位于长乐门以北，东新街东端。1927年开辟，以纪念国民革命领袖孙中山而得名。",
+      "en": "中山门，是西安城墙东侧的一座城门，俗称“小东门”，位于长乐门以北，东新街东端。1927年开辟，以纪念国民革命领袖孙中山而得名。",
+      "zh": "中山门，是西安城墙东侧的一座城门，俗称“小东门”，位于长乐门以北，东新街东端。1927年开辟，以纪念国民革命领袖孙中山而得名。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2657854,
+      "lng": 108.9664355
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/%E4%B8%AD%E5%B1%B1%E9%97%A8%EF%BC%88%E5%B0%8F%E4%B8%9C%E9%97%A8%EF%BC%89_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E9%97%A8_(%E8%A5%BF%E5%AE%89)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-daxuexixiang-mosque-7049841",
+    "source": "generated",
+    "title": {
+      "en": "Daxuexixiang Mosque",
+      "fr": "Mosquée Daxue-Xixiang",
+      "zh": "大学习巷清真寺"
+    },
+    "summary": {
+      "fr": "Mosquée de Xi'an.",
+      "en": "Mosque in Xi'an, China.",
+      "zh": "大学习巷清真寺位于陕西省西安市莲湖区北院门街道西大街大学习巷内北侧，与化觉巷清真大寺东西遥遥相对。该寺建筑规模较大，仅次于位于其东侧的化觉巷清真大寺，二者和称东西两大清真寺。 据寺内现存石碑记载，该寺创建于公元705年。"
+    },
+    "longDescription": {
+      "fr": "大学习巷清真寺位于陕西省西安市莲湖区北院门街道西大街大学习巷内北侧，与化觉巷清真大寺东西遥遥相对。该寺建筑规模较大，仅次于位于其东侧的化觉巷清真大寺，二者和称东西两大清真寺。 据寺内现存石碑记载，该寺创建于公元705年。赐名清教寺，玄宗朝改名唐明寺，元中统间赐名回四万善寺，及明洪武时赐名清真寺。",
+      "en": "大学习巷清真寺位于陕西省西安市莲湖区北院门街道西大街大学习巷内北侧，与化觉巷清真大寺东西遥遥相对。该寺建筑规模较大，仅次于位于其东侧的化觉巷清真大寺，二者和称东西两大清真寺。 据寺内现存石碑记载，该寺创建于公元705年。赐名清教寺，玄宗朝改名唐明寺，元中统间赐名回四万善寺，及明洪武时赐名清真寺。",
+      "zh": "大学习巷清真寺位于陕西省西安市莲湖区北院门街道西大街大学习巷内北侧，与化觉巷清真大寺东西遥遥相对。该寺建筑规模较大，仅次于位于其东侧的化觉巷清真大寺，二者和称东西两大清真寺。 据寺内现存石碑记载，该寺创建于公元705年。赐名清教寺，玄宗朝改名唐明寺，元中统间赐名回四万善寺，及明洪武时赐名清真寺。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2637356,
+      "lng": 108.9311083
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Daxuexixiang_Mosque.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%AD%A6%E4%B9%A0%E5%B7%B7%E6%B8%85%E7%9C%9F%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xi-an-city-god-temple-7051723",
+    "source": "generated",
+    "title": {
+      "en": "Xi'an City God Temple",
+      "fr": "Temple des dieux de Xi'an",
+      "zh": "西安城隍庙"
+    },
+    "summary": {
+      "fr": "Temple taoïste situé à Xi'an Shaanxi, Chine.",
+      "en": "Temple in Xi’an, Shaanxi, China.",
+      "zh": "西安都城隍庙位于中国陕西省西安市莲湖区北院门街道西大街129号，是陕西和中国西北最大的城隍庙，统辖西北各省城隍。其中大殿是陕西唯一的庑殿式建筑。据说都城隍庙供奉的城隍爷是汉刘邦手下的大将纪信。"
+    },
+    "longDescription": {
+      "fr": "西安都城隍庙位于中国陕西省西安市莲湖区北院门街道西大街129号，是陕西和中国西北最大的城隍庙，统辖西北各省城隍。其中大殿是陕西唯一的庑殿式建筑。据说都城隍庙供奉的城隍爷是汉刘邦手下的大将纪信。\n2001年，西安都城隍庙被列为第五批全国重点文物保护单位。",
+      "en": "西安都城隍庙位于中国陕西省西安市莲湖区北院门街道西大街129号，是陕西和中国西北最大的城隍庙，统辖西北各省城隍。其中大殿是陕西唯一的庑殿式建筑。据说都城隍庙供奉的城隍爷是汉刘邦手下的大将纪信。\n2001年，西安都城隍庙被列为第五批全国重点文物保护单位。",
+      "zh": "西安都城隍庙位于中国陕西省西安市莲湖区北院门街道西大街129号，是陕西和中国西北最大的城隍庙，统辖西北各省城隍。其中大殿是陕西唯一的庑殿式建筑。据说都城隍庙供奉的城隍爷是汉刘邦手下的大将纪信。\n2001年，西安都城隍庙被列为第五批全国重点文物保护单位。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2624406,
+      "lng": 108.9326759
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Xi%27an_Chenghuang_Temple.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E9%83%BD%E5%9F%8E%E9%9A%8D%E5%BA%99",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-huanqiu-1637853",
+    "source": "generated",
+    "title": {
+      "en": "Site of Huanqiu",
+      "fr": "Site of Huanqiu",
+      "zh": "圜丘遗址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Xi'an.",
+      "en": "Heritage site in Xi'an.",
+      "zh": "圜丘遗址，也称唐天坛，始建于隋朝，为隋唐两朝皇帝祭天的场所，位于长安之南。唐亡以后，天坛废弃，坛体遗址犹存。现位于陕西省西安市雁塔区长延堡街道天坛路天坛遗址公园内。"
+    },
+    "longDescription": {
+      "fr": "圜丘遗址，也称唐天坛，始建于隋朝，为隋唐两朝皇帝祭天的场所，位于长安之南。唐亡以后，天坛废弃，坛体遗址犹存。现位于陕西省西安市雁塔区长延堡街道天坛路天坛遗址公园内。",
+      "en": "圜丘遗址，也称唐天坛，始建于隋朝，为隋唐两朝皇帝祭天的场所，位于长安之南。唐亡以后，天坛废弃，坛体遗址犹存。现位于陕西省西安市雁塔区长延堡街道天坛路天坛遗址公园内。",
+      "zh": "圜丘遗址，也称唐天坛，始建于隋朝，为隋唐两朝皇帝祭天的场所，位于长安之南。唐亡以后，天坛废弃，坛体遗址犹存。现位于陕西省西安市雁塔区长延堡街道天坛路天坛遗址公园内。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.2026767,
+      "lng": 108.9453457
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E5%9C%9C%E4%B8%98%E9%81%97%E5%9D%802020_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9C%9C%E4%B8%98%E9%81%97%E5%9D%80",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-former-office-of-eighth-route-army-in-xi-an-2560875",
@@ -1014,8 +3334,8 @@
       "zh": "八路軍西安辦事處舊址"
     },
     "summary": {
-      "fr": "Musee - Xi'an",
-      "en": "Museum - Xi'an",
+      "fr": "Musée à Xi'an.",
+      "en": "Museum in Xi'an.",
       "zh": "国民革命军第八路军西安办事处旧址位于中国陕西省西安市新城区北新街附近的七贤庄1号；曾是全国15个八路军、新四军办事处中成立最早、坚持时间最长、影响最大的办事机构；…"
     },
     "longDescription": {
@@ -1068,10 +3388,10 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Xi%27an_Balujun_Banshichu_Jiuzhi_2014.01.04_09-44-59.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Xi%27an_Balujun_Banshichu_Jiuzhi_2014.01.04_09-44-59.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%AB%E8%B7%AF%E5%86%9B%E8%A5%BF%E5%AE%89%E5%8A%9E%E4%BA%8B%E5%A4%84%E6%97%A7%E5%9D%80",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-shaanxi-province-art-museum-4311239",
@@ -1082,14 +3402,14 @@
       "zh": "陕西省美术博物馆"
     },
     "summary": {
-      "fr": "Musee - Xi'an",
-      "en": "Museum - Xi'an",
-      "zh": "陕西省美术博物馆位于中国陕西省西安市，为国家重点美术馆。"
+      "fr": "Musée à Xi'an.",
+      "en": "Art museum in Xi'an.",
+      "zh": "陕西省美术博物馆位于中华人民共和国陕西省西安市碑林区长安北路14号，为国家重点美术馆。"
     },
     "longDescription": {
-      "fr": "陕西省美术博物馆位于中国陕西省西安市，为国家重点美术馆。",
-      "en": "陕西省美术博物馆位于中国陕西省西安市，为国家重点美术馆。",
-      "zh": "陕西省美术博物馆位于中国陕西省西安市，为国家重点美术馆。"
+      "fr": "陕西省美术博物馆位于中华人民共和国陕西省西安市碑林区长安北路14号，为国家重点美术馆。",
+      "en": "陕西省美术博物馆位于中华人民共和国陕西省西安市碑林区长安北路14号，为国家重点美术馆。",
+      "zh": "陕西省美术博物馆位于中华人民共和国陕西省西安市碑林区长安北路14号，为国家重点美术馆。"
     },
     "citySlug": "xian",
     "district": {
@@ -1136,10 +3456,10 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E7%A2%91%E6%9E%97_%E9%99%95%E8%A5%BF%E7%9C%81%E7%BE%8E%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E7%A2%91%E6%9E%97_%E9%99%95%E8%A5%BF%E7%9C%81%E7%BE%8E%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E7%9C%81%E7%BE%8E%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-xi-an-art-museum-6634173",
@@ -1150,14 +3470,14 @@
       "zh": "西安美术馆"
     },
     "summary": {
-      "fr": "Musee - Xi'an",
-      "en": "Museum - Xi'an",
-      "zh": "西安美术馆是一座位于中华人民共和国陕西省西安市曲江新区的现代化美术馆。"
+      "fr": "Musée à Xi'an.",
+      "en": "Art museum in Yanta District, Xi'an, Shaanxi, China.",
+      "zh": "西安美术馆是一座位于中华人民共和国陕西省西安市雁塔区曲江新区的现代化美术馆。"
     },
     "longDescription": {
-      "fr": "西安美术馆是一座位于中华人民共和国陕西省西安市曲江新区的现代化美术馆。",
-      "en": "西安美术馆是一座位于中华人民共和国陕西省西安市曲江新区的现代化美术馆。",
-      "zh": "西安美术馆是一座位于中华人民共和国陕西省西安市曲江新区的现代化美术馆。"
+      "fr": "西安美术馆是一座位于中华人民共和国陕西省西安市雁塔区曲江新区的现代化美术馆。",
+      "en": "西安美术馆是一座位于中华人民共和国陕西省西安市雁塔区曲江新区的现代化美术馆。",
+      "zh": "西安美术馆是一座位于中华人民共和国陕西省西安市雁塔区曲江新区的现代化美术馆。"
     },
     "citySlug": "xian",
     "district": {
@@ -1204,10 +3524,10 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Xi%27an_Art_Gallery.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Xi%27an_Art_Gallery.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E7%BE%8E%E6%9C%AF%E9%A6%86",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-duling-7304022",
@@ -1218,8 +3538,8 @@
       "zh": "漢杜陵"
     },
     "summary": {
-      "fr": "Site archeologique - Xi'an",
-      "en": "Archaeological site - Xi'an",
+      "fr": "Bâtiment à Xi'an.",
+      "en": "Building in Xi'an.",
       "zh": "杜陵是汉宣帝刘询的墓葬，坐落于陕西省西安市东南郊的鸿固原，地跨西安市雁塔、长安两区。其陵区地理范围南起大兆街道东伍村、甘寨村，北至马腾空村，西起三兆村，东抵浐河西岸，总计东西宽约3公里，南北长约4公里。"
     },
     "longDescription": {
@@ -1270,10 +3590,10 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E6%B1%89%E5%AE%A3%E5%B8%9D%E5%88%98%E8%AF%A2%E6%9D%9C%E9%99%B5.png",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E6%B1%89%E5%AE%A3%E5%B8%9D%E5%88%98%E8%AF%A2%E6%9D%9C%E9%99%B5.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E6%9D%9C%E9%99%B5",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-xi-an-incident-memorial-0048755",
@@ -1284,14 +3604,14 @@
       "zh": "西安事变纪念馆"
     },
     "summary": {
-      "fr": "Musee - Xi'an",
-      "en": "Museum - Xi'an",
-      "zh": "西安事变纪念馆位于陕西省西安市碑林区建国路69号，是依托张学良公馆、杨虎城止园别墅建立的一座遗址类纪念馆。为国有文物、二级博物馆。 纪念馆建筑亦是第二批全国重点文物保护单位-西安事变旧址的一部分。"
+      "fr": "Musée à Xi'an.",
+      "en": "Museum in Xi'an.",
+      "zh": "西安事变纪念馆位于中华人民共和国陕西省西安市碑林区建国路69号，是依托张学良公馆、杨虎城止园别墅建立的一座遗址类纪念馆。为国有文物、二级博物馆。 纪念馆建筑亦是第二批全国重点文物保护单位-西安事变旧址的一部分。"
     },
     "longDescription": {
-      "fr": "西安事变纪念馆位于陕西省西安市碑林区建国路69号，是依托张学良公馆、杨虎城止园别墅建立的一座遗址类纪念馆。为国有文物、二级博物馆。\n纪念馆建筑亦是第二批全国重点文物保护单位-西安事变旧址的一部分。西安纪念馆是全国爱国主义教育示范基地，全国红色旅游经典景区、国家级抗战纪念设施、遗址。",
-      "en": "西安事变纪念馆位于陕西省西安市碑林区建国路69号，是依托张学良公馆、杨虎城止园别墅建立的一座遗址类纪念馆。为国有文物、二级博物馆。\n纪念馆建筑亦是第二批全国重点文物保护单位-西安事变旧址的一部分。西安纪念馆是全国爱国主义教育示范基地，全国红色旅游经典景区、国家级抗战纪念设施、遗址。",
-      "zh": "西安事变纪念馆位于陕西省西安市碑林区建国路69号，是依托张学良公馆、杨虎城止园别墅建立的一座遗址类纪念馆。为国有文物、二级博物馆。\n纪念馆建筑亦是第二批全国重点文物保护单位-西安事变旧址的一部分。西安纪念馆是全国爱国主义教育示范基地，全国红色旅游经典景区、国家级抗战纪念设施、遗址。"
+      "fr": "西安事变纪念馆位于中华人民共和国陕西省西安市碑林区建国路69号，是依托张学良公馆、杨虎城止园别墅建立的一座遗址类纪念馆。为国有文物、二级博物馆。\n纪念馆建筑亦是第二批全国重点文物保护单位-西安事变旧址的一部分。西安纪念馆是全国爱国主义教育示范基地，全国红色旅游经典景区、国家级抗战纪念设施、遗址。",
+      "en": "西安事变纪念馆位于中华人民共和国陕西省西安市碑林区建国路69号，是依托张学良公馆、杨虎城止园别墅建立的一座遗址类纪念馆。为国有文物、二级博物馆。\n纪念馆建筑亦是第二批全国重点文物保护单位-西安事变旧址的一部分。西安纪念馆是全国爱国主义教育示范基地，全国红色旅游经典景区、国家级抗战纪念设施、遗址。",
+      "zh": "西安事变纪念馆位于中华人民共和国陕西省西安市碑林区建国路69号，是依托张学良公馆、杨虎城止园别墅建立的一座遗址类纪念馆。为国有文物、二级博物馆。\n纪念馆建筑亦是第二批全国重点文物保护单位-西安事变旧址的一部分。西安纪念馆是全国爱国主义教育示范基地，全国红色旅游经典景区、国家级抗战纪念设施、遗址。"
     },
     "citySlug": "xian",
     "district": {
@@ -1338,9 +3658,1271 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/%E5%BC%A0%E5%AD%A6%E8%89%AF%E5%85%AC%E9%A6%86%E5%A4%A7%E9%97%A8.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/%E5%BC%A0%E5%AD%A6%E8%89%AF%E5%85%AC%E9%A6%86%E5%A4%A7%E9%97%A8.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98%E7%BA%AA%E5%BF%B5%E9%A6%86",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xiaopiyuan-mosque-8111551",
+    "source": "generated",
+    "title": {
+      "en": "Xiaopiyuan Mosque",
+      "fr": "Mosquée de Xiaopiyuan",
+      "zh": "小皮院清真寺"
+    },
+    "summary": {
+      "fr": "Mosquée de Xi'an.",
+      "en": "Mosque in Xi'an.",
+      "zh": "小皮院清真寺是位于西安市莲湖区小皮院的一座清真寺，也被称为“小皮院清真北大寺”、“真教寺”或“万寿寺”。小皮院清真寺的具体创建年代已不可考，但该寺不晚于1312年建立。小皮院清真寺属于格底目（老教）寺坊。"
+    },
+    "longDescription": {
+      "fr": "小皮院清真寺是位于西安市莲湖区小皮院的一座清真寺，也被称为“小皮院清真北大寺”、“真教寺”或“万寿寺”。小皮院清真寺的具体创建年代已不可考，但该寺不晚于1312年建立。小皮院清真寺属于格底目（老教）寺坊。",
+      "en": "小皮院清真寺是位于西安市莲湖区小皮院的一座清真寺，也被称为“小皮院清真北大寺”、“真教寺”或“万寿寺”。小皮院清真寺的具体创建年代已不可考，但该寺不晚于1312年建立。小皮院清真寺属于格底目（老教）寺坊。",
+      "zh": "小皮院清真寺是位于西安市莲湖区小皮院的一座清真寺，也被称为“小皮院清真北大寺”、“真教寺”或“万寿寺”。小皮院清真寺的具体创建年代已不可考，但该寺不晚于1312年建立。小皮院清真寺属于格底目（老教）寺坊。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.267012306,
+      "lng": 108.936829533
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/%E5%B0%8F%E7%9A%AE%E9%99%A2%E6%B8%85%E7%9C%9F%E5%AF%BA_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%9A%AE%E9%99%A2%E6%B8%85%E7%9C%9F%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-taiji-palace-0038732",
+    "source": "generated",
+    "title": {
+      "en": "Taiji Palace",
+      "fr": "Taiji Palace",
+      "zh": "太极宫"
+    },
+    "summary": {
+      "fr": "Palais à Xi'an.",
+      "en": "Chinese palace.",
+      "zh": "太极宫，隋朝時稱大興宮，是隋唐兩代的皇宫，直到大明宫建成前亦是其政治中心所在。 宫城建于隋初开皇二年至三年（582年-583年），时称大興宫。位于宫城的中央，东临东宫，西连掖庭宮及內侍省，南接皇城，北抵西内苑。"
+    },
+    "longDescription": {
+      "fr": "太极宫，隋朝時稱大興宮，是隋唐兩代的皇宫，直到大明宫建成前亦是其政治中心所在。\n宫城建于隋初开皇二年至三年（582年-583年），时称大興宫。位于宫城的中央，东临东宫，西连掖庭宮及內侍省，南接皇城，北抵西内苑。唐朝建立后，改称太极宫。",
+      "en": "太极宫，隋朝時稱大興宮，是隋唐兩代的皇宫，直到大明宫建成前亦是其政治中心所在。\n宫城建于隋初开皇二年至三年（582年-583年），时称大興宫。位于宫城的中央，东临东宫，西连掖庭宮及內侍省，南接皇城，北抵西内苑。唐朝建立后，改称太极宫。",
+      "zh": "太极宫，隋朝時稱大興宮，是隋唐兩代的皇宫，直到大明宫建成前亦是其政治中心所在。\n宫城建于隋初开皇二年至三年（582年-583年），时称大興宫。位于宫城的中央，东临东宫，西连掖庭宮及內侍省，南接皇城，北抵西内苑。唐朝建立后，改称太极宫。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.27888889,
+      "lng": 108.93888889
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Palais",
+      "en": "Palace",
+      "zh": "宫殿"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Map_of_Taiji_Palace_2019-11-18.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E6%9E%81%E5%AE%AB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-han-weiling-7039158",
+    "source": "generated",
+    "title": {
+      "en": "Han Weiling",
+      "fr": "Han Weiling",
+      "zh": "漢渭陵"
+    },
+    "summary": {
+      "fr": "Bâtiment à Xi'an.",
+      "en": "Building in Xi'an.",
+      "zh": "汉渭陵中国汉元帝刘奭及其皇后王政君同茔异穴的合葬陵园，位于陕西省咸阳市渭城区周陵乡新庄村。由陵园和陪葬区两部分组成。陵园平面为方形，边长400-410米。陵墓呈覆斗形，底边长175米，顶边长50米，高25米。"
+    },
+    "longDescription": {
+      "fr": "汉渭陵中国汉元帝刘奭及其皇后王政君同茔异穴的合葬陵园，位于陕西省咸阳市渭城区周陵乡新庄村。由陵园和陪葬区两部分组成。陵园平面为方形，边长400-410米。陵墓呈覆斗形，底边长175米，顶边长50米，高25米。",
+      "en": "汉渭陵中国汉元帝刘奭及其皇后王政君同茔异穴的合葬陵园，位于陕西省咸阳市渭城区周陵乡新庄村。由陵园和陪葬区两部分组成。陵园平面为方形，边长400-410米。陵墓呈覆斗形，底边长175米，顶边长50米，高25米。",
+      "zh": "汉渭陵中国汉元帝刘奭及其皇后王政君同茔异穴的合葬陵园，位于陕西省咸阳市渭城区周陵乡新庄村。由陵园和陪葬区两部分组成。陵园平面为方形，边长400-410米。陵墓呈覆斗形，底边长175米，顶边长50米，高25米。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.39027778,
+      "lng": 108.73916667
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Weiling-2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E6%B8%AD%E9%99%B5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-capital-chang-an-of-han-1133390",
+    "source": "generated",
+    "title": {
+      "en": "Site of Capital Chang'an of Han",
+      "fr": "Site of Capital Chang'an of Han",
+      "zh": "汉长安城"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Xi'an.",
+      "en": "Heritage site in Xi'an.",
+      "zh": "漢長安城位于西安市未央区，是漢朝初年在秦代離宮興樂宮的基礎上經漢高帝及後世擴展興建的都城，因位於原秦代杜縣長安鄉而得名。漢惠帝時起筑長安城墻，城周圍63里，總面積約36平方公里，設置城門12座。"
+    },
+    "longDescription": {
+      "fr": "漢長安城位于西安市未央区，是漢朝初年在秦代離宮興樂宮的基礎上經漢高帝及後世擴展興建的都城，因位於原秦代杜縣長安鄉而得名。漢惠帝時起筑長安城墻，城周圍63里，總面積約36平方公里，設置城門12座。城內主要為長樂宮、未央宮等宮殿區和少量居民區，貯藏兵器的武庫亦設於城內。城外北部及東部為郭區，以居民區為主，南側為九廟及圜丘等祭祀場所為主，西側則以御苑為主。",
+      "en": "漢長安城位于西安市未央区，是漢朝初年在秦代離宮興樂宮的基礎上經漢高帝及後世擴展興建的都城，因位於原秦代杜縣長安鄉而得名。漢惠帝時起筑長安城墻，城周圍63里，總面積約36平方公里，設置城門12座。城內主要為長樂宮、未央宮等宮殿區和少量居民區，貯藏兵器的武庫亦設於城內。城外北部及東部為郭區，以居民區為主，南側為九廟及圜丘等祭祀場所為主，西側則以御苑為主。",
+      "zh": "漢長安城位于西安市未央区，是漢朝初年在秦代離宮興樂宮的基礎上經漢高帝及後世擴展興建的都城，因位於原秦代杜縣長安鄉而得名。漢惠帝時起筑長安城墻，城周圍63里，總面積約36平方公里，設置城門12座。城內主要為長樂宮、未央宮等宮殿區和少量居民區，貯藏兵器的武庫亦設於城內。城外北部及東部為郭區，以居民區為主，南側為九廟及圜丘等祭祀場所為主，西側則以御苑為主。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.30502,
+      "lng": 108.85863
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Historic_Site_of_Weiyang_Palace_05_2013-09.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%89%E9%95%BF%E5%AE%89%E5%9F%8E",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-temple-of-the-eight-immortals-ba-xian-an-5929741",
+    "source": "generated",
+    "title": {
+      "en": "Temple of the Eight Immortals (Ba Xian An)",
+      "fr": "Temple of the Eight Immortals (Ba Xian An)",
+      "zh": "敕建萬壽八仙宮"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Xi'an.",
+      "en": "A Taoist temple in Xi'an.",
+      "zh": "八仙宫，全称敕建万寿八仙宫，俗称八仙庵，位于中国陕西省西安市东关长乐门外长乐坊，属于道教全真派龙门宗法嗣，主祀八仙，是西安市规模最大、保存最完整的道教宫观，为道教在中國西北地區最大的十方丛林。"
+    },
+    "longDescription": {
+      "fr": "八仙宫，全称敕建万寿八仙宫，俗称八仙庵，位于中国陕西省西安市东关长乐门外长乐坊，属于道教全真派龙门宗法嗣，主祀八仙，是西安市规模最大、保存最完整的道教宫观，为道教在中國西北地區最大的十方丛林。",
+      "en": "八仙宫，全称敕建万寿八仙宫，俗称八仙庵，位于中国陕西省西安市东关长乐门外长乐坊，属于道教全真派龙门宗法嗣，主祀八仙，是西安市规模最大、保存最完整的道教宫观，为道教在中國西北地區最大的十方丛林。",
+      "zh": "八仙宫，全称敕建万寿八仙宫，俗称八仙庵，位于中国陕西省西安市东关长乐门外长乐坊，属于道教全真派龙门宗法嗣，主祀八仙，是西安市规模最大、保存最完整的道教宫观，为道教在中國西北地區最大的十方丛林。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.266547867,
+      "lng": 108.975077931
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Baxian_Gong.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%AB%E4%BB%99%E5%AE%AB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-anguo-temple-in-xianyang-0946484",
+    "source": "generated",
+    "title": {
+      "en": "Anguo Temple in Xianyang",
+      "fr": "Anguo Temple in Xianyang",
+      "zh": "安国寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Xi'an.",
+      "en": "Building in Xi'an.",
+      "zh": "安国寺为位于中国陕西省咸阳市渭城区仪凤东街、凤凰台东北侧的一座佛寺，一说创建于唐代，一说创建于明代，明万历时重修，民国后曾作为老幼残废教养院、公共图书馆等，部分殿宇被拆毁用以建设周陵中学礼堂，现状为2005年重建。"
+    },
+    "longDescription": {
+      "fr": "安国寺为位于中国陕西省咸阳市渭城区仪凤东街、凤凰台东北侧的一座佛寺，一说创建于唐代，一说创建于明代，明万历时重修，民国后曾作为老幼残废教养院、公共图书馆等，部分殿宇被拆毁用以建设周陵中学礼堂，现状为2005年重建。建筑由大门、菩萨殿、关帝殿、城隍殿（原咸阳城隍庙被拆毁时移入）、圣母行宫和行政公署旧址等组成。其中行政公署旧址为1949年前中国共产党在咸阳地区的秘密基地之一，1949年后为咸阳行政公署，其南侧有康熙帝亲笔御书并赐予王化行的“深沉节制”石匾。",
+      "en": "安国寺为位于中国陕西省咸阳市渭城区仪凤东街、凤凰台东北侧的一座佛寺，一说创建于唐代，一说创建于明代，明万历时重修，民国后曾作为老幼残废教养院、公共图书馆等，部分殿宇被拆毁用以建设周陵中学礼堂，现状为2005年重建。建筑由大门、菩萨殿、关帝殿、城隍殿（原咸阳城隍庙被拆毁时移入）、圣母行宫和行政公署旧址等组成。其中行政公署旧址为1949年前中国共产党在咸阳地区的秘密基地之一，1949年后为咸阳行政公署，其南侧有康熙帝亲笔御书并赐予王化行的“深沉节制”石匾。",
+      "zh": "安国寺为位于中国陕西省咸阳市渭城区仪凤东街、凤凰台东北侧的一座佛寺，一说创建于唐代，一说创建于明代，明万历时重修，民国后曾作为老幼残废教养院、公共图书馆等，部分殿宇被拆毁用以建设周陵中学礼堂，现状为2005年重建。建筑由大门、菩萨殿、关帝殿、城隍殿（原咸阳城隍庙被拆毁时移入）、圣母行宫和行政公署旧址等组成。其中行政公署旧址为1949年前中国共产党在咸阳地区的秘密基地之一，1949年后为咸阳行政公署，其南侧有康熙帝亲笔御书并赐予王化行的“深沉节制”石匾。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.34218,
+      "lng": 108.732656
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Anguo_Temple_in_Xianyang_01_2012-09.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%9B%BD%E5%AF%BA_(%E5%92%B8%E9%98%B3)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-han-yanling-7039147",
+    "source": "generated",
+    "title": {
+      "en": "Han Yanling",
+      "fr": "Han Yanling",
+      "zh": "漢延陵"
+    },
+    "summary": {
+      "fr": "Bâtiment à Xi'an.",
+      "en": "Han Dynasty imperial mausoleum.",
+      "zh": "汉延陵是西汉孝成皇帝刘骜的陵寝，位于陕西省咸阳市周陵乡严家沟村。 陵寝始建于建始元年闰正月，鸿嘉元年（前20年），成帝又新修昌陵。五年后废弃昌陵，最终安葬于延陵。延陵的陵园平面近方形，东西长382米，南北长400米。"
+    },
+    "longDescription": {
+      "fr": "汉延陵是西汉孝成皇帝刘骜的陵寝，位于陕西省咸阳市周陵乡严家沟村。\n陵寝始建于建始元年闰正月，鸿嘉元年（前20年），成帝又新修昌陵。五年后废弃昌陵，最终安葬于延陵。延陵的陵园平面近方形，东西长382米，南北长400米。",
+      "en": "汉延陵是西汉孝成皇帝刘骜的陵寝，位于陕西省咸阳市周陵乡严家沟村。\n陵寝始建于建始元年闰正月，鸿嘉元年（前20年），成帝又新修昌陵。五年后废弃昌陵，最终安葬于延陵。延陵的陵园平面近方形，东西长382米，南北长400米。",
+      "zh": "汉延陵是西汉孝成皇帝刘骜的陵寝，位于陕西省咸阳市周陵乡严家沟村。\n陵寝始建于建始元年闰正月，鸿嘉元年（前20年），成帝又新修昌陵。五年后废弃昌陵，最终安葬于延陵。延陵的陵园平面近方形，东西长382米，南北长400米。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.37494,
+      "lng": 108.69798
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/%E6%BC%A2%E5%AD%9D%E6%88%90%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E5%BB%B6%E9%99%B5%C2%B7%E5%92%B8%E9%99%BD%C2%B7%EF%BC%88%E4%BF%AF%EF%BC%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E5%BB%B6%E9%99%B5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-li-dan-2131870",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Li Dan",
+      "fr": "Tomb of Li Dan",
+      "zh": "李诞墓"
+    },
+    "summary": {
+      "fr": "Tombeau à Xi'an.",
+      "en": "The Tomb of Li Dan, is a Northern Zhou period (557-581 CE) funeral monument to a foreigner named \"Lǐ Dàn\" (李诞) in the Chinese epitaph.",
+      "zh": "西安陵墓"
+    },
+    "longDescription": {
+      "fr": "The Tomb of Li Dan, is a Northern Zhou period (557-581 CE) funeral monument to a foreigner named \"Lǐ Dàn\" (李诞) in the Chinese epitaph. The tomb was excavated in the east of the ancient city of Xi'an, capital of the Western Wei (534-557 CE) and Northern Zhou (557-581 CE) dynasties, in the same area where the tombs of Kangye, Anjia and Shijun were discovered. The tomb with its epitaph are now located in the collections of the Xi'an City Museum.",
+      "en": "The Tomb of Li Dan, is a Northern Zhou period (557-581 CE) funeral monument to a foreigner named \"Lǐ Dàn\" (李诞) in the Chinese epitaph. The tomb was excavated in the east of the ancient city of Xi'an, capital of the Western Wei (534-557 CE) and Northern Zhou (557-581 CE) dynasties, in the same area where the tombs of Kangye, Anjia and Shijun were discovered. The tomb with its epitaph are now located in the collections of the Xi'an City Museum.",
+      "zh": "The Tomb of Li Dan (Chinese: 李诞墓; pinyin: Lǐ Dàn mù), is a Northern Zhou period (557-581 CE) funeral monument to a foreigner named \"Lǐ Dàn\" (李诞) in the Chinese epitaph. The tomb was excavated in the east of the ancient city of Xi'an, capital of the Western Wei (534-557 CE) and Northern Zhou (557-581 CE) dynasties, in…"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.33333,
+      "lng": 108.91667
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Northern_Zhou_Dynasty_Stone_Coffin_%289923781185%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tomb_of_Li_Dan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-li-shou-2300373",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Li Shou",
+      "fr": "Tomb of Li Shou",
+      "zh": "李寿墓"
+    },
+    "summary": {
+      "fr": "Tombeau à Xi'an.",
+      "en": "Tomb in Xi'an.",
+      "zh": "西安陵墓"
+    },
+    "longDescription": {
+      "fr": "The Tomb of Li Shou (Chinese: 李壽墓, Lĭ Shòu mù, Li Shou was also named Li Shentong (李神通), 557-630 CE) was a tomb with slopes access and vertical shafts dating to 630 CE during the early Tang dynasty. Li Shou was a cousin of Emperor Gaozu of Tang.\nThe tomb was excavated in 1973 in Sanyuan County, about 40 kilometers north of Xi'an, Shaanxi Province, and contained numerous artifacts, including glass utensils. The sarcophagus is now located in the Beilin Museum, Xi'an, including an epitaph in the shape of a tortoise shell.",
+      "en": "The Tomb of Li Shou (Chinese: 李壽墓, Lĭ Shòu mù, Li Shou was also named Li Shentong (李神通), 557-630 CE) was a tomb with slopes access and vertical shafts dating to 630 CE during the early Tang dynasty. Li Shou was a cousin of Emperor Gaozu of Tang.\nThe tomb was excavated in 1973 in Sanyuan County, about 40 kilometers north of Xi'an, Shaanxi Province, and contained numerous artifacts, including glass utensils. The sarcophagus is now located in the Beilin Museum, Xi'an, including an epitaph in the shape of a tortoise shell.",
+      "zh": "The Tomb of Li Shou (Chinese: 李壽墓, Lĭ Shòu mù, Li Shou was also named Li Shentong (李神通), 557-630 CE) was a tomb with slopes access and vertical shafts dating to 630 CE during the early Tang dynasty. Li Shou was a cousin of Emperor Gaozu of Tang.\nThe tomb was excavated in 1973 in Sanyuan County, about 40 kilometers…"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.33333,
+      "lng": 108.91667
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Li_Shou_Tomb%2C_Tang%2C_630_AD_%289913104796%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tomb_of_Li_Shou",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pagoda-of-huayan-temple-xi-an-0722985",
+    "source": "generated",
+    "title": {
+      "en": "Pagoda of Huayan Temple (Xi'an)",
+      "fr": "Pagoda of Huayan Temple (Xi'an)",
+      "zh": "华严寺塔"
+    },
+    "summary": {
+      "fr": "Bâtiment du Shaanxi, à Xi'an.",
+      "en": "Building in Shaanxi, China.",
+      "zh": "长安华严寺塔位于中国陕西省西安市长安区韦曲街道四府村少陵原，为两座唐代楼阁式砖塔：华严初祖杜顺禅师塔和华严四祖清凉国师塔。1956年以华严寺之名被列为陕西省文物保护单位，2006年被列为第六批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "长安华严寺塔位于中国陕西省西安市长安区韦曲街道四府村少陵原，为两座唐代楼阁式砖塔：华严初祖杜顺禅师塔和华严四祖清凉国师塔。1956年以华严寺之名被列为陕西省文物保护单位，2006年被列为第六批全国重点文物保护单位。\n华严寺始建于唐贞观年间，系唐“樊川八大寺院”之一，是华严宗的发源地。清乾隆年间寺毁于山体滑坡，惟二塔尚存。",
+      "en": "长安华严寺塔位于中国陕西省西安市长安区韦曲街道四府村少陵原，为两座唐代楼阁式砖塔：华严初祖杜顺禅师塔和华严四祖清凉国师塔。1956年以华严寺之名被列为陕西省文物保护单位，2006年被列为第六批全国重点文物保护单位。\n华严寺始建于唐贞观年间，系唐“樊川八大寺院”之一，是华严宗的发源地。清乾隆年间寺毁于山体滑坡，惟二塔尚存。",
+      "zh": "长安华严寺塔位于中国陕西省西安市长安区韦曲街道四府村少陵原，为两座唐代楼阁式砖塔：华严初祖杜顺禅师塔和华严四祖清凉国师塔。1956年以华严寺之名被列为陕西省文物保护单位，2006年被列为第六批全国重点文物保护单位。\n华严寺始建于唐贞观年间，系唐“樊川八大寺院”之一，是华严宗的发源地。清乾隆年间寺毁于山体滑坡，惟二塔尚存。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.13722222,
+      "lng": 108.96694444
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/%E5%8D%8E%E4%B8%A5%E5%AF%BA%E5%8F%8C%E5%A1%94.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E4%B8%A5%E5%AF%BA%E5%A1%94_(%E8%A5%BF%E5%AE%89)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jingyun-bell-1090182",
+    "source": "generated",
+    "title": {
+      "en": "Jingyun Bell",
+      "fr": "Jingyun Bell",
+      "zh": "景雲鐘"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Xi'an.",
+      "en": "Heritage site in Xi'an.",
+      "zh": "景雲鐘是唐代为景龍觀所鑄之青銅鐘，原名“景龙观钟”，開元年間改景龍觀為迎祥觀，故又稱“迎祥觀鐘”。後曾懸掛于西安鐘樓。因铸于唐睿宗景云二年（711年），今稱之為“景云钟”或“景雲銅鐘”。"
+    },
+    "longDescription": {
+      "fr": "景雲鐘是唐代为景龍觀所鑄之青銅鐘，原名“景龙观钟”，開元年間改景龍觀為迎祥觀，故又稱“迎祥觀鐘”。後曾懸掛于西安鐘樓。因铸于唐睿宗景云二年（711年），今稱之為“景云钟”或“景雲銅鐘”。是中華人民共和國國家一級文物，禁止出國（境）展览文物之一。",
+      "en": "景雲鐘是唐代为景龍觀所鑄之青銅鐘，原名“景龙观钟”，開元年間改景龍觀為迎祥觀，故又稱“迎祥觀鐘”。後曾懸掛于西安鐘樓。因铸于唐睿宗景云二年（711年），今稱之為“景云钟”或“景雲銅鐘”。是中華人民共和國國家一級文物，禁止出國（境）展览文物之一。",
+      "zh": "景雲鐘是唐代为景龍觀所鑄之青銅鐘，原名“景龙观钟”，開元年間改景龍觀為迎祥觀，故又稱“迎祥觀鐘”。後曾懸掛于西安鐘樓。因铸于唐睿宗景云二年（711年），今稱之為“景云钟”或“景雲銅鐘”。是中華人民共和國國家一級文物，禁止出國（境）展览文物之一。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.254771734,
+      "lng": 108.948482319
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Jingyun_bell.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%99%AF%E9%9B%B2%E9%90%98",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jianzhang-palace-0289897",
+    "source": "generated",
+    "title": {
+      "en": "Jianzhang Palace",
+      "fr": "Jianzhang Palace",
+      "zh": "建章宫"
+    },
+    "summary": {
+      "fr": "Bâtiment à Xi'an.",
+      "en": "Building in Xi'an.",
+      "zh": "建章宫，为西汉汉武帝在汉长安城外西南侧修建的一座离宫，是汉武帝和汉昭帝时期的皇宫，西汉末年被赤眉军焚毁。遗址现位于中华人民共和国陕西省西安市未央区三桥镇，现存多座宫殿台基和太液池遗址。"
+    },
+    "longDescription": {
+      "fr": "建章宫，为西汉汉武帝在汉长安城外西南侧修建的一座离宫，是汉武帝和汉昭帝时期的皇宫，西汉末年被赤眉军焚毁。遗址现位于中华人民共和国陕西省西安市未央区三桥镇，现存多座宫殿台基和太液池遗址。2013年，建章宫遗址被列为全国重点文物保护单位。",
+      "en": "建章宫，为西汉汉武帝在汉长安城外西南侧修建的一座离宫，是汉武帝和汉昭帝时期的皇宫，西汉末年被赤眉军焚毁。遗址现位于中华人民共和国陕西省西安市未央区三桥镇，现存多座宫殿台基和太液池遗址。2013年，建章宫遗址被列为全国重点文物保护单位。",
+      "zh": "建章宫，为西汉汉武帝在汉长安城外西南侧修建的一座离宫，是汉武帝和汉昭帝时期的皇宫，西汉末年被赤眉军焚毁。遗址现位于中华人民共和国陕西省西安市未央区三桥镇，现存多座宫殿台基和太液池遗址。2013年，建章宫遗址被列为全国重点文物保护单位。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.30863,
+      "lng": 108.83348
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Relics_of_Jianzhang_Palace.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BB%BA%E7%AB%A0%E5%AE%AB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xianyang-confucius-temple-0921805",
+    "source": "generated",
+    "title": {
+      "en": "Xianyang Confucius Temple",
+      "fr": "Xianyang Confucius Temple",
+      "zh": "咸阳文庙"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Xi'an.",
+      "en": "Heritage site in Xi'an.",
+      "zh": "咸阳文庙，又称咸阳孔庙，位于中国陕西省咸阳市渭城区中山街53号，始建于明朝洪武四年（1371年），1962年被辟为咸阳市博物馆（今咸阳博物院），2003年被列为第四批陕西省文物保护单位，2006年被列为第六批全国重点文物…"
+    },
+    "longDescription": {
+      "fr": "咸阳文庙，又称咸阳孔庙，位于中国陕西省咸阳市渭城区中山街53号，始建于明朝洪武四年（1371年），1962年被辟为咸阳市博物馆（今咸阳博物院），2003年被列为第四批陕西省文物保护单位，2006年被列为第六批全国重点文物保护单位。\n咸阳文庙建成后曾多次维修和扩建，现存文庙建筑包括大成殿及东西庑，另有近现代从他处迁来的多座明代建筑。建筑群坐北朝南，共有四进院落，总面积8531平方米，主要建筑有牌楼、一殿（原戟门处）、大成殿（二殿）、三殿（原明伦堂处）、小牌楼、偏院正殿等。主体建筑大成殿面阔五间（21.7米），进深四间（7米），单檐歇山顶。",
+      "en": "咸阳文庙，又称咸阳孔庙，位于中国陕西省咸阳市渭城区中山街53号，始建于明朝洪武四年（1371年），1962年被辟为咸阳市博物馆（今咸阳博物院），2003年被列为第四批陕西省文物保护单位，2006年被列为第六批全国重点文物保护单位。\n咸阳文庙建成后曾多次维修和扩建，现存文庙建筑包括大成殿及东西庑，另有近现代从他处迁来的多座明代建筑。建筑群坐北朝南，共有四进院落，总面积8531平方米，主要建筑有牌楼、一殿（原戟门处）、大成殿（二殿）、三殿（原明伦堂处）、小牌楼、偏院正殿等。主体建筑大成殿面阔五间（21.7米），进深四间（7米），单檐歇山顶。",
+      "zh": "咸阳文庙，又称咸阳孔庙，位于中国陕西省咸阳市渭城区中山街53号，始建于明朝洪武四年（1371年），1962年被辟为咸阳市博物馆（今咸阳博物院），2003年被列为第四批陕西省文物保护单位，2006年被列为第六批全国重点文物保护单位。\n咸阳文庙建成后曾多次维修和扩建，现存文庙建筑包括大成殿及东西庑，另有近现代从他处迁来的多座明代建筑。建筑群坐北朝南，共有四进院落，总面积8531平方米，主要建筑有牌楼、一殿（原戟门处）、大成殿（二殿）、三殿（原明伦堂处）、小牌楼、偏院正殿等。主体建筑大成殿面阔五间（21.7米），进深四间（7米），单檐歇山顶。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.33583333,
+      "lng": 108.72
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Xianyang_Confucian_Temple_01_2012-09.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%92%B8%E9%98%B3%E6%96%87%E5%BA%99",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-huaqing-palace-0905823",
+    "source": "generated",
+    "title": {
+      "en": "Huaqing Palace",
+      "fr": "Huaqing Palace",
+      "zh": "华清宫遗址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Xi'an.",
+      "en": "Heritage site in Xi'an.",
+      "zh": "华清宫遗址位于中华人民共和国陕西省西安市临潼区骊山北麓，是唐朝皇家离宫遗址。唐太宗贞观十八年（644年）在骊山营建汤泉宫，由阎立德主持；唐玄宗天宝六载（747年）改称华清宫，并扩建为规模较大的宫苑。"
+    },
+    "longDescription": {
+      "fr": "华清宫遗址位于中华人民共和国陕西省西安市临潼区骊山北麓，是唐朝皇家离宫遗址。唐太宗贞观十八年（644年）在骊山营建汤泉宫，由阎立德主持；唐玄宗天宝六载（747年）改称华清宫，并扩建为规模较大的宫苑。\n华清宫利用骊山温泉营建宫殿、汤池和园林，是唐代皇帝巡幸、居住和举行活动的场所，也因唐玄宗与杨贵妃的相关历史和文学叙事而广为人知。现存遗址包括唐代皇家汤池等考古遗迹，反映了唐代宫苑布局、温泉利用和皇家生活。",
+      "en": "华清宫遗址位于中华人民共和国陕西省西安市临潼区骊山北麓，是唐朝皇家离宫遗址。唐太宗贞观十八年（644年）在骊山营建汤泉宫，由阎立德主持；唐玄宗天宝六载（747年）改称华清宫，并扩建为规模较大的宫苑。\n华清宫利用骊山温泉营建宫殿、汤池和园林，是唐代皇帝巡幸、居住和举行活动的场所，也因唐玄宗与杨贵妃的相关历史和文学叙事而广为人知。现存遗址包括唐代皇家汤池等考古遗迹，反映了唐代宫苑布局、温泉利用和皇家生活。",
+      "zh": "华清宫遗址位于中华人民共和国陕西省西安市临潼区骊山北麓，是唐朝皇家离宫遗址。唐太宗贞观十八年（644年）在骊山营建汤泉宫，由阎立德主持；唐玄宗天宝六载（747年）改称华清宫，并扩建为规模较大的宫苑。\n华清宫利用骊山温泉营建宫殿、汤池和园林，是唐代皇帝巡幸、居住和举行活动的场所，也因唐玄宗与杨贵妃的相关历史和文学叙事而广为人知。现存遗址包括唐代皇家汤池等考古遗迹，反映了唐代宫苑布局、温泉利用和皇家生活。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.36531,
+      "lng": 109.20744
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E5%8D%8E%E6%B8%85%E5%AE%AB.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E6%B8%85%E5%AE%AB%E9%81%97%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hepingmen-0921549",
+    "source": "generated",
+    "title": {
+      "en": "Hepingmen",
+      "fr": "Hepingmen",
+      "zh": "和平门 (西安)"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "和平门，是西安城墙南侧的一座城门，位于永宁门以东，和平路南端，1953年开辟，以和平路名“和平门”。"
+    },
+    "longDescription": {
+      "fr": "和平门，是西安城墙南侧的一座城门，位于永宁门以东，和平路南端，1953年开辟，以和平路名“和平门”。",
+      "en": "和平门，是西安城墙南侧的一座城门，位于永宁门以东，和平路南端，1953年开辟，以和平路名“和平门”。",
+      "zh": "和平门，是西安城墙南侧的一座城门，位于永宁门以东，和平路南端，1953年开辟，以和平路名“和平门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.25358,
+      "lng": 108.95865
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E8%A5%BF%E5%AE%89%E5%9B%BD%E9%99%85%E9%A9%AC%E6%8B%89%E6%9D%BE%E4%B9%8B%E5%92%8C%E5%B9%B3%E9%97%A8%E9%99%84%E8%BF%91%E9%9D%A2%E5%90%91%E5%92%8C%E5%B9%B3%E9%97%A8_06.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%92%8C%E5%B9%B3%E9%97%A8_(%E8%A5%BF%E5%AE%89)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wenchangmen-7025363",
+    "source": "generated",
+    "title": {
+      "en": "Wenchangmen",
+      "fr": "Wenchangmen",
+      "zh": "文昌门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Xi'an.",
+      "en": "City gate of Xi'an.",
+      "zh": "文昌门，是西安城墙南侧的一座城门，位于永宁门以东，柏树林南端，1984年开辟。门上城墙西侧，明清两代建有魁星楼。魁星为中国古代神话中主宰文运之神，故魁星楼下新筑城门便命名“文昌门”。"
+    },
+    "longDescription": {
+      "fr": "文昌门，是西安城墙南侧的一座城门，位于永宁门以东，柏树林南端，1984年开辟。门上城墙西侧，明清两代建有魁星楼。魁星为中国古代神话中主宰文运之神，故魁星楼下新筑城门便命名“文昌门”。",
+      "en": "文昌门，是西安城墙南侧的一座城门，位于永宁门以东，柏树林南端，1984年开辟。门上城墙西侧，明清两代建有魁星楼。魁星为中国古代神话中主宰文运之神，故魁星楼下新筑城门便命名“文昌门”。",
+      "zh": "文昌门，是西安城墙南侧的一座城门，位于永宁门以东，柏树林南端，1984年开辟。门上城墙西侧，明清两代建有魁星楼。魁星为中国古代神话中主宰文运之神，故魁星楼下新筑城门便命名“文昌门”。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.25343,
+      "lng": 108.94932
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Wenchangmen_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%96%87%E6%98%8C%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qujiang-pond-site-park-0944752",
+    "source": "generated",
+    "title": {
+      "en": "Qujiang Pond Site Park",
+      "fr": "Qujiang Pond Site Park",
+      "zh": "曲江池遗址公园"
+    },
+    "summary": {
+      "fr": "Parc à Xi'an.",
+      "en": "Park in Xi'an.",
+      "zh": "曲江池遗址公园位于中华人民共和国陕西省西安市雁塔区曲江新区，占地471亩，在原曲江池基础上2008年7月1日建成。 由著名建筑大师张锦秋担纲总设计。"
+    },
+    "longDescription": {
+      "fr": "曲江池遗址公园位于中华人民共和国陕西省西安市雁塔区曲江新区，占地471亩，在原曲江池基础上2008年7月1日建成。\n由著名建筑大师张锦秋担纲总设计。曲江池水面仅南北纵长就达1,088米（3,570英尺），东西宽窄不等，最宽处达552米（1,811英尺），分上池和下池两部分。\n自古曲江两岸，楼阁起伏，景色宜人。",
+      "en": "曲江池遗址公园位于中华人民共和国陕西省西安市雁塔区曲江新区，占地471亩，在原曲江池基础上2008年7月1日建成。\n由著名建筑大师张锦秋担纲总设计。曲江池水面仅南北纵长就达1,088米（3,570英尺），东西宽窄不等，最宽处达552米（1,811英尺），分上池和下池两部分。\n自古曲江两岸，楼阁起伏，景色宜人。",
+      "zh": "曲江池遗址公园位于中华人民共和国陕西省西安市雁塔区曲江新区，占地471亩，在原曲江池基础上2008年7月1日建成。\n由著名建筑大师张锦秋担纲总设计。曲江池水面仅南北纵长就达1,088米（3,570英尺），东西宽窄不等，最宽处达552米（1,811英尺），分上池和下池两部分。\n自古曲江两岸，楼阁起伏，景色宜人。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.20216,
+      "lng": 108.97947
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/%E6%9B%B2%E6%B1%9F%E6%B1%A0%E5%85%AC%E5%9B%AD%E8%88%AA%E6%8B%8D%E5%9B%BE.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9B%B2%E6%B1%9F%E6%B1%A0%E9%81%97%E5%9D%80%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shaanxi-opera-house-5054564",
+    "source": "generated",
+    "title": {
+      "en": "Shaanxi Opera House",
+      "fr": "Shaanxi Opera House",
+      "zh": "陕西大剧院"
+    },
+    "summary": {
+      "fr": "Théâtre à Xi'an.",
+      "en": "Theatre in Xi'an.",
+      "zh": "陕西大剧院位于中华人民共和国陕西省西安市雁塔区曲江新区雁南一路，是一座剧院，是陕西表演艺术中心的一部分，于2017年10月28日正式开幕。"
+    },
+    "longDescription": {
+      "fr": "陕西大剧院位于中华人民共和国陕西省西安市雁塔区曲江新区雁南一路，是一座剧院，是陕西表演艺术中心的一部分，于2017年10月28日正式开幕。",
+      "en": "陕西大剧院位于中华人民共和国陕西省西安市雁塔区曲江新区雁南一路，是一座剧院，是陕西表演艺术中心的一部分，于2017年10月28日正式开幕。",
+      "zh": "陕西大剧院位于中华人民共和国陕西省西安市雁塔区曲江新区雁南一路，是一座剧院，是陕西表演艺术中心的一部分，于2017年10月28日正式开幕。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.21143,
+      "lng": 108.95833
+    },
+    "category": "show",
+    "subCategory": {
+      "fr": "Théâtre",
+      "en": "Theatre",
+      "zh": "剧院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/2023-10-10_%E8%A5%BF%E5%AE%89%E5%A4%A7%E5%94%90%E4%B8%8D%E5%A4%9C%E5%9F%8E_Great_Tang_All_Day_Mall_33.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E5%A4%A7%E5%89%A7%E9%99%A2",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-anling-7032673",
+    "source": "generated",
+    "title": {
+      "en": "Anling",
+      "fr": "Anling",
+      "zh": "漢安陵"
+    },
+    "summary": {
+      "fr": "Bâtiment à Xi'an.",
+      "en": "Building in Xi'an.",
+      "zh": "汉安陵中国汉惠帝刘盈及其皇后张氏同茔异穴的合葬陵园，位于陕西省咸阳市渭城区韩家湾乡白庙南村，分为陵园、陵邑和陪葬区三部分。封土为夯筑覆斗形，底部东西长170米，南北宽140米；顶部东西长65米，南北宽40米；高25米。"
+    },
+    "longDescription": {
+      "fr": "汉安陵中国汉惠帝刘盈及其皇后张氏同茔异穴的合葬陵园，位于陕西省咸阳市渭城区韩家湾乡白庙南村，分为陵园、陵邑和陪葬区三部分。封土为夯筑覆斗形，底部东西长170米，南北宽140米；顶部东西长65米，南北宽40米；高25米。其西北270米为张皇后陵，北900米为陵邑。东为陪葬区。",
+      "en": "汉安陵中国汉惠帝刘盈及其皇后张氏同茔异穴的合葬陵园，位于陕西省咸阳市渭城区韩家湾乡白庙南村，分为陵园、陵邑和陪葬区三部分。封土为夯筑覆斗形，底部东西长170米，南北宽140米；顶部东西长65米，南北宽40米；高25米。其西北270米为张皇后陵，北900米为陵邑。东为陪葬区。",
+      "zh": "汉安陵中国汉惠帝刘盈及其皇后张氏同茔异穴的合葬陵园，位于陕西省咸阳市渭城区韩家湾乡白庙南村，分为陵园、陵邑和陪葬区三部分。封土为夯筑覆斗形，底部东西长170米，南北宽140米；顶部东西长65米，南北宽40米；高25米。其西北270米为张皇后陵，北900米为陵邑。东为陪葬区。"
+    },
+    "citySlug": "xian",
+    "district": {
+      "fr": "Xi'an",
+      "en": "Xi'an",
+      "zh": "西安"
+    },
+    "coordinates": {
+      "lat": 34.42295,
+      "lng": 108.84147
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Anling_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E5%AE%89%E9%99%B5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   }
 ]

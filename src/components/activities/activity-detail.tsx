@@ -25,7 +25,7 @@ import {
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Activity } from "@/data/activities";
-import { categoryMeta, groupGradient } from "@/data/activities";
+import { categoryMeta, groupGradient } from "@/data/activities/tags";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { localizedPath } from "@/lib/navigation";
 import { MapNavigationMenu } from "@/components/ui/map-navigation-menu";

@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "gen-sun-yat-sen-memorial-hall-wuzhou-0875315",
+    "source": "generated",
+    "title": {
+      "en": "Sun Yat-sen Memorial Hall (Wuzhou)",
+      "fr": "Sun Yat-sen Memorial Hall (Wuzhou)",
+      "zh": "梧州中山纪念堂"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Wuzhou.",
+      "en": "Museum in Wanxiu District, Wuzhou, Guangxi Province, China.",
+      "zh": "梧州中山紀念堂位于中华人民共和国梧州市万秀区上三里18号中山公园内，完建于1930年10月。"
+    },
+    "longDescription": {
+      "fr": "梧州中山紀念堂位于中华人民共和国梧州市万秀区上三里18号中山公园内，完建于1930年10月。",
+      "en": "梧州中山紀念堂位于中华人民共和国梧州市万秀区上三里18号中山公园内，完建于1930年10月。",
+      "zh": "梧州中山紀念堂位于中华人民共和国梧州市万秀区上三里18号中山公园内，完建于1930年10月。"
+    },
+    "citySlug": "wuzhou",
+    "district": {
+      "fr": "Wuzhou",
+      "en": "Wuzhou",
+      "zh": "梧州"
+    },
+    "coordinates": {
+      "lat": 23.47962,
+      "lng": 111.31391
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%E4%B8%AD%E5%B1%B1%E7%BA%AA%E5%BF%B5%E5%A0%82%EF%BC%88%E6%A2%A7%E5%B7%9E%EF%BC%89.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%BA%AA%E5%BF%B5%E5%A0%82_(%E6%A2%A7%E5%B7%9E)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

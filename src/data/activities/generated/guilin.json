@@ -1,0 +1,1130 @@
+[
+  {
+    "slug": "gen-sun-and-moon-pagodas-5047967",
+    "source": "generated",
+    "title": {
+      "en": "Sun and Moon Pagodas",
+      "fr": "Pagodes du Soleil et de la Lune",
+      "zh": "日月双塔"
+    },
+    "summary": {
+      "fr": "Les pagodes du Soleil et de la Lune sont deux pagodes jumelées de 2001, de la ville de Guilin dans la province du Guangxi en Chine, dédiées au Soleil et à la Lune de l'astrologie chinoise, ainsi qu'aux bouddhisme, confucianisme, et taoïsme des philosophie chinoise et religion en Chine.",
+      "en": "The Sun and Moon Pagodas are twin pagodas located in Guilin, Guangxi, China.",
+      "zh": "日月双塔是桂林两江四湖景区的两座楼阁式塔，位于杉湖的南岸，2001年建成。日塔橙黄色，高41米共九层；月塔清蓝色，高35米共七层。"
+    },
+    "longDescription": {
+      "fr": "Les pagodes du Soleil et de la Lune sont deux pagodes jumelées de 2001, de la ville de Guilin dans la province du Guangxi en Chine, dédiées au Soleil et à la Lune de l'astrologie chinoise, ainsi qu'aux bouddhisme, confucianisme, et taoïsme des philosophie chinoise et religion en Chine.",
+      "en": "The Sun and Moon Pagodas are twin pagodas located in Guilin, Guangxi, China. Originally built in the city moat of Guilin during the Tang dynasty, the pagodas were reconstructed in 2001 using historical records as the centerpiece of Riyue Shuangta Cultural Park-a park themed around the unity of Buddhism, Confucianism, and Taoism. The Moon Pagoda was built on an island in Shan Lake while the Sun Pagoda was built out in the lake. The Sun Pagoda has an octagonal base, is faced with bronze, has nine stories, and is 41 m (135 ft) tall.",
+      "zh": "日月双塔是桂林两江四湖景区的两座楼阁式塔，位于杉湖的南岸，2001年建成。日塔橙黄色，高41米共九层；月塔清蓝色，高35米共七层。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.1625,
+      "lng": 110.1725
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Pagode",
+      "en": "Pagoda",
+      "zh": "宝塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Sun_and_Moon_Pagodas_Guilin_November_2017_HDR_panorama.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pagodes_du_Soleil_et_de_la_Lune",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-elephant-trunk-hill-4461733",
+    "source": "generated",
+    "title": {
+      "en": "Elephant Trunk Hill",
+      "fr": "Elephant Trunk Hill",
+      "zh": "象鼻山"
+    },
+    "summary": {
+      "fr": "Point de vue à Guilin.",
+      "en": "The Elephant Trunk Hill is a hill, landmark and tourist attraction in Guilin, Guangxi, China.",
+      "zh": "象鼻山又称象山，位于中華人民共和國廣西壯族自治區桂林市象山區，桃花江与漓江汇合处，是桂林的城徽。象山公园是桂林最著名的公园之一，以象山为主題。2017，两江四湖·象山景区被评为国家5A级旅游景区。"
+    },
+    "longDescription": {
+      "fr": "The Elephant Trunk Hill is a hill, landmark and tourist attraction in Guilin, Guangxi, China.",
+      "en": "The Elephant Trunk Hill is a hill, landmark and tourist attraction in Guilin, Guangxi, China.",
+      "zh": "象鼻山又称象山，位于中華人民共和國廣西壯族自治區桂林市象山區，桃花江与漓江汇合处，是桂林的城徽。象山公园是桂林最著名的公园之一，以象山为主題。2017，两江四湖·象山景区被评为国家5A级旅游景区。\n象鼻山形状好像一只饮水的大象，鼻子伸进水中。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.2700731,
+      "lng": 110.2915099
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Point de vue",
+      "en": "Viewpoint",
+      "zh": "观景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Xiangshan_Scenic_Area_89468-Guilin_%2831130832628%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Elephant_Trunk_Hill",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guilin-christian-church-5415877",
+    "source": "generated",
+    "title": {
+      "en": "Guilin Christian Church",
+      "fr": "Guilin Christian Church",
+      "zh": "桂林市基督教堂"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Guilin.",
+      "en": "Guilin Christian Church is located on Zhongshan Middle Road, Xiufeng District, Guilin City, Guangxi Province, China.",
+      "zh": "桂林市基督教堂位于中国广西桂林市秀峰区中山中路50号，建于1994年。该堂为桂林市基督教三自爱国运动委员会、桂林市基督教协会驻地，两会办公地点设于贡后巷。该堂前身为建立于1912年的美南浸信会福音堂。"
+    },
+    "longDescription": {
+      "fr": "Guilin Christian Church is located on Zhongshan Middle Road, Xiufeng District, Guilin City, Guangxi Province, China. It is the seat of the Guilin Christian Three-Self Patriotic Movement Committee and the Guilin Christian Association. The church was formerly the Guilin Baptist Church established in 1912.",
+      "en": "Guilin Christian Church is located on Zhongshan Middle Road, Xiufeng District, Guilin City, Guangxi Province, China. It is the seat of the Guilin Christian Three-Self Patriotic Movement Committee and the Guilin Christian Association. The church was formerly the Guilin Baptist Church established in 1912.",
+      "zh": "桂林市基督教堂位于中国广西桂林市秀峰区中山中路50号，建于1994年。该堂为桂林市基督教三自爱国运动委员会、桂林市基督教协会驻地，两会办公地点设于贡后巷。该堂前身为建立于1912年的美南浸信会福音堂。\n现任牧师为陈海红、周运爽、李甫军。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "秀峰区",
+      "en": "秀峰区",
+      "zh": "秀峰区"
+    },
+    "coordinates": {
+      "lat": 25.2862523,
+      "lng": 110.2928371
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Guilin_Christian_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Guilin_Christian_Church",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-reed-flute-cave-0016117",
+    "source": "generated",
+    "title": {
+      "en": "Reed Flute Cave",
+      "fr": "Reed Flute Cave",
+      "zh": "芦笛岩"
+    },
+    "summary": {
+      "fr": "Site touristique à Guilin.",
+      "en": "The Reed Flute Cave, also known as \"the Palace of Natural Arts,\" is a landmark and tourist attraction in Guilin, Guangxi, China. The cave got its name from the type of reed growing outside, which can be made into flutes.",
+      "zh": "芦笛岩位于广西桂林市西北郊的芦笛公园内的光明山上，因为其洞口长有可以做芦笛的芦笛草得名（一说是因为该草被吹响的声音似笛声）。 芦笛岩常与七星岩并称为芦笛七星岩，是桂林山水的一颗璀璨明珠。"
+    },
+    "longDescription": {
+      "fr": "The Reed Flute Cave, also known as \"the Palace of Natural Arts,\" is a landmark and tourist attraction in Guilin, Guangxi, China. The cave got its name from the type of reed growing outside, which can be made into flutes. Reed Flute Cave is filled with a large number of stalactites, stalagmites and other rock formations. Inside, there are more than 70 inscriptions of poems and travelogues written in ink, the oldest of which can be dated to 792 AD in the Tang dynasty.",
+      "en": "The Reed Flute Cave, also known as \"the Palace of Natural Arts,\" is a landmark and tourist attraction in Guilin, Guangxi, China. The cave got its name from the type of reed growing outside, which can be made into flutes. Reed Flute Cave is filled with a large number of stalactites, stalagmites and other rock formations. Inside, there are more than 70 inscriptions of poems and travelogues written in ink, the oldest of which can be dated to 792 AD in the Tang dynasty.",
+      "zh": "芦笛岩位于广西桂林市西北郊的芦笛公园内的光明山上，因为其洞口长有可以做芦笛的芦笛草得名（一说是因为该草被吹响的声音似笛声）。\n芦笛岩常与七星岩并称为芦笛七星岩，是桂林山水的一颗璀璨明珠。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "秀峰区",
+      "en": "秀峰区",
+      "zh": "秀峰区"
+    },
+    "coordinates": {
+      "lat": 25.3118736,
+      "lng": 110.2690575
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Stone_curtains_on_display_at_Reed_Flute_Cave.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Reed_Flute_Cave",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zengpiyan-189538",
+    "source": "generated",
+    "title": {
+      "en": "Zengpiyan",
+      "fr": "Zengpiyan",
+      "zh": "甑皮岩遗址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Guilin.",
+      "en": "Zengpiyan is a Neolithic cave site in southern China. It is located in the Guilin region on the south-western fringes of the Dushan Mountain (Dú Shān 独山) in the autonomous region Guangxi and is considered to be one of the most important cave sites of the Neolithic in China as it is one of the many independent centers for the introduction of animal domestication and pottery.",
+      "zh": "甑皮岩遗址位于中国广西壮族自治区桂林市象山区独山南麓甑皮岩路，是一处新石器时代洞穴文化遗址。 甑皮岩遗址于1973年发掘。有堆积层二。"
+    },
+    "longDescription": {
+      "fr": "Zengpiyan is a Neolithic cave site in southern China. It is located in the Guilin region on the south-western fringes of the Dushan Mountain (Dú Shān 独山) in the autonomous region Guangxi and is considered to be one of the most important cave sites of the Neolithic in China as it is one of the many independent centers for the introduction of animal domestication and pottery.\nThe cave was discovered in 1969 and archaeological excavations began in 1973. Dating revealed that the cave was occupied between 10,000 and 5000 BC. This natural cave was used as a dwelling place, though…",
+      "en": "Zengpiyan is a Neolithic cave site in southern China. It is located in the Guilin region on the south-western fringes of the Dushan Mountain (Dú Shān 独山) in the autonomous region Guangxi and is considered to be one of the most important cave sites of the Neolithic in China as it is one of the many independent centers for the introduction of animal domestication and pottery.\nThe cave was discovered in 1969 and archaeological excavations began in 1973. Dating revealed that the cave was occupied between 10,000 and 5000 BC. This natural cave was used as a dwelling place, though…",
+      "zh": "甑皮岩遗址位于中国广西壮族自治区桂林市象山区独山南麓甑皮岩路，是一处新石器时代洞穴文化遗址。\n甑皮岩遗址于1973年发掘。有堆积层二。出土多属打制石器，有砍砸器、刮削器、盘状器等；磨制石器有斧、锛、矛等，少数为骨器和蚌器。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.215556111,
+      "lng": 110.277778055
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Guilin_Zengpiyan_Yizhi_2012.10.03_15-55-45.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Zengpiyan",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qixing-park-6860293",
+    "source": "generated",
+    "title": {
+      "en": "Qixing Park",
+      "fr": "Qixing Park",
+      "zh": "七星景区"
+    },
+    "summary": {
+      "fr": "Parc à Guilin.",
+      "en": "Seven Star Scenic Area, formerly Seven Star Park, is located in Qixing district (七星区). The park itself encompasses 7 hills, hence its name.",
+      "zh": "七星景区原称作七星公园，位于中华人民共和国廣西壯族自治區桂林市七星区七星路1号，占地137.4公顷。"
+    },
+    "longDescription": {
+      "fr": "Seven Star Scenic Area, formerly Seven Star Park, is located in Qixing district (七星区). The park itself encompasses 7 hills, hence its name.",
+      "en": "Seven Star Scenic Area, formerly Seven Star Park, is located in Qixing district (七星区). The park itself encompasses 7 hills, hence its name.",
+      "zh": "七星景区原称作七星公园，位于中华人民共和国廣西壯族自治區桂林市七星区七星路1号，占地137.4公顷。因七座山峰的分列恰如苍穹高悬的北斗七星而得名，公园内有秀美神奇的七星山与七星岩，汇聚了桂林的“休闲（山青、水秀、洞奇、石美）、浪漫、激情”。七星景区是桂林文化山水的坐标、世界旅游组织推荐景区、国家重点名胜风景区、中国首批4A级景区，现为桂林市最大的综合性公园。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.274532,
+      "lng": 110.308559
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Camel_Hill_Guilin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/SevenStar_Scenic_Area",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jingjiang-princes-city-6202332",
+    "source": "generated",
+    "title": {
+      "en": "Jingjiang Princes' City",
+      "fr": "Jingjiang Princes' City",
+      "zh": "靖江王府"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Guilin.",
+      "en": "Jingjiang Princes' Palace is a historical site in Guilin, Guangxi Zhuang Autonomous Region, China. It now functions as both Guangxi Normal University and as a tourist attraction.",
+      "zh": "靖江王府，又称靖江王城，位于广西壮族自治区桂林市秀峰区独秀峰下，是明朝靖江王一系在桂林的府第，也是明代藩王府遗址。"
+    },
+    "longDescription": {
+      "fr": "Jingjiang Princes' Palace is a historical site in Guilin, Guangxi Zhuang Autonomous Region, China. It now functions as both Guangxi Normal University and as a tourist attraction.",
+      "en": "Jingjiang Princes' Palace is a historical site in Guilin, Guangxi Zhuang Autonomous Region, China. It now functions as both Guangxi Normal University and as a tourist attraction.",
+      "zh": "靖江王府，又称靖江王城，位于广西壮族自治区桂林市秀峰区独秀峰下，是明朝靖江王一系在桂林的府第，也是明代藩王府遗址。王府始建于洪武五年（1372年），洪武九年（1376年）主体工程基本形成，外围筑有独立的王城，内部沿南北轴线设置承运门、承运殿、王宫门和王宫等主要建筑，并设宗庙、社稷坛、斋宫及其他府属设施。靖江王的爵秩在明代宗室制度中具有特殊性，其俸禄比照郡王，官属数量按照亲王的一半设置，同时王府建筑、仪仗和部分礼制又不同于普通郡王。\n洪武年间，首任靖江王朱守谦曾数次获罪并离开桂林，王府也经历停用和再次修筑。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.1614,
+      "lng": 110.1731
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Jingjiang_Princes_City_89785-Guilin_%2849040802591%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jingjiang_Princes%27_Palace",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-official-residence-of-li-zongren-5716635",
+    "source": "generated",
+    "title": {
+      "en": "Official residence of Li Zongren",
+      "fr": "Official residence of Li Zongren",
+      "zh": "李宗仁官邸"
+    },
+    "summary": {
+      "fr": "Site touristique à Guilin.",
+      "en": "Attraction in Guilin.",
+      "zh": "李宗仁官邸位于中国广西壮族自治区桂林市象山区文明路4号，杉湖南岸。"
+    },
+    "longDescription": {
+      "fr": "李宗仁官邸位于中国广西壮族自治区桂林市象山区文明路4号，杉湖南岸。",
+      "en": "李宗仁官邸位于中国广西壮族自治区桂林市象山区文明路4号，杉湖南岸。",
+      "zh": "李宗仁官邸位于中国广西壮族自治区桂林市象山区文明路4号，杉湖南岸。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.2746226,
+      "lng": 110.2890617
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Guilin_Li_Zongren_Guandi_2012.09.28_11-44-19.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%97%E4%BB%81%E5%AE%98%E9%82%B8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guihai-forest-of-steles-museum-6326097",
+    "source": "generated",
+    "title": {
+      "en": "Guihai Forest of Steles Museum",
+      "fr": "Guihai Forest of Steles Museum",
+      "zh": "桂海碑林博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Guilin.",
+      "en": "Museum in Guilin.",
+      "zh": "桂海碑林博物馆位于中国广西壮族自治区桂林市七星区龙隐路1号、七星公园内月牙山西南麓，内有龙隐岩龙隐洞摩崖石刻群，是桂林石刻最集中、最典型的地方。"
+    },
+    "longDescription": {
+      "fr": "桂海碑林博物馆位于中国广西壮族自治区桂林市七星区龙隐路1号、七星公园内月牙山西南麓，内有龙隐岩龙隐洞摩崖石刻群，是桂林石刻最集中、最典型的地方。",
+      "en": "桂海碑林博物馆位于中国广西壮族自治区桂林市七星区龙隐路1号、七星公园内月牙山西南麓，内有龙隐岩龙隐洞摩崖石刻群，是桂林石刻最集中、最典型的地方。",
+      "zh": "桂海碑林博物馆位于中国广西壮族自治区桂林市七星区龙隐路1号、七星公园内月牙山西南麓，内有龙隐岩龙隐洞摩崖石刻群，是桂林石刻最集中、最典型的地方。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "七星区",
+      "en": "七星区",
+      "zh": "七星区"
+    },
+    "coordinates": {
+      "lat": 25.2738087,
+      "lng": 110.3013464
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Guilin_Guihai_Beilin_Bowuguan_2012.09.28_15-31-37.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%A1%82%E6%B5%B7%E7%A2%91%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yu-hill-park-3617571",
+    "source": "generated",
+    "title": {
+      "en": "Yu Hill Park",
+      "fr": "Yu Hill Park",
+      "zh": "虞山公园"
+    },
+    "summary": {
+      "fr": "Parc à Guilin.",
+      "en": "Park in Guilin.",
+      "zh": "虞山公园位于中华人民共和国廣西壯族自治區桂林市叠彩区中山北路70号北极广场和虞山桥附近，因其内有虞山而得名，又因其在市区北部所以是桂林山水游览的开山地，也是桂林历史的渊源地。"
+    },
+    "longDescription": {
+      "fr": "虞山公园位于中华人民共和国廣西壯族自治區桂林市叠彩区中山北路70号北极广场和虞山桥附近，因其内有虞山而得名，又因其在市区北部所以是桂林山水游览的开山地，也是桂林历史的渊源地。",
+      "en": "虞山公园位于中华人民共和国廣西壯族自治區桂林市叠彩区中山北路70号北极广场和虞山桥附近，因其内有虞山而得名，又因其在市区北部所以是桂林山水游览的开山地，也是桂林历史的渊源地。",
+      "zh": "虞山公园位于中华人民共和国廣西壯族自治區桂林市叠彩区中山北路70号北极广场和虞山桥附近，因其内有虞山而得名，又因其在市区北部所以是桂林山水游览的开山地，也是桂林历史的渊源地。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.3016803,
+      "lng": 110.2970572
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/%E5%BB%BA%E4%B8%AD%E5%85%83%E5%B9%B4%EF%BC%88780%EF%BC%89%E9%9F%93%E9%9B%B2%E5%8D%BF%E9%9F%93%E7%A7%80%E5%AF%A6%E3%80%8A%E8%88%9C%E5%BB%9F%E7%A2%91%E3%80%8B.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%99%9E%E5%B1%B1%E5%85%AC%E5%9B%AD_(%E6%A1%82%E6%9E%97)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-guangxi-provincial-art-museum-2942533",
+    "source": "generated",
+    "title": {
+      "en": "Former Guangxi Provincial Art Museum",
+      "fr": "Former Guangxi Provincial Art Museum",
+      "zh": "广西省立艺术馆"
+    },
+    "summary": {
+      "fr": "Centre culturel à Guilin.",
+      "en": "Building in Guilin.",
+      "zh": "广西省立艺术馆位于中国广西壮族自治区桂林市秀峰区解放西路58号，现为桂林市艺术馆。 该艺术馆为抗日战争期间由剧作家欧阳予倩设计，并得到中国建筑公司经理张复初赞助，贷款建造。"
+    },
+    "longDescription": {
+      "fr": "广西省立艺术馆位于中国广西壮族自治区桂林市秀峰区解放西路58号，现为桂林市艺术馆。\n该艺术馆为抗日战争期间由剧作家欧阳予倩设计，并得到中国建筑公司经理张复初赞助，贷款建造。民国三十三年（1944年）2月15日15时在该馆举行落成典礼及第一届西南戏剧展览大会揭幕典礼。同年11月桂林被日军攻陷，艺术馆毁于战火。",
+      "en": "广西省立艺术馆位于中国广西壮族自治区桂林市秀峰区解放西路58号，现为桂林市艺术馆。\n该艺术馆为抗日战争期间由剧作家欧阳予倩设计，并得到中国建筑公司经理张复初赞助，贷款建造。民国三十三年（1944年）2月15日15时在该馆举行落成典礼及第一届西南戏剧展览大会揭幕典礼。同年11月桂林被日军攻陷，艺术馆毁于战火。",
+      "zh": "广西省立艺术馆位于中国广西壮族自治区桂林市秀峰区解放西路58号，现为桂林市艺术馆。\n该艺术馆为抗日战争期间由剧作家欧阳予倩设计，并得到中国建筑公司经理张复初赞助，贷款建造。民国三十三年（1944年）2月15日15时在该馆举行落成典礼及第一届西南戏剧展览大会揭幕典礼。同年11月桂林被日军攻陷，艺术馆毁于战火。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "秀峰区",
+      "en": "秀峰区",
+      "zh": "秀峰区"
+    },
+    "coordinates": {
+      "lat": 25.2818959,
+      "lng": 110.287041
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Centre culturel",
+      "en": "Arts centre",
+      "zh": "艺术中心"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E5%B9%BF%E8%A5%BF%E7%9C%81%E7%AB%8B%E8%89%BA%E6%9C%AF%E9%A6%86.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%A1%82%E6%9E%97%E5%B8%82%E8%89%BA%E6%9C%AF%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongshan-street-mosque-6230938",
+    "source": "generated",
+    "title": {
+      "en": "Chongshan Street Mosque",
+      "fr": "Chongshan Street Mosque",
+      "zh": "崇善路清真寺"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Guilin.",
+      "en": "The Chongshan Street Mosque is a mosque in Xiangshan District, Guilin, in the Guangxi autonomous region of China. It is the largest mosque in Guilin.",
+      "zh": "桂林宗教场所"
+    },
+    "longDescription": {
+      "fr": "The Chongshan Street Mosque is a mosque in Xiangshan District, Guilin, in the Guangxi autonomous region of China. It is the largest mosque in Guilin.",
+      "en": "The Chongshan Street Mosque is a mosque in Xiangshan District, Guilin, in the Guangxi autonomous region of China. It is the largest mosque in Guilin.",
+      "zh": "The Chongshan Street Mosque (Chinese: 崇善路清真寺; pinyin: Chóngshàn Lù Qīngzhēnsì) is a mosque in Xiangshan District, Guilin, in the Guangxi autonomous region of China. It is the largest mosque in Guilin."
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.2749962,
+      "lng": 110.2826934
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chongshan_Street_Mosque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chongshan_Street_Mosque",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-stone-carvings-of-guilin-confucian-temple-0981446",
+    "source": "generated",
+    "title": {
+      "en": "Stone Carvings of Guilin Confucian Temple",
+      "fr": "Stone Carvings of Guilin Confucian Temple",
+      "zh": "府学文庙石刻"
+    },
+    "summary": {
+      "fr": "Ruines à Guilin.",
+      "en": "Ruins in Guilin.",
+      "zh": "府学文庙石刻，位于中国广西壮族自治区桂林市桂林中学解西校区，2001年作为“桂林石刻”之一，被列为第五批全国重点文物保护单位。 府学文庙石刻的历史年代为元－清。"
+    },
+    "longDescription": {
+      "fr": "府学文庙石刻，位于中国广西壮族自治区桂林市桂林中学解西校区，2001年作为“桂林石刻”之一，被列为第五批全国重点文物保护单位。\n府学文庙石刻的历史年代为元－清。现存石刻14件，计元代2件，明代1件，清代11件，其中最早的是元大德元年（公元1297年）臧梦解《释奠牲币器服图记》。",
+      "en": "府学文庙石刻，位于中国广西壮族自治区桂林市桂林中学解西校区，2001年作为“桂林石刻”之一，被列为第五批全国重点文物保护单位。\n府学文庙石刻的历史年代为元－清。现存石刻14件，计元代2件，明代1件，清代11件，其中最早的是元大德元年（公元1297年）臧梦解《释奠牲币器服图记》。",
+      "zh": "府学文庙石刻，位于中国广西壮族自治区桂林市桂林中学解西校区，2001年作为“桂林石刻”之一，被列为第五批全国重点文物保护单位。\n府学文庙石刻的历史年代为元－清。现存石刻14件，计元代2件，明代1件，清代11件，其中最早的是元大德元年（公元1297年）臧梦解《释奠牲币器服图记》。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.2826289,
+      "lng": 110.2875148
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Ruines",
+      "en": "Ruins",
+      "zh": "遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Stone_Carvings_of_Guilin_Confucian_Temple.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BA%9C%E5%AD%A6%E6%96%87%E5%BA%99%E7%9F%B3%E5%88%BB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guilin-museum-9874260",
+    "source": "generated",
+    "title": {
+      "en": "Guilin Museum",
+      "fr": "Guilin Museum",
+      "zh": "桂林博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Guilin.",
+      "en": "Museum in Guilin.",
+      "zh": "桂林博物馆位于中华人民共和国广西壮族自治区桂林市临桂区平桂西路一院两馆内，是一所大型综合性博物馆。"
+    },
+    "longDescription": {
+      "fr": "桂林博物馆位于中华人民共和国广西壮族自治区桂林市临桂区平桂西路一院两馆内，是一所大型综合性博物馆。",
+      "en": "桂林博物馆位于中华人民共和国广西壮族自治区桂林市临桂区平桂西路一院两馆内，是一所大型综合性博物馆。",
+      "zh": "桂林博物馆位于中华人民共和国广西壮族自治区桂林市临桂区平桂西路一院两馆内，是一所大型综合性博物馆。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.2480531,
+      "lng": 110.1602515
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Guilin_Bowuguan_2012.09.29_08-54-20.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%A1%82%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guilin-office-of-the-eighth-route-army-0892415",
+    "source": "generated",
+    "title": {
+      "en": "Guilin Office of the Eighth Route Army",
+      "fr": "Guilin Office of the Eighth Route Army",
+      "zh": "八路军桂林办事处旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Guilin.",
+      "en": "Heritage site in Guilin.",
+      "zh": "八路军桂林办事处旧址位于中国广西壮族自治区桂林市叠彩区叠彩街道中山北路96号，原为桂北路138号，叠彩路口，现已辟为八路军桂林办事处纪念馆，现为爱国主义教育基地。"
+    },
+    "longDescription": {
+      "fr": "八路军桂林办事处旧址位于中国广西壮族自治区桂林市叠彩区叠彩街道中山北路96号，原为桂北路138号，叠彩路口，现已辟为八路军桂林办事处纪念馆，现为爱国主义教育基地。\n旧址原为黄旷达的店坊，为一二层中式砖木结构建筑，三开二进，建筑面积为800平方米，现在建筑上还有“万祥醩坊”的牌匾。一楼有警卫室、值班室、救亡室、办公室等，二楼有会议室、电台室、机要室、秘书室及人员住房。1944年抗日战争中，桂林被日军攻陷，该建筑被毁。",
+      "en": "八路军桂林办事处旧址位于中国广西壮族自治区桂林市叠彩区叠彩街道中山北路96号，原为桂北路138号，叠彩路口，现已辟为八路军桂林办事处纪念馆，现为爱国主义教育基地。\n旧址原为黄旷达的店坊，为一二层中式砖木结构建筑，三开二进，建筑面积为800平方米，现在建筑上还有“万祥醩坊”的牌匾。一楼有警卫室、值班室、救亡室、办公室等，二楼有会议室、电台室、机要室、秘书室及人员住房。1944年抗日战争中，桂林被日军攻陷，该建筑被毁。",
+      "zh": "八路军桂林办事处旧址位于中国广西壮族自治区桂林市叠彩区叠彩街道中山北路96号，原为桂北路138号，叠彩路口，现已辟为八路军桂林办事处纪念馆，现为爱国主义教育基地。\n旧址原为黄旷达的店坊，为一二层中式砖木结构建筑，三开二进，建筑面积为800平方米，现在建筑上还有“万祥醩坊”的牌匾。一楼有警卫室、值班室、救亡室、办公室等，二楼有会议室、电台室、机要室、秘书室及人员住房。1944年抗日战争中，桂林被日军攻陷，该建筑被毁。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.28972222,
+      "lng": 110.295
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Guilin_Office_of_the_Eighth_Route_Army_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%AB%E8%B7%AF%E5%86%9B%E6%A1%82%E6%9E%97%E5%8A%9E%E4%BA%8B%E5%A4%84%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-stone-inscriptions-in-duxiu-hill-7040099",
+    "source": "generated",
+    "title": {
+      "en": "Stone inscriptions in Duxiu Hill",
+      "fr": "Stone inscriptions in Duxiu Hill",
+      "zh": "独秀峰摩崖石刻"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Guilin.",
+      "en": "Heritage site in Guilin.",
+      "zh": "独秀峰摩崖石刻，位于中国广西壮族自治区桂林市秀峰区靖江王府内独秀峰。1994年7月8日，公布为第四批广西壮族自治区文物保护单位。2001年6月25日，作为“桂林石刻”之一公布为第五批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "独秀峰摩崖石刻，位于中国广西壮族自治区桂林市秀峰区靖江王府内独秀峰。1994年7月8日，公布为第四批广西壮族自治区文物保护单位。2001年6月25日，作为“桂林石刻”之一公布为第五批全国重点文物保护单位。",
+      "en": "独秀峰摩崖石刻，位于中国广西壮族自治区桂林市秀峰区靖江王府内独秀峰。1994年7月8日，公布为第四批广西壮族自治区文物保护单位。2001年6月25日，作为“桂林石刻”之一公布为第五批全国重点文物保护单位。",
+      "zh": "独秀峰摩崖石刻，位于中国广西壮族自治区桂林市秀峰区靖江王府内独秀峰。1994年7月8日，公布为第四批广西壮族自治区文物保护单位。2001年6月25日，作为“桂林石刻”之一公布为第五批全国重点文物保护单位。"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "Guilin",
+      "en": "Guilin",
+      "zh": "桂林"
+    },
+    "coordinates": {
+      "lat": 25.285919,
+      "lng": 110.294833
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Guilin_Duxiu_Feng_2012.09.28_13-27-51.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%8B%AC%E7%A7%80%E5%B3%B0%E6%91%A9%E5%B4%96%E7%9F%B3%E5%88%BB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chuanshan-park-4531822",
+    "source": "generated",
+    "title": {
+      "en": "Chuanshan Park",
+      "fr": "Chuanshan Park",
+      "zh": "穿山公园"
+    },
+    "summary": {
+      "fr": "Site touristique à Guilin.",
+      "en": "Attraction in Guilin.",
+      "zh": "桂林景点"
+    },
+    "citySlug": "guilin",
+    "district": {
+      "fr": "七星区",
+      "en": "七星区",
+      "zh": "七星区"
+    },
+    "coordinates": {
+      "lat": 25.2548409,
+      "lng": 110.3000051
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 54,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chuanshan%20Park%2020240729%2002.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Chuanshan%20Park%2020240729%2002.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { fmt } from "@/lib/format";
 import {
   LayoutGrid,
@@ -11,7 +11,11 @@ import {
   X,
 } from "lucide-react";
 import { useUrlFilters } from "@/lib/url-filters";
-import { clampPage, pageSlice } from "@/lib/pagination";
+import {
+  ACTIVITY_FILTER_KEYS,
+  filtersFromParams,
+  filtersToParams,
+} from "@/data/activities/url-state";
 import { Pagination } from "@/components/ui/pagination";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -27,20 +31,19 @@ import type {
   ActivityTouristLevel,
 } from "@/data/activities";
 import {
-  applyFilters,
   budgets,
   categoriesByGroup,
   categoryGroups,
   categoryMeta,
-  countActiveFilters,
   crowds,
   difficulties,
-  emptyFilters,
   settings as settingOptions,
-  sortActivities,
   touristLevels,
+} from "@/data/activities/tags";
+import {
+  countActiveFilters,
   type ActivityFilters,
-} from "@/data/activities";
+} from "@/data/activities/filters";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { ActivityCard } from "./activity-card";
 import { ActivityCardCompact } from "./activity-card-compact";
@@ -54,7 +57,13 @@ export interface ActivityEntry {
 }
 
 interface Props {
+  /** Activités de la page affichée, déjà filtrées et triées par le serveur. */
   entries: ActivityEntry[];
+  /** Nombre total de résultats pour ces filtres. */
+  total: number;
+  page: number;
+  totalPages: number;
+  pageSize: number;
   cities: { slug: string; name: string }[];
   locale: Locale;
   dict: Dictionary;
@@ -92,9 +101,17 @@ function Chip({
 // Explorateur d'activites : recherche fuzzy, panneau de filtres riche,
 // tri, et grille de cartes immersives. Tout le filtrage est cote client
 // pour une reponse instantanee.
-const PAGE_SIZE = 24;
 
-export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
+export function ActivitiesExplorer({
+  entries,
+  total,
+  page: currentPage,
+  totalPages,
+  pageSize,
+  cities,
+  locale,
+  dict,
+}: Props) {
   const a = dict.activities;
   const url = useUrlFilters();
 
@@ -106,53 +123,32 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
   const displayMode: DisplayMode =
     url.get("view") === "compact" ? "compact" : "immersive";
 
-  // Etat local pour les autres dimensions de filtrage (budgets, saisons,
-  // affluence, bascules rapides...) qui restent ephemeres.
-  const [otherFilters, setLocalFilters] =
-    useState<ActivityFilters>(emptyFilters);
-  // Un filtre local qui change ramène aussi à la première page.
-  const setOtherFilters: typeof setLocalFilters = (update) => {
-    if (url.get("page")) url.setMany({});
-    setLocalFilters(update);
-  };
+  // Tous les filtres vivent dans l'URL : la page serveur filtre, trie et
+  // pagine plus de 2 000 activités et n'envoie que la page affichée.
+  const filters: ActivityFilters = filtersFromParams(url.get);
+  const setFilters = (next: ActivityFilters) =>
+    url.setMany(filtersToParams(next));
   const [panelOpen, setPanelOpen] = useState(false);
 
-  // Vue effective : URL + etat local. React Compiler memoise automatiquement
-  // les derivations sans qu'on ait besoin d'un useMemo manuel.
-  const filters: ActivityFilters = {
-    ...otherFilters,
-    cities: urlCities,
-    categories: urlCategories,
-  };
+  // Recherche : saisie locale, envoyée à l'URL après une courte pause pour
+  // ne pas recharger la liste à chaque lettre.
+  const [query, setQuery] = useState(filters.query);
+  const [lastUrlQuery, setLastUrlQuery] = useState(filters.query);
+  if (filters.query !== lastUrlQuery) {
+    setLastUrlQuery(filters.query);
+    setQuery(filters.query);
+  }
+  useEffect(() => {
+    if (query.trim() === filters.query.trim()) return;
+    const id = setTimeout(() => url.setMany({ q: query.trim() || null }), 350);
+    return () => clearTimeout(id);
+  }, [query, filters.query, url]);
 
   const scoreBySlug = useMemo(
     () => new Map(entries.map((e) => [e.activity.slug, e.score])),
     [entries],
   );
-
-  // Pipeline : filtre -> tri. Le tri editorial respecte l'ordre d'entree
-  // (deja trie par score cote serveur) ; les autres re-trient la liste.
-  // Pas de useMemo manuel : React Compiler gere la memoization a partir
-  // des derivations URL + etat local.
-  const filteredBase = applyFilters(
-    entries.map((e) => e.activity),
-    filters,
-  );
-  let visible: Activity[];
-  if (sort === "editorial") {
-    const order = new Map(entries.map((e, i) => [e.activity.slug, i] as const));
-    visible = [...filteredBase].sort(
-      (x, y) => (order.get(x.slug) ?? 0) - (order.get(y.slug) ?? 0),
-    );
-  } else {
-    visible = sortActivities(filteredBase, sort);
-  }
-
-  // Pagination : numéro de page dans l'URL, première page dès qu'un
-  // filtre ou le tri change.
-  const totalPages = Math.ceil(visible.length / PAGE_SIZE);
-  const currentPage = clampPage(url.get("page"), totalPages);
-  const page = pageSlice(visible, currentPage, PAGE_SIZE);
+  const page = entries.map((e) => e.activity);
 
   const activeCount = countActiveFilters(filters);
   const imageBySlug = useMemo(
@@ -179,13 +175,11 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
     url.setMany({ category: next.length ? next : null });
   }
   function toggle<T>(key: keyof ActivityFilters, value: T) {
-    setOtherFilters((prev) => {
-      const list = prev[key] as T[];
-      const next = list.includes(value)
-        ? list.filter((v) => v !== value)
-        : [...list, value];
-      return { ...prev, [key]: next };
-    });
+    const list = filters[key] as T[];
+    const next = list.includes(value)
+      ? list.filter((v) => v !== value)
+      : [...list, value];
+    setFilters({ ...filters, [key]: next });
   }
   function setSort(value: ActivitySort) {
     url.setMany({ sort: value === "editorial" ? null : value });
@@ -194,8 +188,8 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
     url.setMany({ view: value === "immersive" ? null : value });
   }
   function resetAll() {
-    url.reset(["city", "category", "sort", "view"]);
-    setOtherFilters(emptyFilters);
+    setQuery("");
+    url.reset([...ACTIVITY_FILTER_KEYS, "sort", "view"]);
   }
 
   // Bandeau "filtres actifs" : ville et categories URL-driven, avec X.
@@ -244,10 +238,8 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
           <Search className="text-muted pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2" />
           <input
             type="search"
-            value={filters.query}
-            onChange={(e) =>
-              setOtherFilters((p) => ({ ...p, query: e.target.value }))
-            }
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
             placeholder={a.filters.searchPlaceholder}
             className="border-border bg-surface text-foreground placeholder:text-muted focus:border-accent h-10 w-full appearance-none rounded-lg border pr-3 pl-9 text-sm focus:outline-none [&::-webkit-search-cancel-button]:appearance-none [&::-webkit-search-decoration]:appearance-none"
           />
@@ -435,10 +427,10 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
             <Chip
               active={filters.familyFriendly}
               onClick={() =>
-                setOtherFilters((p) => ({
-                  ...p,
-                  familyFriendly: !p.familyFriendly,
-                }))
+                setFilters({
+                  ...filters,
+                  familyFriendly: !filters.familyFriendly,
+                })
               }
             >
               {a.filters.quick.family}
@@ -446,10 +438,7 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
             <Chip
               active={filters.soloFriendly}
               onClick={() =>
-                setOtherFilters((p) => ({
-                  ...p,
-                  soloFriendly: !p.soloFriendly,
-                }))
+                setFilters({ ...filters, soloFriendly: !filters.soloFriendly })
               }
             >
               {a.filters.quick.solo}
@@ -457,10 +446,10 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
             <Chip
               active={filters.nightActivity}
               onClick={() =>
-                setOtherFilters((p) => ({
-                  ...p,
-                  nightActivity: !p.nightActivity,
-                }))
+                setFilters({
+                  ...filters,
+                  nightActivity: !filters.nightActivity,
+                })
               }
             >
               {a.filters.quick.night}
@@ -468,10 +457,10 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
             <Chip
               active={filters.rainCompatible}
               onClick={() =>
-                setOtherFilters((p) => ({
-                  ...p,
-                  rainCompatible: !p.rainCompatible,
-                }))
+                setFilters({
+                  ...filters,
+                  rainCompatible: !filters.rainCompatible,
+                })
               }
             >
               {a.filters.quick.rain}
@@ -493,17 +482,17 @@ export function ActivitiesExplorer({ entries, cities, locale, dict }: Props) {
 
       {/* Compteur de resultats. */}
       <p id="activities-results" className="text-muted scroll-mt-24 text-sm">
-        {visible.length} {a.countLabel}
+        {total} {a.countLabel}
         {totalPages > 1 &&
           ` · ${fmt(dict.pagination.range, {
-            from: (currentPage - 1) * PAGE_SIZE + 1,
-            to: (currentPage - 1) * PAGE_SIZE + page.length,
-            total: visible.length,
+            from: (currentPage - 1) * pageSize + 1,
+            to: (currentPage - 1) * pageSize + page.length,
+            total,
           })}`}
       </p>
 
       {/* Grille ou liste suivant le mode d'affichage. */}
-      {visible.length > 0 ? (
+      {page.length > 0 ? (
         <div
           className={
             displayMode === "immersive"

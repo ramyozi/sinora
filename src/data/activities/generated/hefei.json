@@ -1,0 +1,533 @@
+[
+  {
+    "slug": "gen-mingjiao-temple-1087889",
+    "source": "generated",
+    "title": {
+      "en": "Mingjiao Temple",
+      "fr": "Mingjiao Temple",
+      "zh": "明教寺"
+    },
+    "summary": {
+      "fr": "Bâtiment d'Anhui, à Hefei.",
+      "en": "Mingjiao Temple, formerly known as Iron Buddha Temple (铁佛寺; 鐵佛寺), is a Buddhist temple located in the Luyang District of Hefei, Anhui, China.",
+      "zh": "明教寺，又称铁佛寺、明教院，俗称“曹操点将台”，位于安徽省合肥市庐阳区淮河路，合肥十景之一、汉族地区佛教全国重点寺院之一。"
+    },
+    "longDescription": {
+      "fr": "Mingjiao Temple, formerly known as Iron Buddha Temple (铁佛寺; 鐵佛寺), is a Buddhist temple located in the Luyang District of Hefei, Anhui, China. Mingjiao Temple was originally built in the early 6th century, but because of war and natural disasters has been rebuilt numerous times since then. The present version was renovated and redecorated in 2015.",
+      "en": "Mingjiao Temple, formerly known as Iron Buddha Temple (铁佛寺; 鐵佛寺), is a Buddhist temple located in the Luyang District of Hefei, Anhui, China. Mingjiao Temple was originally built in the early 6th century, but because of war and natural disasters has been rebuilt numerous times since then. The present version was renovated and redecorated in 2015.",
+      "zh": "明教寺，又称铁佛寺、明教院，俗称“曹操点将台”，位于安徽省合肥市庐阳区淮河路，合肥十景之一、汉族地区佛教全国重点寺院之一。"
+    },
+    "citySlug": "hefei",
+    "district": {
+      "fr": "Hefei",
+      "en": "Hefei",
+      "zh": "合肥"
+    },
+    "coordinates": {
+      "lat": 31.870604,
+      "lng": 117.302649
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Mingjiao_Temple_02_2012-06.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Mingjiao_Temple_(Anhui)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-the-temple-of-the-town-deity-in-hefei-1062815",
+    "source": "generated",
+    "title": {
+      "en": "The Temple of the Town Deity in Hefei",
+      "fr": "The Temple of the Town Deity in Hefei",
+      "zh": "庐州府城隍庙"
+    },
+    "summary": {
+      "fr": "Bâtiment d'Anhui, à Hefei.",
+      "en": "The Hefei City God Temple, historically known as the Luzhou Prefecture City God Temple, is a Taoist temple complex in Hefei, Anhui Province, China.",
+      "zh": "庐州府城隍庙位于中国安徽省合肥市庐阳区霍邱路，今为合肥市文化馆，用做展览及举办文艺演出。"
+    },
+    "longDescription": {
+      "fr": "The Hefei City God Temple, historically known as the Luzhou Prefecture City God Temple, is a Taoist temple complex in Hefei, Anhui Province, China. It was built in 1051 during the Northern Song Dynasty to honor Sun Jue, who was Luzhou's first prefect. The still standing buildings were made by Li Hezhang, a Gansu and Liangzhou military commissioner, five years into the Guangxu Emperor's reign during the Qing dynasty.",
+      "en": "The Hefei City God Temple, historically known as the Luzhou Prefecture City God Temple, is a Taoist temple complex in Hefei, Anhui Province, China. It was built in 1051 during the Northern Song Dynasty to honor Sun Jue, who was Luzhou's first prefect. The still standing buildings were made by Li Hezhang, a Gansu and Liangzhou military commissioner, five years into the Guangxu Emperor's reign during the Qing dynasty.",
+      "zh": "庐州府城隍庙位于中国安徽省合肥市庐阳区霍邱路，今为合肥市文化馆，用做展览及举办文艺演出。\n该建筑始建于北宋皇祐三年（1051年），清咸丰四年（1854年）毁于太平天国战火，同治十年（1871年）开始重建，至光绪五年（1879年）完工，20世纪80年代曾进行修复，并以此为中心建市场。建筑中轴线上依次为坐北朝南的山门三间、戏楼五间、大殿三间及坐南朝北的娘娘殿三间，山门、戏楼和大殿两侧均建有耳房，另在大殿前院内建有东西厢房。旧时逢春节与农历七月二十九日城隍寿诞时会举办庙会及酬神戏演出。"
+    },
+    "citySlug": "hefei",
+    "district": {
+      "fr": "Hefei",
+      "en": "Hefei",
+      "zh": "合肥"
+    },
+    "coordinates": {
+      "lat": 31.862171,
+      "lng": 117.263899
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%E5%90%88%E8%82%A5%E5%9F%8E%E9%9A%8D%E5%BA%99%E6%AD%A3%E9%9D%A2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BA%90%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dashu-shan-0857095",
+    "source": "generated",
+    "title": {
+      "en": "Dashu shan",
+      "fr": "Dashu shan",
+      "zh": "大蜀山"
+    },
+    "summary": {
+      "fr": "Sommet à Hefei.",
+      "en": "Mountain peak in Hefei.",
+      "zh": "大蜀山位于安徽省合肥市蜀山区西部，是合肥城区最高的山，海拔284米，目前开发为森林公园，公园面积13000亩。"
+    },
+    "longDescription": {
+      "fr": "大蜀山位于安徽省合肥市蜀山区西部，是合肥城区最高的山，海拔284米，目前开发为森林公园，公园面积13000亩。蜀山雪霁为昔庐阳八景之第一景，蜀山春晓是“合肥十景”之一，建有烈士陵园，山下有开福禅寺、野生动物园、半边街等景点。1998年，与合肥环城公园等景点合设合肥环城公园-西郊省级风景名胜区。2009年底，由安徽省林业厅批准为省级森林公园。",
+      "en": "大蜀山位于安徽省合肥市蜀山区西部，是合肥城区最高的山，海拔284米，目前开发为森林公园，公园面积13000亩。蜀山雪霁为昔庐阳八景之第一景，蜀山春晓是“合肥十景”之一，建有烈士陵园，山下有开福禅寺、野生动物园、半边街等景点。1998年，与合肥环城公园等景点合设合肥环城公园-西郊省级风景名胜区。2009年底，由安徽省林业厅批准为省级森林公园。",
+      "zh": "大蜀山位于安徽省合肥市蜀山区西部，是合肥城区最高的山，海拔284米，目前开发为森林公园，公园面积13000亩。蜀山雪霁为昔庐阳八景之第一景，蜀山春晓是“合肥十景”之一，建有烈士陵园，山下有开福禅寺、野生动物园、半边街等景点。1998年，与合肥环城公园等景点合设合肥环城公园-西郊省级风景名胜区。2009年底，由安徽省林业厅批准为省级森林公园。"
+    },
+    "citySlug": "hefei",
+    "district": {
+      "fr": "Hefei",
+      "en": "Hefei",
+      "zh": "合肥"
+    },
+    "coordinates": {
+      "lat": 31.840586,
+      "lng": 117.1707934
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Dashushan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%9C%80%E5%B1%B1",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-anhui-museum-8703618",
+    "source": "generated",
+    "title": {
+      "en": "Anhui Museum",
+      "fr": "Musée de l'Anhui",
+      "zh": "安徽博物院"
+    },
+    "summary": {
+      "fr": "Musée de la province chinoise d'Anhui.",
+      "en": "Museum with two museum sites in Hefei.",
+      "zh": "安徽博物院又名安徽省博物馆，是中华人民共和国安徽省唯一一家集自然、历史、社教为一体的省级综合类博物馆，廬陽館（旧馆，1956年建，全國重點文物保護單位名稱“安徽省博物館陳列展覽大樓”）位于合肥市庐阳区安庆路268号，占地…"
+    },
+    "longDescription": {
+      "fr": "安徽博物院又名安徽省博物馆，是中华人民共和国安徽省唯一一家集自然、历史、社教为一体的省级综合类博物馆，廬陽館（旧馆，1956年建，全國重點文物保護單位名稱“安徽省博物館陳列展覽大樓”）位于合肥市庐阳区安庆路268号，占地面积约70亩，蜀山館（新馆）位于合肥市蜀山区怀宁路268号，建筑面积4.1万平方米。",
+      "en": "安徽博物院又名安徽省博物馆，是中华人民共和国安徽省唯一一家集自然、历史、社教为一体的省级综合类博物馆，廬陽館（旧馆，1956年建，全國重點文物保護單位名稱“安徽省博物館陳列展覽大樓”）位于合肥市庐阳区安庆路268号，占地面积约70亩，蜀山館（新馆）位于合肥市蜀山区怀宁路268号，建筑面积4.1万平方米。",
+      "zh": "安徽博物院又名安徽省博物馆，是中华人民共和国安徽省唯一一家集自然、历史、社教为一体的省级综合类博物馆，廬陽館（旧馆，1956年建，全國重點文物保護單位名稱“安徽省博物館陳列展覽大樓”）位于合肥市庐阳区安庆路268号，占地面积约70亩，蜀山館（新馆）位于合肥市蜀山区怀宁路268号，建筑面积4.1万平方米。"
+    },
+    "citySlug": "hefei",
+    "district": {
+      "fr": "Hefei",
+      "en": "Hefei",
+      "zh": "合肥"
+    },
+    "coordinates": {
+      "lat": 31.8040653,
+      "lng": 117.2146525
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2%E6%AD%A3%E9%9D%A2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hefei-mosque-1801393",
+    "source": "generated",
+    "title": {
+      "en": "Hefei Mosque",
+      "fr": "Hefei Mosque",
+      "zh": "合肥清真寺"
+    },
+    "summary": {
+      "fr": "Mosquée à Hefei.",
+      "en": "Mosque in Hefei.",
+      "zh": "合肥清真寺，是位于中华人民共和国安徽省合肥市庐阳区的一座伊斯兰教清真寺。"
+    },
+    "longDescription": {
+      "fr": "合肥清真寺，是位于中华人民共和国安徽省合肥市庐阳区的一座伊斯兰教清真寺。",
+      "en": "合肥清真寺，是位于中华人民共和国安徽省合肥市庐阳区的一座伊斯兰教清真寺。",
+      "zh": "合肥清真寺，是位于中华人民共和国安徽省合肥市庐阳区的一座伊斯兰教清真寺。"
+    },
+    "citySlug": "hefei",
+    "district": {
+      "fr": "Hefei",
+      "en": "Hefei",
+      "zh": "合肥"
+    },
+    "coordinates": {
+      "lat": 31.86719,
+      "lng": 117.29209
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mosquée",
+      "en": "Mosque",
+      "zh": "清真寺"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/2026-08-08_Hefei_Mosque_%E5%90%88%E8%82%A5%E6%B8%85%E7%9C%9F%E5%AF%BA_08.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%90%88%E8%82%A5%E6%B8%85%E7%9C%9F%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-three-kingdoms-site-park-0865594",
+    "source": "generated",
+    "title": {
+      "en": "Three Kingdoms Site Park",
+      "fr": "Three Kingdoms Site Park",
+      "zh": "合肥曹魏新城遗址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Hefei.",
+      "en": "Park in Luyang, Hefei, Anhui, China.",
+      "zh": "合肥曹魏新城遗址，又称三国新城遗址、三国新城遗址公园，是三国时期曹魏政权在合肥旧城近郊修建的用于抵御孙吴军队的军事性城池的遗址，现存部分破裂的城墙的残基，位于合肥市庐阳区三十岗乡古城郢村，南北长约500米，东西宽约210…"
+    },
+    "longDescription": {
+      "fr": "合肥曹魏新城遗址，又称三国新城遗址、三国新城遗址公园，是三国时期曹魏政权在合肥旧城近郊修建的用于抵御孙吴军队的军事性城池的遗址，现存部分破裂的城墙的残基，位于合肥市庐阳区三十岗乡古城郢村，南北长约500米，东西宽约210米。《嘉庆合肥县志》记载道：“三国魏青龙元年（233年），扬州都督满宠为抵御孙吴军于城西三十里依山筑城，谓之新城。孙权曾亲率十万大军，围攻此城，终未攻下。西晋淮南郡曾设置于此。",
+      "en": "合肥曹魏新城遗址，又称三国新城遗址、三国新城遗址公园，是三国时期曹魏政权在合肥旧城近郊修建的用于抵御孙吴军队的军事性城池的遗址，现存部分破裂的城墙的残基，位于合肥市庐阳区三十岗乡古城郢村，南北长约500米，东西宽约210米。《嘉庆合肥县志》记载道：“三国魏青龙元年（233年），扬州都督满宠为抵御孙吴军于城西三十里依山筑城，谓之新城。孙权曾亲率十万大军，围攻此城，终未攻下。西晋淮南郡曾设置于此。",
+      "zh": "合肥曹魏新城遗址，又称三国新城遗址、三国新城遗址公园，是三国时期曹魏政权在合肥旧城近郊修建的用于抵御孙吴军队的军事性城池的遗址，现存部分破裂的城墙的残基，位于合肥市庐阳区三十岗乡古城郢村，南北长约500米，东西宽约210米。《嘉庆合肥县志》记载道：“三国魏青龙元年（233年），扬州都督满宠为抵御孙吴军于城西三十里依山筑城，谓之新城。孙权曾亲率十万大军，围攻此城，终未攻下。西晋淮南郡曾设置于此。"
+    },
+    "citySlug": "hefei",
+    "district": {
+      "fr": "Hefei",
+      "en": "Hefei",
+      "zh": "合肥"
+    },
+    "coordinates": {
+      "lat": 31.91563,
+      "lng": 117.12599
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E5%90%88%E8%82%A5%E4%B8%89%E5%9B%BD%E6%96%B0%E5%9F%8E%E9%81%97%E5%9D%80%E5%85%AC%E5%9B%AD.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%90%88%E8%82%A5%E6%9B%B9%E9%AD%8F%E6%96%B0%E5%9F%8E%E9%81%97%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-li-hongzhang-1098395",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Li Hongzhang",
+      "fr": "Former Residence of Li Hongzhang",
+      "zh": "李鸿章故居"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Hefei.",
+      "en": "Heritage site in Hefei.",
+      "zh": "李鸿章故居是清末大臣李鸿章的故居，位于中国安徽省合肥市淮河路中段208号。李鸿章故居为其原家宅的一部分，具有典型的晚清江淮建筑风格。故居占地2000平方米，是合肥市内现存最大的名人故居。"
+    },
+    "longDescription": {
+      "fr": "李鸿章故居是清末大臣李鸿章的故居，位于中国安徽省合肥市淮河路中段208号。李鸿章故居为其原家宅的一部分，具有典型的晚清江淮建筑风格。故居占地2000平方米，是合肥市内现存最大的名人故居。1998年安徽省人民政府公布为安徽省重点文物保护单位，并于1999年9月27日修复竣工并开放。",
+      "en": "李鸿章故居是清末大臣李鸿章的故居，位于中国安徽省合肥市淮河路中段208号。李鸿章故居为其原家宅的一部分，具有典型的晚清江淮建筑风格。故居占地2000平方米，是合肥市内现存最大的名人故居。1998年安徽省人民政府公布为安徽省重点文物保护单位，并于1999年9月27日修复竣工并开放。",
+      "zh": "李鸿章故居是清末大臣李鸿章的故居，位于中国安徽省合肥市淮河路中段208号。李鸿章故居为其原家宅的一部分，具有典型的晚清江淮建筑风格。故居占地2000平方米，是合肥市内现存最大的名人故居。1998年安徽省人民政府公布为安徽省重点文物保护单位，并于1999年9月27日修复竣工并开放。"
+    },
+    "citySlug": "hefei",
+    "district": {
+      "fr": "Hefei",
+      "en": "Hefei",
+      "zh": "合肥"
+    },
+    "coordinates": {
+      "lat": 31.86629,
+      "lng": 117.28588
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Former_Residence_of_Li_Hongzhang_2012-06.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%B8%BF%E7%AB%A0%E6%95%85%E5%B1%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-the-front-committee-during-the-yangtze-r-5932830",
+    "source": "generated",
+    "title": {
+      "en": "Site of the Front Committee during the Yangtze River Crossing Campaign",
+      "fr": "Site of the Front Committee during the Yangtze River Crossing Campaign",
+      "zh": "渡江战役总前委旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Hefei.",
+      "en": "Historic site in Cuozhen, Feidong, Anhui.",
+      "zh": "渡江战役总前委旧址位于安徽省肥东县撮镇镇瑶岗社区，南临淮南铁路和合马公路，北靠312国道，是渡江战役期间中国人民解放军渡江战役总前敌委员会所在地，1996年，渡江战役总前委旧址被中华人民共和国国务院列为第四批全国重点文物…"
+    },
+    "longDescription": {
+      "fr": "渡江战役总前委旧址位于安徽省肥东县撮镇镇瑶岗社区，南临淮南铁路和合马公路，北靠312国道，是渡江战役期间中国人民解放军渡江战役总前敌委员会所在地，1996年，渡江战役总前委旧址被中华人民共和国国务院列为第四批全国重点文物保护单位。",
+      "en": "渡江战役总前委旧址位于安徽省肥东县撮镇镇瑶岗社区，南临淮南铁路和合马公路，北靠312国道，是渡江战役期间中国人民解放军渡江战役总前敌委员会所在地，1996年，渡江战役总前委旧址被中华人民共和国国务院列为第四批全国重点文物保护单位。",
+      "zh": "渡江战役总前委旧址位于安徽省肥东县撮镇镇瑶岗社区，南临淮南铁路和合马公路，北靠312国道，是渡江战役期间中国人民解放军渡江战役总前敌委员会所在地，1996年，渡江战役总前委旧址被中华人民共和国国务院列为第四批全国重点文物保护单位。"
+    },
+    "citySlug": "hefei",
+    "district": {
+      "fr": "Hefei",
+      "en": "Hefei",
+      "zh": "合肥"
+    },
+    "coordinates": {
+      "lat": 31.84468,
+      "lng": 117.45115
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9%E6%80%BB%E5%89%8D%E5%A7%94%E6%97%A7%E5%9D%80_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9%E6%80%BB%E5%89%8D%E5%A7%94%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

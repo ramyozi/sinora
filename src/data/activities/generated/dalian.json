@@ -1,0 +1,1331 @@
+[
+  {
+    "slug": "gen-xinghai-square-6136716",
+    "source": "generated",
+    "title": {
+      "en": "Xinghai Square",
+      "fr": "Place Xinghai",
+      "zh": "星海广场"
+    },
+    "summary": {
+      "fr": "La place Xinghai est une place de Dalian, la capitale de la province du Liaoning, en Chine. Construite de 1994 à 1997, il s'agit en 2014 de la plus grande place urbaine du monde, atteignant 1,1 km2.",
+      "en": "Xinghai Square is a city square in Dalian, Liaoning, China. It is located to the north of Xinghai Bay.",
+      "zh": "星海广场是世界最大的城市廣場，位于中华人民共和国辽宁省大连市沙河口区，是大连市的地标之一。"
+    },
+    "longDescription": {
+      "fr": "La place Xinghai est une place de Dalian, la capitale de la province du Liaoning, en Chine. Construite de 1994 à 1997, il s'agit en 2014 de la plus grande place urbaine du monde, atteignant 1,1 km2.",
+      "en": "Xinghai Square is a city square in Dalian, Liaoning, China. It is located to the north of Xinghai Bay. It covers a total area of 110 ha (270 acres), created entirely through land reclamation, making it the largest city square in the world. Its name literally means \"the Sea of Stars\".",
+      "zh": "星海广场是世界最大的城市廣場，位于中华人民共和国辽宁省大连市沙河口区，是大连市的地标之一。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.8811,
+      "lng": 121.583
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Xinghai_Square_.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Place_Xinghai",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dahei-mountain-3524889",
+    "source": "generated",
+    "title": {
+      "en": "Dahei Mountain",
+      "fr": "Dahei Mountain",
+      "zh": "大黑山"
+    },
+    "summary": {
+      "fr": "Montagne de Liaoning, à Dalian.",
+      "en": "Dahei Mountain is located in Jinzhou District, Dalian, Liaoning province, China. Its peak is 663 metres above sea level.",
+      "zh": "大黑山是中国辽宁省大连市金州区的一座山峰。又名大赫山、大和尚山，海拔663米，是辽东半岛南部最高峰。位于金州城区以东5公里，距大连市区25公里。因山石多为黑色而得名。"
+    },
+    "longDescription": {
+      "fr": "Dahei Mountain is located in Jinzhou District, Dalian, Liaoning province, China. Its peak is 663 metres above sea level. It belongs to the Qianshan Mountains, named after Qian Mountain in Anshan, that extends themselves from the Changbai Mountains.\nIt is the highest mountain in the southern Liaodong Peninsula.",
+      "en": "Dahei Mountain is located in Jinzhou District, Dalian, Liaoning province, China. Its peak is 663 metres above sea level. It belongs to the Qianshan Mountains, named after Qian Mountain in Anshan, that extends themselves from the Changbai Mountains.\nIt is the highest mountain in the southern Liaodong Peninsula.",
+      "zh": "大黑山是中国辽宁省大连市金州区的一座山峰。又名大赫山、大和尚山，海拔663米，是辽东半岛南部最高峰。位于金州城区以东5公里，距大连市区25公里。因山石多为黑色而得名。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 39.0932715,
+      "lng": 121.7857181
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Dalian_University_in_2018_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Dahei_Mountain",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yuguang-street-church-0181248",
+    "source": "generated",
+    "title": {
+      "en": "Yuguang Street Church",
+      "fr": "Yuguang Street Church",
+      "zh": "玉光街礼拜堂"
+    },
+    "summary": {
+      "fr": "Église du Liaoning, à Dalian.",
+      "en": "Yuguang Street Church is a Protestant church in Dalian, Liaoning, China. It is the former Dalian Anglican Church and the building is a Historical Protected Building of Dalian City.",
+      "zh": "大连玉光街礼拜堂（英語：Yuguang Street Church；日語：玉光街礼拝堂），又称原大连圣公会教堂（英語：Dalian Anglican Church；日語：大連聖公会教会）。"
+    },
+    "longDescription": {
+      "fr": "Yuguang Street Church is a Protestant church in Dalian, Liaoning, China. It is the former Dalian Anglican Church and the building is a Historical Protected Building of Dalian City. The building is to the west of the Zhongshan Square.",
+      "en": "Yuguang Street Church is a Protestant church in Dalian, Liaoning, China. It is the former Dalian Anglican Church and the building is a Historical Protected Building of Dalian City. The building is to the west of the Zhongshan Square.",
+      "zh": "大连玉光街礼拜堂（英語：Yuguang Street Church；日語：玉光街礼拝堂），又称原大连圣公会教堂（英語：Dalian Anglican Church；日語：大連聖公会教会）。是一座1928年落成于今中华人民共和国辽宁省大连市中山区的宗教活动场所。原为英国领事馆附属教堂，现为大连主要基督教活动场所之一与市基督教两会驻地。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "中山区",
+      "en": "中山区",
+      "zh": "中山区"
+    },
+    "coordinates": {
+      "lat": 38.9190306,
+      "lng": 121.6377363
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/YuguangStChurch-DalianChina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Yuguang_Street_Church",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dalian-people-s-culture-club-9428671",
+    "source": "generated",
+    "title": {
+      "en": "Dalian People's Culture Club",
+      "fr": "Dalian People's Culture Club",
+      "zh": "大连人民文化俱乐部"
+    },
+    "summary": {
+      "fr": "Théâtre à Dalian.",
+      "en": "Dalian People's Culture Club is a concert hall located on Zhongshan Square in Dalian, Liaoning Province, China.",
+      "zh": "大连人民文化俱乐部位于中华人民共和国辽宁省大连市中山区中山广场8号，集演奏厅、剧场于一体，是演奏会、戏剧、芭蕾舞表演等文化活动的举办场所。"
+    },
+    "longDescription": {
+      "fr": "Dalian People's Culture Club is a concert hall located on Zhongshan Square in Dalian, Liaoning Province, China. Built in the European style in 1951, while the Russian troops were still stationed in Lushun and Dalian, it is one of the premium concert halls in Dalian.",
+      "en": "Dalian People's Culture Club is a concert hall located on Zhongshan Square in Dalian, Liaoning Province, China. Built in the European style in 1951, while the Russian troops were still stationed in Lushun and Dalian, it is one of the premium concert halls in Dalian.",
+      "zh": "大连人民文化俱乐部位于中华人民共和国辽宁省大连市中山区中山广场8号，集演奏厅、剧场于一体，是演奏会、戏剧、芭蕾舞表演等文化活动的举办场所。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "中山区",
+      "en": "中山区",
+      "zh": "中山区"
+    },
+    "coordinates": {
+      "lat": 38.9219015,
+      "lng": 121.6392841
+    },
+    "category": "show",
+    "subCategory": {
+      "fr": "Théâtre",
+      "en": "Theatre",
+      "zh": "剧院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Dalian_People%27s_Culture_Club.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Dalian_People%27s_Culture_Club",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhongshan-square-1609007",
+    "source": "generated",
+    "title": {
+      "en": "Zhongshan Square",
+      "fr": "Zhongshan Square",
+      "zh": "中山广场"
+    },
+    "summary": {
+      "fr": "Site touristique à Dalian.",
+      "en": "Zhongshan Square is a city square in the Zhongshan District of Dalian, Liaoning, China named for Sun Yat-sen (popularly known as Sun Zhongshan); originally designed and built by the Russians in the 19th century.",
+      "zh": "大连中山广场位于中国辽宁省大连市东部的中山区，是一个直径213米的大型城市中心广场，呈圆形，以此为中心向外辐射10条道路。"
+    },
+    "longDescription": {
+      "fr": "Zhongshan Square is a city square in the Zhongshan District of Dalian, Liaoning, China named for Sun Yat-sen (popularly known as Sun Zhongshan); originally designed and built by the Russians in the 19th century. Several classical buildings are located on the square, which were built during the first half of the 20th century by the Japanese.",
+      "en": "Zhongshan Square is a city square in the Zhongshan District of Dalian, Liaoning, China named for Sun Yat-sen (popularly known as Sun Zhongshan); originally designed and built by the Russians in the 19th century. Several classical buildings are located on the square, which were built during the first half of the 20th century by the Japanese.",
+      "zh": "大连中山广场位于中国辽宁省大连市东部的中山区，是一个直径213米的大型城市中心广场，呈圆形，以此为中心向外辐射10条道路。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.9207447,
+      "lng": 121.6388494
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E5%A4%A7%E8%BF%9E%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Zhongshan_Square",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-longwangtang-cherry-blossom-park-5961197",
+    "source": "generated",
+    "title": {
+      "en": "Longwangtang Cherry Blossom Park",
+      "fr": "Longwangtang Cherry Blossom Park",
+      "zh": "龙王塘樱花园"
+    },
+    "summary": {
+      "fr": "Parc à Dalian.",
+      "en": "Longwangtang Cherry Blossom Park is a park in Longwangtang Subdistrict, Lüshunkou District, Dalian, Liaoning Province, China.",
+      "zh": "旅顺龙王塘樱花园是位于中国辽宁省大连市旅顺口区龙王塘街道的樱花公园。 1921年日本占领時建造的水坝下游种植的樱花树，毎年4月下旬盛开。它是中国最著名的两个樱花公园之一，另一个是湖北武汉的东湖樱花园。"
+    },
+    "longDescription": {
+      "fr": "Longwangtang Cherry Blossom Park is a park in Longwangtang Subdistrict, Lüshunkou District, Dalian, Liaoning Province, China.\nThe cherry trees, planted downstream from the Longwangtang Dam built by the occupying Japanese in 1921, come into full bloom in late April. It is one of the two most famous cherry blossom parks in China, the other being East Lake Cherry Blossom Park in Wuhan, Hubei.",
+      "en": "Longwangtang Cherry Blossom Park is a park in Longwangtang Subdistrict, Lüshunkou District, Dalian, Liaoning Province, China.\nThe cherry trees, planted downstream from the Longwangtang Dam built by the occupying Japanese in 1921, come into full bloom in late April. It is one of the two most famous cherry blossom parks in China, the other being East Lake Cherry Blossom Park in Wuhan, Hubei.",
+      "zh": "旅顺龙王塘樱花园是位于中国辽宁省大连市旅顺口区龙王塘街道的樱花公园。\n1921年日本占领時建造的水坝下游种植的樱花树，毎年4月下旬盛开。它是中国最著名的两个樱花公园之一，另一个是湖北武汉的东湖樱花园。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.8420753,
+      "lng": 121.3988807
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Longwangtang_Cherry_Blossom_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Longwangtang_Cherry_Blossom_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-modern-buildings-on-zhongshan-square-in-dalian-6135800",
+    "source": "generated",
+    "title": {
+      "en": "Modern Buildings on Zhongshan Square in Dalian",
+      "fr": "Modern Buildings on Zhongshan Square in Dalian",
+      "zh": "大连中山广场近代建筑群"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Dalian.",
+      "en": "The modern buildings on Zhongshan Square in Dalian refer to the buildings on Zhongshan Square in Dalian, Liaoning Province, China, built mostly in the first half of the twentieth century, during which time Dalian was Japan's leased territory.",
+      "zh": "大连中山广场近代建筑群位于中华人民共和国辽宁省大连市中山区，围绕在一个直径为213米、向外辐射10条道路的圆形大型城市中心广场周围，建造时间多为1908年到1936年之间（日本关东州统治时期），绝大部分都属于代表日本势力…"
+    },
+    "longDescription": {
+      "fr": "The modern buildings on Zhongshan Square in Dalian refer to the buildings on Zhongshan Square in Dalian, Liaoning Province, China, built mostly in the first half of the twentieth century, during which time Dalian was Japan's leased territory.\nThese buildings were declared the \"Cultural Heritage Sites under Protection by the Chinese State Government\" in 2001 and the \"Heritage Buildings under Protection by the Dalian Municipal Government\" in 2002. The scene of this area with the modern buildings of the first half of the 20th century in China is comparable, in a smaller scale, to that of The Shanghai Bund.",
+      "en": "The modern buildings on Zhongshan Square in Dalian refer to the buildings on Zhongshan Square in Dalian, Liaoning Province, China, built mostly in the first half of the twentieth century, during which time Dalian was Japan's leased territory.\nThese buildings were declared the \"Cultural Heritage Sites under Protection by the Chinese State Government\" in 2001 and the \"Heritage Buildings under Protection by the Dalian Municipal Government\" in 2002. The scene of this area with the modern buildings of the first half of the 20th century in China is comparable, in a smaller scale, to that of The Shanghai Bund.",
+      "zh": "大连中山广场近代建筑群位于中华人民共和国辽宁省大连市中山区，围绕在一个直径为213米、向外辐射10条道路的圆形大型城市中心广场周围，建造时间多为1908年到1936年之间（日本关东州统治时期），绝大部分都属于代表日本势力的重要政治、经济机构，设计师也绝大部分是日本人。\n第五批全国重点文物保护单位项目“大连中山广场近代建筑群”包含四座建筑：原大连民政署、原朝鲜银行大连支店、原大和旅舍、原东清轮船会社。其中，原东清轮船会社并不在中山广场。广场周边余下七座建筑中，英国驻大连领事馆已拆，大连人民文化俱乐部建于中华人民共和国时代，大清银行大连支店旧址、横滨正金银行大连支店旧址、大连市役所旧址、大连中央邮便局旧址、关东都督府邮便电信局旧址五座建…"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.9207,
+      "lng": 121.63886
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E5%A4%A7%E8%BF%9E%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Modern_Buildings_on_Zhongshan_Square_in_Dalian",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-beijing-street-church-1015473",
+    "source": "generated",
+    "title": {
+      "en": "Beijing Street Church",
+      "fr": "Beijing Street Church",
+      "zh": "北京街礼拜堂"
+    },
+    "summary": {
+      "fr": "Bâtiment à Dalian.",
+      "en": "Beijing Street Church is a Protestant church located in Dalian, Liaoning, China. It is the former Dalian Lutheran Church and its church building is now a Historical Building Protected by Dalian City.",
+      "zh": "北京街礼拜堂是中国大连市基督教新教教会，以前被称为大连路德教会，建筑物被指定为大连市重点保护建筑物。2006年被改名为“大连市承恩堂”，但通常被称为“北京街教堂”。"
+    },
+    "longDescription": {
+      "fr": "Beijing Street Church is a Protestant church located in Dalian, Liaoning, China. It is the former Dalian Lutheran Church and its church building is now a Historical Building Protected by Dalian City. It was recently renamed as Dalian City Cheng-en Church (大连市承恩堂, literally \"Dalian City Receiving Grace Church\"), but the local people still call it \"Beijing Street Church.\" The building is just over two miles away from Xinghai Square.",
+      "en": "Beijing Street Church is a Protestant church located in Dalian, Liaoning, China. It is the former Dalian Lutheran Church and its church building is now a Historical Building Protected by Dalian City. It was recently renamed as Dalian City Cheng-en Church (大连市承恩堂, literally \"Dalian City Receiving Grace Church\"), but the local people still call it \"Beijing Street Church.\" The building is just over two miles away from Xinghai Square.",
+      "zh": "北京街礼拜堂是中国大连市基督教新教教会，以前被称为大连路德教会，建筑物被指定为大连市重点保护建筑物。2006年被改名为“大连市承恩堂”，但通常被称为“北京街教堂”。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.91916667,
+      "lng": 121.61222222
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/BeijingStChurch-DalianChina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Beijing_Street_Church",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-people-s-square-5212294",
+    "source": "generated",
+    "title": {
+      "en": "People's Square",
+      "fr": "People's Square",
+      "zh": "人民广场 (大连)"
+    },
+    "summary": {
+      "fr": "Site touristique à Dalian.",
+      "en": "People's Square is a city square in Dalian, Liaoning province, China.",
+      "zh": "大连人民广场是中国辽宁省大连市西岗区的一个大型城市广场，是该市的行政中心。广场面积12万平方米，形状为方形，与大连大部分广场为圆形不同。大连市的东西向主干道中山路穿过广场中部，将其分为南北两部分。"
+    },
+    "longDescription": {
+      "fr": "People's Square is a city square in Dalian, Liaoning province, China. It was initially built as the Dairen Tyouja Square by the occupying Japanese in 1914, changed to Dairen Government Square in 1945, renamed Dairen Stalin Square by the occupying Soviets in 1949, and finally renamed the People's Square in April 1999. It was the largest square in Dalian from 1914 to 1997, until the Xinghai Square was opened.",
+      "en": "People's Square is a city square in Dalian, Liaoning province, China. It was initially built as the Dairen Tyouja Square by the occupying Japanese in 1914, changed to Dairen Government Square in 1945, renamed Dairen Stalin Square by the occupying Soviets in 1949, and finally renamed the People's Square in April 1999. It was the largest square in Dalian from 1914 to 1997, until the Xinghai Square was opened.",
+      "zh": "大连人民广场是中国辽宁省大连市西岗区的一个大型城市广场，是该市的行政中心。广场面积12万平方米，形状为方形，与大连大部分广场为圆形不同。大连市的东西向主干道中山路穿过广场中部，将其分为南北两部分。大连人民广场采用明显的轴线对称布局，大连市人民政府（关东州厅旧址）座落在广场的正北面，市公安局（关东厅警察部办公楼旧址）和市中级人民法院（关东厅地方法院旧址）分立于广场北半部的东西两侧。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.9117,
+      "lng": 121.6102
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E5%A4%A7%E9%80%A3%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E3%81%AE%E5%BA%83%E5%A0%B4_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/People%27s_Square_(Dalian)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dalian-laodong-park-0901063",
+    "source": "generated",
+    "title": {
+      "en": "Dalian Laodong Park",
+      "fr": "Dalian Laodong Park",
+      "zh": "劳动公园 (大连)"
+    },
+    "summary": {
+      "fr": "Parc à Dalian.",
+      "en": "Dalian Laodong Park is the park in the center of Dalian, Liaoning Province, China.",
+      "zh": "劳动公园是中华人民共和国辽宁省大连市中山区解放路5号，是一处公园，位于青泥洼桥以南、绿山北麓，距大连火车站仅500米。面积102万平方米，是市中心最大的公园和最早的大型城市公园。年游客量达300多万人次。"
+    },
+    "longDescription": {
+      "fr": "Dalian Laodong Park is the park in the center of Dalian, Liaoning Province, China. It is located south of the Qingniwaqiao CBD, at the northern foot of Green Mountain (绿山), and only 500 meters from Dalian railway station. With an area of 1.02 million square meters, it is the largest park in the city center and the earliest large-scale urban park. The annual tourist volume reaches more than 3 million people.",
+      "en": "Dalian Laodong Park is the park in the center of Dalian, Liaoning Province, China. It is located south of the Qingniwaqiao CBD, at the northern foot of Green Mountain (绿山), and only 500 meters from Dalian railway station. With an area of 1.02 million square meters, it is the largest park in the city center and the earliest large-scale urban park. The annual tourist volume reaches more than 3 million people.",
+      "zh": "劳动公园是中华人民共和国辽宁省大连市中山区解放路5号，是一处公园，位于青泥洼桥以南、绿山北麓，距大连火车站仅500米。面积102万平方米，是市中心最大的公园和最早的大型城市公园。年游客量达300多万人次。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.9143,
+      "lng": 121.6334
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Xigang%2C_Dalian%2C_Liaoning%2C_China_-_panoramio_%2818%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Dalian_Laodong_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhongshan-park-dalian-china-5964640",
+    "source": "generated",
+    "title": {
+      "en": "Zhongshan Park (Dalian, China)",
+      "fr": "Zhongshan Park (Dalian, China)",
+      "zh": "中山公园"
+    },
+    "summary": {
+      "fr": "Parc à Dalian.",
+      "en": "Dalian Zhongshan Park is a public park in the Shahekou District of Dalian, Liaoning Province, China, named after Sun Zhongshan, the first president of the Republic of China.",
+      "zh": "中山公园是位于中华人民共和国辽宁省大连市沙河口区的区属公园。日占时期称为“圣德公园”。由东北路、黄河路、联合路等街道围成，呈长方形，无围墙。占地面积10200平方米。"
+    },
+    "longDescription": {
+      "fr": "Dalian Zhongshan Park is a public park in the Shahekou District of Dalian, Liaoning Province, China, named after Sun Zhongshan, the first president of the Republic of China.\nOccupying 102,000 square metres (1,100,000 sq ft) of land, the park was established in 1911 in honor of Prince Shotoku during the period that Japan leased Dalian from the Qing Dynasty government. It was renamed Zhongshan Park in 1946.",
+      "en": "Dalian Zhongshan Park is a public park in the Shahekou District of Dalian, Liaoning Province, China, named after Sun Zhongshan, the first president of the Republic of China.\nOccupying 102,000 square metres (1,100,000 sq ft) of land, the park was established in 1911 in honor of Prince Shotoku during the period that Japan leased Dalian from the Qing Dynasty government. It was renamed Zhongshan Park in 1946.",
+      "zh": "中山公园是位于中华人民共和国辽宁省大连市沙河口区的区属公园。日占时期称为“圣德公园”。由东北路、黄河路、联合路等街道围成，呈长方形，无围墙。占地面积10200平方米。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.912532,
+      "lng": 121.595489
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Dalian_Zhongshan_Park_-_South_Entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Zhongshan_Park_(Dalian)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xinghai-park-9949877",
+    "source": "generated",
+    "title": {
+      "en": "Xinghai Park",
+      "fr": "Xinghai Park",
+      "zh": "星海公园"
+    },
+    "summary": {
+      "fr": "Parc à Dalian.",
+      "en": "Xinghai Park is a beach park on the southern coast of Dalian, Liaoning Province, China.",
+      "zh": "星海公园，位于中华人民共和国辽宁省大连市沙河口区的一个公园，占地约19万平方米。星海公园位于星海广场西侧，东邻星海湾游艇码头，西邻大连自然博物馆，北以中山路为界，南临星海湾。"
+    },
+    "longDescription": {
+      "fr": "Xinghai Park is a beach park on the southern coast of Dalian, Liaoning Province, China.",
+      "en": "Xinghai Park is a beach park on the southern coast of Dalian, Liaoning Province, China.",
+      "zh": "星海公园，位于中华人民共和国辽宁省大连市沙河口区的一个公园，占地约19万平方米。星海公园位于星海广场西侧，东邻星海湾游艇码头，西邻大连自然博物馆，北以中山路为界，南临星海湾。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.8769,
+      "lng": 121.563666666
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Xinghai_Park%2C_Beach%2C_China.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xinghai_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-the-dairen-branch-of-oriental-dev-1875746",
+    "source": "generated",
+    "title": {
+      "en": "Former Site of the Dairen Branch of Oriental Development Company",
+      "fr": "Former Site of the Dairen Branch of Oriental Development Company",
+      "zh": "东洋拓殖株式会社大连支店旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Dalian.",
+      "en": "Historic building in Dalian.",
+      "zh": "东洋拓殖株式会社大连支店旧址，位于中华人民共和国辽宁省大连市中山广场6号，位于鲁迅路和人民路之间。现由交通银行大连分行使用。"
+    },
+    "longDescription": {
+      "fr": "东洋拓殖株式会社大连支店旧址，位于中华人民共和国辽宁省大连市中山广场6号，位于鲁迅路和人民路之间。现由交通银行大连分行使用。",
+      "en": "东洋拓殖株式会社大连支店旧址，位于中华人民共和国辽宁省大连市中山广场6号，位于鲁迅路和人民路之间。现由交通银行大连分行使用。",
+      "zh": "东洋拓殖株式会社大连支店旧址，位于中华人民共和国辽宁省大连市中山广场6号，位于鲁迅路和人民路之间。现由交通银行大连分行使用。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "中山区",
+      "en": "中山区",
+      "zh": "中山区"
+    },
+    "coordinates": {
+      "lat": 38.9207709,
+      "lng": 121.6402418
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Former_Oriental_Development_Company_-_Dalian.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%B4%8B%E6%8B%93%E6%AE%96%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%A4%A7%E8%BF%9E%E6%94%AF%E5%BA%97%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-ta-ching-government-bank-building-dalian-9428651",
+    "source": "generated",
+    "title": {
+      "en": "Former Ta-Ching Government Bank Building, Dalian",
+      "fr": "Former Ta-Ching Government Bank Building, Dalian",
+      "zh": "大清银行大连支店旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Dalian.",
+      "en": "Historic building in Dalian.",
+      "zh": "大清银行大连支店旧址，又名中国银行大连支行旧址，位于辽宁省大连市中山区中山广场7号，位于人民路和七一街之间。现由中信银行中山支行使用。"
+    },
+    "longDescription": {
+      "fr": "大清银行大连支店旧址，又名中国银行大连支行旧址，位于辽宁省大连市中山区中山广场7号，位于人民路和七一街之间。现由中信银行中山支行使用。",
+      "en": "大清银行大连支店旧址，又名中国银行大连支行旧址，位于辽宁省大连市中山区中山广场7号，位于人民路和七一街之间。现由中信银行中山支行使用。",
+      "zh": "大清银行大连支店旧址，又名中国银行大连支行旧址，位于辽宁省大连市中山区中山广场7号，位于人民路和七一街之间。现由中信银行中山支行使用。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "中山区",
+      "en": "中山区",
+      "zh": "中山区"
+    },
+    "coordinates": {
+      "lat": 38.9215059,
+      "lng": 121.6399611
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Former_Dalian_branch_of_the_Bank_of_China.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%B8%85%E9%93%B6%E8%A1%8C%E5%A4%A7%E8%BF%9E%E6%94%AF%E5%BA%97%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-yokohama-specie-bank-dairen-branc-9428665",
+    "source": "generated",
+    "title": {
+      "en": "Former site of Yokohama Specie Bank, Dairen Branch",
+      "fr": "Former site of Yokohama Specie Bank, Dairen Branch",
+      "zh": "横滨正金银行大楼"
+    },
+    "summary": {
+      "fr": "Édifice historique à Dalian.",
+      "en": "Historic building in Dalian.",
+      "zh": "横滨正金银行大连支店旧址是日本半官方外汇专业银行“横滨正金银行”設於关东州大连市（今中华人民共和国辽宁省大连市）之支店（分行）的舊址。"
+    },
+    "longDescription": {
+      "fr": "横滨正金银行大连支店旧址是日本半官方外汇专业银行“横滨正金银行”設於关东州大连市（今中华人民共和国辽宁省大连市）之支店（分行）的舊址。",
+      "en": "横滨正金银行大连支店旧址是日本半官方外汇专业银行“横滨正金银行”設於关东州大连市（今中华人民共和国辽宁省大连市）之支店（分行）的舊址。",
+      "zh": "横滨正金银行大连支店旧址是日本半官方外汇专业银行“横滨正金银行”設於关东州大连市（今中华人民共和国辽宁省大连市）之支店（分行）的舊址。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "中山区",
+      "en": "中山区",
+      "zh": "中山区"
+    },
+    "coordinates": {
+      "lat": 38.9217993,
+      "lng": 121.6382969
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/20230603_Zhongguo_Yinhang_Dalian_Shi_Fenhang.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%A8%AA%E6%BB%A8%E6%AD%A3%E9%87%91%E9%93%B6%E8%A1%8C%E5%A4%A7%E8%BF%9E%E6%94%AF%E5%BA%97%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-the-dairen-municipal-office-9428689",
+    "source": "generated",
+    "title": {
+      "en": "Former Site of the Dairen Municipal Office",
+      "fr": "Former Site of the Dairen Municipal Office",
+      "zh": "大连市役所旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Dalian.",
+      "en": "Historic building in Dalian.",
+      "zh": "大连市役所旧址，位于辽宁省大连市中山区中山广场5号，位于解放街和鲁迅路之间。现由中国工商银行大连市分行使用。"
+    },
+    "longDescription": {
+      "fr": "大连市役所旧址，位于辽宁省大连市中山区中山广场5号，位于解放街和鲁迅路之间。现由中国工商银行大连市分行使用。",
+      "en": "大连市役所旧址，位于辽宁省大连市中山区中山广场5号，位于解放街和鲁迅路之间。现由中国工商银行大连市分行使用。",
+      "zh": "大连市役所旧址，位于辽宁省大连市中山区中山广场5号，位于解放街和鲁迅路之间。现由中国工商银行大连市分行使用。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "中山区",
+      "en": "中山区",
+      "zh": "中山区"
+    },
+    "coordinates": {
+      "lat": 38.919927,
+      "lng": 121.6403384
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Former_Dalian_City_Hall.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E5%B8%82%E5%BD%B9%E6%89%80%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-the-postal-and-telecommunications-8871685",
+    "source": "generated",
+    "title": {
+      "en": "Former Site of the Postal and Telecommunications Bureau, Office of the Governor-General of Kwantung",
+      "fr": "Former Site of the Postal and Telecommunications Bureau, Office of the Governor-General of Kwantung",
+      "zh": "关东都督府邮便电信局旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Dalian.",
+      "en": "Historic building in Dalian.",
+      "zh": "关东都督府邮便电信局旧址，又名关东递信局，位于辽宁省大连市中山区中山广场10号，位于上海路和民康街之间。现由中国邮政大连市分公司使用。"
+    },
+    "longDescription": {
+      "fr": "关东都督府邮便电信局旧址，又名关东递信局，位于辽宁省大连市中山区中山广场10号，位于上海路和民康街之间。现由中国邮政大连市分公司使用。",
+      "en": "关东都督府邮便电信局旧址，又名关东递信局，位于辽宁省大连市中山区中山广场10号，位于上海路和民康街之间。现由中国邮政大连市分公司使用。",
+      "zh": "关东都督府邮便电信局旧址，又名关东递信局，位于辽宁省大连市中山区中山广场10号，位于上海路和民康街之间。现由中国邮政大连市分公司使用。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "中山区",
+      "en": "中山区",
+      "zh": "中山区"
+    },
+    "coordinates": {
+      "lat": 38.9213816,
+      "lng": 121.63753
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/20230603_Zhongguo_Youzheng_Dalian_Shi_Fengongsi.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%B3%E4%B8%9C%E9%83%BD%E7%9D%A3%E5%BA%9C%E9%82%AE%E4%BE%BF%E7%94%B5%E4%BF%A1%E5%B1%80%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-russian-buildings-in-dalian-9809602",
+    "source": "generated",
+    "title": {
+      "en": "Russian Buildings in Dalian",
+      "fr": "Russian Buildings in Dalian",
+      "zh": "大连俄国建筑"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Dalian.",
+      "en": "Heritage site in Dalian.",
+      "zh": "大连俄国建筑位于中华人民共和国辽宁省大连市西岗区，1996年被列为第四批全国重点文物保护单位。大连俄国建筑即位于烟台街的达里尼市政厅。"
+    },
+    "longDescription": {
+      "fr": "大连俄国建筑位于中华人民共和国辽宁省大连市西岗区，1996年被列为第四批全国重点文物保护单位。大连俄国建筑即位于烟台街的达里尼市政厅。\n该建筑建于1900年，原为沙俄占领旅大时期的行政中枢-达里尼市政府办公大楼，日俄战争后，日本将其改作“满洲资源馆”，1945年抗日战争结束后，易名为“东北地方志博物馆”，1959年改为大连自然博物馆。该建筑由俄国人设计，地上二层，地下一层，钢混结构，建筑面积4899平方米。",
+      "en": "大连俄国建筑位于中华人民共和国辽宁省大连市西岗区，1996年被列为第四批全国重点文物保护单位。大连俄国建筑即位于烟台街的达里尼市政厅。\n该建筑建于1900年，原为沙俄占领旅大时期的行政中枢-达里尼市政府办公大楼，日俄战争后，日本将其改作“满洲资源馆”，1945年抗日战争结束后，易名为“东北地方志博物馆”，1959年改为大连自然博物馆。该建筑由俄国人设计，地上二层，地下一层，钢混结构，建筑面积4899平方米。",
+      "zh": "大连俄国建筑位于中华人民共和国辽宁省大连市西岗区，1996年被列为第四批全国重点文物保护单位。大连俄国建筑即位于烟台街的达里尼市政厅。\n该建筑建于1900年，原为沙俄占领旅大时期的行政中枢-达里尼市政府办公大楼，日俄战争后，日本将其改作“满洲资源馆”，1945年抗日战争结束后，易名为“东北地方志博物馆”，1959年改为大连自然博物馆。该建筑由俄国人设计，地上二层，地下一层，钢混结构，建筑面积4899平方米。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.9281275,
+      "lng": 121.6278664
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Dairen_uprava.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E4%BF%84%E5%9B%BD%E5%BB%BA%E7%AD%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tiger-beach-ocean-park-1610664",
+    "source": "generated",
+    "title": {
+      "en": "Tiger Beach Ocean Park",
+      "fr": "Tiger Beach Ocean Park",
+      "zh": "老虎滩海洋公园"
+    },
+    "summary": {
+      "fr": "Parc à Dalian.",
+      "en": "Park in Dalian.",
+      "zh": "大连老虎滩海洋公园位于中华人民共和国辽宁省大连市中山区滨海路沿线，是中华人民共和国国家5A级旅游景区。"
+    },
+    "longDescription": {
+      "fr": "大连老虎滩海洋公园位于中华人民共和国辽宁省大连市中山区滨海路沿线，是中华人民共和国国家5A级旅游景区。",
+      "en": "大连老虎滩海洋公园位于中华人民共和国辽宁省大连市中山区滨海路沿线，是中华人民共和国国家5A级旅游景区。",
+      "zh": "大连老虎滩海洋公园位于中华人民共和国辽宁省大连市中山区滨海路沿线，是中华人民共和国国家5A级旅游景区。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.87301,
+      "lng": 121.67313
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD%E6%AD%A3%E9%97%A8.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dalian-natural-history-museum-5929668",
+    "source": "generated",
+    "title": {
+      "en": "Dalian Natural History Museum",
+      "fr": "Dalian Natural History Museum",
+      "zh": "大连自然博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Dalian.",
+      "en": "Museum in Liaoning Province, China.",
+      "zh": "大连自然博物馆位于中华人民共和国辽宁省大连市沙河口区黑石礁西村街40号，是一座集地质、古生物、动物、植物标本收藏、研究、展示于一体的综合性自然科学博物馆，其前身始建于1907年。"
+    },
+    "longDescription": {
+      "fr": "大连自然博物馆位于中华人民共和国辽宁省大连市沙河口区黑石礁西村街40号，是一座集地质、古生物、动物、植物标本收藏、研究、展示于一体的综合性自然科学博物馆，其前身始建于1907年。新馆为现代欧式建筑，建筑面积1.5万平方米，展览面积1万平方米，是国内唯一拥有27万平方米海域的博物馆。2018年，大连自然博物馆被评为中国首批甲级古生物化石收藏单位，2020年被评为国家一级博物馆。",
+      "en": "大连自然博物馆位于中华人民共和国辽宁省大连市沙河口区黑石礁西村街40号，是一座集地质、古生物、动物、植物标本收藏、研究、展示于一体的综合性自然科学博物馆，其前身始建于1907年。新馆为现代欧式建筑，建筑面积1.5万平方米，展览面积1万平方米，是国内唯一拥有27万平方米海域的博物馆。2018年，大连自然博物馆被评为中国首批甲级古生物化石收藏单位，2020年被评为国家一级博物馆。",
+      "zh": "大连自然博物馆位于中华人民共和国辽宁省大连市沙河口区黑石礁西村街40号，是一座集地质、古生物、动物、植物标本收藏、研究、展示于一体的综合性自然科学博物馆，其前身始建于1907年。新馆为现代欧式建筑，建筑面积1.5万平方米，展览面积1万平方米，是国内唯一拥有27万平方米海域的博物馆。2018年，大连自然博物馆被评为中国首批甲级古生物化石收藏单位，2020年被评为国家一级博物馆。"
+    },
+    "citySlug": "dalian",
+    "district": {
+      "fr": "Dalian",
+      "en": "Dalian",
+      "zh": "大连"
+    },
+    "coordinates": {
+      "lat": 38.8663,
+      "lng": 121.560183333
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Dalian_Nature_History_Museum.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E8%87%AA%E7%84%B6%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

@@ -1,0 +1,2996 @@
+[
+  {
+    "slug": "gen-chongqing-zoo-3053012",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing Zoo",
+      "fr": "Zoo de Chongqing",
+      "zh": "重庆动物园"
+    },
+    "summary": {
+      "fr": "Le zoo de Chongqing est un parc zoologique de la ville de Chongqing, en Chine, à environ 8 km au sud-ouest du centre-ville.",
+      "en": "Chongqing Zoo is a zoo in the city of Chongqing, China, about 8 km (5 miles) southwest from the city centre.",
+      "zh": "重庆动物园位于中华人民共和国重庆市九龙坡区杨家坪街道，距市中心8公里，海拔240-305.8米。"
+    },
+    "longDescription": {
+      "fr": "Le zoo de Chongqing est un parc zoologique de la ville de Chongqing, en Chine, à environ 8 km au sud-ouest du centre-ville.",
+      "en": "Chongqing Zoo is a zoo in the city of Chongqing, China, about 8 km (5 miles) southwest from the city centre.",
+      "zh": "重庆动物园位于中华人民共和国重庆市九龙坡区杨家坪街道，距市中心8公里，海拔240-305.8米。占地面积45公顷，是重庆市较大的综合性公园，是中國境內饲养大熊猫最多的三个动物园之一，是大熊猫繁殖基地，也是国家华南虎繁殖中心种群基地。国家AAAA级旅游景区、2009年入选国家重点公园。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5066231,
+      "lng": 106.5017652
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc animalier",
+      "en": "Zoo",
+      "zh": "动物园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 74,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Main_entrance%2C_Chongqing_Zoo%2C_China.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Zoo_de_Chongqing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-three-gorges-museum-0584222",
+    "source": "generated",
+    "title": {
+      "en": "Three Gorges Museum",
+      "fr": "Musée des Trois Gorges",
+      "zh": "重庆中国三峡博物馆"
+    },
+    "summary": {
+      "fr": "Le musée des Trois Gorges est un musée situé dans le district de Yuzhong à Chongqing, en Chine. Le musée a ouvert ses portes en 2005, remplaçant l'ancien musée de Chongqing.",
+      "en": "The Three Gorges Museum is a museum in the Yuzhong District of Chongqing, about the Three Gorges and Chongqing. It is one of the largest museums in the country.",
+      "zh": "重庆中国三峡博物馆位于中华人民共和国重庆市渝中区上清寺附近，与重庆市人民大礼堂隔人民广场相对而立，与重庆市人民政府驻地相邻。是国家文物局指定的国家一级博物馆。"
+    },
+    "longDescription": {
+      "fr": "Le musée des Trois Gorges est un musée situé dans le district de Yuzhong à Chongqing, en Chine.\nLe musée a ouvert ses portes en 2005, remplaçant l'ancien musée de Chongqing. Il est situé près du palais de l'Assemblée du peuple. L'extérieur du musée est surmonté d'un grand dôme de verre.",
+      "en": "The Three Gorges Museum is a museum in the Yuzhong District of Chongqing, about the Three Gorges and Chongqing. It is one of the largest museums in the country.\nThe museum opened in 2005, replacing the former Chongqing Museum. It is located near the Chongqing People's Hall.",
+      "zh": "重庆中国三峡博物馆位于中华人民共和国重庆市渝中区上清寺附近，与重庆市人民大礼堂隔人民广场相对而立，与重庆市人民政府驻地相邻。是国家文物局指定的国家一级博物馆。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5648732,
+      "lng": 106.5466246
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Chongqing_Zhongguo_Sanxia_Bowuguan_2014.04.21_11-11-06.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_des_Trois_Gorges",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-people-s-liberation-monument-9752618",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing People's Liberation Monument",
+      "fr": "Monument de la libération de Chongqing",
+      "zh": "抗战胜利纪功碑暨人民解放纪念碑"
+    },
+    "summary": {
+      "fr": "Le monument de la libération de Chongqing est un monument et point de repère situé à Chongqing en Chine.",
+      "en": "Jiefangbei, originally known as the War Victory Monument, is located in the heart of the central business district of Jiefangbei in Yuzhong District, Chongqing, China, at the intersection of Minzu Road, Minquan Road and Zourong Road, and is a landmark of Chongqing. Construction began in 1946 and was completed in 1947.",
+      "zh": "抗战胜利纪功碑暨人民解放纪念碑，原名抗战胜利纪功碑，1949年后加称人民解放纪念碑，简称解放碑，位于重庆市渝中区解放碑中央商务区的中心地带，民族路、民权路、邹容路交汇的十字路口处，是重庆的地标。"
+    },
+    "longDescription": {
+      "fr": "Le monument de la libération de Chongqing est un monument et point de repère situé à Chongqing en Chine.",
+      "en": "Jiefangbei, originally known as the War Victory Monument, is located in the heart of the central business district of Jiefangbei in Yuzhong District, Chongqing, China, at the intersection of Minzu Road, Minquan Road and Zourong Road, and is a landmark of Chongqing.\nConstruction began in 1946 and was completed in 1947. The monument originally commemorated victory in the Second Sino-Japanese War, but it was renamed as Chongqing People's Liberation Monument to commemorate the liberation of Chongqing by the Chinese People's Liberation Army in 1949.",
+      "zh": "抗战胜利纪功碑暨人民解放纪念碑，原名抗战胜利纪功碑，1949年后加称人民解放纪念碑，简称解放碑，位于重庆市渝中区解放碑中央商务区的中心地带，民族路、民权路、邹容路交汇的十字路口处，是重庆的地标。\n1987年1月23日列為重慶市第二批市級文物保護單位初定名單。1991年4月16日公佈為四川省第三批省級重點文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5601014,
+      "lng": 106.5733572
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/CQ_People%27s_Liberation_Monument.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Monument_de_la_lib%C3%A9ration_de_Chongqing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hongyadong-9578294",
+    "source": "generated",
+    "title": {
+      "en": "Hongyadong",
+      "fr": "Grotte Hongya",
+      "zh": "洪崖洞"
+    },
+    "summary": {
+      "fr": "La grotte Hongya, aussi appelée Hongya Dong ou Hongya Cave, est un complexe de bâtiments sur pilotis de 10 étages situé en Chine à Chongqing dans le quartier central de Jiefangbei.",
+      "en": "Hongya Cave, also known as Hongya Dong is an 11-story stilt-building complex in the main commercial district of Jiefangbei in the city of Chongqing, China.",
+      "zh": "洪崖洞民俗风貌区，常简称为洪崖洞，是位于中华人民共和国重庆市渝中区嘉陵江滨江路的商业景区，由重庆小天鹅集团修建并运营，于2006年正式开放。"
+    },
+    "longDescription": {
+      "fr": "La grotte Hongya, aussi appelée Hongya Dong ou Hongya Cave, est un complexe de bâtiments sur pilotis de 10 étages situé en Chine à Chongqing dans le quartier central de Jiefangbei. Il comprend une série de structures construites à flanc de colline le long de la rive sud de la rivière Jialing, et constitue l'une des attractions touristiques les plus populaires de la ville.\nLe complexe se compose d'espaces commerciaux et d'hôtels.",
+      "en": "Hongya Cave, also known as Hongya Dong is an 11-story stilt-building complex in the main commercial district of Jiefangbei in the city of Chongqing, China. It comprises a series of structures built into the hillside along the southern bank of the Jialing River, and is one of the most popular tourist attractions in the city.\nThe complex consists of retail spaces and hotels. The fourth floor of Hongyadong consists of a food market, and is notable for spice stores where mala are especially noted.",
+      "zh": "洪崖洞民俗风貌区，常简称为洪崖洞，是位于中华人民共和国重庆市渝中区嘉陵江滨江路的商业景区，由重庆小天鹅集团修建并运营，于2006年正式开放。其主体建筑仿照重庆传统吊脚楼的风格，依山而建，高11层，商业面积5.3万平方米，目前是国家4A级旅游景区。\n2016年，洪崖洞民俗风貌区的夜景凭借抖音等短影片平台于中国内地社交网络走红，游客人数连年增多，被重庆官方誉为“城市名片”和“重庆宴客厅”。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5650734,
+      "lng": 106.5752958
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%E9%87%8D%E5%BA%86%E6%B4%AA%E5%B4%96%E6%B4%9E.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Grotte_Hongya",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-great-hall-of-the-people-0563872",
+    "source": "generated",
+    "title": {
+      "en": "Great Hall of the People",
+      "fr": "Palais de l'Assemblée du peuple (Chongqing)",
+      "zh": "重庆市人民大礼堂"
+    },
+    "summary": {
+      "fr": "Le Palais de l'Assemblée du peuple (重庆市人民大礼堂), aussi appelé Auditorium du peuple de Chongqing, est une grande salle destinée aux réunions politiques et aux événements culturels située en Chine à Chongqing dans le district de Yuzhong. Constituant l'un des symboles architecturaux de la ville, son aspect extérieur ressemble au Temple du Ciel de Pékin.",
+      "en": "The Chongqing People's Auditorium is a large hall for major meetings and events, located in Yuzhong, Chongqing, China.",
+      "zh": "重庆市人民大礼堂位于重庆市渝中区上清寺至学田湾附近，是一座仿古民族建筑群，重庆市的标志性建筑之一。2013年3月5日列為第七批全國重點文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "Le Palais de l'Assemblée du peuple (重庆市人民大礼堂), aussi appelé Auditorium du peuple de Chongqing, est une grande salle destinée aux réunions politiques et aux événements culturels située en Chine à Chongqing dans le district de Yuzhong. Constituant l'un des symboles architecturaux de la ville, son aspect extérieur ressemble au Temple du Ciel de Pékin.\nSa construction commence en juin 1951 et s'achève en avril 1954, avec la participation de Deng Xiaoping, qui est alors le premier secrétaire du Bureau du Sud-Ouest du Parti communiste chinois. Le bâtiment comprend un grand auditorium et trois parties adjacentes à…",
+      "en": "The Chongqing People's Auditorium is a large hall for major meetings and events, located in Yuzhong, Chongqing, China.\nConstruction of the hall began in June 1951 and completed in April 1954, with the involvement of Liu Bocheng, Deng Xiaoping and He Long who were the leaders of the Communinist Party's Southwest Bureau (西南局) at the time. The building includes a large auditorium and three wings to the east, south, and north. It covers a total area of 66,000 m2.",
+      "zh": "重庆市人民大礼堂位于重庆市渝中区上清寺至学田湾附近，是一座仿古民族建筑群，重庆市的标志性建筑之一。2013年3月5日列為第七批全國重點文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.564458888,
+      "lng": 106.550293055
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E9%87%8D%E5%BA%86%E5%B8%82%E4%BA%BA%E6%B0%91%E5%A4%A7%E7%A4%BC%E5%A0%82%E6%AD%A3%E9%97%A8.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Palais_de_l%27Assembl%C3%A9e_du_peuple_(Chongqing)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-stilwell-museum-0438289",
+    "source": "generated",
+    "title": {
+      "en": "Stilwell Museum",
+      "fr": "Stilwell Museum",
+      "zh": "史迪威博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Chongqing.",
+      "en": "The Stilwell Museum is a museum in Yuzhong District of Chongqing that preserves the former residence of General Joseph W. Stilwell, the Allied Chief of Staff in the China Theater during World War II. It opened in 1994.",
+      "zh": "史迪威博物馆（重慶史迪威舊居、同盟國中國戰區統帥部參謀長官邸舊址）位于中华人民共和国重庆市渝中区嘉陵新路63号。"
+    },
+    "longDescription": {
+      "fr": "The Stilwell Museum is a museum in Yuzhong District of Chongqing that preserves the former residence of General Joseph W. Stilwell, the Allied Chief of Staff in the China Theater during World War II. It opened in 1994. It was refurbished and then reopened in August 2023 after the 140th anniversary of Stilwell's birth.",
+      "en": "The Stilwell Museum is a museum in Yuzhong District of Chongqing that preserves the former residence of General Joseph W. Stilwell, the Allied Chief of Staff in the China Theater during World War II. It opened in 1994. It was refurbished and then reopened in August 2023 after the 140th anniversary of Stilwell's birth.",
+      "zh": "史迪威博物馆（重慶史迪威舊居、同盟國中國戰區統帥部參謀長官邸舊址）位于中华人民共和国重庆市渝中区嘉陵新路63号。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5533714,
+      "lng": 106.5297212
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CQStillwellMuseum1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Stilwell_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yangtze-river-ropeway-9498052",
+    "source": "generated",
+    "title": {
+      "en": "Yangtze River Ropeway",
+      "fr": "Yangtze River Ropeway",
+      "zh": "長江索道"
+    },
+    "summary": {
+      "fr": "Site touristique à Chongqing.",
+      "en": "Yangtze River Cableway is an aerial tramway line in downtown Chongqing, which initially opened in 1987. It has been listed in Batch II of Chongqing Cultural Relics Protected Buildings since December 15, 2009.",
+      "zh": "長江索道位於中華人民共和國重慶市渝中區新華路151號、南岸區上新街4號，文物遺址年代為1986年，2009年12月15日列為第二批重慶市文物保護單位。 長江索道是重慶市第二條跨江索道。"
+    },
+    "longDescription": {
+      "fr": "Yangtze River Cableway is an aerial tramway line in downtown Chongqing, which initially opened in 1987. It has been listed in Batch II of Chongqing Cultural Relics Protected Buildings since December 15, 2009.",
+      "en": "Yangtze River Cableway is an aerial tramway line in downtown Chongqing, which initially opened in 1987. It has been listed in Batch II of Chongqing Cultural Relics Protected Buildings since December 15, 2009.",
+      "zh": "長江索道位於中華人民共和國重慶市渝中區新華路151號、南岸區上新街4號，文物遺址年代為1986年，2009年12月15日列為第二批重慶市文物保護單位。\n長江索道是重慶市第二條跨江索道。是國內第一條雙承載雙牽引單跨往復式大型客運索道，1986年3月15日，長江索道動工修建，建設期間，重慶市公用局下屬公用事業基建工程處挪用長江索道建設資金42.17萬元修建職工住宅，並計入長江索道工程成本。長江索道於1987年10月24日建成投入運行。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5580995,
+      "lng": 106.5844754
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Chongqing_Changjiang_Cableway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Yangtze_River_Cableway",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-eighteen-stairs-2090249",
+    "source": "generated",
+    "title": {
+      "en": "Eighteen Stairs",
+      "fr": "Eighteen Stairs",
+      "zh": "十八梯"
+    },
+    "summary": {
+      "fr": "Site touristique à Chongqing.",
+      "en": "The Eighteen Stairs is one of the five traditional style districts in Chongqing, located in the south of Yuzhong District. The name also refers to the Eighteen Stairs Road itself, which is situated in the district.",
+      "zh": "十八梯是位于重庆市5个传统风貌街区中的一个传统风貌区，位于渝中区南部，也指十八梯道路本身，位于传统风貌街区内。"
+    },
+    "longDescription": {
+      "fr": "The Eighteen Stairs is one of the five traditional style districts in Chongqing, located in the south of Yuzhong District. The name also refers to the Eighteen Stairs Road itself, which is situated in the district. It is a section of green stone stairs that has over 200 steps and is about 400 meters long. It connects Chongqing's upper half with the city's lower half from north to south.",
+      "en": "The Eighteen Stairs is one of the five traditional style districts in Chongqing, located in the south of Yuzhong District. The name also refers to the Eighteen Stairs Road itself, which is situated in the district. It is a section of green stone stairs that has over 200 steps and is about 400 meters long. It connects Chongqing's upper half with the city's lower half from north to south.",
+      "zh": "十八梯是位于重庆市5个传统风貌街区中的一个传统风貌区，位于渝中区南部，也指十八梯道路本身，位于传统风貌街区内。\n十八梯传统风貌区北临较场口中兴路，南临解放西路，总面积18.88万平方米（包括核心保护区3.89万平方米、建设控制区7.17万平方米、风貌协调区7.82万平方米），建筑面积约16.1万平方米，包含A-E五个地块，共设传统文化体验区（A、B）、国潮文创体验区（C）、国际交流中心（D）、生活方式中心（E）四大功能区和南北风貌景观带、东西旅游拓展带两个景观带，ABC区于2021年9月30日向公众开放。\n十八梯道路本身为一段长约400米的200多级青石阶梯，南北连接重庆的上半城较场口和下半城区。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5537776,
+      "lng": 106.5695784
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%E5%8D%81%E5%85%AB%E6%A2%AF%E8%80%81%E8%A1%97_-_Old_Street_in_Shibati_Area_-_2015.04_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Eighteen_Stairs",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pipa-mountain-park-2876067",
+    "source": "generated",
+    "title": {
+      "en": "Pipa Mountain Park",
+      "fr": "Pipa Mountain Park",
+      "zh": "枇杷山公园"
+    },
+    "summary": {
+      "fr": "Parc à Chongqing.",
+      "en": "Pipa Mountain Park is a major urban park in the city of Chongqing. With an elevation of 345 meters, this park is the highest point of the Yuzhong District of Chongqing.",
+      "zh": "枇杷山公园位于中华人民共和国重庆市渝中区中山二路，是一个城市公园。山高345米，为渝中区最高点。"
+    },
+    "longDescription": {
+      "fr": "Pipa Mountain Park is a major urban park in the city of Chongqing. With an elevation of 345 meters, this park is the highest point of the Yuzhong District of Chongqing. The park used to be a private garden to Wang Lingji, the former KMT governor of Sichuan Province during Republic of China period.",
+      "en": "Pipa Mountain Park is a major urban park in the city of Chongqing. With an elevation of 345 meters, this park is the highest point of the Yuzhong District of Chongqing. The park used to be a private garden to Wang Lingji, the former KMT governor of Sichuan Province during Republic of China period.",
+      "zh": "枇杷山公园位于中华人民共和国重庆市渝中区中山二路，是一个城市公园。山高345米，为渝中区最高点。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5569177,
+      "lng": 106.5537597
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Pipa_Mountain_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Pipa_Mountain_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-grand-theatre-6221629",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing Grand Theatre",
+      "fr": "Chongqing Grand Theatre",
+      "zh": "重庆大剧院"
+    },
+    "summary": {
+      "fr": "Bâtiment de Chongqing, à Chongqing.",
+      "en": "The Chongqing Grand Theatre (or Theater) is a performing arts venue in central Chongqing, People's Republic of China, located overlooking the Yangtze River.",
+      "zh": "重庆大剧院位于中华人民共和国重庆市两江新区江北嘴中央商务区，毗邻重庆科技馆，总投资人民币15.95亿元，总建筑面积超过十万平方米，最多可容纳2764名观众，其规模超越上海东方艺术中心，仅次于耗资26.8838亿元的国家大…"
+    },
+    "longDescription": {
+      "fr": "The Chongqing Grand Theatre (or Theater) is a performing arts venue in central Chongqing, People's Republic of China, located overlooking the Yangtze River. The 64-metre six-storey building was constructed from 2005 until 2009. Hassell, a design company, took part in a competition to decide how the building was constructed and laid out. The building contains two concert halls.",
+      "en": "The Chongqing Grand Theatre (or Theater) is a performing arts venue in central Chongqing, People's Republic of China, located overlooking the Yangtze River. The 64-metre six-storey building was constructed from 2005 until 2009. Hassell, a design company, took part in a competition to decide how the building was constructed and laid out. The building contains two concert halls.",
+      "zh": "重庆大剧院位于中华人民共和国重庆市两江新区江北嘴中央商务区，毗邻重庆科技馆，总投资人民币15.95亿元，总建筑面积超过十万平方米，最多可容纳2764名观众，其规模超越上海东方艺术中心，仅次于耗资26.8838亿元的国家大剧院，位居全中华人民共和国第二位。重庆大剧院由德国GMP设计公司的冯·格康担任总设计师，其外形独特，设计师将它喻作帆船，故又名为“孤帆远影”。而有一些网民并不认同这样的设计，认为其设计像坦克，因此重庆大剧院被一些网民戏称为“世界上最大的坦克”，重庆大剧院的外形也在网络上引发了不小的争论。在重庆大剧院的南侧墙面安装有一块面积达2100平方米的LED屏幕，此屏系世界第四大，中国西南地区第一大LED屏。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5727351,
+      "lng": 106.5774756
+    },
+    "category": "show",
+    "subCategory": {
+      "fr": "Théâtre",
+      "en": "Theatre",
+      "zh": "剧院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Chongqing_Grand_Theatre_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chongqing_Grand_Theatre",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-the-provisional-government-of-the-republ-4031555",
+    "source": "generated",
+    "title": {
+      "en": "Site of the Provisional Government of the Republic of Korea in Chongqing",
+      "fr": "Site of the Provisional Government of the Republic of Korea in Chongqing",
+      "zh": "重慶大韓民國臨時政府舊址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Chongqing.",
+      "en": "The Provisional Government of the Republic of Korea Memorial Hall is a museum on the Provisional Government of the Republic of Korea in Chongqing, China.",
+      "zh": "重慶大韓民國臨時政府舊址（韓語：충칭 대한민국 임시정부 구지／충칭大韓民國臨時政府舊址，羅馬化：Chungching Daehanminguk Imsijeongbu…"
+    },
+    "longDescription": {
+      "fr": "The Provisional Government of the Republic of Korea Memorial Hall is a museum on the Provisional Government of the Republic of Korea in Chongqing, China. It was the final headquarters of that government in China from 1940 to 1945. It opened as a museum in 1995.",
+      "en": "The Provisional Government of the Republic of Korea Memorial Hall is a museum on the Provisional Government of the Republic of Korea in Chongqing, China. It was the final headquarters of that government in China from 1940 to 1945. It opened as a museum in 1995.",
+      "zh": "重慶大韓民國臨時政府舊址（韓語：충칭 대한민국 임시정부 구지／충칭大韓民國臨時政府舊址，羅馬化：Chungching Daehanminguk Imsijeongbu Guji），位於中华人民共和国重慶市渝中区蓮花池正街38號，文物遺址年代為1938-1946年。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.558595,
+      "lng": 106.5658221
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/%E9%87%8D%E5%BA%86%E5%A4%A7%E9%9F%A9%E6%B0%91%E5%9B%BD%E4%B8%B4%E6%97%B6%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80_20180430_140144.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Provisional_Government_of_the_Republic_of_Korea_Memorial_Hall,_Chongqing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-huguang-huiguan-6088553",
+    "source": "generated",
+    "title": {
+      "en": "Huguang Huiguan",
+      "fr": "Huguang Huiguan",
+      "zh": "重庆湖广会馆"
+    },
+    "summary": {
+      "fr": "Musée à Chongqing.",
+      "en": "Huguang Huiguan is a assembly hall in the Yuzhong District of Chongqing, China, on the Yangtze River. Its Yuwang Temple was built during the Kangxi era (1661- 1722) and served migrants from Huguang (now Hunan and Hubei).",
+      "zh": "重庆湖广会馆，位于重庆市渝中区朝天门街道长滨路芭蕉园巷1号，东水门长江边。是禹王宫、齐安公所、广东公所等清初古建筑群及仿古新建筑群的统称。"
+    },
+    "longDescription": {
+      "fr": "Huguang Huiguan is a assembly hall in the Yuzhong District of Chongqing, China, on the Yangtze River.\nIts Yuwang Temple was built during the Kangxi era (1661- 1722) and served migrants from Huguang (now Hunan and Hubei). Huguang Guild Hall was built around the temple in 1759, during the reign of the Qianlong Emperor in the Qing Dynasty. The present building was a reconstruction from 1846.",
+      "en": "Huguang Huiguan is a assembly hall in the Yuzhong District of Chongqing, China, on the Yangtze River.\nIts Yuwang Temple was built during the Kangxi era (1661- 1722) and served migrants from Huguang (now Hunan and Hubei). Huguang Guild Hall was built around the temple in 1759, during the reign of the Qianlong Emperor in the Qing Dynasty. The present building was a reconstruction from 1846.",
+      "zh": "重庆湖广会馆，位于重庆市渝中区朝天门街道长滨路芭蕉园巷1号，东水门长江边。是禹王宫、齐安公所、广东公所等清初古建筑群及仿古新建筑群的统称。重庆湖广会馆是目前已知的位于中国城市中心区最大的古会馆建筑群，内设重庆湖广填四川移民博物馆。2006年5月25日被列為第六批全國重點文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5605214,
+      "lng": 106.5827239
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Chongqing_Huguang_Huiguan_2014.04.21_13-14-42.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Huguang_Huiguan,_Chongqing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-baishatuo-yangtze-river-railway-bridge-4358532",
+    "source": "generated",
+    "title": {
+      "en": "Baishatuo Yangtze River Railway Bridge",
+      "fr": "Baishatuo Yangtze River Railway Bridge",
+      "zh": "白沙沱长江大桥"
+    },
+    "summary": {
+      "fr": "Ruines à Chongqing.",
+      "en": "The Baishatuo Yangtze River Railway Bridge is a truss bridge across the Yangtze River between the Jiangjin District and the Dadukou District of Chongqing, China.",
+      "zh": "白沙沱长江大桥位于重庆市大渡口区和江津区，是继武汉长江大桥之后的第二座长江大桥，也是重庆市的第一座长江大桥。这座桥于1955年开建，1959年完工。桥梁北接成渝铁路，南接川黔铁路。"
+    },
+    "longDescription": {
+      "fr": "The Baishatuo Yangtze River Railway Bridge is a truss bridge across the Yangtze River between the Jiangjin District and the Dadukou District of Chongqing, China.\nThe bridge carries two tracks of the Chongqing-Guiyang Railway. Completed in 1960, the bridge was the first bridge over the Yangtze River in Chongqing and only the second bridge along the main stretch of the river between Yibin and the river mouth in Shanghai. Only the Wuhan Yangtze River Bridge, completed in 1957, pre-dates the Baishatuo Railway Bridge.",
+      "en": "The Baishatuo Yangtze River Railway Bridge is a truss bridge across the Yangtze River between the Jiangjin District and the Dadukou District of Chongqing, China.\nThe bridge carries two tracks of the Chongqing-Guiyang Railway. Completed in 1960, the bridge was the first bridge over the Yangtze River in Chongqing and only the second bridge along the main stretch of the river between Yibin and the river mouth in Shanghai. Only the Wuhan Yangtze River Bridge, completed in 1957, pre-dates the Baishatuo Railway Bridge.",
+      "zh": "白沙沱长江大桥位于重庆市大渡口区和江津区，是继武汉长江大桥之后的第二座长江大桥，也是重庆市的第一座长江大桥。这座桥于1955年开建，1959年完工。桥梁北接成渝铁路，南接川黔铁路。2009年12月15日，大桥入选第二批重慶市文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.3529343,
+      "lng": 106.425433
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Ruines",
+      "en": "Ruins",
+      "zh": "遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Baishatuo_Yangtze_River_Railway_Bridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Baishatuo_Yangtze_River_Railway_Bridge",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-datianwan-stadium-418516",
+    "source": "generated",
+    "title": {
+      "en": "Datianwan Stadium",
+      "fr": "Datianwan Stadium",
+      "zh": "大田湾体育场"
+    },
+    "summary": {
+      "fr": "Bâtiment de Chongqing, à Chongqing.",
+      "en": "Datianwan Stadium is a multi-purpose stadium in Chongqing. Built in 1954 under the direction of He Long, Datianwan is the oldest multi-purpose stadium of its size in southwestern China.",
+      "zh": "大田湾体育场，或称为“大田湾体育馆”，位于重庆市渝中区大田湾地区。"
+    },
+    "longDescription": {
+      "fr": "Datianwan Stadium is a multi-purpose stadium in Chongqing. Built in 1954 under the direction of He Long, Datianwan is the oldest multi-purpose stadium of its size in southwestern China. It is currently used mostly for football matches. The stadium holds 32,000 people.",
+      "en": "Datianwan Stadium is a multi-purpose stadium in Chongqing. Built in 1954 under the direction of He Long, Datianwan is the oldest multi-purpose stadium of its size in southwestern China. It is currently used mostly for football matches. The stadium holds 32,000 people.",
+      "zh": "大田湾体育场，或称为“大田湾体育馆”，位于重庆市渝中区大田湾地区。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5571152,
+      "lng": 106.5410823
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Datianwan_Stadium_Dec_2024.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E6%B9%BE%E4%BD%93%E8%82%B2%E5%9C%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-science-and-technology-museum-9817953",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing Science and Technology Museum",
+      "fr": "Chongqing Science and Technology Museum",
+      "zh": "重庆科技馆"
+    },
+    "summary": {
+      "fr": "Musée à Chongqing.",
+      "en": "The Chongqing Science and Technology Museum is a science museum in the Jiangbei District of Chongqing, China.",
+      "zh": "重庆科技馆是位于中华人民共和国重庆市两江新区的一座大型科普教育活动场馆，于2009年9月9日建成开馆，是重庆市委、市政府确定的全市十大社会文化事业基础设施重点工程之一，现为国家AAAA级旅游景区。"
+    },
+    "longDescription": {
+      "fr": "The Chongqing Science and Technology Museum is a science museum in the Jiangbei District of Chongqing, China.\nThe ground-breaking ceremony for the museum was held on 7 January 2006 and construction started in October 2006. The museum was opened to the public on 9 September 2009. Guida Moseley Brown Architects were involved in the project.",
+      "en": "The Chongqing Science and Technology Museum is a science museum in the Jiangbei District of Chongqing, China.\nThe ground-breaking ceremony for the museum was held on 7 January 2006 and construction started in October 2006. The museum was opened to the public on 9 September 2009. Guida Moseley Brown Architects were involved in the project.",
+      "zh": "重庆科技馆是位于中华人民共和国重庆市两江新区的一座大型科普教育活动场馆，于2009年9月9日建成开馆，是重庆市委、市政府确定的全市十大社会文化事业基础设施重点工程之一，现为国家AAAA级旅游景区。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5738802,
+      "lng": 106.5739316
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CQ_Science_Museum.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chongqing_Science_and_Technology_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-eling-park-0086809",
+    "source": "generated",
+    "title": {
+      "en": "Eling Park",
+      "fr": "Eling Park",
+      "zh": "鹅岭公园"
+    },
+    "summary": {
+      "fr": "Parc à Chongqing.",
+      "en": "Eling Park is a park located on Changjiang Road in the Yuzhong District of Chongqing Municipality, People's Republic of China.",
+      "zh": "鹅岭公园位于重庆市渝中半岛狭长地带山岭上，为市区内最高峰，因地形如鹅头而得名。紧临佛图关公园。"
+    },
+    "longDescription": {
+      "fr": "Eling Park is a park located on Changjiang Road in the Yuzhong District of Chongqing Municipality, People's Republic of China. Eling Park is also known as 'courteous park' (宜园 Yí Yuán) and is home to special plant species as well as a newly built tower, the Liangjiang Pavilion, which provides a view of the entire city.\nEling Park is one of the key state parks of China and is noted as a national protected area of China.",
+      "en": "Eling Park is a park located on Changjiang Road in the Yuzhong District of Chongqing Municipality, People's Republic of China. Eling Park is also known as 'courteous park' (宜园 Yí Yuán) and is home to special plant species as well as a newly built tower, the Liangjiang Pavilion, which provides a view of the entire city.\nEling Park is one of the key state parks of China and is noted as a national protected area of China.",
+      "zh": "鹅岭公园位于重庆市渝中半岛狭长地带山岭上，为市区内最高峰，因地形如鹅头而得名。紧临佛图关公园。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.552498,
+      "lng": 106.5310422
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/K%C3%BCnstler_im_Eling_Park%2C_Chongqing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Eling_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-therese-of-lisieux-church-chongqing-1133697",
+    "source": "generated",
+    "title": {
+      "en": "St. Thérèse of Lisieux Church, Chongqing",
+      "fr": "Église Sainte-Thérèse-de-l'Enfant-Jésus de Chongqing",
+      "zh": "江北圣德肋撒堂"
+    },
+    "summary": {
+      "fr": "Église à Chongqing.",
+      "en": "St. Thérèse of Lisieux Church, Chongqing, also known as Jiangbei St. Thérèse Church, is a Catholic church located in Jiangbei District, Chongqing, southwestern China.",
+      "zh": "圣德肋撒堂是天主教重庆总教区的一座教堂，始建于1855年，現存教堂建於1928年，2008年重建。"
+    },
+    "longDescription": {
+      "fr": "St. Thérèse of Lisieux Church, Chongqing, also known as Jiangbei St. Thérèse Church, is a Catholic church located in Jiangbei District, Chongqing, southwestern China. Originally constructed in 1855, it underwent destruction and subsequent reconstruction multiple times during the Qing dynasty.",
+      "en": "St. Thérèse of Lisieux Church, Chongqing, also known as Jiangbei St. Thérèse Church, is a Catholic church located in Jiangbei District, Chongqing, southwestern China. Originally constructed in 1855, it underwent destruction and subsequent reconstruction multiple times during the Qing dynasty.",
+      "zh": "圣德肋撒堂是天主教重庆总教区的一座教堂，始建于1855年，現存教堂建於1928年，2008年重建。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5756,
+      "lng": 106.5734
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/JiangbeiChurch.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/St._Th%C3%A9r%C3%A8se_of_Lisieux_Church,_Chongqing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-luohan-temple-653217",
+    "source": "generated",
+    "title": {
+      "en": "Luohan Temple",
+      "fr": "Luohan Temple",
+      "zh": "罗汉寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Chongqing.",
+      "en": "Luohan Temple is a Buddhist temple located in Yuzhong District, Chongqing. It is the site of the Buddhist Association of Chongqing. The temple was used for Ning Hao's black comedy film Crazy Stone.",
+      "zh": "罗汉寺位于中华人民共和国重庆市渝中区民族路，是中国汉族地区佛教全国重点寺院之一。重庆市佛教协会设于此。现任方丈智丰法师。1962年2月18日列為重慶市第一批文物古蹟保護單位。"
+    },
+    "longDescription": {
+      "fr": "Luohan Temple is a Buddhist temple located in Yuzhong District, Chongqing. It is the site of the Buddhist Association of Chongqing. The temple was used for Ning Hao's black comedy film Crazy Stone.",
+      "en": "Luohan Temple is a Buddhist temple located in Yuzhong District, Chongqing. It is the site of the Buddhist Association of Chongqing. The temple was used for Ning Hao's black comedy film Crazy Stone.",
+      "zh": "罗汉寺位于中华人民共和国重庆市渝中区民族路，是中国汉族地区佛教全国重点寺院之一。重庆市佛教协会设于此。现任方丈智丰法师。1962年2月18日列為重慶市第一批文物古蹟保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.566135,
+      "lng": 106.5879
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Yu_Zhong_Arhat_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Luohan_Temple_(Chongqing)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-art-museum-5884867",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing Art Museum",
+      "fr": "Chongqing Art Museum",
+      "zh": "重庆美术馆"
+    },
+    "summary": {
+      "fr": "Musée à Chongqing.",
+      "en": "Chongqing Art Museum (also known as Chongqing Art Gallery or Chongqing Guotai Arts Center) is an art museum in Yuzhong District of Chongqing.",
+      "zh": "重庆美术馆位于中华人民共和国重庆市渝中区解放碑街道临江路1号国泰艺术中心5-6楼，是一座美术馆。"
+    },
+    "longDescription": {
+      "fr": "Chongqing Art Museum (also known as Chongqing Art Gallery or Chongqing Guotai Arts Center) is an art museum in Yuzhong District of Chongqing. Its main focus is on traditional Chinese painting, printmaking, and small sculptures.",
+      "en": "Chongqing Art Museum (also known as Chongqing Art Gallery or Chongqing Guotai Arts Center) is an art museum in Yuzhong District of Chongqing. Its main focus is on traditional Chinese painting, printmaking, and small sculptures.",
+      "zh": "重庆美术馆位于中华人民共和国重庆市渝中区解放碑街道临江路1号国泰艺术中心5-6楼，是一座美术馆。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5601517,
+      "lng": 106.5771086
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chongqing_Art_Museum_20150313.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chongqing_Art_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ciyun-temple-chongqing-5607715",
+    "source": "generated",
+    "title": {
+      "en": "Ciyun Temple (Chongqing)",
+      "fr": "Ciyun Temple (Chongqing)",
+      "zh": "慈云寺"
+    },
+    "summary": {
+      "fr": "Temple à Chongqing.",
+      "en": "Ciyun Temple is a Buddhist temple located at the foot of Mount Lion (狮子山) in Nan'an District, Chongqing.",
+      "zh": "慈云寺是中华人民共和国重庆市南岸区狮子山的一座汉传佛教临济宗寺院。"
+    },
+    "longDescription": {
+      "fr": "Ciyun Temple is a Buddhist temple located at the foot of Mount Lion (狮子山) in Nan'an District, Chongqing.",
+      "en": "Ciyun Temple is a Buddhist temple located at the foot of Mount Lion (狮子山) in Nan'an District, Chongqing.",
+      "zh": "慈云寺是中华人民共和国重庆市南岸区狮子山的一座汉传佛教临济宗寺院。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.56912,
+      "lng": 106.59093
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E6%85%88%E4%BA%91%E5%AF%BA%E6%AD%A3%E9%97%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Ciyun_Temple_(Chongqing)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-red-rock-village-museum-1627056",
+    "source": "generated",
+    "title": {
+      "en": "Red Rock Village Museum",
+      "fr": "Red Rock Village Museum",
+      "zh": "八路军重庆办事处旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Red Rock Village Museum or Hongyancun Museum is a museum in Yuzhong District, Chongqing, China. It was a diplomatic site for the Chinese Communist Party, led by Zhou Enlai during World War II.",
+      "zh": "八路军重庆办事处旧址位于中华人民共和国重庆市渝中区红岩村13号，一般以红岩村指代，是中共中央南方局和八路军重庆办事处所在地。现隶属红岩革命纪念馆。"
+    },
+    "longDescription": {
+      "fr": "Red Rock Village Museum or Hongyancun Museum is a museum in Yuzhong District, Chongqing, China. It was a diplomatic site for the Chinese Communist Party, led by Zhou Enlai during World War II.\nThe museum is the site where Mao Zedong signed the Double Tenth Agreement for peace between the Communist Party and the rival Kuomintang on 10 October 1945.",
+      "en": "Red Rock Village Museum or Hongyancun Museum is a museum in Yuzhong District, Chongqing, China. It was a diplomatic site for the Chinese Communist Party, led by Zhou Enlai during World War II.\nThe museum is the site where Mao Zedong signed the Double Tenth Agreement for peace between the Communist Party and the rival Kuomintang on 10 October 1945.",
+      "zh": "八路军重庆办事处旧址位于中华人民共和国重庆市渝中区红岩村13号，一般以红岩村指代，是中共中央南方局和八路军重庆办事处所在地。现隶属红岩革命纪念馆。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.55463,
+      "lng": 106.49321
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E7%BA%A2%E5%B2%A9-%E7%BA%A2%E5%B2%A9%E6%9D%91-%E4%B8%AD%E5%85%B1%E5%8D%97%E6%96%B9%E5%B1%80%E5%8A%9E%E4%BA%8B%E5%A4%84_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Red_Rock_Village_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-happy-valley-chongqing-6810533",
+    "source": "generated",
+    "title": {
+      "en": "Happy Valley Chongqing",
+      "fr": "Happy Valley Chongqing",
+      "zh": "重庆欢乐谷"
+    },
+    "summary": {
+      "fr": "Parc d'attractions à Chongqing.",
+      "en": "Happy Valley Chongqing is a theme park in Yubei District, Chongqing, China. Opened on 8 July 2017, it is the seventh installation of the Happy Valley theme park chain.",
+      "zh": "欢乐谷的分店"
+    },
+    "longDescription": {
+      "fr": "Happy Valley Chongqing is a theme park in Yubei District, Chongqing, China. Opened on 8 July 2017, it is the seventh installation of the Happy Valley theme park chain.",
+      "en": "Happy Valley Chongqing is a theme park in Yubei District, Chongqing, China. Opened on 8 July 2017, it is the seventh installation of the Happy Valley theme park chain.",
+      "zh": "Happy Valley Chongqing (simplified Chinese: 重庆欢乐谷; traditional Chinese: 重慶歡樂谷; pinyin: Chóngqìng Huānlè Gǔ) is a theme park in Yubei District, Chongqing, China. Opened on 8 July 2017, it is the seventh installation of the Happy Valley theme park chain."
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.6718845,
+      "lng": 106.5132886
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc d'attractions",
+      "en": "Theme park",
+      "zh": "主题公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 62,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/en/b/bd/HappyValley.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Happy_Valley_Chongqing",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-national-political-council-5053754",
+    "source": "generated",
+    "title": {
+      "en": "Former National Political Council",
+      "fr": "Former National Political Council",
+      "zh": "国民参政会旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Chongqing.",
+      "en": "Historic building in Chongqing.",
+      "zh": "國民參政會舊址位於重慶市渝中区解放碑街道中華路174號，文物遺址年代為1938-1946年，1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "國民參政會舊址位於重慶市渝中区解放碑街道中華路174號，文物遺址年代為1938-1946年，1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日公佈為第七批全國重點文物保護單位。",
+      "en": "國民參政會舊址位於重慶市渝中区解放碑街道中華路174號，文物遺址年代為1938-1946年，1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日公佈為第七批全國重點文物保護單位。",
+      "zh": "國民參政會舊址位於重慶市渝中区解放碑街道中華路174號，文物遺址年代為1938-1946年，1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日公佈為第七批全國重點文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "渝中区",
+      "en": "渝中区",
+      "zh": "渝中区"
+    },
+    "coordinates": {
+      "lat": 29.5599681,
+      "lng": 106.5712997
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%E5%9B%BD%E6%B0%91%E5%8F%82%E6%94%BF%E4%BC%9A%E6%97%A7%E5%9D%80%E7%85%A7%E7%89%87.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E5%8F%83%E6%94%BF%E6%9C%83%E8%88%8A%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hong-en-temple-forest-park-0130442",
+    "source": "generated",
+    "title": {
+      "en": "Hong'en Temple Forest Park",
+      "fr": "Hong'en Temple Forest Park",
+      "zh": "鸿恩寺森林公园"
+    },
+    "summary": {
+      "fr": "Parc à Chongqing.",
+      "en": "Park in Chongqing.",
+      "zh": "鸿恩寺森林公园是中华人民共和国重庆市两江新区的一座城市公园，坐落于龙脊山上，于2009年5月1日开放。公园占地1100亩。龙脊山顶建有七层仿古建筑鸿恩阁。"
+    },
+    "longDescription": {
+      "fr": "鸿恩寺森林公园是中华人民共和国重庆市两江新区的一座城市公园，坐落于龙脊山上，于2009年5月1日开放。公园占地1100亩。龙脊山顶建有七层仿古建筑鸿恩阁。",
+      "en": "鸿恩寺森林公园是中华人民共和国重庆市两江新区的一座城市公园，坐落于龙脊山上，于2009年5月1日开放。公园占地1100亩。龙脊山顶建有七层仿古建筑鸿恩阁。",
+      "zh": "鸿恩寺森林公园是中华人民共和国重庆市两江新区的一座城市公园，坐落于龙脊山上，于2009年5月1日开放。公园占地1100亩。龙脊山顶建有七层仿古建筑鸿恩阁。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.572748,
+      "lng": 106.5041472
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hong%27en_Pavillion_at_night%2C_Jiangbei%2C_Chongqing_on_July_2020-cropped.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%B8%BF%E6%81%A9%E5%AF%BA%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-city-walls-7038861",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing city walls",
+      "fr": "Remparts de Chongqing",
+      "zh": "重庆城墙"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "重庆城墙是位于重庆市渝中区渝中半岛上的城墙，始建于春秋战国时期张仪所筑江州城，后经三国李严、南宋彭大雅、明朝戴鼎三次大建，清朝亦有多次补筑，但变化不大。"
+    },
+    "longDescription": {
+      "fr": "重庆城墙是位于重庆市渝中区渝中半岛上的城墙，始建于春秋战国时期张仪所筑江州城，后经三国李严、南宋彭大雅、明朝戴鼎三次大建，清朝亦有多次补筑，但变化不大。重庆城墙依山而建，利用了江岸边高十余米甚至几十米的悬崖峭壁或陡坡，墙体与山体多连为一体。明朝城墙有17门，包含9座开门、8座闭门（修建时有楼无门或有门但被完全堵塞的门），全长8720米，但半数于民国时期从1922年起因交通需要被拆毁，现存开门3座、闭门1座、城墙4364米和清朝炮台1座。\n1987年城墙的东水门、通远门段被列入四川省重庆市级重庆市文物保护单位初定名单，1992年被正式列为重庆市文物保护单位；重庆市直辖后，于2000年再次被列为省级重庆市文物保护单位，2013年作为重庆古城墙的一部分列入中国第七批全国重点文物保护单位，2019年城墙太平门至人和门段城垣也被列入重庆市文物保护单位，现还设有重庆古城墙遗址传统风貌带。",
+      "en": "重庆城墙是位于重庆市渝中区渝中半岛上的城墙，始建于春秋战国时期张仪所筑江州城，后经三国李严、南宋彭大雅、明朝戴鼎三次大建，清朝亦有多次补筑，但变化不大。重庆城墙依山而建，利用了江岸边高十余米甚至几十米的悬崖峭壁或陡坡，墙体与山体多连为一体。明朝城墙有17门，包含9座开门、8座闭门（修建时有楼无门或有门但被完全堵塞的门），全长8720米，但半数于民国时期从1922年起因交通需要被拆毁，现存开门3座、闭门1座、城墙4364米和清朝炮台1座。\n1987年城墙的东水门、通远门段被列入四川省重庆市级重庆市文物保护单位初定名单，1992年被正式列为重庆市文物保护单位；重庆市直辖后，于2000年再次被列为省级重庆市文物保护单位，2013年作为重庆古城墙的一部分列入中国第七批全国重点文物保护单位，2019年城墙太平门至人和门段城垣也被列入重庆市文物保护单位，现还设有重庆古城墙遗址传统风貌带。",
+      "zh": "重庆城墙是位于重庆市渝中区渝中半岛上的城墙，始建于春秋战国时期张仪所筑江州城，后经三国李严、南宋彭大雅、明朝戴鼎三次大建，清朝亦有多次补筑，但变化不大。重庆城墙依山而建，利用了江岸边高十余米甚至几十米的悬崖峭壁或陡坡，墙体与山体多连为一体。明朝城墙有17门，包含9座开门、8座闭门（修建时有楼无门或有门但被完全堵塞的门），全长8720米，但半数于民国时期从1922年起因交通需要被拆毁，现存开门3座、闭门1座、城墙4364米和清朝炮台1座。\n1987年城墙的东水门、通远门段被列入四川省重庆市级重庆市文物保护单位初定名单，1992年被正式列为重庆市文物保护单位；重庆市直辖后，于2000年再次被列为省级重庆市文物保护单位，2013年作为重庆…"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.558937719,
+      "lng": 106.564558641
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Chongqing_Dongshuimen_Chengqiang_2014.04.21_13-00-49.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%87%8D%E5%BA%86%E5%9F%8E%E5%A2%99",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-roosevelt-library-2883805",
+    "source": "generated",
+    "title": {
+      "en": "Former Roosevelt Library",
+      "fr": "Former Roosevelt Library",
+      "zh": "罗斯福图书馆旧址"
+    },
+    "summary": {
+      "fr": "Édifice historique à Chongqing.",
+      "en": "Historic building in Chongqing.",
+      "zh": "罗斯福图书馆旧址位於中華人民共和國重慶市渝中區，是中華民國大陸時期的国立中央图书馆以及国立罗斯福图书馆的旧址，建成于1941年，2017年列入中国20世纪建筑遗产名录，2019年公布为第八批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "罗斯福图书馆旧址位於中華人民共和國重慶市渝中區，是中華民國大陸時期的国立中央图书馆以及国立罗斯福图书馆的旧址，建成于1941年，2017年列入中国20世纪建筑遗产名录，2019年公布为第八批全国重点文物保护单位。\n国立罗斯福图书馆是国民政府于1947年为纪念第32任美国总统富兰克林·罗斯福而成立的公共图书馆，是当时的五所国立图书馆之一，也是中国历史上迄今唯一一座以外国总统名字命名的图书馆，是今重庆图书馆之前身。",
+      "en": "罗斯福图书馆旧址位於中華人民共和國重慶市渝中區，是中華民國大陸時期的国立中央图书馆以及国立罗斯福图书馆的旧址，建成于1941年，2017年列入中国20世纪建筑遗产名录，2019年公布为第八批全国重点文物保护单位。\n国立罗斯福图书馆是国民政府于1947年为纪念第32任美国总统富兰克林·罗斯福而成立的公共图书馆，是当时的五所国立图书馆之一，也是中国历史上迄今唯一一座以外国总统名字命名的图书馆，是今重庆图书馆之前身。",
+      "zh": "罗斯福图书馆旧址位於中華人民共和國重慶市渝中區，是中華民國大陸時期的国立中央图书馆以及国立罗斯福图书馆的旧址，建成于1941年，2017年列入中国20世纪建筑遗产名录，2019年公布为第八批全国重点文物保护单位。\n国立罗斯福图书馆是国民政府于1947年为纪念第32任美国总统富兰克林·罗斯福而成立的公共图书馆，是当时的五所国立图书馆之一，也是中国历史上迄今唯一一座以外国总统名字命名的图书馆，是今重庆图书馆之前身。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5544191,
+      "lng": 106.5427494
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Ambassador_Burns_and_Library_President_Tan_Bisheng_at_Roosevelt_Library_in_Chongqing.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%BE%85%E6%96%AF%E7%A6%8F%E5%9C%96%E6%9B%B8%E9%A4%A8%E8%88%8A%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-south-mountain-botanical-garden-8418712",
+    "source": "generated",
+    "title": {
+      "en": "South Mountain Botanical Garden",
+      "fr": "South Mountain Botanical Garden",
+      "zh": "南山植物园"
+    },
+    "summary": {
+      "fr": "Jardin à Chongqing.",
+      "en": "South Mountain Botanical Garden is the largest botanical garden in Chongqing. It is a major urban park of central Chongqing, and it is one of the 8 major civil projects of Chongqing Municipal.",
+      "zh": "重庆的植物园"
+    },
+    "longDescription": {
+      "fr": "South Mountain Botanical Garden is the largest botanical garden in Chongqing. It is a major urban park of central Chongqing, and it is one of the 8 major civil projects of Chongqing Municipal.\nIt is located on Tongluo Mountain, an anticline range in southeastern edge of central Chongqing area.",
+      "en": "South Mountain Botanical Garden is the largest botanical garden in Chongqing. It is a major urban park of central Chongqing, and it is one of the 8 major civil projects of Chongqing Municipal.\nIt is located on Tongluo Mountain, an anticline range in southeastern edge of central Chongqing area.",
+      "zh": "South Mountain Botanical Garden (Chinese: 南山植物园) is the largest botanical garden in Chongqing. It is a major urban park of central Chongqing, and it is one of the 8 major civil projects of Chongqing Municipal.\nIt is located on Tongluo Mountain, an anticline range in southeastern edge of central Chongqing area."
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.5553,
+      "lng": 106.631
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Jardin",
+      "en": "Garden",
+      "zh": "园林"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BonsaiGardenNanshan.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:BonsaiGardenNanshan.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-guiyuan-1111399",
+    "source": "generated",
+    "title": {
+      "en": "Guiyuan",
+      "fr": "Guiyuan",
+      "zh": "桂园"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "桂园位于中华人民共和国重庆市渝中区中山四路65号，是原中华民国国军上将张治中的公馆，因院内有两株桂树而得名。"
+    },
+    "longDescription": {
+      "fr": "桂园位于中华人民共和国重庆市渝中区中山四路65号，是原中华民国国军上将张治中的公馆，因院内有两株桂树而得名。1945年8月重庆谈判期间，桂园成为毛泽东与周恩来等人代表中国共产党同国民政府代表进行谈判和签订《政府与中共代表会谈纪要》（即双十协定）的地点。现为红岩革命纪念馆桂园展览室。",
+      "en": "桂园位于中华人民共和国重庆市渝中区中山四路65号，是原中华民国国军上将张治中的公馆，因院内有两株桂树而得名。1945年8月重庆谈判期间，桂园成为毛泽东与周恩来等人代表中国共产党同国民政府代表进行谈判和签订《政府与中共代表会谈纪要》（即双十协定）的地点。现为红岩革命纪念馆桂园展览室。",
+      "zh": "桂园位于中华人民共和国重庆市渝中区中山四路65号，是原中华民国国军上将张治中的公馆，因院内有两株桂树而得名。1945年8月重庆谈判期间，桂园成为毛泽东与周恩来等人代表中国共产党同国民政府代表进行谈判和签订《政府与中共代表会谈纪要》（即双十协定）的地点。现为红岩革命纪念馆桂园展览室。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.565763255,
+      "lng": 106.54326882
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Guiyuan_Entrance.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%A1%82%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-sites-of-the-war-of-resistance-at-huangshan-chon-9851354",
+    "source": "generated",
+    "title": {
+      "en": "Sites of the War of Resistance at Huangshan, Chongqing",
+      "fr": "Sites of the War of Resistance at Huangshan, Chongqing",
+      "zh": "重庆黄山抗战旧址群"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "重庆黄山抗战旧址群位于中国重庆市南岸区南山公园路30号，是抗日战争期间中华民国重要政治人物及相关机构在陪都重庆留下的遗迹，包括云岫楼、松厅、孔园、草亭、莲青楼、云峰楼、松籁阁、黄山小学、周至柔旧居、侍从室、侍卫室、防空洞…"
+    },
+    "longDescription": {
+      "fr": "重庆黄山抗战旧址群位于中国重庆市南岸区南山公园路30号，是抗日战争期间中华民国重要政治人物及相关机构在陪都重庆留下的遗迹，包括云岫楼、松厅、孔园、草亭、莲青楼、云峰楼、松籁阁、黄山小学、周至柔旧居、侍从室、侍卫室、防空洞、望江亭、发电房、炮台山15處遺跡。\n1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。",
+      "en": "重庆黄山抗战旧址群位于中国重庆市南岸区南山公园路30号，是抗日战争期间中华民国重要政治人物及相关机构在陪都重庆留下的遗迹，包括云岫楼、松厅、孔园、草亭、莲青楼、云峰楼、松籁阁、黄山小学、周至柔旧居、侍从室、侍卫室、防空洞、望江亭、发电房、炮台山15處遺跡。\n1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。",
+      "zh": "重庆黄山抗战旧址群位于中国重庆市南岸区南山公园路30号，是抗日战争期间中华民国重要政治人物及相关机构在陪都重庆留下的遗迹，包括云岫楼、松厅、孔园、草亭、莲青楼、云峰楼、松籁阁、黄山小学、周至柔旧居、侍从室、侍卫室、防空洞、望江亭、发电房、炮台山15處遺跡。\n1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.571768888,
+      "lng": 106.617075
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%E9%87%8D%E5%BA%86%E9%BB%84%E5%B1%B1%E6%8A%97%E6%88%98%E6%97%A7%E5%9D%80%E7%BE%A4%E4%BA%91%E5%B2%AB%E6%A5%BC%E7%85%A7%E7%89%87.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%87%8D%E5%BA%86%E9%BB%84%E5%B1%B1%E6%8A%97%E6%88%98%E6%97%A7%E5%9D%80%E7%BE%A4",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-french-navy-barracks-chongqing-1051694",
+    "source": "generated",
+    "title": {
+      "en": "Former site of French Navy Barracks (Chongqing)",
+      "fr": "Former site of French Navy Barracks (Chongqing)",
+      "zh": "法國水師兵營舊址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "法國水師兵營舊址位於重慶市南岸區彈子石千泰巷142號。"
+    },
+    "longDescription": {
+      "fr": "法國水師兵營舊址位於重慶市南岸區彈子石千泰巷142號。",
+      "en": "法國水師兵營舊址位於重慶市南岸區彈子石千泰巷142號。",
+      "zh": "法國水師兵營舊址位於重慶市南岸區彈子石千泰巷142號。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.58209,
+      "lng": 106.58064
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/%E6%B3%95%E5%9B%BD%E6%B0%B4%E5%B8%88%E5%85%B5%E8%90%A5%E6%97%A7%E5%9D%80%E7%85%A7%E7%89%87.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E6%B0%B4%E5%B8%AB%E5%85%B5%E7%87%9F%E8%88%8A%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-former-headquarter-of-china-defense-leag-5942304",
+    "source": "generated",
+    "title": {
+      "en": "Site of former headquarter of China Defense League",
+      "fr": "Site of former headquarter of China Defense League",
+      "zh": "保卫中国同盟总部旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "保卫中国同盟总部旧址（重慶宋慶齡舊居）位于重庆市渝中区两路口新村5号，是宋庆龄于抗日战争期间在重庆生活与工作的居所，也是宋庆龄等创建的抗日组织保卫中国同盟中央委员会的旧址。"
+    },
+    "longDescription": {
+      "fr": "保卫中国同盟总部旧址（重慶宋慶齡舊居）位于重庆市渝中区两路口新村5号，是宋庆龄于抗日战争期间在重庆生活与工作的居所，也是宋庆龄等创建的抗日组织保卫中国同盟中央委员会的旧址。1987年1月23日列為重慶市第二批市級文物保護單位初定名單。1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。",
+      "en": "保卫中国同盟总部旧址（重慶宋慶齡舊居）位于重庆市渝中区两路口新村5号，是宋庆龄于抗日战争期间在重庆生活与工作的居所，也是宋庆龄等创建的抗日组织保卫中国同盟中央委员会的旧址。1987年1月23日列為重慶市第二批市級文物保護單位初定名單。1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。",
+      "zh": "保卫中国同盟总部旧址（重慶宋慶齡舊居）位于重庆市渝中区两路口新村5号，是宋庆龄于抗日战争期间在重庆生活与工作的居所，也是宋庆龄等创建的抗日组织保卫中国同盟中央委员会的旧址。1987年1月23日列為重慶市第二批市級文物保護單位初定名單。1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.556940514,
+      "lng": 106.545221058
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Chongqing_Baowei_Zhongguo_Tongmeng_Zongbu_Jiuzhi_2014.04.21_10-07-53.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BF%9D%E5%8D%AB%E4%B8%AD%E5%9B%BD%E5%90%8C%E7%9B%9F%E6%80%BB%E9%83%A8%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-guomin-zhengfu-lifayuan-sifayuan-mengz-6963742",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing Guomin Zhengfu Lifayuan Sifayuan Mengzang Weiyuanhui Jiuzhi",
+      "fr": "Chongqing Guomin Zhengfu Lifayuan Sifayuan Mengzang Weiyuanhui Jiuzhi",
+      "zh": "国民政府立法院、司法院及蒙藏委员会旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "国民政府立法院、司法院及蒙藏委员会旧址位于中国重庆市渝中区七星岗街道中山一路312号（重庆市中山医院门诊部），抗戰期间國民政府遷都重慶时立法院、司法院及蒙藏委員會在此办公，2013年3月5日列為第七批全國重點文物保護單位…"
+    },
+    "longDescription": {
+      "fr": "国民政府立法院、司法院及蒙藏委员会旧址位于中国重庆市渝中区七星岗街道中山一路312号（重庆市中山医院门诊部），抗戰期间國民政府遷都重慶时立法院、司法院及蒙藏委員會在此办公，2013年3月5日列為第七批全國重點文物保護單位。\n1935年，自贡人李义铭兄弟在观音岩修建了私立义林医院。1937年11月，國民政府迁都重庆，立法院、司法院、蒙藏委员会、内政部等机构及重庆市卫戍警备司令部先后征用义林医院办公。抗战胜利后，大楼又退还给医院。",
+      "en": "国民政府立法院、司法院及蒙藏委员会旧址位于中国重庆市渝中区七星岗街道中山一路312号（重庆市中山医院门诊部），抗戰期间國民政府遷都重慶时立法院、司法院及蒙藏委員會在此办公，2013年3月5日列為第七批全國重點文物保護單位。\n1935年，自贡人李义铭兄弟在观音岩修建了私立义林医院。1937年11月，國民政府迁都重庆，立法院、司法院、蒙藏委员会、内政部等机构及重庆市卫戍警备司令部先后征用义林医院办公。抗战胜利后，大楼又退还给医院。",
+      "zh": "国民政府立法院、司法院及蒙藏委员会旧址位于中国重庆市渝中区七星岗街道中山一路312号（重庆市中山医院门诊部），抗戰期间國民政府遷都重慶时立法院、司法院及蒙藏委員會在此办公，2013年3月5日列為第七批全國重點文物保護單位。\n1935年，自贡人李义铭兄弟在观音岩修建了私立义林医院。1937年11月，國民政府迁都重庆，立法院、司法院、蒙藏委员会、内政部等机构及重庆市卫戍警备司令部先后征用义林医院办公。抗战胜利后，大楼又退还给医院。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.558875188,
+      "lng": 106.555513848
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Chongqing_Guomin_Zhengfu_Lifayuan_Sifayuan_Mengzang_Weiyuanhui_Jiuzhi_2014.04.21_16-23-40.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E6%B0%91%E6%94%BF%E5%BA%9C%E7%AB%8B%E6%B3%95%E9%99%A2%E3%80%81%E5%8F%B8%E6%B3%95%E9%99%A2%E5%8F%8A%E8%92%99%E8%97%8F%E5%A7%94%E5%91%98%E4%BC%9A%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chuankang-pingmin-shangye-yinhang-jiuzhi-7149551",
+    "source": "generated",
+    "title": {
+      "en": "Chuankang Pingmin Shangye Yinhang Jiuzhi",
+      "fr": "Chuankang Pingmin Shangye Yinhang Jiuzhi",
+      "zh": "川康平民商业银行旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "川康平民商业银行旧址位于中国重庆市渝中区朝天门街道打铜街16号，原为川康平民商业银行所在地，现为邮政局所使用。2013年作为“重庆抗战金融机构旧址群”之一被列为第七批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "川康平民商业银行旧址位于中国重庆市渝中区朝天门街道打铜街16号，原为川康平民商业银行所在地，现为邮政局所使用。2013年作为“重庆抗战金融机构旧址群”之一被列为第七批全国重点文物保护单位。\n川康平民商业银行1937年9月由川康殖业银行、重庆平民银行和四川商业银行合并而来。\n抗战时期这里保存了从北京故宫辗转而来的约9000余箱国宝文物中的一部分，直至抗战胜利。",
+      "en": "川康平民商业银行旧址位于中国重庆市渝中区朝天门街道打铜街16号，原为川康平民商业银行所在地，现为邮政局所使用。2013年作为“重庆抗战金融机构旧址群”之一被列为第七批全国重点文物保护单位。\n川康平民商业银行1937年9月由川康殖业银行、重庆平民银行和四川商业银行合并而来。\n抗战时期这里保存了从北京故宫辗转而来的约9000余箱国宝文物中的一部分，直至抗战胜利。",
+      "zh": "川康平民商业银行旧址位于中国重庆市渝中区朝天门街道打铜街16号，原为川康平民商业银行所在地，现为邮政局所使用。2013年作为“重庆抗战金融机构旧址群”之一被列为第七批全国重点文物保护单位。\n川康平民商业银行1937年9月由川康殖业银行、重庆平民银行和四川商业银行合并而来。\n抗战时期这里保存了从北京故宫辗转而来的约9000余箱国宝文物中的一部分，直至抗战胜利。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.56277778,
+      "lng": 106.58055556
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Chongqing_Chuankang_Pingmin_Shangye_Yinhang_Jiuzhi_2014.04.21_12-19-03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B7%9D%E5%BA%B7%E5%B9%B3%E6%B0%91%E5%95%86%E4%B8%9A%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-jiaotong-yinhang-jiuzhi-7156504",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing Jiaotong Yinhang Jiuzhi",
+      "fr": "Chongqing Jiaotong Yinhang Jiuzhi",
+      "zh": "交通银行旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "交通银行旧址位于中国重庆市渝中区朝天门街道打铜街14号，原为交通银行所在地，现为中国建设银行使用。 1992年3月19日列為重慶市第二批市級文物保護單位，2000年9月7日列為第一批重慶市文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "交通银行旧址位于中国重庆市渝中区朝天门街道打铜街14号，原为交通银行所在地，现为中国建设银行使用。\n1992年3月19日列為重慶市第二批市級文物保護單位，2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。",
+      "en": "交通银行旧址位于中国重庆市渝中区朝天门街道打铜街14号，原为交通银行所在地，现为中国建设银行使用。\n1992年3月19日列為重慶市第二批市級文物保護單位，2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。",
+      "zh": "交通银行旧址位于中国重庆市渝中区朝天门街道打铜街14号，原为交通银行所在地，现为中国建设银行使用。\n1992年3月19日列為重慶市第二批市級文物保護單位，2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.562728055,
+      "lng": 106.580848055
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Chongqing_Jiaotong_Yinhang_Jiuzhi_2014.04.21_12-18-03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BA%A4%E9%80%9A%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%80_(%E9%87%8D%E5%BA%86)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-juxingcheng-bank-9798417",
+    "source": "generated",
+    "title": {
+      "en": "Former site of Juxingcheng Bank",
+      "fr": "Former site of Juxingcheng Bank",
+      "zh": "聚兴诚银行旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "聚兴诚银行旧址位于中国重庆市渝中区解放东路（望龙门）112号，原为聚兴诚银行总行所在地，2003年被列为渝中区文物保护单位，2009年以“国民政府外交部旧址”之名被列为重庆市文物保护单位，2013年作为“重庆抗战金融机构…"
+    },
+    "longDescription": {
+      "fr": "聚兴诚银行旧址位于中国重庆市渝中区解放东路（望龙门）112号，原为聚兴诚银行总行所在地，2003年被列为渝中区文物保护单位，2009年以“国民政府外交部旧址”之名被列为重庆市文物保护单位，2013年作为“重庆抗战金融机构旧址群”之一被列为第七批全国重点文物保护单位。\n聚兴诚银行是中国近代有影响力的民营商业银行之一，鼎盛时期曾在全国开设了32家分支机构，1951年11月实现公私合营。聚兴诚银行旧址是一栋四层楼的西式建筑，具有上个世纪初盛行的折衷主义风格，现为市农联家电市场有限责任公司的办公地。",
+      "en": "聚兴诚银行旧址位于中国重庆市渝中区解放东路（望龙门）112号，原为聚兴诚银行总行所在地，2003年被列为渝中区文物保护单位，2009年以“国民政府外交部旧址”之名被列为重庆市文物保护单位，2013年作为“重庆抗战金融机构旧址群”之一被列为第七批全国重点文物保护单位。\n聚兴诚银行是中国近代有影响力的民营商业银行之一，鼎盛时期曾在全国开设了32家分支机构，1951年11月实现公私合营。聚兴诚银行旧址是一栋四层楼的西式建筑，具有上个世纪初盛行的折衷主义风格，现为市农联家电市场有限责任公司的办公地。",
+      "zh": "聚兴诚银行旧址位于中国重庆市渝中区解放东路（望龙门）112号，原为聚兴诚银行总行所在地，2003年被列为渝中区文物保护单位，2009年以“国民政府外交部旧址”之名被列为重庆市文物保护单位，2013年作为“重庆抗战金融机构旧址群”之一被列为第七批全国重点文物保护单位。\n聚兴诚银行是中国近代有影响力的民营商业银行之一，鼎盛时期曾在全国开设了32家分支机构，1951年11月实现公私合营。聚兴诚银行旧址是一栋四层楼的西式建筑，具有上个世纪初盛行的折衷主义风格，现为市农联家电市场有限责任公司的办公地。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.558786111,
+      "lng": 106.580198055
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Chongqing_Juxingcheng_Yinhang_Jiuzhi_2014.04.21_14-17-52.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%81%9A%E5%85%B4%E8%AF%9A%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-sino-uk-liaison-office-in-chongqing-1051561",
+    "source": "generated",
+    "title": {
+      "en": "Former Sino-UK liaison office in Chongqing",
+      "fr": "Former Sino-UK liaison office in Chongqing",
+      "zh": "中英聯絡處舊址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "中英聯絡處舊址，原為天主教真原堂，位於重慶市渝中區五四路與臨江支路交接處（蹇家橋）。由川東宗座代牧區（今重慶總教區）主教府於道光二十四年（1844年）建立，作為川東教會的主教座堂。"
+    },
+    "longDescription": {
+      "fr": "中英聯絡處舊址，原為天主教真原堂，位於重慶市渝中區五四路與臨江支路交接處（蹇家橋）。由川東宗座代牧區（今重慶總教區）主教府於道光二十四年（1844年）建立，作為川東教會的主教座堂。\n2009年12月15日列為第二批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。",
+      "en": "中英聯絡處舊址，原為天主教真原堂，位於重慶市渝中區五四路與臨江支路交接處（蹇家橋）。由川東宗座代牧區（今重慶總教區）主教府於道光二十四年（1844年）建立，作為川東教會的主教座堂。\n2009年12月15日列為第二批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。",
+      "zh": "中英聯絡處舊址，原為天主教真原堂，位於重慶市渝中區五四路與臨江支路交接處（蹇家橋）。由川東宗座代牧區（今重慶總教區）主教府於道光二十四年（1844年）建立，作為川東教會的主教座堂。\n2009年12月15日列為第二批重慶市文物保護單位。2013年3月5日列為第七批全國重點文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.56264,
+      "lng": 106.57208
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%E4%B8%AD%E8%8B%B1%E8%81%94%E7%BB%9C%E5%A4%84%E6%97%A7%E5%9D%80%E7%85%A7%E7%89%87.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8B%B1%E8%81%AF%E7%B5%A1%E8%99%95%E8%88%8A%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-sites-of-the-diplomatic-institutions-of-t-9851418",
+    "source": "generated",
+    "title": {
+      "en": "Former sites of the diplomatic institutions of the Allies in Chongqing",
+      "fr": "Former sites of the diplomatic institutions of the Allies in Chongqing",
+      "zh": "同盟国驻渝外交机构旧址群"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "同盟国驻渝外交机构旧址群位于中国重庆市南岸区和渝中区、南岸区，是抗日战争期间同盟国驻陪都重庆的外交机构留下的13處遗迹，包括苏联大使馆旧址、南山36号苏联大使馆旧址、苏联大使馆武官处旧址、美国大使馆海军武官处旧址、美军招…"
+    },
+    "longDescription": {
+      "fr": "同盟国驻渝外交机构旧址群位于中国重庆市南岸区和渝中区、南岸区，是抗日战争期间同盟国驻陪都重庆的外交机构留下的13處遗迹，包括苏联大使馆旧址、南山36号苏联大使馆旧址、苏联大使馆武官处旧址、美国大使馆海军武官处旧址、美军招待所旧址、英国大使馆旧址、中英联络处旧址、法国领事馆旧址、法国大使馆旧址、法国水师兵营旧址、印度专员公署旧址、澳大利亚公使馆旧址、土耳其公使馆旧址，2013年3月5日列為第七批全國重點文物保護單位。\n在抗日战争初期，一些外国使馆就派代办及秘书等赴中国的战时首都重庆寻觅馆址。1938年苏联新任驻华大使奥莱斯基等在1月23日向国民政府主席林森递交国书，这是第一次抵达重庆和呈递国书的外国使节团。",
+      "en": "同盟国驻渝外交机构旧址群位于中国重庆市南岸区和渝中区、南岸区，是抗日战争期间同盟国驻陪都重庆的外交机构留下的13處遗迹，包括苏联大使馆旧址、南山36号苏联大使馆旧址、苏联大使馆武官处旧址、美国大使馆海军武官处旧址、美军招待所旧址、英国大使馆旧址、中英联络处旧址、法国领事馆旧址、法国大使馆旧址、法国水师兵营旧址、印度专员公署旧址、澳大利亚公使馆旧址、土耳其公使馆旧址，2013年3月5日列為第七批全國重點文物保護單位。\n在抗日战争初期，一些外国使馆就派代办及秘书等赴中国的战时首都重庆寻觅馆址。1938年苏联新任驻华大使奥莱斯基等在1月23日向国民政府主席林森递交国书，这是第一次抵达重庆和呈递国书的外国使节团。",
+      "zh": "同盟国驻渝外交机构旧址群位于中国重庆市南岸区和渝中区、南岸区，是抗日战争期间同盟国驻陪都重庆的外交机构留下的13處遗迹，包括苏联大使馆旧址、南山36号苏联大使馆旧址、苏联大使馆武官处旧址、美国大使馆海军武官处旧址、美军招待所旧址、英国大使馆旧址、中英联络处旧址、法国领事馆旧址、法国大使馆旧址、法国水师兵营旧址、印度专员公署旧址、澳大利亚公使馆旧址、土耳其公使馆旧址，2013年3月5日列為第七批全國重點文物保護單位。\n在抗日战争初期，一些外国使馆就派代办及秘书等赴中国的战时首都重庆寻觅馆址。1938年苏联新任驻华大使奥莱斯基等在1月23日向国民政府主席林森递交国书，这是第一次抵达重庆和呈递国书的外国使节团。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.551667,
+      "lng": 106.532514
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E5%8D%97%E5%B1%B1%E8%8B%8F%E8%81%94%E5%A4%A7%E4%BD%BF%E9%A6%86%E6%97%A7%E5%9D%80%E7%85%A7%E7%89%87.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9B%BD%E9%A9%BB%E6%B8%9D%E5%A4%96%E4%BA%A4%E6%9C%BA%E6%9E%84%E6%97%A7%E5%9D%80%E7%BE%A4",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-baolun-temple-7023901",
+    "source": "generated",
+    "title": {
+      "en": "Baolun Temple",
+      "fr": "Baolun Temple",
+      "zh": "宝轮寺"
+    },
+    "summary": {
+      "fr": "Temple à Chongqing.",
+      "en": "Temple in Chongqing.",
+      "zh": "宝轮寺，曾名白岩寺、白崖寺、龙隐寺，位于重庆沙坪坝区磁器口古镇，坐落於嘉陵江畔、白崖山（也叫白岩山）上。 1983年12月1日列為重慶市第一批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "宝轮寺，曾名白岩寺、白崖寺、龙隐寺，位于重庆沙坪坝区磁器口古镇，坐落於嘉陵江畔、白崖山（也叫白岩山）上。\n1983年12月1日列為重慶市第一批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。",
+      "en": "宝轮寺，曾名白岩寺、白崖寺、龙隐寺，位于重庆沙坪坝区磁器口古镇，坐落於嘉陵江畔、白崖山（也叫白岩山）上。\n1983年12月1日列為重慶市第一批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。",
+      "zh": "宝轮寺，曾名白岩寺、白崖寺、龙隐寺，位于重庆沙坪坝区磁器口古镇，坐落於嘉陵江畔、白崖山（也叫白岩山）上。\n1983年12月1日列為重慶市第一批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.584421,
+      "lng": 106.447838
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/20250521_Baolun_Si.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%9D%E8%BD%AE%E5%AF%BA_(%E9%87%8D%E5%BA%86)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-hongyan-revolutionary-history-museum-8889759",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing Hongyan Revolutionary History Museum",
+      "fr": "Chongqing Hongyan Revolutionary History Museum",
+      "zh": "重庆红岩革命历史博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Chongqing.",
+      "en": "Museum in Chongqing.",
+      "zh": "重庆红岩革命历史博物馆，是重庆红岩联线文化发展管理中心管辖的一座博物馆，简称红岩博物馆，位于中华人民共和国重庆市渝中区化龙桥街道红岩村社区红岩村52号，是正局级事业单位。"
+    },
+    "longDescription": {
+      "fr": "重庆红岩革命历史博物馆，是重庆红岩联线文化发展管理中心管辖的一座博物馆，简称红岩博物馆，位于中华人民共和国重庆市渝中区化龙桥街道红岩村社区红岩村52号，是正局级事业单位。",
+      "en": "重庆红岩革命历史博物馆，是重庆红岩联线文化发展管理中心管辖的一座博物馆，简称红岩博物馆，位于中华人民共和国重庆市渝中区化龙桥街道红岩村社区红岩村52号，是正局级事业单位。",
+      "zh": "重庆红岩革命历史博物馆，是重庆红岩联线文化发展管理中心管辖的一座博物馆，简称红岩博物馆，位于中华人民共和国重庆市渝中区化龙桥街道红岩村社区红岩村52号，是正局级事业单位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.55667,
+      "lng": 106.49532
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E7%BA%A2%E5%B2%A9%E9%AD%82%E9%99%88%E5%88%97%E9%A6%86%208030.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E7%BA%A2%E5%B2%A9%E9%AD%82%E9%99%88%E5%88%97%E9%A6%86%208030.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hongyan-revolutionary-memorial-hall-8889752",
+    "source": "generated",
+    "title": {
+      "en": "Hongyan Revolutionary Memorial Hall",
+      "fr": "Hongyan Revolutionary Memorial Hall",
+      "zh": "红岩革命纪念馆"
+    },
+    "summary": {
+      "fr": "Musée à Chongqing.",
+      "en": "Memorial museum in Yuzhong, Chongqing.",
+      "zh": "红岩革命纪念馆位于中华人民共和国重庆市渝中区红岩村52号，是隶属红岩联线管理的一座博物馆。"
+    },
+    "longDescription": {
+      "fr": "红岩革命纪念馆位于中华人民共和国重庆市渝中区红岩村52号，是隶属红岩联线管理的一座博物馆。",
+      "en": "红岩革命纪念馆位于中华人民共和国重庆市渝中区红岩村52号，是隶属红岩联线管理的一座博物馆。",
+      "zh": "红岩革命纪念馆位于中华人民共和国重庆市渝中区红岩村52号，是隶属红岩联线管理的一座博物馆。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.55662,
+      "lng": 106.4953
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%E6%B8%9D%E4%B8%AD_%E7%BA%A2%E5%B2%A9%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%A4%96%C3%97%E5%BB%BA%E5%85%9A100%E5%B9%B4_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E5%B2%A9%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-juelin-temple-chongqing-1051764",
+    "source": "generated",
+    "title": {
+      "en": "Juelin Temple, Chongqing",
+      "fr": "Juelin Temple, Chongqing",
+      "zh": "覺林寺報恩塔"
+    },
+    "summary": {
+      "fr": "Temple à Chongqing.",
+      "en": "Temple in Chongqing.",
+      "zh": "覺林寺報恩塔位於重慶市南岸區上新街蓮花山下下浩覺林寺街95號南岸區文物管理所內，文物遺址年代為清，1987年1月23日列為重慶市第二批市級文物保護單位初定名單。1992年3月19日列為重慶市第二批市級文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "覺林寺報恩塔位於重慶市南岸區上新街蓮花山下下浩覺林寺街95號南岸區文物管理所內，文物遺址年代為清，1987年1月23日列為重慶市第二批市級文物保護單位初定名單。1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。",
+      "en": "覺林寺報恩塔位於重慶市南岸區上新街蓮花山下下浩覺林寺街95號南岸區文物管理所內，文物遺址年代為清，1987年1月23日列為重慶市第二批市級文物保護單位初定名單。1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。",
+      "zh": "覺林寺報恩塔位於重慶市南岸區上新街蓮花山下下浩覺林寺街95號南岸區文物管理所內，文物遺址年代為清，1987年1月23日列為重慶市第二批市級文物保護單位初定名單。1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.56399,
+      "lng": 106.59501
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E8%BF%9C%E7%9C%BA%E6%8A%A5%E6%81%A9%E5%A1%94%E4%B8%8E%E5%8D%97%E5%B2%B8%E6%B8%85%E6%B0%B4%E6%BA%AA%E8%B0%B7%E5%9C%B0.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A6%BA%E6%9E%97%E5%AF%BA%E5%A0%B1%E6%81%A9%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dongshuimen-7403031",
+    "source": "generated",
+    "title": {
+      "en": "Dongshuimen",
+      "fr": "Dongshuimen",
+      "zh": "东水门"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chongqing.",
+      "en": "Heritage site in Chongqing.",
+      "zh": "东水门位于中国重庆市渝中区东水门长江大桥下方，湖广会馆旁，东水门建于明代，城门宽3.1米，高4.5米，厚6.6米，门上城楼已不存。"
+    },
+    "longDescription": {
+      "fr": "东水门位于中国重庆市渝中区东水门长江大桥下方，湖广会馆旁，东水门建于明代，城门宽3.1米，高4.5米，厚6.6米，门上城楼已不存。",
+      "en": "东水门位于中国重庆市渝中区东水门长江大桥下方，湖广会馆旁，东水门建于明代，城门宽3.1米，高4.5米，厚6.6米，门上城楼已不存。",
+      "zh": "东水门位于中国重庆市渝中区东水门长江大桥下方，湖广会馆旁，东水门建于明代，城门宽3.1米，高4.5米，厚6.6米，门上城楼已不存。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.56138889,
+      "lng": 106.58416667
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Chongqing_Dongshuimen_Chengqiang_2014.04.21_12-51-38.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%B0%B4%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ruiling-mausoleum-1051582",
+    "source": "generated",
+    "title": {
+      "en": "Ruiling Mausoleum",
+      "fr": "Ruiling Mausoleum",
+      "zh": "叡陵"
+    },
+    "summary": {
+      "fr": "Bâtiment à Chongqing.",
+      "en": "Mausoleum of Ming Yuzhen.",
+      "zh": "叡陵（明玉珍墓）位於重慶市两江新区江北城街道重庆中央商务区中央公园，文物遺址年代為明，1983年12月1日列為重慶市第一批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "叡陵（明玉珍墓）位於重慶市两江新区江北城街道重庆中央商务区中央公园，文物遺址年代為明，1983年12月1日列為重慶市第一批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。",
+      "en": "叡陵（明玉珍墓）位於重慶市两江新区江北城街道重庆中央商务区中央公园，文物遺址年代為明，1983年12月1日列為重慶市第一批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。",
+      "zh": "叡陵（明玉珍墓）位於重慶市两江新区江北城街道重庆中央商务区中央公园，文物遺址年代為明，1983年12月1日列為重慶市第一批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.57578,
+      "lng": 106.572
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/20250522_Rui_Ling.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%98%8E%E7%8E%89%E7%8F%8D%E5%8F%A1%E9%99%B5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chaotianmen-1092528",
+    "source": "generated",
+    "title": {
+      "en": "Chaotianmen",
+      "fr": "Chaotianmen",
+      "zh": "朝天门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Chongqing.",
+      "en": "Place name in Chongqing, China.",
+      "zh": "朝天门位于重庆渝中区东北端，长江，嘉陵江交汇处，所在地三面环水，地势中高，虽经过改造，但有长而陡峭的石梯连接重庆市区“上半城”和江边码头。"
+    },
+    "longDescription": {
+      "fr": "朝天门位于重庆渝中区东北端，长江，嘉陵江交汇处，所在地三面环水，地势中高，虽经过改造，但有长而陡峭的石梯连接重庆市区“上半城”和江边码头。",
+      "en": "朝天门位于重庆渝中区东北端，长江，嘉陵江交汇处，所在地三面环水，地势中高，虽经过改造，但有长而陡峭的石梯连接重庆市区“上半城”和江边码头。",
+      "zh": "朝天门位于重庆渝中区东北端，长江，嘉陵江交汇处，所在地三面环水，地势中高，虽经过改造，但有长而陡峭的石梯连接重庆市区“上半城”和江边码头。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.569757,
+      "lng": 106.584093
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%9D%E5%A4%A9%E9%97%A8.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E5%A4%A9%E9%97%A8.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongqing-fallen-firefighters-memorial-5903263",
+    "source": "generated",
+    "title": {
+      "en": "Chongqing Fallen Firefighters Memorial",
+      "fr": "Chongqing Fallen Firefighters Memorial",
+      "zh": "重慶市消防人員殉職紀念碑"
+    },
+    "summary": {
+      "fr": "Mémorial à Chongqing.",
+      "en": "Memorial in Chongqing.",
+      "zh": "重慶市消防人員殉職紀念碑，位於中华人民共和国重慶市渝中区朝天门街道新华路人民公园（原中央公園）內。"
+    },
+    "longDescription": {
+      "fr": "重慶市消防人員殉職紀念碑，位於中华人民共和国重慶市渝中区朝天门街道新华路人民公园（原中央公園）內。為紀念抗日戰爭時期，陪都重慶遭到日军飞机空袭，火災四起，為救火而英勇殉職的重慶消防人員於民國三十六年（1947年）8月19日而建立的。",
+      "en": "重慶市消防人員殉職紀念碑，位於中华人民共和国重慶市渝中区朝天门街道新华路人民公园（原中央公園）內。為紀念抗日戰爭時期，陪都重慶遭到日军飞机空袭，火災四起，為救火而英勇殉職的重慶消防人員於民國三十六年（1947年）8月19日而建立的。",
+      "zh": "重慶市消防人員殉職紀念碑，位於中华人民共和国重慶市渝中区朝天门街道新华路人民公园（原中央公園）內。為紀念抗日戰爭時期，陪都重慶遭到日军飞机空袭，火災四起，為救火而英勇殉職的重慶消防人員於民國三十六年（1947年）8月19日而建立的。"
+    },
+    "citySlug": "chongqing",
+    "district": {
+      "fr": "Chongqing",
+      "en": "Chongqing",
+      "zh": "重庆"
+    },
+    "coordinates": {
+      "lat": 29.55827,
+      "lng": 106.57764
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mémorial",
+      "en": "Memorial",
+      "zh": "纪念馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E9%87%8D%E6%85%B6%E5%B8%82%E6%B6%88%E9%98%B2%E4%BA%BA%E5%93%A1%E6%AE%89%E8%81%B7%E7%B4%80%E5%BF%B5%E7%A2%91%E4%B8%80%E4%BE%A7.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%87%8D%E6%85%B6%E5%B8%82%E6%B6%88%E9%98%B2%E4%BA%BA%E5%93%A1%E6%AE%89%E8%81%B7%E7%B4%80%E5%BF%B5%E7%A2%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

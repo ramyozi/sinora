@@ -4,7 +4,7 @@ import { Clock, MapPin, Sparkle, Star } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Activity } from "@/data/activities";
-import { categoryMeta, groupGradient } from "@/data/activities";
+import { categoryMeta, groupGradient } from "@/data/activities/tags";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { localizedPath } from "@/lib/navigation";
 import { categoryIcon, formatDuration } from "./activity-visuals";

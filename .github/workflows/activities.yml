@@ -1,0 +1,48 @@
+name: Activités générées
+
+# Lance le pipeline OSM, Wikidata, Wikipedia (pnpm generate:activities) pour
+# les villes qui n'ont pas encore de fichier, celles passées en paramètre, ou
+# toutes avec --all. Les API publiques
+# limitent les appels par adresse IP : on le fait ici plutôt qu'en local.
+# Les fichiers produits sont joints à l'exécution, à reprendre dans une PR.
+on:
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: "Villes (slugs séparés par des espaces) ou --all"
+        required: false
+        default: ""
+  pull_request:
+    paths:
+      - scripts/generate-activities.mts
+      - src/services/activities/**
+      - .github/workflows/activities.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: activities-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm generate:activities ${{ inputs.cities || (github.event_name == 'pull_request' && '--all' || '') }}
+        timeout-minutes: 170
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: activities
+          path: src/data/activities/generated/

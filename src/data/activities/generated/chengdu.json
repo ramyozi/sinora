@@ -9,13 +9,13 @@
     },
     "summary": {
       "fr": "Le Centre de recherche sur le Panda géant de Chengdu est un organisme à but non lucratif consacré à l'étude et la reproduction en captivité du panda géant. Il est situé à Chengdu, dans la province du Sichuan, en Chine.",
-      "en": "The Chengdu Research Base of Giant Panda Breeding (or simply Chengdu Panda Base) is a government-funded non-profit breeding and research institute for giant pandas, red pandas, and other rare animals, located in…",
-      "zh": "成都大熊猫繁育研究基地（简称熊猫基地）位于四川省成都市成华区熊猫大道1375号，在斧头山侧的浅丘上。"
+      "en": "The Chengdu Research Base of Giant Panda Breeding (or simply Chengdu Panda Base) is a government-funded non-profit breeding and research institute for giant pandas, red pandas, and other rare animals, located in Chengdu, Sichuan, China. Chengdu Panda Base was founded in 1987 by the Chengdu Municipal People's Government. It started with six giant pandas that were rescued from the wild.",
+      "zh": "成都大熊猫繁育研究基地（简称熊猫基地）位于中华人民共和国四川省成都市成华区熊猫大道1375号，在斧头山侧的浅丘上。"
     },
     "longDescription": {
       "fr": "Le Centre de recherche sur le Panda géant de Chengdu est un organisme à but non lucratif consacré à l'étude et la reproduction en captivité du panda géant. Il est situé à Chengdu, dans la province du Sichuan, en Chine.\nLe centre a été fondé en 1987. Il démarra avec six pandas.",
       "en": "The Chengdu Research Base of Giant Panda Breeding (or simply Chengdu Panda Base) is a government-funded non-profit breeding and research institute for giant pandas, red pandas, and other rare animals, located in Chengdu, Sichuan, China. Chengdu Panda Base was founded in 1987 by the Chengdu Municipal People's Government. It started with six giant pandas that were rescued from the wild. By 2008, the research base had 124 panda births, and the captive panda population has grown to 83.",
-      "zh": "成都大熊猫繁育研究基地（简称熊猫基地）位于四川省成都市成华区熊猫大道1375号，在斧头山侧的浅丘上。是一個集大熊猫科研繁殖、公众教育和教育旅游为一体的研究机构和旅游目的地，也是一个专门从事濒危野生动物研究、繁育、保护教育和教育旅游的非营利性机构。该基地下设成都大熊猫繁育研究基地都江堰野放繁育研究中心（简称熊猫谷），位于都江堰市境内。"
+      "zh": "成都大熊猫繁育研究基地（简称熊猫基地）位于中华人民共和国四川省成都市成华区熊猫大道1375号，在斧头山侧的浅丘上。是一個集大熊猫科研繁殖、公众教育和教育旅游为一体的研究机构和旅游目的地，也是一个专门从事濒危野生动物研究、繁育、保护教育和教育旅游的非营利性机构。该基地下设成都大熊猫繁育研究基地都江堰野放繁育研究中心（简称熊猫谷），位于都江堰市境内。熊猫基地以建立初期从野外抢救的6只大熊猫为基础，至2024年底，共有260只大熊猫。"
     },
     "citySlug": "chengdu",
     "district": {
@@ -60,10 +60,144 @@
     "reviewCount": 0,
     "editorialScore": 74,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chengdu_Research_Base_Eingang.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chengdu_Research_Base_Eingang.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/Centre_de_recherche_sur_le_Panda_g%C3%A9ant_de_Chengdu",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chengdu-zoo-0669929",
+    "source": "generated",
+    "title": {
+      "en": "Chengdu Zoo",
+      "fr": "Zoo de Chengdu",
+      "zh": "成都动物园"
+    },
+    "summary": {
+      "fr": "Le zoo de Chengdu est un parc zoologique situé à Chengdu, en Chine.\nIl comporte un centre de reproduction et d'élevage de pandas.",
+      "en": "Chengdu Zoo is a zoo located in Chengdu, China. It is home to around 3,000 animals representing 300 species and is China's fourth largest zoo. It is the largest zoo in southwest China.",
+      "zh": "成都动物园是一座位于成都的动物园。园区总面积17公顷，现任馆长是余建秋。"
+    },
+    "longDescription": {
+      "fr": "Le zoo de Chengdu est un parc zoologique situé à Chengdu, en Chine.\nIl comporte un centre de reproduction et d'élevage de pandas.",
+      "en": "Chengdu Zoo is a zoo located in Chengdu, China. It is home to around 3,000 animals representing 300 species and is China's fourth largest zoo. It is the largest zoo in southwest China.",
+      "zh": "成都动物园是一座位于成都的动物园。园区总面积17公顷，现任馆长是余建秋。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.711,
+      "lng": 104.104
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc animalier",
+      "en": "Zoo",
+      "zh": "动物园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 74,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ChengduZoo.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Zoo_de_Chengdu",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-du-fu-thatched-cottage-2996310",
+    "source": "generated",
+    "title": {
+      "en": "Du Fu Thatched Cottage",
+      "fr": "Chaumière de Du Fu",
+      "zh": "杜甫草堂"
+    },
+    "summary": {
+      "fr": "La chaumière de Du Fu ou chaumière du poète Du Fu est une maison-musée-temple de Chengdu, du Sichuan en Chine, où vécut le poète chinois Du Fu (712-770) de la dynastie Tang.",
+      "en": "Du Fu Thatched Cottage is a 24-acre (97,000 m2) park and museum in honour of the Tang dynasty poet Du Fu at the western outskirts of Chengdu, adjacent to the Huanhua Xi (Flower Rinsing Creek).",
+      "zh": "杜甫草堂，又名杜甫草堂博物馆，位于中华人民共和国四川省成都市青羊区草堂街道青华路38号，浣花溪公园旁，占地24公顷居住于。"
+    },
+    "longDescription": {
+      "fr": "La chaumière de Du Fu ou chaumière du poète Du Fu est une maison-musée-temple de Chengdu, du Sichuan en Chine, où vécut le poète chinois Du Fu (712-770) de la dynastie Tang. Ces lieux de mémoire littéraires sont intégrés à un vaste jardin chinois d'environ 20 hectares du XVIe siècle, et classés depuis 1961 sites historiques et culturels majeurs protégés au niveau national du Sichuan (1-120).",
+      "en": "Du Fu Thatched Cottage is a 24-acre (97,000 m2) park and museum in honour of the Tang dynasty poet Du Fu at the western outskirts of Chengdu, adjacent to the Huanhua Xi (Flower Rinsing Creek). In 1961 the Chinese government made the cottage a National Heritage site.",
+      "zh": "杜甫草堂，又名杜甫草堂博物馆，位于中华人民共和国四川省成都市青羊区草堂街道青华路38号，浣花溪公园旁，占地24公顷居住于。1961年3月4日公佈為第一批全國重點文物保護單位，2006年12月被中国国家旅游局评为国家4A级旅游景区。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6619682,
+      "lng": 104.0244323
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Replica_-_%E6%9D%9C%E7%94%AB%E8%8D%89%E5%A0%82_Dufu_Thatched_Cottage_%281616229116%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Chaumi%C3%A8re_de_Du_Fu",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-tomb-of-wang-jian-7165826",
@@ -85,9 +219,9 @@
     },
     "citySlug": "chengdu",
     "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
+      "fr": "金牛区",
+      "en": "金牛区",
+      "zh": "金牛区"
     },
     "coordinates": {
       "lat": 30.6760775,
@@ -95,9 +229,9 @@
     },
     "category": "monument",
     "subCategory": {
-      "fr": "Site touristique",
-      "en": "Attraction",
-      "zh": "景点"
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
     },
     "difficulty": "easy",
     "budget": "low",
@@ -126,10 +260,76 @@
     "reviewCount": 0,
     "editorialScore": 70,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/WangJian%27s-Tomb-b.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/WangJian%27s-Tomb-b.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/Tombe_de_Wang_Jian",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-anshun-bridge-9200760",
+    "source": "generated",
+    "title": {
+      "en": "Anshun Bridge",
+      "fr": "Pont d'Anshun",
+      "zh": "安顺廊桥"
+    },
+    "summary": {
+      "fr": "Le pont d'Anshun est un pont dans la ville de Chengdu, la capitale de la province du Sichuan, en Chine. Il traverse la rivière Jin.",
+      "en": "The Anshun Bridge is a bridge in Chengdu, Sichuan, China. It crosses the Jin River. The covered bridge contains a relatively large restaurant and is a popular eating location in the city.",
+      "zh": "安顺廊桥，位于中华人民共和国四川省成都市武侯区滨江路66号，是一座廊桥。它横跨锦江，其上还有一家餐馆。"
+    },
+    "longDescription": {
+      "fr": "Le pont d'Anshun est un pont dans la ville de Chengdu, la capitale de la province du Sichuan, en Chine. Il traverse la rivière Jin. Le pont couvert contient un restaurant relativement grand et est un lieu de restauration populaire dans la ville.",
+      "en": "The Anshun Bridge is a bridge in Chengdu, Sichuan, China. It crosses the Jin River. The covered bridge contains a relatively large restaurant and is a popular eating location in the city.",
+      "zh": "安顺廊桥，位于中华人民共和国四川省成都市武侯区滨江路66号，是一座廊桥。它横跨锦江，其上还有一家餐馆。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.644143,
+      "lng": 104.0834347
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Pont ancien",
+      "en": "Historic bridge",
+      "zh": "古桥"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Anshun_Bridge_at_night.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pont_d%27Anshun",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-jinsha-site-4422681",
@@ -142,12 +342,12 @@
     "summary": {
       "fr": "Le site de Jinsha est un site archéologique situé dans la province du Sichuan, dans le district de Qingyang, à Chengdu, en Chine.",
       "en": "Jinsha is a Chinese archaeological site located in Qingyang, Chengdu, the capital of the Chinese province of Sichuan. The site is one of the major archaeological discoveries in China during the 21st century.",
-      "zh": "金沙遗址是位于中国四川省成都市城西青羊区苏坡乡金沙村的一处于2001年2月首次发现的青铜器时代遗址，位于摸底河沿岸，面积超过5平方公里，是全国重点文物保护单位之一。"
+      "zh": "金沙遗址是位于中华人民共和国四川省成都市城西青羊区苏坡乡金沙村的一处于2001年2月首次发现的青铜器时代遗址，位于摸底河沿岸，面积超过5平方公里，是全国重点文物保护单位之一。"
     },
     "longDescription": {
       "fr": "Le site de Jinsha est un site archéologique situé dans la province du Sichuan, dans le district de Qingyang, à Chengdu, en Chine.",
       "en": "Jinsha is a Chinese archaeological site located in Qingyang, Chengdu, the capital of the Chinese province of Sichuan. The site is one of the major archaeological discoveries in China during the 21st century. It is listed on the UNESCO World Cultural Heritage Tentative List and Major Sites Protected at the National Level. The Chinese Internet Information Centre ranked Jinsha 5th on the Top 10 Archaeological Discoveries in 2001.",
-      "zh": "金沙遗址是位于中国四川省成都市城西青羊区苏坡乡金沙村的一处于2001年2月首次发现的青铜器时代遗址，位于摸底河沿岸，面积超过5平方公里，是全国重点文物保护单位之一。距离三星堆遗址50公里，该文化所处年代约在公元前1250年至公元前650年，在前1000年时较为繁荣。金沙文化和三星堆文化的文物有相似性，但是没有城墙，约等于三星堆文化的最后一期，代表了古蜀的一次政治中心转移。2002年12月27日公佈為四川省第六批省級文物保護單位。"
+      "zh": "金沙遗址是位于中华人民共和国四川省成都市城西青羊区苏坡乡金沙村的一处于2001年2月首次发现的青铜器时代遗址，位于摸底河沿岸，面积超过5平方公里，是全国重点文物保护单位之一。距离三星堆遗址50公里，该文化所处年代约在公元前1250年至公元前650年，在前1000年时较为繁荣。金沙文化和三星堆文化的文物有相似性，但是没有城墙，约等于三星堆文化的最后一期，代表了古蜀的一次政治中心转移。2002年12月27日公佈為四川省第六批省級文物保護單位。"
     },
     "citySlug": "chengdu",
     "district": {
@@ -192,10 +392,10 @@
     "reviewCount": 0,
     "editorialScore": 70,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80_Jinsha_Site_2018.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80_Jinsha_Site_2018.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/Jinsha",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-daci-temple-8055435",
@@ -260,93 +460,27 @@
     "reviewCount": 0,
     "editorialScore": 70,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Dacisi_Temple_in_chengdu.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Dacisi_Temple_in_chengdu.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_Daci",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
-    "slug": "gen-du-fu-thatched-cottage-9409723",
+    "slug": "gen-tianfu-panda-tower-6091164",
     "source": "generated",
     "title": {
-      "en": "Du Fu Thatched Cottage",
-      "fr": "Chaumière de Du Fu",
-      "zh": "杜甫草堂"
-    },
-    "summary": {
-      "fr": "Du Fu Thatched Cottage is a 24-acre (97,000 m2) park and museum in honour of the Tang dynasty poet Du Fu at the western outskirts of Chengdu, adjacent to the Huanhua Xi (Flower Rinsing Creek).",
-      "en": "Du Fu Thatched Cottage is a 24-acre (97,000 m2) park and museum in honour of the Tang dynasty poet Du Fu at the western outskirts of Chengdu, adjacent to the Huanhua Xi (Flower Rinsing Creek).",
-      "zh": "杜甫草堂，又名杜甫草堂博物馆，位于中华人民共和国四川省成都市青羊区草堂街道青华路38号，浣花溪公园旁，占地24公顷居住于。"
-    },
-    "longDescription": {
-      "fr": "Du Fu Thatched Cottage is a 24-acre (97,000 m2) park and museum in honour of the Tang dynasty poet Du Fu at the western outskirts of Chengdu, adjacent to the Huanhua Xi (Flower Rinsing Creek). In 1961 the Chinese government made the cottage a National Heritage site.",
-      "en": "Du Fu Thatched Cottage is a 24-acre (97,000 m2) park and museum in honour of the Tang dynasty poet Du Fu at the western outskirts of Chengdu, adjacent to the Huanhua Xi (Flower Rinsing Creek). In 1961 the Chinese government made the cottage a National Heritage site.",
-      "zh": "杜甫草堂，又名杜甫草堂博物馆，位于中华人民共和国四川省成都市青羊区草堂街道青华路38号，浣花溪公园旁，占地24公顷居住于。1961年3月4日公佈為第一批全國重點文物保護單位，2006年12月被中国国家旅游局评为国家4A级旅游景区。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "青羊区",
-      "en": "青羊区",
-      "zh": "青羊区"
-    },
-    "coordinates": {
-      "lat": 30.6627715,
-      "lng": 104.0262767
-    },
-    "category": "park",
-    "subCategory": {
-      "fr": "Site touristique",
-      "en": "Attraction",
-      "zh": "景点"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 60,
-      "maxMinutes": 120
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "automne"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 65,
-    "setting": "outdoor",
-    "weatherSensitivity": "moderate",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 70,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Du_Fu_cao_tang.jpg",
-    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Chaumi%C3%A8re_de_Du_Fu",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-west-pearl-tower-6091164",
-    "source": "generated",
-    "title": {
-      "en": "West Pearl Tower",
+      "en": "Tianfu Panda Tower",
       "fr": "West Pearl Tower",
-      "zh": "四川广播电视塔"
+      "zh": "天府熊猫塔"
     },
     "summary": {
       "fr": "West Pearl Tower est une tour construite en béton armé située à Chengdu, province du Sichuan, en Chine. Elle mesure 339 m (1,112.2 pi) de haut.",
-      "en": "West Pearl Tower is a 339-metre-high (1,112 ft) tower built of reinforced concrete located in Chengdu, Sichuan Province, China.",
+      "en": "Tianfu Panda Tower, also known as the 339 TV Tower, is a 339-meter (1,112 ft) radio and television tower in Chenghua, Chengdu, Sichuan, China. It stands at 168 Mengzhuiwan Street, by the Jin River.",
       "zh": "天府熊猫塔，曾用名四川广播电视塔、锦绣天府塔，位于中国四川省成都市成华区猛追湾，由四川广播电视台管理和维护。塔高339米，居中国西部第一，是中国第五高塔。"
     },
     "longDescription": {
       "fr": "West Pearl Tower est une tour construite en béton armé située à Chengdu, province du Sichuan, en Chine. Elle mesure 339 m (1,112.2 pi) de haut. La construction a commencé en 1992, stoppée en raison de problèmes budgétaires, elle redémarre en 1998 pour s'achever en 2004. La tour a été construite principalement pour relayer les réseaux de télévision à Chengdu, mais depuis lors son activité s'est développée en tant que centre de loisirs et commercial, ainsi que pour le tourisme, grâce à son restaurant panoramique tournant, avec sa vue à 360 degrés sur la ville.",
-      "en": "West Pearl Tower is a 339-metre-high (1,112 ft) tower built of reinforced concrete located in Chengdu, Sichuan Province, China. West Pearl Tower started construction in 1992 but construction was halted later in the year due to budgeting problems. Construction restarted in 1998 and was completed in 2004. It was mainly built to help TV networks across Chengdu but since then it has expanded to include a revolving restaurant with a 360 degree view of the city, and a recreational and commercial mall for Chengdu.",
+      "en": "Tianfu Panda Tower, also known as the 339 TV Tower, is a 339-meter (1,112 ft) radio and television tower in Chenghua, Chengdu, Sichuan, China. It stands at 168 Mengzhuiwan Street, by the Jin River. The tower serves as a broadcasting transmission hub for Sichuan and is one of the most prominent landmarks on Chengdu's skyline. It is the tallest tower in western China.",
       "zh": "天府熊猫塔，曾用名四川广播电视塔、锦绣天府塔，位于中国四川省成都市成华区猛追湾，由四川广播电视台管理和维护。塔高339米，居中国西部第一，是中国第五高塔。该塔由中国建筑西南设计院与中国广播电影电视部设计院联合设计，动工于1992年12月，半年后因资金问题停工，于1998年上半年复工，2006年10月17日正式竣工。塔内分为上塔楼和下塔楼，其中上塔楼设置在204米至218米区域，由室外观光层、旋转餐厅、室内观光层组成；下塔楼为在12.5米以下的旋盘式无柱塔楼，设置餐饮娱乐休闲项目。"
     },
     "citySlug": "chengdu",
@@ -392,76 +526,10 @@
     "reviewCount": 0,
     "editorialScore": 70,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Aerial_view_of_Chengdu.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Aerial_view_of_Chengdu.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://fr.wikipedia.org/wiki/West_Pearl_Tower",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-mao-zedong-statue-3930254",
-    "source": "generated",
-    "title": {
-      "en": "Mao Zedong Statue",
-      "fr": "Mao Zedong Statue",
-      "zh": "毛泽东雕像"
-    },
-    "summary": {
-      "fr": "Memorial - Chengdu",
-      "en": "The Mao Zedong Statue is a marble sculpture located in Tianfu Square, Chengdu, Sichuan, China. The monument stands 30 m (98.4 ft) tall and depicts Mao Zedong with an outstretched arm.",
-      "zh": "成都毛泽东雕像坐落在中华人民共和国四川省成都市天府广场，面向正南方的人民南路，高30米，以毛泽东身穿大衣，右手往前挥手，左手握拳放在背后的形象雕塑，于1969年建成。 修建雕像前，此处原本是蜀王府的一部分。"
-    },
-    "longDescription": {
-      "fr": "The Mao Zedong Statue is a marble sculpture located in Tianfu Square, Chengdu, Sichuan, China. The monument stands 30 m (98.4 ft) tall and depicts Mao Zedong with an outstretched arm. Before 1967, the site was occupied by an ancient palace from the Shu Kingdom of ancient Sichuan. The palace was destroyed by Red Guards and the moat around it filled in to make an air raid shelter in 1967.",
-      "en": "The Mao Zedong Statue is a marble sculpture located in Tianfu Square, Chengdu, Sichuan, China. The monument stands 30 m (98.4 ft) tall and depicts Mao Zedong with an outstretched arm. Before 1967, the site was occupied by an ancient palace from the Shu Kingdom of ancient Sichuan. The palace was destroyed by Red Guards and the moat around it filled in to make an air raid shelter in 1967.",
-      "zh": "成都毛泽东雕像坐落在中华人民共和国四川省成都市天府广场，面向正南方的人民南路，高30米，以毛泽东身穿大衣，右手往前挥手，左手握拳放在背后的形象雕塑，于1969年建成。\n修建雕像前，此处原本是蜀王府的一部分。文化大革命爆发后，1967年5月，“四川省革命委员会筹备小组”和各群众组织决定拆毁老皇城，修造“万岁馆”（今四川科技馆）。1967年6月6日，由成都军区副司令员李文清代表张国华、梁兴初等四川领导，主持动土奠基典礼。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.6612402,
-      "lng": 104.0633009
-    },
-    "category": "monument",
-    "subCategory": {
-      "fr": "Mémorial",
-      "en": "Memorial",
-      "zh": "纪念馆"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 60,
-      "maxMinutes": 120
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "automne"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 55,
-    "setting": "outdoor",
-    "weatherSensitivity": "moderate",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 66,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/IMGP2339_-_panoramio.jpg",
-    "coverImageAttribution": "https://en.wikipedia.org/wiki/Statue_of_Mao_Zedong,_Chengdu",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-zhaojue-temple-1119358",
@@ -472,7 +540,7 @@
       "zh": "昭觉寺"
     },
     "summary": {
-      "fr": "Temple - Chengdu",
+      "fr": "Bâtiment du Sichuan, à Chengdu.",
       "en": "Zhaojue Temple is a Buddhist temple located in Chenghua District of Chengdu, Sichuan, China.",
       "zh": "昭觉寺位于中国四川省成都市成華區青龙街道。昭觉寺在1983年被国务院确定为汉族地区佛教全国重点寺院之一。2026年3月5日公布为第九批成都市文物保护单位。"
     },
@@ -526,149 +594,13 @@
     "reviewCount": 0,
     "editorialScore": 66,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Zhaojue_temple.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Zhaojue_temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://en.wikipedia.org/wiki/Zhaojue_Temple",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
-    "slug": "gen-gulou-south-street-mosque-3125199",
-    "source": "generated",
-    "title": {
-      "en": "Gulou South Street Mosque",
-      "fr": "Gulou South Street Mosque",
-      "zh": "鼓樓南街清真寺"
-    },
-    "summary": {
-      "fr": "place of worship - Chengdu",
-      "en": "The Gulou South Street Mosque, also known as the Gulou Mosque, is a mosque located at 155 South Street of Gulou in Chengdu, in the Sichuan province of China.",
-      "zh": "鼓樓南街清真寺位於四川省成都市青羊区鼓楼南街115号。"
-    },
-    "longDescription": {
-      "fr": "The Gulou South Street Mosque, also known as the Gulou Mosque, is a mosque located at 155 South Street of Gulou in Chengdu, in the Sichuan province of China.",
-      "en": "The Gulou South Street Mosque, also known as the Gulou Mosque, is a mosque located at 155 South Street of Gulou in Chengdu, in the Sichuan province of China.",
-      "zh": "鼓樓南街清真寺位於四川省成都市青羊区鼓楼南街115号。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.6655807,
-      "lng": 104.0693874
-    },
-    "category": "spiritual",
-    "subCategory": {
-      "fr": "place of worship",
-      "en": "place of worship",
-      "zh": "place of worship"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 90,
-      "maxMinutes": 150
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "ete",
-      "automne",
-      "hiver"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 72,
-    "setting": "outdoor",
-    "weatherSensitivity": "low",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 66,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%E9%BC%93%E6%A5%BC%E5%8D%97%E8%A1%97%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg",
-    "coverImageAttribution": "https://en.wikipedia.org/wiki/Gulou_South_Street_Mosque",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-chengdu-museum-9666443",
-    "source": "generated",
-    "title": {
-      "en": "Chengdu Museum",
-      "fr": "Chengdu Museum",
-      "zh": "成都博物馆"
-    },
-    "summary": {
-      "fr": "Musee - Chengdu",
-      "en": "Chengdu Museum is a public municipal museum in Chengdu, Sichuan, China.",
-      "zh": "成都博物馆是中华人民共和国四川省成都市的市级博物馆以及城市博物馆，1984年在成都东风路大慈寺开放。2009年，成都博物馆新馆开始修建，并在2016年6月11日开放。"
-    },
-    "longDescription": {
-      "fr": "Chengdu Museum is a public municipal museum in Chengdu, Sichuan, China.\nThe museum is located on the west side of Tianfu Square, close to the Jincheng Art Palace, Sichuan Art Museum, Sichuan Provincial Library, and Sichuan Science and Technology Museum.",
-      "en": "Chengdu Museum is a public municipal museum in Chengdu, Sichuan, China.\nThe museum is located on the west side of Tianfu Square, close to the Jincheng Art Palace, Sichuan Art Museum, Sichuan Provincial Library, and Sichuan Science and Technology Museum.",
-      "zh": "成都博物馆是中华人民共和国四川省成都市的市级博物馆以及城市博物馆，1984年在成都东风路大慈寺开放。2009年，成都博物馆新馆开始修建，并在2016年6月11日开放。新馆位于天府广场西侧，与四川科技馆、四川省图书馆、四川省美术馆、锦城艺术宫、皇城清真寺相邻。新馆由萨瑟兰-赫西建筑事务所（Sutherland Hussey Harris）设计，占地面积约11333平方米，总建筑面积65000平方米，共9层，表皮由黄铜覆盖，呈现出“金镶玉”的独特样貌，是中国西南地区规模最大的城市博物馆。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.659669,
-      "lng": 104.0611267
-    },
-    "category": "museum",
-    "subCategory": {
-      "fr": "Musée",
-      "en": "Museum",
-      "zh": "博物馆"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 90,
-      "maxMinutes": 150
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "ete",
-      "automne",
-      "hiver"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 55,
-    "setting": "indoor",
-    "weatherSensitivity": "none",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": true,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 66,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Chengdu_Museum_1.jpg",
-    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chengdu_Museum",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-sichuan-science-and-technology-museum-7876822",
+    "slug": "gen-sichuan-science-and-technology-museum-9424429",
     "source": "generated",
     "title": {
       "en": "Sichuan Science and Technology Museum",
@@ -676,14 +608,14 @@
       "zh": "四川科技馆"
     },
     "summary": {
-      "fr": "Musee - Chengdu",
-      "en": "Sichuan Science and Technology Museum is a provincial public science and technology museum located in Chengdu, Sichuan, China.",
-      "zh": "四川科技馆 （英語：Sichuan Science and Technology Museum）是位于四川省成都市天府广场北侧的一座科技博物馆。"
+      "fr": "Musée à Chengdu.",
+      "en": "The Sichuan Science and Technology Museum is a provincial public science museum in central Chengdu, Sichuan, China. It is owned and funded by the Sichuan Provincial People's Government.",
+      "zh": "四川科技馆是位于中华人民共和国四川省成都市青羊区天府广场北侧的一座科技博物馆。前身为1969年建成的毛泽东思想胜利万岁展览馆，2006年11月改建为四川科技馆。"
     },
     "longDescription": {
-      "fr": "Sichuan Science and Technology Museum is a provincial public science and technology museum located in Chengdu, Sichuan, China. Established in 2006, the museum is affiliated with the Sichuan Association for Science and Technology. The museum includes airplanes, flying saucers, 3D movies, robots and interactive model rockets.",
-      "en": "Sichuan Science and Technology Museum is a provincial public science and technology museum located in Chengdu, Sichuan, China. Established in 2006, the museum is affiliated with the Sichuan Association for Science and Technology. The museum includes airplanes, flying saucers, 3D movies, robots and interactive model rockets.",
-      "zh": "四川科技馆 （英語：Sichuan Science and Technology Museum）是位于四川省成都市天府广场北侧的一座科技博物馆。前身为1969年建成的毛泽东思想胜利万岁展览馆，2006年11月改建为四川科技馆。"
+      "fr": "The Sichuan Science and Technology Museum is a provincial public science museum in central Chengdu, Sichuan, China. It is owned and funded by the Sichuan Provincial People's Government. The museum is located immediately north of Tianfu Square in Qingyang District. It has a floor area of approximately 41,800 m2 (450,000 sq ft), of which about 25,000 m2 (270,000 sq ft) is used for exhibitions.",
+      "en": "The Sichuan Science and Technology Museum is a provincial public science museum in central Chengdu, Sichuan, China. It is owned and funded by the Sichuan Provincial People's Government. The museum is located immediately north of Tianfu Square in Qingyang District. It has a floor area of approximately 41,800 m2 (450,000 sq ft), of which about 25,000 m2 (270,000 sq ft) is used for exhibitions.",
+      "zh": "四川科技馆是位于中华人民共和国四川省成都市青羊区天府广场北侧的一座科技博物馆。前身为1969年建成的毛泽东思想胜利万岁展览馆，2006年11月改建为四川科技馆。"
     },
     "citySlug": "chengdu",
     "district": {
@@ -692,8 +624,8 @@
       "zh": "成都"
     },
     "coordinates": {
-      "lat": 30.6624305,
-      "lng": 104.0633009
+      "lat": 30.6624898,
+      "lng": 104.0633057
     },
     "category": "museum",
     "subCategory": {
@@ -730,13 +662,13 @@
     "reviewCount": 0,
     "editorialScore": 66,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sichuan_Science_and_Technology_Museum.JPG",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sichuan_Science_and_Technology_Museum.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://en.wikipedia.org/wiki/Sichuan_Science_and_Technology_Museum",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
-    "slug": "gen-chengdu-culture-park-8440093",
+    "slug": "gen-chengdu-culture-park-9410326",
     "source": "generated",
     "title": {
       "en": "Chengdu Culture Park",
@@ -744,7 +676,7 @@
       "zh": "成都市文化公園"
     },
     "summary": {
-      "fr": "Parc - Chengdu",
+      "fr": "Parc à Chengdu.",
       "en": "The Chengdu Culture Park is an urban park in the city of Chengdu, Sichuan, China. The park is located at West Section 2, 1st Ring Road, near the Qingyang Taoist Temple and Wenjun Qintai Park.",
       "zh": "成都市文化公園是中華人民共和國四川省成都市青羊區的一個公園，位于草堂街道一环路西二段7号。它是於1959年在青羊宮和二仙庵的基礎上擴建而成。一開始名為青羊宮花園，1966年改名為文化公園。1982年青羊宮從文化公園分出。"
     },
@@ -796,10 +728,682 @@
     "reviewCount": 0,
     "editorialScore": 66,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Greenery_-_Chengdu_Culture_Park_-_Chengdu%2C_China_-_DSC03917.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Greenery_-_Chengdu_Culture_Park_-_Chengdu%2C_China_-_DSC03917.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://en.wikipedia.org/wiki/Chengdu_Culture_Park",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-gulou-south-street-mosque-3125199",
+    "source": "generated",
+    "title": {
+      "en": "Gulou South Street Mosque",
+      "fr": "Gulou South Street Mosque",
+      "zh": "鼓樓南街清真寺"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Chengdu.",
+      "en": "The Gulou South Street Mosque, also known as the Gulou Mosque, is a mosque located at 155 South Street of Gulou in Chengdu, in the Sichuan province of China.",
+      "zh": "鼓樓南街清真寺位於四川省成都市青羊区鼓楼南街115号。"
+    },
+    "longDescription": {
+      "fr": "The Gulou South Street Mosque, also known as the Gulou Mosque, is a mosque located at 155 South Street of Gulou in Chengdu, in the Sichuan province of China.",
+      "en": "The Gulou South Street Mosque, also known as the Gulou Mosque, is a mosque located at 155 South Street of Gulou in Chengdu, in the Sichuan province of China.",
+      "zh": "鼓樓南街清真寺位於四川省成都市青羊区鼓楼南街115号。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6655807,
+      "lng": 104.0693874
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%E9%BC%93%E6%A5%BC%E5%8D%97%E8%A1%97%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Gulou_South_Street_Mosque",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chengdu-museum-9666443",
+    "source": "generated",
+    "title": {
+      "en": "Chengdu Museum",
+      "fr": "Chengdu Museum",
+      "zh": "成都博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Chengdu.",
+      "en": "Chengdu Museum is a public municipal museum in Chengdu, Sichuan, China.",
+      "zh": "成都博物馆是中华人民共和国四川省成都市的市级博物馆以及城市博物馆，1984年在成都东风路大慈寺开放。2009年，成都博物馆新馆开始修建，并在2016年6月11日开放。"
+    },
+    "longDescription": {
+      "fr": "Chengdu Museum is a public municipal museum in Chengdu, Sichuan, China.\nThe museum is located on the west side of Tianfu Square, close to the Jincheng Art Palace, Sichuan Art Museum, Sichuan Provincial Library, and Sichuan Science and Technology Museum.",
+      "en": "Chengdu Museum is a public municipal museum in Chengdu, Sichuan, China.\nThe museum is located on the west side of Tianfu Square, close to the Jincheng Art Palace, Sichuan Art Museum, Sichuan Provincial Library, and Sichuan Science and Technology Museum.",
+      "zh": "成都博物馆是中华人民共和国四川省成都市的市级博物馆以及城市博物馆，1984年在成都东风路大慈寺开放。2009年，成都博物馆新馆开始修建，并在2016年6月11日开放。新馆位于天府广场西侧，与四川科技馆、四川省图书馆、四川省美术馆、锦城艺术宫、皇城清真寺相邻。新馆由萨瑟兰-赫西建筑事务所（Sutherland Hussey Harris）设计，占地面积约11333平方米，总建筑面积65000平方米，共9层，表皮由黄铜覆盖，呈现出“金镶玉”的独特样貌，是中国西南地区规模最大的城市博物馆。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "青羊区",
+      "en": "青羊区",
+      "zh": "青羊区"
+    },
+    "coordinates": {
+      "lat": 30.659669,
+      "lng": 104.0611267
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Chengdu_Museum_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chengdu_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-sichuan-museum-8723544",
+    "source": "generated",
+    "title": {
+      "en": "Sichuan Museum",
+      "fr": "Musée du Sichuan",
+      "zh": "四川博物院"
+    },
+    "summary": {
+      "fr": "Musée de Chengdu (Chine).",
+      "en": "The Sichuan Museum is a public provincial museum in Chengdu, Sichuan, China. It is owned and funded by the Sichuan Provincial People's Government.",
+      "zh": "四川博物院位于中国四川省成都市城西青羊区，浣花溪公园旁，始建于1941年，是中国西南地区规模最大的综合性博物馆，藏品数量在中国大陆各类博物馆中位居第六，现有院藏文物35万余件，其中珍贵文物7万余件，国家一级文物1399件…"
+    },
+    "longDescription": {
+      "fr": "The Sichuan Museum is a public provincial museum in Chengdu, Sichuan, China. It is owned and funded by the Sichuan Provincial People's Government. Founded in 1941, the museum holds collections spanning the archeology, history, art, and ethnography of Sichuan and the wider Ba-Shu region. As of 2026, the museum held more than 360,000 cultural objects, including 1,318 objects classified as first-grade cultural relics under China's system of cultural-property protection.",
+      "en": "The Sichuan Museum is a public provincial museum in Chengdu, Sichuan, China. It is owned and funded by the Sichuan Provincial People's Government. Founded in 1941, the museum holds collections spanning the archeology, history, art, and ethnography of Sichuan and the wider Ba-Shu region. As of 2026, the museum held more than 360,000 cultural objects, including 1,318 objects classified as first-grade cultural relics under China's system of cultural-property protection.",
+      "zh": "四川博物院位于中国四川省成都市城西青羊区，浣花溪公园旁，始建于1941年，是中国西南地区规模最大的综合性博物馆，藏品数量在中国大陆各类博物馆中位居第六，现有院藏文物35万余件，其中珍贵文物7万余件，国家一级文物1399件。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "青羊区",
+      "en": "青羊区",
+      "zh": "青羊区"
+    },
+    "coordinates": {
+      "lat": 30.6631852,
+      "lng": 104.031695
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sichuan_Provincial_Museum_-_Chengdu%2C_China_-_DSC04119.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E5%8D%9A%E7%89%A9%E9%99%A2",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-mao-zedong-statue-2678570",
+    "source": "generated",
+    "title": {
+      "en": "Mao Zedong Statue",
+      "fr": "Mao Zedong Statue",
+      "zh": "毛泽东雕像"
+    },
+    "summary": {
+      "fr": "Mémorial à Chengdu.",
+      "en": "The Mao Zedong Statue is a marble sculpture located in Tianfu Square, Chengdu, Sichuan, China. The monument stands 30 m (98.4 ft) tall and depicts Mao Zedong with an outstretched arm.",
+      "zh": "成都毛泽东雕像坐落在中华人民共和国四川省成都市天府广场，面向正南方的人民南路，高30米，以毛泽东身穿大衣，右手往前挥手，左手握拳放在背后的形象雕塑，于1969年建成。 修建雕像前，此处原本是蜀王府的一部分。"
+    },
+    "longDescription": {
+      "fr": "The Mao Zedong Statue is a marble sculpture located in Tianfu Square, Chengdu, Sichuan, China. The monument stands 30 m (98.4 ft) tall and depicts Mao Zedong with an outstretched arm. Before 1967, the site was occupied by an ancient palace from the Shu Kingdom of ancient Sichuan. The palace was destroyed by Red Guards and the moat around it filled in to make an air raid shelter in 1967.",
+      "en": "The Mao Zedong Statue is a marble sculpture located in Tianfu Square, Chengdu, Sichuan, China. The monument stands 30 m (98.4 ft) tall and depicts Mao Zedong with an outstretched arm. Before 1967, the site was occupied by an ancient palace from the Shu Kingdom of ancient Sichuan. The palace was destroyed by Red Guards and the moat around it filled in to make an air raid shelter in 1967.",
+      "zh": "成都毛泽东雕像坐落在中华人民共和国四川省成都市天府广场，面向正南方的人民南路，高30米，以毛泽东身穿大衣，右手往前挥手，左手握拳放在背后的形象雕塑，于1969年建成。\n修建雕像前，此处原本是蜀王府的一部分。文化大革命爆发后，1967年5月，“四川省革命委员会筹备小组”和各群众组织决定拆毁老皇城，修造“万岁馆”（今四川科技馆）。1967年6月6日，由成都军区副司令员李文清代表张国华、梁兴初等四川领导，主持动土奠基典礼。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6612661,
+      "lng": 104.0633079
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mémorial",
+      "en": "Memorial",
+      "zh": "纪念馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/IMGP2339_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Statue_of_Mao_Zedong,_Chengdu",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-john-s-church-chengdu-0868216",
+    "source": "generated",
+    "title": {
+      "en": "St. John's Church, Chengdu",
+      "fr": "Église Saint-Jean de Chengdu",
+      "zh": "上翔堂"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "St John's Church, today known as Shangxiang Christian Church, is a Protestant church situated on Shangxiang Street in the city of Chengdu, Sichuan Province.",
+      "zh": "上翔堂，原名圣约翰堂，是位于中国四川省成都市顺城大街西侧的一座基督教教堂，南临大有巷，北临上翔街，始建于1909年，原为中华圣公会西川教区主教座堂，1992年3月因顺城大街城市改造改建后更为现名，今为成都市基督教三自爱国…"
+    },
+    "longDescription": {
+      "fr": "St John's Church, today known as Shangxiang Christian Church, is a Protestant church situated on Shangxiang Street in the city of Chengdu, Sichuan Province. Founded in 1909, the church had been the seat of the Anglican Bishop of West Szechwan, practically making it the cathedral of this bishopric. It has been subjected to the control of the state-sanctioned Three-Self Patriotic Church since 1954.",
+      "en": "St John's Church, today known as Shangxiang Christian Church, is a Protestant church situated on Shangxiang Street in the city of Chengdu, Sichuan Province. Founded in 1909, the church had been the seat of the Anglican Bishop of West Szechwan, practically making it the cathedral of this bishopric. It has been subjected to the control of the state-sanctioned Three-Self Patriotic Church since 1954.",
+      "zh": "上翔堂，原名圣约翰堂，是位于中国四川省成都市顺城大街西侧的一座基督教教堂，南临大有巷，北临上翔街，始建于1909年，原为中华圣公会西川教区主教座堂，1992年3月因顺城大街城市改造改建后更为现名，今为成都市基督教三自爱国运动委员会所在地。2007年6月1日公佈為第七批四川省文物保护单位。\n1891年圣公会传教士何诗白（J. H. Horsburgh）到达成都。1895年成立华西教区，第一任会督为盖士利（William Wharton Cassel）。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.66357,
+      "lng": 104.06783
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/The_St._John%27s_Christian_Church_in_Chengdu_01_2014-09.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/St_John%27s_Church,_Chengdu",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-museum-of-contemporary-art-chengdu-0588416",
+    "source": "generated",
+    "title": {
+      "en": "Museum of Contemporary Art Chengdu",
+      "fr": "Museum of Contemporary Art Chengdu",
+      "zh": "成都当代美术馆"
+    },
+    "summary": {
+      "fr": "Musée à Chengdu.",
+      "en": "The Museum of Contemporary Art Chengdu is a museum of contemporary art at Chengdu Tianfu Software Park in Chengdu, Sichuan, China.",
+      "zh": "成都当代美术馆是一座位于中华人民共和国四川省成都市武侯区成都高新区天华二路219号的美术馆。 专门从事中国和全球各地展览，翻译和收藏中国当代艺术。"
+    },
+    "longDescription": {
+      "fr": "The Museum of Contemporary Art Chengdu is a museum of contemporary art at Chengdu Tianfu Software Park in Chengdu, Sichuan, China. It was founded by an investment company established by the Chengdu High-tech Zone Administrative Committee.",
+      "en": "The Museum of Contemporary Art Chengdu is a museum of contemporary art at Chengdu Tianfu Software Park in Chengdu, Sichuan, China. It was founded by an investment company established by the Chengdu High-tech Zone Administrative Committee.",
+      "zh": "成都当代美术馆是一座位于中华人民共和国四川省成都市武侯区成都高新区天华二路219号的美术馆。 专门从事中国和全球各地展览，翻译和收藏中国当代艺术。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.553888888,
+      "lng": 104.044166666
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Museum_of_Contemporary_Art_Chengdu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art_Chengdu",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinjiang-hotel-1650493",
+    "source": "generated",
+    "title": {
+      "en": "Jinjiang Hotel",
+      "fr": "Jinjiang Hotel",
+      "zh": "锦江宾馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Sichuan Jinjiang Hotel (四川锦江宾馆) is a state guest house and official reception hotel in Chengdu, Sichuan, China.",
+      "zh": "四川锦江宾馆（英語：Sichuan Jinjiang Hotel）是位于四川省成都市的一家半官方接待酒店。"
+    },
+    "longDescription": {
+      "fr": "Sichuan Jinjiang Hotel (四川锦江宾馆) is a state guest house and official reception hotel in Chengdu, Sichuan, China. The hotel was established by the Sichuan Provincial People's Government in 1958, and named by Chinese top generals Zhu De and Chen Yi. The hotel is located near the geographical center of the City of Chengdu and right adjacent to the Sichuan Provincial Congress. It serves as the official residence for visiting domestic and foreign dignitaries to Sichuan and Western China.",
+      "en": "Sichuan Jinjiang Hotel (四川锦江宾馆) is a state guest house and official reception hotel in Chengdu, Sichuan, China. The hotel was established by the Sichuan Provincial People's Government in 1958, and named by Chinese top generals Zhu De and Chen Yi. The hotel is located near the geographical center of the City of Chengdu and right adjacent to the Sichuan Provincial Congress. It serves as the official residence for visiting domestic and foreign dignitaries to Sichuan and Western China.",
+      "zh": "四川锦江宾馆（英語：Sichuan Jinjiang Hotel）是位于四川省成都市的一家半官方接待酒店。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.650570009,
+      "lng": 104.062347726
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Sichuan_Jinjiang_Hotel_20241007153243.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Sichuan_Jinjiang_Hotel",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tianfu-art-park-9655282",
+    "source": "generated",
+    "title": {
+      "en": "Tianfu Art Park",
+      "fr": "Tianfu Art Park",
+      "zh": "天府艺术公园"
+    },
+    "summary": {
+      "fr": "Parc à Chengdu.",
+      "en": "The Tianfu Art Park is an urban park with two art museums in the Jinniu District, northwest of central Chengdu, Sichuan, China.",
+      "zh": "天府艺术公园是中华人民共和国四川省成都市金牛区的一个公园，位于金泉街道金牛大道金牛坝路388号，北三环路外侧，于2021年开放。公园南靠三环路，北侧紧邻金牛宾馆，西侧是金牛坝路，东侧是华严路。"
+    },
+    "longDescription": {
+      "fr": "The Tianfu Art Park is an urban park with two art museums in the Jinniu District, northwest of central Chengdu, Sichuan, China.",
+      "en": "The Tianfu Art Park is an urban park with two art museums in the Jinniu District, northwest of central Chengdu, Sichuan, China.",
+      "zh": "天府艺术公园是中华人民共和国四川省成都市金牛区的一个公园，位于金泉街道金牛大道金牛坝路388号，北三环路外侧，于2021年开放。公园南靠三环路，北侧紧邻金牛宾馆，西侧是金牛坝路，东侧是华严路。天府艺术公园占地4.18公頃（62.7亩），园内设有迎桂湖（主湖）、荷华湖、芳菲湖、成都市天府美术馆、成都市当代艺术馆（由成都美院运营）、天府人文艺术图书馆、川剧艺术馆、文博坊、文商坊、文创坊。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.713287,
+      "lng": 104.019714
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_lake_in_the_Tianfu_Art_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tianfu_Art_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chengdu-tianfu-art-museum-9655117",
+    "source": "generated",
+    "title": {
+      "en": "Chengdu Tianfu Art Museum",
+      "fr": "Chengdu Tianfu Art Museum",
+      "zh": "成都市天府美术馆"
+    },
+    "summary": {
+      "fr": "Musée à Chengdu.",
+      "en": "Chengdu Tianfu Art Museum is a public contemporary art museum in Chengdu, Sichuan, China.",
+      "zh": "成都市天府美术馆位于中华人民共和国四川省成都市金牛区华严路181号天府艺术公园内，是一座美术馆。美术馆总面积近4万平方米，展陈面积近1.3万平方米。 该馆与新建的成都当代艺术馆共同于2021年成都双年展期间开放。"
+    },
+    "longDescription": {
+      "fr": "Chengdu Tianfu Art Museum is a public contemporary art museum in Chengdu, Sichuan, China.",
+      "en": "Chengdu Tianfu Art Museum is a public contemporary art museum in Chengdu, Sichuan, China.",
+      "zh": "成都市天府美术馆位于中华人民共和国四川省成都市金牛区华严路181号天府艺术公园内，是一座美术馆。美术馆总面积近4万平方米，展陈面积近1.3万平方米。\n该馆与新建的成都当代艺术馆共同于2021年成都双年展期间开放。 该馆聚焦成都本土艺术，其建筑屋顶采用成都市花芙蓉花瓣的造型。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.715185,
+      "lng": 104.021828
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/The_Chengdu_Tianfu_Art_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chengdu_Tianfu_Art_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-sichuan-army-memorial-2424102",
+    "source": "generated",
+    "title": {
+      "en": "Sichuan Army Memorial",
+      "fr": "Sichuan Army Memorial",
+      "zh": "川军抗日阵亡将士纪念碑"
+    },
+    "summary": {
+      "fr": "Œuvre d'art à Chengdu.",
+      "en": "Public artwork in Chengdu.",
+      "zh": "川军抗日阵亡将士纪念碑，位于中华人民共和国四川省成都市青羊区人民公园东门外，为中国著名雕塑家刘开渠的作品，意为纪念川军为抗日战争所做出的巨大贡献，纪念碑最初于1944年7月7日正式建成，竖立在成都东门城门洞，即川军出川抗…"
+    },
+    "longDescription": {
+      "fr": "川军抗日阵亡将士纪念碑，位于中华人民共和国四川省成都市青羊区人民公园东门外，为中国著名雕塑家刘开渠的作品，意为纪念川军为抗日战争所做出的巨大贡献，纪念碑最初于1944年7月7日正式建成，竖立在成都东门城门洞，即川军出川抗日征程的起点。\n1960年代文革時，銅像是以“國民黨兵痞”的罪名，慘遭砸毀。1985年后，成都市人民政府邀请原作者、时已年逾八旬的刘开渠作指导，按照原貌并放大重塑此纪念碑，安放于东门二环路万年场十字路口中心位置，于1989年8月15日正式剪彩。2007年8月15日，因万年场路口交通改造，该纪念碑正式移立于成都市人民公园东门外，此处也正是1937年川军出川抗日誓师大会的召开地。",
+      "en": "川军抗日阵亡将士纪念碑，位于中华人民共和国四川省成都市青羊区人民公园东门外，为中国著名雕塑家刘开渠的作品，意为纪念川军为抗日战争所做出的巨大贡献，纪念碑最初于1944年7月7日正式建成，竖立在成都东门城门洞，即川军出川抗日征程的起点。\n1960年代文革時，銅像是以“國民黨兵痞”的罪名，慘遭砸毀。1985年后，成都市人民政府邀请原作者、时已年逾八旬的刘开渠作指导，按照原貌并放大重塑此纪念碑，安放于东门二环路万年场十字路口中心位置，于1989年8月15日正式剪彩。2007年8月15日，因万年场路口交通改造，该纪念碑正式移立于成都市人民公园东门外，此处也正是1937年川军出川抗日誓师大会的召开地。",
+      "zh": "川军抗日阵亡将士纪念碑，位于中华人民共和国四川省成都市青羊区人民公园东门外，为中国著名雕塑家刘开渠的作品，意为纪念川军为抗日战争所做出的巨大贡献，纪念碑最初于1944年7月7日正式建成，竖立在成都东门城门洞，即川军出川抗日征程的起点。\n1960年代文革時，銅像是以“國民黨兵痞”的罪名，慘遭砸毀。1985年后，成都市人民政府邀请原作者、时已年逾八旬的刘开渠作指导，按照原貌并放大重塑此纪念碑，安放于东门二环路万年场十字路口中心位置，于1989年8月15日正式剪彩。2007年8月15日，因万年场路口交通改造，该纪念碑正式移立于成都市人民公园东门外，此处也正是1937年川军出川抗日誓师大会的召开地。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6588737,
+      "lng": 104.0577344
+    },
+    "category": "photo-spot",
+    "subCategory": {
+      "fr": "Œuvre d'art",
+      "en": "Public artwork",
+      "zh": "公共艺术"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 60
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/20250519_%E5%B7%9D%E8%BB%8D%E6%8A%97%E6%97%A5%E9%99%A3%E4%BA%A1%E5%B0%87%E5%A3%AB%E7%B4%80%E5%BF%B5%E7%A2%91.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B7%9D%E5%86%9B%E6%8A%97%E6%97%A5%E9%98%B5%E4%BA%A1%E5%B0%86%E5%A3%AB%E7%BA%AA%E5%BF%B5%E7%A2%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-tomb-of-meng-zhixiang-5818313",
@@ -810,14 +1414,14 @@
       "zh": "孟知祥墓"
     },
     "summary": {
-      "fr": "tomb - Chengdu",
-      "en": "tomb - Chengdu",
-      "zh": "孟知祥墓又称和陵，位于四川省成都市北郊的磨盘山。孟知祥是五代后蜀皇帝。他的陵墓是在南方少有具北方草原建筑风格的陵墓。。 1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。"
+      "fr": "Cimetière à Chengdu.",
+      "en": "Cemetery in Chengdu.",
+      "zh": "孟知祥墓又称和陵，位于中华人民共和国四川省成都市成华区白莲池街道石岭社区六组磨盘山。孟知祥是五代后蜀皇帝。他的陵墓是在南方少有具北方草原建筑风格的陵墓。。"
     },
     "longDescription": {
-      "fr": "孟知祥墓又称和陵，位于四川省成都市北郊的磨盘山。孟知祥是五代后蜀皇帝。他的陵墓是在南方少有具北方草原建筑风格的陵墓。。\n1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。",
-      "en": "孟知祥墓又称和陵，位于四川省成都市北郊的磨盘山。孟知祥是五代后蜀皇帝。他的陵墓是在南方少有具北方草原建筑风格的陵墓。。\n1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。",
-      "zh": "孟知祥墓又称和陵，位于四川省成都市北郊的磨盘山。孟知祥是五代后蜀皇帝。他的陵墓是在南方少有具北方草原建筑风格的陵墓。。\n1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。"
+      "fr": "孟知祥墓又称和陵，位于中华人民共和国四川省成都市成华区白莲池街道石岭社区六组磨盘山。孟知祥是五代后蜀皇帝。他的陵墓是在南方少有具北方草原建筑风格的陵墓。。\n1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。",
+      "en": "孟知祥墓又称和陵，位于中华人民共和国四川省成都市成华区白莲池街道石岭社区六组磨盘山。孟知祥是五代后蜀皇帝。他的陵墓是在南方少有具北方草原建筑风格的陵墓。。\n1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。",
+      "zh": "孟知祥墓又称和陵，位于中华人民共和国四川省成都市成华区白莲池街道石岭社区六组磨盘山。孟知祥是五代后蜀皇帝。他的陵墓是在南方少有具北方草原建筑风格的陵墓。。\n1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。"
     },
     "citySlug": "chengdu",
     "district": {
@@ -831,9 +1435,9 @@
     },
     "category": "monument",
     "subCategory": {
-      "fr": "tomb",
-      "en": "tomb",
-      "zh": "tomb"
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
     },
     "difficulty": "easy",
     "budget": "low",
@@ -862,10 +1466,10 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E5%AD%9F%E7%9F%A5%E7%A5%A5%E5%A2%93.png",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E5%AD%9F%E7%9F%A5%E7%A5%A5%E5%A2%93.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E7%9F%A5%E7%A5%A5%E5%A2%93",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-shi-erqiao-site-2253501",
@@ -876,8 +1480,8 @@
       "zh": "十二桥遗址"
     },
     "summary": {
-      "fr": "Site archeologique - Chengdu",
-      "en": "Archaeological site - Chengdu",
+      "fr": "Site archéologique à Chengdu.",
+      "en": "Archaeological site in Chengdu, People's Republic of China.",
       "zh": "十二桥遗址，位于四川省成都市青羊区十二桥路南侧，成都市文物考古研究院（原成都博物院）院内，1985－1989年发掘，为一处重要的商周时期建筑遗存。1987年1月16日公佈為四川省第二批文物保護單位。"
     },
     "longDescription": {
@@ -928,10 +1532,10 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/%E5%8D%81%E4%BA%8C%E6%A1%A5%E9%81%97%E5%9D%80%E5%9B%BD%E4%BF%9D%E7%A2%91.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/%E5%8D%81%E4%BA%8C%E6%A1%A5%E9%81%97%E5%9D%80%E5%9B%BD%E4%BF%9D%E7%A2%91.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E6%A1%A5%E9%81%97%E5%9D%80",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-chenghan-tomb-8549839",
@@ -942,8 +1546,8 @@
       "zh": "成汉墓"
     },
     "summary": {
-      "fr": "tomb - Chengdu",
-      "en": "tomb - Chengdu",
+      "fr": "Tombeau à Chengdu.",
+      "en": "Tomb in Chengdu.",
       "zh": "成汉墓位于四川省成都市武侯区国学巷37号的四川大学华西医院院内，于1966年被发现，最终于1985年被正式发掘。经过多方考证，得出成汉墓很大概率是成汉哀帝李班的墓葬。"
     },
     "longDescription": {
@@ -963,9 +1567,9 @@
     },
     "category": "monument",
     "subCategory": {
-      "fr": "tomb",
-      "en": "tomb",
-      "zh": "tomb"
+      "fr": "Tombeau",
+      "en": "Tomb",
+      "zh": "陵墓"
     },
     "difficulty": "easy",
     "budget": "low",
@@ -994,10 +1598,10 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%E6%88%90%E6%B1%89%E5%A2%93_01.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%E6%88%90%E6%B1%89%E5%A2%93_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%88%90%E6%B1%89%E5%A2%93",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-neighborhood-relics-of-tang-and-song-dynasties-a-0027173",
@@ -1008,14 +1612,14 @@
       "zh": "江南馆街街坊遗址"
     },
     "summary": {
-      "fr": "Site archeologique - Chengdu",
-      "en": "Archaeological site - Chengdu",
-      "zh": "江南馆街街坊遗址，位于四川省成都市锦江区原江南馆街，遺址以唐、宋時期的街道、房址和排水設施為主體構成，有錯磚路4條、泥土支路4條、房址22座，大小排水渠16條。"
+      "fr": "Site archéologique à Chengdu.",
+      "en": "Archaeological site in Chengdu.",
+      "zh": "江南馆街街坊遗址，位于四川省成都市锦江区原江南馆街，遺址以唐、宋時期的街道、房址和排水設施為主體構成，有铺磚路4條、泥土支路4條、房址22座，大小排水渠16條。"
     },
     "longDescription": {
-      "fr": "江南馆街街坊遗址，位于四川省成都市锦江区原江南馆街，遺址以唐、宋時期的街道、房址和排水設施為主體構成，有錯磚路4條、泥土支路4條、房址22座，大小排水渠16條。遺址內遺跡保存較好，是填補成都城市考古空白的重大考古發現，遺址內各類遺跡十分豐富，主次街道、房屋、排水道（城市下水道）規劃科學，佈局合理。是四川境內已發現的唐、宋時期數十處遺址中保存最為完整的一處，為研究唐、宋時期的建築形制、風格、營造技術提供了重要的實物資料。于2007年10月进行勘探和发掘。",
-      "en": "江南馆街街坊遗址，位于四川省成都市锦江区原江南馆街，遺址以唐、宋時期的街道、房址和排水設施為主體構成，有錯磚路4條、泥土支路4條、房址22座，大小排水渠16條。遺址內遺跡保存較好，是填補成都城市考古空白的重大考古發現，遺址內各類遺跡十分豐富，主次街道、房屋、排水道（城市下水道）規劃科學，佈局合理。是四川境內已發現的唐、宋時期數十處遺址中保存最為完整的一處，為研究唐、宋時期的建築形制、風格、營造技術提供了重要的實物資料。于2007年10月进行勘探和发掘。",
-      "zh": "江南馆街街坊遗址，位于四川省成都市锦江区原江南馆街，遺址以唐、宋時期的街道、房址和排水設施為主體構成，有錯磚路4條、泥土支路4條、房址22座，大小排水渠16條。遺址內遺跡保存較好，是填補成都城市考古空白的重大考古發現，遺址內各類遺跡十分豐富，主次街道、房屋、排水道（城市下水道）規劃科學，佈局合理。是四川境內已發現的唐、宋時期數十處遺址中保存最為完整的一處，為研究唐、宋時期的建築形制、風格、營造技術提供了重要的實物資料。于2007年10月进行勘探和发掘。"
+      "fr": "江南馆街街坊遗址，位于四川省成都市锦江区原江南馆街，遺址以唐、宋時期的街道、房址和排水設施為主體構成，有铺磚路4條、泥土支路4條、房址22座，大小排水渠16條。遺址內遺跡保存較好，是填補成都城市考古空白的重大考古發現，遺址內各類遺跡十分豐富，主次街道、房屋、排水道（城市下水道）規劃科學，佈局合理。是四川境內已發現的唐、宋時期數十處遺址中保存最為完整的一處，為研究唐、宋時期的建築形制、風格、營造技術提供了重要的實物資料。于2007年10月进行勘探和发掘。",
+      "en": "江南馆街街坊遗址，位于四川省成都市锦江区原江南馆街，遺址以唐、宋時期的街道、房址和排水設施為主體構成，有铺磚路4條、泥土支路4條、房址22座，大小排水渠16條。遺址內遺跡保存較好，是填補成都城市考古空白的重大考古發現，遺址內各類遺跡十分豐富，主次街道、房屋、排水道（城市下水道）規劃科學，佈局合理。是四川境內已發現的唐、宋時期數十處遺址中保存最為完整的一處，為研究唐、宋時期的建築形制、風格、營造技術提供了重要的實物資料。于2007年10月进行勘探和发掘。",
+      "zh": "江南馆街街坊遗址，位于四川省成都市锦江区原江南馆街，遺址以唐、宋時期的街道、房址和排水設施為主體構成，有铺磚路4條、泥土支路4條、房址22座，大小排水渠16條。遺址內遺跡保存較好，是填補成都城市考古空白的重大考古發現，遺址內各類遺跡十分豐富，主次街道、房屋、排水道（城市下水道）規劃科學，佈局合理。是四川境內已發現的唐、宋時期數十處遺址中保存最為完整的一處，為研究唐、宋時期的建築形制、風格、營造技術提供了重要的實物資料。于2007年10月进行勘探和发掘。"
     },
     "citySlug": "chengdu",
     "district": {
@@ -1060,10 +1664,10 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E6%B1%9F%E5%8D%97%E9%A6%86%E8%A1%97%E8%A1%97%E5%9D%8A%E9%81%97%E5%9D%80%E7%85%A7%E7%89%87.JPG",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E6%B1%9F%E5%8D%97%E9%A6%86%E8%A1%97%E8%A1%97%E5%9D%8A%E9%81%97%E5%9D%80%E7%85%A7%E7%89%87.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%8D%97%E9%A6%86%E8%A1%97%E8%A1%97%E5%9D%8A%E9%81%97%E5%9D%80",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-jinsha-site-museum-8288880",
@@ -1074,8 +1678,8 @@
       "zh": "金沙遺址博物館"
     },
     "summary": {
-      "fr": "Musee - Chengdu",
-      "en": "Museum - Chengdu",
+      "fr": "Site archéologique à Chengdu.",
+      "en": "Museum in Chengdu, China.",
       "zh": "金沙遗址博物馆，位于中国四川省成都市青羊区金沙街道金沙遗址社区金沙遗址路2号，坐落在金沙遗址，是展示和研究金沙遗址的博物馆。"
     },
     "longDescription": {
@@ -1093,17 +1697,17 @@
       "lat": 30.6843156,
       "lng": 104.01041
     },
-    "category": "museum",
+    "category": "monument",
     "subCategory": {
-      "fr": "Musée",
-      "en": "Museum",
-      "zh": "博物馆"
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
     },
     "difficulty": "easy",
     "budget": "low",
     "duration": {
-      "minMinutes": 90,
-      "maxMinutes": 150
+      "minMinutes": 60,
+      "maxMinutes": 120
     },
     "bestTime": [
       "morning",
@@ -1111,441 +1715,37 @@
     ],
     "recommendedSeasons": [
       "printemps",
-      "ete",
-      "automne",
-      "hiver"
+      "automne"
     ],
     "crowd": "moderate",
     "touristLevel": "mixed",
     "localAuthenticity": 55,
-    "setting": "indoor",
-    "weatherSensitivity": "none",
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
     "familyFriendly": true,
     "soloFriendly": true,
     "nightActivity": false,
-    "rainCompatible": true,
+    "rainCompatible": false,
     "rating": 0,
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86_Jinsha_Site_Museum_5.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86_Jinsha_Site_Museum_5.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
-    "slug": "gen-chengdu-huangcheng-mosque-2845149",
+    "slug": "gen-azure-ram-temple-0554503",
     "source": "generated",
     "title": {
-      "en": "Chengdu Huangcheng Mosque",
-      "fr": "Chengdu Huangcheng Mosque",
-      "zh": "皇城清真寺"
-    },
-    "summary": {
-      "fr": "place of worship - Chengdu",
-      "en": "The Chengdu Huangcheng Mosque is a mosque in Qingyang District, Chengdu, in the Sichuan province of China. It is the largest mosque in Sichuan.",
-      "zh": "place of worship · 成都"
-    },
-    "longDescription": {
-      "fr": "The Chengdu Huangcheng Mosque is a mosque in Qingyang District, Chengdu, in the Sichuan province of China. It is the largest mosque in Sichuan.",
-      "en": "The Chengdu Huangcheng Mosque is a mosque in Qingyang District, Chengdu, in the Sichuan province of China. It is the largest mosque in Sichuan.",
-      "zh": "The Chengdu Huangcheng Mosque (Chinese: 成都皇城清真寺; pinyin: Chéngdū Huángchéng Qīngzhēnsì; lit. 'Mosque in the Imperial City Wall of Chengdu') is a mosque in Qingyang District, Chengdu, in the Sichuan province of China. It is the largest mosque in Sichuan."
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.6591715,
-      "lng": 104.0603829
-    },
-    "category": "spiritual",
-    "subCategory": {
-      "fr": "place of worship",
-      "en": "place of worship",
-      "zh": "place of worship"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 90,
-      "maxMinutes": 150
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "ete",
-      "automne",
-      "hiver"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 72,
-    "setting": "outdoor",
-    "weatherSensitivity": "low",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 58,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/%E6%88%90%E9%83%BD%E7%9A%87%E5%9F%8E%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg",
-    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chengdu_Huangcheng_Mosque",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-kuanzhai-xiangzi-8905842",
-    "source": "generated",
-    "title": {
-      "en": "Kuanzhai Xiangzi",
-      "fr": "Kuanzhai Xiangzi",
-      "zh": "宽窄巷子"
-    },
-    "summary": {
-      "fr": "Site touristique - Chengdu",
-      "en": "Attraction - Chengdu",
-      "zh": "宽窄巷子是中国四川省成都市的一个历史文化区，由三条东西方向的老街（自北向南依次是：宽巷子、窄巷子和井巷子）以及街道之间的居民宅院组成。"
-    },
-    "longDescription": {
-      "fr": "宽窄巷子是中国四川省成都市的一个历史文化区，由三条东西方向的老街（自北向南依次是：宽巷子、窄巷子和井巷子）以及街道之间的居民宅院组成。\n宽窄巷子所在的区域在清朝时为八旗居住之地，旧名宽窄胡同，宽巷子原名兴仁胡同，窄巷子名为太平胡同，井巷子名为如意胡同，辛亥革命后改为今称。从2007年起，成都市对宽窄巷子区域进行改造，搬迁原有的900余户居民，对50多个个院落、3万多平方米地面建筑进行修复、改造，并配置了1.1万多平方米地下停车场。2008年6月14日，宽窄巷子街区正式开放。",
-      "en": "宽窄巷子是中国四川省成都市的一个历史文化区，由三条东西方向的老街（自北向南依次是：宽巷子、窄巷子和井巷子）以及街道之间的居民宅院组成。\n宽窄巷子所在的区域在清朝时为八旗居住之地，旧名宽窄胡同，宽巷子原名兴仁胡同，窄巷子名为太平胡同，井巷子名为如意胡同，辛亥革命后改为今称。从2007年起，成都市对宽窄巷子区域进行改造，搬迁原有的900余户居民，对50多个个院落、3万多平方米地面建筑进行修复、改造，并配置了1.1万多平方米地下停车场。2008年6月14日，宽窄巷子街区正式开放。",
-      "zh": "宽窄巷子是中国四川省成都市的一个历史文化区，由三条东西方向的老街（自北向南依次是：宽巷子、窄巷子和井巷子）以及街道之间的居民宅院组成。\n宽窄巷子所在的区域在清朝时为八旗居住之地，旧名宽窄胡同，宽巷子原名兴仁胡同，窄巷子名为太平胡同，井巷子名为如意胡同，辛亥革命后改为今称。从2007年起，成都市对宽窄巷子区域进行改造，搬迁原有的900余户居民，对50多个个院落、3万多平方米地面建筑进行修复、改造，并配置了1.1万多平方米地下停车场。2008年6月14日，宽窄巷子街区正式开放。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.6661912,
-      "lng": 104.051265
-    },
-    "category": "monument",
-    "subCategory": {
-      "fr": "Site touristique",
-      "en": "Attraction",
-      "zh": "景点"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 60,
-      "maxMinutes": 120
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "automne"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 55,
-    "setting": "outdoor",
-    "weatherSensitivity": "moderate",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 58,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Chengdu_travel_045_%2836150300546%29.jpg",
-    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%BD%E7%AA%84%E5%B7%B7%E5%AD%90",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-sichuan-grand-theatre-5834575",
-    "source": "generated",
-    "title": {
-      "en": "Sichuan Grand Theatre",
-      "fr": "Sichuan Grand Theatre",
-      "zh": "四川大剧院"
-    },
-    "summary": {
-      "fr": "Theatre - Chengdu",
-      "en": "Theatre - Chengdu",
-      "zh": "四川大剧院是位于中华人民共和国四川省成都市的一座大型综合剧院建筑，是成都市中心天府广场公共文化建筑群的一部分。"
-    },
-    "longDescription": {
-      "fr": "四川大剧院是位于中华人民共和国四川省成都市的一座大型综合剧院建筑，是成都市中心天府广场公共文化建筑群的一部分。四川大剧院总建筑面积59000平方米，包含一个1600座大剧场、一个450座小剧场和一个7厅影院，以及附属的休憩、商业、设备、停车空间。剧院于2019年落成后，取代了服役32年的锦城艺术宫，成为了成都市乃至四川省最专业的剧场。",
-      "en": "四川大剧院是位于中华人民共和国四川省成都市的一座大型综合剧院建筑，是成都市中心天府广场公共文化建筑群的一部分。四川大剧院总建筑面积59000平方米，包含一个1600座大剧场、一个450座小剧场和一个7厅影院，以及附属的休憩、商业、设备、停车空间。剧院于2019年落成后，取代了服役32年的锦城艺术宫，成为了成都市乃至四川省最专业的剧场。",
-      "zh": "四川大剧院是位于中华人民共和国四川省成都市的一座大型综合剧院建筑，是成都市中心天府广场公共文化建筑群的一部分。四川大剧院总建筑面积59000平方米，包含一个1600座大剧场、一个450座小剧场和一个7厅影院，以及附属的休憩、商业、设备、停车空间。剧院于2019年落成后，取代了服役32年的锦城艺术宫，成为了成都市乃至四川省最专业的剧场。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.6613998,
-      "lng": 104.0657519
-    },
-    "category": "show",
-    "subCategory": {
-      "fr": "Théâtre",
-      "en": "Theatre",
-      "zh": "剧院"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 90,
-      "maxMinutes": 150
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "ete",
-      "automne",
-      "hiver"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 55,
-    "setting": "indoor",
-    "weatherSensitivity": "none",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": true,
-    "rainCompatible": true,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 58,
-    "badges": [
-      "night-owl"
-    ],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sichuan_Grand_Theatre%2C_2024-12-12.jpg",
-    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%89%A7%E9%99%A2",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-liu-xiang-mausoleum-7197359",
-    "source": "generated",
-    "title": {
-      "en": "Liu Xiang Mausoleum",
-      "fr": "Liu Xiang Mausoleum",
-      "zh": "刘湘陵园"
-    },
-    "summary": {
-      "fr": "Parc - Chengdu",
-      "en": "Park - Chengdu",
-      "zh": "劉湘陵園位於四川省成都市武侯區，東臨成都武侯祠，為川军将领劉湘之墓園。建于1941年，占地130亩，由建筑大师杨廷宝主持设计。"
-    },
-    "longDescription": {
-      "fr": "劉湘陵園位於四川省成都市武侯區，東臨成都武侯祠，為川军将领劉湘之墓園。建于1941年，占地130亩，由建筑大师杨廷宝主持设计。1953年与武侯祠合为南郊公园，1974年武侯祠从南郊公园分出，2003年起南郊公园由武侯祠博物馆管理，刘湘陵园又称为武侯祠博物馆西区。\n1981年4月4日，南郊公园被公布为成都市文物保护单位。",
-      "en": "劉湘陵園位於四川省成都市武侯區，東臨成都武侯祠，為川军将领劉湘之墓園。建于1941年，占地130亩，由建筑大师杨廷宝主持设计。1953年与武侯祠合为南郊公园，1974年武侯祠从南郊公园分出，2003年起南郊公园由武侯祠博物馆管理，刘湘陵园又称为武侯祠博物馆西区。\n1981年4月4日，南郊公园被公布为成都市文物保护单位。",
-      "zh": "劉湘陵園位於四川省成都市武侯區，東臨成都武侯祠，為川军将领劉湘之墓園。建于1941年，占地130亩，由建筑大师杨廷宝主持设计。1953年与武侯祠合为南郊公园，1974年武侯祠从南郊公园分出，2003年起南郊公园由武侯祠博物馆管理，刘湘陵园又称为武侯祠博物馆西区。\n1981年4月4日，南郊公园被公布为成都市文物保护单位。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.6492082,
-      "lng": 104.0445534
-    },
-    "category": "park",
-    "subCategory": {
-      "fr": "Parc",
-      "en": "Park",
-      "zh": "公园"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 60,
-      "maxMinutes": 120
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "automne"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 65,
-    "setting": "outdoor",
-    "weatherSensitivity": "moderate",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 58,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E5%88%98%E6%B9%98%E5%A2%93.jpg",
-    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%88%98%E6%B9%98%E9%99%B5%E5%9B%AD",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-monument-to-the-martyrs-of-the-railway-protectio-1160362",
-    "source": "generated",
-    "title": {
-      "en": "Monument to the Martyrs of the Railway Protection Movement",
-      "fr": "Monument to the Martyrs of the Railway Protection Movement",
-      "zh": "辛亥秋保路死事纪念碑"
-    },
-    "summary": {
-      "fr": "Memorial - Chengdu",
-      "en": "Memorial - Chengdu",
-      "zh": "辛亥秋保路死事纪念碑位于中华人民共和国四川省成都市青羊区少城街道成都人民公园西北部，是一座砖石结构的方尖碑。该碑始建于1913年，是当时川汉铁路总公司为了纪念1911年四川保路运动中牺牲烈士而修建的纪念建筑。"
-    },
-    "longDescription": {
-      "fr": "辛亥秋保路死事纪念碑位于中华人民共和国四川省成都市青羊区少城街道成都人民公园西北部，是一座砖石结构的方尖碑。该碑始建于1913年，是当时川汉铁路总公司为了纪念1911年四川保路运动中牺牲烈士而修建的纪念建筑。该碑通高31.86米，由碑台、碑座、碑身、碑顶四部分组成，其中碑身四面写有不同字体的“辛亥秋保路死事纪念碑”字样。建成后该碑历经多次维修，1988年被列为全国重点文物保护单位。",
-      "en": "辛亥秋保路死事纪念碑位于中华人民共和国四川省成都市青羊区少城街道成都人民公园西北部，是一座砖石结构的方尖碑。该碑始建于1913年，是当时川汉铁路总公司为了纪念1911年四川保路运动中牺牲烈士而修建的纪念建筑。该碑通高31.86米，由碑台、碑座、碑身、碑顶四部分组成，其中碑身四面写有不同字体的“辛亥秋保路死事纪念碑”字样。建成后该碑历经多次维修，1988年被列为全国重点文物保护单位。",
-      "zh": "辛亥秋保路死事纪念碑位于中华人民共和国四川省成都市青羊区少城街道成都人民公园西北部，是一座砖石结构的方尖碑。该碑始建于1913年，是当时川汉铁路总公司为了纪念1911年四川保路运动中牺牲烈士而修建的纪念建筑。该碑通高31.86米，由碑台、碑座、碑身、碑顶四部分组成，其中碑身四面写有不同字体的“辛亥秋保路死事纪念碑”字样。建成后该碑历经多次维修，1988年被列为全国重点文物保护单位。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.6607659,
-      "lng": 104.0544761
-    },
-    "category": "monument",
-    "subCategory": {
-      "fr": "Mémorial",
-      "en": "Memorial",
-      "zh": "纪念馆"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 60,
-      "maxMinutes": 120
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "automne"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 55,
-    "setting": "outdoor",
-    "weatherSensitivity": "moderate",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 58,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/20250519_%E8%BE%9B%E4%BA%A5%E7%A7%8B%E4%BF%9D%E8%B7%AF%E6%AD%BB%E4%BA%8B%E7%B4%80%E5%BF%B5%E7%A2%91.jpg",
-    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E7%A7%8B%E4%BF%9D%E8%B7%AF%E6%AD%BB%E4%BA%8B%E7%BA%AA%E5%BF%B5%E7%A2%91",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-chengdu-twelve-bridge-martyrs-tombs-1920948",
-    "source": "generated",
-    "title": {
-      "en": "Chengdu Twelve Bridge Martyrs' Tombs",
-      "fr": "Chengdu Twelve Bridge Martyrs' Tombs",
-      "zh": "成都十二橋烈士墓"
-    },
-    "summary": {
-      "fr": "tomb - Chengdu",
-      "en": "tomb - Chengdu",
-      "zh": "成都十二桥烈士墓位于中国四川省成都市青羊区成都市文化公园内，是成都十二桥惨案中被枪决的政治犯之墓。"
-    },
-    "longDescription": {
-      "fr": "成都十二桥烈士墓位于中国四川省成都市青羊区成都市文化公园内，是成都十二桥惨案中被枪决的政治犯之墓。\n墓內埋葬的死者包括中国共产党党员杨伯恺、张大成、徐海东等；中国民主同盟和中国国民党革命委员会成员于渊、方智炯等；四川大学、华西协和大学学生余天觉和毛英才等。1961年7月13日公布為四川省第二批歷史及革命文物保護單位。1980年7月7日重新公佈為四川省第一批文物保護單位。",
-      "en": "成都十二桥烈士墓位于中国四川省成都市青羊区成都市文化公园内，是成都十二桥惨案中被枪决的政治犯之墓。\n墓內埋葬的死者包括中国共产党党员杨伯恺、张大成、徐海东等；中国民主同盟和中国国民党革命委员会成员于渊、方智炯等；四川大学、华西协和大学学生余天觉和毛英才等。1961年7月13日公布為四川省第二批歷史及革命文物保護單位。1980年7月7日重新公佈為四川省第一批文物保護單位。",
-      "zh": "成都十二桥烈士墓位于中国四川省成都市青羊区成都市文化公园内，是成都十二桥惨案中被枪决的政治犯之墓。\n墓內埋葬的死者包括中国共产党党员杨伯恺、张大成、徐海东等；中国民主同盟和中国国民党革命委员会成员于渊、方智炯等；四川大学、华西协和大学学生余天觉和毛英才等。1961年7月13日公布為四川省第二批歷史及革命文物保護單位。1980年7月7日重新公佈為四川省第一批文物保護單位。"
-    },
-    "citySlug": "chengdu",
-    "district": {
-      "fr": "Chengdu",
-      "en": "Chengdu",
-      "zh": "成都"
-    },
-    "coordinates": {
-      "lat": 30.6626259,
-      "lng": 104.0405707
-    },
-    "category": "monument",
-    "subCategory": {
-      "fr": "tomb",
-      "en": "tomb",
-      "zh": "tomb"
-    },
-    "difficulty": "easy",
-    "budget": "low",
-    "duration": {
-      "minMinutes": 60,
-      "maxMinutes": 120
-    },
-    "bestTime": [
-      "morning",
-      "afternoon"
-    ],
-    "recommendedSeasons": [
-      "printemps",
-      "automne"
-    ],
-    "crowd": "moderate",
-    "touristLevel": "mixed",
-    "localAuthenticity": 55,
-    "setting": "outdoor",
-    "weatherSensitivity": "moderate",
-    "familyFriendly": true,
-    "soloFriendly": true,
-    "nightActivity": false,
-    "rainCompatible": false,
-    "rating": 0,
-    "reviewCount": 0,
-    "editorialScore": 58,
-    "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E6%88%90%E9%83%BD%E5%8D%81%E4%BA%8C%E6%A1%A5%E7%83%88%E5%A3%AB%E5%A2%93_05_%28cropped%29.jpg",
-    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%8D%81%E4%BA%8C%E6%A9%8B%E7%83%88%E5%A3%AB%E5%A2%93",
-    "isVerified": false,
-    "lastUpdated": "2026-05-22"
-  },
-  {
-    "slug": "gen-grey-goat-temple-8440094",
-    "source": "generated",
-    "title": {
-      "en": "Grey Goat Temple",
-      "fr": "Grey Goat Temple",
+      "en": "Azure Ram Temple",
+      "fr": "Azure Ram Temple",
       "zh": "青羊宫"
     },
     "summary": {
-      "fr": "Temple - Chengdu",
-      "en": "Temple - Chengdu",
+      "fr": "Temple à Chengdu.",
+      "en": "Temple in Chengdu.",
       "zh": "青羊宫是中國一座道教廟宇，位于四川省成都市青羊区草堂街道一环路西二段9号，侧依锦江，被誉为“川西第一道观”、“西南第一丛林”，是全国著名的文物旅游景点和游览胜地，西南地区最大道观。"
     },
     "longDescription": {
@@ -1596,28 +1796,96 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E9%9D%92%E7%BE%8A%E5%AE%AB%E5%B1%B1%E9%97%A8_2024-10-17_02.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E9%9D%92%E7%BE%8A%E5%AE%AB%E5%B1%B1%E9%97%A8_2024-10-17_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%BE%8A%E5%AE%AB",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   },
   {
-    "slug": "gen-old-buildings-of-wangjianglou-9806909",
+    "slug": "gen-chengdu-huangcheng-mosque-2845149",
     "source": "generated",
     "title": {
-      "en": "Old Buildings of Wangjianglou",
-      "fr": "Old Buildings of Wangjianglou",
-      "zh": "望江楼古建筑群"
+      "en": "Chengdu Huangcheng Mosque",
+      "fr": "Chengdu Huangcheng Mosque",
+      "zh": "皇城清真寺"
     },
     "summary": {
-      "fr": "heritage - Chengdu",
-      "en": "heritage - Chengdu",
-      "zh": "望江樓古建築群位于中国成都市武侯区望江路的望江楼公园内，东临锦江，是成都市的标志性古建筑物之一。1991年4月16日公佈其中的崇麗閣為四川省第三批文物保護單位。2006年5月25日列為第六批全國重點文物保護單位。"
+      "fr": "Lieu de culte à Chengdu.",
+      "en": "The Chengdu Huangcheng Mosque is a mosque in Qingyang District, Chengdu, in the Sichuan province of China. It is the largest mosque in Sichuan.",
+      "zh": "成都宗教场所"
     },
     "longDescription": {
-      "fr": "望江樓古建築群位于中国成都市武侯区望江路的望江楼公园内，东临锦江，是成都市的标志性古建筑物之一。1991年4月16日公佈其中的崇麗閣為四川省第三批文物保護單位。2006年5月25日列為第六批全國重點文物保護單位。\n望江樓古建築群包括薛濤井、濯錦樓、吟詩樓、崇麗閣、浣箋亭、五雲仙館、泉香榭、流杯池、清婉室等。",
-      "en": "望江樓古建築群位于中国成都市武侯区望江路的望江楼公园内，东临锦江，是成都市的标志性古建筑物之一。1991年4月16日公佈其中的崇麗閣為四川省第三批文物保護單位。2006年5月25日列為第六批全國重點文物保護單位。\n望江樓古建築群包括薛濤井、濯錦樓、吟詩樓、崇麗閣、浣箋亭、五雲仙館、泉香榭、流杯池、清婉室等。",
-      "zh": "望江樓古建築群位于中国成都市武侯区望江路的望江楼公园内，东临锦江，是成都市的标志性古建筑物之一。1991年4月16日公佈其中的崇麗閣為四川省第三批文物保護單位。2006年5月25日列為第六批全國重點文物保護單位。\n望江樓古建築群包括薛濤井、濯錦樓、吟詩樓、崇麗閣、浣箋亭、五雲仙館、泉香榭、流杯池、清婉室等。"
+      "fr": "The Chengdu Huangcheng Mosque is a mosque in Qingyang District, Chengdu, in the Sichuan province of China. It is the largest mosque in Sichuan.",
+      "en": "The Chengdu Huangcheng Mosque is a mosque in Qingyang District, Chengdu, in the Sichuan province of China. It is the largest mosque in Sichuan.",
+      "zh": "The Chengdu Huangcheng Mosque (Chinese: 成都皇城清真寺; pinyin: Chéngdū Huángchéng Qīngzhēnsì; lit. 'Mosque in the Imperial City Wall of Chengdu') is a mosque in Qingyang District, Chengdu, in the Sichuan province of China. It is the largest mosque in Sichuan."
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "青羊区",
+      "en": "青羊区",
+      "zh": "青羊区"
+    },
+    "coordinates": {
+      "lat": 30.6591672,
+      "lng": 104.0603827
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/%E6%88%90%E9%83%BD%E7%9A%87%E5%9F%8E%E6%B8%85%E7%9C%9F%E5%AF%BA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chengdu_Huangcheng_Mosque",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-kuanzhai-xiangzi-8905842",
+    "source": "generated",
+    "title": {
+      "en": "Kuanzhai Xiangzi",
+      "fr": "Kuanzhai Xiangzi",
+      "zh": "宽窄巷子"
+    },
+    "summary": {
+      "fr": "Site touristique à Chengdu.",
+      "en": "Street in Chengdu, China.",
+      "zh": "宽窄巷子是中国四川省成都市的一个历史文化街区，位于青羊区长顺街附近，由三条东西方向的老街（自北向南依次是宽巷子、窄巷子和井巷子）以及街道之间的居民宅院组成，是成都遗留下来的较成规模的清朝古街道。"
+    },
+    "longDescription": {
+      "fr": "宽窄巷子是中国四川省成都市的一个历史文化街区，位于青羊区长顺街附近，由三条东西方向的老街（自北向南依次是宽巷子、窄巷子和井巷子）以及街道之间的居民宅院组成，是成都遗留下来的较成规模的清朝古街道。宽窄巷子步行街为首批“全国示范步行街”之一，也是国家级夜间文化和旅游消费集聚区。",
+      "en": "宽窄巷子是中国四川省成都市的一个历史文化街区，位于青羊区长顺街附近，由三条东西方向的老街（自北向南依次是宽巷子、窄巷子和井巷子）以及街道之间的居民宅院组成，是成都遗留下来的较成规模的清朝古街道。宽窄巷子步行街为首批“全国示范步行街”之一，也是国家级夜间文化和旅游消费集聚区。",
+      "zh": "宽窄巷子是中国四川省成都市的一个历史文化街区，位于青羊区长顺街附近，由三条东西方向的老街（自北向南依次是宽巷子、窄巷子和井巷子）以及街道之间的居民宅院组成，是成都遗留下来的较成规模的清朝古街道。宽窄巷子步行街为首批“全国示范步行街”之一，也是国家级夜间文化和旅游消费集聚区。"
     },
     "citySlug": "chengdu",
     "district": {
@@ -1626,14 +1894,14 @@
       "zh": "成都"
     },
     "coordinates": {
-      "lat": 30.6327059,
-      "lng": 104.0909407
+      "lat": 30.6661912,
+      "lng": 104.051265
     },
     "category": "monument",
     "subCategory": {
-      "fr": "heritage",
-      "en": "heritage",
-      "zh": "heritage"
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
     },
     "difficulty": "easy",
     "budget": "low",
@@ -1662,10 +1930,1204 @@
     "reviewCount": 0,
     "editorialScore": 58,
     "badges": [],
-    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Wangjianglou-Tower.jpg",
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Chengdu_travel_045_%2836150300546%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%BD%E7%AA%84%E5%B7%B7%E5%AD%90",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-sichuan-grand-theatre-5834575",
+    "source": "generated",
+    "title": {
+      "en": "Sichuan Grand Theatre",
+      "fr": "Sichuan Grand Theatre",
+      "zh": "四川大剧院"
+    },
+    "summary": {
+      "fr": "Théâtre à Chengdu.",
+      "en": "Theatre in Chengdu.",
+      "zh": "四川大剧院是位于中华人民共和国四川省成都市的一座大型综合剧院建筑，是成都市中心天府广场公共文化建筑群的一部分。"
+    },
+    "longDescription": {
+      "fr": "四川大剧院是位于中华人民共和国四川省成都市的一座大型综合剧院建筑，是成都市中心天府广场公共文化建筑群的一部分。四川大剧院总建筑面积59000平方米，包含一个1600座大剧场、一个450座小剧场和一个7厅影院，以及附属的休憩、商业、设备、停车空间。剧院于2019年落成后，取代了服役32年的锦城艺术宫，成为了成都市乃至四川省最专业的剧场。",
+      "en": "四川大剧院是位于中华人民共和国四川省成都市的一座大型综合剧院建筑，是成都市中心天府广场公共文化建筑群的一部分。四川大剧院总建筑面积59000平方米，包含一个1600座大剧场、一个450座小剧场和一个7厅影院，以及附属的休憩、商业、设备、停车空间。剧院于2019年落成后，取代了服役32年的锦城艺术宫，成为了成都市乃至四川省最专业的剧场。",
+      "zh": "四川大剧院是位于中华人民共和国四川省成都市的一座大型综合剧院建筑，是成都市中心天府广场公共文化建筑群的一部分。四川大剧院总建筑面积59000平方米，包含一个1600座大剧场、一个450座小剧场和一个7厅影院，以及附属的休憩、商业、设备、停车空间。剧院于2019年落成后，取代了服役32年的锦城艺术宫，成为了成都市乃至四川省最专业的剧场。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6613918,
+      "lng": 104.0657764
+    },
+    "category": "show",
+    "subCategory": {
+      "fr": "Théâtre",
+      "en": "Theatre",
+      "zh": "剧院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sichuan_Grand_Theatre%2C_2024-12-12.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%89%A7%E9%99%A2",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-donghuamen-site-5834576",
+    "source": "generated",
+    "title": {
+      "en": "Donghuamen Site",
+      "fr": "Donghuamen Site",
+      "zh": "成都东华门遗址"
+    },
+    "summary": {
+      "fr": "Site archéologique à Chengdu.",
+      "en": "Archaeological site in Chengdu.",
+      "zh": "成都东华门遗址，是位于中国四川省成都市市中心青羊区东华门街，成都体育中心南侧的一处成都市历史上的综合性城市遗址群。"
+    },
+    "longDescription": {
+      "fr": "成都东华门遗址，是位于中国四川省成都市市中心青羊区东华门街，成都体育中心南侧的一处成都市历史上的综合性城市遗址群。包括汉魏六朝文物、隋唐摩诃池遗址、唐代庭院遗址、宋代拼花散水小径、明代蜀王府内河道等历史遗迹的综合性城市建筑遗址。\n东华门遗址所在的天府广场这一片区域自秦代筑大城以来就是成都城市的中心。成都大城由张仪在前311年所建。",
+      "en": "成都东华门遗址，是位于中国四川省成都市市中心青羊区东华门街，成都体育中心南侧的一处成都市历史上的综合性城市遗址群。包括汉魏六朝文物、隋唐摩诃池遗址、唐代庭院遗址、宋代拼花散水小径、明代蜀王府内河道等历史遗迹的综合性城市建筑遗址。\n东华门遗址所在的天府广场这一片区域自秦代筑大城以来就是成都城市的中心。成都大城由张仪在前311年所建。",
+      "zh": "成都东华门遗址，是位于中国四川省成都市市中心青羊区东华门街，成都体育中心南侧的一处成都市历史上的综合性城市遗址群。包括汉魏六朝文物、隋唐摩诃池遗址、唐代庭院遗址、宋代拼花散水小径、明代蜀王府内河道等历史遗迹的综合性城市建筑遗址。\n东华门遗址所在的天府广场这一片区域自秦代筑大城以来就是成都城市的中心。成都大城由张仪在前311年所建。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6657417,
+      "lng": 104.0647807
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site archéologique",
+      "en": "Archaeological site",
+      "zh": "考古遗址"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Chengdu_Donghuamen_Site.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E4%B8%9C%E5%8D%8E%E9%97%A8%E9%81%97%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-liu-xiang-mausoleum-7197359",
+    "source": "generated",
+    "title": {
+      "en": "Liu Xiang Mausoleum",
+      "fr": "Liu Xiang Mausoleum",
+      "zh": "刘湘陵园"
+    },
+    "summary": {
+      "fr": "Cimetière à Chengdu.",
+      "en": "Cemetery in Chengdu.",
+      "zh": "劉湘陵園位於四川省成都市武侯區，東臨成都武侯祠，為川军将领劉湘之墓園。建于1941年，占地130亩，由建筑大师杨廷宝主持设计。"
+    },
+    "longDescription": {
+      "fr": "劉湘陵園位於四川省成都市武侯區，東臨成都武侯祠，為川军将领劉湘之墓園。建于1941年，占地130亩，由建筑大师杨廷宝主持设计。1953年与武侯祠合为南郊公园，1974年武侯祠从南郊公园分出，2003年起南郊公园由武侯祠博物馆管理，刘湘陵园又称为武侯祠博物馆西区。\n1981年4月4日，南郊公园被公布为成都市文物保护单位。",
+      "en": "劉湘陵園位於四川省成都市武侯區，東臨成都武侯祠，為川军将领劉湘之墓園。建于1941年，占地130亩，由建筑大师杨廷宝主持设计。1953年与武侯祠合为南郊公园，1974年武侯祠从南郊公园分出，2003年起南郊公园由武侯祠博物馆管理，刘湘陵园又称为武侯祠博物馆西区。\n1981年4月4日，南郊公园被公布为成都市文物保护单位。",
+      "zh": "劉湘陵園位於四川省成都市武侯區，東臨成都武侯祠，為川军将领劉湘之墓園。建于1941年，占地130亩，由建筑大师杨廷宝主持设计。1953年与武侯祠合为南郊公园，1974年武侯祠从南郊公园分出，2003年起南郊公园由武侯祠博物馆管理，刘湘陵园又称为武侯祠博物馆西区。\n1981年4月4日，南郊公园被公布为成都市文物保护单位。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6492082,
+      "lng": 104.0445534
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E5%88%98%E6%B9%98%E5%A2%93.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%88%98%E6%B9%98%E9%99%B5%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-monument-to-the-martyrs-of-the-railway-protectio-1160362",
+    "source": "generated",
+    "title": {
+      "en": "Monument to the Martyrs of the Railway Protection Movement",
+      "fr": "Monument to the Martyrs of the Railway Protection Movement",
+      "zh": "辛亥秋保路死事纪念碑"
+    },
+    "summary": {
+      "fr": "Mémorial à Chengdu.",
+      "en": "Memorial in Chengdu.",
+      "zh": "辛亥秋保路死事纪念碑位于中华人民共和国四川省成都市青羊区少城街道成都人民公园西北部，是一座砖石结构的方尖碑。该碑始建于1913年，是当时川汉铁路总公司为了纪念1911年四川保路运动中牺牲烈士而修建的纪念建筑。"
+    },
+    "longDescription": {
+      "fr": "辛亥秋保路死事纪念碑位于中华人民共和国四川省成都市青羊区少城街道成都人民公园西北部，是一座砖石结构的方尖碑。该碑始建于1913年，是当时川汉铁路总公司为了纪念1911年四川保路运动中牺牲烈士而修建的纪念建筑。该碑通高31.86米，由碑台、碑座、碑身、碑顶四部分组成，其中碑身四面写有不同字体的“辛亥秋保路死事纪念碑”字样。建成后该碑历经多次维修，1988年被列为全国重点文物保护单位。",
+      "en": "辛亥秋保路死事纪念碑位于中华人民共和国四川省成都市青羊区少城街道成都人民公园西北部，是一座砖石结构的方尖碑。该碑始建于1913年，是当时川汉铁路总公司为了纪念1911年四川保路运动中牺牲烈士而修建的纪念建筑。该碑通高31.86米，由碑台、碑座、碑身、碑顶四部分组成，其中碑身四面写有不同字体的“辛亥秋保路死事纪念碑”字样。建成后该碑历经多次维修，1988年被列为全国重点文物保护单位。",
+      "zh": "辛亥秋保路死事纪念碑位于中华人民共和国四川省成都市青羊区少城街道成都人民公园西北部，是一座砖石结构的方尖碑。该碑始建于1913年，是当时川汉铁路总公司为了纪念1911年四川保路运动中牺牲烈士而修建的纪念建筑。该碑通高31.86米，由碑台、碑座、碑身、碑顶四部分组成，其中碑身四面写有不同字体的“辛亥秋保路死事纪念碑”字样。建成后该碑历经多次维修，1988年被列为全国重点文物保护单位。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6607659,
+      "lng": 104.0544761
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mémorial",
+      "en": "Memorial",
+      "zh": "纪念馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/20250519_%E8%BE%9B%E4%BA%A5%E7%A7%8B%E4%BF%9D%E8%B7%AF%E6%AD%BB%E4%BA%8B%E7%B4%80%E5%BF%B5%E7%A2%91.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E4%BA%A5%E7%A7%8B%E4%BF%9D%E8%B7%AF%E6%AD%BB%E4%BA%8B%E7%BA%AA%E5%BF%B5%E7%A2%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-old-buildings-of-wangjianglou-9806909",
+    "source": "generated",
+    "title": {
+      "en": "Old Buildings of Wangjianglou",
+      "fr": "Old Buildings of Wangjianglou",
+      "zh": "望江楼古建筑群"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "望江樓古建築群位于中国成都市武侯区望江路的望江楼公园内，东临锦江，是成都市的标志性古建筑物之一。1991年4月16日公佈其中的崇麗閣為四川省第三批文物保護單位。2006年5月25日列為第六批全國重點文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "望江樓古建築群位于中国成都市武侯区望江路的望江楼公园内，东临锦江，是成都市的标志性古建筑物之一。1991年4月16日公佈其中的崇麗閣為四川省第三批文物保護單位。2006年5月25日列為第六批全國重點文物保護單位。\n望江樓古建築群包括薛濤井、濯錦樓、吟詩樓、崇麗閣、浣箋亭、五雲仙館、泉香榭、流杯池、清婉室等。",
+      "en": "望江樓古建築群位于中国成都市武侯区望江路的望江楼公园内，东临锦江，是成都市的标志性古建筑物之一。1991年4月16日公佈其中的崇麗閣為四川省第三批文物保護單位。2006年5月25日列為第六批全國重點文物保護單位。\n望江樓古建築群包括薛濤井、濯錦樓、吟詩樓、崇麗閣、浣箋亭、五雲仙館、泉香榭、流杯池、清婉室等。",
+      "zh": "望江樓古建築群位于中国成都市武侯区望江路的望江楼公园内，东临锦江，是成都市的标志性古建筑物之一。1991年4月16日公佈其中的崇麗閣為四川省第三批文物保護單位。2006年5月25日列為第六批全國重點文物保護單位。\n望江樓古建築群包括薛濤井、濯錦樓、吟詩樓、崇麗閣、浣箋亭、五雲仙館、泉香榭、流杯池、清婉室等。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6327059,
+      "lng": 104.0909407
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Wangjianglou-Tower.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
     "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9C%9B%E6%B1%9F%E6%A5%BC%E5%8F%A4%E5%BB%BA%E7%AD%91%E7%BE%A4",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chengdu-young-men-s-christian-association-1017630",
+    "source": "generated",
+    "title": {
+      "en": "Chengdu Young Men's Christian Association",
+      "fr": "Unions chrétiennes de jeunes gens de Chengdu",
+      "zh": "成都基督教青年會"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Building in Chengdu.",
+      "zh": "成都基督教青年會位於四川省成都市錦江區，文物遺址年代判定為1920年。2007年6月1日公佈為第七批四川省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "成都基督教青年會位於四川省成都市錦江區，文物遺址年代判定為1920年。2007年6月1日公佈為第七批四川省文物保护单位。",
+      "en": "成都基督教青年會位於四川省成都市錦江區，文物遺址年代判定為1920年。2007年6月1日公佈為第七批四川省文物保护单位。",
+      "zh": "成都基督教青年會位於四川省成都市錦江區，文物遺址年代判定為1920年。2007年6月1日公佈為第七批四川省文物保护单位。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.658846405,
+      "lng": 104.075913747
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E6%88%90%E9%83%BD%E5%9F%BA%E7%9D%A3%E6%95%99%E9%9D%92%E5%B9%B4%E4%BC%9A_03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%9F%BA%E7%9D%A3%E6%95%99%E9%9D%92%E5%B9%B4%E6%9C%83",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-erxian-an-1017200",
+    "source": "generated",
+    "title": {
+      "en": "Erxian An",
+      "fr": "Erxian An",
+      "zh": "二仙庵"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "二仙庵位於四川省成都市青羊區草堂街道一环路西二段，青羊宮東側。始建于清康熙三十四年（1695年），是全真道十方丛林，全真龙门派碧洞宗开山祖庭。2002年12月27日公佈為四川省第六批省級文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "二仙庵位於四川省成都市青羊區草堂街道一环路西二段，青羊宮東側。始建于清康熙三十四年（1695年），是全真道十方丛林，全真龙门派碧洞宗开山祖庭。2002年12月27日公佈為四川省第六批省級文物保護單位。",
+      "en": "二仙庵位於四川省成都市青羊區草堂街道一环路西二段，青羊宮東側。始建于清康熙三十四年（1695年），是全真道十方丛林，全真龙门派碧洞宗开山祖庭。2002年12月27日公佈為四川省第六批省級文物保護單位。",
+      "zh": "二仙庵位於四川省成都市青羊區草堂街道一环路西二段，青羊宮東側。始建于清康熙三十四年（1695年），是全真道十方丛林，全真龙门派碧洞宗开山祖庭。2002年12月27日公佈為四川省第六批省級文物保護單位。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6631,
+      "lng": 104.0403
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%E4%BA%8C%E4%BB%99%E5%BA%B5%E5%90%95%E7%A5%96%E6%AE%BF_2024-10-17_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E4%BB%99%E5%BA%B5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-residence-of-li-jiayu-and-his-brother-1017724",
+    "source": "generated",
+    "title": {
+      "en": "Residence of Li Jiayu and His Brother",
+      "fr": "Residence of Li Jiayu and His Brother",
+      "zh": "李家鈺兄弟住宅"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "李家鈺兄弟住宅位於四川省成都市青羊區方池街22号，文物遺址年代判定為民國。2007年6月1日公佈為第七批四川省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "李家鈺兄弟住宅位於四川省成都市青羊區方池街22号，文物遺址年代判定為民國。2007年6月1日公佈為第七批四川省文物保护单位。",
+      "en": "李家鈺兄弟住宅位於四川省成都市青羊區方池街22号，文物遺址年代判定為民國。2007年6月1日公佈為第七批四川省文物保护单位。",
+      "zh": "李家鈺兄弟住宅位於四川省成都市青羊區方池街22号，文物遺址年代判定為民國。2007年6月1日公佈為第七批四川省文物保护单位。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.6615543,
+      "lng": 104.0519959
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E6%9D%8E%E5%AE%B6%E9%92%B0%E5%85%84%E5%BC%9F%E4%BD%8F%E5%AE%85_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E5%AE%B6%E9%88%BA%E5%85%84%E5%BC%9F%E4%BD%8F%E5%AE%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chengdu-museum-of-kiln-ruins-of-sui-and-tang-dyn-1018408",
+    "source": "generated",
+    "title": {
+      "en": "Chengdu Museum of Kiln Ruins of Sui and Tang Dynasties",
+      "fr": "Chengdu Museum of Kiln Ruins of Sui and Tang Dynasties",
+      "zh": "青羊宫窑址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "青羊宮窯址，又称成都隋唐窑址，位於四川省成都市青羊區，青羊宫附近，為隋唐时期古窑遗址。1991年4月16日公佈為四川省第三批文物保護單位。现位于成都隋唐窑址博物馆内。"
+    },
+    "longDescription": {
+      "fr": "青羊宮窯址，又称成都隋唐窑址，位於四川省成都市青羊區，青羊宫附近，為隋唐时期古窑遗址。1991年4月16日公佈為四川省第三批文物保護單位。现位于成都隋唐窑址博物馆内。",
+      "en": "青羊宮窯址，又称成都隋唐窑址，位於四川省成都市青羊區，青羊宫附近，為隋唐时期古窑遗址。1991年4月16日公佈為四川省第三批文物保護單位。现位于成都隋唐窑址博物馆内。",
+      "zh": "青羊宮窯址，又称成都隋唐窑址，位於四川省成都市青羊區，青羊宫附近，為隋唐时期古窑遗址。1991年4月16日公佈為四川省第三批文物保護單位。现位于成都隋唐窑址博物馆内。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.66597,
+      "lng": 104.03862
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/%E6%88%90%E9%83%BD%E9%9A%8B%E5%94%90%E7%AA%91%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86-%E7%A7%A6%E6%B1%89%E9%A6%92%E5%A4%B4%E7%AA%91_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%BE%8A%E5%AE%AE%E7%AA%AF%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chang-chuin-hsien-s-residence-1018414",
+    "source": "generated",
+    "title": {
+      "en": "Chang Chüin-hsien's residence",
+      "fr": "Chang Chüin-hsien's residence",
+      "zh": "頤廬"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "頤廬位於四川省成都市武侯区公行道街2号，是中国第一个牙科女博士张琼仙的故居。1940年，由张琼仙之父张世煜聘请加拿大美道會傳教士建筑师苏继贤（Walter Small）设计建造。院内为二层青砖楼房、一排穿斗房和花园。"
+    },
+    "longDescription": {
+      "fr": "頤廬位於四川省成都市武侯区公行道街2号，是中国第一个牙科女博士张琼仙的故居。1940年，由张琼仙之父张世煜聘请加拿大美道會傳教士建筑师苏继贤（Walter Small）设计建造。院内为二层青砖楼房、一排穿斗房和花园。院门墙上有戴季陶手书“颐庐”石碑。",
+      "en": "頤廬位於四川省成都市武侯区公行道街2号，是中国第一个牙科女博士张琼仙的故居。1940年，由张琼仙之父张世煜聘请加拿大美道會傳教士建筑师苏继贤（Walter Small）设计建造。院内为二层青砖楼房、一排穿斗房和花园。院门墙上有戴季陶手书“颐庐”石碑。",
+      "zh": "頤廬位於四川省成都市武侯区公行道街2号，是中国第一个牙科女博士张琼仙的故居。1940年，由张琼仙之父张世煜聘请加拿大美道會傳教士建筑师苏继贤（Walter Small）设计建造。院内为二层青砖楼房、一排穿斗房和花园。院门墙上有戴季陶手书“颐庐”石碑。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.642679485,
+      "lng": 104.060946888
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/%E6%88%90%E9%83%BD%E9%A2%90%E5%BA%90_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%A0%A4%E5%BB%AC",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chenggu-guangdong-huiguan-9345565",
+    "source": "generated",
+    "title": {
+      "en": "Chenggu Guangdong Huiguan",
+      "fr": "Chenggu Guangdong Huiguan",
+      "zh": "成都广东会馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "成都广东会馆，又名南华宫，建于民国初年，位于中国四川省成都市锦江区西糠市街28号，毗邻大慈寺。成都广东会馆原是在成都的广东客商聚会休闲的场所。"
+    },
+    "longDescription": {
+      "fr": "成都广东会馆，又名南华宫，建于民国初年，位于中国四川省成都市锦江区西糠市街28号，毗邻大慈寺。成都广东会馆原是在成都的广东客商聚会休闲的场所。西糠市街广东会馆是成都城墙内老城中仅有的两处保存至今的会馆建筑之一（另一处为陕西会馆）。由于广东会馆的原因，老成都也称西糠市街为广东馆街。",
+      "en": "成都广东会馆，又名南华宫，建于民国初年，位于中国四川省成都市锦江区西糠市街28号，毗邻大慈寺。成都广东会馆原是在成都的广东客商聚会休闲的场所。西糠市街广东会馆是成都城墙内老城中仅有的两处保存至今的会馆建筑之一（另一处为陕西会馆）。由于广东会馆的原因，老成都也称西糠市街为广东馆街。",
+      "zh": "成都广东会馆，又名南华宫，建于民国初年，位于中国四川省成都市锦江区西糠市街28号，毗邻大慈寺。成都广东会馆原是在成都的广东客商聚会休闲的场所。西糠市街广东会馆是成都城墙内老城中仅有的两处保存至今的会馆建筑之一（另一处为陕西会馆）。由于广东会馆的原因，老成都也称西糠市街为广东馆街。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.65544,
+      "lng": 104.07985
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Guangdong_Huiguan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B9%BF%E4%B8%9C%E4%BC%9A%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shuijing-street-distillery-ruins-1129500",
+    "source": "generated",
+    "title": {
+      "en": "Shuijing Street Distillery Ruins",
+      "fr": "Shuijing Street Distillery Ruins",
+      "zh": "水井街酒坊遗址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "水井街酒坊遗址位于中国四川省成都市锦江区水井街17～23号，是明清时期酿造白酒的作坊遗址，是1999年度全国十大考古新发现之一，2000年1月11日公佈為四川省文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "水井街酒坊遗址位于中国四川省成都市锦江区水井街17～23号，是明清时期酿造白酒的作坊遗址，是1999年度全国十大考古新发现之一，2000年1月11日公佈為四川省文物保護單位。2001年6月25日列為第五批全國重點文物保護單位，2012年以中国白酒老作坊的名义被列入中国世界文化遗产预备名单；水井坊酒传统酿造技艺于2008年被颁布为国家级非物质文化遗产。\n1998年8月，成都全兴酒厂改建厂房时，发现了地下的古代酿酒作坊。1999年3～4月对其进行了全面考古发掘。",
+      "en": "水井街酒坊遗址位于中国四川省成都市锦江区水井街17～23号，是明清时期酿造白酒的作坊遗址，是1999年度全国十大考古新发现之一，2000年1月11日公佈為四川省文物保護單位。2001年6月25日列為第五批全國重點文物保護單位，2012年以中国白酒老作坊的名义被列入中国世界文化遗产预备名单；水井坊酒传统酿造技艺于2008年被颁布为国家级非物质文化遗产。\n1998年8月，成都全兴酒厂改建厂房时，发现了地下的古代酿酒作坊。1999年3～4月对其进行了全面考古发掘。",
+      "zh": "水井街酒坊遗址位于中国四川省成都市锦江区水井街17～23号，是明清时期酿造白酒的作坊遗址，是1999年度全国十大考古新发现之一，2000年1月11日公佈為四川省文物保護單位。2001年6月25日列為第五批全國重點文物保護單位，2012年以中国白酒老作坊的名义被列入中国世界文化遗产预备名单；水井坊酒传统酿造技艺于2008年被颁布为国家级非物质文化遗产。\n1998年8月，成都全兴酒厂改建厂房时，发现了地下的古代酿酒作坊。1999年3～4月对其进行了全面考古发掘。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.64744,
+      "lng": 104.08347
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E6%B0%B4%E4%BA%95%E8%A1%97%E9%85%92%E5%9D%8A%E9%81%97%E5%9D%80%E7%85%A7%E7%89%87.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E4%BA%95%E8%A1%97%E9%85%92%E5%9D%8A%E9%81%97%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-west-szechwan-postal-administration-5931237",
+    "source": "generated",
+    "title": {
+      "en": "West Szechwan Postal Administration",
+      "fr": "West Szechwan Postal Administration",
+      "zh": "西川邮政管理局旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "西川邮政管理局旧址位于中国四川省成都市锦江区暑袜北一街和兴隆街的路口处，建築設計師是加拿大美道會傳教士叶鎔清（Frederick Elmer Leighton…"
+    },
+    "longDescription": {
+      "fr": "西川邮政管理局旧址位于中国四川省成都市锦江区暑袜北一街和兴隆街的路口处，建築設計師是加拿大美道會傳教士叶鎔清（Frederick Elmer Leighton Abrey），和他的長期搭檔，一名稱作「重慶的莫里逊先生」（Mr. Morrison of Chungking）的建築師，于1937年落成。2007年6月1日公布为第七批四川省文物保护单位。现由中国邮政储蓄银行四川省分行直属支行使用。",
+      "en": "西川邮政管理局旧址位于中国四川省成都市锦江区暑袜北一街和兴隆街的路口处，建築設計師是加拿大美道會傳教士叶鎔清（Frederick Elmer Leighton Abrey），和他的長期搭檔，一名稱作「重慶的莫里逊先生」（Mr. Morrison of Chungking）的建築師，于1937年落成。2007年6月1日公布为第七批四川省文物保护单位。现由中国邮政储蓄银行四川省分行直属支行使用。",
+      "zh": "西川邮政管理局旧址位于中国四川省成都市锦江区暑袜北一街和兴隆街的路口处，建築設計師是加拿大美道會傳教士叶鎔清（Frederick Elmer Leighton Abrey），和他的長期搭檔，一名稱作「重慶的莫里逊先生」（Mr. Morrison of Chungking）的建築師，于1937年落成。2007年6月1日公布为第七批四川省文物保护单位。现由中国邮政储蓄银行四川省分行直属支行使用。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.66323,
+      "lng": 104.0744
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%E8%A5%BF%E5%B7%9D%E9%82%AE%E6%94%BF%E7%AE%A1%E7%90%86%E5%B1%80%E6%97%A7%E5%9D%80_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%B7%9D%E9%82%AE%E6%94%BF%E7%AE%A1%E7%90%86%E5%B1%80%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yin-changheng-mansion-1017508",
+    "source": "generated",
+    "title": {
+      "en": "Yin Changheng Mansion",
+      "fr": "Yin Changheng Mansion",
+      "zh": "尹昌衡公館"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Chengdu.",
+      "en": "Heritage site in Chengdu.",
+      "zh": "尹昌衡公館位於四川省成都市錦江區，文物遺址年代判定為民國。2007年6月1日公佈為第七批四川省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "尹昌衡公館位於四川省成都市錦江區，文物遺址年代判定為民國。2007年6月1日公佈為第七批四川省文物保护单位。",
+      "en": "尹昌衡公館位於四川省成都市錦江區，文物遺址年代判定為民國。2007年6月1日公佈為第七批四川省文物保护单位。",
+      "zh": "尹昌衡公館位於四川省成都市錦江區，文物遺址年代判定為民國。2007年6月1日公佈為第七批四川省文物保护单位。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.650350166,
+      "lng": 104.074827545
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/%E5%B0%B9%E6%98%8C%E8%A1%A1%E5%85%AC%E9%A6%86_03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%B9%E6%98%8C%E8%A1%A1%E5%85%AC%E9%A4%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-zhu-yuelian-7025657",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Zhu Yuelian",
+      "fr": "Tomb of Zhu Yuelian",
+      "zh": "朱悦燫墓"
+    },
+    "summary": {
+      "fr": "Cimetière à Chengdu.",
+      "en": "Cemetery in Tomb of Zhu Yuelian, China.",
+      "zh": "朱悦燫墓，又名明蜀悼庄世子墓，是明朝蜀藩宗室朱悦燫的墓葬，位于中华人民共和国四川省成都市金牛区凤凰山南麓。1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。"
+    },
+    "longDescription": {
+      "fr": "朱悦燫墓，又名明蜀悼庄世子墓，是明朝蜀藩宗室朱悦燫的墓葬，位于中华人民共和国四川省成都市金牛区凤凰山南麓。1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。2006年5月25日公佈為第六批全國重點文物保護單位，歸入第四批全國重點文物保護單位蜀王陵。",
+      "en": "朱悦燫墓，又名明蜀悼庄世子墓，是明朝蜀藩宗室朱悦燫的墓葬，位于中华人民共和国四川省成都市金牛区凤凰山南麓。1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。2006年5月25日公佈為第六批全國重點文物保護單位，歸入第四批全國重點文物保護單位蜀王陵。",
+      "zh": "朱悦燫墓，又名明蜀悼庄世子墓，是明朝蜀藩宗室朱悦燫的墓葬，位于中华人民共和国四川省成都市金牛区凤凰山南麓。1980年7月7日列為四川省重新確定公布的第一批省級文物保護單位。2006年5月25日公佈為第六批全國重點文物保護單位，歸入第四批全國重點文物保護單位蜀王陵。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.734451,
+      "lng": 104.075605
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%E6%9C%B1%E6%82%A6%E7%87%AB%E5%A2%93%E5%9B%BD%E4%BF%9D%E7%A2%91.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E6%82%A6%E7%87%AB%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-baihuatan-park-7936052",
+    "source": "generated",
+    "title": {
+      "en": "Baihuatan Park",
+      "fr": "Baihuatan Park",
+      "zh": "百花潭公园"
+    },
+    "summary": {
+      "fr": "Parc à Chengdu.",
+      "en": "Park in Qingyang, Chengdu, Sichuan, People's Republic of China.",
+      "zh": "百花潭公园位于四川省成都市青羊区草堂街道芳邻路5号，西一环路内侧，南接芳邻路，东邻锦江，琴台路南端，与青羊宫隔江相望。园内主要有川派盆景园、磊园、慧园、百花园、湖池区、廊桥及桃花林等景区。"
+    },
+    "longDescription": {
+      "fr": "百花潭公园位于四川省成都市青羊区草堂街道芳邻路5号，西一环路内侧，南接芳邻路，东邻锦江，琴台路南端，与青羊宫隔江相望。园内主要有川派盆景园、磊园、慧园、百花园、湖池区、廊桥及桃花林等景区。2007年获评为成都市四星级公园。",
+      "en": "百花潭公园位于四川省成都市青羊区草堂街道芳邻路5号，西一环路内侧，南接芳邻路，东邻锦江，琴台路南端，与青羊宫隔江相望。园内主要有川派盆景园、磊园、慧园、百花园、湖池区、廊桥及桃花林等景区。2007年获评为成都市四星级公园。",
+      "zh": "百花潭公园位于四川省成都市青羊区草堂街道芳邻路5号，西一环路内侧，南接芳邻路，东邻锦江，琴台路南端，与青羊宫隔江相望。园内主要有川派盆景园、磊园、慧园、百花园、湖池区、廊桥及桃花林等景区。2007年获评为成都市四星级公园。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.65868,
+      "lng": 104.04144
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/DSC_9243_%28HDR%29_%287897378248%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%99%BE%E8%8A%B1%E6%BD%AD%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tuqiao-upper-mosque-4892830",
+    "source": "generated",
+    "title": {
+      "en": "Tuqiao Upper Mosque",
+      "fr": "Tuqiao Upper Mosque",
+      "zh": "土桥清真上寺"
+    },
+    "summary": {
+      "fr": "Mosquée à Chengdu.",
+      "en": "Mosque in Chengdu.",
+      "zh": "土桥清真上寺，又称土桥上清真寺，位于四川省成都市金牛区金泉街道金桥社区土桥北街26号。"
+    },
+    "longDescription": {
+      "fr": "土桥清真上寺，又称土桥上清真寺，位于四川省成都市金牛区金泉街道金桥社区土桥北街26号。",
+      "en": "土桥清真上寺，又称土桥上清真寺，位于四川省成都市金牛区金泉街道金桥社区土桥北街26号。",
+      "zh": "土桥清真上寺，又称土桥上清真寺，位于四川省成都市金牛区金泉街道金桥社区土桥北街26号。"
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.72506,
+      "lng": 104.006
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mosquée",
+      "en": "Mosque",
+      "zh": "清真寺"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/%E5%9C%9F%E6%A1%A5%E6%B8%85%E7%9C%9F%E4%B8%8A%E5%AF%BA-%E7%A4%BC%E6%8B%9C%E5%A4%A7%E6%AE%BF_2025-06-10_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9C%9F%E6%A1%A5%E6%B8%85%E7%9C%9F%E4%B8%8A%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chengdu-museum-of-contemporary-art-9718397",
+    "source": "generated",
+    "title": {
+      "en": "Chengdu Museum of Contemporary Art",
+      "fr": "Chengdu Museum of Contemporary Art",
+      "zh": "成都市当代艺术馆"
+    },
+    "summary": {
+      "fr": "Musée à Chengdu.",
+      "en": "The Chengdu Museum of Contemporary Art, also known as Chengdu Art Museum Zone B, is a public municipal museum of contemporary art in Jinniu, Chengdu, Sichuan, China.",
+      "zh": "中国成都当代艺术博物馆"
+    },
+    "longDescription": {
+      "fr": "The Chengdu Museum of Contemporary Art, also known as Chengdu Art Museum Zone B, is a public municipal museum of contemporary art in Jinniu, Chengdu, Sichuan, China. It is owned and operated by the Chengdu Municipal People's Government.",
+      "en": "The Chengdu Museum of Contemporary Art, also known as Chengdu Art Museum Zone B, is a public municipal museum of contemporary art in Jinniu, Chengdu, Sichuan, China. It is owned and operated by the Chengdu Municipal People's Government.",
+      "zh": "The Chengdu Museum of Contemporary Art (Chinese: 成都市当代艺术馆), also known as Chengdu Art Museum Zone B, is a public municipal museum of contemporary art in Jinniu, Chengdu, Sichuan, China. It is owned and operated by the Chengdu Municipal People's Government."
+    },
+    "citySlug": "chengdu",
+    "district": {
+      "fr": "Chengdu",
+      "en": "Chengdu",
+      "zh": "成都"
+    },
+    "coordinates": {
+      "lat": 30.712225,
+      "lng": 104.017928888
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/One_corner_of_the_Chengdu_Museum_of_Contemporary_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chengdu_Museum_of_Contemporary_Art",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
   },
   {
     "slug": "gen-tazishan-park-9412561",
@@ -1676,9 +3138,9 @@
       "zh": "塔子山公园"
     },
     "summary": {
-      "fr": "Parc - Chengdu",
-      "en": "Park - Chengdu",
-      "zh": "公园 · 成都"
+      "fr": "Parc à Chengdu.",
+      "en": "Park in Chengdu.",
+      "zh": "成都公园"
     },
     "citySlug": "chengdu",
     "district": {
@@ -1726,6 +3188,6 @@
     "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tazishan%20Park%20-%20Chengdu%2C%20China%20-%20DSC03151.JPG?width=1280",
     "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Tazishan%20Park%20-%20Chengdu%2C%20China%20-%20DSC03151.JPG",
     "isVerified": false,
-    "lastUpdated": "2026-05-22"
+    "lastUpdated": "2026-12-26"
   }
 ]

@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "gen-zhuhai-opera-house-9730534",
+    "source": "generated",
+    "title": {
+      "en": "Zhuhai Opera House",
+      "fr": "Grand opéra de Zhuhai",
+      "zh": "珠海大劇院"
+    },
+    "summary": {
+      "fr": "Opéra de Zhuhai, dans la province du Guangdong, au Sud de la Chine.",
+      "en": "Zhuhai Grand Theater is a theater and opera house in Zhuhai.",
+      "zh": "珠海大劇院，原称珠海歌剧院，位于中国广东省珠海市野貍島北部，是珠海市内重要的文化艺术表演场地，也是目前中国国内唯一建设在海岛上的大剧院，于2016年12月31日正式启用，由北京保利剧院运营。"
+    },
+    "longDescription": {
+      "fr": "Le Grand opéra de Zhuhai, est un opéra situé sur l'Île Yeli, à Zhuhai, à l’extrémité sud-Ouest du delta de la rivière des Perles, dans la province du Guangdong, en République populaire de Chine.",
+      "en": "Zhuhai Grand Theater is a theater and opera house in Zhuhai.",
+      "zh": "珠海大劇院，原称珠海歌剧院，位于中国广东省珠海市野貍島北部，是珠海市内重要的文化艺术表演场地，也是目前中国国内唯一建设在海岛上的大剧院，于2016年12月31日正式启用，由北京保利剧院运营。\n珠海大劇院总建筑面积59000平方米，项目投资估算17.18亿元，由珠海城市建设集团投资兴建，主体建筑以一大一小的“日月貝”為設計造型，大貝殼被稱為“日貝”，高90米，可容納1550位觀眾，小貝殼被稱為“月貝”，是可容納550位觀眾的的多功能小剧场。劇院內有觀景台，方便觀眾觀山看海。"
+    },
+    "citySlug": "zhuhai",
+    "district": {
+      "fr": "Zhuhai",
+      "en": "Zhuhai",
+      "zh": "珠海"
+    },
+    "coordinates": {
+      "lat": 22.2858906,
+      "lng": 113.5842512
+    },
+    "category": "show",
+    "subCategory": {
+      "fr": "Théâtre",
+      "en": "Theatre",
+      "zh": "剧院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Zhuhai_Grand_Theatre_Exterior_Southeast2021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Grand_op%C3%A9ra_de_Zhuhai",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhuhai-fishing-girl-6049315",
+    "source": "generated",
+    "title": {
+      "en": "Zhuhai Fishing Girl",
+      "fr": "Statue de la Fille du pêcheur",
+      "zh": "珠海渔女"
+    },
+    "summary": {
+      "fr": "Site touristique à Zhuhai.",
+      "en": "Zhuhai Fisher Girl is a statue and landmark in the Xianglu Bay area of Zhuhai in Guangdong, China.",
+      "zh": "珠海漁女，为中华人民共和国广东省珠海市香洲区吉大街道香爐灣畔的一座巨型石雕，高8.69米，重10噸，由70件花崗岩石組合而成，珠海渔女雕像开创了中国内地大型海滨雕塑的先河，也是珠海市的城市标志和象征。"
+    },
+    "longDescription": {
+      "fr": "Zhuhai Fisher Girl is a statue and landmark in the Xianglu Bay area of Zhuhai in Guangdong, China. Commissioned ahead of the establishment of the Zhuhai Special Economic Zone, the statue was designed by Pan He based on a local legend about a heavenly celestial being who descended to the region to live as a simple fisherwoman. Though its monetary cost was controversial, the statue was completed in 1982 and became part of the region's growing tourism industry. The statue was designated a cultural relic in 2014, and the following year the sculptor completed a companion piece…",
+      "en": "Zhuhai Fisher Girl is a statue and landmark in the Xianglu Bay area of Zhuhai in Guangdong, China. Commissioned ahead of the establishment of the Zhuhai Special Economic Zone, the statue was designed by Pan He based on a local legend about a heavenly celestial being who descended to the region to live as a simple fisherwoman. Though its monetary cost was controversial, the statue was completed in 1982 and became part of the region's growing tourism industry. The statue was designated a cultural relic in 2014, and the following year the sculptor completed a companion piece…",
+      "zh": "珠海漁女，为中华人民共和国广东省珠海市香洲区吉大街道香爐灣畔的一座巨型石雕，高8.69米，重10噸，由70件花崗岩石組合而成，珠海渔女雕像开创了中国内地大型海滨雕塑的先河，也是珠海市的城市标志和象征。"
+    },
+    "citySlug": "zhuhai",
+    "district": {
+      "fr": "Zhuhai",
+      "en": "Zhuhai",
+      "zh": "珠海"
+    },
+    "coordinates": {
+      "lat": 22.2650277,
+      "lng": 113.5830398
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Zhuhai_Fisher_Girl_statue_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Zhuhai_Fisher_Girl",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-sun-yat-sen-zhongshan-0944609",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Sun Yat-sen, Zhongshan",
+      "fr": "Former Residence of Sun Yat-sen, Zhongshan",
+      "zh": "孙中山故居纪念馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Zhuhai.",
+      "en": "Heritage site in Zhuhai.",
+      "zh": "孙中山故居纪念馆（中山市民俗博物馆、中山市孙中山研究所），位于广东省中山市南朗街道翠亨村内，成立于1956年11月，为国家一级博物馆、国家5A级旅游景区孙中山故里旅游区的核心景区之一。"
+    },
+    "longDescription": {
+      "fr": "孙中山故居纪念馆（中山市民俗博物馆、中山市孙中山研究所），位于广东省中山市南朗街道翠亨村内，成立于1956年11月，为国家一级博物馆、国家5A级旅游景区孙中山故里旅游区的核心景区之一。",
+      "en": "孙中山故居纪念馆（中山市民俗博物馆、中山市孙中山研究所），位于广东省中山市南朗街道翠亨村内，成立于1956年11月，为国家一级博物馆、国家5A级旅游景区孙中山故里旅游区的核心景区之一。",
+      "zh": "孙中山故居纪念馆（中山市民俗博物馆、中山市孙中山研究所），位于广东省中山市南朗街道翠亨村内，成立于1956年11月，为国家一级博物馆、国家5A级旅游景区孙中山故里旅游区的核心景区之一。"
+    },
+    "citySlug": "zhuhai",
+    "district": {
+      "fr": "Zhuhai",
+      "en": "Zhuhai",
+      "zh": "珠海"
+    },
+    "coordinates": {
+      "lat": 22.445214339,
+      "lng": 113.522926075
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Former_Residence_of_Sun_Yat-sen%2C_Zhongshan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AD%99%E4%B8%AD%E5%B1%B1%E6%95%85%E5%B1%85%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chen-fang-family-residence-3260853",
+    "source": "generated",
+    "title": {
+      "en": "Chen Fang Family Residence",
+      "fr": "Chen Fang Family Residence",
+      "zh": "陈芳家宅"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Zhuhai.",
+      "en": "Heritage site in Zhuhai.",
+      "zh": "陈芳家宅是位于中国广东省珠海市香洲区凤山街道梅溪社区的古建筑群，始建于清朝光绪十七年（1891年），历经六年陆续建成。由清末华商陈芳建造。"
+    },
+    "longDescription": {
+      "fr": "陈芳家宅是位于中国广东省珠海市香洲区凤山街道梅溪社区的古建筑群，始建于清朝光绪十七年（1891年），历经六年陆续建成。由清末华商陈芳建造。包括陈芳故居、陈氏宗祠、梅溪大庙、梅溪石牌坊3座、梅溪碉楼、“胜地佳城”碑刻、西洋墓地等。2006年，陈芳家宅被国务院列为第六批全国重点文物保护单位。",
+      "en": "陈芳家宅是位于中国广东省珠海市香洲区凤山街道梅溪社区的古建筑群，始建于清朝光绪十七年（1891年），历经六年陆续建成。由清末华商陈芳建造。包括陈芳故居、陈氏宗祠、梅溪大庙、梅溪石牌坊3座、梅溪碉楼、“胜地佳城”碑刻、西洋墓地等。2006年，陈芳家宅被国务院列为第六批全国重点文物保护单位。",
+      "zh": "陈芳家宅是位于中国广东省珠海市香洲区凤山街道梅溪社区的古建筑群，始建于清朝光绪十七年（1891年），历经六年陆续建成。由清末华商陈芳建造。包括陈芳故居、陈氏宗祠、梅溪大庙、梅溪石牌坊3座、梅溪碉楼、“胜地佳城”碑刻、西洋墓地等。2006年，陈芳家宅被国务院列为第六批全国重点文物保护单位。"
+    },
+    "citySlug": "zhuhai",
+    "district": {
+      "fr": "Zhuhai",
+      "en": "Zhuhai",
+      "zh": "珠海"
+    },
+    "coordinates": {
+      "lat": 22.28845,
+      "lng": 113.51198
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/20260114_Former_residence_of_Chun_Afong_%28142937%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%99%88%E8%8A%B3%E5%AE%B6%E5%AE%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhuhai-city-museum-0393933",
+    "source": "generated",
+    "title": {
+      "en": "Zhuhai City Museum",
+      "fr": "Zhuhai City Museum",
+      "zh": "珠海市博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Zhuhai.",
+      "en": "Museum in Zhuhai.",
+      "zh": "珠海博物馆，是中国广东省珠海市的地方综合性博物馆，位于香洲区海虹路88号，总建筑面积33565平方米，展览面积约6000平方米，为国家二级博物馆。馆名由书法家秦咢生题写。"
+    },
+    "longDescription": {
+      "fr": "珠海博物馆，是中国广东省珠海市的地方综合性博物馆，位于香洲区海虹路88号，总建筑面积33565平方米，展览面积约6000平方米，为国家二级博物馆。馆名由书法家秦咢生题写。",
+      "en": "珠海博物馆，是中国广东省珠海市的地方综合性博物馆，位于香洲区海虹路88号，总建筑面积33565平方米，展览面积约6000平方米，为国家二级博物馆。馆名由书法家秦咢生题写。",
+      "zh": "珠海博物馆，是中国广东省珠海市的地方综合性博物馆，位于香洲区海虹路88号，总建筑面积33565平方米，展览面积约6000平方米，为国家二级博物馆。馆名由书法家秦咢生题写。"
+    },
+    "citySlug": "zhuhai",
+    "district": {
+      "fr": "Zhuhai",
+      "en": "Zhuhai",
+      "zh": "珠海"
+    },
+    "coordinates": {
+      "lat": 22.295442,
+      "lng": 113.572542
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%E7%8F%A0%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

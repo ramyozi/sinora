@@ -1,0 +1,1736 @@
+[
+  {
+    "slug": "gen-siberian-tiger-park-1582261",
+    "source": "generated",
+    "title": {
+      "en": "Siberian Tiger Park",
+      "fr": "Siberian Tiger Park",
+      "zh": "東北虎林園"
+    },
+    "summary": {
+      "fr": "Parc animalier à Harbin.",
+      "en": "The Siberian Tiger Park is a zoological park in Harbin, Heilongjiang, Northeast China. It hosts, amongst other animals, the Siberian tiger.",
+      "zh": "東北虎林園位於中华人民共和国黑龙江省哈尔滨市松北区松北街88号，是一个動物園。坐落于松花江北岸，与太阳岛毗邻，占地面积144万平方米，拥有各种不同年龄的纯种东北虎800余只，園內數量最多的動物為西伯利亞虎。"
+    },
+    "longDescription": {
+      "fr": "The Siberian Tiger Park is a zoological park in Harbin, Heilongjiang, Northeast China. It hosts, amongst other animals, the Siberian tiger.",
+      "en": "The Siberian Tiger Park is a zoological park in Harbin, Heilongjiang, Northeast China. It hosts, amongst other animals, the Siberian tiger.",
+      "zh": "東北虎林園位於中华人民共和国黑龙江省哈尔滨市松北区松北街88号，是一个動物園。坐落于松花江北岸，与太阳岛毗邻，占地面积144万平方米，拥有各种不同年龄的纯种东北虎800余只，園內數量最多的動物為西伯利亞虎。1996年正式对外开放。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.8151828,
+      "lng": 126.5965397
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc animalier",
+      "en": "Zoo",
+      "zh": "动物园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Panthera_tigris_altaica_%E6%9D%B1%E5%8C%97%E8%99%8E_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Siberian_Tiger_Park",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-saint-sophia-cathedral-in-harbin-8425563",
+    "source": "generated",
+    "title": {
+      "en": "Saint Sophia Cathedral in Harbin",
+      "fr": "Cathédrale Sainte-Sophie de Harbin",
+      "zh": "哈尔滨圣·索菲亚教堂"
+    },
+    "summary": {
+      "fr": "La cathédrale Sainte-Sophie de Harbin est un ancien édifice religieux orthodoxe néo-byzantin situé dans la ville de Harbin dans la province d'Heilongjiang en Chine.",
+      "en": "The Cathedral of the Holy Wisdom of God or Saint Sophia Cathedral in Harbin is a former Russian Orthodox church located in the central district of Daoli, Harbin, Heilongjiang, China.",
+      "zh": "圣索菲亚教堂（俄語：Софийский собор）位于中国黑龙江省哈尔滨市道里区兆麟街道，近中央大街，是远东地区最大的东正教教堂。教堂现已辟为哈尔滨建筑艺术馆，不再行使宗教功能。“圣索菲亚”词源为“神圣的智慧”。"
+    },
+    "longDescription": {
+      "fr": "La cathédrale Sainte-Sophie de Harbin est un ancien édifice religieux orthodoxe néo-byzantin situé dans la ville de Harbin dans la province d'Heilongjiang en Chine. Depuis 1997, l'église abrite le musée d'architecture de la ville.",
+      "en": "The Cathedral of the Holy Wisdom of God or Saint Sophia Cathedral in Harbin is a former Russian Orthodox church located in the central district of Daoli, Harbin, Heilongjiang, China.",
+      "zh": "圣索菲亚教堂（俄語：Софийский собор）位于中国黑龙江省哈尔滨市道里区兆麟街道，近中央大街，是远东地区最大的东正教教堂。教堂现已辟为哈尔滨建筑艺术馆，不再行使宗教功能。“圣索菲亚”词源为“神圣的智慧”。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.7681898,
+      "lng": 126.6212852
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/West_facade_of_St._Sophia_Cathedral%2C_Harbin_%2820230721150450%29.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Sainte-Sophie_de_Harbin",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dragon-tower-0061646",
+    "source": "generated",
+    "title": {
+      "en": "Dragon Tower",
+      "fr": "Tour du dragon",
+      "zh": "龙塔"
+    },
+    "summary": {
+      "fr": "La Tour du Dragon est une tour de télévision en acier située à Harbin en Chine. La Tour du Dragon a une hauteur de 336 mètres et a été construite en 2000.",
+      "en": "Dragon Tower, also known as Long Ta or Heilongjiang Tower, is a 336 m (1,102 ft) tall multi-purpose Chinese steel lattice television and observation tower.",
+      "zh": "龙塔，又称“黑龙江省广播电视塔”，坐落于中华人民共和国黑龍江省哈尔滨市南岗区长江路178号，为一座全钢结构的廣播電視塔。龙塔于2000年建成开放，塔高336米，时为亚洲第一、世界第二高的钢结构塔。"
+    },
+    "longDescription": {
+      "fr": "La Tour du Dragon est une tour de télévision en acier située à Harbin en Chine. La Tour du Dragon a une hauteur de 336 mètres et a été construite en 2000.\nLa Tour du Dragon a deux salles panoramiques entre 181 mètres et 206 mètres : une salle en forme de disque et au-dessus, une autre en forme de sphère.",
+      "en": "Dragon Tower, also known as Long Ta or Heilongjiang Tower, is a 336 m (1,102 ft) tall multi-purpose Chinese steel lattice television and observation tower. The Long Ta is used for television broadcasting; telecommunication, transmitting FM-/TV-broadcasting throughout the province of Heilongjiang; for observation, providing a view of the surrounding areas of city. The tower has observation decks and buffet restaurants. It has a AAAA rating.",
+      "zh": "龙塔，又称“黑龙江省广播电视塔”，坐落于中华人民共和国黑龍江省哈尔滨市南岗区长江路178号，为一座全钢结构的廣播電視塔。龙塔于2000年建成开放，塔高336米，时为亚洲第一、世界第二高的钢结构塔。建成之初，龍塔整合了电视广播、旅游观光、餐饮服务、广告传播、环境与气象检测、微波与无线电通讯等多项功能。2025年8月18日，龍塔進行整體改造升級，暫停對外開放。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.746106,
+      "lng": 126.6742412
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/DragonTower.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Tour_du_dragon",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-harbin-grand-theatre-9039320",
+    "source": "generated",
+    "title": {
+      "en": "Harbin Grand Theatre",
+      "fr": "Grand théâtre de Harbin",
+      "zh": "哈爾濱大劇院"
+    },
+    "summary": {
+      "fr": "Le Grand théâtre de Harbin, est un bâtiment de Harbin comprenant dans 79 000 m2 une salle d’opéra de 1 538 places, et un théâtre de 414 places. Il se situe dans l'île de la culture en rive nord de Harbin.",
+      "en": "The Harbin Grand Theatre or Harbin Opera House is a multi-venue performing arts centre in Harbin, Heilongjiang Province, China.",
+      "zh": "哈爾濱大劇院坐落于中国黑龙江省哈爾濱市松北区，是依照北國風光來設計的哈爾濱地標性建築，占地面积7.2万平方米，建筑面积7.9万平方米，净高63.48米，总投资人民币12.79亿元。"
+    },
+    "longDescription": {
+      "fr": "Le Grand théâtre de Harbin, est un bâtiment de Harbin comprenant dans 79 000 m2 une salle d’opéra de 1 538 places, et un théâtre de 414 places. Il se situe dans l'île de la culture en rive nord de Harbin.",
+      "en": "The Harbin Grand Theatre or Harbin Opera House is a multi-venue performing arts centre in Harbin, Heilongjiang Province, China. Measuring 850,349 square feet, the theatre is designed by well-known Chinese architect agency MAD led by Ma Yansong.",
+      "zh": "哈爾濱大劇院坐落于中国黑龙江省哈爾濱市松北区，是依照北國風光來設計的哈爾濱地標性建築，占地面积7.2万平方米，建筑面积7.9万平方米，净高63.48米，总投资人民币12.79亿元。大剧院先由驱动传媒运营，驱动传媒也曾经营天津大剧院。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Songbei",
+      "en": "Songbei",
+      "zh": "Songbei"
+    },
+    "coordinates": {
+      "lat": 45.8066876,
+      "lng": 126.5781919
+    },
+    "category": "show",
+    "subCategory": {
+      "fr": "Théâtre",
+      "en": "Theatre",
+      "zh": "剧院"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": true,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "night-owl"
+    ],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Harbin%20Grand%20Theatre%20Pano%20201609.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Harbin%20Grand%20Theatre%20Pano%20201609.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-daowai-mosque-4281481",
+    "source": "generated",
+    "title": {
+      "en": "Daowai Mosque",
+      "fr": "Mosquée de Daowai",
+      "zh": "道外清真寺"
+    },
+    "summary": {
+      "fr": "Mosquée située dans le district de Daowai, à Harbin, dans la province du Heilongjiang, en Chine;.",
+      "en": "The Daowai Mosque, also known as the Harbin Mosque, is a mosque in Daowai District, Harbin, in the Heilongjiang province of China. It is the largest mosque in the Heilongjiang province.",
+      "zh": "道外清真寺，又叫哈尔滨清真寺，是中国黑龙江省哈尔滨道外区的一家清真寺。位于道外区南十三道街54号。它是黑龙江省最大的清真寺。2007年9月30日，列为哈尔滨市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "La mosquée de Daowai est une mosquée sunnite située dans le district de Daowai, à Harbin, capitale de la province du Heilongjiang. Elle fut construite en 1897, sous la dynastie Qing.",
+      "en": "The Daowai Mosque, also known as the Harbin Mosque, is a mosque in Daowai District, Harbin, in the Heilongjiang province of China. It is the largest mosque in the Heilongjiang province.",
+      "zh": "道外清真寺，又叫哈尔滨清真寺，是中国黑龙江省哈尔滨道外区的一家清真寺。位于道外区南十三道街54号。它是黑龙江省最大的清真寺。2007年9月30日，列为哈尔滨市文物保护单位。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.785349,
+      "lng": 126.645208
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mosquée",
+      "en": "Mosque",
+      "zh": "清真寺"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/HRBmosque.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mosqu%C3%A9e_de_Daowai",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-sacred-heart-cathedral-of-harbin-2571959",
+    "source": "generated",
+    "title": {
+      "en": "Sacred Heart Cathedral of Harbin",
+      "fr": "Cathédrale du Sacré-Cœur-de-Jésus de Harbin",
+      "zh": "东大直街耶稣圣心主教座堂"
+    },
+    "summary": {
+      "fr": "Église du Heilongjiang, à Harbin.",
+      "en": "The Cathedral of the Sacred Heart of Jesus is a Roman Catholic church in Harbin, Heilongjiang Province, China. Its official name is Sacred Heart of Jesus Diocesan Cathedral of Harbin.",
+      "zh": "东大直街耶稣圣心主教座堂位于黑龙江省哈尔滨市市中心的南岗区东大直街211号，原为南岗圣斯坦尼斯拉夫教堂（波兰天主堂），是一座波兰侨民建造的天主教教堂，哥特式建筑。"
+    },
+    "longDescription": {
+      "fr": "The Cathedral of the Sacred Heart of Jesus is a Roman Catholic church in Harbin, Heilongjiang Province, China. Its official name is Sacred Heart of Jesus Diocesan Cathedral of Harbin.",
+      "en": "The Cathedral of the Sacred Heart of Jesus is a Roman Catholic church in Harbin, Heilongjiang Province, China. Its official name is Sacred Heart of Jesus Diocesan Cathedral of Harbin.",
+      "zh": "东大直街耶稣圣心主教座堂位于黑龙江省哈尔滨市市中心的南岗区东大直街211号，原为南岗圣斯坦尼斯拉夫教堂（波兰天主堂），是一座波兰侨民建造的天主教教堂，哥特式建筑。\n\n20世纪初，参与建筑中东铁路的波兰侨民有3000余人，大部分都是天主教徒。1906年，波兰教徒集资在哈尔滨南岗东大直街建造司坦尼斯拉夫天主堂，1907年落成。该堂1909年由吴文化（司特罗夫斯基）教士主管。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.762030555,
+      "lng": 126.643872222
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Harbin_cathedral.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_du_Sacr%C3%A9-C%C5%93ur-de-J%C3%A9sus_de_Harbin",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-church-of-the-intercession-in-harbin-2579050",
+    "source": "generated",
+    "title": {
+      "en": "Church of the Intercession in Harbin",
+      "fr": "Église de l'Intercession-de-la-Mère-de-Dieu de Harbin",
+      "zh": "哈尔滨圣母帡幪教堂"
+    },
+    "summary": {
+      "fr": "L'Église de l'Intercession-de-la-Mère-de-Dieu de Harbin est une église chrétienne orthodoxe orientale à Harbin, capitale de la province du Heilongjiang, au Nord-Est de la Chine.",
+      "en": "The Church of the Intercession of the Mother of God in Harbin is an Eastern Orthodox church in Harbin, China. This church is located in the \"church street\", north east of \"Hongbo Square\" (where St.",
+      "zh": "哈尔滨圣母帡幪教堂，又称哈尔滨圣母守护教堂、乌克兰教堂，俄语音译为巴克洛夫斯卡亚教堂，是一座东正教堂，位于黑龙江省哈尔滨市南岗区东大直街268号。"
+    },
+    "longDescription": {
+      "fr": "L'Église de l'Intercession-de-la-Mère-de-Dieu de Harbin est une église chrétienne orthodoxe orientale à Harbin, capitale de la province du Heilongjiang, au Nord-Est de la Chine.",
+      "en": "The Church of the Intercession of the Mother of God in Harbin is an Eastern Orthodox church in Harbin, China.\nThis church is located in the \"church street\", north east of \"Hongbo Square\" (where St. Nicolas' Central Church used to be), on East Dazhi Avenue, where there are also Harbin Nangang Christian Church (Protestant) and Sacred Heart Cathedral of Harbin (Catholic). The Church of the Intercession, formerly also called the Ukrainian Church in Harbin, is currently the only Orthodox Church in Harbin, and indeed in all of mainland China, open to Chinese nationals for regular worship.",
+      "zh": "哈尔滨圣母帡幪教堂，又称哈尔滨圣母守护教堂、乌克兰教堂，俄语音译为巴克洛夫斯卡亚教堂，是一座东正教堂，位于黑龙江省哈尔滨市南岗区东大直街268号。其东侧紧邻的是基督新教大直街德国路德会教堂，与天主教东大直街耶稣圣心主教座堂隔街相对。1981年，教堂以“东正教圣母升天教堂”为名登录为第一批黑龙江省文物保护单位。\n帡幪，古代称帐幕之类覆盖用的东西。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.761611111,
+      "lng": 126.644463888
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E5%93%88%E5%B0%94%E6%BB%A8%E5%9C%A3%E6%AF%8D%E5%AE%88%E6%8A%A4%E6%95%99%E5%A0%82%EF%BC%8C%E4%BE%A7%E9%9D%A2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/%C3%89glise_de_l%27Intercession-de-la-M%C3%A8re-de-Dieu_de_Harbin",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-harbin-flood-control-memorial-tower-5170924",
+    "source": "generated",
+    "title": {
+      "en": "Harbin Flood Control Memorial Tower",
+      "fr": "Harbin Flood Control Memorial Tower",
+      "zh": "哈爾濱市人民防洪勝利紀念塔"
+    },
+    "summary": {
+      "fr": "Monument à Harbin.",
+      "en": "The Harbin People's Flood Control Victory Memorial Tower, also known as the Flood Control Victory Memorial Tower or the Flood Control Memorial Tower, is one of the municipal cultural relics protection units of Harbin.",
+      "zh": "哈爾濱市人民防洪勝利紀念塔，又稱防洪胜利纪念塔、防洪紀念塔，是哈爾濱市文物保護單位之一，位於黑龍江省哈爾濱市道裏區。"
+    },
+    "longDescription": {
+      "fr": "The Harbin People's Flood Control Victory Memorial Tower, also known as the Flood Control Victory Memorial Tower or the Flood Control Memorial Tower, is one of the municipal cultural relics protection units of Harbin. It is located in Daoli District, Harbin, Heilongjiang Province. In 1957, Harbin faced the threat of a major flood. Local residents worked to build embankments and successfully held back the flood.",
+      "en": "The Harbin People's Flood Control Victory Memorial Tower, also known as the Flood Control Victory Memorial Tower or the Flood Control Memorial Tower, is one of the municipal cultural relics protection units of Harbin. It is located in Daoli District, Harbin, Heilongjiang Province. In 1957, Harbin faced the threat of a major flood. Local residents worked to build embankments and successfully held back the flood.",
+      "zh": "哈爾濱市人民防洪勝利紀念塔，又稱防洪胜利纪念塔、防洪紀念塔，是哈爾濱市文物保護單位之一，位於黑龍江省哈爾濱市道裏區。1957年，哈爾濱面臨特大洪水威脅，當地民眾努力建造堤壩，成功擋住洪水；政府部門決定在松花江堤上修築一座紀念塔，以茲紀念。紀念塔的塔頂和塔身分別有人物塑像和浮雕，描繪抵抗洪水的場面，設計方案在建塔過程中經歷了多次修訂。紀念塔最終在1958年竣工，成為哈爾濱的標誌性建築之一，在文化大革命時險遭破壞。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.778685,
+      "lng": 126.6113243
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Harbin_Memorial_Tower.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E5%8B%9D%E5%88%A9%E7%B4%80%E5%BF%B5%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-harbin-museum-of-jewish-history-and-culture-7872144",
+    "source": "generated",
+    "title": {
+      "en": "Harbin Museum of Jewish History and Culture",
+      "fr": "Harbin Museum of Jewish History and Culture",
+      "zh": "哈尔滨犹太新会堂"
+    },
+    "summary": {
+      "fr": "Musée à Harbin.",
+      "en": "Harbin Museum of Jewish History and Culture is a museum commemorating the Jewish diaspora in Harbin, China from early 1900s to 1950s. It is located at the former site of the New Synagogue of Harbin (哈尔滨犹太新会堂).",
+      "zh": "哈尔滨犹太新会堂现在是哈尔滨犹太历史文化博物馆，位于黑龙江省哈尔滨市道里区经纬街162号，2013年被列为第七批全国重点文物保护单位。。 哈尔滨犹太新会堂由犹太教哈西德派兴建。该教派于1908年开始在哈尔滨设立祈祷所。"
+    },
+    "longDescription": {
+      "fr": "Harbin Museum of Jewish History and Culture is a museum commemorating the Jewish diaspora in Harbin, China from early 1900s to 1950s. It is located at the former site of the New Synagogue of Harbin (哈尔滨犹太新会堂). The museum features documents, photographs, films, and personal items documenting the lives of some of the more than 20,000 Jewish residents in Harbin.",
+      "en": "Harbin Museum of Jewish History and Culture is a museum commemorating the Jewish diaspora in Harbin, China from early 1900s to 1950s. It is located at the former site of the New Synagogue of Harbin (哈尔滨犹太新会堂). The museum features documents, photographs, films, and personal items documenting the lives of some of the more than 20,000 Jewish residents in Harbin.",
+      "zh": "哈尔滨犹太新会堂现在是哈尔滨犹太历史文化博物馆，位于黑龙江省哈尔滨市道里区经纬街162号，2013年被列为第七批全国重点文物保护单位。。\n哈尔滨犹太新会堂由犹太教哈西德派兴建。该教派于1908年开始在哈尔滨设立祈祷所。1918年9月21日，开始动工建造哈尔滨第二座犹太会堂（继哈尔滨犹太总会堂，今哈尔滨老会堂音乐厅之后），这是中国最大的一座犹太会堂。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.7665044,
+      "lng": 126.6111266
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/27123-Harbin_%2845478797662%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Harbin_Museum_of_Jewish_History_and_Culture",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ji-le-temple-0774909",
+    "source": "generated",
+    "title": {
+      "en": "Ji Le Temple",
+      "fr": "Ji Le Temple",
+      "zh": "极乐寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Harbin.",
+      "en": "Jile Temple of Harbin, China, is the largest Buddhist building complex in Heilongjiang and was constructed between 1921 and 1924. The grounds cover 53,500 square metres and the buildings cover 5,186 square metres.",
+      "zh": "极乐寺位于中国黑龙江省哈尔滨市南岗区，始建于1921年，与长春般若寺、沈阳慈恩寺、营口楞严寺并称为东北四大佛教丛林，为汉族地区佛教全国重点寺院。"
+    },
+    "longDescription": {
+      "fr": "Jile Temple of Harbin, China, is the largest Buddhist building complex in Heilongjiang and was constructed between 1921 and 1924. The grounds cover 53,500 square metres and the buildings cover 5,186 square metres. It is located at No.",
+      "en": "Jile Temple of Harbin, China, is the largest Buddhist building complex in Heilongjiang and was constructed between 1921 and 1924. The grounds cover 53,500 square metres and the buildings cover 5,186 square metres. It is located at No.",
+      "zh": "极乐寺位于中国黑龙江省哈尔滨市南岗区，始建于1921年，与长春般若寺、沈阳慈恩寺、营口楞严寺并称为东北四大佛教丛林，为汉族地区佛教全国重点寺院。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.7756302,
+      "lng": 126.6586572
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E3%83%8F%E3%83%AB%E3%83%93%E3%83%B3%E6%A5%B5%E6%A5%BD%E5%AF%BA%E7%8E%84%E9%96%A2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jile_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-nicholas-cathedral-harbin-4320933",
+    "source": "generated",
+    "title": {
+      "en": "St. Nicholas Cathedral, Harbin",
+      "fr": "St. Nicholas Cathedral, Harbin",
+      "zh": "圣尼古拉教堂 (哈尔滨)"
+    },
+    "summary": {
+      "fr": "Église du Heilongjiang, à Harbin.",
+      "en": "Saint Nicholas Cathedral (Russian: Свято-Николаевский собор) was a wooden Orthodox church in Harbin, China.",
+      "zh": "圣尼古拉大教堂（俄語：Никольский собор），俗称“喇嘛台”，原址位于哈尔滨市秦家岗中心广场，即现在的中国黑龙江省哈尔滨市南岗区红博广场。教堂建于清朝末年1900年，文化大革命初期1966年8月被毁。"
+    },
+    "longDescription": {
+      "fr": "Saint Nicholas Cathedral (Russian: Свято-Николаевский собор) was a wooden Orthodox church in Harbin, China. It was located in the center of Cathedral Square, in the upper part of the Nangan district (at the highest point of the city). The cathedral was one of the main symbols of Harbin Russians.\nSince 1922 it was the cathedral of the Orthodox Diocese of Harbin and Manchuria, which until 1945 was part of the Russian Orthodox Church Outside of Russia, then the East Asian Exarchate of the Moscow Patriarchate, and from 1957 to 1966, it was part of the Chinese Orthodox Church.",
+      "en": "Saint Nicholas Cathedral (Russian: Свято-Николаевский собор) was a wooden Orthodox church in Harbin, China. It was located in the center of Cathedral Square, in the upper part of the Nangan district (at the highest point of the city). The cathedral was one of the main symbols of Harbin Russians.\nSince 1922 it was the cathedral of the Orthodox Diocese of Harbin and Manchuria, which until 1945 was part of the Russian Orthodox Church Outside of Russia, then the East Asian Exarchate of the Moscow Patriarchate, and from 1957 to 1966, it was part of the Chinese Orthodox Church.",
+      "zh": "圣尼古拉大教堂（俄語：Никольский собор），俗称“喇嘛台”，原址位于哈尔滨市秦家岗中心广场，即现在的中国黑龙江省哈尔滨市南岗区红博广场。教堂建于清朝末年1900年，文化大革命初期1966年8月被毁。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.755558333,
+      "lng": 126.636838888
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/%D0%A0%D0%B0%D1%81%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BA%D0%B0_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D0%B0_%D0%B2_%D0%A5%D0%B0%D1%80%D0%B1%D0%B8%D0%BD%D0%B5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Saint_Nicholas_Cathedral,_Harbin",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-harbin-confucian-temple-0922002",
+    "source": "generated",
+    "title": {
+      "en": "Harbin Confucian Temple",
+      "fr": "Harbin Confucian Temple",
+      "zh": "哈尔滨文庙"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Harbin.",
+      "en": "Harbin Confucius Temple, or Harbin Confucian Temple, is a Confucian temple located on Confucian Temple Street (文庙街), Nangang District (南岗区), Harbin City, Heilongjiang Province.",
+      "zh": "哈尔滨文庙是中国黑龙江哈尔滨市的一座孔庙，在今南岗区文庙街，哈尔滨工程大学院内。 文庙始建于民国十五年（1926年），民国十八年建成，由当时的东省特别区长官张焕相及继任长官张景惠倡导并由各界集资修建。"
+    },
+    "longDescription": {
+      "fr": "Harbin Confucius Temple, or Harbin Confucian Temple, is a Confucian temple located on Confucian Temple Street (文庙街), Nangang District (南岗区), Harbin City, Heilongjiang Province. The Temple is a typical building complex imitating the architectural style of the Qing Dynasty. Located within the courtyard of Harbin Engineering University, Harbin Confucius Temple is the largest Confucian temple in Northeast China. In the whole of China, its scale is second only to Qufu Confucius Temple and Beijing Confucius Temple.",
+      "en": "Harbin Confucius Temple, or Harbin Confucian Temple, is a Confucian temple located on Confucian Temple Street (文庙街), Nangang District (南岗区), Harbin City, Heilongjiang Province. The Temple is a typical building complex imitating the architectural style of the Qing Dynasty. Located within the courtyard of Harbin Engineering University, Harbin Confucius Temple is the largest Confucian temple in Northeast China. In the whole of China, its scale is second only to Qufu Confucius Temple and Beijing Confucius Temple.",
+      "zh": "哈尔滨文庙是中国黑龙江哈尔滨市的一座孔庙，在今南岗区文庙街，哈尔滨工程大学院内。\n文庙始建于民国十五年（1926年），民国十八年建成，由当时的东省特别区长官张焕相及继任长官张景惠倡导并由各界集资修建。民国二十年（1931年）日本操纵的满洲国成立，此后几乎每年都由政府在此祭孔。1946年以后，文庙先后作为哈尔滨医专、哈尔滨医科大学、哈尔滨军事工程学院等单位的图书馆。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.77302,
+      "lng": 126.66883
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dacheng_Hall_of_the_Harbin_Confucian_Temple.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Harbin_Confucius_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-china-harbin-ice-and-snow-world-0536247",
+    "source": "generated",
+    "title": {
+      "en": "China Harbin Ice And Snow World",
+      "fr": "Bingxue Dashijie",
+      "zh": "哈尔滨冰雪大世界"
+    },
+    "summary": {
+      "fr": "Parc à thème de Harbin reproduisant des monuments du monde dans de la glace.",
+      "en": "Theme park in Songbei, Harbin.",
+      "zh": "哈尔滨冰雪大世界位于中华人民共和国黑龙江省哈尔滨市松北区太阳岛，是一个以冰雕雪雕景观为主的主题公园，是中国哈尔滨国际冰雪节的组成部分之一。"
+    },
+    "longDescription": {
+      "fr": "哈尔滨冰雪大世界位于中华人民共和国黑龙江省哈尔滨市松北区太阳岛，是一个以冰雕雪雕景观为主的主题公园，是中国哈尔滨国际冰雪节的组成部分之一。哈尔滨冰雪大世界始创于1999年，后定址于松花江北岸太阳岛西区，与太阳岛国际雪雕艺术博览会，兆麟公园冰灯游园会，尚志公园等一起成为哈尔滨冬季旅游的亮点。每年吸引来自国内外的上百万名游客。哈尔滨是世界上冬季气温最低的大城市之一，冬季封冻的松花江提供了丰富的冰可供利用。",
+      "en": "哈尔滨冰雪大世界位于中华人民共和国黑龙江省哈尔滨市松北区太阳岛，是一个以冰雕雪雕景观为主的主题公园，是中国哈尔滨国际冰雪节的组成部分之一。哈尔滨冰雪大世界始创于1999年，后定址于松花江北岸太阳岛西区，与太阳岛国际雪雕艺术博览会，兆麟公园冰灯游园会，尚志公园等一起成为哈尔滨冬季旅游的亮点。每年吸引来自国内外的上百万名游客。哈尔滨是世界上冬季气温最低的大城市之一，冬季封冻的松花江提供了丰富的冰可供利用。",
+      "zh": "哈尔滨冰雪大世界位于中华人民共和国黑龙江省哈尔滨市松北区太阳岛，是一个以冰雕雪雕景观为主的主题公园，是中国哈尔滨国际冰雪节的组成部分之一。哈尔滨冰雪大世界始创于1999年，后定址于松花江北岸太阳岛西区，与太阳岛国际雪雕艺术博览会，兆麟公园冰灯游园会，尚志公园等一起成为哈尔滨冬季旅游的亮点。每年吸引来自国内外的上百万名游客。哈尔滨是世界上冬季气温最低的大城市之一，冬季封冻的松花江提供了丰富的冰可供利用。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.7755457,
+      "lng": 126.5573769
+    },
+    "category": "iconic",
+    "subCategory": {
+      "fr": "Parc d'attractions",
+      "en": "Theme park",
+      "zh": "主题公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 120,
+      "maxMinutes": 240
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "iconic",
+    "localAuthenticity": 40,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 62,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ice_Snow_World.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhaolin-park-8435656",
+    "source": "generated",
+    "title": {
+      "en": "Zhaolin Park",
+      "fr": "Zhaolin Park",
+      "zh": "兆麟公园"
+    },
+    "summary": {
+      "fr": "Parc à Harbin.",
+      "en": "Urban park in Daoli District, Harbin, Heilongjiang, China.",
+      "zh": "兆麟公园是位于中华人民共和国黑龍江省哈尔滨市道里区兆麟街北端的一座市属公园，亦為哈尔滨市第一座公园。公园占地逾7.5万平方米。"
+    },
+    "longDescription": {
+      "fr": "兆麟公园是位于中华人民共和国黑龍江省哈尔滨市道里区兆麟街北端的一座市属公园，亦為哈尔滨市第一座公园。公园占地逾7.5万平方米。原址为聚源烧锅材料场，1906年由中东铁路管理局辟为公园，曾先后称市公园、公立公园、董事会花园、市自治公园、哈尔滨市第一公园、道里公园等。1946年，为纪念抗日将领李兆麟将军，公园改为现名，并于园内北部设李兆麟将军墓。",
+      "en": "兆麟公园是位于中华人民共和国黑龍江省哈尔滨市道里区兆麟街北端的一座市属公园，亦為哈尔滨市第一座公园。公园占地逾7.5万平方米。原址为聚源烧锅材料场，1906年由中东铁路管理局辟为公园，曾先后称市公园、公立公园、董事会花园、市自治公园、哈尔滨市第一公园、道里公园等。1946年，为纪念抗日将领李兆麟将军，公园改为现名，并于园内北部设李兆麟将军墓。",
+      "zh": "兆麟公园是位于中华人民共和国黑龍江省哈尔滨市道里区兆麟街北端的一座市属公园，亦為哈尔滨市第一座公园。公园占地逾7.5万平方米。原址为聚源烧锅材料场，1906年由中东铁路管理局辟为公园，曾先后称市公园、公立公园、董事会花园、市自治公园、哈尔滨市第一公园、道里公园等。1946年，为纪念抗日将领李兆麟将军，公园改为现名，并于园内北部设李兆麟将军墓。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.7752919,
+      "lng": 126.6171139
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Zhaolin_Park_10.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%86%E9%BA%9F%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-harbin-children-s-park-1126170",
+    "source": "generated",
+    "title": {
+      "en": "Harbin Children's Park",
+      "fr": "Harbin Children's Park",
+      "zh": "哈尔滨儿童公园"
+    },
+    "summary": {
+      "fr": "Parc à Harbin.",
+      "en": "Park in Harbin.",
+      "zh": "哈尔滨儿童公园是位于中华人民共和国黑龙江省哈尔滨市南岗区果戈里大街的一座市属公园，由哈尔滨市城市管理局园林管理办公室管辖，是一座狭长带状公园，南北长约1000米，东西宽约210米，总面积19.7公顷，年游客量近1000万…"
+    },
+    "longDescription": {
+      "fr": "哈尔滨儿童公园是位于中华人民共和国黑龙江省哈尔滨市南岗区果戈里大街的一座市属公园，由哈尔滨市城市管理局园林管理办公室管辖，是一座狭长带状公园，南北长约1000米，东西宽约210米，总面积19.7公顷，年游客量近1000万人次，自2013年起实行免费开放。\n公园前身为1925年设立的中东铁路苗圃，日军占领期间一度改为哈尔滨植物园，日本投降后由中长铁路管理局接收并更名为铁路花园，1953年由哈尔滨市人民政府接管后改称南岗公园。1956年6月1日，中华人民共和国第一条由少年儿童自主管理运营的儿童铁路在园内通车，公园随之正式定名为哈尔滨儿童公园。该儿童铁路全长2.17公里，环绕全园一周，历经多次车型更新，至2025年已投入使用第六代小火车，被认为是公园的代表性景观及哈尔滨重要的少儿教育与游览设施之一。",
+      "en": "哈尔滨儿童公园是位于中华人民共和国黑龙江省哈尔滨市南岗区果戈里大街的一座市属公园，由哈尔滨市城市管理局园林管理办公室管辖，是一座狭长带状公园，南北长约1000米，东西宽约210米，总面积19.7公顷，年游客量近1000万人次，自2013年起实行免费开放。\n公园前身为1925年设立的中东铁路苗圃，日军占领期间一度改为哈尔滨植物园，日本投降后由中长铁路管理局接收并更名为铁路花园，1953年由哈尔滨市人民政府接管后改称南岗公园。1956年6月1日，中华人民共和国第一条由少年儿童自主管理运营的儿童铁路在园内通车，公园随之正式定名为哈尔滨儿童公园。该儿童铁路全长2.17公里，环绕全园一周，历经多次车型更新，至2025年已投入使用第六代小火车，被认为是公园的代表性景观及哈尔滨重要的少儿教育与游览设施之一。",
+      "zh": "哈尔滨儿童公园是位于中华人民共和国黑龙江省哈尔滨市南岗区果戈里大街的一座市属公园，由哈尔滨市城市管理局园林管理办公室管辖，是一座狭长带状公园，南北长约1000米，东西宽约210米，总面积19.7公顷，年游客量近1000万人次，自2013年起实行免费开放。\n公园前身为1925年设立的中东铁路苗圃，日军占领期间一度改为哈尔滨植物园，日本投降后由中长铁路管理局接收并更名为铁路花园，1953年由哈尔滨市人民政府接管后改称南岗公园。1956年6月1日，中华人民共和国第一条由少年儿童自主管理运营的儿童铁路在园内通车，公园随之正式定名为哈尔滨儿童公园。该儿童铁路全长2.17公里，环绕全园一周，历经多次车型更新，至2025年已投入使用第六代小火车，…"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.7587977,
+      "lng": 126.6502057
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E5%93%88%E5%B0%94%E6%BB%A8%E5%84%BF%E7%AB%A5%E5%85%AC%E5%9B%AD_%E5%A4%A7%E9%97%A8_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%84%BF%E7%AB%A5%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-qunli-national-urban-wetland-park-5933413",
+    "source": "generated",
+    "title": {
+      "en": "Qunli National Urban Wetland Park",
+      "fr": "Qunli National Urban Wetland Park",
+      "zh": "群力国家城市湿地公园"
+    },
+    "summary": {
+      "fr": "Parc à Harbin.",
+      "en": "Park in Daoli, Harbin, Heilongjiang, China.",
+      "zh": "群力国家城市湿地公园位于中华人民共和国黑龙江省哈尔滨市道里区群力新区，是一个公园。该公园位于丽江路、群力第五大道、灵江路、群力第六大道围合区域内，占地面积约34.2公顷。"
+    },
+    "longDescription": {
+      "fr": "群力国家城市湿地公园位于中华人民共和国黑龙江省哈尔滨市道里区群力新区，是一个公园。该公园位于丽江路、群力第五大道、灵江路、群力第六大道围合区域内，占地面积约34.2公顷。\n2009年12月，中华人民共和国住房和城乡建设部发布通知，批准该公园为国家城市湿地公园。",
+      "en": "群力国家城市湿地公园位于中华人民共和国黑龙江省哈尔滨市道里区群力新区，是一个公园。该公园位于丽江路、群力第五大道、灵江路、群力第六大道围合区域内，占地面积约34.2公顷。\n2009年12月，中华人民共和国住房和城乡建设部发布通知，批准该公园为国家城市湿地公园。",
+      "zh": "群力国家城市湿地公园位于中华人民共和国黑龙江省哈尔滨市道里区群力新区，是一个公园。该公园位于丽江路、群力第五大道、灵江路、群力第六大道围合区域内，占地面积约34.2公顷。\n2009年12月，中华人民共和国住房和城乡建设部发布通知，批准该公园为国家城市湿地公园。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.7263614,
+      "lng": 126.5463725
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E7%BE%A4%E5%8A%9B%E5%9B%BD%E5%AE%B6%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD2015.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%BE%A4%E5%8A%9B%E5%9B%BD%E5%AE%B6%E5%9F%8E%E5%B8%82%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-iveron-orthodox-church-7549701",
+    "source": "generated",
+    "title": {
+      "en": "Iveron Orthodox Church",
+      "fr": "Iveron Orthodox Church",
+      "zh": "哈尔滨圣伊维尔教堂"
+    },
+    "summary": {
+      "fr": "Église du Heilongjiang, à Harbin.",
+      "en": "Orthodox church in Harbin.",
+      "zh": "圣伊维尔教堂（俄語：Храм в честь Иверской иконы Божией…"
+    },
+    "longDescription": {
+      "fr": "圣伊维尔教堂（俄語：Храм в честь Иверской иконы Божией Матери，直译：「伊维尔圣母像奉献教堂」），位于中华人民共和国黑龙江省哈尔滨市道里区霁虹街工厂胡同（原军官街，俄語：Офицерская улица）7-4号，原为俄罗斯帝国外阿穆尔军区的军用东正教堂。该教堂内供奉伊維爾聖母像，现已停止宗教活动。",
+      "en": "圣伊维尔教堂（俄語：Храм в честь Иверской иконы Божией Матери，直译：「伊维尔圣母像奉献教堂」），位于中华人民共和国黑龙江省哈尔滨市道里区霁虹街工厂胡同（原军官街，俄語：Офицерская улица）7-4号，原为俄罗斯帝国外阿穆尔军区的军用东正教堂。该教堂内供奉伊維爾聖母像，现已停止宗教活动。",
+      "zh": "圣伊维尔教堂（俄語：Храм в честь Иверской иконы Божией Матери，直译：「伊维尔圣母像奉献教堂」），位于中华人民共和国黑龙江省哈尔滨市道里区霁虹街工厂胡同（原军官街，俄語：Офицерская улица）7-4号，原为俄罗斯帝国外阿穆尔军区的军用东正教堂。该教堂内供奉伊維爾聖母像，现已停止宗教活动。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.7614859,
+      "lng": 126.6240049
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Church_of_the_Theotokos_of_Iveron%2C_Harbin_5.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E4%BC%8A%E7%BB%B4%E5%B0%94%E6%95%99%E5%A0%82_(%E5%93%88%E5%B0%94%E6%BB%A8)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-headquarters-site-of-unit-731-0911418",
+    "source": "generated",
+    "title": {
+      "en": "Former headquarters site of Unit 731",
+      "fr": "Former headquarters site of Unit 731",
+      "zh": "侵华日军第七三一部队旧址"
+    },
+    "summary": {
+      "fr": "Musée à Harbin.",
+      "en": "War site.",
+      "zh": "侵華日軍第七三一部隊罪証陳列館简称七三一陈列馆或七三一部队旧址，位于中华人民共和国黑龙江省哈尔滨市平房区新疆大街47号，是遗址型博物馆，于侵華日軍第七三一部隊舊址上建成，建筑面积9997平方米。"
+    },
+    "longDescription": {
+      "fr": "侵華日軍第七三一部隊罪証陳列館简称七三一陈列馆或七三一部队旧址，位于中华人民共和国黑龙江省哈尔滨市平房区新疆大街47号，是遗址型博物馆，于侵華日軍第七三一部隊舊址上建成，建筑面积9997平方米。此舊址建于1933年，大日本帝國陸軍第七三一部队于1936年开始在此建立细菌武器研究生产基地，将6.1平方公里的土地作为特别军事区域。1945年8月，七三一部队在投降前炸毁了大部分建筑，形成现在的整体格局。",
+      "en": "侵華日軍第七三一部隊罪証陳列館简称七三一陈列馆或七三一部队旧址，位于中华人民共和国黑龙江省哈尔滨市平房区新疆大街47号，是遗址型博物馆，于侵華日軍第七三一部隊舊址上建成，建筑面积9997平方米。此舊址建于1933年，大日本帝國陸軍第七三一部队于1936年开始在此建立细菌武器研究生产基地，将6.1平方公里的土地作为特别军事区域。1945年8月，七三一部队在投降前炸毁了大部分建筑，形成现在的整体格局。",
+      "zh": "侵華日軍第七三一部隊罪証陳列館简称七三一陈列馆或七三一部队旧址，位于中华人民共和国黑龙江省哈尔滨市平房区新疆大街47号，是遗址型博物馆，于侵華日軍第七三一部隊舊址上建成，建筑面积9997平方米。此舊址建于1933年，大日本帝國陸軍第七三一部队于1936年开始在此建立细菌武器研究生产基地，将6.1平方公里的土地作为特别军事区域。1945年8月，七三一部队在投降前炸毁了大部分建筑，形成现在的整体格局。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.6075907,
+      "lng": 126.6300521
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Building_on_the_site_of_the_Harbin_bioweapon_facility_of_Unit_731_%E9%96%A2%E6%9D%B1%E8%BB%8D%E9%98%B2%E7%96%AB%E7%B5%A6%E6%B0%B4%E9%83%A8%E6%9C%AC%E9%83%A8731%E9%83%A8%E9%9A%8A%EF%BC%88%E7%9F%B3%E4%BA%95%E9%83%A8%E9%9A%8A%EF%BC%89%E6%97%A5%E8%BB%8D%E7%AC%AC731%E9%83%A8%E9%9A%8A%E6%97%A7%E5%9D%80_PB120758.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BE%B5%E8%8F%AF%E6%97%A5%E8%BB%8D%E7%AC%AC%E4%B8%83%E4%B8%89%E4%B8%80%E9%83%A8%E9%9A%8A%E7%BD%AA%E8%A8%BC%E9%99%B3%E5%88%97%E9%A4%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-xiao-hong-4008510",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Xiao Hong",
+      "fr": "Former Residence of Xiao Hong",
+      "zh": "萧红故居"
+    },
+    "summary": {
+      "fr": "Site touristique à Harbin.",
+      "en": "Attraction in Harbin.",
+      "zh": "萧红故居是中国近代女作家萧红的幼年生活所在地，位于今中华人民共和国黑龙江省哈尔滨市呼兰区南二道街1号。2011年6月6日，毗邻该故居而建的萧红纪念馆落成并对外开放。"
+    },
+    "longDescription": {
+      "fr": "萧红故居是中国近代女作家萧红的幼年生活所在地，位于今中华人民共和国黑龙江省哈尔滨市呼兰区南二道街1号。2011年6月6日，毗邻该故居而建的萧红纪念馆落成并对外开放。",
+      "en": "萧红故居是中国近代女作家萧红的幼年生活所在地，位于今中华人民共和国黑龙江省哈尔滨市呼兰区南二道街1号。2011年6月6日，毗邻该故居而建的萧红纪念馆落成并对外开放。",
+      "zh": "萧红故居是中国近代女作家萧红的幼年生活所在地，位于今中华人民共和国黑龙江省哈尔滨市呼兰区南二道街1号。2011年6月6日，毗邻该故居而建的萧红纪念馆落成并对外开放。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.9739942,
+      "lng": 126.6013298
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/%E5%93%88%E5%B0%94%E6%BB%A8%E8%90%A7%E7%BA%A2%E6%95%85%E5%B1%85_202407.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%90%A7%E7%BA%A2%E6%95%85%E5%B1%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-alexius-church-harbin-4061888",
+    "source": "generated",
+    "title": {
+      "en": "St. Alexius Church, Harbin",
+      "fr": "St. Alexius Church, Harbin",
+      "zh": "士课街教堂"
+    },
+    "summary": {
+      "fr": "Église du Heilongjiang, à Harbin.",
+      "en": "Building in People's Republic of China.",
+      "zh": "士课街教堂是一座位于中华人民共和国黑龙江省哈尔滨市南岗区士课街上的教堂，始建于1931年。该建筑原是东正教的圣阿列克谢耶夫教堂，文化大革命期间教堂被迫關閉。"
+    },
+    "longDescription": {
+      "fr": "士课街教堂是一座位于中华人民共和国黑龙江省哈尔滨市南岗区士课街上的教堂，始建于1931年。该建筑原是东正教的圣阿列克谢耶夫教堂，文化大革命期间教堂被迫關閉。1980年后，教堂建築移交予哈爾濱天主教愛國會使用，改建為哈尔滨天主教堂圣母无染原罪堂。该教堂建筑整体为巴洛克风格砖木结构建筑，内绘有圣画家萨得罗基尼所作的圣画和圣母像，现为黑龙江省文物保护单位。",
+      "en": "士课街教堂是一座位于中华人民共和国黑龙江省哈尔滨市南岗区士课街上的教堂，始建于1931年。该建筑原是东正教的圣阿列克谢耶夫教堂，文化大革命期间教堂被迫關閉。1980年后，教堂建築移交予哈爾濱天主教愛國會使用，改建為哈尔滨天主教堂圣母无染原罪堂。该教堂建筑整体为巴洛克风格砖木结构建筑，内绘有圣画家萨得罗基尼所作的圣画和圣母像，现为黑龙江省文物保护单位。",
+      "zh": "士课街教堂是一座位于中华人民共和国黑龙江省哈尔滨市南岗区士课街上的教堂，始建于1931年。该建筑原是东正教的圣阿列克谢耶夫教堂，文化大革命期间教堂被迫關閉。1980年后，教堂建築移交予哈爾濱天主教愛國會使用，改建為哈尔滨天主教堂圣母无染原罪堂。该教堂建筑整体为巴洛克风格砖木结构建筑，内绘有圣画家萨得罗基尼所作的圣画和圣母像，现为黑龙江省文物保护单位。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.749277777,
+      "lng": 126.653666666
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/St._Alexeevsky_Church_-_Harbin_%2815466014325%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A3%AB%E8%AF%BE%E8%A1%97%E6%95%99%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-northeast-china-revolutionary-matyrs-memorial-ha-2100634",
+    "source": "generated",
+    "title": {
+      "en": "Northeast China Revolutionary Matyrs' Memorial Hall",
+      "fr": "Northeast China Revolutionary Matyrs' Memorial Hall",
+      "zh": "伪满洲国哈尔滨警察厅旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Harbin.",
+      "en": "Heritage site in Harbin.",
+      "zh": "伪满洲国哈尔滨警察厅旧址，改建後名為東北烈士紀念館，是全國重點文物保護單位之一，位於中華人民共和國黑龙江省哈尔滨市南岗区，原擬用作圖書館，後由大日本帝國傀儡政權的警務機構-滿洲國警察旗下的哈爾濱警察廳佔用。"
+    },
+    "longDescription": {
+      "fr": "伪满洲国哈尔滨警察厅旧址，改建後名為東北烈士紀念館，是全國重點文物保護單位之一，位於中華人民共和國黑龙江省哈尔滨市南岗区，原擬用作圖書館，後由大日本帝國傀儡政權的警務機構-滿洲國警察旗下的哈爾濱警察廳佔用。哈爾濱警察廳及其轄下部門管理當地治安等事宜，但同時施行令治安惡化的政策，並在警察廳內殺害抗日人士。抗日戰爭勝利後，舊址改建為東北烈士紀念館，旨在紀念抵抗侵華日軍的烈士、並教育後代，成為中國其中一所較早成立的紀念館。滿洲國哈爾濱警察廳舊址在1999年1月成為黑龍江省文物保護單位，並在2013年5月列入第七批全國重點文物保護單位。",
+      "en": "伪满洲国哈尔滨警察厅旧址，改建後名為東北烈士紀念館，是全國重點文物保護單位之一，位於中華人民共和國黑龙江省哈尔滨市南岗区，原擬用作圖書館，後由大日本帝國傀儡政權的警務機構-滿洲國警察旗下的哈爾濱警察廳佔用。哈爾濱警察廳及其轄下部門管理當地治安等事宜，但同時施行令治安惡化的政策，並在警察廳內殺害抗日人士。抗日戰爭勝利後，舊址改建為東北烈士紀念館，旨在紀念抵抗侵華日軍的烈士、並教育後代，成為中國其中一所較早成立的紀念館。滿洲國哈爾濱警察廳舊址在1999年1月成為黑龍江省文物保護單位，並在2013年5月列入第七批全國重點文物保護單位。",
+      "zh": "伪满洲国哈尔滨警察厅旧址，改建後名為東北烈士紀念館，是全國重點文物保護單位之一，位於中華人民共和國黑龙江省哈尔滨市南岗区，原擬用作圖書館，後由大日本帝國傀儡政權的警務機構-滿洲國警察旗下的哈爾濱警察廳佔用。哈爾濱警察廳及其轄下部門管理當地治安等事宜，但同時施行令治安惡化的政策，並在警察廳內殺害抗日人士。抗日戰爭勝利後，舊址改建為東北烈士紀念館，旨在紀念抵抗侵華日軍的烈士、並教育後代，成為中國其中一所較早成立的紀念館。滿洲國哈爾濱警察廳舊址在1999年1月成為黑龍江省文物保護單位，並在2013年5月列入第七批全國重點文物保護單位。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.76374,
+      "lng": 126.63674
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/%E4%B8%9C%E5%8C%97%E7%83%88%E5%A3%AB%E7%BA%AA%E5%BF%B5%E9%A6%862017%E5%A4%8F.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BC%AA%E6%BB%A1%E6%B4%B2%E5%9B%BD%E5%93%88%E5%B0%94%E6%BB%A8%E8%AD%A6%E5%AF%9F%E5%8E%85%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-church-of-the-dormition-0928036",
+    "source": "generated",
+    "title": {
+      "en": "Church of the Dormition",
+      "fr": "Church of the Dormition",
+      "zh": "圣母安息教堂"
+    },
+    "summary": {
+      "fr": "Bâtiment à Harbin.",
+      "en": "Church building in Church of the Dormition, China.",
+      "zh": "哈尔滨圣母安息教堂也称乌斯平卡亚教堂 (俄語：церковь в честь Успения Божией Матери на Новом кладбище),…"
+    },
+    "longDescription": {
+      "fr": "哈尔滨圣母安息教堂也称乌斯平卡亚教堂 (俄語：церковь в честь Успения Божией Матери на Новом кладбище), 是中东铁路管理局于1908年9月修建的一所东正教徒祭祀追思亡者的教堂並在周圍設置東正教墓園，坐落在中国黑龙江省哈尔滨市南岗区东大直街，砖木结构。1949年中華人民共和國建立之后，教堂中原有的外侨墓地迁至皇山公墓，教堂內宗教儀式被終止，教堂被充公。教堂周围的苏军烈士墓也于2007年与俄罗斯协商后迁往皇山公墓。後改建為公园，在20世纪80年代改名为“文化公园”，后又一度更名为“哈尔滨游乐园”，之后又改回“哈尔滨文化公园”。",
+      "en": "哈尔滨圣母安息教堂也称乌斯平卡亚教堂 (俄語：церковь в честь Успения Божией Матери на Новом кладбище), 是中东铁路管理局于1908年9月修建的一所东正教徒祭祀追思亡者的教堂並在周圍設置東正教墓園，坐落在中国黑龙江省哈尔滨市南岗区东大直街，砖木结构。1949年中華人民共和國建立之后，教堂中原有的外侨墓地迁至皇山公墓，教堂內宗教儀式被終止，教堂被充公。教堂周围的苏军烈士墓也于2007年与俄罗斯协商后迁往皇山公墓。後改建為公园，在20世纪80年代改名为“文化公园”，后又一度更名为“哈尔滨游乐园”，之后又改回“哈尔滨文化公园”。",
+      "zh": "哈尔滨圣母安息教堂也称乌斯平卡亚教堂 (俄語：церковь в честь Успения Божией Матери на Новом кладбище), 是中东铁路管理局于1908年9月修建的一所东正教徒祭祀追思亡者的教堂並在周圍設置東正教墓園，坐落在中国黑龙江省哈尔滨市南岗区东大直街，砖木结构。1949年中華人民共和國建立之后，教堂中原有的外侨墓地迁至皇山公墓，教堂內宗教儀式被終止，教堂被充公。教堂周围的苏军烈士墓也于2007年与俄罗斯协商后迁往皇山公墓。後改建為公园，在20世纪80年代改名为“文化公园”，后又一度更名为“哈尔滨游乐园”，之后又改回“哈尔滨文化公园”。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.777389,
+      "lng": 126.662323
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%E5%93%88%E5%B0%94%E6%BB%A8%E5%9C%A3%E6%AF%8D%E5%AE%89%E6%81%AF%E6%95%99%E5%A0%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E6%AF%8D%E5%AE%89%E6%81%AF%E6%95%99%E5%A0%82_(%E5%93%88%E5%B0%94%E6%BB%A8)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-heilongjiang-provincial-museum-4306446",
+    "source": "generated",
+    "title": {
+      "en": "Heilongjiang Provincial Museum",
+      "fr": "Heilongjiang Provincial Museum",
+      "zh": "黑龙江省博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Harbin.",
+      "en": "Museum in Harbin.",
+      "zh": "黑龙江省博物馆位于中华人民共和国黑龙江省哈尔滨市南岗区松花江街道红军街50号，是国家一级博物馆。该博物馆始建于1906年。截至2023年5月，黑龙江省博物馆藏有各类藏品63万余件。"
+    },
+    "longDescription": {
+      "fr": "黑龙江省博物馆位于中华人民共和国黑龙江省哈尔滨市南岗区松花江街道红军街50号，是国家一级博物馆。该博物馆始建于1906年。截至2023年5月，黑龙江省博物馆藏有各类藏品63万余件。2006年5月25日，黑龙江省博物馆馆舍以“哈尔滨莫斯科商场旧址”之名列入第六批全国重点文物保护单位。",
+      "en": "黑龙江省博物馆位于中华人民共和国黑龙江省哈尔滨市南岗区松花江街道红军街50号，是国家一级博物馆。该博物馆始建于1906年。截至2023年5月，黑龙江省博物馆藏有各类藏品63万余件。2006年5月25日，黑龙江省博物馆馆舍以“哈尔滨莫斯科商场旧址”之名列入第六批全国重点文物保护单位。",
+      "zh": "黑龙江省博物馆位于中华人民共和国黑龙江省哈尔滨市南岗区松花江街道红军街50号，是国家一级博物馆。该博物馆始建于1906年。截至2023年5月，黑龙江省博物馆藏有各类藏品63万余件。2006年5月25日，黑龙江省博物馆馆舍以“哈尔滨莫斯科商场旧址”之名列入第六批全国重点文物保护单位。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.755561111,
+      "lng": 126.634719444
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E5%85%A5%E5%8F%A32017.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-museum-of-evidence-of-war-crimes-by-japanese-arm-0577004",
+    "source": "generated",
+    "title": {
+      "en": "Museum of Evidence of War Crimes by Japanese Army Unit 731",
+      "fr": "Museum of Evidence of War Crimes by Japanese Army Unit 731",
+      "zh": "侵华日军第七三一部队罪证陈列馆"
+    },
+    "summary": {
+      "fr": "Musée à Harbin.",
+      "en": "Museum in Harbin, China.",
+      "zh": "侵華日軍第七三一部隊罪証陳列館简称七三一陈列馆或七三一部队旧址，位于中华人民共和国黑龙江省哈尔滨市平房区新疆大街47号，是遗址型博物馆，于侵華日軍第七三一部隊舊址上建成，建筑面积9997平方米。"
+    },
+    "longDescription": {
+      "fr": "侵華日軍第七三一部隊罪証陳列館简称七三一陈列馆或七三一部队旧址，位于中华人民共和国黑龙江省哈尔滨市平房区新疆大街47号，是遗址型博物馆，于侵華日軍第七三一部隊舊址上建成，建筑面积9997平方米。此舊址建于1933年，大日本帝國陸軍第七三一部队于1936年开始在此建立细菌武器研究生产基地，将6.1平方公里的土地作为特别军事区域。1945年8月，七三一部队在投降前炸毁了大部分建筑，形成现在的整体格局。",
+      "en": "侵華日軍第七三一部隊罪証陳列館简称七三一陈列馆或七三一部队旧址，位于中华人民共和国黑龙江省哈尔滨市平房区新疆大街47号，是遗址型博物馆，于侵華日軍第七三一部隊舊址上建成，建筑面积9997平方米。此舊址建于1933年，大日本帝國陸軍第七三一部队于1936年开始在此建立细菌武器研究生产基地，将6.1平方公里的土地作为特别军事区域。1945年8月，七三一部队在投降前炸毁了大部分建筑，形成现在的整体格局。",
+      "zh": "侵華日軍第七三一部隊罪証陳列館简称七三一陈列馆或七三一部队旧址，位于中华人民共和国黑龙江省哈尔滨市平房区新疆大街47号，是遗址型博物馆，于侵華日軍第七三一部隊舊址上建成，建筑面积9997平方米。此舊址建于1933年，大日本帝國陸軍第七三一部队于1936年开始在此建立细菌武器研究生产基地，将6.1平方公里的土地作为特别军事区域。1945年8月，七三一部队在投降前炸毁了大部分建筑，形成现在的整体格局。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.606781,
+      "lng": 126.633217
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Building_on_the_site_of_the_Harbin_bioweapon_facility_of_Unit_731_%E9%96%A2%E6%9D%B1%E8%BB%8D%E9%98%B2%E7%96%AB%E7%B5%A6%E6%B0%B4%E9%83%A8%E6%9C%AC%E9%83%A8731%E9%83%A8%E9%9A%8A%EF%BC%88%E7%9F%B3%E4%BA%95%E9%83%A8%E9%9A%8A%EF%BC%89%E6%97%A5%E8%BB%8D%E7%AC%AC731%E9%83%A8%E9%9A%8A%E6%97%A7%E5%9D%80_PB120758.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BE%B5%E8%8F%AF%E6%97%A5%E8%BB%8D%E7%AC%AC%E4%B8%83%E4%B8%89%E4%B8%80%E9%83%A8%E9%9A%8A%E7%BD%AA%E8%A8%BC%E9%99%B3%E5%88%97%E9%A4%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-modern-hotel-0110100",
+    "source": "generated",
+    "title": {
+      "en": "Modern Hotel",
+      "fr": "Modern Hotel",
+      "zh": "马迭尔宾馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Harbin.",
+      "en": "Hotel in Harbin, China.",
+      "zh": "马迭尔宾馆（俄語：Модерн）位于黑龙江省哈尔滨市道里区中央大街89号，是当地一家酒店，2013年被列为第七批全国重点文物保护单位。 马迭尔宾馆建于1906年，1913年开业。马迭尔在俄文中意为现代、时髦。"
+    },
+    "longDescription": {
+      "fr": "马迭尔宾馆（俄語：Модерн）位于黑龙江省哈尔滨市道里区中央大街89号，是当地一家酒店，2013年被列为第七批全国重点文物保护单位。\n马迭尔宾馆建于1906年，1913年开业。马迭尔在俄文中意为现代、时髦。其建筑属于当时流行的新艺术运动建筑风格。",
+      "en": "马迭尔宾馆（俄語：Модерн）位于黑龙江省哈尔滨市道里区中央大街89号，是当地一家酒店，2013年被列为第七批全国重点文物保护单位。\n马迭尔宾馆建于1906年，1913年开业。马迭尔在俄文中意为现代、时髦。其建筑属于当时流行的新艺术运动建筑风格。",
+      "zh": "马迭尔宾馆（俄語：Модерн）位于黑龙江省哈尔滨市道里区中央大街89号，是当地一家酒店，2013年被列为第七批全国重点文物保护单位。\n马迭尔宾馆建于1906年，1913年开业。马迭尔在俄文中意为现代、时髦。其建筑属于当时流行的新艺术运动建筑风格。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.771227953,
+      "lng": 126.613649459
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E9%A9%AC%E8%BF%AD%E5%B0%94%E5%AE%BE%E9%A6%86_20220610-2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E8%BF%AD%E5%B0%94%E5%AE%BE%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-northeast-anti-japanese-united-army-museum-6169338",
+    "source": "generated",
+    "title": {
+      "en": "Northeast Anti-Japanese United Army Museum",
+      "fr": "Northeast Anti-Japanese United Army Museum",
+      "zh": "东北抗联博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Harbin.",
+      "en": "Museum in Nangang, Harbin.",
+      "zh": "东北抗日联军博物馆是位于中華人民共和國黑龍江省哈尔滨市南岗区的一個博物館，紧邻东北烈士纪念馆，於1948年修建。1986年與同年建成的黑龙江省革命博物馆合署办公。"
+    },
+    "longDescription": {
+      "fr": "东北抗日联军博物馆是位于中華人民共和國黑龍江省哈尔滨市南岗区的一個博物館，紧邻东北烈士纪念馆，於1948年修建。1986年與同年建成的黑龙江省革命博物馆合署办公。展馆共分五个部分：九一八事变、全民抗日、组建东北抗日联军、對日作戰、日本投降。",
+      "en": "东北抗日联军博物馆是位于中華人民共和國黑龍江省哈尔滨市南岗区的一個博物館，紧邻东北烈士纪念馆，於1948年修建。1986年與同年建成的黑龙江省革命博物馆合署办公。展馆共分五个部分：九一八事变、全民抗日、组建东北抗日联军、對日作戰、日本投降。",
+      "zh": "东北抗日联军博物馆是位于中華人民共和國黑龍江省哈尔滨市南岗区的一個博物館，紧邻东北烈士纪念馆，於1948年修建。1986年與同年建成的黑龙江省革命博物馆合署办公。展馆共分五个部分：九一八事变、全民抗日、组建东北抗日联军、對日作戰、日本投降。"
+    },
+    "citySlug": "harbin",
+    "district": {
+      "fr": "Harbin",
+      "en": "Harbin",
+      "zh": "哈尔滨"
+    },
+    "coordinates": {
+      "lat": 45.764267,
+      "lng": 126.637302
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Northeast_Anti-Japanese_United_Army_Museum_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

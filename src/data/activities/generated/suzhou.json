@@ -1,0 +1,5326 @@
+[
+  {
+    "slug": "gen-humble-administrator-s-garden-8359738",
+    "source": "generated",
+    "title": {
+      "en": "Humble Administrator's Garden",
+      "fr": "Jardin du Modeste administrateur",
+      "zh": "拙政园"
+    },
+    "summary": {
+      "fr": "Le jardin du Modeste administrateur ou le jardin de la Politique des simples est un jardin chinois situé à Suzhou, en Chine.",
+      "en": "The Humble Administrator's Garden is a Chinese garden in Suzhou, a UNESCO World Heritage Site and one of the most famous of the gardens of Suzhou.",
+      "zh": "拙政园，是中国江南一座园林，位于江苏省苏州市姑蘇區平江街道东北街178号，始建于明朝正德年间，初為御史王獻臣改佛寺以建。它是中国园林的杰出代表，中国四大名园之一，亦是江南私家花园典范。"
+    },
+    "longDescription": {
+      "fr": "Le jardin du Modeste administrateur ou le jardin de la Politique des simples est un jardin chinois situé à Suzhou, en Chine.\nAvec 51 950 m2, il est le plus grand des « jardins classiques de Suzhou », site du patrimoine mondial.",
+      "en": "The Humble Administrator's Garden is a Chinese garden in Suzhou, a UNESCO World Heritage Site and one of the most famous of the gardens of Suzhou. The garden is located at 178 Northeast Street (东北街178号; 東北街178號), Gusu District.\nAt 78 mu (亩; 畝) (5.2 ha; 13 acres), it is the largest garden in Suzhou and is considered by some to be the finest garden in all of southern China. In 1997, Humble Administrator's Garden was named a UNESCO World Heritage Site as a component of the Classical Gardens of Suzhou.",
+      "zh": "拙政园，是中国江南一座园林，位于江苏省苏州市姑蘇區平江街道东北街178号，始建于明朝正德年间，初為御史王獻臣改佛寺以建。它是中国园林的杰出代表，中国四大名园之一，亦是江南私家花园典范。拙政园1961年被国务院列为首批全国重点文物保护单位，1991年被国家计委、旅游局、建设部列为国家级特殊游览参观点，1997年被联合国教科文组织与其它数座园林一同列为世界文化遗产。\n拙政园始建于明正德四年（1509年），为明代弘治进士、御史王献臣弃官回乡后，在唐代陆龟蒙宅地和元代大弘寺旧址处拓建而成。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3264725,
+      "lng": 120.6247266
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 74,
+    "badges": [
+      "unesco"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Suzhou_Zhuozheng_Yuan_2015.04.23_08-13-49.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Jardin_du_Modeste_administrateur",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lion-grove-garden-4679451",
+    "source": "generated",
+    "title": {
+      "en": "Lion Grove Garden",
+      "fr": "Jardin de la forêt du lion",
+      "zh": "狮子林"
+    },
+    "summary": {
+      "fr": "Le jardin de la Forêt du Lion est un jardin chinois situé dans le district de Pingjiang à Suzhou, en Chine.",
+      "en": "The Lion Grove Garden is a garden located at 23 Yuanlin Road in Gusu District (formerly Pingjiang District), Suzhou, Jiangsu, China.",
+      "zh": "狮子林位于中国江苏省苏州市姑苏区平江街道园林路23号，毗邻太平天国忠王府和拙政园，占地1.1公顷，开放面积0.88公顷，是苏州四大名园之一。已被列为第六批全国重点文物保护单位和世界文化遗产-苏州古典园林项目。"
+    },
+    "longDescription": {
+      "fr": "Le jardin de la Forêt du Lion est un jardin chinois situé dans le district de Pingjiang à Suzhou, en Chine.\nIl est célèbre pour sa grotte de roches en son centre, lesquelles donnent le nom au jardin par leur ressemblance à un lion.\nLe jardin est classé avec d'autres jardins typiques de Suzhou en tant que site du patrimoine mondial sous le nom de « Jardins classiques de Suzhou ».",
+      "en": "The Lion Grove Garden is a garden located at 23 Yuanlin Road in Gusu District (formerly Pingjiang District), Suzhou, Jiangsu, China. The garden is famous for the large and labyrinthine grotto of taihu rocks at its center. The name of the garden is derived from the shape of these rocks, which are said to resemble lions. The garden is recognized with other classical gardens in Suzhou as a UNESCO World Heritage Site.",
+      "zh": "狮子林位于中国江苏省苏州市姑苏区平江街道园林路23号，毗邻太平天国忠王府和拙政园，占地1.1公顷，开放面积0.88公顷，是苏州四大名园之一。已被列为第六批全国重点文物保护单位和世界文化遗产-苏州古典园林项目。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3231111,
+      "lng": 120.6248316
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lion_Grove_Garden_Suzhou_November_2017_009.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Jardin_de_la_For%C3%AAt_du_Lion",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tiger-hill-pagoda-6069300",
+    "source": "generated",
+    "title": {
+      "en": "Tiger Hill Pagoda",
+      "fr": "Pagode de la colline du tigre",
+      "zh": "云岩寺塔"
+    },
+    "summary": {
+      "fr": "La pagode de la colline du tigre est le principal vestige du temple de la colline du tigre, un ancien temple bouddhiste situé à Suzhou dans la province du Jiangsu en République populaire de Chine.",
+      "en": "The Tiger Hill or Huqiu Pagoda, officially the Yunyan or Yunyan Temple Pagoda, is a Chinese pagoda situated on Tiger Hill (Huqiu) in Suzhou, Jiangsu Province, in eastern China.",
+      "zh": "云岩寺塔，也叫虎丘塔，位于苏州西北部的虎丘山顶，是五代時期的建筑。由於塔身傾斜3.5度，又被稱之為「中國的比薩斜塔」。"
+    },
+    "longDescription": {
+      "fr": "La pagode de la colline du tigre est le principal vestige du temple de la colline du tigre, un ancien temple bouddhiste situé à Suzhou dans la province du Jiangsu en République populaire de Chine. Construite au Xe siècle et surélevé au XVIIe siècle, elle mesure 47 mètres de hauteur. À cause de ses fondations, la pagode est penchée de plus de deux degrés.",
+      "en": "The Tiger Hill or Huqiu Pagoda, officially the Yunyan or Yunyan Temple Pagoda, is a Chinese pagoda situated on Tiger Hill (Huqiu) in Suzhou, Jiangsu Province, in eastern China. It is nicknamed the 'Leaning Tower of China'.",
+      "zh": "云岩寺塔，也叫虎丘塔，位于苏州西北部的虎丘山顶，是五代時期的建筑。由於塔身傾斜3.5度，又被稱之為「中國的比薩斜塔」。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.337989,
+      "lng": 120.5763544
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Pagode",
+      "en": "Pagoda",
+      "zh": "宝塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/YunYanSiPagoda.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pagode_de_la_colline_du_tigre",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-beisi-pagoda-6076447",
+    "source": "generated",
+    "title": {
+      "en": "Beisi Pagoda",
+      "fr": "Pagode Beisi",
+      "zh": "报恩寺塔"
+    },
+    "summary": {
+      "fr": "La pagode Beisi est une pagode situé à Suzhou dans la province de Jiangsu en République populaire de Chine. Elle mesure 76 mètres de haut.",
+      "en": "The Beisi Pagoda or North Temple Pagoda is a Chinese pagoda located at Bao'en Temple in Suzhou, Jiangsu Province, China.",
+      "zh": "报恩寺塔，位于中国江苏省苏州市姑蘇區人民路652号报恩寺内，俗称北寺塔，是楼阁式塔，砖木结构。有“吴中第一古刹”的称号。2006年被列入第六批全国重点文物保护单位名单。"
+    },
+    "longDescription": {
+      "fr": "La pagode Beisi est une pagode situé à Suzhou dans la province de Jiangsu en République populaire de Chine. Elle mesure 76 mètres de haut.",
+      "en": "The Beisi Pagoda or North Temple Pagoda is a Chinese pagoda located at Bao'en Temple in Suzhou, Jiangsu Province, China. The base of the pagoda has an octagonal frame, and the tower rises nine stories in a total height of 76 m (249 ft). The pagoda was once eleven stories tall, but was damaged and reduced to nine stories. It's double eaves and flying corners are similar to that of the Liuhe Pagoda found in Hangzhou.",
+      "zh": "报恩寺塔，位于中国江苏省苏州市姑蘇區人民路652号报恩寺内，俗称北寺塔，是楼阁式塔，砖木结构。有“吴中第一古刹”的称号。2006年被列入第六批全国重点文物保护单位名单。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3245428,
+      "lng": 120.6154018
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Pagode",
+      "en": "Pagoda",
+      "zh": "宝塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/20090905_Suzhou_North_Temple_Pagoda_4611.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pagode_Beisi",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-precious-belt-bridge-0257370",
+    "source": "generated",
+    "title": {
+      "en": "Precious Belt Bridge",
+      "fr": "Pont de Baodai",
+      "zh": "宝带桥"
+    },
+    "summary": {
+      "fr": "Pont situé dans la ville de Suzhou, dans la province chinoise du Jiangsu.",
+      "en": "The Precious Belt Bridge, also known by other names, is a stone arch bridge near Suzhou in Jiangsu, China.",
+      "zh": "宝带桥位于中华人民共和国江苏省苏州市吴中区葑门外约3公里处、京杭大运河旁边，跨澹台湖口玳玳河，为历代纤道所经。故为纤道桥，因此桥栏不设挡板。 桥是联拱53孔石桥；全长318米，宽4.1米。"
+    },
+    "longDescription": {
+      "fr": "Le pont de Baodai est un pont situé dans la ville de Suzhou, dans la province chinoise du Jiangsu, sur le Grand Canal. Érigé une première fois en 816 et maintes fois reconstruit, sa structure actuelle remonte à 1446.",
+      "en": "The Precious Belt Bridge, also known by other names, is a stone arch bridge near Suzhou in Jiangsu, China. It is located at the intersection of the Grand Canal and Tantai Lake about 6 kilometers (3.7 mi) southeast of central Suzhou.",
+      "zh": "宝带桥位于中华人民共和国江苏省苏州市吴中区葑门外约3公里处、京杭大运河旁边，跨澹台湖口玳玳河，为历代纤道所经。故为纤道桥，因此桥栏不设挡板。\n桥是联拱53孔石桥；全长318米，宽4.1米。始建于唐元和十一年至十四年（816年-819年），已经有千年历史，相传是唐朝刺史王仲舒捐出宝带资助修成此桥，又形似宝带，因而得名；后重建四、五次，现存的桥为清朝所建。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2587641,
+      "lng": 120.649476
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Preciousbeltbridge.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pont_de_Baodai",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-mountain-villa-with-embracing-beauty-2154599",
+    "source": "generated",
+    "title": {
+      "en": "Mountain Villa with Embracing Beauty",
+      "fr": "Villa de la Montagne Étreinte de Beauté",
+      "zh": "环秀山庄"
+    },
+    "summary": {
+      "fr": "La villa de la Montagne Étreinte de Beauté est un jardin chinois situé dans l'Institut de recherche sur la broderie de Suzhou, dans la province du Jiangsu.",
+      "en": "The Mountain Villa with Embracing Beauty is a Chinese garden located on 272 Jingde Rd., inside the Embroidery Museum in Suzhou, Jiangsu, China.",
+      "zh": "环秀山庄位于江苏省苏州市姑苏区金阊街道景德路上，全园面积仅1亩余，以假山为主，是清初著名造园家戈裕良的杰作，有假山\"独步江南\"之誉。"
+    },
+    "longDescription": {
+      "fr": "La villa de la Montagne Étreinte de Beauté est un jardin chinois situé dans l'Institut de recherche sur la broderie de Suzhou, dans la province du Jiangsu. En 1997, il a été reconnu comme patrimoine mondial de l'UNESCO en même temps que d'autres jardins classiques de Suzhou.",
+      "en": "The Mountain Villa with Embracing Beauty is a Chinese garden located on 272 Jingde Rd., inside the Embroidery Museum in Suzhou, Jiangsu, China. In 1997, it was recognized with other classical Suzhou gardens as a UNESCO World Heritage Site.",
+      "zh": "环秀山庄位于江苏省苏州市姑苏区金阊街道景德路上，全园面积仅1亩余，以假山为主，是清初著名造园家戈裕良的杰作，有假山\"独步江南\"之誉。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.31312,
+      "lng": 120.6090148
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E7%8E%AF%E7%A7%80%E5%B1%B1%E5%BA%84_02.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Villa_de_la_Montagne_%C3%89treinte_de_Beaut%C3%A9",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-museum-2534202",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Museum",
+      "fr": "Musée de Suzhou",
+      "zh": "蘇州博物館"
+    },
+    "summary": {
+      "fr": "Le musée de Suzhou est un musée des arts chinois anciens situé à Suzhou, dans la province du Jiangsu, en république populaire de Chine.",
+      "en": "The Suzhou Museum is a museum of ancient Chinese art, paintings, calligraphy and handmade crafts in Suzhou, Jiangsu, China. It is one of the most visited museums in the world, with more than 2 million visitors in 2018.",
+      "zh": "苏州博物馆，简称苏博，位于江苏省苏州市姑苏区东北街，成立于1960年元旦。馆址分两部分，东部旧馆是太平天国忠王府旧址，西部新馆由建筑师贝聿铭设计，于2006年建成开放。"
+    },
+    "longDescription": {
+      "fr": "Le musée de Suzhou est un musée des arts chinois anciens situé à Suzhou, dans la province du Jiangsu, en république populaire de Chine.",
+      "en": "The Suzhou Museum is a museum of ancient Chinese art, paintings, calligraphy and handmade crafts in Suzhou, Jiangsu, China. It is one of the most visited museums in the world, with more than 2 million visitors in 2018. The Folk Branch of the museum is at the Bei family ancestral temple near Lion Grove Garden. The Western New Pavilion was designed by renowned architect I.M. Pei and was completed and opened in 2006.",
+      "zh": "苏州博物馆，简称苏博，位于江苏省苏州市姑苏区东北街，成立于1960年元旦。馆址分两部分，东部旧馆是太平天国忠王府旧址，西部新馆由建筑师贝聿铭设计，于2006年建成开放。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3254217,
+      "lng": 120.623497
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Suzhou_Museum_-_new_buildings.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_Suzhou",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pan-gate-5088107",
+    "source": "generated",
+    "title": {
+      "en": "Pan Gate",
+      "fr": "Panmen",
+      "zh": "盘门"
+    },
+    "summary": {
+      "fr": "Panmen ou Pan Men est un site historique célèbre à Suzhou, en Chine.",
+      "en": "Pan Gate, Panmen, or Panmen Gate is a historical landmark in Suzhou, Jiangsu Province, China.",
+      "zh": "盘门是位于苏州城南面城墙上偏西的一座水陆城门，门前临古老的京杭大运河，是苏州仅存的古城门遗迹和中国唯一保存完整的古水陆城门。 春秋吴国阖闾元年（前514年），吴王阖闾命伍子胥所筑吴国都城-阖闾城。"
+    },
+    "longDescription": {
+      "fr": "Panmen ou Pan Men est un site historique célèbre à Suzhou, en Chine.",
+      "en": "Pan Gate, Panmen, or Panmen Gate is a historical landmark in Suzhou, Jiangsu Province, China. It consists of a section of the old Suzhou City Wall that includes two separate gates, one opening to a road for pedestrian and vehicular traffic and another opening to a canal for waterborne vessels. It is thus sometimes known as Suzhou's Land and Water Gate. Pan Gate at the southwest corner of the city's central historic district, with the water gate connecting the city's inner canals and former defensive moat with the nearby Grand Canal.",
+      "zh": "盘门是位于苏州城南面城墙上偏西的一座水陆城门，门前临古老的京杭大运河，是苏州仅存的古城门遗迹和中国唯一保存完整的古水陆城门。\n春秋吴国阖闾元年（前514年），吴王阖闾命伍子胥所筑吴国都城-阖闾城。盘门即是当时的8座城门之一，因门上悬有木制蟠龙，以震慑南面的越国，最初称为蟠门。后来因为其“水陆相半，沿洄屈曲”，改称盘门。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2895554,
+      "lng": 120.6119542
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/20090926_Suzhou_Pan_Men_5941.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Panmen",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-classical-gardens-of-suzhou-1144337",
+    "source": "generated",
+    "title": {
+      "en": "Classical Gardens of Suzhou",
+      "fr": "Jardins classiques de Suzhou",
+      "zh": "苏州园林"
+    },
+    "summary": {
+      "fr": "Les jardins classiques de Suzhou sont des chefs-d'œuvre de l'art des jardins chinois aménagés du XIe au XIXe siècle dans la ville historique de Suzhou et classés dans la liste du patrimoine culturel mondial de l'UNESCO.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "苏州古典园林或称苏州园林、苏式园林是中国古典园林的重要流派，亦是江南园林的重要代表。苏州园林的艺术风格由北方传入南方，以私人营造的古典园林为主。"
+    },
+    "longDescription": {
+      "fr": "Les jardins classiques de Suzhou sont des chefs-d'œuvre de l'art des jardins chinois aménagés du XIe au XIXe siècle dans la ville historique de Suzhou et classés dans la liste du patrimoine culturel mondial de l'UNESCO.",
+      "en": "The Classical Gardens of Suzhou (traditional Chinese: 蘇州園林; simplified Chinese: 苏州园林; pinyin: Sūzhōu yuánlín; Suzhounese (Wugniu): sou1-tseu1 yoe2-lin2) are a group of gardens in the city of Suzhou, in Jiangsu, China, that are on the UNESCO World Heritage List.\nSpanning a period of almost one thousand years, from the Northern Song to the late Qing dynasties (11th-19th century), the gardens, most of them built by scholars, standardized many of the key features of classical Chinese garden design with constructed landscapes mimicking natural scenery of rocks, hills and rivers with strategically located pavilions…",
+      "zh": "苏州古典园林或称苏州园林、苏式园林是中国古典园林的重要流派，亦是江南园林的重要代表。苏州园林的艺术风格由北方传入南方，以私人营造的古典园林为主。\n苏州园林起始于春秋时期的吴国建都阖闾城时（前514年），形成于五代，成熟于宋代，兴旺于明代，鼎盛于清代。到清末苏州地区已有各色园林一百七十多处，现保存完整的有六十多处，对外开放的园林有十九处。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.32666667,
+      "lng": 120.62555556
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Humble_admin_garden_suzhou_small.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Jardins_classiques_de_Suzhou",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-master-of-the-nets-garden-1193715",
+    "source": "generated",
+    "title": {
+      "en": "Master of the Nets Garden",
+      "fr": "Jardin du Maître des filets",
+      "zh": "网师园"
+    },
+    "summary": {
+      "fr": "Le jardin du Maître des filets est un jardin chinois situé à Suzhou, en Chine. Il fait partie des « Jardins classiques de Suzhou », un site inscrit au patrimoine mondial.",
+      "en": "The Master of the Nets Garden in Suzhou is among the finest gardens in China. It is recognized with the other Classical Gardens of Suzhou as a UNESCO World Heritage Site.",
+      "zh": "網師園位于江苏省苏州市姑苏区阔家头巷11号，始建於南宋時期（1127年到1279年），原本只是取名叫「漁隱」的小型私人花園，經過多次修建，清朝乾隆時期（1736年到1796年），改名為網師園。"
+    },
+    "longDescription": {
+      "fr": "Le jardin du Maître des filets est un jardin chinois situé à Suzhou, en Chine.\nIl fait partie des « Jardins classiques de Suzhou », un site inscrit au patrimoine mondial.",
+      "en": "The Master of the Nets Garden in Suzhou is among the finest gardens in China. It is recognized with the other Classical Gardens of Suzhou as a UNESCO World Heritage Site. The garden demonstrates Chinese garden designers' adept skills for synthesizing art, nature, and architecture to create unique metaphysical masterpieces. The Master of the Nets is particularly regarded among garden connoisseurs for its mastering the techniques of relative dimension, contrast, foil, sequence and depth, and borrowed…",
+      "zh": "網師園位于江苏省苏州市姑苏区阔家头巷11号，始建於南宋時期（1127年到1279年），原本只是取名叫「漁隱」的小型私人花園，經過多次修建，清朝乾隆時期（1736年到1796年），改名為網師園。\n1982年，列为第二批全国重点文物保护单位。1997年，与其它三座苏州古典园林一同被列为世界文化遺產。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.30016667,
+      "lng": 120.62969444
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Masterofthenetsgardeninsummer.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Jardin_du_Ma%C3%AEtre_des_filets",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xuanmiao-temple-1518088",
+    "source": "generated",
+    "title": {
+      "en": "Xuanmiao Temple",
+      "fr": "Temple Xuanmiao",
+      "zh": "玄妙观"
+    },
+    "summary": {
+      "fr": "Le temple Xuanmiao est un temple taoïste à Suzhou dans la province de Jiangsu en République populaire de Chine. Il est fondé en 276, mais détruit et reconstruit au XIIe.",
+      "en": "Xuanmiao Temple is a prominent Taoist temple with a long history, located at the center of old Suzhou City.",
+      "zh": "玄妙观位于中国江苏省苏州市姑苏区观前街，是一座道观，主祀三清，主殿三清殿为南宋遗构，1982年被列为第二批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "Le temple Xuanmiao est un temple taoïste à Suzhou dans la province de Jiangsu en République populaire de Chine. Il est fondé en 276, mais détruit et reconstruit au XIIe.",
+      "en": "Xuanmiao Temple is a prominent Taoist temple with a long history, located at the center of old Suzhou City.\nThe street along the east-west direction in front of the temple is called Guanqian Street, a famed business pedestrian street in Suzhou. A lane called Gong Xiang (宫巷) along north-south direction leads directly to the gate.",
+      "zh": "玄妙观位于中国江苏省苏州市姑苏区观前街，是一座道观，主祀三清，主殿三清殿为南宋遗构，1982年被列为第二批全国重点文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.31444444,
+      "lng": 120.62194444
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Xuanmiaoguan.JPG?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Temple_Xuanmiao",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-cathedral-of-our-lady-of-the-seven-sorrows-of-su-2694391",
+    "source": "generated",
+    "title": {
+      "en": "Cathedral of Our Lady of the Seven Sorrows of Suzhou",
+      "fr": "Cathédrale Notre-Dame-des-Sept-Douleurs de Suzhou",
+      "zh": "杨家桥圣母七苦堂"
+    },
+    "summary": {
+      "fr": "La cathédrale Notre-Dame-des-Sept-Douleurs est située à Suzhou, dans la province du Jiangsu, en Chine. Son emplacement est à l'ouest de la ville historique.",
+      "en": "The Cathedral of Our Lady of Seven Sorrows is a Catholic cathedral in Suzhou, Jiangsu, China. It is known for its architectural hybridity between Chinese and western styles.",
+      "zh": "杨家桥圣母七苦堂是位于江苏省苏州市金阊区三香路的一座天主教教堂，是天主教苏州教区的主教座堂。"
+    },
+    "longDescription": {
+      "fr": "La cathédrale Notre-Dame-des-Sept-Douleurs est située à Suzhou, dans la province du Jiangsu, en Chine.\nSon emplacement est à l'ouest de la ville historique.\nElle a une façade inspirée par l'architecture chinoise, avec plusieurs niveaux horizontaux.\nAprès avoir été affecté par des inondations, le lieu de culte constitue un site culturel protégé de Suzhou depuis 1991.",
+      "en": "The Cathedral of Our Lady of Seven Sorrows is a Catholic cathedral in Suzhou, Jiangsu, China. It is known for its architectural hybridity between Chinese and western styles. The cathedral is located at 1162 Sanxiang Road, Suzhou.",
+      "zh": "杨家桥圣母七苦堂是位于江苏省苏州市金阊区三香路的一座天主教教堂，是天主教苏州教区的主教座堂。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3003,
+      "lng": 120.577
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Suzhou_-_Cathedral_of_Our_Lady_of_the_Seven_Sorrows_-_1.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Notre-Dame-des-Sept-Douleurs_de_Suzhou",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-ferris-wheel-4099867",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Ferris Wheel",
+      "fr": "Suzhou Ferris Wheel",
+      "zh": "苏州摩天轮公园"
+    },
+    "summary": {
+      "fr": "Site touristique à Suzhou.",
+      "en": "Suzhou Ferris Wheel is a 120-metre (394 ft) tall giant Ferris wheel on the east bank of Jinji Lake in Suzhou, Jiangsu, China.",
+      "zh": "苏州摩天轮乐园（也称金鸡湖摩天轮），位于苏州工业园区金鸡湖东岸的右岸街99号，苏州国际博览中心南侧。"
+    },
+    "longDescription": {
+      "fr": "Suzhou Ferris Wheel is a 120-metre (394 ft) tall giant Ferris wheel on the east bank of Jinji Lake in Suzhou, Jiangsu, China. It has 60 passenger cabins, a maximum capacity of 300 passengers, and takes approximately 20 minutes to complete each revolution.\nSuzhou Ferris Wheel was completed in 2009. It is one of four 120 m Ferris wheels in China, the other three being Changsha Ferris Wheel (completed 2004), Tianjin Eye (completed 2008), and Zhengzhou Ferris Wheel (completed 2003).",
+      "en": "Suzhou Ferris Wheel is a 120-metre (394 ft) tall giant Ferris wheel on the east bank of Jinji Lake in Suzhou, Jiangsu, China. It has 60 passenger cabins, a maximum capacity of 300 passengers, and takes approximately 20 minutes to complete each revolution.\nSuzhou Ferris Wheel was completed in 2009. It is one of four 120 m Ferris wheels in China, the other three being Changsha Ferris Wheel (completed 2004), Tianjin Eye (completed 2008), and Zhengzhou Ferris Wheel (completed 2003).",
+      "zh": "苏州摩天轮乐园（也称金鸡湖摩天轮），位于苏州工业园区金鸡湖东岸的右岸街99号，苏州国际博览中心南侧。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3165394,
+      "lng": 120.7083885
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Suzhou_ferris_wheel-20241004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Suzhou_Ferris_Wheel",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-museum-of-opera-and-theatre-5225901",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Museum of Opera and Theatre",
+      "fr": "Suzhou Museum of Opera and Theatre",
+      "zh": "苏州戏曲博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Suzhou.",
+      "en": "The Suzhou Museum of Opera and Theatre or China Kunqu Museum is a theatre museum in Suzhou, China. The museum was established in 1986.",
+      "zh": "苏州戏曲博物馆，又称中国昆曲博物馆（英語：The China Kunqu Museum，简称昆博），位于中华人民共和国江苏省苏州市姑苏区平江街道中张家巷14号全晋会馆内。"
+    },
+    "longDescription": {
+      "fr": "The Suzhou Museum of Opera and Theatre or China Kunqu Museum is a theatre museum in Suzhou, China. The museum was established in 1986. It is located in a Ming dynasty theatre of latticed wood and has display halls with old musical instruments, hand-copied books, lyrics and scores, masks and costumes. It also has other paraphernalia including a life size orchestra and photographs of performers.",
+      "en": "The Suzhou Museum of Opera and Theatre or China Kunqu Museum is a theatre museum in Suzhou, China. The museum was established in 1986. It is located in a Ming dynasty theatre of latticed wood and has display halls with old musical instruments, hand-copied books, lyrics and scores, masks and costumes. It also has other paraphernalia including a life size orchestra and photographs of performers.",
+      "zh": "苏州戏曲博物馆，又称中国昆曲博物馆（英語：The China Kunqu Museum，简称昆博），位于中华人民共和国江苏省苏州市姑苏区平江街道中张家巷14号全晋会馆内。是中国第一座也是目前唯一一座以昆曲为主题的公办专业性博物馆。现为国家二级博物馆。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.315197,
+      "lng": 120.6315127
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/The_China_Kunqu_Museum_180420_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Suzhou_Museum_of_Opera_and_Theatre",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-garden-of-cultivation-6076966",
+    "source": "generated",
+    "title": {
+      "en": "Garden of Cultivation",
+      "fr": "Jardin de la Culture",
+      "zh": "艺圃"
+    },
+    "summary": {
+      "fr": "Partie des jardins classiques de Suzhou, Chine.",
+      "en": "The Garden of Cultivation is one of the best preserved examples of a Ming Dynasty classical garden in Suzhou. It is part of the Classical Gardens of Suzhou on UNESCO World Heritage Site list.",
+      "zh": "艺圃，明代宅邸园林，位于中国江苏省苏州市姑苏区金阊街道阊门社区文衙弄5号。全园占地仅为五亩，以池水为中心，池岸低平。"
+    },
+    "longDescription": {
+      "fr": "The Garden of Cultivation is one of the best preserved examples of a Ming Dynasty classical garden in Suzhou. It is part of the Classical Gardens of Suzhou on UNESCO World Heritage Site list.",
+      "en": "The Garden of Cultivation is one of the best preserved examples of a Ming Dynasty classical garden in Suzhou. It is part of the Classical Gardens of Suzhou on UNESCO World Heritage Site list.",
+      "zh": "艺圃，明代宅邸园林，位于中国江苏省苏州市姑苏区金阊街道阊门社区文衙弄5号。全园占地仅为五亩，以池水为中心，池岸低平。池北以建筑为主，池南以假山景观为主，园景开朗，风格质朴，较多地保存了明末清初建园时格局，是典型的文人园林。\n艺圃作为苏州园林的代表，2000年，增补为世界文化遗产-苏州古典园林项目。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3154269,
+      "lng": 120.6047554
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Jardin",
+      "en": "Garden",
+      "zh": "园林"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Garden_of_cultivation_for_unesco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Garden_of_Cultivation",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wufeng-garden-6077331",
+    "source": "generated",
+    "title": {
+      "en": "Wufeng Garden",
+      "fr": "Wufeng Garden",
+      "zh": "五峰园"
+    },
+    "summary": {
+      "fr": "Jardin à Suzhou.",
+      "en": "Five Peaks Garden or Wufeng Garden is a classical Chinese garden located in Suzhou, China. The original garden dates to the Ming dynasty and was the site of painter Wen Boren's home.",
+      "zh": "五峰园，位于苏州市姑苏区阊门西街47号的小型园林。"
+    },
+    "longDescription": {
+      "fr": "Five Peaks Garden or Wufeng Garden is a classical Chinese garden located in Suzhou, China. The original garden dates to the Ming dynasty and was the site of painter Wen Boren's home. In 1979 authorities began restoration of the gardens. Since 2002, the Garden has become a protected area which is maintained by the Suzhou gardens administration.",
+      "en": "Five Peaks Garden or Wufeng Garden is a classical Chinese garden located in Suzhou, China. The original garden dates to the Ming dynasty and was the site of painter Wen Boren's home. In 1979 authorities began restoration of the gardens. Since 2002, the Garden has become a protected area which is maintained by the Suzhou gardens administration.",
+      "zh": "五峰园，位于苏州市姑苏区阊门西街47号的小型园林。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.319389,
+      "lng": 120.6056615
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Jardin",
+      "en": "Garden",
+      "zh": "园林"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Wufeng_Garden_Suzhou%2C_China.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Five_Peaks_Garden",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-confucian-temple-6330952",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Confucian Temple",
+      "fr": "Temple confucéen de Suzhou",
+      "zh": "苏州文庙"
+    },
+    "summary": {
+      "fr": "Bâtiment du Jiangsu, à Suzhou.",
+      "en": "The Confucian Temple of Suzhou and also known as the Suzhou Stone Inscription Museum and Suzhou Prefecture School, is a Confucian temple located in the ancient city of Suzhou, Jiangsu Province, China, on the south bank of the Yangtze River. It was built by Fan Zhongyan, a famous state officer of the Song dynasty.",
+      "zh": "苏州文庙位于中国江苏省苏州市姑苏区，为宋代范仲淹所创建，以拥有《平江图》等“四大宋碑”而著称于世。苏州文庙建筑面积仅次于曲阜孔庙，列全国第二大孔庙，有“东南学宫之首”、“天下第一庙学”之称。"
+    },
+    "longDescription": {
+      "fr": "The Confucian Temple of Suzhou and also known as the Suzhou Stone Inscription Museum and Suzhou Prefecture School, is a Confucian temple located in the ancient city of Suzhou, Jiangsu Province, China, on the south bank of the Yangtze River. It was built by Fan Zhongyan, a famous state officer of the Song dynasty. It was the first temple school in China and is notable for containing the four greatest steles of the Song dynasty, of on which is the Map of Pingjiang. In 1961, the stone inscriptions in Suzhou Confucian Temple were listed among the first batch of…",
+      "en": "The Confucian Temple of Suzhou and also known as the Suzhou Stone Inscription Museum and Suzhou Prefecture School, is a Confucian temple located in the ancient city of Suzhou, Jiangsu Province, China, on the south bank of the Yangtze River. It was built by Fan Zhongyan, a famous state officer of the Song dynasty. It was the first temple school in China and is notable for containing the four greatest steles of the Song dynasty, of on which is the Map of Pingjiang. In 1961, the stone inscriptions in Suzhou Confucian Temple were listed among the first batch of…",
+      "zh": "苏州文庙位于中国江苏省苏州市姑苏区，为宋代范仲淹所创建，以拥有《平江图》等“四大宋碑”而著称于世。苏州文庙建筑面积仅次于曲阜孔庙，列全国第二大孔庙，有“东南学宫之首”、“天下第一庙学”之称。1961年，苏州文庙内宋代石刻被中华人民共和国国务院公布为第一批全国重点文物保护单位之一，2001年，苏州文庙并入后称为苏州文庙及石刻。现已辟为苏州碑刻博物馆。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2974807,
+      "lng": 120.619266
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/%E8%8B%8F%E5%B7%9E%E6%96%87%E5%BA%99%C2%B7%E6%A3%82%E6%98%9F%E9%97%A8%E5%8F%8A%E5%A4%A7%E6%AE%BF%C2%B7%E8%88%AA%E6%8B%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Suzhou_Confucian_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-retreat-reflection-garden-5399687",
+    "source": "generated",
+    "title": {
+      "en": "Retreat & Reflection Garden",
+      "fr": "Jardin de la Retraite et de la Réflexion",
+      "zh": "退思园"
+    },
+    "summary": {
+      "fr": "Partie des jardins classiques de Suzhou, Chine.",
+      "en": "The Retreat & Reflection Garden is a notable classical garden in China. It is located in Tongli, Wujiang, Jiangsu, China.",
+      "zh": "退思园，位于江苏省苏州市吴江区同里镇，是中國江南園林代表之一，建於清朝光緒十一至十三年，取意自《左傳》“進思盡忠，退思補過”。"
+    },
+    "longDescription": {
+      "fr": "The Retreat & Reflection Garden is a notable classical garden in China. It is located in Tongli, Wujiang, Jiangsu, China. In 2001, it was recognized with the other Classical Gardens of Suzhou as a UNESCO World Heritage Site.",
+      "en": "The Retreat & Reflection Garden is a notable classical garden in China. It is located in Tongli, Wujiang, Jiangsu, China. In 2001, it was recognized with the other Classical Gardens of Suzhou as a UNESCO World Heritage Site.",
+      "zh": "退思园，位于江苏省苏州市吴江区同里镇，是中國江南園林代表之一，建於清朝光緒十一至十三年，取意自《左傳》“進思盡忠，退思補過”。退思园的设计者袁龙巧妙利用不到四畝面積，设计了坐春望月书楼、琴房、退思草堂、闹红一舸、眠云亭等建筑。亭阁、长廊环水而建。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.1598479,
+      "lng": 120.7163192
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Retreat_garden_exp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Retreat_%26_Reflection_Garden",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-lingering-garden-0034522",
+    "source": "generated",
+    "title": {
+      "en": "Lingering Garden",
+      "fr": "Jardin Attardez-Vous",
+      "zh": "留园"
+    },
+    "summary": {
+      "fr": "Partie des jardins classiques de Suzhou, Chine.",
+      "en": "Lingering Garden is a renowned classical Chinese garden, dating back to 1593. It is located at 338 Liuyuan Rd. Suzhou, Jiangsu province, China (留园路338号).",
+      "zh": "留园是位於苏州的一個中国园林，园内有建筑以及奇石。1961年，留园被中华人民共和国国务院公布为第一批全国重点文物保护单位之一。1997年，包括留园在内的四座苏州古典园林被列为世界文化遗产。"
+    },
+    "longDescription": {
+      "fr": "Lingering Garden is a renowned classical Chinese garden, dating back to 1593. It is located at 338 Liuyuan Rd. Suzhou, Jiangsu province, China (留园路338号). The garden is divided into 4 themed sections connected by covered walkways.",
+      "en": "Lingering Garden is a renowned classical Chinese garden, dating back to 1593. It is located at 338 Liuyuan Rd. Suzhou, Jiangsu province, China (留园路338号). The garden is divided into 4 themed sections connected by covered walkways.",
+      "zh": "留园是位於苏州的一個中国园林，园内有建筑以及奇石。1961年，留园被中华人民共和国国务院公布为第一批全国重点文物保护单位之一。1997年，包括留园在内的四座苏州古典园林被列为世界文化遗产。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3176233,
+      "lng": 120.5882673
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Lingering_Garden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Lingering_Garden",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-st-john-s-church-suzhou-2381758",
+    "source": "generated",
+    "title": {
+      "en": "St. John's Church, Suzhou",
+      "fr": "Église Saint-Jean de Suzhou",
+      "zh": "苏州圣约翰堂"
+    },
+    "summary": {
+      "fr": "Église réformée située à Suzhou, Jiangsu, Chine.",
+      "en": "St. John's Church, Suzhou is a Protestant church located in Gusu District, Suzhou, Jiangsu, China.",
+      "zh": "苏州圣约翰堂位于江苏省苏州市姑苏区十梓街18号（东端），苏州大学本部（原东吴大学校园）西校门外，为美南监理会在苏州创建的第一座教堂（另外2座是宫巷的乐群社会堂和养育巷的救世堂）。"
+    },
+    "longDescription": {
+      "fr": "St. John's Church, Suzhou is a Protestant church located in Gusu District, Suzhou, Jiangsu, China.",
+      "en": "St. John's Church, Suzhou is a Protestant church located in Gusu District, Suzhou, Jiangsu, China.",
+      "zh": "苏州圣约翰堂位于江苏省苏州市姑苏区十梓街18号（东端），苏州大学本部（原东吴大学校园）西校门外，为美南监理会在苏州创建的第一座教堂（另外2座是宫巷的乐群社会堂和养育巷的救世堂）。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3052723,
+      "lng": 120.6346623
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Suzhou_Sheng_Yuehan_Tang_2015.04.23_12-13-59.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/St._John%27s_Church,_Suzhou",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-couple-s-retreat-garden-2151336",
+    "source": "generated",
+    "title": {
+      "en": "Couple's Retreat Garden",
+      "fr": "Jardin de la Retraite du couple",
+      "zh": "耦园"
+    },
+    "summary": {
+      "fr": "Partie des jardins classiques de Suzhou, Chine.",
+      "en": "Couple's Retreat Garden located in Suzhou city, Jiangsu province, China is a famous classical Chinese garden. It is recognized with other classical Suzhou gardens as a UNESCO World Heritage Site.",
+      "zh": "耦园，苏式古典园林，处于平江古城保护区的腹地，座北朝南，三面环水，面积为0.8公顷。耦园包括东花园、西花园和中部住宅三个部分，其中尤以东花园之景色最胜。 2000年，增补为世界文化遗产-苏州古典园林项目。"
+    },
+    "longDescription": {
+      "fr": "Couple's Retreat Garden located in Suzhou city, Jiangsu province, China is a famous classical Chinese garden. It is recognized with other classical Suzhou gardens as a UNESCO World Heritage Site.",
+      "en": "Couple's Retreat Garden located in Suzhou city, Jiangsu province, China is a famous classical Chinese garden. It is recognized with other classical Suzhou gardens as a UNESCO World Heritage Site.",
+      "zh": "耦园，苏式古典园林，处于平江古城保护区的腹地，座北朝南，三面环水，面积为0.8公顷。耦园包括东花园、西花园和中部住宅三个部分，其中尤以东花园之景色最胜。\n2000年，增补为世界文化遗产-苏州古典园林项目。2001年，列入第五批全国重点文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3183674,
+      "lng": 120.6340622
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20090905_Suzhou_Couple%27s_Retreat_Garden_4442.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Couple%27s_Retreat_Garden",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-canglang-pavilion-2154541",
+    "source": "generated",
+    "title": {
+      "en": "Canglang Pavilion",
+      "fr": "Pavillon Canglang",
+      "zh": "沧浪亭"
+    },
+    "summary": {
+      "fr": "Partie des jardins classiques de Suzhou, Chine.",
+      "en": "The Canglang Pavilion, variously translated as the Great Wave Pavilion, Surging Wave Pavilion, or Blue Wave Pavilion, is one of the Classical Gardens of Suzhou that are jointly recognized as a UNESCO World Heritage Site.",
+      "zh": "沧浪亭位于苏州城南三元坊，是现存历史最为悠久的江南园林。与狮子林、拙政园、留园并称为苏州宋、元、明、清四大园林，代表着宋朝的艺术风格。 1982年，列为第三批江苏省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "The Canglang Pavilion, variously translated as the Great Wave Pavilion, Surging Wave Pavilion, or Blue Wave Pavilion, is one of the Classical Gardens of Suzhou that are jointly recognized as a UNESCO World Heritage Site. It is located at 3 Canglangting Street in Suzhou, Jiangsu China.",
+      "en": "The Canglang Pavilion, variously translated as the Great Wave Pavilion, Surging Wave Pavilion, or Blue Wave Pavilion, is one of the Classical Gardens of Suzhou that are jointly recognized as a UNESCO World Heritage Site. It is located at 3 Canglangting Street in Suzhou, Jiangsu China.",
+      "zh": "沧浪亭位于苏州城南三元坊，是现存历史最为悠久的江南园林。与狮子林、拙政园、留园并称为苏州宋、元、明、清四大园林，代表着宋朝的艺术风格。\n1982年，列为第三批江苏省文物保护单位。2000年，增补为世界文化遗产-苏州古典园林项目。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2967053,
+      "lng": 120.6212804
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/%E6%B2%A7%E6%B5%AA%E4%BA%AD%C2%B7%E8%8B%8F%E5%B7%9E%C2%B7%E5%85%A8%E6%99%AF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Canglang_Pavilion",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-culture-and-arts-centre-0640680",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Culture and Arts Centre",
+      "fr": "Suzhou Culture and Arts Centre",
+      "zh": "苏州文化艺术中心"
+    },
+    "summary": {
+      "fr": "Bâtiment du Jiangsu, à Suzhou.",
+      "en": "The Suzhou Culture and Arts Centre, formerly known as the Suzhou Science and Culture Arts Centre (SSCAC), located to the east of Jinji Lake at the China-Singapore Suzhou Industrial Park, Suzhou, Jiangsu, is a cultural centre in China. It occupies an area of 138,000 m2, and its total gross floor area is 150,000 square metres. It is the permanent awards base of China Film Golden Rooster Awards.",
+      "zh": "苏州文化艺术中心（简称“苏艺”，原称：苏州科技文化艺术中心、苏州科技文化中心，2011年5月改为现名）位于江苏省苏州市苏州工业园区金鸡湖东岸、现代大道南侧，占地面积13.8万平方米，建筑面积15万平方米。"
+    },
+    "longDescription": {
+      "fr": "The Suzhou Culture and Arts Centre, formerly known as the Suzhou Science and Culture Arts Centre (SSCAC), located to the east of Jinji Lake at the China-Singapore Suzhou Industrial Park, Suzhou, Jiangsu, is a cultural centre in China. It occupies an area of 138,000 m2, and its total gross floor area is 150,000 square metres. It is the permanent awards base of China Film Golden Rooster Awards.\nThe centre includes the Jinji Lake Art Museum, which displays contemporary art.",
+      "en": "The Suzhou Culture and Arts Centre, formerly known as the Suzhou Science and Culture Arts Centre (SSCAC), located to the east of Jinji Lake at the China-Singapore Suzhou Industrial Park, Suzhou, Jiangsu, is a cultural centre in China. It occupies an area of 138,000 m2, and its total gross floor area is 150,000 square metres. It is the permanent awards base of China Film Golden Rooster Awards.\nThe centre includes the Jinji Lake Art Museum, which displays contemporary art.",
+      "zh": "苏州文化艺术中心（简称“苏艺”，原称：苏州科技文化艺术中心、苏州科技文化中心，2011年5月改为现名）位于江苏省苏州市苏州工业园区金鸡湖东岸、现代大道南侧，占地面积13.8万平方米，建筑面积15万平方米。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3232181,
+      "lng": 120.6981604
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Centre culturel",
+      "en": "Arts centre",
+      "zh": "艺术中心"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%28SIP%29_Science_%26_Technical_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Suzhou_Culture_and_Arts_Centre",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yiyuan-garden-6660676",
+    "source": "generated",
+    "title": {
+      "en": "Yiyuan Garden",
+      "fr": "Yiyuan Garden",
+      "zh": "怡园"
+    },
+    "summary": {
+      "fr": "Site touristique à Suzhou.",
+      "en": "The Garden of Pleasance, or Yi Yuan is a classical Chinese garden located in Suzhou, Jiangsu province, China.",
+      "zh": "怡园，位于江苏省苏州市中心观前街附近，园林面积约0.6公顷。"
+    },
+    "longDescription": {
+      "fr": "The Garden of Pleasance, or Yi Yuan is a classical Chinese garden located in Suzhou, Jiangsu province, China.",
+      "en": "The Garden of Pleasance, or Yi Yuan is a classical Chinese garden located in Suzhou, Jiangsu province, China.",
+      "zh": "怡园，位于江苏省苏州市中心观前街附近，园林面积约0.6公顷。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3096749,
+      "lng": 120.6170465
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Yiyuan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Garden_of_Pleasance",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-silk-museum-1249963",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Silk Museum",
+      "fr": "Musée de la soie de Suzhou",
+      "zh": "苏州丝绸博物馆"
+    },
+    "summary": {
+      "fr": "Musée chinois.",
+      "en": "The Suzhou Silk Museum is a museum in Suzhou, China. Established in 1991, it documents the history of silk production and Suzhou embroidery from around 2000 BC.",
+      "zh": "苏州丝绸博物馆是一座位于中国江苏省苏州市姑苏区北寺塔风景区的丝绸博物馆。"
+    },
+    "longDescription": {
+      "fr": "The Suzhou Silk Museum is a museum in Suzhou, China. Established in 1991, it documents the history of silk production and Suzhou embroidery from around 2000 BC. Exhibits include old looms with demonstrations, samples of ancient silk patterns, and an explanation of sericulture. Of major note was a room full of live silk worms, eating mulberry leaves and spinning cocoons. By December 2009, the live silkworms had been replaced with models.",
+      "en": "The Suzhou Silk Museum is a museum in Suzhou, China. Established in 1991, it documents the history of silk production and Suzhou embroidery from around 2000 BC. Exhibits include old looms with demonstrations, samples of ancient silk patterns, and an explanation of sericulture. Of major note was a room full of live silk worms, eating mulberry leaves and spinning cocoons. By December 2009, the live silkworms had been replaced with models.",
+      "zh": "苏州丝绸博物馆是一座位于中国江苏省苏州市姑苏区北寺塔风景区的丝绸博物馆。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3251207,
+      "lng": 120.6139116
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Suzhou_Museum%2C_China_%282015%29_-_16.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Suzhou_Silk_Museum",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-mansion-of-prince-zhong-of-the-taiping-heavenly--2534201",
+    "source": "generated",
+    "title": {
+      "en": "Mansion of Prince Zhong of the Taiping Heavenly Kingdom",
+      "fr": "Ancienne résidence de Li Xiucheng",
+      "zh": "太平天国忠王府"
+    },
+    "summary": {
+      "fr": "L'ancienne résidence de Li Xiucheng est une maison traditionnelle chinoise à Suzhou.",
+      "en": "Li Xiucheng's mansion.",
+      "zh": "太平天国忠王府，位于中华人民共和国江苏省苏州市姑苏区平江街道娄门内东北街204号，是太平天国时期忠王李秀成在苏州的宅邸。该宅邸于1860年开始在原有民居和园林基础上兴建，1863年被李鸿章率部攻克苏州时工程仍未完成。"
+    },
+    "longDescription": {
+      "fr": "L'ancienne résidence de Li Xiucheng est une maison traditionnelle chinoise à Suzhou.\nSituée devant le jardin de l'humble administrateur, elle a hébergé le musée de Suzhou de 1946 à 2006 et a été ajoutée en 1961 à la liste des monuments historiques de la République populaire de Chine.\nElle retrace l'histoire d'un de ses propriétaires, Li Xiucheng, surnommé le « prince loyal », qui a participé à la révolte des Taiping.",
+      "en": "太平天国忠王府，位于中华人民共和国江苏省苏州市姑苏区平江街道娄门内东北街204号，是太平天国时期忠王李秀成在苏州的宅邸。该宅邸于1860年开始在原有民居和园林基础上兴建，1863年被李鸿章率部攻克苏州时工程仍未完成。此后忠王府几经易手，于1960年确认为苏州博物馆驻地。该建筑群现存三路建筑，其中中路为原有官署建筑。",
+      "zh": "太平天国忠王府，位于中华人民共和国江苏省苏州市姑苏区平江街道娄门内东北街204号，是太平天国时期忠王李秀成在苏州的宅邸。该宅邸于1860年开始在原有民居和园林基础上兴建，1863年被李鸿章率部攻克苏州时工程仍未完成。此后忠王府几经易手，于1960年确认为苏州博物馆驻地。该建筑群现存三路建筑，其中中路为原有官署建筑。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3255469,
+      "lng": 120.624438
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Suzhou_-_Li_Xiucheng%27s_mansion_-_10.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Ancienne_r%C3%A9sidence_de_Li_Xiucheng",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-arts-and-crafts-museum-2534218",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Arts and Crafts Museum",
+      "fr": "Musée des arts et artisanats de Suzhou",
+      "zh": "苏州工艺美术博物馆"
+    },
+    "summary": {
+      "fr": "Musée situé à Suzhou, province du Jiangsu, à Suzhou.",
+      "en": "Suzhou Arts and Crafts Museum was established in 2002, and officially opened to the public in January 2003. It is located in Suzhou at No.",
+      "zh": "尚志堂吴宅位于中国江苏省苏州市姑苏区西北街58、66号，2003年被列为苏州市控制保护建筑，2009年被列为苏州市文物保护单位，2011年被列为江苏省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "Suzhou Arts and Crafts Museum was established in 2002, and officially opened to the public in January 2003. It is located in Suzhou at No. 88 Northwest Street, in a building known as \"Shangzhi Tang\" that date back to the reign of the Qianlong Emperor in the Qing dynasty. Also located near the museum are the Suzhou Museum of Opera and Theatre as well as the Suzhou Silk Museum.",
+      "en": "Suzhou Arts and Crafts Museum was established in 2002, and officially opened to the public in January 2003. It is located in Suzhou at No. 88 Northwest Street, in a building known as \"Shangzhi Tang\" that date back to the reign of the Qianlong Emperor in the Qing dynasty. Also located near the museum are the Suzhou Museum of Opera and Theatre as well as the Suzhou Silk Museum.",
+      "zh": "尚志堂吴宅位于中国江苏省苏州市姑苏区西北街58、66号，2003年被列为苏州市控制保护建筑，2009年被列为苏州市文物保护单位，2011年被列为江苏省文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3247856,
+      "lng": 120.620308
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Suzhou_Shangzhitang_Wuzhai_2015.04.25_12-19-37.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%9A%E5%BF%97%E5%A0%82%E5%90%B4%E5%AE%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xiyuan-jiechuanglu-temple-6382204",
+    "source": "generated",
+    "title": {
+      "en": "Xiyuan Jiechuanglü Temple",
+      "fr": "Xiyuan Jiechuanglü Temple",
+      "zh": "西园戒幢律寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Suzhou.",
+      "en": "Xiyuan Temple or Xiyuan Jiechuanglü Temple is a Buddhist temple in Wuzhong District, Suzhou, Jiangsu, China. It is located just to the west of Lingering Garden.",
+      "zh": "西园戒幢律寺，又称“西园寺”，位于中华人民共和国江苏省苏州市阊门外的留园路，是汉族地区佛教全国重点寺院，江苏省文物保护单位。西园寺曾计划申请4A级景区，2018年选择主动退出，以服务本地香客。"
+    },
+    "longDescription": {
+      "fr": "Xiyuan Temple or Xiyuan Jiechuanglü Temple is a Buddhist temple in Wuzhong District, Suzhou, Jiangsu, China. It is located just to the west of Lingering Garden.",
+      "en": "Xiyuan Temple or Xiyuan Jiechuanglü Temple is a Buddhist temple in Wuzhong District, Suzhou, Jiangsu, China. It is located just to the west of Lingering Garden.",
+      "zh": "西园戒幢律寺，又称“西园寺”，位于中华人民共和国江苏省苏州市阊门外的留园路，是汉族地区佛教全国重点寺院，江苏省文物保护单位。西园寺曾计划申请4A级景区，2018年选择主动退出，以服务本地香客。目前西园寺对入院香客收取5元人民币费用，并提供三支香。\n寺内设有一个素食餐厅，售卖苏式素面、素食浇头和素食面点。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3168556,
+      "lng": 120.5829975
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E8%A5%BF%E5%9B%AD%E6%88%92%E5%B9%A2%E5%BE%8B%E5%AF%BA%C2%B7%E8%A5%BF%E5%9B%AD%E5%AF%BA%C2%B7%E8%8B%8F%E5%B7%9E%E5%9F%8E%E8%A5%BF%C2%B7%E5%B1%B1%E9%97%A8%EF%BC%88%E4%BF%AF%E7%9E%B0%EF%BC%89.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Xiyuan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-hanshan-temple-1882129",
+    "source": "generated",
+    "title": {
+      "en": "Hanshan Temple",
+      "fr": "Hanshan Temple",
+      "zh": "寒山寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Suzhou.",
+      "en": "Hanshan Temple is a Buddhist temple and monastery in Gusu District of Suzhou, Jiangsu, China. It is located at the town of Fengqiao (lit. Maple Bridge), about 5 kilometers (3.1 mi) west of Suzhou's old city.",
+      "zh": "寒山寺是位於江蘇省蘇州市城西閶門外5公里的楓橋鎮的一個佛寺，坐東朝西，門對古運河。"
+    },
+    "longDescription": {
+      "fr": "Hanshan Temple is a Buddhist temple and monastery in Gusu District of Suzhou, Jiangsu, China. It is located at the town of Fengqiao (lit. Maple Bridge), about 5 kilometers (3.1 mi) west of Suzhou's old city.",
+      "en": "Hanshan Temple is a Buddhist temple and monastery in Gusu District of Suzhou, Jiangsu, China. It is located at the town of Fengqiao (lit. Maple Bridge), about 5 kilometers (3.1 mi) west of Suzhou's old city.",
+      "zh": "寒山寺是位於江蘇省蘇州市城西閶門外5公里的楓橋鎮的一個佛寺，坐東朝西，門對古運河。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "姑苏区",
+      "en": "姑苏区",
+      "zh": "姑苏区"
+    },
+    "coordinates": {
+      "lat": 31.3125332,
+      "lng": 120.5643685
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hansyan-daiyuhodenmae.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Hanshan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-beijing-hangzhou-grand-canal-1042913",
+    "source": "generated",
+    "title": {
+      "en": "Beijing-Hangzhou Grand Canal",
+      "fr": "Grand canal de Pékin-Hangzhou",
+      "zh": "京杭大运河"
+    },
+    "summary": {
+      "fr": "Canal de Jiangsu, République populaire à Suzhou.",
+      "en": "The Grand Canal is a system of interconnected canals linking various major rivers and lakes in North and East China, serving as an important waterborne transport infrastructure between the north and the south during Medieval and premodern China. It is known as the longest artificial waterway in the world and a World Heritage Site. The Grand Canal has undergone several route changes throughout history.",
+      "zh": "京杭大运河，位于中国东部，为大运河的一条干线。2014年，京杭大运河作为大运河的一部分，被列入世界遗产名录。"
+    },
+    "longDescription": {
+      "fr": "The Grand Canal is a system of interconnected canals linking various major rivers and lakes in North and East China, serving as an important waterborne transport infrastructure between the north and the south during Medieval and premodern China. It is known as the longest artificial waterway in the world and a World Heritage Site.\nThe Grand Canal has undergone several route changes throughout history. Its current main stem, known as the Jing-Hang Grand Canal, is thought to extend for 1,776 km (1,104 mi) linking Beijing in the north to Hangzhou in the south, and is divided into 5…",
+      "en": "The Grand Canal is a system of interconnected canals linking various major rivers and lakes in North and East China, serving as an important waterborne transport infrastructure between the north and the south during Medieval and premodern China. It is known as the longest artificial waterway in the world and a World Heritage Site.\nThe Grand Canal has undergone several route changes throughout history. Its current main stem, known as the Jing-Hang Grand Canal, is thought to extend for 1,776 km (1,104 mi) linking Beijing in the north to Hangzhou in the south, and is divided into 5…",
+      "zh": "京杭大运河，位于中国东部，为大运河的一条干线。2014年，京杭大运河作为大运河的一部分，被列入世界遗产名录。京杭大运河北起北京通州五河交汇处，南至杭州，流经北京、天津、河北、山东、江苏和浙江四省二市，沟通海河、黄河、淮河、长江和钱塘江五大水系，全长1794公里。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.276111111,
+      "lng": 120.580277777
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Wanning_Bridge_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Grand_Canal_(China)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tiger-hill-8013177",
+    "source": "generated",
+    "title": {
+      "en": "Tiger Hill",
+      "fr": "Colline du Tigre",
+      "zh": "虎丘"
+    },
+    "summary": {
+      "fr": "Colline et site historique de Suzhou (Jiangsu, Chine).",
+      "en": "Tiger Hill or Huqiu is a hill in Suzhou, China. It is a tourist destination that is known for its natural environment and historic sites. The hill's name is said to come from the fact it looks like a crouching tiger.",
+      "zh": "虎丘是中國江苏苏州的山丘，山丘上及附近有多處古跡。虎丘在古代有“吴中第一名胜”之誉。宋代苏东坡曾有“到苏州不游虎丘乃憾事也”的赞誉。\n虎丘古跡中最著名的是云岩寺塔和剑池。"
+    },
+    "longDescription": {
+      "fr": "Tiger Hill or Huqiu is a hill in Suzhou, China. It is a tourist destination that is known for its natural environment and historic sites. The hill's name is said to come from the fact it looks like a crouching tiger. Another legend states that a white tiger appeared on the hill to guard it following the burial of King Helü.",
+      "en": "Tiger Hill or Huqiu is a hill in Suzhou, China. It is a tourist destination that is known for its natural environment and historic sites. The hill's name is said to come from the fact it looks like a crouching tiger. Another legend states that a white tiger appeared on the hill to guard it following the burial of King Helü.",
+      "zh": "虎丘是中國江苏苏州的山丘，山丘上及附近有多處古跡。虎丘在古代有“吴中第一名胜”之誉。宋代苏东坡曾有“到苏州不游虎丘乃憾事也”的赞誉。\n虎丘古跡中最著名的是云岩寺塔和剑池。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3375,
+      "lng": 120.576
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/2024-Apr_Suzhou_-_Tiger_Hill_Pagoda_%E8%99%8E%E4%B8%98%E5%A1%94_%28Huqiu_Ta%29_-_img_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tiger_Hill,_Suzhou",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pingjiang-road-2496585",
+    "source": "generated",
+    "title": {
+      "en": "Pingjiang Road",
+      "fr": "Pingjiang Road",
+      "zh": "平江路 (苏州)"
+    },
+    "summary": {
+      "fr": "Site touristique à Suzhou.",
+      "en": "Pingjiang Road, historically known as Shiquan Li, is a street and historic district in Gusu District (formerly the Pingjiang District), northeastern Suzhou, Jiangsu, China.",
+      "zh": "平江路是中国江苏省苏州古城东部姑苏区的一条临河（平江河）的古老街道，青石板路面，是以此路为主的平江历史街区的主要部分。以苏州在宋元时期的名称命名。"
+    },
+    "longDescription": {
+      "fr": "Pingjiang Road, historically known as Shiquan Li, is a street and historic district in Gusu District (formerly the Pingjiang District), northeastern Suzhou, Jiangsu, China. It is a well-preserved area and is part of the so-called Old Town of Suzhou.\nIn 2015, the Pingjiang Road Historical Block was added to the list of China's \"National Historic and Cultural Streets\".",
+      "en": "Pingjiang Road, historically known as Shiquan Li, is a street and historic district in Gusu District (formerly the Pingjiang District), northeastern Suzhou, Jiangsu, China. It is a well-preserved area and is part of the so-called Old Town of Suzhou.\nIn 2015, the Pingjiang Road Historical Block was added to the list of China's \"National Historic and Cultural Streets\".",
+      "zh": "平江路是中国江苏省苏州古城东部姑苏区的一条临河（平江河）的古老街道，青石板路面，是以此路为主的平江历史街区的主要部分。以苏州在宋元时期的名称命名。2009年與安徽省黄山市屯溪区的屯溪老街、北京的国子监街，一起當選為「中國歷史文化名街」。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3186353,
+      "lng": 120.6289834
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Suzhou_Pingjiang_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Pingjiang_Road",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinji-lake-4921017",
+    "source": "generated",
+    "title": {
+      "en": "Jinji Lake",
+      "fr": "Jinji Lake",
+      "zh": "金鸡湖"
+    },
+    "summary": {
+      "fr": "Lac chinois.",
+      "en": "Jinji Lake is a fresh water lake located in the central part of Suzhou Industrial Park, Jiangsu, China.",
+      "zh": "金鸡湖是位于中华人民共和国江苏省苏州市苏州工业园区的一个淡水湖，是中国面积最大的内城湖泊之一。湖面面积10768亩，水深平均2.5至3米，为一浅小湖泊，有河道与周围水系相通，湖心有大小两座人工岛。"
+    },
+    "longDescription": {
+      "fr": "Jinji Lake is a fresh water lake located in the central part of Suzhou Industrial Park, Jiangsu, China. It occupies an area of 7.18 square kilometers (2.77 sq mi) and its average depth is about 2.5-3 meters (8 ft 2 in - 9 ft 10 in). There are two man-made islands in the lake.\nThe Suzhou Culture and Arts Centre, which houses the Jinji Lake Art Museum, is located prominently on the shore of the lake.",
+      "en": "Jinji Lake is a fresh water lake located in the central part of Suzhou Industrial Park, Jiangsu, China. It occupies an area of 7.18 square kilometers (2.77 sq mi) and its average depth is about 2.5-3 meters (8 ft 2 in - 9 ft 10 in). There are two man-made islands in the lake.\nThe Suzhou Culture and Arts Centre, which houses the Jinji Lake Art Museum, is located prominently on the shore of the lake.",
+      "zh": "金鸡湖是位于中华人民共和国江苏省苏州市苏州工业园区的一个淡水湖，是中国面积最大的内城湖泊之一。湖面面积10768亩，水深平均2.5至3米，为一浅小湖泊，有河道与周围水系相通，湖心有大小两座人工岛。湖北面建有金鸡湖大桥，南面规划有金鸡湖隧道。\n目前临湖标志性建筑有苏州文化艺术中心、苏州国际博览中心、苏州摩天轮公园等。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.313611,
+      "lng": 120.691667
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Suzhou_Industrial_Park_%28SIP%29_-_West_Bank_of_Jin_Ji_Lake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jinji_Lake",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-linyanshan-temple-5921888",
+    "source": "generated",
+    "title": {
+      "en": "Linyanshan Temple",
+      "fr": "Linyanshan Temple",
+      "zh": "灵岩山寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Suzhou.",
+      "en": "Lingyanshan Temple is a prominent Buddhist temple with a 1600-year history in Suzhou, was the palace for Xishi in BC494 located at the peak of Lingyan Hill.",
+      "zh": "灵岩山寺，又称灵岩寺、崇报禅寺，位于江苏苏州灵岩山上，净土宗道场。为汉族地区佛教全国重点寺院之一，1982年10月22日被确认为苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "Lingyanshan Temple is a prominent Buddhist temple with a 1600-year history in Suzhou, was the palace for Xishi in BC494 located at the peak of Lingyan Hill.",
+      "en": "Lingyanshan Temple is a prominent Buddhist temple with a 1600-year history in Suzhou, was the palace for Xishi in BC494 located at the peak of Lingyan Hill.",
+      "zh": "灵岩山寺，又称灵岩寺、崇报禅寺，位于江苏苏州灵岩山上，净土宗道场。为汉族地区佛教全国重点寺院之一，1982年10月22日被确认为苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.264166666,
+      "lng": 120.497222222
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E8%8B%8F%E5%B7%9E%E7%81%B5%E5%B2%A9%E5%B1%B1%E5%AF%BA%E5%A4%A7%E9%97%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Lingyanshan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-stone-hall-of-jijian-temple-0952470",
+    "source": "generated",
+    "title": {
+      "en": "Stone Hall of Jijian Temple",
+      "fr": "Stone Hall of Jijian Temple",
+      "zh": "寂鉴寺石殿"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "The Stone Hall of Jijian Temple is located on Tianchi Mountain in Suzhou, Jiangsu Province, China.",
+      "zh": "寂鉴寺石殿位于中国江苏省苏州市吴中区天池山，1957年被列为江苏省文物保护单位，2006年被列为第六批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "The Stone Hall of Jijian Temple is located on Tianchi Mountain in Suzhou, Jiangsu Province, China. It was classified by the Jiangsu Provincial-level Cultural Relics Protection Unit in 1957 and placed in the sixth batch of Major Site Protected for Its Historical and Cultural Value at the National Level in 2006.\nJijian Temple was built in the Zhizheng era, under the reign of Ukhaantu Khan, Emperor Huizong of Yuan in the Yuan Dynasty (1357) and converted to a temple after the Ming Dynasty. The existing stone palace niche for Buddha and statues were all built in the Yuan Dynasty.",
+      "en": "The Stone Hall of Jijian Temple is located on Tianchi Mountain in Suzhou, Jiangsu Province, China. It was classified by the Jiangsu Provincial-level Cultural Relics Protection Unit in 1957 and placed in the sixth batch of Major Site Protected for Its Historical and Cultural Value at the National Level in 2006.\nJijian Temple was built in the Zhizheng era, under the reign of Ukhaantu Khan, Emperor Huizong of Yuan in the Yuan Dynasty (1357) and converted to a temple after the Ming Dynasty. The existing stone palace niche for Buddha and statues were all built in the Yuan Dynasty.",
+      "zh": "寂鉴寺石殿位于中国江苏省苏州市吴中区天池山，1957年被列为江苏省文物保护单位，2006年被列为第六批全国重点文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2983,
+      "lng": 120.474
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%E8%8B%8F%E5%B7%9E%E5%AF%82%E9%89%B4%E5%AF%BA%E7%9F%B3%E6%AE%BF.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AF%82%E9%89%B4%E5%AF%BA%E7%9F%B3%E6%AE%BF",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tianping-mountain-6579555",
+    "source": "generated",
+    "title": {
+      "en": "Tianping Mountain",
+      "fr": "Tianping Mountain",
+      "zh": "天平山"
+    },
+    "summary": {
+      "fr": "Sommet à Suzhou.",
+      "en": "Tianping Mountain, also called Baiyun Mountain or Ci Mountain, is a mountain located in southwestern Suzhou, Jiangsu, China. Its elevation is about 201 meters.",
+      "zh": "天平山，古称白云山，又名赐山，是位于苏州市西南部的一座小山，海拔201米。此山东南为金山，南面是灵岩山，西北则为天池山，北方是寒山岭和观音山。此地是范仲淹祖先的归葬之地，并建有范仲淹纪念馆。"
+    },
+    "longDescription": {
+      "fr": "Tianping Mountain, also called Baiyun Mountain or Ci Mountain, is a mountain located in southwestern Suzhou, Jiangsu, China. Its elevation is about 201 meters. The mountain gained fame due to Fan Zhongyan, whose ancestors were buried there. And now, Fan Zhongyan Memorial has been established near the mountain.",
+      "en": "Tianping Mountain, also called Baiyun Mountain or Ci Mountain, is a mountain located in southwestern Suzhou, Jiangsu, China. Its elevation is about 201 meters. The mountain gained fame due to Fan Zhongyan, whose ancestors were buried there. And now, Fan Zhongyan Memorial has been established near the mountain.",
+      "zh": "天平山，古称白云山，又名赐山，是位于苏州市西南部的一座小山，海拔201米。此山东南为金山，南面是灵岩山，西北则为天池山，北方是寒山岭和观音山。此地是范仲淹祖先的归葬之地，并建有范仲淹纪念馆。山上建有天云寺，为吴中百姓为纪念清末吴中名医叶天士所建。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2893,
+      "lng": 120.4963
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Tianping_Mountain_maple.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Tianping_Mountain",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chongyuan-temple-7963900",
+    "source": "generated",
+    "title": {
+      "en": "Chongyuan Temple",
+      "fr": "Chongyuan Temple",
+      "zh": "重元寺"
+    },
+    "summary": {
+      "fr": "Bâtiment du Jiangsu, à Suzhou.",
+      "en": "Chongyuan Temple is a Liang dynasty Buddhist temple located along Yangcheng Lake at Suzhou Industrial Park, Suzhou, China.",
+      "zh": "重元寺是一座佛教禪宗寺廟，位于中國江蘇省蘇州市蘇州工業園區，其歷史可以追溯到梁武帝天監二年（503年）。原名重玄寺，清代因避康熙帝玄燁之名諱，改「玄」為「元」，重元寺名沿用至今。"
+    },
+    "longDescription": {
+      "fr": "Chongyuan Temple is a Liang dynasty Buddhist temple located along Yangcheng Lake at Suzhou Industrial Park, Suzhou, China.",
+      "en": "Chongyuan Temple is a Liang dynasty Buddhist temple located along Yangcheng Lake at Suzhou Industrial Park, Suzhou, China.",
+      "zh": "重元寺是一座佛教禪宗寺廟，位于中國江蘇省蘇州市蘇州工業園區，其歷史可以追溯到梁武帝天監二年（503年）。原名重玄寺，清代因避康熙帝玄燁之名諱，改「玄」為「元」，重元寺名沿用至今。2003年11月江蘇省政府批准重建重元寺，寒山寺住持秋爽大和尚兼任住持。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.406813,
+      "lng": 120.7801666
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Chongyuan-Temple-4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Chongyuan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-twin-pagodas-of-suzhou-5926455",
+    "source": "generated",
+    "title": {
+      "en": "Twin pagodas of Suzhou",
+      "fr": "Twin pagodas of Suzhou",
+      "zh": "罗汉院双塔"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "The Twin Pagodas are the main remnant of the Dinghui Buddhist temple in Suzhou, China. Twin pagodas are a rare feature of Chinese temples, which usually had a single pagoda.",
+      "zh": "罗汉院双塔及正殿遗址位于中国江苏省苏州市姑苏区双塔街道定慧寺巷22号。"
+    },
+    "longDescription": {
+      "fr": "The Twin Pagodas are the main remnant of the Dinghui Buddhist temple in Suzhou, China.\nTwin pagodas are a rare feature of Chinese temples, which usually had a single pagoda. Both are built of brick and they are similar in size, having eight sides and seven stories. Except for the octagonal room on the second floor, all rooms are square, each one staggered 45 degrees from the lower storey.",
+      "en": "The Twin Pagodas are the main remnant of the Dinghui Buddhist temple in Suzhou, China.\nTwin pagodas are a rare feature of Chinese temples, which usually had a single pagoda. Both are built of brick and they are similar in size, having eight sides and seven stories. Except for the octagonal room on the second floor, all rooms are square, each one staggered 45 degrees from the lower storey.",
+      "zh": "罗汉院双塔及正殿遗址位于中国江苏省苏州市姑苏区双塔街道定慧寺巷22号。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.308861111,
+      "lng": 120.629666666
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%E8%8B%8F%E5%B7%9E%E7%BD%97%E6%B1%89%E9%99%A2%E5%8F%8C%E5%A1%94%C2%B7%E8%88%AA%E6%8B%8D%E6%AD%A3%E7%AB%8B%E9%9D%A2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Twin_Pagodas_(Suzhou)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xiangmen-4431020",
+    "source": "generated",
+    "title": {
+      "en": "Xiangmen",
+      "fr": "Xiangmen",
+      "zh": "相门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Suzhou.",
+      "en": "City gate in Suzhou.",
+      "zh": "相门是中国江苏省苏州市的一座城门，位于苏州古城及平江路历史街区东侧，东临护城河，处于连接古城区与苏州工业园区的交通要津。目前城楼及城墙系2011-2012年修复重建。"
+    },
+    "longDescription": {
+      "fr": "相门是中国江苏省苏州市的一座城门，位于苏州古城及平江路历史街区东侧，东临护城河，处于连接古城区与苏州工业园区的交通要津。目前城楼及城墙系2011-2012年修复重建。\n1935年，苏嘉铁路通车时，在苏州城东开辟相门，设相门站，又从相门内向西到宫巷的旧式街巷狮子口、旧学前、濂溪坊和松鹤板场、被拓宽成近代马路干将路。1958年苏州城墙被毁残缺。",
+      "en": "相门是中国江苏省苏州市的一座城门，位于苏州古城及平江路历史街区东侧，东临护城河，处于连接古城区与苏州工业园区的交通要津。目前城楼及城墙系2011-2012年修复重建。\n1935年，苏嘉铁路通车时，在苏州城东开辟相门，设相门站，又从相门内向西到宫巷的旧式街巷狮子口、旧学前、濂溪坊和松鹤板场、被拓宽成近代马路干将路。1958年苏州城墙被毁残缺。",
+      "zh": "相门是中国江苏省苏州市的一座城门，位于苏州古城及平江路历史街区东侧，东临护城河，处于连接古城区与苏州工业园区的交通要津。目前城楼及城墙系2011-2012年修复重建。\n1935年，苏嘉铁路通车时，在苏州城东开辟相门，设相门站，又从相门内向西到宫巷的旧式街巷狮子口、旧学前、濂溪坊和松鹤板场、被拓宽成近代马路干将路。1958年苏州城墙被毁残缺。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3136086,
+      "lng": 120.6364609
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Xiangmen_2016-02-10_143727.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhang-shicheng-memorial-monument-9130988",
+    "source": "generated",
+    "title": {
+      "en": "Zhang Shicheng Memorial Monument",
+      "fr": "Zhang Shicheng Memorial Monument",
+      "zh": "张士诚纪功碑"
+    },
+    "summary": {
+      "fr": "Mémorial à Suzhou.",
+      "en": "Memorial in Suzhou.",
+      "zh": "张士诚纪功碑位于江苏省苏州市报恩寺塔院内，原名“隆平造像碑”。建于元末，是较少见的元代石碑刻。1957年被列为江苏省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "张士诚纪功碑位于江苏省苏州市报恩寺塔院内，原名“隆平造像碑”。建于元末，是较少见的元代石碑刻。1957年被列为江苏省文物保护单位。",
+      "en": "张士诚纪功碑位于江苏省苏州市报恩寺塔院内，原名“隆平造像碑”。建于元末，是较少见的元代石碑刻。1957年被列为江苏省文物保护单位。",
+      "zh": "张士诚纪功碑位于江苏省苏州市报恩寺塔院内，原名“隆平造像碑”。建于元末，是较少见的元代石碑刻。1957年被列为江苏省文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3250664,
+      "lng": 120.6155847
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mémorial",
+      "en": "Memorial",
+      "zh": "纪念馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Zhang_Shicheng_Memorial_Monument_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%A3%AB%E8%AF%9A%E7%BA%AA%E5%8A%9F%E7%A2%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ke-yuan-6710248",
+    "source": "generated",
+    "title": {
+      "en": "Ke Yuan",
+      "fr": "Ke Yuan",
+      "zh": "可园"
+    },
+    "summary": {
+      "fr": "Site touristique à Suzhou.",
+      "en": "Attraction in Suzhou.",
+      "zh": "可园，中国江苏省苏州市的一座私家园林，位于姑苏区人民路708号。"
+    },
+    "longDescription": {
+      "fr": "可园，中国江苏省苏州市的一座私家园林，位于姑苏区人民路708号。",
+      "en": "可园，中国江苏省苏州市的一座私家园林，位于姑苏区人民路708号。",
+      "zh": "可园，中国江苏省苏州市的一座私家园林，位于姑苏区人民路708号。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2975971,
+      "lng": 120.6206839
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/66337-Suzhou_%2849176422263%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8F%AF%E5%9B%AD_(%E8%8B%8F%E5%B7%9E)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wanshou-palace-6710341",
+    "source": "generated",
+    "title": {
+      "en": "Wanshou Palace",
+      "fr": "Wanshou Palace",
+      "zh": "苏州万寿宫"
+    },
+    "summary": {
+      "fr": "Bâtiment du Jiangsu, à Suzhou.",
+      "en": "Building in Suzhou, China.",
+      "zh": "万寿宫位于苏州市姑苏区民治路98号，是始建于清代的宫殿式建筑，1963年被列为苏州市文物保护单位。现为苏州市老年大学所在地。"
+    },
+    "longDescription": {
+      "fr": "万寿宫位于苏州市姑苏区民治路98号，是始建于清代的宫殿式建筑，1963年被列为苏州市文物保护单位。现为苏州市老年大学所在地。",
+      "en": "万寿宫位于苏州市姑苏区民治路98号，是始建于清代的宫殿式建筑，1963年被列为苏州市文物保护单位。现为苏州市老年大学所在地。",
+      "zh": "万寿宫位于苏州市姑苏区民治路98号，是始建于清代的宫殿式建筑，1963年被列为苏州市文物保护单位。现为苏州市老年大学所在地。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3066533,
+      "lng": 120.6260889
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Suzhou_Wanshougong_20180418_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%87%E5%AF%BF%E5%AE%AB_(%E8%8B%8F%E5%B7%9E)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dinghui-temple-6782584",
+    "source": "generated",
+    "title": {
+      "en": "Dinghui temple",
+      "fr": "Dinghui temple",
+      "zh": "定慧寺"
+    },
+    "summary": {
+      "fr": "Bâtiment à Suzhou.",
+      "en": "Temple in Suzhou, China.",
+      "zh": "定慧寺，位于中国江苏省苏州市姑苏区凤凰街定慧寺巷34号。"
+    },
+    "longDescription": {
+      "fr": "定慧寺，位于中国江苏省苏州市姑苏区凤凰街定慧寺巷34号。",
+      "en": "定慧寺，位于中国江苏省苏州市姑苏区凤凰街定慧寺巷34号。",
+      "zh": "定慧寺，位于中国江苏省苏州市姑苏区凤凰街定慧寺巷34号。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3090916,
+      "lng": 120.6284774
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/%E5%AE%9A%E6%85%A7%E5%AF%BA.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%AE%9A%E6%85%A7%E5%AF%BA_(%E8%8B%8F%E5%B7%9E)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chenghuang-temple-9003311",
+    "source": "generated",
+    "title": {
+      "en": "Chenghuang Temple",
+      "fr": "Chenghuang Temple",
+      "zh": "府城隍廟"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Suzhou.",
+      "en": "Temple in Suzhou, Jiangsu, China.",
+      "zh": "蘇州府城隍廟是舊蘇州府的城隍廟，位于今江蘇省蘇州市老城內景德路東段，建於明洪武三年（1370年）。其东西两翼曾有明万历二十三年（1595年）建的長洲縣城隍廟和吳县城隍廟。现仅儀門、大殿及東側长洲縣城隍庙部分古建筑尚存。"
+    },
+    "longDescription": {
+      "fr": "蘇州府城隍廟是舊蘇州府的城隍廟，位于今江蘇省蘇州市老城內景德路東段，建於明洪武三年（1370年）。其东西两翼曾有明万历二十三年（1595年）建的長洲縣城隍廟和吳县城隍廟。现仅儀門、大殿及東側长洲縣城隍庙部分古建筑尚存。",
+      "en": "蘇州府城隍廟是舊蘇州府的城隍廟，位于今江蘇省蘇州市老城內景德路東段，建於明洪武三年（1370年）。其东西两翼曾有明万历二十三年（1595年）建的長洲縣城隍廟和吳县城隍廟。现仅儀門、大殿及東側长洲縣城隍庙部分古建筑尚存。",
+      "zh": "蘇州府城隍廟是舊蘇州府的城隍廟，位于今江蘇省蘇州市老城內景德路東段，建於明洪武三年（1370年）。其东西两翼曾有明万历二十三年（1595年）建的長洲縣城隍廟和吳县城隍廟。现仅儀門、大殿及東側长洲縣城隍庙部分古建筑尚存。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3136117,
+      "lng": 120.6147203
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Suzhou_Chenghuang_Miao_2015.04.23_17-27-23.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%98%87%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BB%9F",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ruiguang-pagoda-8471429",
+    "source": "generated",
+    "title": {
+      "en": "Ruiguang Pagoda",
+      "fr": "Pagode Ruigang",
+      "zh": "瑞光塔"
+    },
+    "summary": {
+      "fr": "Pagode de Suzhou.",
+      "en": "Building in Suzhou, China.",
+      "zh": "瑞光塔，又称瑞光寺塔或瑞光院塔，是位于苏州盘门内的一座宋代古塔。"
+    },
+    "longDescription": {
+      "fr": "瑞光塔，又称瑞光寺塔或瑞光院塔，是位于苏州盘门内的一座宋代古塔。",
+      "en": "瑞光塔，又称瑞光寺塔或瑞光院塔，是位于苏州盘门内的一座宋代古塔。",
+      "zh": "瑞光塔，又称瑞光寺塔或瑞光院塔，是位于苏州盘门内的一座宋代古塔。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2913317,
+      "lng": 120.6144331
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Point de vue",
+      "en": "Viewpoint",
+      "zh": "观景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/%E7%91%9E%E5%85%89%E5%A1%94%C2%B7%E8%8B%8F%E5%B7%9E%C2%B7%EF%BC%88%E8%A5%BF%E5%90%91%E4%B8%9C%EF%BC%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%89%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-ping-men-0590994",
+    "source": "generated",
+    "title": {
+      "en": "Ping Men",
+      "fr": "Ping Men",
+      "zh": "平门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Suzhou.",
+      "en": "City Gate of Suzhou, Jiangsu, China.",
+      "zh": "平门，曾名巫门，位于中国江苏省苏州市旧城，为苏州府城城门之一。\n平门之名可追溯至古吴国时期。在古时长期闭塞。1917年，因方便交通，重辟平门。"
+    },
+    "longDescription": {
+      "fr": "平门，曾名巫门，位于中国江苏省苏州市旧城，为苏州府城城门之一。\n平门之名可追溯至古吴国时期。在古时长期闭塞。1917年，因方便交通，重辟平门。",
+      "en": "平门，曾名巫门，位于中国江苏省苏州市旧城，为苏州府城城门之一。\n平门之名可追溯至古吴国时期。在古时长期闭塞。1917年，因方便交通，重辟平门。",
+      "zh": "平门，曾名巫门，位于中国江苏省苏州市旧城，为苏州府城城门之一。\n平门之名可追溯至古吴国时期。在古时长期闭塞。1917年，因方便交通，重辟平门。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3287192,
+      "lng": 120.6074628
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Suzhou_Railway_Station1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-changmen-3426393",
+    "source": "generated",
+    "title": {
+      "en": "Changmen",
+      "fr": "Changmen",
+      "zh": "阊门"
+    },
+    "summary": {
+      "fr": "Porte de ville à Suzhou.",
+      "en": "Gate in Suzhou, Jiangsu, China.",
+      "zh": "阊门，俗稱吳門，原是吳中（苏州）西北面的一个城门，特别以附近一带曾经繁华盖世的商业区著称。"
+    },
+    "longDescription": {
+      "fr": "阊门，俗稱吳門，原是吳中（苏州）西北面的一个城门，特别以附近一带曾经繁华盖世的商业区著称。",
+      "en": "阊门，俗稱吳門，原是吳中（苏州）西北面的一个城门，特别以附近一带曾经繁华盖世的商业区著称。",
+      "zh": "阊门，俗稱吳門，原是吳中（苏州）西北面的一个城门，特别以附近一带曾经繁华盖世的商业区著称。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3173146,
+      "lng": 120.6013986
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Porte de ville",
+      "en": "City gate",
+      "zh": "城门"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/20090905_Suzhou_Changmen_4706.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%98%8A%E9%97%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-kaiyuan-temple-3888296",
+    "source": "generated",
+    "title": {
+      "en": "Kaiyuan Temple",
+      "fr": "Kaiyuan Temple",
+      "zh": "开元寺无梁殿"
+    },
+    "summary": {
+      "fr": "Édifice historique à Suzhou.",
+      "en": "Historic building in Suzhou.",
+      "zh": "开元寺无梁殿，位于江苏省苏州市姑苏区盘门内东大街11号万丽花园小区内。1956年被列为江苏省文物保护单位。2013年列为第七批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "开元寺无梁殿，位于江苏省苏州市姑苏区盘门内东大街11号万丽花园小区内。1956年被列为江苏省文物保护单位。2013年列为第七批全国重点文物保护单位。",
+      "en": "开元寺无梁殿，位于江苏省苏州市姑苏区盘门内东大街11号万丽花园小区内。1956年被列为江苏省文物保护单位。2013年列为第七批全国重点文物保护单位。",
+      "zh": "开元寺无梁殿，位于江苏省苏州市姑苏区盘门内东大街11号万丽花园小区内。1956年被列为江苏省文物保护单位。2013年列为第七批全国重点文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2952722,
+      "lng": 120.6134465
+    },
+    "category": "historic-quarter",
+    "subCategory": {
+      "fr": "Édifice historique",
+      "en": "Historic building",
+      "zh": "历史建筑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 60,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E8%8B%8F%E5%B7%9E%E5%BC%80%E5%85%83%E5%AF%BA%E6%97%A0%E6%A2%81%E6%AE%BF%EF%BC%88%E6%98%8E%E4%BB%A3%EF%BC%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%BC%80%E5%85%83%E5%AF%BA%E6%97%A0%E6%A2%81%E6%AE%BF",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-the-pagoda-in-jiachen-alley-9019069",
+    "source": "generated",
+    "title": {
+      "en": "The Pagoda in Jiachen alley",
+      "fr": "The Pagoda in Jiachen alley",
+      "zh": "甲辰巷砖塔"
+    },
+    "summary": {
+      "fr": "Tour à Suzhou.",
+      "en": "Tower in Suzhou.",
+      "zh": "甲辰巷砖塔位于中国江苏省苏州市姑苏区相门内干将东路甲辰巷南首，为五层八面的楼阁式塔，采用青砖仿木结构，高6.82米，底边宽0.51米。"
+    },
+    "longDescription": {
+      "fr": "甲辰巷砖塔位于中国江苏省苏州市姑苏区相门内干将东路甲辰巷南首，为五层八面的楼阁式塔，采用青砖仿木结构，高6.82米，底边宽0.51米。各层均以相间的菱角牙子和板檐砖叠涩挑出腰檐，檐下壁面隐出阑额、柱头枋与转角铺作，檐上架设平座，八面间隔辟壶门和隐出直棂窗，四门四窗的位置逐层相错。",
+      "en": "甲辰巷砖塔位于中国江苏省苏州市姑苏区相门内干将东路甲辰巷南首，为五层八面的楼阁式塔，采用青砖仿木结构，高6.82米，底边宽0.51米。各层均以相间的菱角牙子和板檐砖叠涩挑出腰檐，檐下壁面隐出阑额、柱头枋与转角铺作，檐上架设平座，八面间隔辟壶门和隐出直棂窗，四门四窗的位置逐层相错。",
+      "zh": "甲辰巷砖塔位于中国江苏省苏州市姑苏区相门内干将东路甲辰巷南首，为五层八面的楼阁式塔，采用青砖仿木结构，高6.82米，底边宽0.51米。各层均以相间的菱角牙子和板檐砖叠涩挑出腰檐，檐下壁面隐出阑额、柱头枋与转角铺作，檐上架设平座，八面间隔辟壶门和隐出直棂窗，四门四窗的位置逐层相错。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3104412,
+      "lng": 120.6346166
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Tour",
+      "en": "Tower",
+      "zh": "塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Jiachen_Alley_Pagoda_2023_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%94%B2%E8%BE%B0%E5%B7%B7%E7%A0%96%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xiajin-bridge-9601898",
+    "source": "generated",
+    "title": {
+      "en": "Xiajin bridge",
+      "fr": "Xiajin bridge",
+      "zh": "下津桥"
+    },
+    "summary": {
+      "fr": "Site touristique à Suzhou.",
+      "en": "Bridge in Suzhou, People's Republic of China.",
+      "zh": "下津桥，又名通津桥，是位于江苏省苏州市姑苏区枫桥路的一座单孔石拱桥，跨上塘河，始建于明朝，1982年列为第二批苏州市文物保护单位。下津桥东侧有上津桥，西侧有枫桥，桥北为苏州农业职业技术学院。"
+    },
+    "longDescription": {
+      "fr": "下津桥，又名通津桥，是位于江苏省苏州市姑苏区枫桥路的一座单孔石拱桥，跨上塘河，始建于明朝，1982年列为第二批苏州市文物保护单位。下津桥东侧有上津桥，西侧有枫桥，桥北为苏州农业职业技术学院。",
+      "en": "下津桥，又名通津桥，是位于江苏省苏州市姑苏区枫桥路的一座单孔石拱桥，跨上塘河，始建于明朝，1982年列为第二批苏州市文物保护单位。下津桥东侧有上津桥，西侧有枫桥，桥北为苏州农业职业技术学院。",
+      "zh": "下津桥，又名通津桥，是位于江苏省苏州市姑苏区枫桥路的一座单孔石拱桥，跨上塘河，始建于明朝，1982年列为第二批苏州市文物保护单位。下津桥东侧有上津桥，西侧有枫桥，桥北为苏州农业职业技术学院。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3146136,
+      "lng": 120.5781213
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E4%B8%8B%E6%B4%A5%E6%A1%A5_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E6%B4%A5%E6%A1%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-museum-of-education-7434712",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Museum of Education",
+      "fr": "Suzhou Museum of Education",
+      "zh": "苏州教育博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Suzhou.",
+      "en": "Museum of education in Suzhou.",
+      "zh": "苏州教育博物馆位于中华人民共和国江苏省苏州市姑苏区醋库巷44号柴园内，2017年建成，是以教育为主题的公办专业性博物馆，也是中国国内首个教育博物馆。"
+    },
+    "longDescription": {
+      "fr": "苏州教育博物馆位于中华人民共和国江苏省苏州市姑苏区醋库巷44号柴园内，2017年建成，是以教育为主题的公办专业性博物馆，也是中国国内首个教育博物馆。",
+      "en": "苏州教育博物馆位于中华人民共和国江苏省苏州市姑苏区醋库巷44号柴园内，2017年建成，是以教育为主题的公办专业性博物馆，也是中国国内首个教育博物馆。",
+      "zh": "苏州教育博物馆位于中华人民共和国江苏省苏州市姑苏区醋库巷44号柴园内，2017年建成，是以教育为主题的公办专业性博物馆，也是中国国内首个教育博物馆。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3032017,
+      "lng": 120.625117
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/ChaiYuan_Suzhou_Museum_of_Education_Gate_20180408.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B7%9E%E6%95%99%E8%82%B2%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-archaeological-museum-7458584",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Archaeological Museum",
+      "fr": "Suzhou Archaeological Museum",
+      "zh": "苏州考古博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Suzhou.",
+      "en": "Museum in Suzhou.",
+      "zh": "苏州考古博物馆（原项目名为苏州越城遗址博物馆），位于中华人民共和国江苏省苏州市姑苏区石湖景区内，占地约10000平方米，总建筑面积8972.53平方米，是江苏省首座、中华人民共和国第三座考古学科专题博物馆，馆藏文物多数来…"
+    },
+    "longDescription": {
+      "fr": "苏州考古博物馆（原项目名为苏州越城遗址博物馆），位于中华人民共和国江苏省苏州市姑苏区石湖景区内，占地约10000平方米，总建筑面积8972.53平方米，是江苏省首座、中华人民共和国第三座考古学科专题博物馆，馆藏文物多数来自苏州考古研究所。",
+      "en": "苏州考古博物馆（原项目名为苏州越城遗址博物馆），位于中华人民共和国江苏省苏州市姑苏区石湖景区内，占地约10000平方米，总建筑面积8972.53平方米，是江苏省首座、中华人民共和国第三座考古学科专题博物馆，馆藏文物多数来自苏州考古研究所。",
+      "zh": "苏州考古博物馆（原项目名为苏州越城遗址博物馆），位于中华人民共和国江苏省苏州市姑苏区石湖景区内，占地约10000平方米，总建筑面积8972.53平方米，是江苏省首座、中华人民共和国第三座考古学科专题博物馆，馆藏文物多数来自苏州考古研究所。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.2580002,
+      "lng": 120.5885632
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%E8%8B%8F%E5%B7%9E%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A4%96%E8%A7%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B7%9E%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-caoxieshan-site-5950689",
+    "source": "generated",
+    "title": {
+      "en": "Caoxieshan Site",
+      "fr": "Caoxieshan Site",
+      "zh": "草鞋山遗址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "草鞋山遗址位于中国江苏省苏州市苏州工业园区唯亭街道，是一个新石器时代遗址，1995年列入江苏省文物保护单位，2013年被列为第七批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "草鞋山遗址位于中国江苏省苏州市苏州工业园区唯亭街道，是一个新石器时代遗址，1995年列入江苏省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n6000多年前的新石器时代，唯亭镇北阳澄湖畔的草鞋山就有人居住，本遗址的发现证明了长江中下游的太湖流域也是中国古代文明的起源地之一。本遗址于1956年发现，1972年至1973年进行发掘，发现已炭化的稻谷、残存的纺织品碎片和许多磨光的石器、骨器、陶器和玉器等。",
+      "en": "草鞋山遗址位于中国江苏省苏州市苏州工业园区唯亭街道，是一个新石器时代遗址，1995年列入江苏省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n6000多年前的新石器时代，唯亭镇北阳澄湖畔的草鞋山就有人居住，本遗址的发现证明了长江中下游的太湖流域也是中国古代文明的起源地之一。本遗址于1956年发现，1972年至1973年进行发掘，发现已炭化的稻谷、残存的纺织品碎片和许多磨光的石器、骨器、陶器和玉器等。",
+      "zh": "草鞋山遗址位于中国江苏省苏州市苏州工业园区唯亭街道，是一个新石器时代遗址，1995年列入江苏省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n6000多年前的新石器时代，唯亭镇北阳澄湖畔的草鞋山就有人居住，本遗址的发现证明了长江中下游的太湖流域也是中国古代文明的起源地之一。本遗址于1956年发现，1972年至1973年进行发掘，发现已炭化的稻谷、残存的纺织品碎片和许多磨光的石器、骨器、陶器和玉器等。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.37462,
+      "lng": 120.79406
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Caoxieshan.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8D%89%E9%9E%8B%E5%B1%B1%E9%81%97%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-gengle-hall-8084671",
+    "source": "generated",
+    "title": {
+      "en": "Gengle Hall",
+      "fr": "Gengle Hall",
+      "zh": "耕乐堂"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "耕乐堂，位于江苏省苏州市吴江区同里镇西上元街陆家埭北首。建於明正统年间（1436年到1449年）。占地约六亩四分。初建五进五十二间，现尚存三进四十一间。"
+    },
+    "longDescription": {
+      "fr": "耕乐堂，位于江苏省苏州市吴江区同里镇西上元街陆家埭北首。建於明正统年间（1436年到1449年）。占地约六亩四分。初建五进五十二间，现尚存三进四十一间。",
+      "en": "耕乐堂，位于江苏省苏州市吴江区同里镇西上元街陆家埭北首。建於明正统年间（1436年到1449年）。占地约六亩四分。初建五进五十二间，现尚存三进四十一间。",
+      "zh": "耕乐堂，位于江苏省苏州市吴江区同里镇西上元街陆家埭北首。建於明正统年间（1436年到1449年）。占地约六亩四分。初建五进五十二间，现尚存三进四十一间。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.16015,
+      "lng": 120.71132
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%E8%80%95%E4%B9%90%E5%A0%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%80%95%E4%B9%90%E5%A0%82",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shangzhitang-wuzhai-9842433",
+    "source": "generated",
+    "title": {
+      "en": "Shangzhitang Wuzhai",
+      "fr": "Shangzhitang Wuzhai",
+      "zh": "尚志堂吴宅"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "尚志堂吴宅位于中国江苏省苏州市姑苏区西北街58、66号，2003年被列为苏州市控制保护建筑，2009年被列为苏州市文物保护单位，2011年被列为江苏省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "尚志堂吴宅位于中国江苏省苏州市姑苏区西北街58、66号，2003年被列为苏州市控制保护建筑，2009年被列为苏州市文物保护单位，2011年被列为江苏省文物保护单位。",
+      "en": "尚志堂吴宅位于中国江苏省苏州市姑苏区西北街58、66号，2003年被列为苏州市控制保护建筑，2009年被列为苏州市文物保护单位，2011年被列为江苏省文物保护单位。",
+      "zh": "尚志堂吴宅位于中国江苏省苏州市姑苏区西北街58、66号，2003年被列为苏州市控制保护建筑，2009年被列为苏州市文物保护单位，2011年被列为江苏省文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.32472222,
+      "lng": 120.45388889
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Suzhou_Shangzhitang_Wuzhai_2015.04.25_12-19-37.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%B0%9A%E5%BF%97%E5%A0%82%E5%90%B4%E5%AE%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-yuecheng-bridge-7656830",
+    "source": "generated",
+    "title": {
+      "en": "Yuecheng Bridge",
+      "fr": "Yuecheng Bridge",
+      "zh": "越城桥"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Bridge in Suzhou, People's Republic of China.",
+      "zh": "越城桥是位于江苏省苏州市石湖北侧的一座单孔石拱桥，西接行春桥，东侧为越城遗址。越城桥始建于南宋，1982年列为第二批苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "越城桥是位于江苏省苏州市石湖北侧的一座单孔石拱桥，西接行春桥，东侧为越城遗址。越城桥始建于南宋，1982年列为第二批苏州市文物保护单位。",
+      "en": "越城桥是位于江苏省苏州市石湖北侧的一座单孔石拱桥，西接行春桥，东侧为越城遗址。越城桥始建于南宋，1982年列为第二批苏州市文物保护单位。",
+      "zh": "越城桥是位于江苏省苏州市石湖北侧的一座单孔石拱桥，西接行春桥，东侧为越城遗址。越城桥始建于南宋，1982年列为第二批苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.25649,
+      "lng": 120.58549
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Yuechengqiao_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%9F%8E%E6%A1%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-siben-bridge-3306681",
+    "source": "generated",
+    "title": {
+      "en": "Siben Bridge",
+      "fr": "Siben Bridge",
+      "zh": "思本桥"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "思本桥又名思汾桥，位于中国江苏省苏州市吴江区江陵街道联兴村（原同里镇辽浜村），建于南宋。"
+    },
+    "longDescription": {
+      "fr": "思本桥又名思汾桥，位于中国江苏省苏州市吴江区江陵街道联兴村（原同里镇辽浜村），建于南宋。",
+      "en": "思本桥又名思汾桥，位于中国江苏省苏州市吴江区江陵街道联兴村（原同里镇辽浜村），建于南宋。",
+      "zh": "思本桥又名思汾桥，位于中国江苏省苏州市吴江区江陵街道联兴村（原同里镇辽浜村），建于南宋。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.15677,
+      "lng": 120.69847
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%E6%80%9D%E6%9C%AC%E6%A1%A5%2C_2026-11-29_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%80%9D%E6%9C%AC%E6%A1%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-chaozhou-huiguan-7936100",
+    "source": "generated",
+    "title": {
+      "en": "Chaozhou Huiguan",
+      "fr": "Chaozhou Huiguan",
+      "zh": "苏州潮州会馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "潮州会馆位于中国江苏省苏州市姑苏区阊门外上塘街278-1号，义慈巷口，苏州市第五中学，临上塘河。"
+    },
+    "longDescription": {
+      "fr": "潮州会馆位于中国江苏省苏州市姑苏区阊门外上塘街278-1号，义慈巷口，苏州市第五中学，临上塘河。",
+      "en": "潮州会馆位于中国江苏省苏州市姑苏区阊门外上塘街278-1号，义慈巷口，苏州市第五中学，临上塘河。",
+      "zh": "潮州会馆位于中国江苏省苏州市姑苏区阊门外上塘街278-1号，义慈巷口，苏州市第五中学，临上塘河。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.31561,
+      "lng": 120.59308
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzhou%20Chaozhou%20Huiguan%202015.04.25%2007-34-51.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Suzhou%20Chaozhou%20Huiguan%202015.04.25%2007-34-51.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xingchun-bridge-7317124",
+    "source": "generated",
+    "title": {
+      "en": "Xingchun Bridge",
+      "fr": "Xingchun Bridge",
+      "zh": "行春桥"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Bridge in Suzhou, People's Republic of China.",
+      "zh": "行春桥是位于江苏省苏州市石湖北侧的一座九孔石拱桥，东临上方山，西接越城桥。行春桥始建于宋朝，1963年列为第一批苏州市文物保护单位，2011年升列为江苏省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "行春桥是位于江苏省苏州市石湖北侧的一座九孔石拱桥，东临上方山，西接越城桥。行春桥始建于宋朝，1963年列为第一批苏州市文物保护单位，2011年升列为江苏省文物保护单位。",
+      "en": "行春桥是位于江苏省苏州市石湖北侧的一座九孔石拱桥，东临上方山，西接越城桥。行春桥始建于宋朝，1963年列为第一批苏州市文物保护单位，2011年升列为江苏省文物保护单位。",
+      "zh": "行春桥是位于江苏省苏州市石湖北侧的一座九孔石拱桥，东临上方山，西接越城桥。行春桥始建于宋朝，1963年列为第一批苏州市文物保护单位，2011年升列为江苏省文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.25629,
+      "lng": 120.58449
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Xingchunqiao_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%A1%8C%E6%98%A5%E6%A1%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jiaying-meeting-hall-5928045",
+    "source": "generated",
+    "title": {
+      "en": "Jiaying Meeting Hall",
+      "fr": "Jiaying Meeting Hall",
+      "zh": "嘉应会馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "嘉应会馆位于中国江苏省苏州市姑苏区胥门外枣市街9号（原22号），南临胥江，东邻泰让桥。"
+    },
+    "longDescription": {
+      "fr": "嘉应会馆位于中国江苏省苏州市姑苏区胥门外枣市街9号（原22号），南临胥江，东邻泰让桥。",
+      "en": "嘉应会馆位于中国江苏省苏州市姑苏区胥门外枣市街9号（原22号），南临胥江，东邻泰让桥。",
+      "zh": "嘉应会馆位于中国江苏省苏州市姑苏区胥门外枣市街9号（原22号），南临胥江，东邻泰让桥。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.29848,
+      "lng": 120.60495
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jia%20Ying%20Meeting%20Hall%20in%20Suzhou%202012-03.JPG?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Jia%20Ying%20Meeting%20Hall%20in%20Suzhou%202012-03.JPG",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-qian-jinren-0656635",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Qian Jinren",
+      "fr": "Tomb of Qian Jinren",
+      "zh": "钱处士墓"
+    },
+    "summary": {
+      "fr": "Cimetière à Suzhou.",
+      "en": "Cemetery in Tomb of Qian Jinren, China.",
+      "zh": "钱处士墓位于中国江苏省苏州市姑苏区虎丘西麓，1963年被列为苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "钱处士墓位于中国江苏省苏州市姑苏区虎丘西麓，1963年被列为苏州市文物保护单位。",
+      "en": "钱处士墓位于中国江苏省苏州市姑苏区虎丘西麓，1963年被列为苏州市文物保护单位。",
+      "zh": "钱处士墓位于中国江苏省苏州市姑苏区虎丘西麓，1963年被列为苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.33711111,
+      "lng": 120.57513889
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Qianchushi%E2%80%98s_tomb_6319.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%92%B1%E5%A4%84%E5%A3%AB%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tomb-of-chen-qubing-0656693",
+    "source": "generated",
+    "title": {
+      "en": "Tomb of Chen Qubing",
+      "fr": "Tomb of Chen Qubing",
+      "zh": "陈去病墓"
+    },
+    "summary": {
+      "fr": "Cimetière à Suzhou.",
+      "en": "Cemetery in Tomb of Chen Qubing, China.",
+      "zh": "陈去病墓位于中国江苏省苏州市姑苏区虎丘西南麓，1982年被列为苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "陈去病墓位于中国江苏省苏州市姑苏区虎丘西南麓，1982年被列为苏州市文物保护单位。",
+      "en": "陈去病墓位于中国江苏省苏州市姑苏区虎丘西南麓，1982年被列为苏州市文物保护单位。",
+      "zh": "陈去病墓位于中国江苏省苏州市姑苏区虎丘西南麓，1982年被列为苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.33666667,
+      "lng": 120.57527778
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Chenqubing%27s_tomb_6314.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%99%88%E5%8E%BB%E7%97%85%E5%A2%93",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-quanjin-huiguan-0891607",
+    "source": "generated",
+    "title": {
+      "en": "Quanjin Huiguan",
+      "fr": "Quanjin Huiguan",
+      "zh": "全晋会馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "全晋会馆，位于中华人民共和国江苏省苏州市城内东部平江路中张家巷13号，是旅居苏州的山西商人所建的会馆建筑。是苏州原有百余处会馆、公所中保存最为典型、完整的一处。"
+    },
+    "longDescription": {
+      "fr": "全晋会馆，位于中华人民共和国江苏省苏州市城内东部平江路中张家巷13号，是旅居苏州的山西商人所建的会馆建筑。是苏州原有百余处会馆、公所中保存最为典型、完整的一处。",
+      "en": "全晋会馆，位于中华人民共和国江苏省苏州市城内东部平江路中张家巷13号，是旅居苏州的山西商人所建的会馆建筑。是苏州原有百余处会馆、公所中保存最为典型、完整的一处。",
+      "zh": "全晋会馆，位于中华人民共和国江苏省苏州市城内东部平江路中张家巷13号，是旅居苏州的山西商人所建的会馆建筑。是苏州原有百余处会馆、公所中保存最为典型、完整的一处。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3151,
+      "lng": 120.63159
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Suzhou_Quanjin_Huiguan%2C_2021-06-08_03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%99%8B%E4%BC%9A%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-weidaoguanqian-panzhai-7022942",
+    "source": "generated",
+    "title": {
+      "en": "Weidaoguanqian Panzhai",
+      "fr": "Weidaoguanqian Panzhai",
+      "zh": "卫道观前潘宅"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "卫道观前潘宅，又名“礼耕堂”，位于江苏省苏州市姑苏区卫道观前18号，平江路东侧，后通混堂巷。"
+    },
+    "longDescription": {
+      "fr": "卫道观前潘宅，又名“礼耕堂”，位于江苏省苏州市姑苏区卫道观前18号，平江路东侧，后通混堂巷。",
+      "en": "卫道观前潘宅，又名“礼耕堂”，位于江苏省苏州市姑苏区卫道观前18号，平江路东侧，后通混堂巷。",
+      "zh": "卫道观前潘宅，又名“礼耕堂”，位于江苏省苏州市姑苏区卫道观前18号，平江路东侧，后通混堂巷。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.31577,
+      "lng": 120.63029
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Former_Residence_of_Pan_Linzhao_2012-03_01.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8D%AB%E9%81%93%E8%A7%82%E5%89%8D%E6%BD%98%E5%AE%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-beizhangjiaxiang-diaohualou-8479267",
+    "source": "generated",
+    "title": {
+      "en": "Beizhangjiaxiang Diaohualou",
+      "fr": "Beizhangjiaxiang Diaohualou",
+      "zh": "北张家巷雕花楼"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Building in Suzhou, People's Republic of China.",
+      "zh": "北张家巷雕花楼位于江苏省苏州市姑苏区北张家巷9号，建于清代。为苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "北张家巷雕花楼位于江苏省苏州市姑苏区北张家巷9号，建于清代。为苏州市文物保护单位。",
+      "en": "北张家巷雕花楼位于江苏省苏州市姑苏区北张家巷9号，建于清代。为苏州市文物保护单位。",
+      "zh": "北张家巷雕花楼位于江苏省苏州市姑苏区北张家巷9号，建于清代。为苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.32343,
+      "lng": 120.6323
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/%E5%8C%97%E5%BC%A0%E5%AE%B6%E5%B7%B7%E9%9B%95%E8%8A%B1%E6%A5%BC_2020-06_07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%BC%A0%E5%AE%B6%E5%B7%B7%E9%9B%95%E8%8A%B1%E6%A5%BC",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dacheng-hall-of-changzhou-county-school-9410813",
+    "source": "generated",
+    "title": {
+      "en": "Dacheng Hall of Changzhou County School",
+      "fr": "Dacheng Hall of Changzhou County School",
+      "zh": "长洲县学大成殿"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Building in Suzhou, People's Republic of China.",
+      "zh": "长洲县学大成殿，位于中华人民共和国江苏省苏州市姑苏区平江街道干将东路518号苏州市平江实验学校内。建于清代，为苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "长洲县学大成殿，位于中华人民共和国江苏省苏州市姑苏区平江街道干将东路518号苏州市平江实验学校内。建于清代，为苏州市文物保护单位。",
+      "en": "长洲县学大成殿，位于中华人民共和国江苏省苏州市姑苏区平江街道干将东路518号苏州市平江实验学校内。建于清代，为苏州市文物保护单位。",
+      "zh": "长洲县学大成殿，位于中华人民共和国江苏省苏州市姑苏区平江街道干将东路518号苏州市平江实验学校内。建于清代，为苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.31243853,
+      "lng": 120.631664381
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E9%95%BF%E6%B4%B2%E5%8E%BF%E5%AD%A6%E5%A4%A7%E6%88%90%E6%AE%BF%C2%B7%E8%8B%8F%E5%B7%9E%C2%B7%E6%AD%A3%E9%9D%A2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B4%B2%E5%8E%BF%E5%AD%A6%E5%A4%A7%E6%88%90%E6%AE%BF",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wenxing-ge-9413991",
+    "source": "generated",
+    "title": {
+      "en": "Wenxing Ge",
+      "fr": "Wenxing Ge",
+      "zh": "文星阁"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "文星阁，位于江苏省苏州市姑苏区苏州大学内。建于明朝，为苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "文星阁，位于江苏省苏州市姑苏区苏州大学内。建于明朝，为苏州市文物保护单位。",
+      "en": "文星阁，位于江苏省苏州市姑苏区苏州大学内。建于明朝，为苏州市文物保护单位。",
+      "zh": "文星阁，位于江苏省苏州市姑苏区苏州大学内。建于明朝，为苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.30895,
+      "lng": 120.63589
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Gusu%2C_Suzhou%2C_Jiangsu%2C_China_-_panoramio_%28258%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%96%87%E6%98%9F%E9%98%81",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-zhang-taiyan-in-suzhou-8439882",
+    "source": "generated",
+    "title": {
+      "en": "Former residence of Zhang Taiyan in Suzhou",
+      "fr": "Former residence of Zhang Taiyan in Suzhou",
+      "zh": "章太炎旧居"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "章太炎旧居（也称章园）位于江苏省苏州市姑苏区锦帆路38号、体育场路17号，建于民国。2011年被列为江苏省文物保护单位。 章太炎（1869年－1936年），浙江余杭人，清末民初革命家、思想家、国学大师。"
+    },
+    "longDescription": {
+      "fr": "章太炎旧居（也称章园）位于江苏省苏州市姑苏区锦帆路38号、体育场路17号，建于民国。2011年被列为江苏省文物保护单位。\n章太炎（1869年－1936年），浙江余杭人，清末民初革命家、思想家、国学大师。1901年曾在苏州东吴大学任教，后逃亡日本。",
+      "en": "章太炎旧居（也称章园）位于江苏省苏州市姑苏区锦帆路38号、体育场路17号，建于民国。2011年被列为江苏省文物保护单位。\n章太炎（1869年－1936年），浙江余杭人，清末民初革命家、思想家、国学大师。1901年曾在苏州东吴大学任教，后逃亡日本。",
+      "zh": "章太炎旧居（也称章园）位于江苏省苏州市姑苏区锦帆路38号、体育场路17号，建于民国。2011年被列为江苏省文物保护单位。\n章太炎（1869年－1936年），浙江余杭人，清末民初革命家、思想家、国学大师。1901年曾在苏州东吴大学任教，后逃亡日本。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.30467,
+      "lng": 120.62058
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/%E7%AB%A0%E5%A4%AA%E7%82%8E%E6%97%A7%E5%B1%85_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%AB%A0%E5%A4%AA%E7%82%8E%E6%97%A7%E5%B1%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-fanmenqiaolong-wuzhai-8479263",
+    "source": "generated",
+    "title": {
+      "en": "Fanmenqiaolong Wuzhai",
+      "fr": "Fanmenqiaolong Wuzhai",
+      "zh": "梵门桥弄吴宅"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Building in Suzhou, People's Republic of China.",
+      "zh": "梵门桥弄吴宅位于江苏省苏州市姑苏区梵门桥弄8号，建于明代。为苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "梵门桥弄吴宅位于江苏省苏州市姑苏区梵门桥弄8号，建于明代。为苏州市文物保护单位。",
+      "en": "梵门桥弄吴宅位于江苏省苏州市姑苏区梵门桥弄8号，建于明代。为苏州市文物保护单位。",
+      "zh": "梵门桥弄吴宅位于江苏省苏州市姑苏区梵门桥弄8号，建于明代。为苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.31079,
+      "lng": 120.60638
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/%E6%A2%B5%E9%97%A8%E6%A1%A5%E5%BC%84%E5%90%B4%E5%AE%85_2020-07_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%A2%B5%E9%97%A8%E6%A1%A5%E5%BC%84%E5%90%B4%E5%AE%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pu-an-bridge-8479291",
+    "source": "generated",
+    "title": {
+      "en": "Pu'an Bridge",
+      "fr": "Pu'an Bridge",
+      "zh": "普安桥"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Bridge in Suzhou, People's Republic of China.",
+      "zh": "普安桥，是位于江苏省苏州市姑苏区上塘街的一座单孔石拱桥，始建于明朝，1982年列为第二批苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "普安桥，是位于江苏省苏州市姑苏区上塘街的一座单孔石拱桥，始建于明朝，1982年列为第二批苏州市文物保护单位。",
+      "en": "普安桥，是位于江苏省苏州市姑苏区上塘街的一座单孔石拱桥，始建于明朝，1982年列为第二批苏州市文物保护单位。",
+      "zh": "普安桥，是位于江苏省苏州市姑苏区上塘街的一座单孔石拱桥，始建于明朝，1982年列为第二批苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3163,
+      "lng": 120.59691
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E6%99%AE%E5%AE%89%E6%A1%A5_2020-07_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%99%AE%E5%AE%89%E6%A1%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-miedu-bridge-8539344",
+    "source": "generated",
+    "title": {
+      "en": "Miedu bridge",
+      "fr": "Miedu bridge",
+      "zh": "灭渡桥"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Bridge in Suzhou, People's Republic of China.",
+      "zh": "灭渡桥，是位于江苏省苏州市古城东南外的一座单孔石拱桥，跨京杭古运河，始建于元代，2002年列为第五批江苏省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "灭渡桥，是位于江苏省苏州市古城东南外的一座单孔石拱桥，跨京杭古运河，始建于元代，2002年列为第五批江苏省文物保护单位。",
+      "en": "灭渡桥，是位于江苏省苏州市古城东南外的一座单孔石拱桥，跨京杭古运河，始建于元代，2002年列为第五批江苏省文物保护单位。",
+      "zh": "灭渡桥，是位于江苏省苏州市古城东南外的一座单孔石拱桥，跨京杭古运河，始建于元代，2002年列为第五批江苏省文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.29083,
+      "lng": 120.64191
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%E7%81%AD%E6%B8%A1%E6%A1%A5_05.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%81%AD%E6%B8%A1%E6%A1%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-li-genyuan-9570890",
+    "source": "generated",
+    "title": {
+      "en": "Former residence of Li Genyuan",
+      "fr": "Former residence of Li Genyuan",
+      "zh": "李根源故居"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Building in Suzhou, People's Republic of China.",
+      "zh": "李根源故居位于江苏省苏州市姑苏区十全街279号，建于清代。为苏州市文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "李根源故居位于江苏省苏州市姑苏区十全街279号，建于清代。为苏州市文物保护单位。",
+      "en": "李根源故居位于江苏省苏州市姑苏区十全街279号，建于清代。为苏州市文物保护单位。",
+      "zh": "李根源故居位于江苏省苏州市姑苏区十全街279号，建于清代。为苏州市文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.30126,
+      "lng": 120.63438
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/%E6%9D%8E%E6%A0%B9%E6%BA%90%E6%95%85%E5%B1%85_2020-07_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%A0%B9%E6%BA%90%E6%95%85%E5%B1%85_(%E8%8B%8F%E5%B7%9E)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-tianxiang-xiaozhu-0940848",
+    "source": "generated",
+    "title": {
+      "en": "Tianxiang Xiaozhu",
+      "fr": "Tianxiang Xiaozhu",
+      "zh": "天香小筑"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "天香小筑，位于江苏省苏州市姑苏区人民路80号，苏州市图书馆内，原为在上海任钱庄经理的席启荪1935年所建的花园别墅，今为图书馆贵宾接待室和古文献阅览室。"
+    },
+    "longDescription": {
+      "fr": "天香小筑，位于江苏省苏州市姑苏区人民路80号，苏州市图书馆内，原为在上海任钱庄经理的席启荪1935年所建的花园别墅，今为图书馆贵宾接待室和古文献阅览室。",
+      "en": "天香小筑，位于江苏省苏州市姑苏区人民路80号，苏州市图书馆内，原为在上海任钱庄经理的席启荪1935年所建的花园别墅，今为图书馆贵宾接待室和古文献阅览室。",
+      "zh": "天香小筑，位于江苏省苏州市姑苏区人民路80号，苏州市图书馆内，原为在上海任钱庄经理的席启荪1935年所建的花园别墅，今为图书馆贵宾接待室和古文献阅览室。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.3025,
+      "lng": 120.61972222
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Suzhou_Tianxiang_Xiaozhu_2015.04.23_14-39-29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%A6%99%E5%B0%8F%E7%AD%91",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-yu-yue-1090603",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Yu Yue",
+      "fr": "Former Residence of Yu Yue",
+      "zh": "曲園"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "俞樾旧居，又称曲园，位于江苏省苏州市人民路马医科巷43号，面积2800平方米。"
+    },
+    "longDescription": {
+      "fr": "俞樾旧居，又称曲园，位于江苏省苏州市人民路马医科巷43号，面积2800平方米。",
+      "en": "俞樾旧居，又称曲园，位于江苏省苏州市人民路马医科巷43号，面积2800平方米。",
+      "zh": "俞樾旧居，又称曲园，位于江苏省苏州市人民路马医科巷43号，面积2800平方米。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.31166667,
+      "lng": 120.61444444
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Suzhou_Yu_Yue_Jiuju_2015.04.23_17-18-03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9B%B2%E5%9C%92",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-suzhou-customs-tax-department-7365264",
+    "source": "generated",
+    "title": {
+      "en": "Former Suzhou Customs Tax Department",
+      "fr": "Former Suzhou Customs Tax Department",
+      "zh": "苏州关税务司署旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Suzhou.",
+      "en": "Heritage site in Suzhou.",
+      "zh": "苏州关税务司署旧址位于江苏省苏州市姑苏区觅渡桥外，是清末至民国时期苏州的海关和税务机构驻地，作为全国较早设立的海关之一，有重要的历史意义和文物价值。现为江苏省文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "苏州关税务司署旧址位于江苏省苏州市姑苏区觅渡桥外，是清末至民国时期苏州的海关和税务机构驻地，作为全国较早设立的海关之一，有重要的历史意义和文物价值。现为江苏省文物保护单位。",
+      "en": "苏州关税务司署旧址位于江苏省苏州市姑苏区觅渡桥外，是清末至民国时期苏州的海关和税务机构驻地，作为全国较早设立的海关之一，有重要的历史意义和文物价值。现为江苏省文物保护单位。",
+      "zh": "苏州关税务司署旧址位于江苏省苏州市姑苏区觅渡桥外，是清末至民国时期苏州的海关和税务机构驻地，作为全国较早设立的海关之一，有重要的历史意义和文物价值。现为江苏省文物保护单位。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.28957,
+      "lng": 120.6389
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/%E8%8B%8F%E5%B7%9E%E5%85%B3%E7%A8%8E%E5%8A%A1%E5%8F%B8%E7%BD%B2%E6%97%A7%E5%9D%80_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B7%9E%E5%85%B3%E7%A8%8E%E5%8A%A1%E5%8F%B8%E7%BD%B2%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wu-culture-museum-9413258",
+    "source": "generated",
+    "title": {
+      "en": "Wu Culture Museum",
+      "fr": "Wu Culture Museum",
+      "zh": "苏州吴文化博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Suzhou.",
+      "en": "Museum of the ancient history of Suzhou and the Wu Kingdom in the Yangtze delta.",
+      "zh": "吳中博物館又名苏州吴文化博物馆（英語：Wuzhong Museum），是一座位于苏州市吴中区澹台湖畔的博物馆。"
+    },
+    "longDescription": {
+      "fr": "吳中博物館又名苏州吴文化博物馆（英語：Wuzhong Museum），是一座位于苏州市吴中区澹台湖畔的博物馆。",
+      "en": "吳中博物館又名苏州吴文化博物馆（英語：Wuzhong Museum），是一座位于苏州市吴中区澹台湖畔的博物馆。",
+      "zh": "吳中博物館又名苏州吴文化博物馆（英語：Wuzhong Museum），是一座位于苏州市吴中区澹台湖畔的博物馆。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.255611111,
+      "lng": 120.64425
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wuzhongbowuguan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%90%B4%E4%B8%AD%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-museum-west-3905157",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Museum West",
+      "fr": "Suzhou Museum West",
+      "zh": "苏州博物馆西馆"
+    },
+    "summary": {
+      "fr": "Musée à Suzhou.",
+      "en": "Museum in Suzhou.",
+      "zh": "苏州博物馆西馆位于中华人民共和国江苏省苏州市虎丘区高新区长江路399号狮山文化广场，是苏州博物馆的分馆。毗邻苏州科技馆和苏州狮山大剧院。"
+    },
+    "longDescription": {
+      "fr": "苏州博物馆西馆位于中华人民共和国江苏省苏州市虎丘区高新区长江路399号狮山文化广场，是苏州博物馆的分馆。毗邻苏州科技馆和苏州狮山大剧院。",
+      "en": "苏州博物馆西馆位于中华人民共和国江苏省苏州市虎丘区高新区长江路399号狮山文化广场，是苏州博物馆的分馆。毗邻苏州科技馆和苏州狮山大剧院。",
+      "zh": "苏州博物馆西馆位于中华人民共和国江苏省苏州市虎丘区高新区长江路399号狮山文化广场，是苏州博物馆的分馆。毗邻苏州科技馆和苏州狮山大剧院。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.29149,
+      "lng": 120.54379
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/20261004_Suzhou_Museum_West.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%E8%A5%BF%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-art-museum-8927887",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Art Museum",
+      "fr": "Suzhou Art Museum",
+      "zh": "蘇州美術館"
+    },
+    "summary": {
+      "fr": "Musée à Suzhou.",
+      "en": "Museum in Suzhou.",
+      "zh": "苏州美术馆是一座位于中华人民共和国江苏省苏州市姑苏区的美术馆。"
+    },
+    "longDescription": {
+      "fr": "苏州美术馆是一座位于中华人民共和国江苏省苏州市姑苏区的美术馆。",
+      "en": "苏州美术馆是一座位于中华人民共和国江苏省苏州市姑苏区的美术馆。",
+      "zh": "苏州美术馆是一座位于中华人民共和国江苏省苏州市姑苏区的美术馆。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.32624,
+      "lng": 120.6123
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Suzhoumusueum3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%98%87%E5%B7%9E%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-pingtan-museum-5354709",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Pingtan Museum",
+      "fr": "Suzhou Pingtan Museum",
+      "zh": "苏州评弹博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Suzhou.",
+      "en": "Museum in Suzhou.",
+      "zh": "中国苏州评弹博物馆位于中华人民共和国江苏省苏州市姑苏区中张家巷3号，是一座以苏州评弹为主题的公办专业性博物馆。由苏州戏曲博物馆主管，现为国家二级博物馆。"
+    },
+    "longDescription": {
+      "fr": "中国苏州评弹博物馆位于中华人民共和国江苏省苏州市姑苏区中张家巷3号，是一座以苏州评弹为主题的公办专业性博物馆。由苏州戏曲博物馆主管，现为国家二级博物馆。",
+      "en": "中国苏州评弹博物馆位于中华人民共和国江苏省苏州市姑苏区中张家巷3号，是一座以苏州评弹为主题的公办专业性博物馆。由苏州戏曲博物馆主管，现为国家二级博物馆。",
+      "zh": "中国苏州评弹博物馆位于中华人民共和国江苏省苏州市姑苏区中张家巷3号，是一座以苏州评弹为主题的公办专业性博物馆。由苏州戏曲博物馆主管，现为国家二级博物馆。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.31474,
+      "lng": 120.63091
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Suzhou_Pingtan_Museum_of_China_20180420_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B7%9E%E8%AF%84%E5%BC%B9%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-suzhou-egret-park-9252569",
+    "source": "generated",
+    "title": {
+      "en": "Suzhou Egret Park",
+      "fr": "Suzhou Egret Park",
+      "zh": "苏州白鹭园公园"
+    },
+    "summary": {
+      "fr": "Parc à Suzhou.",
+      "en": "Park in Wuzhong District, People's Republic of China.",
+      "zh": "苏州白鹭园公园是一座开放式生态公园，位于中华人民共和国江苏省苏州市工业园区高教区独墅湖畔。西面临独墅湖，东面临马路，北面临独墅湖图书馆，南面临独墅湖体育馆，因白鹭常在此栖息，故此得名。"
+    },
+    "longDescription": {
+      "fr": "苏州白鹭园公园是一座开放式生态公园，位于中华人民共和国江苏省苏州市工业园区高教区独墅湖畔。西面临独墅湖，东面临马路，北面临独墅湖图书馆，南面临独墅湖体育馆，因白鹭常在此栖息，故此得名。公园总面积约为23万平方米，绿化面积达18万平方米，内有独墅湖教堂。",
+      "en": "苏州白鹭园公园是一座开放式生态公园，位于中华人民共和国江苏省苏州市工业园区高教区独墅湖畔。西面临独墅湖，东面临马路，北面临独墅湖图书馆，南面临独墅湖体育馆，因白鹭常在此栖息，故此得名。公园总面积约为23万平方米，绿化面积达18万平方米，内有独墅湖教堂。",
+      "zh": "苏州白鹭园公园是一座开放式生态公园，位于中华人民共和国江苏省苏州市工业园区高教区独墅湖畔。西面临独墅湖，东面临马路，北面临独墅湖图书馆，南面临独墅湖体育馆，因白鹭常在此栖息，故此得名。公园总面积约为23万平方米，绿化面积达18万平方米，内有独墅湖教堂。"
+    },
+    "citySlug": "suzhou",
+    "district": {
+      "fr": "Suzhou",
+      "en": "Suzhou",
+      "zh": "苏州"
+    },
+    "coordinates": {
+      "lat": 31.27314,
+      "lng": 120.71662
+    },
+    "category": "park",
+    "subCategory": {
+      "fr": "Parc",
+      "en": "Park",
+      "zh": "公园"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 65,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E7%99%BD%E9%B9%AD%E5%9B%AD%EF%BC%88%E5%85%AC%E5%9B%AD%E4%B8%80%E8%A7%92%EF%BC%89Egret_Park.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B7%9E%E7%99%BD%E9%B9%AD%E5%9B%AD%E5%85%AC%E5%9B%AD",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

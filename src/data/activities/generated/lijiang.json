@@ -1,0 +1,923 @@
+[
+  {
+    "slug": "gen-black-dragon-pool-1241157",
+    "source": "generated",
+    "title": {
+      "en": "Black Dragon Pool",
+      "fr": "Étang du Dragon noir",
+      "zh": "丽江黑龙潭"
+    },
+    "summary": {
+      "fr": "L'étang du Dragon noir est un étang situé dans le parc de la source de Jade (Yu Quan Gong Yuan) au nord de la vieille ville de Lijiang dans la province du Yunnan, en Chine.",
+      "en": "Black Dragon Pool is a famous pond in the scenic Jade Spring Park (Yu Quan Gong Yuan) located at the foot of Elephant Hill, a short walk north of the Old Town of Lijiang in Yunnan province, China.",
+      "zh": "丽江黑龙潭公园也称玉泉公园，位于云南省丽江市古城区丽江古城北部，总占地面积625.3万平方米，海拔2419米，为世界文化遗产－丽江古城的一部分。"
+    },
+    "longDescription": {
+      "fr": "L'étang du Dragon noir est un étang situé dans le parc de la source de Jade (Yu Quan Gong Yuan) au nord de la vieille ville de Lijiang dans la province du Yunnan, en Chine. Il a été construit en 1737 pendant la dynastie Qing et offre une vue sur la plus haute montagne de la région, la montagne enneigée du Dragon de Jade, au-dessus de son pont de marbre blanc.",
+      "en": "Black Dragon Pool is a famous pond in the scenic Jade Spring Park (Yu Quan Gong Yuan) located at the foot of Elephant Hill, a short walk north of the Old Town of Lijiang in Yunnan province, China. It was built in 1737 during the Qing dynasty and offers views of the region's tallest mountain, Jade Dragon Snow Mountain, over its white marble bridge.\nIn the past, the pool itself has sometimes been dry, spoiling the famous view. In 2010, however, the park was declared a water conservation area by the local government.",
+      "zh": "丽江黑龙潭公园也称玉泉公园，位于云南省丽江市古城区丽江古城北部，总占地面积625.3万平方米，海拔2419米，为世界文化遗产－丽江古城的一部分。黑龙潭泉群主要由象山东麓的九子海洼地及其周边山系的泉水补给，潭水经玉河向南流入丽江古城，是丽江古城水系的主要来源。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.8869352,
+      "lng": 100.2330994
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Black_Dragon_Pool.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/%C3%89tang_du_Dragon_noir",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-old-town-of-lijiang-5072106",
+    "source": "generated",
+    "title": {
+      "en": "Old Town of Lijiang",
+      "fr": "Vieille ville de Lijiang",
+      "zh": "丽江古城"
+    },
+    "summary": {
+      "fr": "La vieille ville de Lijiang est située dans la province du Yunnan, en Chine, au cœur de la région historique de peuplement de la minorité Naxi. Elle constitue un quartier de la ville actuelle de Lijiang.",
+      "en": "Dayan, commonly called the Old Town of Lijiang is the historical center of Lijiang City, in Yunnan, China. It is a UNESCO World Heritage Site.",
+      "zh": "丽江古城（或称丽江古镇），位於中华人民共和国云南省麗江市古城區，1997年12月4日被联合国教科文组织列為世界文化遗产，並於2007年获亞太區文物古蹟保護獎。"
+    },
+    "longDescription": {
+      "fr": "La vieille ville de Lijiang est située dans la province du Yunnan, en Chine, au cœur de la région historique de peuplement de la minorité Naxi. Elle constitue un quartier de la ville actuelle de Lijiang.\nElle a été inscrite en 1997 sur la liste du patrimoine mondial en tant que « ville ancienne exceptionnelle sise dans un paysage spectaculaire ».",
+      "en": "Dayan, commonly called the Old Town of Lijiang is the historical center of Lijiang City, in Yunnan, China. It is a UNESCO World Heritage Site.",
+      "zh": "丽江古城（或称丽江古镇），位於中华人民共和国云南省麗江市古城區，1997年12月4日被联合国教科文组织列為世界文化遗产，並於2007年获亞太區文物古蹟保護獎。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.8738919,
+      "lng": 100.2357103
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "free",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "free-entry"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Lijiang-calle-l01.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Vieille_ville_de_Lijiang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-statue-of-mao-zedong-at-red-sun-square-9005541",
+    "source": "generated",
+    "title": {
+      "en": "Statue of Mao Zedong at Red Sun Square",
+      "fr": "Statue of Mao Zedong at Red Sun Square",
+      "zh": "红太阳广场毛泽东塑像"
+    },
+    "summary": {
+      "fr": "Mémorial à Lijiang.",
+      "en": "Memorial in Lijiang.",
+      "zh": "红太阳广场毛泽东塑像位于云南省丽江市古城区市中心的红太阳广场东侧，是丽江城市标志之一。塑像于1969年10月1日落成，是文化大革命时期的产物，是中国国内同时期保留至今为数不多的毛泽东塑像之一。"
+    },
+    "longDescription": {
+      "fr": "红太阳广场毛泽东塑像位于云南省丽江市古城区市中心的红太阳广场东侧，是丽江城市标志之一。塑像于1969年10月1日落成，是文化大革命时期的产物，是中国国内同时期保留至今为数不多的毛泽东塑像之一。2003年12月18日列入第六批云南省文物保护单位。2011年，当地政府斥资500万元，对红太阳广场进行全面修缮。",
+      "en": "红太阳广场毛泽东塑像位于云南省丽江市古城区市中心的红太阳广场东侧，是丽江城市标志之一。塑像于1969年10月1日落成，是文化大革命时期的产物，是中国国内同时期保留至今为数不多的毛泽东塑像之一。2003年12月18日列入第六批云南省文物保护单位。2011年，当地政府斥资500万元，对红太阳广场进行全面修缮。",
+      "zh": "红太阳广场毛泽东塑像位于云南省丽江市古城区市中心的红太阳广场东侧，是丽江城市标志之一。塑像于1969年10月1日落成，是文化大革命时期的产物，是中国国内同时期保留至今为数不多的毛泽东塑像之一。2003年12月18日列入第六批云南省文物保护单位。2011年，当地政府斥资500万元，对红太阳广场进行全面修缮。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.8828842,
+      "lng": 100.2308175
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Mémorial",
+      "en": "Memorial",
+      "zh": "纪念馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/2002%E5%B9%B4%E4%BA%91%E5%8D%97%E4%B8%BD%E6%B1%9F_%E7%BA%A2%E5%A4%AA%E9%98%B3%E5%B9%BF%E5%9C%BA_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E5%A4%AA%E9%98%B3%E5%B9%BF%E5%9C%BA%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%A1%91%E5%83%8F",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jinlong-bridge-3218081",
+    "source": "generated",
+    "title": {
+      "en": "Jinlong Bridge",
+      "fr": "Jinlong Bridge",
+      "zh": "金龙桥"
+    },
+    "summary": {
+      "fr": "Site touristique à Lijiang.",
+      "en": "Attraction in Lijiang.",
+      "zh": "金龙桥，又名梓里江桥、梓里桥，是云南省丽江市境内金沙江上的一座铁链索道桥，位于古城区七河镇羊见村与永胜县大安乡梓里村之间，距丽江古城约80千米，距永胜县城150余千米。"
+    },
+    "longDescription": {
+      "fr": "金龙桥，又名梓里江桥、梓里桥，是云南省丽江市境内金沙江上的一座铁链索道桥，位于古城区七河镇羊见村与永胜县大安乡梓里村之间，距丽江古城约80千米，距永胜县城150余千米。始建于清光绪二年（1876年），民国二十五年（1936年）重修，2009年至2016年完成原址抬高复原重建。是中国现存桥面最宽、铁索最多的铁链桥，也是金沙江上现存最古老的铁链桥。",
+      "en": "金龙桥，又名梓里江桥、梓里桥，是云南省丽江市境内金沙江上的一座铁链索道桥，位于古城区七河镇羊见村与永胜县大安乡梓里村之间，距丽江古城约80千米，距永胜县城150余千米。始建于清光绪二年（1876年），民国二十五年（1936年）重修，2009年至2016年完成原址抬高复原重建。是中国现存桥面最宽、铁索最多的铁链桥，也是金沙江上现存最古老的铁链桥。",
+      "zh": "金龙桥，又名梓里江桥、梓里桥，是云南省丽江市境内金沙江上的一座铁链索道桥，位于古城区七河镇羊见村与永胜县大安乡梓里村之间，距丽江古城约80千米，距永胜县城150余千米。始建于清光绪二年（1876年），民国二十五年（1936年）重修，2009年至2016年完成原址抬高复原重建。是中国现存桥面最宽、铁索最多的铁链桥，也是金沙江上现存最古老的铁链桥。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.7843576,
+      "lng": 100.3888573
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E9%87%91%E9%BE%99%E6%A1%A5_2026-06-22_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%87%91%E9%BE%99%E6%A1%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wangu-pavilion-2867211",
+    "source": "generated",
+    "title": {
+      "en": "Wangu Pavilion",
+      "fr": "Wangu Pavilion",
+      "zh": "万古楼"
+    },
+    "summary": {
+      "fr": "Pagode à Lijiang.",
+      "en": "Wangu Pavilion is located on Lion Hill, within the Old Town of Lijiang district, Yunnan, China. The wooden pavilion was reconstructed in 1997 as part of the Lijiang areas' declaration as a UNESCO World Heritage Site.",
+      "zh": "丽江宝塔"
+    },
+    "longDescription": {
+      "fr": "Wangu Pavilion is located on Lion Hill, within the Old Town of Lijiang district, Yunnan, China. The wooden pavilion was reconstructed in 1997 as part of the Lijiang areas' declaration as a UNESCO World Heritage Site. Wangu Pavilion means 'the pavilion of everlasting clarity'.",
+      "en": "Wangu Pavilion is located on Lion Hill, within the Old Town of Lijiang district, Yunnan, China. The wooden pavilion was reconstructed in 1997 as part of the Lijiang areas' declaration as a UNESCO World Heritage Site. Wangu Pavilion means 'the pavilion of everlasting clarity'.",
+      "zh": "Wangu Pavilion is located on Lion Hill, within the Old Town of Lijiang district, Yunnan, China. The wooden pavilion was reconstructed in 1997 as part of the Lijiang areas' declaration as a UNESCO World Heritage Site.  Wangu Pavilion means 'the pavilion of everlasting clarity'."
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.8738052,
+      "lng": 100.2302005
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Pagode",
+      "en": "Pagoda",
+      "zh": "宝塔"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Wangu_Pagoda_%2848369105057%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Wangu_Pavilion",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-zhiyun-temple-0667973",
+    "source": "generated",
+    "title": {
+      "en": "Zhiyun Temple",
+      "fr": "Zhiyun Temple",
+      "zh": "指云寺"
+    },
+    "summary": {
+      "fr": "Temple à Lijiang.",
+      "en": "Tourist attraction in lijiang County, Yunnan, China.",
+      "zh": "指云寺，藏名噶玛南杰林（藏語：ཀརྨ་རྣམ་རྒྱལ་གླིང），位于中国云南省丽江市玉龙县拉市镇，是丽江的噶玛噶举派五大寺之首。“指云”意为“指点云彩”。于清雍正五年（1727年）由罗僧建立。"
+    },
+    "longDescription": {
+      "fr": "指云寺，藏名噶玛南杰林（藏語：ཀརྨ་རྣམ་རྒྱལ་གླིང），位于中国云南省丽江市玉龙县拉市镇，是丽江的噶玛噶举派五大寺之首。“指云”意为“指点云彩”。于清雍正五年（1727年）由罗僧建立。咸丰、同治年间毁于乱世，光绪五年（1879年）完成重建。",
+      "en": "指云寺，藏名噶玛南杰林（藏語：ཀརྨ་རྣམ་རྒྱལ་གླིང），位于中国云南省丽江市玉龙县拉市镇，是丽江的噶玛噶举派五大寺之首。“指云”意为“指点云彩”。于清雍正五年（1727年）由罗僧建立。咸丰、同治年间毁于乱世，光绪五年（1879年）完成重建。",
+      "zh": "指云寺，藏名噶玛南杰林（藏語：ཀརྨ་རྣམ་རྒྱལ་གླིང），位于中国云南省丽江市玉龙县拉市镇，是丽江的噶玛噶举派五大寺之首。“指云”意为“指点云彩”。于清雍正五年（1727年）由罗僧建立。咸丰、同治年间毁于乱世，光绪五年（1879年）完成重建。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.8613924,
+      "lng": 100.1013179
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E6%8C%87%E4%BA%91%E5%AF%BA_%E5%A4%A7%E6%AE%BF_2026-06-22_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%8C%87%E4%BA%91%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-shuhe-5077673",
+    "source": "generated",
+    "title": {
+      "en": "Shuhe",
+      "fr": "Shuhe",
+      "zh": "束河古镇"
+    },
+    "summary": {
+      "fr": "Partie d'un site du patrimoine mondial à Lijiang.",
+      "en": "Part of a World Heritage site in Lijiang.",
+      "zh": "束河古镇位于云南省丽江市古城区城北，是纳西族在丽江最早的聚居地之一，也是茶马古道上保存完好的重要集镇。自明代以来，许多从事皮革加工和其他手工业的人云集束河，繁华热闹，束河古镇逐步成为茶马古道上的重镇和纳西文化交流中心。"
+    },
+    "longDescription": {
+      "fr": "束河古镇位于云南省丽江市古城区城北，是纳西族在丽江最早的聚居地之一，也是茶马古道上保存完好的重要集镇。自明代以来，许多从事皮革加工和其他手工业的人云集束河，繁华热闹，束河古镇逐步成为茶马古道上的重镇和纳西文化交流中心。束河是纳西族从农耕文明向商业文明过渡的活标本，拥有明代壁画、明代建筑大觉宫、清代建筑三圣宫等珍贵文物和建筑。为世界遗产丽江古城组成部分，被评为4A级景区。",
+      "en": "束河古镇位于云南省丽江市古城区城北，是纳西族在丽江最早的聚居地之一，也是茶马古道上保存完好的重要集镇。自明代以来，许多从事皮革加工和其他手工业的人云集束河，繁华热闹，束河古镇逐步成为茶马古道上的重镇和纳西文化交流中心。束河是纳西族从农耕文明向商业文明过渡的活标本，拥有明代壁画、明代建筑大觉宫、清代建筑三圣宫等珍贵文物和建筑。为世界遗产丽江古城组成部分，被评为4A级景区。",
+      "zh": "束河古镇位于云南省丽江市古城区城北，是纳西族在丽江最早的聚居地之一，也是茶马古道上保存完好的重要集镇。自明代以来，许多从事皮革加工和其他手工业的人云集束河，繁华热闹，束河古镇逐步成为茶马古道上的重镇和纳西文化交流中心。束河是纳西族从农耕文明向商业文明过渡的活标本，拥有明代壁画、明代建筑大觉宫、清代建筑三圣宫等珍贵文物和建筑。为世界遗产丽江古城组成部分，被评为4A级景区。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.923488,
+      "lng": 100.2039308
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/%E4%B8%BD%E6%B1%9F%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-mu-mansion-5086004",
+    "source": "generated",
+    "title": {
+      "en": "Mu Mansion",
+      "fr": "Palais des Mu",
+      "zh": "木府"
+    },
+    "summary": {
+      "fr": "Forteresse à Lijiang.",
+      "en": "Castle in Lijiang.",
+      "zh": "木府，位于云南省丽江市古城区大研街道光义街官院巷49号，地处丽江古城内，狮子山下。木府原为明代木氏土司府衙署，大部分建筑在清末毁于战乱，1999年恢复重建，并设立丽江古城博物院。现占地46亩，中轴线长369米。"
+    },
+    "longDescription": {
+      "fr": "木府，位于云南省丽江市古城区大研街道光义街官院巷49号，地处丽江古城内，狮子山下。木府原为明代木氏土司府衙署，大部分建筑在清末毁于战乱，1999年恢复重建，并设立丽江古城博物院。现占地46亩，中轴线长369米。2012年公布为第二批丽江市文物保护单位。",
+      "en": "木府，位于云南省丽江市古城区大研街道光义街官院巷49号，地处丽江古城内，狮子山下。木府原为明代木氏土司府衙署，大部分建筑在清末毁于战乱，1999年恢复重建，并设立丽江古城博物院。现占地46亩，中轴线长369米。2012年公布为第二批丽江市文物保护单位。",
+      "zh": "木府，位于云南省丽江市古城区大研街道光义街官院巷49号，地处丽江古城内，狮子山下。木府原为明代木氏土司府衙署，大部分建筑在清末毁于战乱，1999年恢复重建，并设立丽江古城博物院。现占地46亩，中轴线长369米。2012年公布为第二批丽江市文物保护单位。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.8729279,
+      "lng": 100.2322689
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Forteresse",
+      "en": "Castle",
+      "zh": "城堡"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mu_Mansion_entrance.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-dabaoji-palace-and-liuli-hall-1156507",
+    "source": "generated",
+    "title": {
+      "en": "Dabaoji Palace and Liuli Hall",
+      "fr": "Dabaoji Palace and Liuli Hall",
+      "zh": "大宝积宫与琉璃殿"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lijiang.",
+      "en": "Lijiang, formerly romanized as Likiang, is a prefecture-level city in the northwest of Yunnan Province, China.",
+      "zh": "丽江文物古迹"
+    },
+    "longDescription": {
+      "fr": "Lijiang, formerly romanized as Likiang, is a prefecture-level city in the northwest of Yunnan Province, China. It has an area of 21,219 square kilometres (8,193 sq mi) and had a population of 1,253,878 at the 2020 census whom 288,787 lived in the built-up area (metro) made of Gucheng District. By the end of 2024, the registered population of the city was 1,243,700. Lijiang is famous for its UNESCO Heritage Site, the Old Town of Lijiang, which contains a mixture of different historical architecture styles and a complex, ancient water-supply system.",
+      "en": "Lijiang, formerly romanized as Likiang, is a prefecture-level city in the northwest of Yunnan Province, China. It has an area of 21,219 square kilometres (8,193 sq mi) and had a population of 1,253,878 at the 2020 census whom 288,787 lived in the built-up area (metro) made of Gucheng District. By the end of 2024, the registered population of the city was 1,243,700. Lijiang is famous for its UNESCO Heritage Site, the Old Town of Lijiang, which contains a mixture of different historical architecture styles and a complex, ancient water-supply system.",
+      "zh": "Lijiang (Chinese: 丽江), formerly romanized as Likiang, is a prefecture-level city in the northwest of Yunnan Province, China. It has an area of 21,219 square kilometres (8,193 sq mi) and had a population of 1,253,878 at the 2020 census whom 288,787 lived in the built-up area (metro) made of Gucheng District. By the end…"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.95838,
+      "lng": 100.2155
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Black_Dragon_%E9%BB%91%E9%BE%99%E6%BD%AD_%285496141333%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Lijiang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-baima-longtan-temple-0602308",
+    "source": "generated",
+    "title": {
+      "en": "Baima Longtan Temple",
+      "fr": "Baima Longtan Temple",
+      "zh": "白马龙潭寺"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lijiang.",
+      "en": "Heritage site in Lijiang.",
+      "zh": "白马龙潭寺位于中国云南省丽江市古城区大研街道光义社区狮子山南端山脚下，是一座汉、藏结合的佛寺。"
+    },
+    "longDescription": {
+      "fr": "白马龙潭寺位于中国云南省丽江市古城区大研街道光义社区狮子山南端山脚下，是一座汉、藏结合的佛寺。",
+      "en": "白马龙潭寺位于中国云南省丽江市古城区大研街道光义社区狮子山南端山脚下，是一座汉、藏结合的佛寺。",
+      "zh": "白马龙潭寺位于中国云南省丽江市古城区大研街道光义社区狮子山南端山脚下，是一座汉、藏结合的佛寺。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.87054,
+      "lng": 100.22883
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Lijiang_baimalongtangsi.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%A9%AC%E9%BE%99%E6%BD%AD%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-longquan-sansheng-palace-9415019",
+    "source": "generated",
+    "title": {
+      "en": "Longquan Sansheng Palace",
+      "fr": "Longquan Sansheng Palace",
+      "zh": "龙泉三圣宫"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lijiang.",
+      "en": "Heritage site in Lijiang.",
+      "zh": "龙泉三圣宫，也称龙泉寺，位于中国云南省丽江市束河古镇西北九鼎龙潭岸边，是当地一处祭祀观音、龙王、孙膑的宗教场所。"
+    },
+    "longDescription": {
+      "fr": "龙泉三圣宫，也称龙泉寺，位于中国云南省丽江市束河古镇西北九鼎龙潭岸边，是当地一处祭祀观音、龙王、孙膑的宗教场所。",
+      "en": "龙泉三圣宫，也称龙泉寺，位于中国云南省丽江市束河古镇西北九鼎龙潭岸边，是当地一处祭祀观音、龙王、孙膑的宗教场所。",
+      "zh": "龙泉三圣宫，也称龙泉寺，位于中国云南省丽江市束河古镇西北九鼎龙潭岸边，是当地一处祭祀观音、龙王、孙膑的宗教场所。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.928027777,
+      "lng": 100.202633333
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Longquan_Temple_in_Shuhe_Town_10_2017-09.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B3%89%E4%B8%89%E5%9C%A3%E5%AE%AB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-fang-guoyu-9415015",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Fang Guoyu",
+      "fr": "Former Residence of Fang Guoyu",
+      "zh": "方国瑜故居"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lijiang.",
+      "en": "Heritage site in Lijiang.",
+      "zh": "方国瑜故居，位于中国云南省丽江市丽江古城内五一街文治巷，是中国当代著名历史学家方国瑜的故居。 故居分为上下两院，有通道石梯相连，每个院子又自成一个“三坊一照壁”格局，两院的东西主楼后界建有小花园。"
+    },
+    "longDescription": {
+      "fr": "方国瑜故居，位于中国云南省丽江市丽江古城内五一街文治巷，是中国当代著名历史学家方国瑜的故居。\n故居分为上下两院，有通道石梯相连，每个院子又自成一个“三坊一照壁”格局，两院的东西主楼后界建有小花园。两院中心大厅，立有方国瑜铜像。建筑风格融纳西民居和中原徽派建筑为一体，结构独特。",
+      "en": "方国瑜故居，位于中国云南省丽江市丽江古城内五一街文治巷，是中国当代著名历史学家方国瑜的故居。\n故居分为上下两院，有通道石梯相连，每个院子又自成一个“三坊一照壁”格局，两院的东西主楼后界建有小花园。两院中心大厅，立有方国瑜铜像。建筑风格融纳西民居和中原徽派建筑为一体，结构独特。",
+      "zh": "方国瑜故居，位于中国云南省丽江市丽江古城内五一街文治巷，是中国当代著名历史学家方国瑜的故居。\n故居分为上下两院，有通道石梯相连，每个院子又自成一个“三坊一照壁”格局，两院的东西主楼后界建有小花园。两院中心大厅，立有方国瑜铜像。建筑风格融纳西民居和中原徽派建筑为一体，结构独特。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.876358333,
+      "lng": 100.238827777
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Former_Residence_of_Fang_Guoyu_02_2017-09.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%96%B9%E5%9B%BD%E7%91%9C%E6%95%85%E5%B1%85",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-kegongfang-4594966",
+    "source": "generated",
+    "title": {
+      "en": "Kegongfang",
+      "fr": "Kegongfang",
+      "zh": "科贡坊"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Lijiang.",
+      "en": "Heritage site in Lijiang.",
+      "zh": "科贡坊，位于中国云南省丽江市古城区大研街道新华街黄山下段，新华街与新华街黄山下段交叉口西北50米，丽江古城中心四方街附近。"
+    },
+    "longDescription": {
+      "fr": "科贡坊，位于中国云南省丽江市古城区大研街道新华街黄山下段，新华街与新华街黄山下段交叉口西北50米，丽江古城中心四方街附近。",
+      "en": "科贡坊，位于中国云南省丽江市古城区大研街道新华街黄山下段，新华街与新华街黄山下段交叉口西北50米，丽江古城中心四方街附近。",
+      "zh": "科贡坊，位于中国云南省丽江市古城区大研街道新华街黄山下段，新华街与新华街黄山下段交叉口西北50米，丽江古城中心四方街附近。"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 26.87569,
+      "lng": 100.23247
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Lijiang-canales-l02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%A7%91%E8%B4%A1%E5%9D%8A",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-joseph-rock-9635061",
+    "source": "generated",
+    "title": {
+      "en": "Former residence of Joseph Rock",
+      "fr": "Former residence of Joseph Rock",
+      "zh": "洛克故居"
+    },
+    "summary": {
+      "fr": "Site touristique à Lijiang.",
+      "en": "Attraction in Lijiang.",
+      "zh": "丽江景点"
+    },
+    "citySlug": "lijiang",
+    "district": {
+      "fr": "Lijiang",
+      "en": "Lijiang",
+      "zh": "丽江"
+    },
+    "coordinates": {
+      "lat": 27.0150439,
+      "lng": 100.2126878
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 54,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Former%20Residence%20of%20Joseph%20Francis%20Charles%20Rock%20in%20Lijiang%2006%202017-09.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Former%20Residence%20of%20Joseph%20Francis%20Charles%20Rock%20in%20Lijiang%2006%202017-09.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

@@ -1,0 +1,1068 @@
+[
+  {
+    "slug": "gen-star-of-nanchang-3937693",
+    "source": "generated",
+    "title": {
+      "en": "Star of Nanchang",
+      "fr": "Étoile de Nanchang",
+      "zh": "南昌之星"
+    },
+    "summary": {
+      "fr": "L’Étoile de Nanchang est une grande roue s'élevant à 160 mètres au-dessus du sol, et de 153 mètres de diamètre, située dans la ville de Nanchang, la capitale de la province du Jiangxi.",
+      "en": "The Star of Nanchang is a 160-meter (525 ft)-tall Ferris wheel located in the eastern Chinese city of Nanchang, the capital of Jiangxi Province.",
+      "zh": "南昌之星（英語：Star of Nanchang），是位於中华人民共和国江西省南昌市的一个高160米的摩天轮。 南昌之星于2006年5月开始运营，建造耗费5700万元（人民币）。"
+    },
+    "longDescription": {
+      "fr": "L’Étoile de Nanchang est une grande roue s'élevant à 160 mètres au-dessus du sol, et de 153 mètres de diamètre, située dans la ville de Nanchang, la capitale de la province du Jiangxi.\nL’Étoile de Nanchang fut ouverte au public en mai 2006, sa construction ayant coûté 57 millions de yuans. Initialement la plus haute grande roue du monde en opération, elle fut dépassée par la Singapore Flyer le 1er mars 2008, cette dernière s'élevant à 165 mètres au-dessus du sol.\nL’Étoile de Nanchang possède 60 nacelles fermées et climatisées, chacune pouvant transporter jusqu'à 8 passagers, et donc une capacité…",
+      "en": "The Star of Nanchang is a 160-meter (525 ft)-tall Ferris wheel located in the eastern Chinese city of Nanchang, the capital of Jiangxi Province.\nThe Star of Nanchang opened for business in May 2006, having cost 57 million yuan (roughly $7.3 million) to build. Formerly the world's tallest Ferris wheel, it was succeeded by the 165-meter (541 ft)-tall Singapore Flyer which officially opened to the public on March 1, 2008.\nThe Star of Nanchang has 60 enclosed air-conditioned gondolas, each carrying up to 8 passengers, for a maximum…",
+      "zh": "南昌之星（英語：Star of Nanchang），是位於中华人民共和国江西省南昌市的一个高160米的摩天轮。\n南昌之星于2006年5月开始运营，建造耗费5700万元（人民币）。曾是全球最高的摩天轮，于2008年3月1日被高165米的新加坡摩天观景轮取代。\n南昌之星有60个封闭空调吊舱，每个吊舱可以容纳8人。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.6594029,
+      "lng": 115.8458347
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/StarOfNanchang20070718.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/%C3%89toile_de_Nanchang",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-pavilion-of-prince-teng-2592826",
+    "source": "generated",
+    "title": {
+      "en": "Pavilion of Prince Teng",
+      "fr": "Pavillon du Prince Teng",
+      "zh": "滕王阁"
+    },
+    "summary": {
+      "fr": "Le Pavillon du Prince Teng se situe sur la rive est de la rivière Gan dans la ville de Nanchang dans la province de Jiangxi en Chine.",
+      "en": "The Pavilion of Prince Teng is a building in the North West of the city of Nanchang, in Jiangxi province, China, on the east bank of the Gan River and is one of the Three Great Towers of southern China.",
+      "zh": "滕王阁，位于中国江西省南昌市西北部、赣江东岸，是中国江南三大名楼之一，另外两座分别为岳阳楼和黄鹤楼。是国家重点风景名胜区，以及国家5A级旅游景区。"
+    },
+    "longDescription": {
+      "fr": "Le Pavillon du Prince Teng se situe sur la rive est de la rivière Gan dans la ville de Nanchang dans la province de Jiangxi en Chine. L'édifice a été au fil du temps plusieurs fois détruit par des incendies puis reconstruit.",
+      "en": "The Pavilion of Prince Teng is a building in the North West of the city of Nanchang, in Jiangxi province, China, on the east bank of the Gan River and is one of the Three Great Towers of southern China. The other two are the Yueyang Tower and the Yellow Crane Pavilion. It has been destroyed and rebuilt many times over its history. The present building was rebuilt in 1989 on the original site.",
+      "zh": "滕王阁，位于中国江西省南昌市西北部、赣江东岸，是中国江南三大名楼之一，另外两座分别为岳阳楼和黄鹤楼。是国家重点风景名胜区，以及国家5A级旅游景区。历史上滕王阁屡遭毁坏与重建，现存建筑于1989年在原址上重建，现代重建方案基于建筑师梁思成的草图，如今已成为南昌市的地标。全楼共九层，其主要建筑结构采用宋代木构风格，展现了滕王阁的宏伟气势。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.6844275,
+      "lng": 115.8751811
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site touristique",
+      "en": "Attraction",
+      "zh": "景点"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Pavilion_of_Prince_Teng_3.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Pavillon_du_Prince_Teng",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-wanshou-palace-6850103",
+    "source": "generated",
+    "title": {
+      "en": "Wanshou Palace",
+      "fr": "Wanshou Palace",
+      "zh": "南昌萬壽宮"
+    },
+    "summary": {
+      "fr": "Lieu de culte à Nanchang.",
+      "en": "Wanshou Temple is a Taoist temple in Nanchang City, Jiangxi Province, China.",
+      "zh": "南昌萬壽宮，又称妙濟萬壽宮，俗稱「鐵柱宮」，中國知名道教廟宇。坐落於江西省南昌廣潤門內側的翠花街上。"
+    },
+    "longDescription": {
+      "fr": "Wanshou Temple is a Taoist temple in Nanchang City, Jiangxi Province, China.",
+      "en": "Wanshou Temple is a Taoist temple in Nanchang City, Jiangxi Province, China.",
+      "zh": "南昌萬壽宮，又称妙濟萬壽宮，俗稱「鐵柱宮」，中國知名道教廟宇。坐落於江西省南昌廣潤門內側的翠花街上。該地段是今日南昌生意繁榮的商城之一，舊時宮殿在文革時期被焚毀，鑒於萬壽宮的歷史文化意義，萬壽宮於2000年重建在城西南的象湖畔。宮內模樣大抵按照萬壽宮在文革被毀之前的式樣復建。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.596342,
+      "lng": 115.99144
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Lieu de culte",
+      "en": "Place of worship",
+      "zh": "宗教场所"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gate_of_Wanshou_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Wanshou_Temple_(Jiangxi)",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-nanchang-zhidao-church-0908067",
+    "source": "generated",
+    "title": {
+      "en": "Nanchang Zhidao Church",
+      "fr": "Nanchang Zhidao Church",
+      "zh": "南昌志道堂"
+    },
+    "summary": {
+      "fr": "Église à Nanchang.",
+      "en": "Church in Nanchang.",
+      "zh": "南昌志道堂是江西省南昌市主要的基督教堂之一，位于该市民德路112号，前后临湖，东边是八一公园。 志道堂是卫理公会的南赣教区在南昌开辟的四所教堂（清钟堂、新民堂、志道堂、德胜堂）之一，建于1933年，为西方建筑风格。"
+    },
+    "longDescription": {
+      "fr": "Nanchang Zhidao Church (Chinese: 南昌志道堂; pinyin: Nánchāng Zhìdàotáng; lit. 'Nanchang determine (to follow the God's) Words'), shortly Zhidao Church or Zhidao Tang, is one of the main Christian churches in Nanchang City, and the mother church of the Jiangxi Provincial Bible School. It is located at No. 112 Minde Road.",
+      "en": "Nanchang Zhidao Church (Chinese: 南昌志道堂; pinyin: Nánchāng Zhìdàotáng; lit. 'Nanchang determine (to follow the God's) Words'), shortly Zhidao Church or Zhidao Tang, is one of the main Christian churches in Nanchang City, and the mother church of the Jiangxi Provincial Bible School. It is located at No. 112 Minde Road.",
+      "zh": "南昌志道堂是江西省南昌市主要的基督教堂之一，位于该市民德路112号，前后临湖，东边是八一公园。 \n志道堂是卫理公会的南赣教区在南昌开辟的四所教堂（清钟堂、新民堂、志道堂、德胜堂）之一，建于1933年，为西方建筑风格。 \n1958年，南昌全市基督徒集中在应天寺举行联合礼拜，志道堂献给国家，由南昌市工艺美术厂使用。1982年12月25日圣诞节，志道堂举行了复堂典礼，成为南昌第一个恢复开放的基督教堂。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.683377,
+      "lng": 115.890913
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Église",
+      "en": "Church",
+      "zh": "教堂"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 63,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nanchang_Zhidao_Church_%282025-12-06%29_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Nanchang_Zhidao_Church",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jiangxi-sheng-bo-wu-guan-4761016",
+    "source": "generated",
+    "title": {
+      "en": "Jiangxi Sheng bo wu guan",
+      "fr": "Jiangxi Sheng bo wu guan",
+      "zh": "江西省博物馆"
+    },
+    "summary": {
+      "fr": "Musée à Nanchang.",
+      "en": "Museum in Nanchang.",
+      "zh": "江西省博物馆位于中华人民共和国江西省南昌市红谷滩区赣江北大道698号，是一个大型综合性博物馆，现为中国国家一级博物馆、江西省第一批古籍重点保护单位。"
+    },
+    "longDescription": {
+      "fr": "江西省博物馆位于中华人民共和国江西省南昌市红谷滩区赣江北大道698号，是一个大型综合性博物馆，现为中国国家一级博物馆、江西省第一批古籍重点保护单位。",
+      "en": "江西省博物馆位于中华人民共和国江西省南昌市红谷滩区赣江北大道698号，是一个大型综合性博物馆，现为中国国家一级博物馆、江西省第一批古籍重点保护单位。",
+      "zh": "江西省博物馆位于中华人民共和国江西省南昌市红谷滩区赣江北大道698号，是一个大型综合性博物馆，现为中国国家一级博物馆、江西省第一批古籍重点保护单位。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.6804323,
+      "lng": 115.8752217
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jiangxi%20Sheng%20Bowuguan%2020120627-01.jpg?width=1280",
+    "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Jiangxi%20Sheng%20Bowuguan%2020120627-01.jpg",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-badashanren-memorial-hall-4501640",
+    "source": "generated",
+    "title": {
+      "en": "Badashanren Memorial Hall",
+      "fr": "Badashanren Memorial Hall",
+      "zh": "八大山人纪念馆"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Nanchang.",
+      "en": "Heritage site in Nanchang.",
+      "zh": "八大山人纪念馆，原青雲譜道觀（青云圃），位于中华人民共和国江西省南昌市青云谱区的梅湖景区（青云谱路259号），是一处纪念明末清初著名画家八大山人（朱耷）的博物馆。"
+    },
+    "longDescription": {
+      "fr": "八大山人纪念馆，原青雲譜道觀（青云圃），位于中华人民共和国江西省南昌市青云谱区的梅湖景区（青云谱路259号），是一处纪念明末清初著名画家八大山人（朱耷）的博物馆。青云谱是一座具有二千五百年历史的道院，具有典型的江南园林风格，八大山人曾隐居于此。1957年被列为省级文物保护单位，2006年列为全国重点文物保护单位。",
+      "en": "八大山人纪念馆，原青雲譜道觀（青云圃），位于中华人民共和国江西省南昌市青云谱区的梅湖景区（青云谱路259号），是一处纪念明末清初著名画家八大山人（朱耷）的博物馆。青云谱是一座具有二千五百年历史的道院，具有典型的江南园林风格，八大山人曾隐居于此。1957年被列为省级文物保护单位，2006年列为全国重点文物保护单位。",
+      "zh": "八大山人纪念馆，原青雲譜道觀（青云圃），位于中华人民共和国江西省南昌市青云谱区的梅湖景区（青云谱路259号），是一处纪念明末清初著名画家八大山人（朱耷）的博物馆。青云谱是一座具有二千五百年历史的道院，具有典型的江南园林风格，八大山人曾隐居于此。1957年被列为省级文物保护单位，2006年列为全国重点文物保护单位。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.6076741,
+      "lng": 115.9119374
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Nanchang_Qingyunpu_20120608-07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%A4%A7%E5%B1%B1%E4%BA%BA%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-monument-to-the-august-1st-nanchang-uprising-9591963",
+    "source": "generated",
+    "title": {
+      "en": "Monument to the August 1st Nanchang Uprising",
+      "fr": "Monument to the August 1st Nanchang Uprising",
+      "zh": "八一南昌起义纪念塔"
+    },
+    "summary": {
+      "fr": "Monument à Nanchang.",
+      "en": "Monument in Nanchang.",
+      "zh": "八一南昌起义纪念塔位于江西省南昌市中心的八一广场南部（西湖区丁公路街道八一大道社区），为八一广场的标志性建筑。"
+    },
+    "longDescription": {
+      "fr": "八一南昌起义纪念塔位于江西省南昌市中心的八一广场南部（西湖区丁公路街道八一大道社区），为八一广场的标志性建筑。\n1957年八一起义三十周年时，江西省政府正式立项建八一起义纪念塔，塔址定在老福山广场，并举行了纪念塔奠基典礼。但因三年自然灾害而未能开建。1976年为纪念八一起义五十周年，江西省再次将建塔提上议事日程，采纳江西省建筑综合设计院的沃祖全等人设计的“塔和旗枪”方案，又因建在老福山广场会影响交通，而将地址改在人民广场。",
+      "en": "八一南昌起义纪念塔位于江西省南昌市中心的八一广场南部（西湖区丁公路街道八一大道社区），为八一广场的标志性建筑。\n1957年八一起义三十周年时，江西省政府正式立项建八一起义纪念塔，塔址定在老福山广场，并举行了纪念塔奠基典礼。但因三年自然灾害而未能开建。1976年为纪念八一起义五十周年，江西省再次将建塔提上议事日程，采纳江西省建筑综合设计院的沃祖全等人设计的“塔和旗枪”方案，又因建在老福山广场会影响交通，而将地址改在人民广场。",
+      "zh": "八一南昌起义纪念塔位于江西省南昌市中心的八一广场南部（西湖区丁公路街道八一大道社区），为八一广场的标志性建筑。\n1957年八一起义三十周年时，江西省政府正式立项建八一起义纪念塔，塔址定在老福山广场，并举行了纪念塔奠基典礼。但因三年自然灾害而未能开建。1976年为纪念八一起义五十周年，江西省再次将建塔提上议事日程，采纳江西省建筑综合设计院的沃祖全等人设计的“塔和旗枪”方案，又因建在老福山广场会影响交通，而将地址改在人民广场。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.6760122,
+      "lng": 115.8997408
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Monument",
+      "en": "Monument",
+      "zh": "纪念碑"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/2024_Nanchang_Bayi_Square.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%85%AB%E4%B8%80%E5%8D%97%E6%98%8C%E8%B5%B7%E4%B9%89%E7%BA%AA%E5%BF%B5%E5%A1%94",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-nanchang-ba-yi-qi-yi-ji-nian-guan-1998134",
+    "source": "generated",
+    "title": {
+      "en": "Nanchang ba yi qi yi ji nian guan",
+      "fr": "Ancien quartier général du soulèvement de Nanchang",
+      "zh": "南昌八一起义纪念馆"
+    },
+    "summary": {
+      "fr": "Bâtiment à Nanchang.",
+      "en": "Building in Nanchang.",
+      "zh": "南昌八一起义纪念馆位于中国江西省南昌市西湖区广润门街道中山路380号，是以八一起义指挥部旧址（总指挥部旧址）为基础成立的纪念馆，成立于1956年，1959年10月1日正式开馆，先后被授予“国家一级博物馆”、“国家AAAA…"
+    },
+    "longDescription": {
+      "fr": "南昌八一起义纪念馆位于中国江西省南昌市西湖区广润门街道中山路380号，是以八一起义指挥部旧址（总指挥部旧址）为基础成立的纪念馆，成立于1956年，1959年10月1日正式开馆，先后被授予“国家一级博物馆”、“国家AAAA级旅游景区”等称号。1961年，「八一起义指挥部旧址」（包括总指挥部旧址、贺龙指挥部旧址、叶挺指挥部旧址、朱德军官教育团旧址和朱德旧居）被列为第一批全国重点文物保护单位。\n总指挥部旧址原为江西大旅社，紧邻南昌万寿宫，始建于1923年，为五层砖木结构灰色楼房，面阔26米，进深42米，高23.5米，平面呈“回”字形，中间为天井，共有房间96间。占地面积约1200平方米，建筑面积约4800平方米。",
+      "en": "南昌八一起义纪念馆位于中国江西省南昌市西湖区广润门街道中山路380号，是以八一起义指挥部旧址（总指挥部旧址）为基础成立的纪念馆，成立于1956年，1959年10月1日正式开馆，先后被授予“国家一级博物馆”、“国家AAAA级旅游景区”等称号。1961年，「八一起义指挥部旧址」（包括总指挥部旧址、贺龙指挥部旧址、叶挺指挥部旧址、朱德军官教育团旧址和朱德旧居）被列为第一批全国重点文物保护单位。\n总指挥部旧址原为江西大旅社，紧邻南昌万寿宫，始建于1923年，为五层砖木结构灰色楼房，面阔26米，进深42米，高23.5米，平面呈“回”字形，中间为天井，共有房间96间。占地面积约1200平方米，建筑面积约4800平方米。",
+      "zh": "南昌八一起义纪念馆位于中国江西省南昌市西湖区广润门街道中山路380号，是以八一起义指挥部旧址（总指挥部旧址）为基础成立的纪念馆，成立于1956年，1959年10月1日正式开馆，先后被授予“国家一级博物馆”、“国家AAAA级旅游景区”等称号。1961年，「八一起义指挥部旧址」（包括总指挥部旧址、贺龙指挥部旧址、叶挺指挥部旧址、朱德军官教育团旧址和朱德旧居）被列为第一批全国重点文物保护单位。\n总指挥部旧址原为江西大旅社，紧邻南昌万寿宫，始建于1923年，为五层砖木结构灰色楼房，面阔26米，进深42米，高23.5米，平面呈“回”字形，中间为天井，共有房间96间。占地面积约1200平方米，建筑面积约4800平方米。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.6780454,
+      "lng": 115.8846201
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 58,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Nanchang_Bayi_Qiyi_Jinianguan_20120712-03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8C%E5%85%AB%E4%B8%80%E8%B5%B7%E4%B9%89%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-youmin-temple-6854642",
+    "source": "generated",
+    "title": {
+      "en": "Youmin Temple",
+      "fr": "Youmin Temple",
+      "zh": "佑民寺"
+    },
+    "summary": {
+      "fr": "Bâtiment du Jiangxi, à Nanchang.",
+      "en": "Building in Nanchang, China.",
+      "zh": "佑民寺是江西省南昌市的一處佛寺。其位於八一公園的北面，東湖的東岸。全寺始建於南朝梁天監年間（公元503年），先後重建七次，多次易名。"
+    },
+    "longDescription": {
+      "fr": "佑民寺是江西省南昌市的一處佛寺。其位於八一公園的北面，東湖的東岸。全寺始建於南朝梁天監年間（公元503年），先後重建七次，多次易名。",
+      "en": "佑民寺是江西省南昌市的一處佛寺。其位於八一公園的北面，東湖的東岸。全寺始建於南朝梁天監年間（公元503年），先後重建七次，多次易名。",
+      "zh": "佑民寺是江西省南昌市的一處佛寺。其位於八一公園的北面，東湖的東岸。全寺始建於南朝梁天監年間（公元503年），先後重建七次，多次易名。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.6858,
+      "lng": 115.892
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gate_of_Youmin_Temple.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BD%91%E6%B0%91%E5%AF%BA",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-and-labor-workshop-of-deng-xiao-8928969",
+    "source": "generated",
+    "title": {
+      "en": "Former residence and labor workshop of Deng Xiaoping in Nanchang",
+      "fr": "Former residence and labor workshop of Deng Xiaoping in Nanchang",
+      "zh": "邓小平旧居与劳动车间"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Nanchang.",
+      "en": "Heritage building complex in Xinjian, Nanchang, Jiangxi.",
+      "zh": "邓小平旧居与劳动车间位于中国江西省南昌市新建区望城镇省庄村，包括“小平楼”、“邓小平小道”、“小平车间”及“小平广场”4处，2000年被列为江西省文物保护单位，2013年被列为第七批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "邓小平旧居与劳动车间位于中国江西省南昌市新建区望城镇省庄村，包括“小平楼”、“邓小平小道”、“小平车间”及“小平广场”4处，2000年被列为江西省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n1969年10月，文化大革命期间，作为仅次于原国家主席刘少奇的“党内第二号走资本主义当权派”的邓小平和夫人卓琳被下放到江西南昌，在新建县拖拉机修配厂参加劳动，住在南昌步兵学校将军楼（现南昌陆军学院一号楼）。1973年2月，邓小平恢复工作，离开了工作生活3年零4个月的新建县。\n邓小平旧居与劳动车间之间的小道被称为“小平小道”。",
+      "en": "邓小平旧居与劳动车间位于中国江西省南昌市新建区望城镇省庄村，包括“小平楼”、“邓小平小道”、“小平车间”及“小平广场”4处，2000年被列为江西省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n1969年10月，文化大革命期间，作为仅次于原国家主席刘少奇的“党内第二号走资本主义当权派”的邓小平和夫人卓琳被下放到江西南昌，在新建县拖拉机修配厂参加劳动，住在南昌步兵学校将军楼（现南昌陆军学院一号楼）。1973年2月，邓小平恢复工作，离开了工作生活3年零4个月的新建县。\n邓小平旧居与劳动车间之间的小道被称为“小平小道”。",
+      "zh": "邓小平旧居与劳动车间位于中国江西省南昌市新建区望城镇省庄村，包括“小平楼”、“邓小平小道”、“小平车间”及“小平广场”4处，2000年被列为江西省文物保护单位，2013年被列为第七批全国重点文物保护单位。\n1969年10月，文化大革命期间，作为仅次于原国家主席刘少奇的“党内第二号走资本主义当权派”的邓小平和夫人卓琳被下放到江西南昌，在新建县拖拉机修配厂参加劳动，住在南昌步兵学校将军楼（现南昌陆军学院一号楼）。1973年2月，邓小平恢复工作，离开了工作生活3年零4个月的新建县。\n邓小平旧居与劳动车间之间的小道被称为“小平小道”。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.67447,
+      "lng": 115.79185
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Nanchang_Xinjian_Deng_Xiaoping_Jiuju_yu_Laodong_Chejian_2018.06.09_14-57-31.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%82%93%E5%B0%8F%E5%B9%B3%E6%97%A7%E5%B1%85%E4%B8%8E%E5%8A%B3%E5%8A%A8%E8%BD%A6%E9%97%B4",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-cpc-central-committee-s-southeast-3309271",
+    "source": "generated",
+    "title": {
+      "en": "Former Site of CPC Central Committee's Southeastern Bureau",
+      "fr": "Former Site of CPC Central Committee's Southeastern Bureau",
+      "zh": "中共中央东南分局旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Nanchang.",
+      "en": "Heritage site in Nanchang.",
+      "zh": "中共中央东南分局旧址位于中国江西省南昌市西湖区东书院街21号，距南昌新四军军部旧址约100米。2018年被列为第六批江西省文物保护单位，2019年被列为第八批全国重点文物保护单位。"
+    },
+    "longDescription": {
+      "fr": "中共中央东南分局旧址位于中国江西省南昌市西湖区东书院街21号，距南昌新四军军部旧址约100米。2018年被列为第六批江西省文物保护单位，2019年被列为第八批全国重点文物保护单位。\n1937年12月14日，中共中央政治局会议决定成立中共中央东南分局，隶属于长江局，受中共中央和长江局双重领导，负责领导东南地区的全面工作。1938年1月6日东南分局在南昌成立，对外称新四军驻赣办事处。",
+      "en": "中共中央东南分局旧址位于中国江西省南昌市西湖区东书院街21号，距南昌新四军军部旧址约100米。2018年被列为第六批江西省文物保护单位，2019年被列为第八批全国重点文物保护单位。\n1937年12月14日，中共中央政治局会议决定成立中共中央东南分局，隶属于长江局，受中共中央和长江局双重领导，负责领导东南地区的全面工作。1938年1月6日东南分局在南昌成立，对外称新四军驻赣办事处。",
+      "zh": "中共中央东南分局旧址位于中国江西省南昌市西湖区东书院街21号，距南昌新四军军部旧址约100米。2018年被列为第六批江西省文物保护单位，2019年被列为第八批全国重点文物保护单位。\n1937年12月14日，中共中央政治局会议决定成立中共中央东南分局，隶属于长江局，受中共中央和长江局双重领导，负责领导东南地区的全面工作。1938年1月6日东南分局在南昌成立，对外称新四军驻赣办事处。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.66905,
+      "lng": 115.89224
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Zhonggong_Zhongyang_Dongnan_Fenju_Jiuzhi_2021.07.03_09-35-03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E4%B8%9C%E5%8D%97%E5%88%86%E5%B1%80%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-headquarters-of-the-new-fourth-army-0908069",
+    "source": "generated",
+    "title": {
+      "en": "Former Headquarters of the New Fourth Army",
+      "fr": "Former Headquarters of the New Fourth Army",
+      "zh": "南昌新四军军部旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Nanchang.",
+      "en": "Heritage site in Nanchang.",
+      "zh": "南昌新四军军部旧址位于中国江西省南昌市西湖区友竹路，2006年被列为第六批全国重点文物保护单位。 1937年10月，南方八省的红军和游击队整编为国民革命军陆军新编第四军，或称“国民革命军新编第四军”，简称新四军。"
+    },
+    "longDescription": {
+      "fr": "南昌新四军军部旧址位于中国江西省南昌市西湖区友竹路，2006年被列为第六批全国重点文物保护单位。\n1937年10月，南方八省的红军和游击队整编为国民革命军陆军新编第四军，或称“国民革命军新编第四军”，简称新四军。1937年12月25日在湖北汉口建立军部（汉口新四军军部旧址），1938年1月6日移驻南昌，2月开始在安徽歙县岩寺镇集结部队（南方八省红军游击队集中地旧址），4月4日军部离开南昌，5月军部移至南陵县土塘村，7月进驻云岭地区（泾县新四军军部旧址）。\n南昌新四军军部旧址原为张勋的公馆，建于1915年。",
+      "en": "南昌新四军军部旧址位于中国江西省南昌市西湖区友竹路，2006年被列为第六批全国重点文物保护单位。\n1937年10月，南方八省的红军和游击队整编为国民革命军陆军新编第四军，或称“国民革命军新编第四军”，简称新四军。1937年12月25日在湖北汉口建立军部（汉口新四军军部旧址），1938年1月6日移驻南昌，2月开始在安徽歙县岩寺镇集结部队（南方八省红军游击队集中地旧址），4月4日军部离开南昌，5月军部移至南陵县土塘村，7月进驻云岭地区（泾县新四军军部旧址）。\n南昌新四军军部旧址原为张勋的公馆，建于1915年。",
+      "zh": "南昌新四军军部旧址位于中国江西省南昌市西湖区友竹路，2006年被列为第六批全国重点文物保护单位。\n1937年10月，南方八省的红军和游击队整编为国民革命军陆军新编第四军，或称“国民革命军新编第四军”，简称新四军。1937年12月25日在湖北汉口建立军部（汉口新四军军部旧址），1938年1月6日移驻南昌，2月开始在安徽歙县岩寺镇集结部队（南方八省红军游击队集中地旧址），4月4日军部离开南昌，5月军部移至南陵县土塘村，7月进驻云岭地区（泾县新四军军部旧址）。\n南昌新四军军部旧址原为张勋的公馆，建于1915年。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.67055556,
+      "lng": 115.89083333
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nanchang_Xinsijun_Junbu_Jiuzhi_20120608-02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8C%E6%96%B0%E5%9B%9B%E5%86%9B%E5%86%9B%E9%83%A8%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-site-of-he-long-s-headquarters-of-nanchang-upris-0908091",
+    "source": "generated",
+    "title": {
+      "en": "Site of He Long's Headquarters of Nanchang Uprising",
+      "fr": "Site of He Long's Headquarters of Nanchang Uprising",
+      "zh": "南昌起义贺龙指挥部旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Nanchang.",
+      "en": "Heritage site in Nanchang.",
+      "zh": "南昌起义贺龙指挥部旧址位于中国江西省南昌市东湖区滕王阁街道子固路85号。"
+    },
+    "longDescription": {
+      "fr": "南昌起义贺龙指挥部旧址位于中国江西省南昌市东湖区滕王阁街道子固路85号。",
+      "en": "南昌起义贺龙指挥部旧址位于中国江西省南昌市东湖区滕王阁街道子固路85号。",
+      "zh": "南昌起义贺龙指挥部旧址位于中国江西省南昌市东湖区滕王阁街道子固路85号。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.68296,
+      "lng": 115.88039
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Nanchang_He_Long_Zhihuibu_Jiuzhi_20120627-01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%98%8C%E8%B5%B7%E4%B9%89%E8%B4%BA%E9%BE%99%E6%8C%87%E6%8C%A5%E9%83%A8%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-site-of-officers-educational-regiment-est-1094018",
+    "source": "generated",
+    "title": {
+      "en": "Former Site of Officers Educational Regiment Established by Zhu De",
+      "fr": "Former Site of Officers Educational Regiment Established by Zhu De",
+      "zh": "朱德军官教育团旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Nanchang.",
+      "en": "Heritage site in Nanchang.",
+      "zh": "朱德军官教育团旧址位于中国江西省南昌市东湖区八一大道376号，是朱德创办的国民革命军第三军军官教育团旧址，1982年归入第一批全国重点文物保护单位“八一”起义指挥部旧址，现为南昌市博物馆展区之一。"
+    },
+    "longDescription": {
+      "fr": "朱德军官教育团旧址位于中国江西省南昌市东湖区八一大道376号，是朱德创办的国民革命军第三军军官教育团旧址，1982年归入第一批全国重点文物保护单位“八一”起义指挥部旧址，现为南昌市博物馆展区之一。\n旧址范围包括今南昌市警备区及南昌大学第二附属医院，占地数十亩，原为清末陆军小学堂所在地，后改为江西陆军“讲武堂”。前后三进共四五十间房，另有礼堂及操场。1927年初，朱德受命创办国民革命军第三军军官教育团，并自任团长之职，由陈奇涵任教育长。",
+      "en": "朱德军官教育团旧址位于中国江西省南昌市东湖区八一大道376号，是朱德创办的国民革命军第三军军官教育团旧址，1982年归入第一批全国重点文物保护单位“八一”起义指挥部旧址，现为南昌市博物馆展区之一。\n旧址范围包括今南昌市警备区及南昌大学第二附属医院，占地数十亩，原为清末陆军小学堂所在地，后改为江西陆军“讲武堂”。前后三进共四五十间房，另有礼堂及操场。1927年初，朱德受命创办国民革命军第三军军官教育团，并自任团长之职，由陈奇涵任教育长。",
+      "zh": "朱德军官教育团旧址位于中国江西省南昌市东湖区八一大道376号，是朱德创办的国民革命军第三军军官教育团旧址，1982年归入第一批全国重点文物保护单位“八一”起义指挥部旧址，现为南昌市博物馆展区之一。\n旧址范围包括今南昌市警备区及南昌大学第二附属医院，占地数十亩，原为清末陆军小学堂所在地，后改为江西陆军“讲武堂”。前后三进共四五十间房，另有礼堂及操场。1927年初，朱德受命创办国民革命军第三军军官教育团，并自任团长之职，由陈奇涵任教育长。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.68653,
+      "lng": 115.89621
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nanchang_Zhu_De_Junguan_Jiaoyutuan_Jiuzhi_20120712-01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%BE%B7%E5%86%9B%E5%AE%98%E6%95%99%E8%82%B2%E5%9B%A2%E6%97%A7%E5%9D%80",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-former-residence-of-zhu-de-5933000",
+    "source": "generated",
+    "title": {
+      "en": "Former Residence of Zhu De",
+      "fr": "Former Residence of Zhu De",
+      "zh": "朱德旧址"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Nanchang.",
+      "en": "Heritage site in Nanchang.",
+      "zh": "花园角二号位于中国江西省南昌市东湖区花园角，在八一公园至军官教育团旧址之间，是“八一”南昌起义时朱德的旧居。 建筑为砖木结构两层楼房，有前后两进，面积436.92平方米。"
+    },
+    "longDescription": {
+      "fr": "花园角二号位于中国江西省南昌市东湖区花园角，在八一公园至军官教育团旧址之间，是“八一”南昌起义时朱德的旧居。\n建筑为砖木结构两层楼房，有前后两进，面积436.92平方米。1927年春，朱德在南昌创办军灾民教育团并担任南昌公安局局长时租下了这所住宅。四·一二事件后，朱德被迫离开南昌。",
+      "en": "花园角二号位于中国江西省南昌市东湖区花园角，在八一公园至军官教育团旧址之间，是“八一”南昌起义时朱德的旧居。\n建筑为砖木结构两层楼房，有前后两进，面积436.92平方米。1927年春，朱德在南昌创办军灾民教育团并担任南昌公安局局长时租下了这所住宅。四·一二事件后，朱德被迫离开南昌。",
+      "zh": "花园角二号位于中国江西省南昌市东湖区花园角，在八一公园至军官教育团旧址之间，是“八一”南昌起义时朱德的旧居。\n建筑为砖木结构两层楼房，有前后两进，面积436.92平方米。1927年春，朱德在南昌创办军灾民教育团并担任南昌公安局局长时租下了这所住宅。四·一二事件后，朱德被迫离开南昌。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.68531,
+      "lng": 115.89466
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Nanchang_Zhu_De_Jiuju_20120618-06.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E8%8A%B1%E5%9C%92%E8%A7%92%E4%BA%8C%E8%99%9F",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-huang-qiuyuan-memorial-1178116",
+    "source": "generated",
+    "title": {
+      "en": "Huang Qiuyuan Memorial",
+      "fr": "Huang Qiuyuan Memorial",
+      "zh": "黄秋园纪念馆"
+    },
+    "summary": {
+      "fr": "Musée à Nanchang.",
+      "en": "Museum in Nanchang.",
+      "zh": "黄秋园纪念馆位于中国江西省南昌市西湖区系马桩街小桃园巷21号，是现代著名画家黄秋园晚年的居所，是一座三层砖房，建筑面积面积420平方米。"
+    },
+    "longDescription": {
+      "fr": "黄秋园纪念馆位于中国江西省南昌市西湖区系马桩街小桃园巷21号，是现代著名画家黄秋园晚年的居所，是一座三层砖房，建筑面积面积420平方米。",
+      "en": "黄秋园纪念馆位于中国江西省南昌市西湖区系马桩街小桃园巷21号，是现代著名画家黄秋园晚年的居所，是一座三层砖房，建筑面积面积420平方米。",
+      "zh": "黄秋园纪念馆位于中国江西省南昌市西湖区系马桩街小桃园巷21号，是现代著名画家黄秋园晚年的居所，是一座三层砖房，建筑面积面积420平方米。"
+    },
+    "citySlug": "nanchang",
+    "district": {
+      "fr": "Nanchang",
+      "en": "Nanchang",
+      "zh": "南昌"
+    },
+    "coordinates": {
+      "lat": 28.67416667,
+      "lng": 115.895
+    },
+    "category": "museum",
+    "subCategory": {
+      "fr": "Musée",
+      "en": "Museum",
+      "zh": "博物馆"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "indoor",
+    "weatherSensitivity": "none",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": true,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Nanchang_Huang_Qiuyuan_Jinianguan_20120723-01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E9%BB%84%E7%A7%8B%E5%9B%AD%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

@@ -23,6 +23,7 @@ interface WdSnakValue {
 
 interface WdEntityRaw {
   labels?: Record<string, { value: string }>;
+  descriptions?: Record<string, { value: string }>;
   claims?: Record<string, WdSnakValue[]>;
   sitelinks?: Record<string, { title: string }>;
 }
@@ -37,8 +38,7 @@ function readInstanceOf(claims: Record<string, WdSnakValue[]>): string[] {
   const ids: string[] = [];
   for (const snak of p31) {
     const value = snak.mainsnak?.datavalue?.value as
-      | { id?: string }
-      | undefined;
+      { id?: string } | undefined;
     if (value?.id) ids.push(value.id);
   }
   return ids;
@@ -67,7 +67,7 @@ async function fetchBatch(ids: string[]): Promise<WikidataEntity[]> {
   const params = new URLSearchParams({
     action: "wbgetentities",
     ids: ids.join("|"),
-    props: "labels|claims|sitelinks",
+    props: "labels|descriptions|claims|sitelinks",
     languages: "fr|en|zh",
     sitefilter: "enwiki|frwiki|zhwiki",
     format: "json",
@@ -91,8 +91,18 @@ async function fetchBatch(ids: string[]): Promise<WikidataEntity[]> {
     }
     if (!res.ok) throw new Error(`Wikidata HTTP ${res.status}`);
     const parsed = (await res.json()) as WbGetEntitiesResponse & {
-      error?: { code?: string };
+      error?: { code?: string; id?: string; info?: string };
     };
+    // Un identifiant inexistant (tag OSM perime) fait echouer tout le lot :
+    // on le retire et on relance avec les autres.
+    if (parsed.error?.code === "no-such-entity") {
+      const bad =
+        parsed.error.id ?? parsed.error.info?.match(/Q\d+/)?.[0] ?? null;
+      const rest = bad ? ids.filter((id) => id !== bad) : [];
+      return rest.length > 0 && rest.length < ids.length
+        ? fetchBatch(rest)
+        : [];
+    }
     // Erreur applicative (HTTP 200 mais corps d'erreur) : on retente.
     if (parsed.error || !parsed.entities) {
       await sleep(1500 * 2 ** attempt);
@@ -112,6 +122,11 @@ async function fetchBatch(ids: string[]): Promise<WikidataEntity[]> {
       const label = raw.labels?.[lang]?.value;
       if (label) labels[lang] = label;
     }
+    const descriptions: WikidataEntity["labels"] = {};
+    for (const lang of ["fr", "en", "zh"] as const) {
+      const text = raw.descriptions?.[lang]?.value;
+      if (text) descriptions[lang] = text;
+    }
     const sitelinks: WikidataEntity["sitelinks"] = {};
     for (const wiki of ["enwiki", "frwiki", "zhwiki"] as const) {
       const title = raw.sitelinks?.[wiki]?.title;
@@ -120,6 +135,7 @@ async function fetchBatch(ids: string[]): Promise<WikidataEntity[]> {
     out.push({
       id,
       labels,
+      descriptions,
       imageFile: readImageFile(claims),
       instanceOf: readInstanceOf(claims),
       sitelinks,

@@ -1,0 +1,335 @@
+[
+  {
+    "slug": "gen-moon-hill-4118179",
+    "source": "generated",
+    "title": {
+      "en": "Moon Hill",
+      "fr": "Colline de la lune",
+      "zh": "月亮山"
+    },
+    "summary": {
+      "fr": "La colline de la Lune est une arche naturelle karstique située dans les xian de Yangshuo, ville-préfecture de Guilin et région autonome du Guangxi, au sud de la République populaire de Chine.",
+      "en": "Moon Hill is a hill with a natural arch through it a few kilometers outside Yangshuo in southern China's Guangxi autonomous region. Moon Hill is part of the Guilin Mountains.",
+      "zh": "月亮山是位于中华人民共和国广西壮族自治区阳朔县的一座山峰，海拔380米，紧邻321国道。該山山体是一個天然拱，看上去像一个半圆形的洞，因而得名月亮山。"
+    },
+    "longDescription": {
+      "fr": "La colline de la Lune est une arche naturelle karstique située dans les xian de Yangshuo, ville-préfecture de Guilin et région autonome du Guangxi, au sud de la République populaire de Chine.",
+      "en": "Moon Hill is a hill with a natural arch through it a few kilometers outside Yangshuo in southern China's Guangxi autonomous region. Moon Hill is part of the Guilin Mountains. It is so named for a wide, semicircular hole through the hill, all that remains of what was once a limestone cave formed in the phreatic zone.",
+      "zh": "月亮山是位于中华人民共和国广西壮族自治区阳朔县的一座山峰，海拔380米，紧邻321国道。該山山体是一個天然拱，看上去像一个半圆形的洞，因而得名月亮山。"
+    },
+    "citySlug": "yangshuo",
+    "district": {
+      "fr": "Yangshuo",
+      "en": "Yangshuo",
+      "zh": "阳朔"
+    },
+    "coordinates": {
+      "lat": 24.7281021,
+      "lng": 110.4677281
+    },
+    "category": "viewpoint",
+    "subCategory": {
+      "fr": "Sommet",
+      "en": "Mountain peak",
+      "zh": "山峰"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 30,
+      "maxMinutes": 75
+    },
+    "bestTime": [
+      "evening"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "high",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [
+      "great-for-photos"
+    ],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Moon_Hill_-_Yangshuo%2C_China.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Colline_de_la_Lune",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-south-china-karst-853364",
+    "source": "generated",
+    "title": {
+      "en": "South China Karst",
+      "fr": "Karst de Chine du Sud",
+      "zh": "中国南方喀斯特"
+    },
+    "summary": {
+      "fr": "Les karsts de Chine du Sud sont des formations rocheuses localisées dans plusieurs provinces méridionales de la Chine, notamment le Guangxi, le Guizhou et le Yunnan.",
+      "en": "The South China Karst, a UNESCO World Heritage Site since June 2007, spans the provinces of Chongqing, Guangxi, Guizhou, and Yunnan. It is noted for its karst features and landscapes as well as rich biodiversity.",
+      "zh": "中国南方喀斯特由中国南方的云南石林、贵州荔波、贵州施秉、重庆武隆、重庆金佛山、广西桂林、广西环江共同组成，其中云南石林为中国AAAAA级景区。"
+    },
+    "longDescription": {
+      "fr": "Les karsts de Chine du Sud sont des formations rocheuses localisées dans plusieurs provinces méridionales de la Chine, notamment le Guangxi, le Guizhou et le Yunnan. Cette région du pays est célèbre pour ses paysages karstiques et sa biodiversité.",
+      "en": "The South China Karst, a UNESCO World Heritage Site since June 2007, spans the provinces of Chongqing, Guangxi, Guizhou, and Yunnan. It is noted for its karst features and landscapes as well as rich biodiversity. The site comprises seven clusters Phase I: Libo Karst, Shilin Karst, and Wulong Karst inscribed in 2007, and Phase II: Guilin Karst, Shibing Karst, Jinfoshan Karst, and Huanjiang Karst inscribed in 2014. UNESCO describes the South China Karst as \"unrivalled in terms of the diversity of its karst features and…",
+      "zh": "中国南方喀斯特由中国南方的云南石林、贵州荔波、贵州施秉、重庆武隆、重庆金佛山、广西桂林、广西环江共同组成，其中云南石林为中国AAAAA级景区。石林、荔波、武隆于2007年6月27日在第三十一届世界遗产大会上被评选为世界自然遗产并获得全票通过，施秉、金佛山、桂林、环江于2014年6月24日在第三十八届世界遗产大会上增补入世界自然遗产名录。"
+    },
+    "citySlug": "yangshuo",
+    "district": {
+      "fr": "Yangshuo",
+      "en": "Yangshuo",
+      "zh": "阳朔"
+    },
+    "coordinates": {
+      "lat": 24.9233,
+      "lng": 110.3544
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 70,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Yunnanshilin2.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://fr.wikipedia.org/wiki/Karsts_de_Chine_du_Sud",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-jianshan-temple-9327869",
+    "source": "generated",
+    "title": {
+      "en": "Jianshan Temple",
+      "fr": "Jianshan Temple",
+      "zh": "鑑山寺"
+    },
+    "summary": {
+      "fr": "Temple à Yangshuo.",
+      "en": "Jianshan Temple is a Buddhist temple located in Yangshuo County, Guilin, Guangxi Zhuang Autonomous Region, in the People's Republic of China. It includes the shanmen, Mahavira Hall, Meditation Room, Dining Room, etc.",
+      "zh": "鑑山寺，位于中华人民共和国广西壮族自治区桂林市阳朔县月亮山旅游风景区，占地面积21.5亩，总建筑面积5589平方米，是广西最大的汉传佛教寺庙，建筑属于仿唐建筑，名字由赵朴初居士题写。"
+    },
+    "longDescription": {
+      "fr": "Jianshan Temple is a Buddhist temple located in Yangshuo County, Guilin, Guangxi Zhuang Autonomous Region, in the People's Republic of China. It includes the shanmen, Mahavira Hall, Meditation Room, Dining Room, etc. The temple has a building area of about 5,589 square metres (60,160 sq ft) and covers an area of 14,333.3 metres (47,025 ft).",
+      "en": "Jianshan Temple is a Buddhist temple located in Yangshuo County, Guilin, Guangxi Zhuang Autonomous Region, in the People's Republic of China. It includes the shanmen, Mahavira Hall, Meditation Room, Dining Room, etc. The temple has a building area of about 5,589 square metres (60,160 sq ft) and covers an area of 14,333.3 metres (47,025 ft).",
+      "zh": "鑑山寺，位于中华人民共和国广西壮族自治区桂林市阳朔县月亮山旅游风景区，占地面积21.5亩，总建筑面积5589平方米，是广西最大的汉传佛教寺庙，建筑属于仿唐建筑，名字由赵朴初居士题写。"
+    },
+    "citySlug": "yangshuo",
+    "district": {
+      "fr": "Yangshuo",
+      "en": "Yangshuo",
+      "zh": "阳朔"
+    },
+    "coordinates": {
+      "lat": 24.7326292,
+      "lng": 110.4835197
+    },
+    "category": "spiritual",
+    "subCategory": {
+      "fr": "Temple",
+      "en": "Temple",
+      "zh": "寺庙"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 90,
+      "maxMinutes": 150
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "ete",
+      "automne",
+      "hiver"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 72,
+    "setting": "outdoor",
+    "weatherSensitivity": "low",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 66,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Jianshan_Temple9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://en.wikipedia.org/wiki/Jianshan_Temple",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-xiangui-bridge-0884299",
+    "source": "generated",
+    "title": {
+      "en": "Xiangui Bridge",
+      "fr": "Xiangui Bridge",
+      "zh": "仙桂桥"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Yangshuo.",
+      "en": "Heritage site in Yangshuo.",
+      "zh": "仙桂桥位于中国广西壮族自治区阳朔县白沙镇旧县村西北部，建于遇龙河东侧的一条小支流上，始建于北宋宣和五年（公元1123年），桥长25.8米，宽4.16米，高2.2米，采用极为罕见的并列砌法。"
+    },
+    "longDescription": {
+      "fr": "仙桂桥位于中国广西壮族自治区阳朔县白沙镇旧县村西北部，建于遇龙河东侧的一条小支流上，始建于北宋宣和五年（公元1123年），桥长25.8米，宽4.16米，高2.2米，采用极为罕见的并列砌法。仙桂桥是广西现存最古老的单孔石拱桥，1994年被列为广西壮族自治区文物保护单位。",
+      "en": "仙桂桥位于中国广西壮族自治区阳朔县白沙镇旧县村西北部，建于遇龙河东侧的一条小支流上，始建于北宋宣和五年（公元1123年），桥长25.8米，宽4.16米，高2.2米，采用极为罕见的并列砌法。仙桂桥是广西现存最古老的单孔石拱桥，1994年被列为广西壮族自治区文物保护单位。",
+      "zh": "仙桂桥位于中国广西壮族自治区阳朔县白沙镇旧县村西北部，建于遇龙河东侧的一条小支流上，始建于北宋宣和五年（公元1123年），桥长25.8米，宽4.16米，高2.2米，采用极为罕见的并列砌法。仙桂桥是广西现存最古老的单孔石拱桥，1994年被列为广西壮族自治区文物保护单位。"
+    },
+    "citySlug": "yangshuo",
+    "district": {
+      "fr": "Yangshuo",
+      "en": "Yangshuo",
+      "zh": "阳朔"
+    },
+    "coordinates": {
+      "lat": 24.78861111,
+      "lng": 110.42027778
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Yangshuo_Xiangui_Qiao_2012.09.30_12-29-48.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E4%BB%99%E6%A1%82%E6%A1%A5",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  },
+  {
+    "slug": "gen-bilianfeng-cliff-carvings-7039789",
+    "source": "generated",
+    "title": {
+      "en": "Bilianfeng Cliff Carvings",
+      "fr": "Bilianfeng Cliff Carvings",
+      "zh": "碧莲峰石刻"
+    },
+    "summary": {
+      "fr": "Site du patrimoine à Yangshuo.",
+      "en": "Heritage site in Yangshuo.",
+      "zh": "碧莲峰石刻，位于中国广西壮族自治区阳朔县阳朔镇碧莲峰东麓和东北麓，为一个省级文物保护单位，类型为石刻，为第六批广西壮族自治区文物保护单位，公布时间为2009年5月4日。 碧莲峰石刻的历史年代为明－近代。"
+    },
+    "longDescription": {
+      "fr": "碧莲峰石刻，位于中国广西壮族自治区阳朔县阳朔镇碧莲峰东麓和东北麓，为一个省级文物保护单位，类型为石刻，为第六批广西壮族自治区文物保护单位，公布时间为2009年5月4日。\n碧莲峰石刻的历史年代为明－近代。",
+      "en": "碧莲峰石刻，位于中国广西壮族自治区阳朔县阳朔镇碧莲峰东麓和东北麓，为一个省级文物保护单位，类型为石刻，为第六批广西壮族自治区文物保护单位，公布时间为2009年5月4日。\n碧莲峰石刻的历史年代为明－近代。",
+      "zh": "碧莲峰石刻，位于中国广西壮族自治区阳朔县阳朔镇碧莲峰东麓和东北麓，为一个省级文物保护单位，类型为石刻，为第六批广西壮族自治区文物保护单位，公布时间为2009年5月4日。\n碧莲峰石刻的历史年代为明－近代。"
+    },
+    "citySlug": "yangshuo",
+    "district": {
+      "fr": "Yangshuo",
+      "en": "Yangshuo",
+      "zh": "阳朔"
+    },
+    "coordinates": {
+      "lat": 24.777315,
+      "lng": 110.493488
+    },
+    "category": "monument",
+    "subCategory": {
+      "fr": "Site du patrimoine",
+      "en": "Heritage site",
+      "zh": "文物古迹"
+    },
+    "difficulty": "easy",
+    "budget": "low",
+    "duration": {
+      "minMinutes": 60,
+      "maxMinutes": 120
+    },
+    "bestTime": [
+      "morning",
+      "afternoon"
+    ],
+    "recommendedSeasons": [
+      "printemps",
+      "automne"
+    ],
+    "crowd": "moderate",
+    "touristLevel": "mixed",
+    "localAuthenticity": 55,
+    "setting": "outdoor",
+    "weatherSensitivity": "moderate",
+    "familyFriendly": true,
+    "soloFriendly": true,
+    "nightActivity": false,
+    "rainCompatible": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "editorialScore": 55,
+    "badges": [],
+    "coverImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/20251007%E7%A2%A7%E8%8E%B2%E5%B3%B0%E7%9F%B3%E5%88%BB1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original",
+    "coverImageAttribution": "https://zh.wikipedia.org/wiki/%E7%A2%A7%E8%8E%B2%E5%B3%B0%E7%9F%B3%E5%88%BB",
+    "isVerified": false,
+    "lastUpdated": "2026-12-26"
+  }
+]

@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Worker MapLibre copié au build, et fichier témoin des règles de lint.
+    "public/maplibre/**",
+    "tests/lint/**",
   ]),
 ]);
 

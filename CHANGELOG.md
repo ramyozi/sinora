@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Événements pour des mois encore vides : saison des érables du mont Qixia et lotus du lac Xuanwu (Nankin), cloches du Nouvel An au temple Hanshan (Suzhou), concert en plein air à la Grande Pagode de l'oie sauvage et soirées d'été au parc Xingqing (Xi'an). Nankin passe de 6 à 11 mois couverts en 2027.
+
 ## [1.0.0] - 2027-05-10
 
 Version de présentation. Sinora devient un compagnon de voyage utilisable sur place : le voyage se consulte sans réseau, chaque lieu du programme a sa carte en chinois à montrer, et le programme s'imprime. Le catalogue est vérifié par des tests, la production surveillée toutes les six heures, et les performances tenues par la CI.

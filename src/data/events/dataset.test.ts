@@ -95,15 +95,15 @@ describe("catalogue d'evenements", () => {
     ["chongqing", 12],
     ["chengdu", 11],
     ["tianjin", 10],
-    ["xian", 8],
+    ["xian", 10],
     ["guangzhou", 9],
     ["hong-kong", 9],
     ["guilin", 8],
-    ["suzhou", 8],
+    ["suzhou", 9],
     ["harbin", 9],
     ["hangzhou", 7],
     ["xiamen", 6],
-    ["nanjing", 6],
+    ["nanjing", 11],
   ] as const)("couvre assez de mois de 2027 a %s (minimum %i)", (city, min) => {
     let covered = 0;
     for (let m = 1; m <= 12; m++) {

@@ -3,6 +3,23 @@
 // concept, marche de gros et attractions internes a un parc a theme (le parc
 // lui-meme reste), et lieux sans nom ni en francais ni en anglais. Ecartees a la generation et a la lecture du dataset.
 export const EXCLUDED_GENERATED_SLUGS = new Set<string>([
+  // Batiments et portes internes a la Cite interdite et au parc culturel de
+  // Chengdu : la visite editoriale « forbidden-city-imperial-walk » et le
+  // parc lui-meme les couvrent. Tombe de Xu Guangqi : meme lieu que le parc.
+  "gen-the-palace-museum-4441391",
+  "gen-meridian-gate-8156366",
+  "gen-gate-of-supreme-harmony-8308745",
+  "gen-hall-of-supreme-harmony-8449347",
+  "gen-hall-of-union-8981229",
+  "gen-palace-of-heavenly-purity-8981317",
+  "gen-hall-of-preserving-harmony-8473398",
+  "gen-gate-of-divine-might-8741722",
+  "gen-gate-of-heavenly-purity-8807674",
+  "gen-palace-of-earthly-tranquility-9012193",
+  "gen-imperial-garden-of-the-forbidden-city-0802178",
+  "gen-hall-of-ancestral-worship-forbidden-city-3525082",
+  "gen-tomb-of-xu-guangqi-1009183",
+  "gen-chengdu-twelve-bridge-martyrs-tombs-1920948",
   "gen-matteo-ricci-2812275",
   "gen-johann-adam-schall-von-bell-2877187",
   "gen-ferdinand-verbiest-2877327",
@@ -38,3 +55,25 @@ export const EXCLUDED_GENERATED_SLUGS = new Set<string>([
   "gen--7543189",
   "gen--5283771",
 ]);
+
+// Fiches écartées dont une autre fiche couvre le même lieu : un lien
+// enregistré dans un carnet ou un favori y redirige au lieu d'aboutir à une
+// page introuvable.
+const FORBIDDEN_CITY = "forbidden-city-imperial-walk";
+export const REPLACED_GENERATED_SLUGS: Record<string, string> = {
+  "gen-the-palace-museum-4441391": FORBIDDEN_CITY,
+  "gen-meridian-gate-8156366": FORBIDDEN_CITY,
+  "gen-gate-of-supreme-harmony-8308745": FORBIDDEN_CITY,
+  "gen-hall-of-supreme-harmony-8449347": FORBIDDEN_CITY,
+  "gen-hall-of-union-8981229": FORBIDDEN_CITY,
+  "gen-palace-of-heavenly-purity-8981317": FORBIDDEN_CITY,
+  "gen-hall-of-preserving-harmony-8473398": FORBIDDEN_CITY,
+  "gen-gate-of-divine-might-8741722": FORBIDDEN_CITY,
+  "gen-gate-of-heavenly-purity-8807674": FORBIDDEN_CITY,
+  "gen-palace-of-earthly-tranquility-9012193": FORBIDDEN_CITY,
+  "gen-imperial-garden-of-the-forbidden-city-0802178": FORBIDDEN_CITY,
+  "gen-hall-of-ancestral-worship-forbidden-city-3525082": FORBIDDEN_CITY,
+  "gen-tomb-of-xu-guangqi-1009183": "gen-guangqi-park-6259778",
+  "gen-chengdu-twelve-bridge-martyrs-tombs-1920948":
+    "gen-chengdu-culture-park-8440093",
+};

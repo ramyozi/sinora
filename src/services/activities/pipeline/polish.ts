@@ -57,3 +57,51 @@ export function polishTexts<T>(value: T): T {
   }
   return value;
 }
+
+// Fin de phrase : point, point d'exclamation ou d'interrogation suivi d'un
+// espace, ou ponctuation chinoise pleine chasse.
+const SENTENCE_END = /[.!?](?=\s)|[。！？]/g;
+
+/**
+ * Résumé fait de phrases entières : on garde autant de phrases que la limite
+ * le permet. Si la première phrase dépasse déjà la limite, on coupe sur un
+ * mot, avec points de suspension.
+ */
+export function sentenceSummary(text: string, max: number): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  let end = 0;
+  for (const match of clean.matchAll(SENTENCE_END)) {
+    const stop = match.index + match[0].length;
+    if (stop > max) break;
+    end = stop;
+  }
+  if (end >= max / 4) return clean.slice(0, end).trim();
+  const cut = clean.slice(0, max);
+  const lastSpace = cut.lastIndexOf(" ");
+  return `${cut.slice(0, lastSpace > 40 ? lastSpace : max).trim()}…`;
+}
+
+const SUMMARY_MAX = { fr: 220, en: 220, zh: 110 } as const;
+
+/**
+ * Remplace un résumé coupé en plein milieu (« … » final) par des phrases
+ * entières tirées de la description longue, quand elle existe.
+ */
+export function tidySummary<
+  T extends { summary: Localized; longDescription?: Localized },
+>(activity: T): T {
+  const long = activity.longDescription;
+  if (!long) return activity;
+  const summary = { ...activity.summary };
+  let changed = false;
+  for (const lang of ["fr", "en", "zh"] as const) {
+    if (!summary[lang].endsWith("…") || !long[lang]) continue;
+    const next = sentenceSummary(long[lang], SUMMARY_MAX[lang]);
+    if (next !== summary[lang]) {
+      summary[lang] = next;
+      changed = true;
+    }
+  }
+  return changed ? { ...activity, summary } : activity;
+}

@@ -8,7 +8,7 @@ import { filterPois } from "./pipeline/filter";
 import { enrichPoi } from "./pipeline/enrich";
 import type { NormalizedPoi, PipelineLang, WikiSummary } from "./types";
 import { EXCLUDED_GENERATED_SLUGS } from "../../data/activities/excluded";
-import { polishTexts } from "./pipeline/polish";
+import { polishTexts, tidySummary } from "./pipeline/polish";
 
 // ============================================================================
 // Orchestrateur du pipeline d'activites
@@ -167,7 +167,7 @@ export async function generateCityActivities(
     if (seenSlugs.has(activity.slug)) continue;
     if (EXCLUDED_GENERATED_SLUGS.has(activity.slug)) continue;
     seenSlugs.add(activity.slug);
-    activities.push(polishTexts(activity));
+    activities.push(tidySummary(polishTexts(activity)));
   }
 
   // Tri par score editorial decroissant, plafonnement.

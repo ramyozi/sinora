@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import { EVENT_SLUG_REDIRECTS } from "./src/data/events/redirects";
 import { MEDIA_PROXIES } from "./src/lib/media-proxy";
+import { REPLACED_GENERATED_SLUGS } from "./src/data/activities/excluded";
 
 const nextConfig: NextConfig = {
   // Bonnes pratiques de production.
@@ -10,11 +11,20 @@ const nextConfig: NextConfig = {
   turbopack: { root: __dirname },
   // Evenements renommes ou retires : redirection permanente, toutes langues.
   async redirects() {
-    return Object.entries(EVENT_SLUG_REDIRECTS).map(([slug, target]) => ({
-      source: `/:locale(fr|en|zh)/events/${slug}`,
-      destination: target ? `/:locale/events/${target}` : "/:locale/events",
-      permanent: true,
-    }));
+    return Object.entries(EVENT_SLUG_REDIRECTS)
+      .map(([slug, target]) => ({
+        source: `/:locale(fr|en|zh)/events/${slug}`,
+        destination: target ? `/:locale/events/${target}` : "/:locale/events",
+        permanent: true,
+      }))
+      .concat(
+        // Activités écartées couvertes par une autre fiche.
+        Object.entries(REPLACED_GENERATED_SLUGS).map(([slug, target]) => ({
+          source: `/:locale(fr|en|zh)/activites/${slug}`,
+          destination: `/:locale/activites/${target}`,
+          permanent: true,
+        })),
+      );
   },
   // Images et cartes relayées par le domaine du site (accès depuis la Chine).
   async rewrites() {

@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { curatedActivities, getAllActivities } from "./index";
-import { EXCLUDED_GENERATED_SLUGS } from "./excluded";
+import {
+  curatedActivities,
+  getActivityBySlug,
+  getAllActivities,
+} from "./index";
+import { EXCLUDED_GENERATED_SLUGS, REPLACED_GENERATED_SLUGS } from "./excluded";
+import { getCityBySlug } from "@/data/cities";
 
 // Garde-fou orthographique sur les activites editoriales (les activites
 // generees reprennent les libelles Wikidata tels quels).
@@ -46,5 +51,70 @@ describe("activites editoriales", () => {
     const slugs = new Set(getAllActivities().map((a) => a.slug));
     for (const slug of EXCLUDED_GENERATED_SLUGS)
       expect(slugs.has(slug), slug).toBe(false);
+  });
+});
+
+describe("qualite du catalogue", () => {
+  const all = getAllActivities();
+
+  it("a des titres et resumes dans les trois langues", () => {
+    for (const a of all) {
+      for (const lang of ["fr", "en", "zh"] as const) {
+        expect(a.title[lang]?.trim(), `${a.slug} titre ${lang}`).toBeTruthy();
+        expect(
+          a.summary[lang]?.trim(),
+          `${a.slug} resume ${lang}`,
+        ).toBeTruthy();
+      }
+    }
+  });
+
+  it("ecrit les titres chinois en caracteres chinois", () => {
+    const latin = all.filter((a) => !/[\u4e00-\u9fff]/.test(a.title.zh));
+    expect(latin.map((a) => a.slug)).toEqual([]);
+  });
+
+  it("place chaque activite a moins de 150 km de sa ville", () => {
+    const rad = (d: number) => (d * Math.PI) / 180;
+    const far = all.filter((a) => {
+      const city = getCityBySlug(a.citySlug);
+      if (!city) return true;
+      const { lat, lng } = a.coordinates;
+      const c = city.coordinates;
+      const h =
+        Math.sin(rad(c.lat - lat) / 2) ** 2 +
+        Math.cos(rad(lat)) *
+          Math.cos(rad(c.lat)) *
+          Math.sin(rad(c.lng - lng) / 2) ** 2;
+      return 2 * 6371 * Math.asin(Math.sqrt(h)) > 150;
+    });
+    expect(far.map((a) => a.slug)).toEqual([]);
+  });
+
+  it("n'a pas deux activites du meme titre dans une ville", () => {
+    const seen = new Set<string>();
+    const dupes = all.filter((a) => {
+      const key = `${a.citySlug}:${a.title.en.toLowerCase()}`;
+      if (seen.has(key)) return true;
+      seen.add(key);
+      return false;
+    });
+    expect(dupes.map((a) => a.slug)).toEqual([]);
+  });
+
+  it("garde peu de resumes coupes en plein milieu", () => {
+    const cut = all.filter(
+      (a) => a.summary.fr.endsWith("…") || a.summary.en.endsWith("…"),
+    );
+    expect(cut.length).toBeLessThanOrEqual(25);
+  });
+});
+
+describe("fiches remplacees", () => {
+  it("redirigent vers une fiche existante et sont bien ecartees", () => {
+    for (const [from, to] of Object.entries(REPLACED_GENERATED_SLUGS)) {
+      expect(EXCLUDED_GENERATED_SLUGS.has(from), from).toBe(true);
+      expect(getActivityBySlug(to), to).toBeTruthy();
+    }
   });
 });

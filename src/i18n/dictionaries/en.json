@@ -1927,6 +1927,15 @@
       "fromCenter": "{km} km from the centre",
       "center": "City centre",
       "map": "On the map"
+    },
+    "agenda": {
+      "filters": "Filters",
+      "show": "Show {n} events",
+      "showOne": "Show 1 event",
+      "density": "Events per month",
+      "close": "Close the filters",
+      "inCity": "Events in {city}",
+      "subtitle": "Festivals, shows and markets in 52 cities."
     }
   }
 }

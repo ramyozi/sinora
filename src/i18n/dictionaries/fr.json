@@ -1927,6 +1927,15 @@
       "fromCenter": "{km} km du centre",
       "center": "Centre-ville",
       "map": "Sur la carte"
+    },
+    "agenda": {
+      "filters": "Filtres",
+      "show": "Voir {n} événements",
+      "showOne": "Voir 1 événement",
+      "density": "Événements par mois",
+      "close": "Fermer les filtres",
+      "inCity": "Événements à {city}",
+      "subtitle": "Fêtes, spectacles et marchés dans les 52 villes."
     }
   }
 }

@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
+
+/** Une image distante : seule l'URL de la vignette sert ici. */
+type Img = Pick<WikiLeadImage, "url">;
 import type { CityRegion } from "@/data/cities";
 import { ResponsiveRemoteImage } from "@/components/ui/remote-image";
 import { throughSite } from "@/lib/media-proxy";
@@ -58,7 +61,7 @@ export function Thumb({
   height = 72,
   fill = false,
 }: {
-  image: WikiLeadImage | null | undefined;
+  image: Img | null | undefined;
   className?: string;
   width?: number;
   height?: number;
@@ -106,7 +109,7 @@ export function CitySign({
   sub?: string;
   region: CityRegion;
   regionLabel: string;
-  image?: WikiLeadImage | null;
+  image?: Img | null;
   width?: number;
 }) {
   return (
@@ -150,7 +153,7 @@ export function EventRow({
   place: string;
   kind: string;
   region: CityRegion;
-  image?: WikiLeadImage | null;
+  image?: Img | null;
 }) {
   return (
     <Link href={href} className="s-row">
@@ -184,7 +187,7 @@ export function PhotoCard({
   href: string;
   title: string;
   sub?: string;
-  image: WikiLeadImage | null | undefined;
+  image: Img | null | undefined;
   height?: number;
 }) {
   return (

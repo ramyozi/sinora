@@ -1927,6 +1927,15 @@
       "fromCenter": "距市中心 {km} 公里",
       "center": "市中心",
       "map": "地图"
+    },
+    "agenda": {
+      "filters": "筛选",
+      "show": "查看 {n} 个活动",
+      "showOne": "查看 1 个活动",
+      "density": "每月活动数",
+      "close": "关闭筛选",
+      "inCity": "{city}的活动",
+      "subtitle": "52 座城市的节庆、演出和集市。"
     }
   }
 }

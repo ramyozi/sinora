@@ -13,6 +13,9 @@ import {
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { resolveEventImage } from "@/lib/event-image";
 import { Container } from "@/components/ui/container";
+import { V2EventsExplorer } from "@/components/v2/events/events-explorer";
+import { getUi } from "@/lib/ui-version.server";
+import { fmt } from "@/lib/format";
 import { EventsExplorer } from "@/components/events/events-explorer";
 import {
   pickTrending,
@@ -131,6 +134,44 @@ export default async function EventsPage({
   const imageBySlug: Record<string, WikiLeadImage | null> = Object.fromEntries(
     entries.map(({ event }, i) => [event.slug, images[i] ?? null]),
   );
+
+  if ((await getUi()) === "v2") {
+    const cityName = citySlug
+      ? (allCities.find((c) => c.slug === citySlug)?.name[locale] ?? "")
+      : "";
+    return (
+      <V2EventsExplorer
+        title={
+          citySlug
+            ? fmt(dict.beta.agenda.inCity, { city: cityName })
+            : dict.events.title
+        }
+        events={entries.map(({ event }) =>
+          explorerEvent(event, locale, dateKey(today)),
+        )}
+        serverToday={dateKey(today)}
+        cityBySlug={Object.fromEntries(
+          allCities.map((c) => [
+            c.slug,
+            {
+              slug: c.slug,
+              name: c.name,
+              coordinates: c.coordinates,
+              region: c.region,
+            },
+          ]),
+        )}
+        imageBySlug={Object.fromEntries(
+          Object.entries(imageBySlug).map(([slug, img]) => [
+            slug,
+            img ? { url: img.url } : null,
+          ]),
+        )}
+        locale={locale}
+        dict={dict}
+      />
+    );
+  }
 
   return (
     <Container className="py-6 sm:py-16">

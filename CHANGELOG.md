@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.9.0] - 2027-09-01
+
 ### Ajouté
 
 - Activités : 777 adresses de quartier tirées d'OpenStreetMap dans 48 villes : petits restaurants, cantines de nouilles et de raviolis, fondues, grillades, maisons de thé, cafés, bars et marchés que les guides ignorent, comme Punk Rock Noodles à Gulou ou les crêpes Zizhang à Xi'an. Les chaînes sont écartées, les fiches les mieux renseignées (cuisine, horaires, adresse) passent en premier, la cuisine locale avant la pizza. Chaque fiche donne horaires, adresse et site quand ils sont connus, avec le crédit « © les contributeurs d'OpenStreetMap » (ODbL).
@@ -357,7 +359,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.8.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.9.0...HEAD
+[1.9.0]: https://github.com/ramyozi/sinora/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/ramyozi/sinora/compare/v1.7.1...v1.8.0
 [1.7.1]: https://github.com/ramyozi/sinora/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/ramyozi/sinora/compare/v1.6.0...v1.7.0

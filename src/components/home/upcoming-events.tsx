@@ -1,3 +1,4 @@
+import { Rail } from "@/components/ui/rail";
 import Link from "next/link";
 import { ArrowRight, CalendarDays, MapPin } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -45,7 +46,7 @@ export function UpcomingEvents({
           </Link>
         </div>
 
-        <ul className="mt-8 grid gap-4 md:grid-cols-3">
+        <Rail as="ul" className="mt-8" cols="md:grid-cols-3">
           {entries.map(({ event, occurrence, image, cityName }) => (
             <li key={event.slug}>
               <Link
@@ -84,7 +85,7 @@ export function UpcomingEvents({
               </Link>
             </li>
           ))}
-        </ul>
+        </Rail>
       </Container>
     </section>
   );

@@ -43,17 +43,17 @@ export function CityFacts({
   ];
 
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
       {facts.map((fact) => (
         <div
           key={fact.label}
-          className="rounded-card border-border bg-surface border p-5"
+          className="rounded-card border-border bg-surface border p-4 sm:p-5"
         >
           <fact.icon className="text-accent size-5" />
           <div className="text-muted mt-3 text-xs tracking-wide uppercase">
             {fact.label}
           </div>
-          <div className="text-foreground mt-1 text-base font-semibold">
+          <div className="text-foreground mt-1 text-sm font-semibold sm:text-base">
             {fact.value}
           </div>
         </div>

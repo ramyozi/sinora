@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Rail } from "@/components/ui/rail";
 import { ArrowRight, CalendarDays, Compass } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -49,7 +50,7 @@ export function CityExplore({
           show={data.activityCount > data.activities.length}
         />
         {data.activities.length > 0 ? (
-          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <Rail className="mt-6" label={fmt(t.activitiesTitle, { city: name })}>
             {data.activities.map(({ activity, image }) => (
               <ActivityCard
                 key={activity.slug}
@@ -59,9 +60,10 @@ export function CityExplore({
                 locale={locale}
                 dict={dict}
                 score={computeEditorialScore(activity)}
+                layout="stacked"
               />
             ))}
-          </div>
+          </Rail>
         ) : (
           <Empty text={t.noActivities} />
         )}
@@ -77,7 +79,7 @@ export function CityExplore({
           show={data.eventCount > data.events.length}
         />
         {data.events.length > 0 ? (
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <Rail className="mt-6" label={fmt(t.eventsTitle, { city: name })}>
             {data.events.map(({ event, occurrence, image }) => (
               <EventCard
                 key={`${event.slug}-${occurrence.start}`}
@@ -87,9 +89,10 @@ export function CityExplore({
                 image={image}
                 locale={locale}
                 dict={dict}
+                layout="stacked"
               />
             ))}
-          </div>
+          </Rail>
         ) : (
           <Empty text={t.noEvents} />
         )}

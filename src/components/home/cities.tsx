@@ -1,3 +1,4 @@
+import { Rail } from "@/components/ui/rail";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { getFeaturedCities } from "@/data/cities";
@@ -30,7 +31,7 @@ export async function Cities({
           subtitle={dict.cities.subtitle}
         />
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <Rail className="mt-12">
           {cities.map((city, i) => (
             <CityCard
               key={city.slug}
@@ -40,7 +41,7 @@ export async function Cities({
               dict={dict}
             />
           ))}
-        </div>
+        </Rail>
       </Container>
     </section>
   );

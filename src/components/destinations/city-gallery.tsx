@@ -1,3 +1,4 @@
+import { Rail } from "@/components/ui/rail";
 import { RemoteImage } from "@/components/ui/remote-image";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { WikiGalleryImage } from "@/lib/api/providers/wiki-gallery";
@@ -22,7 +23,7 @@ export function CityGallery({ images, title, dict }: Props) {
       <p className="text-muted mt-2 text-sm">
         {credit.replace("{topic}", title)}
       </p>
-      <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <Rail className="mt-6" item="[&>*]:w-[70%]" label={label}>
         {images.map((img, idx) => (
           <figure
             key={img.filename || idx}
@@ -33,7 +34,7 @@ export function CityGallery({ images, title, dict }: Props) {
                 src={img.url}
                 alt={img.caption ?? title}
                 fill
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                sizes="(max-width: 640px) 70vw, (max-width: 1024px) 50vw, 33vw"
                 loading="lazy"
                 className="object-cover transition-transform duration-500 hover:scale-105"
               />
@@ -45,7 +46,7 @@ export function CityGallery({ images, title, dict }: Props) {
             )}
           </figure>
         ))}
-      </div>
+      </Rail>
     </section>
   );
 }

@@ -1,3 +1,4 @@
+import { Rail } from "@/components/ui/rail";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -43,7 +44,12 @@ export function HowItWorks({
       <Container>
         <SectionHeading title={dict.how.title} subtitle={dict.how.subtitle} />
 
-        <ol className="mt-12 grid gap-5 md:grid-cols-3">
+        <Rail
+          as="ol"
+          className="mt-12"
+          item="[&>*]:w-[85%]"
+          cols="md:grid-cols-3"
+        >
           {dict.how.steps.map((step, index) => (
             <li
               key={step.title}
@@ -94,7 +100,7 @@ export function HowItWorks({
               </ul>
             </li>
           ))}
-        </ol>
+        </Rail>
       </Container>
     </section>
   );

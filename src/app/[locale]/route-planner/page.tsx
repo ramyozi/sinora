@@ -14,6 +14,7 @@ import { MapPinned, Route } from "lucide-react";
 import { localizedPath } from "@/lib/navigation";
 import { getTripCatalog } from "@/lib/trip-catalog";
 import { NewTripForm } from "@/components/trip/new-trip-form";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -140,65 +141,98 @@ export default async function RoutePlannerPage({
       : localizedPath("/route-planner", locale);
   const baseCatalog = getTripCatalog(locale);
   const baseParam = typeof sp.base === "string" ? sp.base : undefined;
+  const ui = await getUi();
   const radiusParam =
     typeof sp.radius === "string" ? Number(sp.radius) : undefined;
 
   return (
     <Container className="py-6 sm:py-8">
-      <header className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h1 className="text-foreground text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+      {ui === "v2" ? (
+        <header className="s-card s-gnavy border-0 p-5 lg:p-8">
+          <h1 className="s-h1">
             {mode === "base"
               ? dict.journal.newTrip.title
               : dict.routePlanner.title}
           </h1>
-          <p className="text-muted mt-1 text-sm">
+          <p className="s-sm mt-1.5 max-w-2xl text-[#b9c6da]">
             {mode === "base"
               ? dict.journal.newTrip.subtitle
               : dict.routePlanner.subtitle}
           </p>
-        </div>
-      </header>
-
-      <nav
-        aria-label={dict.routePlanner.title}
-        className="mt-5 grid gap-2 sm:grid-cols-2"
-      >
-        {(["route", "base"] as const).map((m) => {
-          const active = mode === m;
-          const Icon = m === "route" ? Route : MapPinned;
-          return (
-            <Link
-              key={m}
-              href={modeHref(m)}
-              aria-current={active ? "page" : undefined}
-              className={`rounded-card flex items-center gap-3 border p-3 transition-colors ${
-                active
-                  ? "border-accent bg-accent/5"
-                  : "border-border bg-surface hover:border-accent/40"
-              }`}
-            >
-              <span
-                className={`grid size-9 shrink-0 place-items-center rounded-lg ${
-                  active
-                    ? "bg-accent text-accent-foreground"
-                    : "bg-surface-muted text-muted"
-                }`}
+          <nav
+            aria-label={dict.routePlanner.title}
+            className="s-seg mt-4 max-w-md"
+          >
+            {(["route", "base"] as const).map((m) => (
+              <Link
+                key={m}
+                href={modeHref(m)}
+                aria-current={mode === m ? "page" : undefined}
+                title={m === "route" ? pm.routeHint : pm.baseHint}
               >
-                <Icon className="size-4" />
-              </span>
-              <span>
-                <span className="text-foreground block text-sm font-semibold">
-                  {m === "route" ? pm.route : pm.base}
-                </span>
-                <span className="text-muted block text-xs">
-                  {m === "route" ? pm.routeHint : pm.baseHint}
-                </span>
-              </span>
-            </Link>
-          );
-        })}
-      </nav>
+                {m === "route" ? pm.route : pm.base}
+              </Link>
+            ))}
+          </nav>
+        </header>
+      ) : (
+        <>
+          <header className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h1 className="text-foreground text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+                {mode === "base"
+                  ? dict.journal.newTrip.title
+                  : dict.routePlanner.title}
+              </h1>
+              <p className="text-muted mt-1 text-sm">
+                {mode === "base"
+                  ? dict.journal.newTrip.subtitle
+                  : dict.routePlanner.subtitle}
+              </p>
+            </div>
+          </header>
+
+          <nav
+            aria-label={dict.routePlanner.title}
+            className="mt-5 grid gap-2 sm:grid-cols-2"
+          >
+            {(["route", "base"] as const).map((m) => {
+              const active = mode === m;
+              const Icon = m === "route" ? Route : MapPinned;
+              return (
+                <Link
+                  key={m}
+                  href={modeHref(m)}
+                  aria-current={active ? "page" : undefined}
+                  className={`rounded-card flex items-center gap-3 border p-3 transition-colors ${
+                    active
+                      ? "border-accent bg-accent/5"
+                      : "border-border bg-surface hover:border-accent/40"
+                  }`}
+                >
+                  <span
+                    className={`grid size-9 shrink-0 place-items-center rounded-lg ${
+                      active
+                        ? "bg-accent text-accent-foreground"
+                        : "bg-surface-muted text-muted"
+                    }`}
+                  >
+                    <Icon className="size-4" />
+                  </span>
+                  <span>
+                    <span className="text-foreground block text-sm font-semibold">
+                      {m === "route" ? pm.route : pm.base}
+                    </span>
+                    <span className="text-muted block text-xs">
+                      {m === "route" ? pm.routeHint : pm.baseHint}
+                    </span>
+                  </span>
+                </Link>
+              );
+            })}
+          </nav>
+        </>
+      )}
 
       {mode === "base" ? (
         <div className="rounded-card border-border bg-surface mt-5 border p-5 sm:p-6">

@@ -1,7 +1,7 @@
 import "server-only";
 import { unstable_cache } from "next/cache";
 import { loadPageImage } from "./wiki-batch";
-import { wikimediaThumb } from "@/lib/wikimedia";
+import { isPhotoUrl, wikimediaThumb } from "@/lib/wikimedia";
 
 // Une semaine : les images d'articles changent peu.
 const REVALIDATE_SECONDS = 60 * 60 * 24 * 7;
@@ -42,7 +42,7 @@ const cachedLeadImage = unstable_cache(fetchLeadImage, ["wiki-lead-image"], {
 // Les demandes manquantes du cache partent groupées (voir wiki-batch).
 async function fetchLeadImage(title: string): Promise<WikiLeadImage | null> {
   const page = await loadPageImage(title);
-  if (!page) return null;
+  if (!page || !isPhotoUrl(page.source)) return null;
   return imageFromUrl(page.source, page.articleUrl, page.width, page.height);
 }
 

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   commonsFileOriginal,
+  isPhotoUrl,
   wikimediaOriginal,
   wikimediaThumb,
 } from "./wikimedia";
@@ -87,5 +88,30 @@ describe("wikimediaThumb", () => {
     expect(wikimediaThumb(other, 960)).toBe(other);
     const tif = "https://upload.wikimedia.org/wikipedia/commons/1/12/Scan.tif";
     expect(wikimediaThumb(tif, 960)).toBe(tif);
+  });
+});
+
+describe("isPhotoUrl", () => {
+  const u = (name: string) =>
+    `https://upload.wikimedia.org/wikipedia/commons/a/ab/${encodeURIComponent(name)}?utm_source=x`;
+  it("écarte cartes, logos et emblèmes", () => {
+    for (const name of [
+      "Eastern_China_blank_relief_map.svg",
+      "Map_of_Changfeng_Park,_Shanghai.JPG",
+      "Rsadaomap2009.jpg",
+      "Tai_Kwun_logo.svg",
+      "Happy_Valley_LOGO.jpg",
+      "China_Fujian2_location_map.svg",
+      "Logo_白天鵝賓館.gif",
+    ])
+      expect(isPhotoUrl(u(name))).toBe(false);
+  });
+  it("garde les photos, même avec « map » dans un mot", () => {
+    for (const name of [
+      "Tianping_Mountain_maple.JPG",
+      "Happy_Valley_Chengdu_overview_6.jpg",
+      "巢湖风光001.jpg",
+    ])
+      expect(isPhotoUrl(u(name))).toBe(true);
   });
 });

@@ -66,3 +66,20 @@ export function wikimediaOriginal(url: string): string | null {
   const [, , project, , a, ab, file] = m;
   return `https://upload.wikimedia.org/wikipedia/${project}/${a}/${ab}/${file}`;
 }
+
+/**
+ * Faux pour les images qui ne sont pas des photos : cartes, logos, emblèmes,
+ * schémas (souvent en SVG ou GIF). Une carte n'a pas sa place en vignette.
+ */
+export function isPhotoUrl(url: string): boolean {
+  let name = url.split("?")[0].split("/").pop() ?? "";
+  try {
+    name = decodeURIComponent(name);
+  } catch {
+    // Nom mal encodé : on le garde tel quel.
+  }
+  if (/\.(svg|gif)$/i.test(name)) return false;
+  return !/((^|[_\-\s.(])(map|maps|locator|karte|carte|logo|emblem|relief|blank)([_\-\s.)]|$))|map\d{4}|logo|location_map|國徽|国徽/i.test(
+    name.replace(/\.[a-z0-9]+$/i, ""),
+  );
+}

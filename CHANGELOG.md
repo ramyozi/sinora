@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.4.0] - 2027-01-27
+
+Stabilisation et catalogue enrichi : un événement à proposer chaque mois à Pékin et Shanghai, des pistes quand une recherche ne donne rien, et des tests de bout en bout qui bloquent les régressions avant la production.
+
 ### Ajouté
 
 - Catalogue enrichi de 18 rendez-vous saisonniers et culturels, datés d'après les annonces officielles : saison des glaces et lanternes de glace de Longqingxia, cerisiers de Yuyuantan, festivals du film et du livre, fleurs de pêcher de Pinggu, lotus, Design Week, feuilles rouges des Collines parfumées à Pékin ; lanternes du jardin Yuyuan, cerisiers de Gucun et festival international des arts à Shanghai ; marathons de Xi'an, Chengdu, Tianjin et Chongqing, fleurs de pêcher de Longquanyi. Pékin et Shanghai ont désormais au moins un événement chaque mois.
@@ -18,7 +22,6 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Corrigé
 
 - Dates 2026 des marathons de Pékin (18 octobre) et de Shanghai (6 décembre).
-
 - Voyages limités à 90 jours : au-delà, message clair dans la création, l'en-tête du voyage et le programme (un voyage de plusieurs années figeait la page). Une reconstruction ne vide plus le programme existant dans ce cas.
 - Calendrier : des dates invalides dans l'URL sont ignorées au lieu de vider les résultats.
 - Mobile : les mots très longs sans espace (écriture mandchoue dans certaines descriptions Wikipedia) sont coupés au lieu de faire déborder la page.
@@ -91,7 +94,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/ramyozi/sinora/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/ramyozi/sinora/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/ramyozi/sinora/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ramyozi/sinora/releases/tag/v0.1.0

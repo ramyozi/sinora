@@ -12,7 +12,7 @@ import {
   isFreeLicense,
   mediawiki,
   sleep,
-} from "./commons.mts";
+} from "./commons";
 
 // ============================================================================
 // Photos des lieux, deuxième passe
@@ -53,33 +53,39 @@ const choose = (slug: string, file: string, via: string) => {
 const OVERPASS = [
   "https://overpass-api.de/api/interpreter",
   "https://overpass.private.coffee/api/interpreter",
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
 ];
 async function overpass(
   query: string,
 ): Promise<{ type: string; id: number; tags?: Record<string, string> }[]> {
-  for (let attempt = 0; attempt < 6; attempt++) {
+  for (let attempt = 0; attempt < 8; attempt++) {
     const endpoint = OVERPASS[attempt % OVERPASS.length];
     const res = await fetch(endpoint, {
       method: "POST",
-      headers: { "User-Agent": UA, "Content-Type": "text/plain" },
-      body: query,
+      headers: {
+        "User-Agent": UA,
+        "Content-Type": "application/x-www-form-urlencoded",
+      },
+      body: new URLSearchParams({ data: query }),
     }).catch(() => null);
     if (res?.ok) return ((await res.json()) as { elements: never[] }).elements;
     await sleep(5000 * (attempt + 1));
   }
-  throw new Error("Overpass injoignable");
+  // Sans Overpass, on poursuit avec Wikipédia plutôt que de tout perdre.
+  console.warn("Overpass injoignable : lot ignoré");
+  return [];
 }
 
 const osmTargets = targets.filter((a) => a.osm?.id);
 const bySlugOsm = new Map(osmTargets.map((a) => [a.osm!.id, a.slug]));
 const wikidataOf = new Map<string, string>();
-for (let i = 0; i < osmTargets.length; i += 300) {
+for (let i = 0; i < osmTargets.length; i += 150) {
   const ids = {
     node: [] as string[],
     way: [] as string[],
     relation: [] as string[],
   };
-  for (const a of osmTargets.slice(i, i + 300)) {
+  for (const a of osmTargets.slice(i, i + 150)) {
     const [type, id] = a.osm!.id.split("/");
     ids[type as keyof typeof ids]?.push(id);
   }

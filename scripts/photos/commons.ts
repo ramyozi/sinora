@@ -9,21 +9,32 @@ export async function mediawiki<T>(
   host: string,
   params: Record<string, string>,
 ): Promise<T> {
-  const url = `https://${host}/w/api.php?${new URLSearchParams({
+  // POST : les listes de titres dépassent vite la longueur permise d'une URL.
+  const url = `https://${host}/w/api.php`;
+  const body = new URLSearchParams({
     format: "json",
     formatversion: "2",
     maxlag: "5",
     ...params,
-  })}`;
+  });
   for (let attempt = 0; attempt < 6; attempt++) {
-    const res = await fetch(url, { headers: { "User-Agent": UA } });
-    if (res.ok) {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: {
+        "User-Agent": UA,
+        "Content-Type": "application/x-www-form-urlencoded",
+      },
+      body,
+    }).catch(() => null);
+    if (res?.ok) {
       const json = (await res.json()) as T & { error?: { code?: string } };
       if (json.error?.code !== "maxlag") return json;
     }
     await sleep(2000 * (attempt + 1));
   }
-  throw new Error(`Wikimedia injoignable : ${url}`);
+  throw new Error(
+    `Wikimedia injoignable : ${url} ${body.toString().slice(0, 200)}`,
+  );
 }
 
 export interface FileInfo {

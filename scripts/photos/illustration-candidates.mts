@@ -1,10 +1,5 @@
 import { writeFileSync } from "node:fs";
-import {
-  commonsFileInfo,
-  isFreeLicense,
-  mediawiki,
-  sleep,
-} from "./commons.mts";
+import { commonsFileInfo, isFreeLicense, mediawiki, sleep } from "./commons";
 
 // ============================================================================
 // Candidats pour les photos d'illustration

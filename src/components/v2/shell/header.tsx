@@ -27,7 +27,6 @@ export function V2Header({
       <Link
         href={localizedPath("/", locale)}
         className="s-brand"
-        aria-label="Sinora"
       >
         <SinoraMark />
         Sinora

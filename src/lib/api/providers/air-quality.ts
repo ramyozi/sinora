@@ -31,27 +31,40 @@ export async function getAirQuality(
   lat: number,
   lng: number,
 ): Promise<AirQualitySnapshot | null> {
+  const [snapshot] = await getAirQualityMany([{ lat, lng }]);
+  return snapshot ?? null;
+}
+
+/** Qualité de l'air de plusieurs points en un seul appel. */
+export async function getAirQualityMany(
+  points: { lat: number; lng: number }[],
+): Promise<(AirQualitySnapshot | null)[]> {
+  if (points.length === 0) return [];
   const params = new URLSearchParams({
-    latitude: String(lat),
-    longitude: String(lng),
+    latitude: points.map((p) => String(p.lat)).join(","),
+    longitude: points.map((p) => String(p.lng)).join(","),
     current: "european_aqi,pm2_5,pm10",
     timezone: "auto",
   });
-
   try {
-    const data = await fetchJson<OpenMeteoResponse>(`${BASE}?${params}`, {
-      revalidate: REVALIDATE_SECONDS,
-      tags: ["air-quality"],
-      retries: 1,
+    const data = await fetchJson<OpenMeteoResponse | OpenMeteoResponse[]>(
+      `${BASE}?${params}`,
+      { revalidate: REVALIDATE_SECONDS, tags: ["air-quality"], retries: 1 },
+    );
+    const list = Array.isArray(data) ? data : [data];
+    return points.map((_, i) => {
+      const current = list[i]?.current;
+      return current
+        ? {
+            europeanAqi: current.european_aqi,
+            pm2_5: current.pm2_5,
+            pm10: current.pm10,
+            time: current.time,
+          }
+        : null;
     });
-    return {
-      europeanAqi: data.current.european_aqi,
-      pm2_5: data.current.pm2_5,
-      pm10: data.current.pm10,
-      time: data.current.time,
-    };
   } catch (error) {
     console.error("[air-quality] échec de l'appel Open-Meteo", error);
-    return null;
+    return points.map(() => null);
   }
 }

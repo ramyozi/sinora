@@ -1,7 +1,7 @@
 import "server-only";
 import type { City } from "@/data/cities";
-import { getAirQuality, type AirQualitySnapshot } from "./air-quality";
-import { getWeather, type WeatherSnapshot } from "./weather";
+import { getAirQualityMany, type AirQualitySnapshot } from "./air-quality";
+import { getWeatherMany, type WeatherSnapshot } from "./weather";
 
 export interface CityContextSnapshot {
   slug: string;
@@ -10,25 +10,26 @@ export interface CityContextSnapshot {
 }
 
 /**
- * Récupère météo + qualité de l'air pour chaque ville en parallèle.
- * Les providers gèrent leur propre cache (30 min / 1 h) et renvoient `null`
- * en cas d'échec, donc l'appel est tolérant aux erreurs partielles.
+ * Météo et qualité de l'air de toutes les villes en deux appels groupés.
+ * Les providers gèrent leur cache (30 min / 1 h) et renvoient `null` par
+ * ville en cas d'échec.
  */
 export async function getCityContextSnapshots(
   cities: City[],
 ): Promise<Record<string, CityContextSnapshot>> {
-  const results = await Promise.all(
-    cities.map(async (city) => {
-      const [weather, aqi] = await Promise.all([
-        getWeather(city.coordinates.lat, city.coordinates.lng),
-        getAirQuality(city.coordinates.lat, city.coordinates.lng),
-      ]);
-      return {
+  const points = cities.map((c) => c.coordinates);
+  const [weather, aqi] = await Promise.all([
+    getWeatherMany(points),
+    getAirQualityMany(points),
+  ]);
+  return Object.fromEntries(
+    cities.map((city, i) => [
+      city.slug,
+      {
         slug: city.slug,
-        weather,
-        aqi,
-      } satisfies CityContextSnapshot;
-    }),
+        weather: weather[i] ?? null,
+        aqi: aqi[i] ?? null,
+      } satisfies CityContextSnapshot,
+    ]),
   );
-  return Object.fromEntries(results.map((r) => [r.slug, r]));
 }

@@ -31,7 +31,7 @@ export interface WeatherSnapshot {
   daily: DailyWeather[];
 }
 
-interface OpenMeteoResponse {
+export interface OpenMeteoResponse {
   current: {
     time: string;
     temperature_2m: number;
@@ -48,6 +48,32 @@ interface OpenMeteoResponse {
   };
 }
 
+const PARAMS = {
+  current: "temperature_2m,weather_code,wind_speed_10m,is_day",
+  daily: "temperature_2m_max,temperature_2m_min,weather_code,precipitation_sum",
+  timezone: "auto",
+  forecast_days: "7",
+};
+
+export function toWeatherSnapshot(data: OpenMeteoResponse): WeatherSnapshot {
+  return {
+    current: {
+      temperature: data.current.temperature_2m,
+      weatherCode: data.current.weather_code,
+      windSpeed: data.current.wind_speed_10m,
+      isDay: data.current.is_day === 1,
+      time: data.current.time,
+    },
+    daily: data.daily.time.map((date, i) => ({
+      date,
+      tempMax: data.daily.temperature_2m_max[i],
+      tempMin: data.daily.temperature_2m_min[i],
+      precipitationMm: data.daily.precipitation_sum[i],
+      weatherCode: data.daily.weather_code[i],
+    })),
+  };
+}
+
 // Récupère les prévisions à 7 jours pour une coordonnée WGS-84.
 // Renvoie `null` plutôt que de propager une erreur : la météo est un agrément,
 // pas un contenu bloquant.
@@ -55,41 +81,33 @@ export async function getWeather(
   lat: number,
   lng: number,
 ): Promise<WeatherSnapshot | null> {
+  const [snapshot] = await getWeatherMany([{ lat, lng }]);
+  return snapshot ?? null;
+}
+
+/**
+ * Prévisions de plusieurs points en un seul appel : Open-Meteo accepte des
+ * listes de coordonnées et renvoie un tableau dans le même ordre. Un appel
+ * par ville faisait répondre l'API 429 sur le planificateur.
+ */
+export async function getWeatherMany(
+  points: { lat: number; lng: number }[],
+): Promise<(WeatherSnapshot | null)[]> {
+  if (points.length === 0) return [];
   const params = new URLSearchParams({
-    latitude: String(lat),
-    longitude: String(lng),
-    current: "temperature_2m,weather_code,wind_speed_10m,is_day",
-    daily:
-      "temperature_2m_max,temperature_2m_min,weather_code,precipitation_sum",
-    timezone: "auto",
-    forecast_days: "7",
+    latitude: points.map((p) => String(p.lat)).join(","),
+    longitude: points.map((p) => String(p.lng)).join(","),
+    ...PARAMS,
   });
-
   try {
-    const data = await fetchJson<OpenMeteoResponse>(`${BASE}?${params}`, {
-      revalidate: REVALIDATE_SECONDS,
-      tags: ["weather"],
-      retries: 1,
-    });
-
-    return {
-      current: {
-        temperature: data.current.temperature_2m,
-        weatherCode: data.current.weather_code,
-        windSpeed: data.current.wind_speed_10m,
-        isDay: data.current.is_day === 1,
-        time: data.current.time,
-      },
-      daily: data.daily.time.map((date, i) => ({
-        date,
-        tempMax: data.daily.temperature_2m_max[i],
-        tempMin: data.daily.temperature_2m_min[i],
-        precipitationMm: data.daily.precipitation_sum[i],
-        weatherCode: data.daily.weather_code[i],
-      })),
-    };
+    const data = await fetchJson<OpenMeteoResponse | OpenMeteoResponse[]>(
+      `${BASE}?${params}`,
+      { revalidate: REVALIDATE_SECONDS, tags: ["weather"], retries: 1 },
+    );
+    const list = Array.isArray(data) ? data : [data];
+    return points.map((_, i) => (list[i] ? toWeatherSnapshot(list[i]) : null));
   } catch (error) {
     console.error("[weather] échec de l'appel Open-Meteo", error);
-    return null;
+    return points.map(() => null);
   }
 }

@@ -5,6 +5,16 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.8.0] - 2027-11-17
+
+### Ajouté
+
+- Cartes : fond sombre en thème sombre, qui suit le changement de thème sans recharger la page.
+
+### Modifié
+
+- Bêta 2.0 : la page des villes s'ouvre sur la carte tant qu'aucun autre affichage n'a été choisi. Les points de la carte reprennent les couleurs des régions, et les puces de région en double disparaissent.
+
 ## [2.7.1] - 2027-11-13
 
 ### Corrigé
@@ -460,7 +470,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.7.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.8.0...HEAD
+[2.8.0]: https://github.com/ramyozi/sinora/compare/v2.7.1...v2.8.0
 [2.7.1]: https://github.com/ramyozi/sinora/compare/v2.7.0...v2.7.1
 [2.7.0]: https://github.com/ramyozi/sinora/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/ramyozi/sinora/compare/v2.5.0...v2.6.0

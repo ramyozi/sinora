@@ -1,0 +1,373 @@
+{
+  "added": [
+    {
+      "slug": "osm-macao-loisir-lost-city-water-park",
+      "source": "generated",
+      "title": {
+        "fr": "Lost City Water Park",
+        "en": "Lost City Water Park",
+        "zh": "珠海梦幻水城"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 5 km au nord du centre de Macao.",
+        "en": "Water park, 5 km north of central Macau.",
+        "zh": "位于澳门市中心北约5公里处的水上乐园。"
+      },
+      "citySlug": "macao",
+      "district": {
+        "fr": "Macao",
+        "en": "Macau",
+        "zh": "澳门"
+      },
+      "coordinates": {
+        "lat": 22.2456427,
+        "lng": 113.5309305
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/904257971",
+        "url": "https://www.openstreetmap.org/way/904257971"
+      }
+    },
+    {
+      "slug": "osm-macao-loisir-grand-resort-deck",
+      "source": "generated",
+      "title": {
+        "fr": "Grand Resort Deck",
+        "en": "Grand Resort Deck",
+        "zh": "天浪淘園"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 6 km au sud du centre de Macao.",
+        "en": "Water park, 6 km south of central Macau.",
+        "zh": "位于澳门市中心南约6公里处的水上乐园。"
+      },
+      "citySlug": "macao",
+      "district": {
+        "fr": "Macao",
+        "en": "Macau",
+        "zh": "澳门"
+      },
+      "coordinates": {
+        "lat": 22.1493302,
+        "lng": 113.5534803
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/8795752963",
+        "url": "https://www.openstreetmap.org/node/8795752963"
+      }
+    },
+    {
+      "slug": "osm-macao-loisir-aqua-world",
+      "source": "generated",
+      "title": {
+        "fr": "Aqua World",
+        "en": "Aqua World",
+        "zh": "水世界"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 6 km au sud du centre de Macao.",
+        "en": "Water park, 6 km south of central Macau.",
+        "zh": "位于澳门市中心南约6公里处的水上乐园。"
+      },
+      "citySlug": "macao",
+      "district": {
+        "fr": "Macao",
+        "en": "Macau",
+        "zh": "澳门"
+      },
+      "coordinates": {
+        "lat": 22.1432511,
+        "lng": 113.5615726
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/8795752962",
+        "url": "https://www.openstreetmap.org/node/8795752962"
+      }
+    },
+    {
+      "slug": "osm-macao-loisir-fun-fun-kart",
+      "source": "generated",
+      "title": {
+        "fr": "Fun Fun Kart",
+        "en": "Fun Fun Kart",
+        "zh": "Fun Fun Kart 卡丁車"
+      },
+      "summary": {
+        "fr": "Karting à 7 km au sud-est du centre de Macao.",
+        "en": "Go-karting, 7 km southeast of central Macau.",
+        "zh": "位于澳门市中心东南约7公里处的卡丁车。"
+      },
+      "citySlug": "macao",
+      "district": {
+        "fr": "Macao",
+        "en": "Macau",
+        "zh": "澳门"
+      },
+      "coordinates": {
+        "lat": 22.1415326,
+        "lng": 113.5730956
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Karting",
+        "en": "Go-karting",
+        "zh": "卡丁车"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/12729337414",
+        "url": "https://www.openstreetmap.org/node/12729337414"
+      }
+    },
+    {
+      "slug": "osm-macao-loisir-zipcity-macau-zipline",
+      "source": "generated",
+      "title": {
+        "fr": "ZIPCITY Macau Zipline",
+        "en": "ZIPCITY Macau Zipline",
+        "zh": "澳門飛索"
+      },
+      "summary": {
+        "fr": "Tyrolienne à 7 km au sud-est du centre de Macao.",
+        "en": "Zip line, 7 km southeast of central Macau.",
+        "zh": "位于澳门市中心东南约7公里处的滑索。"
+      },
+      "citySlug": "macao",
+      "district": {
+        "fr": "Macao",
+        "en": "Macau",
+        "zh": "澳门"
+      },
+      "coordinates": {
+        "lat": 22.1407838,
+        "lng": 113.5736458
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Tyrolienne",
+        "en": "Zip line",
+        "zh": "滑索"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1046445857",
+        "url": "https://www.openstreetmap.org/way/1046445857"
+      }
+    },
+    {
+      "slug": "osm-macao-loisir-chimelong-spaceship-resort",
+      "source": "generated",
+      "title": {
+        "fr": "Chimelong Spaceship Resort",
+        "en": "Chimelong Spaceship Resort",
+        "zh": "长隆宇宙飞船"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 10 km au sud du centre de Macao.",
+        "en": "Amusement park, 10 km south of central Macau.",
+        "zh": "位于澳门市中心南约10公里处的游乐园。"
+      },
+      "citySlug": "macao",
+      "district": {
+        "fr": "Macao",
+        "en": "Macau",
+        "zh": "澳门"
+      },
+      "coordinates": {
+        "lat": 22.0958786,
+        "lng": 113.533558
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1210907955",
+        "url": "https://www.openstreetmap.org/way/1210907955"
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "added": [
+    {
+      "slug": "osm-foshan-loisir-oct-harbour-plus",
+      "source": "generated",
+      "title": {
+        "fr": "OCT Harbour PLUS",
+        "en": "OCT Harbour PLUS",
+        "zh": "顺德华侨城欢乐海岸PLUS"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 30 km au sud-est du centre de Foshan.",
+        "en": "Amusement park, 30 km southeast of central Foshan.",
+        "zh": "位于佛山市中心东南约30公里处的游乐园。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 22.8188384,
+        "lng": 113.2991258
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "relation/17956077",
+        "url": "https://www.openstreetmap.org/relation/17956077",
+        "website": "http://www.octharbourplus.com/",
+        "address": "1 欢乐大道"
+      }
+    },
+    {
+      "slug": "osm-foshan-loisir-foshan-amusement-park-recreation-center",
+      "source": "generated",
+      "title": {
+        "fr": "Foshan Amusement Park Recreation Center",
+        "en": "Foshan Amusement Park Recreation Center",
+        "zh": "佛山乐园"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 2 km à l'ouest du centre de Foshan.",
+        "en": "Amusement park, 2 km west of central Foshan.",
+        "zh": "位于佛山市中心西约2公里处的游乐园。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0240725,
+        "lng": 113.104235
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/196856095",
+        "url": "https://www.openstreetmap.org/way/196856095"
+      }
+    }
+  ]
+}

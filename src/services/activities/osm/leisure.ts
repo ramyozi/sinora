@@ -82,6 +82,19 @@ export function leisureQuery(lat: number, lng: number): string {
 out tags center;`;
 }
 
+// Lieux tagués « parc à thème » qui n'en sont pas : quartiers anciens,
+// jardins fleuris, fermes, lieux fermés.
+const NOT_LEISURE =
+  /abandon|historic|cultural district|blocks|garden|manor|village|agricultur|ecology|tricycle|firefighting|big air|wonder tower|^the (waterfront|summit)\b|evergreen resort|街区|庄园|大观园|消防|废弃/i;
+
+// Le nom dit souvent mieux que le tag ce qu'est le lieu.
+const BY_NAME: [RegExp, LeisureKind][] = [
+  [/water ?park|water ?world|水上乐园|水世界|水公园/i, "water-park"],
+  [/kart|卡丁/i, "karting"],
+  [/zip ?line|滑索|飞索|飛索/i, "zipline"],
+  [/\bski\b|snow (park|world)|滑雪|冰雪/i, "ski"],
+];
+
 export function leisureKindOf(
   tags: Record<string, string>,
 ): LeisureKind | null {
@@ -176,10 +189,20 @@ export function buildCityLeisure(
     const name = readableName(tags);
     const zh = chineseNameOf(tags);
     if (!name || !zh || CHAINS.test(name)) continue;
+    if (NOT_LEISURE.test(`${name} ${zh}`)) continue;
+    const named = BY_NAME.find(([re]) => re.test(`${name} ${zh}`))?.[1];
     const point = { lat, lng };
     const km = distanceKm(point, city.coordinates);
     if (km > maxKm || outsideMainland(point)) continue;
-    candidates.push({ el, tags, kind, name, zh, score: richness(tags), km });
+    candidates.push({
+      el,
+      tags,
+      kind: named ?? kind,
+      name,
+      zh,
+      score: richness(tags),
+      km,
+    });
   }
   candidates.sort((a, b) => b.score - a.score || a.km - b.km);
 

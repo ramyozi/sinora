@@ -1,0 +1,67 @@
+{
+  "added": [
+    {
+      "slug": "osm-wuhan-loisir-wuhan-happy-valley",
+      "source": "generated",
+      "title": {
+        "fr": "Wuhan Happy Valley",
+        "en": "Wuhan Happy Valley",
+        "zh": "武汉欢乐谷"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 8 km à l'est du centre de Wuhan.",
+        "en": "Amusement park, 8 km east of central Wuhan.",
+        "zh": "位于武汉市中心东约8公里处的游乐园。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5936781,
+        "lng": 114.3878759
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/983925430",
+        "url": "https://www.openstreetmap.org/way/983925430"
+      }
+    }
+  ]
+}

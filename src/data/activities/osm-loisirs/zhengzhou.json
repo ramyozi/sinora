@@ -1,0 +1,313 @@
+{
+  "added": [
+    {
+      "slug": "osm-zhengzhou-loisir-oparara-water-park",
+      "source": "generated",
+      "title": {
+        "fr": "Oparara Water Park",
+        "en": "Oparara Water Park",
+        "zh": "奥帕拉拉水公园"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 15 km à l'ouest du centre de Zhengzhou.",
+        "en": "Water park, 15 km west of central Zhengzhou.",
+        "zh": "位于郑州市中心西约15公里处的水上乐园。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.7556036,
+        "lng": 113.4449786
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1372258380",
+        "url": "https://www.openstreetmap.org/way/1372258380"
+      }
+    },
+    {
+      "slug": "osm-zhengzhou-loisir-taohuayu-ski-resort",
+      "source": "generated",
+      "title": {
+        "fr": "Taohuayu Ski Resort",
+        "en": "Taohuayu Ski Resort",
+        "zh": "桃花峪滑雪场"
+      },
+      "summary": {
+        "fr": "Station de ski à 25 km au nord-ouest du centre de Zhengzhou.",
+        "en": "Ski area, 25 km northwest of central Zhengzhou.",
+        "zh": "位于郑州市中心西北约25公里处的滑雪场。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.9523994,
+        "lng": 113.4830911
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Station de ski",
+        "en": "Ski area",
+        "zh": "滑雪场"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1374661233",
+        "url": "https://www.openstreetmap.org/way/1374661233"
+      }
+    },
+    {
+      "slug": "osm-zhengzhou-loisir-zhengzhou-fantawild-adventure",
+      "source": "generated",
+      "title": {
+        "fr": "Zhengzhou Fantawild Adventure",
+        "en": "Zhengzhou Fantawild Adventure",
+        "zh": "郑州方特欢乐世界"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 25 km à l'est du centre de Zhengzhou.",
+        "en": "Amusement park, 25 km east of central Zhengzhou.",
+        "zh": "位于郑州市中心东约25公里处的游乐园。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.7663325,
+        "lng": 113.9240906
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/386120720",
+        "url": "https://www.openstreetmap.org/way/386120720"
+      }
+    },
+    {
+      "slug": "osm-zhengzhou-loisir-zhengzhou-haichang-ocean-park",
+      "source": "generated",
+      "title": {
+        "fr": "Zhengzhou Haichang Ocean Park",
+        "en": "Zhengzhou Haichang Ocean Park",
+        "zh": "郑州海昌海洋世界"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 35 km à l'est du centre de Zhengzhou.",
+        "en": "Amusement park, 35 km east of central Zhengzhou.",
+        "zh": "位于郑州市中心东约35公里处的游乐园。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.787494,
+        "lng": 113.9828353
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1328975871",
+        "url": "https://www.openstreetmap.org/way/1328975871"
+      }
+    },
+    {
+      "slug": "osm-zhengzhou-loisir-jianye-movie-town",
+      "source": "generated",
+      "title": {
+        "fr": "Jianye Movie Town",
+        "en": "Jianye Movie Town",
+        "zh": "建业电影小镇"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 35 km à l'est du centre de Zhengzhou.",
+        "en": "Amusement park, 35 km east of central Zhengzhou.",
+        "zh": "位于郑州市中心东约35公里处的游乐园。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.7770152,
+        "lng": 113.995513
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1328975868",
+        "url": "https://www.openstreetmap.org/way/1328975868"
+      }
+    }
+  ]
+}

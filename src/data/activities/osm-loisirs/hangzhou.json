@@ -1,0 +1,68 @@
+{
+  "added": [
+    {
+      "slug": "osm-hangzhou-loisir-manlong-guiyu-hangzhou-children-s-park",
+      "source": "generated",
+      "title": {
+        "fr": "Manlong Guiyu (Hangzhou Children's Park)",
+        "en": "Manlong Guiyu (Hangzhou Children's Park)",
+        "zh": "满陇桂雨（杭州少儿公园）"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 7 km au sud du centre d'Hangzhou.",
+        "en": "Amusement park, 7 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约7公里处的游乐园。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2182996,
+        "lng": 120.1288824
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "way/526807249",
+        "url": "https://www.openstreetmap.org/way/526807249",
+        "address": "61 虎跑路"
+      }
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "added": [
+    {
+      "slug": "osm-guangzhou-loisir-sunac-snow-park",
+      "source": "generated",
+      "title": {
+        "fr": "Sunac Snow Park",
+        "en": "Sunac Snow Park",
+        "zh": "热雪奇迹(融创雪世界) Sunac Snow Park"
+      },
+      "summary": {
+        "fr": "Station de ski à 35 km au nord du centre de Guangzhou.",
+        "en": "Ski area, 35 km north of central Guangzhou.",
+        "zh": "位于广州市中心北约35公里处的滑雪场。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.4294246,
+        "lng": 113.2262516
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Station de ski",
+        "en": "Ski area",
+        "zh": "滑雪场"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "relation/16275599",
+        "url": "https://www.openstreetmap.org/relation/16275599"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-loisir-guangzhou-rongchuang-amusement-park",
+      "source": "generated",
+      "title": {
+        "fr": "Guangzhou Rongchuang Amusement Park",
+        "en": "Guangzhou Rongchuang Amusement Park",
+        "zh": "广州融创乐园"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 35 km au nord du centre de Guangzhou.",
+        "en": "Amusement park, 35 km north of central Guangzhou.",
+        "zh": "位于广州市中心北约35公里处的游乐园。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.4313958,
+        "lng": 113.2349082
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/846723626",
+        "url": "https://www.openstreetmap.org/way/846723626"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-loisir-guangzhou-junming-paradise",
+      "source": "generated",
+      "title": {
+        "fr": "Guangzhou Junming Paradise",
+        "en": "Guangzhou Junming Paradise",
+        "zh": "钧明欢乐世界"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 35 km à l'est du centre de Guangzhou.",
+        "en": "Amusement park, 35 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约35公里处的游乐园。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1930167,
+        "lng": 113.5885586
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1042761290",
+        "url": "https://www.openstreetmap.org/way/1042761290"
+      }
+    }
+  ]
+}

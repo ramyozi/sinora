@@ -1,0 +1,127 @@
+{
+  "added": [
+    {
+      "slug": "osm-datong-loisir-fantawild-theme-park",
+      "source": "generated",
+      "title": {
+        "fr": "Fantawild Theme Park",
+        "en": "Fantawild Theme Park",
+        "zh": "方特欢乐世界"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 6 km à l'est du centre de Datong.",
+        "en": "Amusement park, 6 km east of central Datong.",
+        "zh": "位于大同市中心东约6公里处的游乐园。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.0578515,
+        "lng": 113.3612373
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/399921466",
+        "url": "https://www.openstreetmap.org/way/399921466"
+      }
+    },
+    {
+      "slug": "osm-datong-loisir-weidu-waterpark",
+      "source": "generated",
+      "title": {
+        "fr": "Weidu Waterpark",
+        "en": "Weidu Waterpark",
+        "zh": "魏都水世界"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 7 km au sud du centre de Datong.",
+        "en": "Water park, 7 km south of central Datong.",
+        "zh": "位于大同市中心南约7公里处的水上乐园。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.0192842,
+        "lng": 113.2855139
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/701973878",
+        "url": "https://www.openstreetmap.org/way/701973878"
+      }
+    }
+  ]
+}

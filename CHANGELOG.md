@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Lieux : 55 lieux de loisirs tirés d'OpenStreetMap dans 23 villes (parcs d'attractions et aquatiques, karting, tyroliennes, pistes de ski couvertes), rangés dans « Sensations et loisirs ». Chaque lieu va à la ville la plus proche.
+
 ## [3.5.0] - 2027-12-13
 
 ### Ajouté

@@ -70,4 +70,28 @@ describe("lieux de loisirs OpenStreetMap", () => {
     expect(added).toHaveLength(LEISURE_CAPS.karting);
     expect(added.some((a) => a.title.en === "Far Karting")).toBe(false);
   });
+
+  it("corrige le type d'après le nom et écarte les faux parcs", () => {
+    const { added } = buildCityLeisure(
+      CITY,
+      [
+        el({
+          tourism: "theme_park",
+          name: "欢乐水世界",
+          "name:en": "Joy Water Park",
+        }),
+        el(
+          {
+            tourism: "theme_park",
+            name: "荷花塘历史文化街区",
+            "name:en": "Hehuatang Historic District",
+          },
+          39.99,
+          116.5,
+        ),
+      ],
+      [],
+    );
+    expect(added.map((a) => a.subCategory.fr)).toEqual(["Parc aquatique"]);
+  });
 });

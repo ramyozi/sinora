@@ -1,0 +1,130 @@
+{
+  "added": [
+    {
+      "slug": "osm-suzhou-loisir-huayi-brothers-movie-world",
+      "source": "generated",
+      "title": {
+        "fr": "Huayi Brothers Movie World",
+        "en": "Huayi Brothers Movie World",
+        "zh": "华谊兄弟电影世界"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 20 km au nord-est du centre de Suzhou.",
+        "en": "Amusement park, 20 km northeast of central Suzhou.",
+        "zh": "位于苏州市中心东北约20公里处的游乐园。"
+      },
+      "citySlug": "suzhou",
+      "district": {
+        "fr": "Suzhou",
+        "en": "Suzhou",
+        "zh": "苏州"
+      },
+      "coordinates": {
+        "lat": 31.3774629,
+        "lng": 120.7863836
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/804615127",
+        "url": "https://www.openstreetmap.org/way/804615127"
+      }
+    },
+    {
+      "slug": "osm-suzhou-loisir-dream-of-the-red-chamber-theme-park",
+      "source": "generated",
+      "title": {
+        "fr": "Dream of the Red Chamber Theme Park",
+        "en": "Dream of the Red Chamber Theme Park",
+        "zh": "红楼梦 上海"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 40 km au sud-est du centre de Suzhou.",
+        "en": "Amusement park, 40 km southeast of central Suzhou.",
+        "zh": "位于苏州市中心东南约40公里处的游乐园。"
+      },
+      "citySlug": "suzhou",
+      "district": {
+        "fr": "Suzhou",
+        "en": "Suzhou",
+        "zh": "苏州"
+      },
+      "coordinates": {
+        "lat": 31.0770241,
+        "lng": 120.9038312
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/160700796",
+        "url": "https://www.openstreetmap.org/way/160700796"
+      }
+    }
+  ]
+}

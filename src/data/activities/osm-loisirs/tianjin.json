@@ -1,0 +1,67 @@
+{
+  "added": [
+    {
+      "slug": "osm-tianjin-loisir-triumph-kingdom",
+      "source": "generated",
+      "title": {
+        "fr": "Triumph Kingdom",
+        "en": "Triumph Kingdom",
+        "zh": "凯旋王国"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 35 km au nord-ouest du centre de Tianjin.",
+        "en": "Amusement park, 35 km northwest of central Tianjin.",
+        "zh": "位于天津市中心西北约35公里处的游乐园。"
+      },
+      "citySlug": "tianjin",
+      "district": {
+        "fr": "Tianjin",
+        "en": "Tianjin",
+        "zh": "天津"
+      },
+      "coordinates": {
+        "lat": 39.3939544,
+        "lng": 117.0088795
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/463199383",
+        "url": "https://www.openstreetmap.org/way/463199383"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "added": [
+    {
+      "slug": "osm-yangshuo-loisir-guilin-romance-park",
+      "source": "generated",
+      "title": {
+        "fr": "Guilin Romance Park",
+        "en": "Guilin Romance Park",
+        "zh": "桂林千古情景区"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 3 km à l'ouest du centre d'Yangshuo.",
+        "en": "Amusement park, 3 km west of central Yangshuo.",
+        "zh": "位于阳朔市中心西约3公里处的游乐园。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7739128,
+        "lng": 110.4632871
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/616451362",
+        "url": "https://www.openstreetmap.org/way/616451362"
+      }
+    }
+  ]
+}

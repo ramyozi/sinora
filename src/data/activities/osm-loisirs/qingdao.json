@@ -1,0 +1,67 @@
+{
+  "added": [
+    {
+      "slug": "osm-qingdao-loisir-qihuan-shanhaijian",
+      "source": "generated",
+      "title": {
+        "fr": "Qihuan Shanhaijian",
+        "en": "Qihuan Shanhaijian",
+        "zh": "奇幻山海间"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 25 km au nord-ouest du centre de Qingdao.",
+        "en": "Amusement park, 25 km northwest of central Qingdao.",
+        "zh": "位于青岛市中心西北约25公里处的游乐园。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.2505153,
+        "lng": 120.1930875
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "way/1465049421",
+        "url": "https://www.openstreetmap.org/way/1465049421"
+      }
+    }
+  ]
+}

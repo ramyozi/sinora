@@ -1,0 +1,257 @@
+{
+  "added": [
+    {
+      "slug": "osm-shanghai-loisir-happy-valley-shanghai",
+      "source": "generated",
+      "title": {
+        "fr": "Happy Valley Shanghai",
+        "en": "Happy Valley Shanghai",
+        "zh": "上海欢乐谷"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 30 km au sud-ouest du centre de Shanghai.",
+        "en": "Amusement park, 30 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约30公里处的游乐园。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.0985402,
+        "lng": 121.2103011
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "way/300799969",
+        "url": "https://www.openstreetmap.org/way/300799969",
+        "hours": "09:00-22:00",
+        "website": "https://sh.happyvalley.cn/play/index.shtml",
+        "address": "888 林湖路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-loisir-dino-water-park",
+      "source": "generated",
+      "title": {
+        "fr": "Dino Water Park",
+        "en": "Dino Water Park",
+        "zh": "热带风暴水上乐园"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 15 km au sud-ouest du centre de Shanghai.",
+        "en": "Water park, 15 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约15公里处的水上乐园。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.1411034,
+        "lng": 121.3676249
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "way/888883225",
+        "url": "https://www.openstreetmap.org/way/888883225",
+        "website": "http://www.64783333.com/"
+      }
+    },
+    {
+      "slug": "osm-shanghai-loisir-andersen-dream-world",
+      "source": "generated",
+      "title": {
+        "fr": "Andersen Dream World",
+        "en": "Andersen Dream World",
+        "zh": "安徒生童话乐园"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 10 km au nord du centre de Shanghai.",
+        "en": "Amusement park, 10 km north of central Shanghai.",
+        "zh": "位于上海市中心北约10公里处的游乐园。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.3263522,
+        "lng": 121.5071629
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/225807023",
+        "url": "https://www.openstreetmap.org/way/225807023"
+      }
+    },
+    {
+      "slug": "osm-shanghai-loisir-shanghai-film-park",
+      "source": "generated",
+      "title": {
+        "fr": "Shanghai Film Park",
+        "en": "Shanghai Film Park",
+        "zh": "车墩影视基地"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 30 km au sud-ouest du centre de Shanghai.",
+        "en": "Amusement park, 30 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约30公里处的游乐园。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.0123401,
+        "lng": 121.308189
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/257580414",
+        "url": "https://www.openstreetmap.org/way/257580414"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "added": [
+    {
+      "slug": "osm-zhangjiajie-loisir-zip-line",
+      "source": "generated",
+      "title": {
+        "fr": "Zip Line",
+        "en": "Zip Line",
+        "zh": "高空滑索"
+      },
+      "summary": {
+        "fr": "Tyrolienne à 40 km au nord-est du centre de Zhangjiajie.",
+        "en": "Zip line, 40 km northeast of central Zhangjiajie.",
+        "zh": "位于张家界市中心东北约40公里处的滑索。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.4014685,
+        "lng": 110.6967549
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Tyrolienne",
+        "en": "Zip line",
+        "zh": "滑索"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/843045639",
+        "url": "https://www.openstreetmap.org/way/843045639"
+      }
+    }
+  ]
+}

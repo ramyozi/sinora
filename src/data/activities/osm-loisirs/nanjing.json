@@ -1,0 +1,127 @@
+{
+  "added": [
+    {
+      "slug": "osm-nanjing-loisir-nanjing-happy-valley",
+      "source": "generated",
+      "title": {
+        "fr": "NANJING HAPPY VALLEY",
+        "en": "NANJING HAPPY VALLEY",
+        "zh": "南京欢乐谷"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 20 km au nord-est du centre de Nankin.",
+        "en": "Amusement park, 20 km northeast of central Nanjing.",
+        "zh": "位于南京市中心东北约20公里处的游乐园。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.1657511,
+        "lng": 118.9921224
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/871561493",
+        "url": "https://www.openstreetmap.org/way/871561493"
+      }
+    },
+    {
+      "slug": "osm-nanjing-loisir-nanjing-playa-maya",
+      "source": "generated",
+      "title": {
+        "fr": "NANJING PLAYA MAYA",
+        "en": "NANJING PLAYA MAYA",
+        "zh": "南京玛雅海滩水公园"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 20 km au nord-est du centre de Nankin.",
+        "en": "Water park, 20 km northeast of central Nanjing.",
+        "zh": "位于南京市中心东北约20公里处的水上乐园。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.1664484,
+        "lng": 118.996443
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/968370624",
+        "url": "https://www.openstreetmap.org/way/968370624"
+      }
+    }
+  ]
+}

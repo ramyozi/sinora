@@ -8,6 +8,7 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 import { getAllCities } from "../../src/data/cities";
+import { distanceKm } from "../../src/services/activities/voyage/build";
 import { getAllActivities } from "../../src/data/activities";
 import type { OsmElement } from "../../src/services/activities/osm/build";
 import { buildCityLeisure } from "../../src/services/activities/osm/leisure";
@@ -34,12 +35,29 @@ function main(): void {
   for (const f of readdirSync(OUT))
     if (f.endsWith(".json")) rmSync(join(OUT, f));
 
+  // Avec un rayon de 40 km, un même lieu remonte pour plusieurs villes
+  // (Shenzhen et Hong Kong, Zhuhai et Macao...) : il va à la plus proche.
+  const cities = getAllCities();
+  const nearest = (el: OsmElement): string | undefined => {
+    const lat = el.lat ?? el.center?.lat;
+    const lng = el.lon ?? el.center?.lon;
+    if (lat === undefined || lng === undefined) return undefined;
+    let best: { slug: string; km: number } | undefined;
+    for (const c of cities) {
+      const km = distanceKm({ lat, lng }, c.coordinates);
+      if (!best || km < best.km) best = { slug: c.slug, km };
+    }
+    return best?.slug;
+  };
+
   const written: string[] = [];
   let total = 0;
-  for (const city of getAllCities()) {
+  for (const city of cities) {
     const file = join(dump, `${city.slug}.json`);
     if (!existsSync(file)) continue;
-    const elements = JSON.parse(readFileSync(file, "utf8")) as OsmElement[];
+    const elements = (
+      JSON.parse(readFileSync(file, "utf8")) as OsmElement[]
+    ).filter((el) => nearest(el) === city.slug);
     const data = buildCityLeisure(
       { slug: city.slug, name: city.name, coordinates: city.coordinates },
       elements,

@@ -1,0 +1,195 @@
+{
+  "added": [
+    {
+      "slug": "osm-harbin-loisir-linda-world",
+      "source": "generated",
+      "title": {
+        "fr": "Linda World",
+        "en": "Linda World",
+        "zh": "哈尔滨世界欢乐城"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 8 km au nord du centre d'Harbin.",
+        "en": "Amusement park, 8 km north of central Harbin.",
+        "zh": "位于哈尔滨市中心北约8公里处的游乐园。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.8795158,
+        "lng": 126.531355
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/12737812601",
+        "url": "https://www.openstreetmap.org/node/12737812601",
+        "hours": "Mo-Su 10:00-21:00",
+        "address": "666 美术家大街"
+      }
+    },
+    {
+      "slug": "osm-harbin-loisir-rongchuang-paradise",
+      "source": "generated",
+      "title": {
+        "fr": "Rongchuang Paradise",
+        "en": "Rongchuang Paradise",
+        "zh": "融创乐园"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 3 km à l'ouest du centre d'Harbin.",
+        "en": "Amusement park, 3 km west of central Harbin.",
+        "zh": "位于哈尔滨市中心西约3公里处的游乐园。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.804978,
+        "lng": 126.4984756
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/549134800",
+        "url": "https://www.openstreetmap.org/way/549134800"
+      }
+    },
+    {
+      "slug": "osm-harbin-loisir-harbin-theme-park",
+      "source": "generated",
+      "title": {
+        "fr": "Harbin Theme Park",
+        "en": "Harbin Theme Park",
+        "zh": "哈尔滨游乐园"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 10 km à l'est du centre d'Harbin.",
+        "en": "Amusement park, 10 km east of central Harbin.",
+        "zh": "位于哈尔滨市中心东约10公里处的游乐园。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7778243,
+        "lng": 126.6625821
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/3480397174",
+        "url": "https://www.openstreetmap.org/node/3480397174"
+      }
+    }
+  ]
+}

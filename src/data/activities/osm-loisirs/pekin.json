@@ -1,0 +1,67 @@
+{
+  "added": [
+    {
+      "slug": "osm-pekin-loisir-journey-to-the-west-theme-park",
+      "source": "generated",
+      "title": {
+        "fr": "Journey to the West Theme Park",
+        "en": "Journey to the West Theme Park",
+        "zh": "西游记主题公园"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 25 km au nord du centre de Pékin.",
+        "en": "Amusement park, 25 km north of central Beijing.",
+        "zh": "位于北京市中心北约25公里处的游乐园。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 40.1266715,
+        "lng": 116.3862269
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/554057379",
+        "url": "https://www.openstreetmap.org/way/554057379"
+      }
+    }
+  ]
+}

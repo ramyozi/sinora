@@ -1,0 +1,383 @@
+{
+  "added": [
+    {
+      "slug": "osm-shenzhen-loisir-shenzhen-xtreme-speedway",
+      "source": "generated",
+      "title": {
+        "fr": "Shenzhen Xtreme Speedway",
+        "en": "Shenzhen Xtreme Speedway",
+        "zh": "深圳极速赛车场"
+      },
+      "summary": {
+        "fr": "Karting à 25 km au nord-ouest du centre de Shenzhen.",
+        "en": "Go-karting, 25 km northwest of central Shenzhen.",
+        "zh": "位于深圳市中心西北约25公里处的卡丁车。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.7117353,
+        "lng": 113.8650908
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Karting",
+        "en": "Go-karting",
+        "zh": "卡丁车"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "way/756106332",
+        "url": "https://www.openstreetmap.org/way/756106332",
+        "hours": "Mo-Fr 09:30-18:30; Sa-Su 9:00-19:00",
+        "website": "http://www.szkarting.com",
+        "address": "上南东路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-loisir-shenzhen-children-amusement-park",
+      "source": "generated",
+      "title": {
+        "fr": "Shenzhen Children Amusement Park",
+        "en": "Shenzhen Children Amusement Park",
+        "zh": "深圳市儿童乐园"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 5 km à l'ouest du centre de Shenzhen.",
+        "en": "Amusement park, 5 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约5公里处的游乐园。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5456679,
+        "lng": 114.0064714
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "way/296199625",
+        "url": "https://www.openstreetmap.org/way/296199625",
+        "hours": "Tu-Su 10:00-18:00",
+        "address": "71号 农林路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-loisir-oct-east-tea-stream-valley",
+      "source": "generated",
+      "title": {
+        "fr": "OCT East Tea Stream Valley",
+        "en": "OCT East Tea Stream Valley",
+        "zh": "东部华侨城 - 茶溪谷"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 25 km au nord-est du centre de Shenzhen.",
+        "en": "Amusement park, 25 km northeast of central Shenzhen.",
+        "zh": "位于深圳市中心东北约25公里处的游乐园。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.6382187,
+        "lng": 114.270566
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "relation/8903005",
+        "url": "https://www.openstreetmap.org/relation/8903005",
+        "hours": "24/7 closed"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-loisir-interlaken-town",
+      "source": "generated",
+      "title": {
+        "fr": "Interlaken Town",
+        "en": "Interlaken Town",
+        "zh": "茵特拉根小镇"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 25 km au nord-est du centre de Shenzhen.",
+        "en": "Amusement park, 25 km northeast of central Shenzhen.",
+        "zh": "位于深圳市中心东北约25公里处的游乐园。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.6347852,
+        "lng": 114.2693465
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "relation/9079150",
+        "url": "https://www.openstreetmap.org/relation/9079150",
+        "address": "东部华侨城茶溪谷"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-loisir-maya-water-park",
+      "source": "generated",
+      "title": {
+        "fr": "Maya Water Park",
+        "en": "Maya Water Park",
+        "zh": "玛雅水公园"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 9 km à l'ouest du centre de Shenzhen.",
+        "en": "Water park, 9 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约9公里处的水上乐园。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5447197,
+        "lng": 113.975053
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1564674154",
+        "url": "https://www.openstreetmap.org/way/1564674154"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-loisir-shenzhen-qianhai-huafa-snow-world",
+      "source": "generated",
+      "title": {
+        "fr": "Shenzhen Qianhai Huafa Snow World",
+        "en": "Shenzhen Qianhai Huafa Snow World",
+        "zh": "深圳前海华发冰雪世界"
+      },
+      "summary": {
+        "fr": "Station de ski à 35 km au nord-ouest du centre de Shenzhen.",
+        "en": "Ski area, 35 km northwest of central Shenzhen.",
+        "zh": "位于深圳市中心西北约35公里处的滑雪场。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.7158159,
+        "lng": 113.7644555
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Station de ski",
+        "en": "Ski area",
+        "zh": "滑雪场"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1442517400",
+        "url": "https://www.openstreetmap.org/way/1442517400"
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "added": [
+    {
+      "slug": "osm-xiangyang-loisir-oct-adventure-bay",
+      "source": "generated",
+      "title": {
+        "fr": "OCT Adventure Bay",
+        "en": "OCT Adventure Bay",
+        "zh": "华侨城奇梦海滩水世界"
+      },
+      "summary": {
+        "fr": "Parc aquatique à 10 km à l'est du centre de Xiangyang.",
+        "en": "Water park, 10 km east of central Xiangyang.",
+        "zh": "位于襄阳市中心东约10公里处的水上乐园。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 31.9970853,
+        "lng": 112.253017
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc aquatique",
+        "en": "Water park",
+        "zh": "水上乐园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "ete"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "way/801453074",
+        "url": "https://www.openstreetmap.org/way/801453074",
+        "website": "https://www.xyoct.com",
+        "address": "内环线"
+      }
+    },
+    {
+      "slug": "osm-xiangyang-loisir-oct-fantasy-valley",
+      "source": "generated",
+      "title": {
+        "fr": "OCT Fantasy Valley",
+        "en": "OCT Fantasy Valley",
+        "zh": "华侨城奇幻谷"
+      },
+      "summary": {
+        "fr": "Parc d'attractions à 10 km à l'est du centre de Xiangyang.",
+        "en": "Amusement park, 10 km east of central Xiangyang.",
+        "zh": "位于襄阳市中心东约10公里处的游乐园。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.0016683,
+        "lng": 112.2539867
+      },
+      "category": "thrill",
+      "subCategory": {
+        "fr": "Parc d'attractions",
+        "en": "Amusement park",
+        "zh": "游乐园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 180,
+        "maxMinutes": 480
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 75,
+      "setting": "outdoor",
+      "weatherSensitivity": "high",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/968361127",
+        "url": "https://www.openstreetmap.org/way/968361127"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+name: Photos des lieux
+
+# Cherche sur Wikimedia Commons une photo pour chaque lieu qui n'en a pas
+# (Commons limite les appels par adresse IP : on le fait ici plutôt qu'en
+# local). Le fichier produit est joint à l'exécution, à relire avant de
+# l'ajouter à src/data/activities/photos.json.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Slugs séparés par des espaces, vide pour tous les lieux sans photo"
+        required: false
+        default: ""
+  pull_request:
+    paths:
+      - scripts/photos/**
+      - src/services/activities/photos/**
+      - .github/workflows/activity-photos.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: activity-photos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/photos/activity-photos.mts photos.json ${{ inputs.slugs }}
+        env:
+          FORCE_COLOR: "0"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: activity-photos
+          path: photos.json

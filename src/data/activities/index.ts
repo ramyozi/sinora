@@ -11,6 +11,7 @@ import { voyageAliasRedirects } from "../../services/activities/voyage/build";
 import { isExcludedGenerated, REPLACED_GENERATED_SLUGS } from "./excluded";
 import { computeEditorialScore } from "./scoring";
 import type { Activity } from "./types";
+import commonsPhotos from "./photos.json";
 
 // ============================================================================
 // Point d'entree du module Activites
@@ -119,6 +120,20 @@ export const activities: Activity[] = [
     c.added.filter((a) => !isExcludedGenerated(a.slug)),
   ),
 ];
+
+// Photos Wikimedia Commons trouvees pour les lieux qui n'en avaient pas
+// (scripts/photos/activity-photos.mts). Le lien de la page du fichier sert
+// d'attribution.
+const photos: Record<string, { url: string; page: string }> = commonsPhotos;
+for (const [i, a] of activities.entries()) {
+  const photo = photos[a.slug];
+  if (photo && !a.coverImageUrl && !a.coverWikiTitle)
+    activities[i] = {
+      ...a,
+      coverImageUrl: photo.url,
+      coverImageAttribution: photo.page,
+    };
+}
 
 // Index par slug pour un acces O(1) depuis les pages de detail.
 const bySlug = new Map(activities.map((a) => [a.slug, a]));

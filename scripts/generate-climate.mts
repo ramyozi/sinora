@@ -27,31 +27,54 @@ async function fetchCity(lat: number, lng: number): Promise<Archive> {
     daily: "temperature_2m_max,temperature_2m_min,precipitation_sum",
     timezone: "Asia/Shanghai",
   });
-  for (let attempt = 0; attempt < 5; attempt++) {
+  for (let attempt = 0; attempt < 8; attempt++) {
     try {
       const res = await fetch(
         `https://archive-api.open-meteo.com/v1/archive?${params}`,
         {
           headers: { "User-Agent": "Sinora/1.3 (+https://github.com/ramyozi/sinora)" },
-          signal: AbortSignal.timeout(60_000),
+          signal: AbortSignal.timeout(30_000),
         },
       );
       if (res.ok) return (await res.json()) as Archive;
+      // Quota dépassé : attendre la minute suivante.
       console.warn(`  HTTP ${res.status}, nouvel essai dans 65 s`);
+      await sleep(65_000);
     } catch (error) {
-      console.warn(`  ${(error as Error).message}, nouvel essai dans 65 s`);
+      // Coupure réseau : réessayer vite.
+      console.warn(`  ${(error as Error).message}, nouvel essai dans 10 s`);
+      await sleep(10_000);
     }
-    await sleep(65_000);
   }
   throw new Error("archive Open-Meteo indisponible");
 }
 
 const round = (n: number, d = 1) => Math.round(n * 10 ** d) / 10 ** d;
-const out: Record<string, { tmax: number; tmin: number; rain: number; rainDays: number }[]> = {};
+const FILE = "src/data/cities/climate.json";
+// Reprise : les villes déjà calculées sont gardées, le fichier est réécrit
+// après chaque ville pour ne rien perdre si le quota coupe l'exécution.
+const previous = fs.existsSync(FILE)
+  ? (JSON.parse(fs.readFileSync(FILE, "utf8")).cities ?? {})
+  : {};
+const out: Record<string, { tmax: number; tmin: number; rain: number; rainDays: number }[]> = previous;
+const save = () =>
+  fs.writeFileSync(
+    FILE,
+    JSON.stringify(
+      {
+        period: `${START.slice(0, 4)}-${END.slice(0, 4)}`,
+        source: "Open-Meteo, archive ERA5 (CC BY 4.0)",
+        cities: out,
+      },
+      null,
+      1,
+    ) + "\n",
+  );
 
 for (const city of getAllCities()) {
+  if (out[city.slug]?.length === 12) continue;
   const { lat, lng } = city.coordinates;
-  console.log(city.slug);
+  console.log(`${city.slug} (${new Date().toISOString().slice(11, 19)})`);
   const { daily } = await fetchCity(lat, lng);
   const acc = Array.from({ length: 12 }, () => ({ tmax: [] as number[], tmin: [] as number[], rain: new Map<string, number>(), wet: new Map<string, number>() }));
   daily.time.forEach((day, i) => {
@@ -75,11 +98,9 @@ for (const city of getAllCities()) {
     rain: Math.round(mean([...a.rain.values()])),
     rainDays: round(mean([...a.wet.values()]), 0),
   }));
+  save();
   await sleep(PAUSE_MS);
 }
 
-fs.writeFileSync(
-  "src/data/cities/climate.json",
-  JSON.stringify({ period: `${START.slice(0, 4)}-${END.slice(0, 4)}`, source: "Open-Meteo, archive ERA5 (CC BY 4.0)", cities: out }, null, 1) + "\n",
-);
+save();
 console.log(`${Object.keys(out).length} villes écrites.`);

@@ -352,6 +352,22 @@
       "allTags": "全部主题",
       "reset": "重置",
       "noResults": "没有城市符合这些筛选条件。"
+    },
+    "climate": {
+      "title": "逐月气候",
+      "subtitle": "{period} 年平均值：每日最高和最低气温，月降水量。",
+      "best": "推荐季节",
+      "now": "本月",
+      "legendTemp": "每日最高与最低气温",
+      "legendRain": "降水（毫米/月）",
+      "tableCaption": "{city}逐月平均气候",
+      "colMonth": "月份",
+      "colMax": "最高",
+      "colMin": "最低",
+      "colRain": "降水",
+      "colRainDays": "降雨天数",
+      "rainUnit": "降水量单位为毫米/月。",
+      "source": "数据：Open-Meteo，ERA5 档案"
     }
   },
   "labels": {
@@ -1391,6 +1407,16 @@
         "heading": "行程安排",
         "events": "行程期间的活动",
         "printedFrom": "由 Sinora 打印"
+      },
+      "climate": {
+        "title": "预计气候",
+        "subtitle": "你的出行日期近十年的平均值，实际天气可能有所不同。",
+        "line": "{month}：{min}° 至 {max}°，降雨 {days} 天",
+        "hints": {
+          "cold": "早晚寒冷：带上保暖衣物",
+          "hot": "天气炎热：轻薄衣物并做好防晒",
+          "rainy": "降雨频繁：带上雨衣或雨伞"
+        }
       }
     },
     "nextTrip": {

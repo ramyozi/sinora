@@ -1426,4 +1426,77 @@ export const eventsWave2: SinoraEvent[] = [
       lastUpdated: "2027-05-14",
     },
   ),
+
+  // Troisième passe (#262) : Xinhua (荷区, 24 juin 2025), Hangzhou Daily
+  // (première fleur le 25 mai 2026), People's Daily (三角梅, 11 avril
+  // 2026), CCTV (exposition annuelle du jardin botanique, novembre 2026).
+  wave2(
+    "hangzhou-west-lake-lotus",
+    "hangzhou",
+    "festival",
+    {
+      fr: "Lotus du lac de l'Ouest",
+      en: "West Lake lotus season",
+      zh: "西湖荷花季",
+    },
+    {
+      fr: "Vingt-quatre parcelles de lotus, environ 150 mu, fleurissent de juin à début septembre autour du lac ; la pleine floraison arrive mi-juillet, à voir tôt le matin au jardin Quyuan Fenghe ou derrière la colline Gushan.",
+      en: "Twenty-four lotus beds, about 150 mu, bloom around the lake from June to early September; peak bloom comes in mid-July, best seen early in the morning at Quyuan Fenghe or behind Gushan hill.",
+      zh: "西湖二十四块荷区约一百五十亩,六月至九月初次第开放,七月中旬全湖盛放,清晨可去曲院风荷、后孤山赏荷。",
+    },
+    [on("2026-06-10", "2026-09-05"), est("2027-06-10", "2027-09-05")],
+    {
+      venue: {
+        fr: "Quyuan Fenghe, lac de l'Ouest",
+        en: "Quyuan Fenghe, West Lake",
+        zh: "西湖曲院风荷",
+      },
+      crowd: "modere",
+      eventPriority: "low",
+      travelImpact: "none",
+      recommendedStayExtensionDays: 0,
+      wikiTitle: "West Lake",
+      niche: ["nature", "photography"],
+      isVerified: true,
+      popularityScore: 45,
+      lastUpdated: "2027-05-15",
+    },
+  ),
+  wave2(
+    "xiamen-bougainvillea",
+    "xiamen",
+    "festival",
+    {
+      fr: "Bougainvilliers, fleur de Xiamen",
+      en: "Bougainvillea, Xiamen's city flower",
+      zh: "厦门三角梅",
+    },
+    {
+      fr: "Fleur emblème de la ville, le bougainvillier recouvre au printemps les maisons traditionnelles minnan ; à l'automne, le jardin botanique en présente chaque année des dizaines de variétés.",
+      en: "The city's emblem flower spills over traditional Minnan houses in spring; in autumn the botanical garden shows dozens of varieties in its annual exhibition.",
+      zh: "三角梅是厦门市花,暮春时节攀满闽南古厝;秋季厦门园林植物园举办一年一度的三角梅品种展。",
+    },
+    [
+      on("2026-04-01", "2026-05-15"),
+      on("2026-10-20", "2026-11-30"),
+      est("2027-04-01", "2027-05-15"),
+      est("2027-10-20", "2027-11-30"),
+    ],
+    {
+      venue: {
+        fr: "Jardin botanique de Xiamen",
+        en: "Xiamen Botanical Garden",
+        zh: "厦门园林植物园",
+      },
+      crowd: "calme",
+      eventPriority: "low",
+      travelImpact: "none",
+      recommendedStayExtensionDays: 0,
+      wikiTitle: "Bougainvillea",
+      niche: ["nature", "photography"],
+      isVerified: true,
+      popularityScore: 30,
+      lastUpdated: "2027-05-15",
+    },
+  ),
 ];

@@ -8,6 +8,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Ajouté
 
 - Événements pour des mois encore vides : saison des érables du mont Qixia et lotus du lac Xuanwu (Nankin), cloches du Nouvel An au temple Hanshan (Suzhou), concert en plein air à la Grande Pagode de l'oie sauvage et soirées d'été au parc Xingqing (Xi'an). Nankin passe de 6 à 11 mois couverts en 2027.
+- Lotus du lac de l'Ouest (Hangzhou, juin à septembre) et bougainvilliers, fleur de Xiamen (printemps et automne). Hangzhou passe à 9 mois couverts, Xiamen à 8.
 
 ## [1.0.0] - 2027-05-10
 

@@ -6,6 +6,9 @@ export interface EstimatedOccurrence {
   title: string;
   start: string;
   end: string;
+  category: SinoraEvent["category"];
+  source: SinoraEvent["source"];
+  popularityScore?: number;
   /** Jours avant le début, depuis `today`. */
   inDays: number;
 }
@@ -37,6 +40,9 @@ export function estimatedToConfirm(
         title: e.title.fr,
         start: o.start,
         end: o.end,
+        category: e.category,
+        source: e.source,
+        popularityScore: e.popularityScore,
         inDays,
       });
     }

@@ -366,7 +366,7 @@ export const eventsSeasonal: SinoraEvent[] = [
     wikiTitle: "Yu Garden",
     occurrences: [
       { start: "2026-01-26", end: "2026-03-03" },
-      { start: "2027-01-15", end: "2027-02-20", estimated: true },
+      { start: "2027-01-15", end: "2027-02-21" },
     ],
     niche: ["photography", "family"],
     isVerified: true,

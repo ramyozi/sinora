@@ -32,4 +32,20 @@ describe("estimatedToConfirm", () => {
     expect(list.map((o) => o.slug)).toEqual(["en-cours", "proche"]);
     expect(list[1].inDays).toBe(22);
   });
+
+  it("donne de quoi vérifier : catégorie et source", () => {
+    const [first] = estimatedToConfirm(
+      [
+        {
+          ...event("x", [
+            { start: "2027-01-20", end: "2027-01-20", estimated: true },
+          ]),
+          category: "sport",
+          source: "community",
+        } as SinoraEvent,
+      ],
+      "2027-01-10",
+    );
+    expect(first).toMatchObject({ category: "sport", source: "community" });
+  });
 });

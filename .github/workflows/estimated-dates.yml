@@ -37,7 +37,7 @@ jobs:
         run: |
           gh label create dates-a-confirmer --color FBCA04 --description "Dates d'événements estimées à vérifier" --force
           EXISTING="$(gh issue list --label dates-a-confirmer --state open --json number --jq '.[0].number')"
-          if grep -q "^| Début" dates.md; then
+          if grep -q "^- \[ \]" dates.md; then
             if [ -n "${EXISTING}" ]; then
               gh issue edit "${EXISTING}" --body-file dates.md
             else

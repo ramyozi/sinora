@@ -10,19 +10,19 @@ const today = new Date().toISOString().slice(0, 10);
 const list = estimatedToConfirm(events, today, horizon);
 
 if (markdown) {
+  const site = "https://sinora.ramzibenmansour.com/fr/events";
   console.log(
     `${list.length} date(s) estimée(s) commencent dans les ${horizon} jours (au ${today}).\n`,
   );
   if (list.length > 0) {
-    console.log("| Début | Fin | Ville | Événement |");
-    console.log("| --- | --- | --- | --- |");
     for (const o of list) {
+      const range = o.start === o.end ? o.start : `${o.start} au ${o.end}`;
       console.log(
-        `| ${o.start} | ${o.end} | ${o.citySlug} | ${o.title} (\`${o.slug}\`) |`,
+        `- [ ] ${range}, ${o.citySlug} : [${o.title}](${site}/${o.slug}) (\`${o.slug}\`, ${o.category}, source ${o.source})`,
       );
     }
     console.log(
-      "\nPour chaque ligne : chercher l'annonce officielle, corriger les dates dans `src/data/events/` et retirer `estimated`.",
+      "\nPour chaque ligne, suivre la marche « Dates d'événements » de CONTRIBUTING.md : annonce officielle, `est(...)` remplacé par `on(...)` ou `estimated` retiré, `lastUpdated` à jour, source citée dans le commit.",
     );
   }
 } else {

@@ -681,7 +681,7 @@ export const eventsAdditions: SinoraEvent[] = [
     wikiTitle: "Xiamen International Marathon",
     occurrences: [
       { start: "2026-01-04", end: "2026-01-04" },
-      { start: "2027-01-03", end: "2027-01-03", estimated: true },
+      { start: "2027-01-10", end: "2027-01-10" },
     ],
     isVerified: true,
     popularityScore: 78,

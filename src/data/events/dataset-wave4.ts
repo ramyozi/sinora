@@ -1632,7 +1632,7 @@ export const eventsWave4: SinoraEvent[] = [
       "The valley's Tibetan villages celebrate New Year: new prayer flags, dances and family meals.",
       "沟内藏寨欢度藏历新年：换新经幡、跳锅庄、阖家团聚。",
     ],
-    [on("2026-02-18", "2026-02-20"), est("2027-02-07", "2027-02-09")],
+    [on("2026-02-18", "2026-02-20"), on("2027-02-07", "2027-02-09")],
     [
       "Villages tibétains de Jiuzhaigou",
       "Jiuzhaigou Tibetan villages",

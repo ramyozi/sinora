@@ -120,7 +120,16 @@ Le carnet est stocké dans le `localStorage` du navigateur. Toute modification d
 
 ## Dates d'événements
 
-Une date pas encore publiée par l'organisateur porte `estimated: true` et s'affiche avec le badge « Dates estimées ». Pour lister celles qui approchent : `pnpm data:estimated [jours]`. Le workflow « Dates à confirmer » tient à jour, chaque mois, une issue avec la liste des 90 jours suivants. Pour confirmer une date : la vérifier sur la source officielle, la corriger si besoin et retirer `estimated`.
+Une date pas encore publiée par l'organisateur porte `estimated: true` (helper `est(...)` dans les fichiers de données) et s'affiche avec le badge « Dates estimées ». Pour lister celles qui approchent : `pnpm data:estimated [jours]`. Le workflow « Dates à confirmer » tient à jour, le 1er de chaque mois, une issue unique (label `dates-a-confirmer`) avec une case par date des 90 jours suivants ; elle se ferme seule quand la liste est vide.
+
+Pour confirmer une date :
+
+1. trouver l'annonce officielle : organisateur, office du tourisme, gouvernement local ou grand média chinois ;
+2. remplacer `est(...)` par `on(...)` (ou retirer `estimated: true`) avec les vraies dates, et corriger la fin si elle a changé ;
+3. mettre à jour `lastUpdated` quand le fichier le porte par événement ;
+4. citer la source dans le message de commit.
+
+Une saison naturelle (floraisons, feuillages, oiseaux migrateurs) reste estimée : on vérifie seulement qu'elle est toujours plausible.
 
 ## Typographie
 

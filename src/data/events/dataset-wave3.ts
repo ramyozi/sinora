@@ -58,7 +58,7 @@ export const eventsWave3: SinoraEvent[] = [
       en: "The first days of the Tibetan year: offerings at the Jokhang, families in festive dress on the Barkhor, homes decorated with lucky symbols.",
       zh: "藏历新年头几天：大昭寺供奉，八廓街上盛装的家庭，家家户户绘上吉祥图案。",
     },
-    [on("2026-02-18", "2026-02-20"), est("2027-02-07", "2027-02-09")],
+    [on("2026-02-18", "2026-02-20"), on("2027-02-07", "2027-02-09")],
     {
       venue: {
         fr: "Jokhang et Barkhor",
@@ -204,7 +204,7 @@ export const eventsWave3: SinoraEvent[] = [
       en: "Tibetan New Year around Ganden Sumtseling Monastery: prayers, offerings and Khampa families in festive dress.",
       zh: "噶丹·松赞林寺一带过藏历新年：祈福供奉，康巴人家盛装出行。",
     },
-    [on("2026-02-18", "2026-02-20"), est("2027-02-07", "2027-02-09")],
+    [on("2026-02-18", "2026-02-20"), on("2027-02-07", "2027-02-09")],
     {
       venue: {
         fr: "Monastère Ganden Sumtseling",

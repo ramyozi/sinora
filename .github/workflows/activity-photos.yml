@@ -7,21 +7,20 @@ name: Photos des lieux
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: "photos (première passe), more (deuxième passe) ou candidates (illustrations)"
+        required: false
+        default: photos
       slugs:
         description: "Slugs séparés par des espaces, vide pour tous les lieux sans photo"
         required: false
         default: ""
-  pull_request:
-    paths:
-      - scripts/photos/**
-      - src/services/activities/photos/**
-      - .github/workflows/activity-photos.yml
 
 permissions:
   contents: read
 
 concurrency:
-  group: activity-photos-${{ github.ref }}
+  group: activity-photos-${{ github.ref }}-${{ inputs.mode }}
   cancel-in-progress: true
 
 jobs:
@@ -38,11 +37,20 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/photos/activity-photos.mts photos.json ${{ inputs.slugs }}
-        env:
-          FORCE_COLOR: "0"
+      - if: ${{ inputs.mode == '' || inputs.mode == 'photos' }}
+        run: pnpm exec tsx --tsconfig tsconfig.json scripts/photos/activity-photos.mts photos.json ${{ inputs.slugs }}
+      - if: ${{ inputs.mode == 'more' }}
+        run: pnpm exec tsx --tsconfig tsconfig.json scripts/photos/activity-photos-more.mts photos.json
+      - if: ${{ inputs.mode == 'candidates' }}
+        run: |
+          pnpm exec tsx --tsconfig tsconfig.json scripts/photos/illustration-candidates.mts candidates.json
+          pip install --quiet pillow
+          python3 scripts/photos/contact-sheets.py candidates.json sheets
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: activity-photos
-          path: photos.json
+          name: activity-photos-${{ inputs.mode || 'photos' }}
+          path: |
+            photos.json
+            candidates.json
+            sheets/

@@ -1,0 +1,107 @@
+import { writeFileSync } from "node:fs";
+import {
+  commonsFileInfo,
+  isFreeLicense,
+  mediawiki,
+  sleep,
+} from "./commons.mts";
+
+// ============================================================================
+// Candidats pour les photos d'illustration
+// ----------------------------------------------------------------------------
+// Pour chaque famille de lieux (cuisine, café, maison de thé, temple...),
+// liste les photos libres de quelques catégories Commons : grand format,
+// paysage, licence libre. Le choix final se fait à l'œil, sur les planches
+// produites par l'action, et va dans src/data/activities/illustrations.json.
+//
+// Usage : tsx scripts/photos/illustration-candidates.mts <sortie.json>
+// ============================================================================
+
+const SOURCES: Record<string, string[]> = {
+  noodles: [
+    "Lanzhou beef noodle soup",
+    "Beef noodle soup",
+    "Dandan noodles",
+    "Biangbiang noodles",
+  ],
+  hotpot: ["Hot pot", "Chongqing hot pot", "Sichuan hot pot"],
+  dumplings: ["Jiaozi", "Xiaolongbao", "Baozi"],
+  barbecue: ["Chuan (food)", "Chinese barbecue"],
+  dimsum: ["Dim sum", "Har gow", "Siu mai", "Char siu bao"],
+  japanese: ["Sushi", "Ramen"],
+  korean: ["Korean barbecue", "Bibimbap"],
+  western: ["Pizza", "Hamburgers"],
+  seafood: ["Steamed fish", "Chinese seafood dishes"],
+  chinese: [
+    "Sichuan cuisine",
+    "Hunan cuisine",
+    "Cantonese cuisine",
+    "Kung pao chicken",
+    "Mapo doufu",
+  ],
+  cafe: ["Latte art", "Cappuccino", "Cups of coffee"],
+  tea: ["Gongfu tea ceremony", "Chinese tea", "Chinese tea sets"],
+  bubbletea: ["Bubble tea"],
+  nightlife: ["Cocktails", "Glasses of beer", "Beer in glasses"],
+  shopping: [
+    "Shopping streets in China",
+    "Night markets in China",
+    "Markets in China",
+  ],
+  museum: ["Chinese bronzes", "Chinese ceramics", "Chinese jade"],
+  monument: [
+    "Dougong",
+    "Chinese roof decorations",
+    "Glazed roof tiles of China",
+  ],
+  spiritual: ["Incense sticks", "Incense burners in China", "Joss sticks"],
+  park: ["Chinese gardens", "Nelumbo nucifera flowers", "Moon gates"],
+  nature: [
+    "Bamboo forests",
+    "Rice terraces in China",
+    "Karst landscapes in China",
+  ],
+  viewpoint: ["Sea of clouds", "Clouds over mountains"],
+  water: ["River boats in China", "Bamboo rafts"],
+  show: ["Peking opera", "Sichuan opera", "Chinese opera"],
+  lanterns: ["Red lanterns", "Lanterns in China", "Chinese lanterns"],
+  workshop: ["Chinese calligraphy", "Chinese ink brushes"],
+};
+
+const out = process.argv[2];
+if (!out) throw new Error("Usage : illustration-candidates.mts <sortie.json>");
+
+const result: Record<string, unknown[]> = {};
+for (const [key, categories] of Object.entries(SOURCES)) {
+  const titles: string[] = [];
+  for (const category of categories) {
+    const json = await mediawiki<{
+      query?: { categorymembers?: { title: string }[] };
+    }>("commons.wikimedia.org", {
+      action: "query",
+      list: "categorymembers",
+      cmtitle: `Category:${category}`,
+      cmtype: "file",
+      cmlimit: "200",
+    });
+    const found = (json.query?.categorymembers ?? [])
+      .map((m) => m.title)
+      .filter((t) => /\.jpe?g$/i.test(t));
+    console.log(`${key} / ${category} : ${found.length} fichiers`);
+    titles.push(...found);
+    await sleep(300);
+  }
+  const info = await commonsFileInfo(titles, 360);
+  result[key] = [...info]
+    .filter(
+      ([, f]) =>
+        f.width >= 1600 &&
+        f.width >= f.height * 1.2 &&
+        isFreeLicense(f.license),
+    )
+    .sort(([, a], [, b]) => b.width * b.height - a.width * a.height)
+    .slice(0, 24)
+    .map(([title, f]) => ({ title, ...f }));
+  console.log(`${key} : ${result[key].length} candidats`);
+}
+writeFileSync(out, `${JSON.stringify(result, null, 2)}\n`);

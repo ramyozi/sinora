@@ -11,6 +11,7 @@ describe("pickView", () => {
   });
   it("refuse un affichage qui n'existe pas pour cette liste", () => {
     expect(pickView("events", "map", "map")).toBe("list");
+    expect(pickView("cities", "calendar", undefined)).toBe("map");
     expect(pickView("activities", "calendar", undefined)).toBe("list");
   });
   it("propose quatre affichages par liste, la liste d'abord", () => {
@@ -18,6 +19,11 @@ describe("pickView", () => {
       expect(views).toHaveLength(4);
       expect(views[0]).toBe("list");
     }
+  });
+  it("ouvre les villes sur la carte, le reste en liste", () => {
+    expect(pickView("cities", undefined, undefined)).toBe("map");
+    expect(pickView("events", undefined, undefined)).toBe("list");
+    expect(pickView("activities", undefined, undefined)).toBe("list");
   });
   it("nomme un cookie par liste", () => {
     expect(viewCookie("activities")).toBe("sinora-view-activities");

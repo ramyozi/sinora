@@ -16,6 +16,11 @@ interface Props {
   cities: City[];
   locale: Locale;
   dict: Dictionary;
+  /**
+   * Bêta : couleurs des lignes de région de la bêta, et ni puces ni panneau
+   * de région, la page les fournit déjà au-dessus de la carte.
+   */
+  beta?: boolean;
 }
 
 const regionColor: Record<CityRegion, string> = {
@@ -46,7 +51,7 @@ function escapeHtml(value: string): string {
 
 // Vue exploration : carte de Chine + marqueurs colorés par région.
 // Hover : popup synthétique. Clic : navigation vers la page ville.
-export function ExplorationMap({ cities, locale, dict }: Props) {
+export function ExplorationMap({ cities, locale, dict, beta = false }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const markersRef = useRef<Marker[]>([]);
@@ -102,7 +107,10 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
       el.href = path(city.slug);
       el.setAttribute("aria-label", city.name[locale]);
       el.className = "exploration-marker";
-      el.style.setProperty("--marker-color", regionColor[city.region]);
+      el.style.setProperty(
+        "--marker-color",
+        beta ? `var(--s-${city.region})` : regionColor[city.region],
+      );
       el.innerHTML = `
         <span class="dot" aria-hidden="true"></span>
         <span class="name">${escapeHtml(city.name[locale])}</span>
@@ -131,7 +139,7 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
       map.remove();
       mapRef.current = null;
     };
-  }, [cities, locale, dict]);
+  }, [cities, locale, dict, beta]);
 
   // Application du filtre region : on cache les marqueurs hors region active.
   useEffect(() => {
@@ -177,7 +185,7 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap gap-2">
+      <div className={beta ? "hidden" : "flex flex-wrap gap-2"}>
         <button
           type="button"
           onClick={() => setActiveRegion("all")}
@@ -225,7 +233,7 @@ export function ExplorationMap({ cities, locale, dict }: Props) {
         {mapFailed && <MapUnavailable message={dict.maps.unavailable} />}
       </div>
 
-      {activeRegion !== "all" && (
+      {!beta && activeRegion !== "all" && (
         <div className="rounded-card border-border bg-surface border p-4">
           <div className="text-muted text-xs tracking-wide uppercase">
             {dict.labels.regions[activeRegion]}

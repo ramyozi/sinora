@@ -12,6 +12,13 @@ export const LIST_VIEWS: Record<ListName, readonly ListView[]> = {
   activities: ["list", "grid", "compact", "map"],
 };
 
+/** Affichage proposé tant que rien n'est choisi : la carte pour les villes. */
+export const DEFAULT_VIEW: Record<ListName, ListView> = {
+  cities: "map",
+  events: "list",
+  activities: "list",
+};
+
 /** Nom du cookie qui retient l'affichage choisi pour une liste. */
 export function viewCookie(list: ListName): string {
   return `sinora-view-${list}`;
@@ -19,7 +26,7 @@ export function viewCookie(list: ListName): string {
 
 /**
  * Affichage à utiliser : celui de l'URL s'il est valable, sinon celui retenu
- * dans le cookie, sinon le premier de la liste.
+ * dans le cookie, sinon celui proposé par défaut pour cette liste.
  */
 export function pickView(
   list: ListName,
@@ -32,7 +39,7 @@ export function pickView(
       return v as ListView;
     }
   }
-  return allowed[0];
+  return DEFAULT_VIEW[list];
 }
 
 /** Écrit le choix dans un cookie d'un an, lisible par le serveur. */

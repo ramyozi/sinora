@@ -80,7 +80,7 @@ test.describe("dans la bêta", () => {
     );
     await expectNoHorizontalOverflow(page);
 
-    await page.goto("/fr/destinations");
+    await page.goto("/fr/destinations?view=list");
     await page
       .getByRole("searchbox", { name: "Chercher une ville" })
       .fill("chengdu");
@@ -165,6 +165,11 @@ test.describe("dans la bêta", () => {
   }) => {
     await page.goto("/fr/destinations");
     const views = page.getByRole("group", { name: "Affichage" });
+    // Sans choix retenu, les villes s'ouvrent sur la carte.
+    await expect(views.getByRole("button", { name: "Carte" })).toHaveAttribute(
+      "aria-pressed",
+      "true",
+    );
     await views.getByRole("button", { name: "Grille" }).click();
     await expect(page.locator(".s-vtile").first()).toBeVisible();
     await views.getByRole("button", { name: "Compacte" }).click();
@@ -210,7 +215,7 @@ test.describe("dans la bêta", () => {
   });
 
   test("la recherche de l'accueil filtre les villes", async ({ page }) => {
-    await page.goto("/fr/destinations?q=gui");
+    await page.goto("/fr/destinations?q=gui&view=list");
     await expect(
       page.getByRole("link", { name: /Guilin/ }).first(),
     ).toBeVisible();

@@ -136,7 +136,7 @@ export function CitiesExplorer({
 
         {view === "map" ? (
           <div className="mt-3.5 overflow-hidden rounded-lg">
-            <ExplorationMap cities={filtered} locale={locale} dict={dict} />
+            <ExplorationMap cities={filtered} locale={locale} dict={dict} beta />
           </div>
         ) : groups.length === 0 ? (
           <p className="s-card s-mut mt-3.5 p-4">{t.none}</p>

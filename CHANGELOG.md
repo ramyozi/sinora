@@ -5,6 +5,15 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.2.0] - 2027-12-03
+
+### Ajouté
+
+- Agenda : quand aucun événement ne correspond, des pistes chiffrées proposent d'élargir (toutes les villes, tous les types, toutes les dates...) et retirent le filtre d'un clic. Avec un ou deux résultats, les mêmes pistes s'affichent sous la liste.
+- Accueil : carte « Reprendre votre voyage » pour le voyage à venir ou en cours, avec le départ ou le jour du voyage.
+- Agenda et lieux : position dans la liste (« 25 à 48 sur n ») au-dessus des flèches de pagination.
+- Photos propres et créditées pour 27 événements de plus, soit 46 sur les 95 qui reprenaient la photo de leur ville.
+
 ## [3.1.0] - 2027-11-30
 
 ### Ajouté
@@ -499,7 +508,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.1.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.2.0...HEAD
+[3.2.0]: https://github.com/ramyozi/sinora/compare/v3.1.0...v3.2.0
 [3.1.0]: https://github.com/ramyozi/sinora/compare/v3.0.0...v3.1.0
 [3.0.0]: https://github.com/ramyozi/sinora/compare/v2.8.0...v3.0.0
 [2.8.0]: https://github.com/ramyozi/sinora/compare/v2.7.1...v2.8.0

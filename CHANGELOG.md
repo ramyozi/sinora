@@ -8,9 +8,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Ajouté
 
 - Zone d'exploration d'un voyage : rayon de 50 à 300 km autour de la ville du jour. Nouveau groupe « À proximité » dans les événements du voyage (distance et dates accessibles), excursions proposées chaque jour avec distance et temps de trajet.
+- Calendrier des événements : filtres multiples (types, villes, affluence), zone autour des villes choisies (50 à 300 km), dates par mois ou plage libre, tri par date, popularité, nom ou durée. Tout est dans l'URL, avec compteur de résultats et réinitialisation.
+- Événements regroupés par mois, badge « En cours » ou « Dans N jours ».
+- Page programme : lien vers le calendrier filtré sur les dates, les villes et le rayon du voyage.
 
 ### Modifié
 
+- Avec une plage de dates, toutes les éditions d'un événement qui la chevauchent sont affichées, plus seulement la prochaine.
+- Libellé français « En ce moment en Chine » à la place de « Trending now en Chine ».
 - Schéma du carnet en version 3 (`exploreRadiusKm`), migration automatique.
 
 ## [0.2.0] - 2026-12-20

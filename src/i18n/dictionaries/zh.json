@@ -203,6 +203,36 @@
       "similar": "更多活动推荐",
       "ongoing": "进行中",
       "openInMaps": "在 Google 地图中查看"
+    },
+    "filters": {
+      "dates": "日期",
+      "from": "从",
+      "to": "至",
+      "upcoming": "即将举行",
+      "categories": "类型",
+      "cities": "城市",
+      "addCity": "添加城市",
+      "radius": "周边范围",
+      "cityOnly": "仅该城市",
+      "crowds": "人流",
+      "sort": "排序",
+      "sorts": {
+        "date": "日期",
+        "popularity": "热度",
+        "name": "名称",
+        "duration": "时长"
+      },
+      "results": "{n} 个活动",
+      "resultsOne": "1 个活动",
+      "reset": "重置",
+      "remove": "移除{label}",
+      "status": {
+        "ongoing": "进行中，还剩 {n} 天",
+        "lastDay": "最后一天",
+        "today": "今天开始",
+        "tomorrow": "明天开始",
+        "inDays": "{n} 天后开始"
+      }
     }
   },
   "destinations": {
@@ -1134,7 +1164,8 @@
         "showMore": "再显示 {n} 个",
         "showLess": "收起",
         "onThisDay": "当天活动",
-        "browseAll": "完整活动日历"
+        "browseAll": "完整活动日历",
+        "openCalendar": "在日历中查看"
       },
       "activities": {
         "ideas": "{city}推荐",

@@ -49,6 +49,8 @@ interface Props {
   image: WikiLeadImage | null;
   locale: Locale;
   dict: Dictionary;
+  /** Situation par rapport a aujourd'hui ("En cours", "Dans 3 jours"). */
+  status?: { label: string; ongoing: boolean } | null;
 }
 
 function formatRange(start: string, end: string, locale: Locale): string {
@@ -75,6 +77,7 @@ export function EventCard({
   image,
   locale,
   dict,
+  status,
 }: Props) {
   const ev = dict.events;
   const params = new URLSearchParams({
@@ -88,10 +91,10 @@ export function EventCard({
   const detailHref = localizedPath(`/events/${event.slug}`, locale);
 
   return (
-    <article className="group overflow-hidden rounded-card border border-border bg-surface transition-colors hover:border-accent/40">
+    <article className="group rounded-card border-border bg-surface hover:border-accent/40 overflow-hidden border transition-colors">
       <Link
         href={detailHref}
-        className="relative block aspect-[16/9] bg-surface-muted"
+        className="bg-surface-muted relative block aspect-[16/9]"
       >
         {image ? (
           <Image
@@ -108,12 +111,12 @@ export function EventCard({
           </div>
         )}
         <span
-          className={`absolute left-3 top-3 rounded-full px-2.5 py-1 text-xs font-medium ${categoryColor[event.category]}`}
+          className={`absolute top-3 left-3 rounded-full px-2.5 py-1 text-xs font-medium ${categoryColor[event.category]}`}
         >
           {ev.categories[event.category]}
         </span>
         <span
-          className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full bg-background/85 px-2.5 py-1 text-xs font-medium text-muted backdrop-blur"
+          className="bg-background/85 text-muted absolute top-3 right-3 inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium backdrop-blur"
           title={ev.crowdLabels[event.crowd]}
         >
           <Users className="size-3" />
@@ -122,15 +125,26 @@ export function EventCard({
       </Link>
 
       <div className="p-5">
-        <h3 className="text-base font-semibold text-foreground">
+        <h3 className="text-foreground text-base font-semibold">
           <Link
             href={detailHref}
-            className="transition-colors hover:text-accent"
+            className="hover:text-accent transition-colors"
           >
             {event.title[locale]}
           </Link>
         </h3>
-        <div className="mt-1 flex flex-wrap items-center gap-3 text-xs text-muted">
+        <div className="text-muted mt-1 flex flex-wrap items-center gap-3 text-xs">
+          {status && (
+            <span
+              className={`rounded-full px-2 py-0.5 font-semibold ${
+                status.ongoing
+                  ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400"
+                  : "bg-accent/10 text-accent"
+              }`}
+            >
+              {status.label}
+            </span>
+          )}
           <span className="inline-flex items-center gap-1">
             <CalendarRange className="size-3.5" />
             {formatRange(occurrence.start, occurrence.end, locale)}
@@ -146,7 +160,7 @@ export function EventCard({
         <div className="mt-3 flex flex-wrap gap-1.5">
           {event.isVerified && (
             <span
-              className="inline-flex items-center gap-1 rounded-full bg-jade/15 px-2 py-0.5 text-xs font-medium text-jade"
+              className="bg-jade/15 text-jade inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium"
               title={ev.badges.verifiedHint}
             >
               <BadgeCheck className="size-3" />
@@ -164,7 +178,7 @@ export function EventCard({
           )}
           {event.lastUpdated && (
             <span
-              className="inline-flex items-center gap-1 rounded-full bg-surface-muted px-2 py-0.5 text-xs text-muted"
+              className="bg-surface-muted text-muted inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs"
               title={`${ev.badges.updatedHint} ${event.lastUpdated}`}
             >
               <RefreshCw className="size-3" />
@@ -172,11 +186,11 @@ export function EventCard({
             </span>
           )}
         </div>
-        <p className="mt-3 text-sm text-muted line-clamp-3">
+        <p className="text-muted mt-3 line-clamp-3 text-sm">
           {event.summary[locale]}
         </p>
         {event.venue && (
-          <p className="mt-2 text-xs text-foreground/70">
+          <p className="text-foreground/70 mt-2 text-xs">
             {event.venue[locale]}
           </p>
         )}
@@ -184,14 +198,14 @@ export function EventCard({
         <div className="mt-5 flex flex-wrap gap-2">
           <Link
             href={plannerHref}
-            className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1.5 text-xs font-medium text-accent-foreground transition-colors hover:bg-accent-hover"
+            className="bg-accent text-accent-foreground hover:bg-accent-hover inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium transition-colors"
           >
             <Sparkles className="size-3.5" />
             {ev.addToTrip}
           </Link>
           <Link
             href={optimizeHref}
-            className="inline-flex items-center gap-1.5 rounded-full border border-border bg-surface px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:border-accent/40"
+            className="border-border bg-surface text-foreground hover:border-accent/40 inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors"
           >
             {ev.optimizeAround}
           </Link>

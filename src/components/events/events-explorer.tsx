@@ -1,223 +1,451 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Filter, MapPin, Search, X } from "lucide-react";
+import {
+  ArrowDownUp,
+  CalendarRange,
+  Filter,
+  MapPin,
+  Radar,
+  Search,
+  X,
+} from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { City } from "@/data/cities";
-import type {
-  EventCategory,
-  EventCrowd,
-  EventOccurrence,
-  SinoraEvent,
-} from "@/data/events";
+import type { EventCategory, EventCrowd, SinoraEvent } from "@/data/events";
+import {
+  EVENT_SORTS,
+  filterEntries,
+  groupByMonth,
+  occurrenceStatus,
+  selectOccurrences,
+  sortEntries,
+  type EventFilterState,
+  type EventSort,
+} from "@/data/events/filters";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { useUrlFilters } from "@/lib/url-filters";
+import { haversineKm } from "@/lib/geo";
+import { fmt, formatIsoDate } from "@/lib/format";
+import { useToday } from "@/components/trip/trip-phase";
 import { EventCard } from "./event-card";
 
-interface DisplayEntry {
-  event: SinoraEvent;
-  occurrence: EventOccurrence;
-}
-
 interface Props {
-  entries: DisplayEntry[];
+  events: SinoraEvent[];
   cityBySlug: Record<string, City>;
   imageBySlug: Record<string, WikiLeadImage | null>;
+  /** Date du rendu serveur, utilisee avant que le navigateur ne donne la sienne. */
+  serverToday: string;
   locale: Locale;
   dict: Dictionary;
 }
 
+const CROWDS: EventCrowd[] = ["calme", "modere", "dense", "extreme"];
+const RADII = [50, 100, 200, 300];
+
+const chip = (active: boolean) =>
+  `rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+    active
+      ? "border-accent bg-accent/10 text-accent"
+      : "border-border bg-surface text-foreground hover:border-accent/40"
+  }`;
+
+const field =
+  "h-9 rounded-lg border border-border bg-background px-2.5 text-sm text-foreground focus:border-accent focus:outline-none";
+
+function toggle<T>(list: T[], value: T): T[] {
+  return list.includes(value)
+    ? list.filter((v) => v !== value)
+    : [...list, value];
+}
+
 export function EventsExplorer({
-  entries,
+  events,
   cityBySlug,
   imageBySlug,
+  serverToday,
   locale,
   dict,
 }: Props) {
   const ev = dict.events;
+  const f = ev.filters;
   const url = useUrlFilters();
-
-  // Dimensions URL-driven : city + category (single). Permettent deep linking
-  // depuis une page ville, partage de lien et back/forward navigateur.
-  const urlCity = url.get("city");
-  const urlCategory = url.get("category");
-  const category: EventCategory | "all" = urlCategory
-    ? (urlCategory as EventCategory)
-    : "all";
-
-  const [crowd, setCrowd] = useState<EventCrowd | "all">("all");
+  const today = useToday() ?? serverToday;
   const [query, setQuery] = useState("");
 
-  function setCategoryFilter(value: EventCategory | "all") {
-    url.setMany({ category: value === "all" ? null : value });
+  // Etat lu depuis l'URL : partageable, et back/forward fonctionnent.
+  // "category" et "city" restent compatibles avec les anciens liens.
+  const radiusParam = Number(url.get("radius"));
+  const sortParam = url.get("sort") as EventSort | null;
+  const state: EventFilterState = {
+    query,
+    categories: url.getList("category") as EventCategory[],
+    cities: url.getList("city"),
+    crowds: url.getList("crowd") as EventCrowd[],
+    from: url.get("from"),
+    to: url.get("to"),
+    radiusKm: RADII.includes(radiusParam) ? radiusParam : null,
+    sort: sortParam && EVENT_SORTS.includes(sortParam) ? sortParam : "date",
+  };
+
+  const distanceKm = useMemo(
+    () => (a: string, b: string) => {
+      const ca = cityBySlug[a];
+      const cb = cityBySlug[b];
+      return ca && cb
+        ? Math.round(haversineKm(ca.coordinates, cb.coordinates))
+        : null;
+    },
+    [cityBySlug],
+  );
+
+  const base = useMemo(
+    () => selectOccurrences(events, today, state.from, state.to),
+    [events, today, state.from, state.to],
+  );
+  const results = sortEntries(
+    filterEntries(base, state, { distanceKm }),
+    state.sort,
+    (e) => e.title[locale],
+  );
+  const groups =
+    state.sort === "date"
+      ? groupByMonth(results)
+      : [{ month: "", entries: results }];
+
+  const categories = useMemo(
+    () => Array.from(new Set(events.map((e) => e.category))),
+    [events],
+  );
+  const cityOptions = useMemo(
+    () =>
+      Object.values(cityBySlug)
+        .filter((c) => !state.cities.includes(c.slug))
+        .sort((a, b) => a.name[locale].localeCompare(b.name[locale], locale)),
+    [cityBySlug, state.cities, locale],
+  );
+  const months = useMemo(() => {
+    const out: string[] = [];
+    const d = new Date(`${today.slice(0, 7)}-01T00:00:00Z`);
+    for (let i = 0; i < 6; i++) {
+      out.push(d.toISOString().slice(0, 7));
+      d.setUTCMonth(d.getUTCMonth() + 1);
+    }
+    return out;
+  }, [today]);
+
+  function setMonth(month: string) {
+    const start = `${month}-01`;
+    const endDate = new Date(`${start}T00:00:00Z`);
+    endDate.setUTCMonth(endDate.getUTCMonth() + 1);
+    endDate.setUTCDate(0);
+    const end = endDate.toISOString().slice(0, 10);
+    const active = state.from === start && state.to === end;
+    url.setMany({ from: active ? null : start, to: active ? null : end });
   }
-  function clearCity() {
-    url.setMany({ city: null });
+
+  function statusOf(occ: { start: string; end: string }) {
+    const s = occurrenceStatus(occ, today);
+    if (s.kind === "ongoing") {
+      return {
+        ongoing: true,
+        label:
+          s.daysLeft === 0
+            ? f.status.lastDay
+            : fmt(f.status.ongoing, { n: s.daysLeft }),
+      };
+    }
+    if (s.kind === "upcoming") {
+      if (s.inDays > 30) return null;
+      return {
+        ongoing: false,
+        label:
+          s.inDays === 0
+            ? f.status.today
+            : s.inDays === 1
+              ? f.status.tomorrow
+              : fmt(f.status.inDays, { n: s.inDays }),
+      };
+    }
+    return null;
   }
+
+  const hasFilters =
+    Boolean(query) ||
+    state.categories.length > 0 ||
+    state.cities.length > 0 ||
+    state.crowds.length > 0 ||
+    Boolean(state.from || state.to) ||
+    state.sort !== "date";
+
   function resetAll() {
-    url.reset(["city", "category"]);
-    setCrowd("all");
+    url.reset(["category", "city", "crowd", "from", "to", "radius", "sort"]);
     setQuery("");
   }
 
-  const categories: EventCategory[] = useMemo(() => {
-    const set = new Set<EventCategory>();
-    for (const e of entries) set.add(e.event.category);
-    return Array.from(set);
-  }, [entries]);
-
-  const filtered = entries.filter(({ event }) => {
-    if (urlCity && event.citySlug !== urlCity) return false;
-    if (category !== "all" && event.category !== category) return false;
-    if (crowd !== "all" && event.crowd !== crowd) return false;
-    if (query.trim()) {
-      const q = query.trim().toLowerCase();
-      const haystack = [
-        event.title.fr,
-        event.title.en,
-        event.title.zh,
-        event.summary.fr,
-        event.summary.en,
-        event.citySlug,
-      ]
-        .join(" ")
-        .toLowerCase();
-      if (!haystack.includes(q)) return false;
-    }
-    return true;
-  });
-
-  const activeCityName = urlCity
-    ? (cityBySlug[urlCity]?.name[locale] ?? null)
-    : null;
-
-  const crowds: EventCrowd[] = ["calme", "modere", "dense", "extreme"];
-
   return (
     <div className="space-y-6">
-      {/* Bandeau de filtres actifs URL-driven : ville (deep link depuis page
-          ville) avec X pour retirer, bouton "Tout effacer" si plusieurs
-          dimensions sont posees. */}
-      {(activeCityName || urlCategory) && (
-        <div className="flex flex-wrap items-center gap-2 rounded-card border border-accent/30 bg-accent/5 px-3 py-2 text-sm">
-          <span className="text-xs font-semibold uppercase tracking-wide text-muted">
-            {ev.activeFilters.label}
-          </span>
-          {activeCityName && (
+      <div className="rounded-card border-border bg-surface space-y-4 border p-4 sm:p-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="text-muted flex items-center gap-2 text-xs tracking-wide uppercase">
+            <Filter className="text-accent size-3.5" />
+            {ev.filterTitle}
+          </div>
+          <div className="flex items-center gap-3">
+            <span
+              className="text-foreground text-sm font-medium"
+              aria-live="polite"
+            >
+              {results.length === 1
+                ? f.resultsOne
+                : fmt(f.results, { n: results.length })}
+            </span>
+            {hasFilters && (
+              <button
+                type="button"
+                onClick={resetAll}
+                className="text-accent inline-flex items-center gap-1 text-xs font-medium hover:underline"
+              >
+                <X className="size-3.5" />
+                {f.reset}
+              </button>
+            )}
+          </div>
+        </div>
+
+        <label className="relative block">
+          <Search className="text-muted absolute top-1/2 left-3 size-4 -translate-y-1/2" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={ev.searchPlaceholder}
+            aria-label={ev.searchPlaceholder}
+            className="border-border bg-surface text-foreground placeholder:text-muted hover:border-accent/40 focus:border-accent h-10 w-full appearance-none rounded-full border pr-4 pl-10 text-sm transition-colors focus:outline-none [&::-webkit-search-cancel-button]:appearance-none"
+          />
+        </label>
+
+        {/* Dates : mois en un clic ou plage libre. */}
+        <fieldset className="space-y-2">
+          <legend className="text-muted mb-2 inline-flex items-center gap-1.5 text-xs font-medium">
+            <CalendarRange className="size-3.5" />
+            {f.dates}
+          </legend>
+          <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              onClick={clearCity}
-              className="inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-0.5 text-xs font-medium text-accent-foreground transition-colors hover:bg-accent/90"
+              onClick={() => url.setMany({ from: null, to: null })}
+              className={chip(!state.from && !state.to)}
             >
-              <MapPin className="size-3" />
-              {activeCityName}
-              <X className="size-3" />
+              {f.upcoming}
             </button>
-          )}
-          <button
-            type="button"
-            onClick={resetAll}
-            className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
-          >
-            <X className="size-3.5" />
-            {ev.activeFilters.clearAll}
-          </button>
-        </div>
-      )}
+            {months.map((m) => {
+              const end = new Date(`${m}-01T00:00:00Z`);
+              end.setUTCMonth(end.getUTCMonth() + 1);
+              end.setUTCDate(0);
+              const active =
+                state.from === `${m}-01` &&
+                state.to === end.toISOString().slice(0, 10);
+              return (
+                <button
+                  key={m}
+                  type="button"
+                  onClick={() => setMonth(m)}
+                  className={chip(active)}
+                >
+                  {formatIsoDate(`${m}-01`, locale, {
+                    month: "short",
+                    year: "2-digit",
+                  })}
+                </button>
+              );
+            })}
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <label className="text-muted flex items-center gap-1.5 text-xs">
+              {f.from}
+              <input
+                type="date"
+                value={state.from ?? ""}
+                onChange={(e) => url.setMany({ from: e.target.value || null })}
+                className={field}
+              />
+            </label>
+            <label className="text-muted flex items-center gap-1.5 text-xs">
+              {f.to}
+              <input
+                type="date"
+                value={state.to ?? ""}
+                min={state.from ?? undefined}
+                onChange={(e) => url.setMany({ to: e.target.value || null })}
+                className={field}
+              />
+            </label>
+          </div>
+        </fieldset>
 
-      <div className="rounded-card border border-border bg-surface p-4">
-        <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-muted">
-          <Filter className="size-3.5 text-accent" />
-          {ev.filterTitle}
-        </div>
+        {/* Types : selection multiple. */}
+        <fieldset>
+          <legend className="text-muted mb-2 text-xs font-medium">
+            {f.categories}
+          </legend>
+          <div className="flex flex-wrap gap-2">
+            {categories.map((c) => (
+              <button
+                key={c}
+                type="button"
+                aria-pressed={state.categories.includes(c)}
+                onClick={() =>
+                  url.setMany({ category: toggle(state.categories, c) })
+                }
+                className={chip(state.categories.includes(c))}
+              >
+                {ev.categories[c]}
+              </button>
+            ))}
+          </div>
+        </fieldset>
 
-        <div className="mt-3">
-          <label className="relative block">
-            <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted" />
-            <input
-              type="search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder={ev.searchPlaceholder}
-              className="h-10 w-full appearance-none rounded-full border border-border bg-surface pl-10 pr-4 text-sm text-foreground placeholder:text-muted transition-colors hover:border-accent/40 focus:border-accent focus:outline-none [&::-webkit-search-cancel-button]:appearance-none [&::-webkit-search-decoration]:appearance-none"
-              aria-label={ev.searchPlaceholder}
-            />
+        {/* Villes et rayon autour. */}
+        <fieldset>
+          <legend className="text-muted mb-2 inline-flex items-center gap-1.5 text-xs font-medium">
+            <MapPin className="size-3.5" />
+            {f.cities}
+          </legend>
+          <div className="flex flex-wrap items-center gap-2">
+            {state.cities.map((slug) => {
+              const name = cityBySlug[slug]?.name[locale] ?? slug;
+              return (
+                <button
+                  key={slug}
+                  type="button"
+                  onClick={() =>
+                    url.setMany({ city: toggle(state.cities, slug) })
+                  }
+                  aria-label={fmt(f.remove, { label: name })}
+                  className="bg-accent text-accent-foreground hover:bg-accent/90 inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-medium"
+                >
+                  {name}
+                  <X className="size-3" />
+                </button>
+              );
+            })}
+            <label>
+              <span className="sr-only">{f.addCity}</span>
+              <select
+                value=""
+                onChange={(e) =>
+                  e.target.value &&
+                  url.setMany({ city: [...state.cities, e.target.value] })
+                }
+                className={field}
+              >
+                <option value="">{f.addCity}</option>
+                {cityOptions.map((c) => (
+                  <option key={c.slug} value={c.slug}>
+                    {c.name[locale]}
+                  </option>
+                ))}
+              </select>
+            </label>
+            {state.cities.length > 0 && (
+              <label className="text-muted inline-flex items-center gap-1.5 text-xs">
+                <Radar className="size-3.5" />
+                {f.radius}
+                <select
+                  value={state.radiusKm ?? ""}
+                  onChange={(e) =>
+                    url.setMany({ radius: e.target.value || null })
+                  }
+                  className={field}
+                >
+                  <option value="">{f.cityOnly}</option>
+                  {RADII.map((r) => (
+                    <option key={r} value={r}>
+                      {r} km
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
+          </div>
+        </fieldset>
+
+        <div className="border-border flex flex-wrap items-end justify-between gap-4 border-t pt-4">
+          <fieldset>
+            <legend className="text-muted mb-2 text-xs font-medium">
+              {f.crowds}
+            </legend>
+            <div className="flex flex-wrap gap-2">
+              {CROWDS.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  aria-pressed={state.crowds.includes(c)}
+                  onClick={() =>
+                    url.setMany({ crowd: toggle(state.crowds, c) })
+                  }
+                  className={chip(state.crowds.includes(c))}
+                >
+                  {ev.crowdLabels[c]}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+          <label className="text-muted inline-flex items-center gap-1.5 text-xs">
+            <ArrowDownUp className="size-3.5" />
+            {f.sort}
+            <select
+              value={state.sort}
+              onChange={(e) =>
+                url.setMany({
+                  sort: e.target.value === "date" ? null : e.target.value,
+                })
+              }
+              className={field}
+            >
+              {EVENT_SORTS.map((s) => (
+                <option key={s} value={s}>
+                  {f.sorts[s]}
+                </option>
+              ))}
+            </select>
           </label>
-        </div>
-        <div className="mt-3 flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setCategoryFilter("all")}
-            className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
-              category === "all"
-                ? "border-foreground bg-foreground text-background"
-                : "border-border bg-surface text-foreground hover:border-accent/40"
-            }`}
-          >
-            {ev.allCategories}
-          </button>
-          {categories.map((c) => (
-            <button
-              key={c}
-              type="button"
-              onClick={() => setCategoryFilter(c)}
-              className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
-                category === c
-                  ? "border-accent bg-accent/10 text-accent"
-                  : "border-border bg-surface text-foreground hover:border-accent/40"
-              }`}
-            >
-              {ev.categories[c]}
-            </button>
-          ))}
-        </div>
-        <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-border pt-3">
-          <span className="text-xs text-muted">{ev.crowdFilter}</span>
-          <button
-            type="button"
-            onClick={() => setCrowd("all")}
-            className={`rounded-full border px-3 py-1 text-xs transition-colors ${
-              crowd === "all"
-                ? "border-foreground bg-foreground text-background"
-                : "border-border bg-surface text-foreground"
-            }`}
-          >
-            {ev.allCrowds}
-          </button>
-          {crowds.map((c) => (
-            <button
-              key={c}
-              type="button"
-              onClick={() => setCrowd(c)}
-              className={`rounded-full border px-3 py-1 text-xs transition-colors ${
-                crowd === c
-                  ? "border-accent bg-accent/10 text-accent"
-                  : "border-border bg-surface text-foreground"
-              }`}
-            >
-              {ev.crowdLabels[c]}
-            </button>
-          ))}
         </div>
       </div>
 
-      {filtered.length === 0 ? (
-        <p className="rounded-card border border-border bg-surface p-10 text-center text-muted">
+      {results.length === 0 ? (
+        <p className="rounded-card border-border bg-surface text-muted border p-10 text-center">
           {ev.empty}
         </p>
       ) : (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map(({ event, occurrence }) => (
-            <EventCard
-              key={`${event.slug}-${occurrence.start}`}
-              event={event}
-              occurrence={occurrence}
-              city={cityBySlug[event.citySlug]}
-              image={imageBySlug[event.slug] ?? null}
-              locale={locale}
-              dict={dict}
-            />
+        <div className="space-y-8">
+          {groups.map((group) => (
+            <section key={group.month || "all"} className="space-y-4">
+              {group.month && (
+                <h2 className="text-foreground text-lg font-semibold first-letter:uppercase">
+                  {formatIsoDate(`${group.month}-01`, locale, {
+                    month: "long",
+                    year: "numeric",
+                  })}
+                </h2>
+              )}
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {group.entries.map(({ event, occurrence }) => (
+                  <EventCard
+                    key={`${event.slug}-${occurrence.start}`}
+                    event={event}
+                    occurrence={occurrence}
+                    city={cityBySlug[event.citySlug]}
+                    image={imageBySlug[event.slug] ?? null}
+                    locale={locale}
+                    dict={dict}
+                    status={statusOf(occurrence)}
+                  />
+                ))}
+              </div>
+            </section>
           ))}
         </div>
       )}

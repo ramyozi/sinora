@@ -203,6 +203,36 @@
       "similar": "Events to discover",
       "ongoing": "Ongoing",
       "openInMaps": "Open in Google Maps"
+    },
+    "filters": {
+      "dates": "Dates",
+      "from": "From",
+      "to": "To",
+      "upcoming": "Upcoming",
+      "categories": "Types",
+      "cities": "Cities",
+      "addCity": "Add a city",
+      "radius": "Radius",
+      "cityOnly": "City only",
+      "crowds": "Crowds",
+      "sort": "Sort by",
+      "sorts": {
+        "date": "Date",
+        "popularity": "Popularity",
+        "name": "Name",
+        "duration": "Duration"
+      },
+      "results": "{n} events",
+      "resultsOne": "1 event",
+      "reset": "Reset",
+      "remove": "Remove {label}",
+      "status": {
+        "ongoing": "On now, {n} days left",
+        "lastDay": "Last day",
+        "today": "Starts today",
+        "tomorrow": "Starts tomorrow",
+        "inDays": "In {n} days"
+      }
     }
   },
   "destinations": {
@@ -1134,7 +1164,8 @@
         "showMore": "Show {n} more",
         "showLess": "Show less",
         "onThisDay": "On this day",
-        "browseAll": "Full calendar"
+        "browseAll": "Full calendar",
+        "openCalendar": "Open in calendar"
       },
       "activities": {
         "ideas": "Ideas in {city}",

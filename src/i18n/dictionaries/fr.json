@@ -136,7 +136,7 @@
     "addToTrip": "Ajouter à mon itinéraire",
     "optimizeAround": "Optimiser autour de cet événement",
     "empty": "Aucun événement ne correspond à ces filtres.",
-    "trendingTitle": "Trending now en Chine",
+    "trendingTitle": "En ce moment en Chine",
     "trendingSubtitle": "Les événements les plus chauds dans les 30 prochains jours, classés par popularité.",
     "badges": {
       "verified": "Vérifié",
@@ -203,6 +203,36 @@
       "similar": "Événements à découvrir",
       "ongoing": "En cours",
       "openInMaps": "Voir dans Google Maps"
+    },
+    "filters": {
+      "dates": "Dates",
+      "from": "Du",
+      "to": "Au",
+      "upcoming": "À venir",
+      "categories": "Types",
+      "cities": "Villes",
+      "addCity": "Ajouter une ville",
+      "radius": "Rayon autour",
+      "cityOnly": "Ville seule",
+      "crowds": "Affluence",
+      "sort": "Trier par",
+      "sorts": {
+        "date": "Date",
+        "popularity": "Popularité",
+        "name": "Nom",
+        "duration": "Durée"
+      },
+      "results": "{n} événements",
+      "resultsOne": "1 événement",
+      "reset": "Réinitialiser",
+      "remove": "Retirer {label}",
+      "status": {
+        "ongoing": "En cours, encore {n} j",
+        "lastDay": "Dernier jour",
+        "today": "Commence aujourd'hui",
+        "tomorrow": "Commence demain",
+        "inDays": "Dans {n} jours"
+      }
     }
   },
   "destinations": {
@@ -1134,7 +1164,8 @@
         "showMore": "Voir {n} de plus",
         "showLess": "Réduire",
         "onThisDay": "Ce jour-là",
-        "browseAll": "Tout le calendrier"
+        "browseAll": "Tout le calendrier",
+        "openCalendar": "Voir dans le calendrier"
       },
       "activities": {
         "ideas": "Idées à {city}",

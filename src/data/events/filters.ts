@@ -1,0 +1,205 @@
+import type {
+  EventCategory,
+  EventCrowd,
+  EventOccurrence,
+  SinoraEvent,
+} from "./types";
+
+// Filtres et tris du calendrier des evenements. Fonctions pures, testees,
+// utilisees par l'explorateur (etat lu depuis l'URL).
+
+export type EventSort = "date" | "popularity" | "name" | "duration";
+
+export const EVENT_SORTS: EventSort[] = [
+  "date",
+  "popularity",
+  "name",
+  "duration",
+];
+
+export interface EventFilterState {
+  query: string;
+  categories: EventCategory[];
+  cities: string[];
+  crowds: EventCrowd[];
+  /** Fenetre de dates (yyyy-mm-dd), bornes incluses. */
+  from: string | null;
+  to: string | null;
+  /** Rayon autour des villes choisies, en km. */
+  radiusKm: number | null;
+  sort: EventSort;
+}
+
+export const emptyEventFilters: EventFilterState = {
+  query: "",
+  categories: [],
+  cities: [],
+  crowds: [],
+  from: null,
+  to: null,
+  radiusKm: null,
+  sort: "date",
+};
+
+export interface EventEntry<E extends SinoraEvent = SinoraEvent> {
+  event: E;
+  occurrence: EventOccurrence;
+}
+
+/**
+ * Occurrences a afficher. Sans fenetre de dates : une seule par evenement,
+ * celle en cours sinon la prochaine. Avec fenetre : toutes celles qui la
+ * chevauchent, en ignorant celles deja terminees.
+ */
+export function selectOccurrences<E extends SinoraEvent>(
+  events: E[],
+  today: string,
+  from: string | null = null,
+  to: string | null = null,
+): EventEntry<E>[] {
+  const out: EventEntry<E>[] = [];
+  const windowStart = from && from > today ? from : today;
+  for (const event of events) {
+    const future = event.occurrences
+      .filter((o) => o.end >= today)
+      .sort((a, b) => a.start.localeCompare(b.start));
+    if (!from && !to) {
+      if (future[0]) out.push({ event, occurrence: future[0] });
+      continue;
+    }
+    for (const occurrence of future) {
+      if (occurrence.end < windowStart) continue;
+      if (to && occurrence.start > to) continue;
+      out.push({ event, occurrence });
+    }
+  }
+  return out;
+}
+
+export interface FilterContext {
+  /** Distance en km entre deux villes, null si inconnue. */
+  distanceKm?: (a: string, b: string) => number | null;
+}
+
+function normalize(text: string): string {
+  return text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
+/** Applique tous les filtres (hors tri). */
+export function filterEntries<E extends SinoraEvent>(
+  entries: EventEntry<E>[],
+  state: EventFilterState,
+  context: FilterContext = {},
+): EventEntry<E>[] {
+  const q = normalize(state.query.trim());
+  const cities = new Set(state.cities);
+  const categories = new Set(state.categories);
+  const crowds = new Set(state.crowds);
+
+  return entries.filter(({ event }) => {
+    if (categories.size > 0 && !categories.has(event.category)) return false;
+    if (crowds.size > 0 && !crowds.has(event.crowd)) return false;
+    if (cities.size > 0 && !cities.has(event.citySlug)) {
+      const radius = state.radiusKm;
+      if (radius == null || !context.distanceKm) return false;
+      const near = state.cities.some((c) => {
+        const km = context.distanceKm!(c, event.citySlug);
+        return km != null && km <= radius;
+      });
+      if (!near) return false;
+    }
+    if (q) {
+      const haystack = normalize(
+        [
+          event.title.fr,
+          event.title.en,
+          event.title.zh,
+          event.summary.fr,
+          event.summary.en,
+          event.citySlug,
+        ].join(" "),
+      );
+      if (!haystack.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+function durationDays(o: EventOccurrence): number {
+  return (
+    Math.round(
+      (Date.parse(`${o.end}T00:00:00Z`) - Date.parse(`${o.start}T00:00:00Z`)) /
+        86_400_000,
+    ) + 1
+  );
+}
+
+/** Trie les entrees ; la date sert toujours de critere secondaire. */
+export function sortEntries<E extends SinoraEvent>(
+  entries: EventEntry<E>[],
+  sort: EventSort,
+  titleOf: (event: E) => string,
+): EventEntry<E>[] {
+  const byDate = (a: EventEntry<E>, b: EventEntry<E>) =>
+    a.occurrence.start.localeCompare(b.occurrence.start);
+  const sorted = [...entries];
+  switch (sort) {
+    case "popularity":
+      return sorted.sort(
+        (a, b) =>
+          (b.event.popularityScore ?? 0) - (a.event.popularityScore ?? 0) ||
+          byDate(a, b),
+      );
+    case "name":
+      return sorted.sort(
+        (a, b) =>
+          titleOf(a.event).localeCompare(titleOf(b.event)) || byDate(a, b),
+      );
+    case "duration":
+      return sorted.sort(
+        (a, b) =>
+          durationDays(a.occurrence) - durationDays(b.occurrence) ||
+          byDate(a, b),
+      );
+    default:
+      return sorted.sort(byDate);
+  }
+}
+
+/** Regroupe par mois de debut (yyyy-mm), dans l'ordre d'arrivee. */
+export function groupByMonth<T extends { occurrence: EventOccurrence }>(
+  entries: T[],
+): { month: string; entries: T[] }[] {
+  const groups: { month: string; entries: T[] }[] = [];
+  for (const entry of entries) {
+    const month = entry.occurrence.start.slice(0, 7);
+    const last = groups[groups.length - 1];
+    if (last && last.month === month) last.entries.push(entry);
+    else groups.push({ month, entries: [entry] });
+  }
+  return groups;
+}
+
+export type OccurrenceStatus =
+  | { kind: "ongoing"; daysLeft: number }
+  | { kind: "upcoming"; inDays: number }
+  | { kind: "past" };
+
+/** Situe une occurrence par rapport au jour courant. */
+export function occurrenceStatus(
+  occurrence: EventOccurrence,
+  today: string,
+): OccurrenceStatus {
+  const diff = (a: string, b: string) =>
+    Math.round(
+      (Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) /
+        86_400_000,
+    );
+  if (occurrence.end < today) return { kind: "past" };
+  if (occurrence.start <= today)
+    return { kind: "ongoing", daysLeft: diff(today, occurrence.end) };
+  return { kind: "upcoming", inDays: diff(today, occurrence.start) };
+}

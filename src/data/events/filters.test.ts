@@ -1,0 +1,197 @@
+import { describe, expect, it } from "vitest";
+import type { SinoraEvent } from "./types";
+import {
+  emptyEventFilters,
+  filterEntries,
+  groupByMonth,
+  occurrenceStatus,
+  selectOccurrences,
+  sortEntries,
+} from "./filters";
+
+function ev(
+  slug: string,
+  citySlug: string,
+  occurrences: { start: string; end: string }[],
+  extra: Partial<SinoraEvent> = {},
+): SinoraEvent {
+  const text = { fr: slug, en: slug, zh: slug };
+  return {
+    slug,
+    title: text,
+    summary: text,
+    category: "festival",
+    citySlug,
+    crowd: "modere",
+    eventPriority: "medium",
+    travelImpact: "none",
+    recommendedStayExtensionDays: 0,
+    occurrences,
+    popularityScore: 50,
+    ...extra,
+  };
+}
+
+const today = "2027-01-10";
+const lanterns = ev(
+  "lanternes",
+  "xian",
+  [
+    { start: "2026-02-15", end: "2026-03-10" },
+    { start: "2027-02-04", end: "2027-02-28" },
+  ],
+  {
+    category: "lantern",
+    popularityScore: 80,
+    title: { fr: "Fête des lanternes", en: "Lantern fair", zh: "灯会" },
+  },
+);
+const ice = ev(
+  "glace",
+  "harbin",
+  [{ start: "2027-01-05", end: "2027-02-25" }],
+  {
+    category: "ice-snow",
+    crowd: "dense",
+    popularityScore: 95,
+  },
+);
+const fair = ev("foire", "pekin", [{ start: "2027-02-06", end: "2027-02-11" }]);
+const canton = ev("canton", "guangzhou", [
+  { start: "2027-04-15", end: "2027-05-05" },
+  { start: "2027-10-15", end: "2027-11-04" },
+]);
+const tianjin = ev("mahua", "tianjin", [
+  { start: "2027-02-08", end: "2027-02-09" },
+]);
+const all = [lanterns, ice, fair, canton, tianjin];
+
+const distances: Record<string, number> = {
+  "pekin|tianjin": 103,
+  "pekin|harbin": 1050,
+};
+const distanceKm = (a: string, b: string) =>
+  distances[`${a}|${b}`] ?? distances[`${b}|${a}`] ?? null;
+
+describe("selectOccurrences", () => {
+  it("garde une seule occurrence a venir ou en cours par evenement", () => {
+    const entries = selectOccurrences(all, today);
+    expect(entries.map((e) => [e.event.slug, e.occurrence.start])).toEqual([
+      ["lanternes", "2027-02-04"],
+      ["glace", "2027-01-05"],
+      ["foire", "2027-02-06"],
+      ["canton", "2027-04-15"],
+      ["mahua", "2027-02-08"],
+    ]);
+  });
+
+  it("avec une fenetre, garde toutes les occurrences qui la chevauchent", () => {
+    const entries = selectOccurrences(
+      [canton, fair],
+      today,
+      "2027-10-01",
+      "2027-12-31",
+    );
+    expect(entries.map((e) => e.occurrence.start)).toEqual(["2027-10-15"]);
+  });
+
+  it("ignore les occurrences terminees meme si la fenetre commence avant", () => {
+    const entries = selectOccurrences(
+      [lanterns],
+      today,
+      "2026-01-01",
+      "2027-12-31",
+    );
+    expect(entries.map((e) => e.occurrence.start)).toEqual(["2027-02-04"]);
+  });
+});
+
+describe("filterEntries", () => {
+  const entries = selectOccurrences(all, today);
+
+  it("combine categories et affluence", () => {
+    const out = filterEntries(entries, {
+      ...emptyEventFilters,
+      categories: ["ice-snow", "lantern"],
+      crowds: ["dense"],
+    });
+    expect(out.map((e) => e.event.slug)).toEqual(["glace"]);
+  });
+
+  it("filtre par villes, etendu par un rayon", () => {
+    const strict = filterEntries(entries, {
+      ...emptyEventFilters,
+      cities: ["pekin"],
+    });
+    expect(strict.map((e) => e.event.slug)).toEqual(["foire"]);
+    const zone = filterEntries(
+      entries,
+      { ...emptyEventFilters, cities: ["pekin"], radiusKm: 150 },
+      { distanceKm },
+    );
+    expect(zone.map((e) => e.event.slug)).toEqual(["foire", "mahua"]);
+  });
+
+  it("cherche sans tenir compte des accents ni de la casse", () => {
+    const out = filterEntries(entries, {
+      ...emptyEventFilters,
+      query: "FETE des LANTERNES",
+    });
+    expect(out.map((e) => e.event.slug)).toEqual(["lanternes"]);
+  });
+});
+
+describe("sortEntries", () => {
+  const entries = selectOccurrences([lanterns, ice, fair], today);
+  const title = (e: SinoraEvent) => e.title.fr;
+
+  it("trie par date, popularite, nom ou duree", () => {
+    expect(
+      sortEntries(entries, "date", title).map((e) => e.event.slug),
+    ).toEqual(["glace", "lanternes", "foire"]);
+    expect(sortEntries(entries, "popularity", title)[0].event.slug).toBe(
+      "glace",
+    );
+    expect(
+      sortEntries(entries, "name", title).map((e) => e.event.slug),
+    ).toEqual(["lanternes", "foire", "glace"]); // "Fête des lanternes" en premier
+    expect(sortEntries(entries, "duration", title)[0].event.slug).toBe("foire");
+  });
+});
+
+describe("groupByMonth et statut", () => {
+  it("regroupe par mois de debut", () => {
+    const sorted = sortEntries(
+      selectOccurrences(all, today),
+      "date",
+      (e) => e.slug,
+    );
+    expect(
+      groupByMonth(sorted).map((g) => [g.month, g.entries.length]),
+    ).toEqual([
+      ["2027-01", 1],
+      ["2027-02", 3],
+      ["2027-04", 1],
+    ]);
+  });
+
+  it("situe une occurrence", () => {
+    expect(
+      occurrenceStatus({ start: "2027-01-05", end: "2027-02-25" }, today),
+    ).toEqual({
+      kind: "ongoing",
+      daysLeft: 46,
+    });
+    expect(
+      occurrenceStatus({ start: "2027-01-12", end: "2027-01-13" }, today),
+    ).toEqual({
+      kind: "upcoming",
+      inDays: 2,
+    });
+    expect(
+      occurrenceStatus({ start: "2027-01-01", end: "2027-01-02" }, today),
+    ).toEqual({
+      kind: "past",
+    });
+  });
+});

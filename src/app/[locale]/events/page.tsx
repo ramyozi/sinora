@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities, type City } from "@/data/cities";
-import { events, type EventOccurrence } from "@/data/events";
+import { defaultPopularity, events, type EventOccurrence } from "@/data/events";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { getWikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { Container } from "@/components/ui/container";
@@ -64,7 +64,12 @@ export default async function EventsPage({
   const sp = await searchParams;
   // Filtre URL-driven `?city=slug` : detection cote serveur pour ajuster le
   // titre SEO et le hero "Evenements a {ville}".
-  const citySlug = typeof sp.city === "string" ? sp.city : null;
+  // Titre "Evenements a X" seulement quand une seule ville est filtree.
+  const cityParam = typeof sp.city === "string" ? sp.city.split(",") : [];
+  const citySlug =
+    cityParam.length === 1 && typeof sp.radius !== "string"
+      ? cityParam[0]
+      : null;
 
   // Selectionner la prochaine occurrence pertinente par evenement.
   const today = new Date();
@@ -102,10 +107,10 @@ export default async function EventsPage({
   return (
     <Container className="py-6 sm:py-16">
       <header className="max-w-2xl">
-        <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs font-medium text-muted">
+        <span className="border-border bg-surface text-muted inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium">
           {entries.length} {dict.events.countLabel}
         </span>
-        <h1 className="mt-3 text-balance text-3xl font-semibold tracking-tight text-foreground sm:mt-4 sm:text-5xl">
+        <h1 className="text-foreground mt-3 text-3xl font-semibold tracking-tight text-balance sm:mt-4 sm:text-5xl">
           {citySlug
             ? dict.events.inCityTitle.replace(
                 "{city}",
@@ -113,7 +118,7 @@ export default async function EventsPage({
               )
             : dict.events.title}
         </h1>
-        <p className="mt-3 text-pretty text-muted">{dict.events.subtitle}</p>
+        <p className="text-muted mt-3 text-pretty">{dict.events.subtitle}</p>
       </header>
 
       <div className="mt-6 space-y-8 sm:mt-10 sm:space-y-12">
@@ -125,7 +130,11 @@ export default async function EventsPage({
           dict={dict}
         />
         <EventsExplorer
-          entries={entries}
+          events={entries.map(({ event }) => ({
+            ...event,
+            popularityScore: event.popularityScore ?? defaultPopularity(event),
+          }))}
+          serverToday={dateKey(today)}
           cityBySlug={cityBySlug}
           imageBySlug={imageBySlug}
           locale={locale}

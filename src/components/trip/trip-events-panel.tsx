@@ -185,6 +185,18 @@ export function TripEventsPanel({
     Partial<Record<TripEventFit, boolean>>
   >({});
   const hasDates = Boolean(trip.dates.start && trip.dates.end);
+  // Calendrier filtre sur le voyage : dates, villes et rayon d'exploration.
+  const calendarHref = (() => {
+    if (!hasDates) return localizedPath("/events", locale);
+    const params = new URLSearchParams({
+      from: trip.dates.start!,
+      to: trip.dates.end!,
+      city: Array.from(new Set(trip.cities)).join(","),
+    });
+    if (trip.exploreRadiusKm)
+      params.set("radius", String(trip.exploreRadiusKm));
+    return `${localizedPath("/events", locale)}?${params.toString()}`;
+  })();
 
   const groups = useMemo(() => {
     const window = {
@@ -221,10 +233,10 @@ export function TripEventsPanel({
           <p className="text-muted mt-1 text-sm">{e.subtitle}</p>
         </div>
         <Link
-          href={localizedPath("/events", locale)}
+          href={calendarHref}
           className="text-accent text-sm font-medium hover:underline"
         >
-          {e.browseAll}
+          {hasDates ? e.openCalendar : e.browseAll}
         </Link>
       </div>
 

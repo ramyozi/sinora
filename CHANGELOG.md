@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.6.1] - 2027-12-20
+
 ### Modifié
 
 - Performances : la fête du moment fait partie de la version en cache de chaque page, choisie par le proxy. Les pages qui ne dépendent pas de la date (lieux, fiches, pages fixes) restent en cache jusqu'au déploiement suivant au lieu d'être refaites chaque jour ; les villes, les événements et les savoir-faire restent rafraîchis chaque jour.
@@ -574,7 +576,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.6.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.6.1...HEAD
+[3.6.1]: https://github.com/ramyozi/sinora/compare/v3.6.0...v3.6.1
 [3.6.0]: https://github.com/ramyozi/sinora/compare/v3.5.2...v3.6.0
 [3.5.2]: https://github.com/ramyozi/sinora/compare/v3.5.1...v3.5.2
 [3.5.1]: https://github.com/ramyozi/sinora/compare/v3.5.0...v3.5.1

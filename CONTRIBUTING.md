@@ -86,7 +86,7 @@ Le carnet est stocké dans le `localStorage` du navigateur. Toute modification d
 
 - d'incrémenter `JOURNAL_SCHEMA_VERSION` ;
 - d'écrire la migration correspondante dans `migrations.ts` ;
-- de la couvrir par un test.
+- d'ajouter l'instantané de la nouvelle version dans `migrations.fixtures.ts`, sans jamais modifier les anciens (les tests de `migrations.test.ts` échouent sinon).
 
 ## Typographie
 

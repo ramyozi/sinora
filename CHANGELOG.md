@@ -8,6 +8,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Modifié
 
 - Événements : chaque fiche porte désormais un titre Wikipedia explicite pour sa photo (52 fiches complétées), et un test l'exige.
+- Carnet : un instantané réel par version du stockage local sert de base à des tests de migration complets (migration, import de sauvegarde, rechargement depuis le navigateur). Une nouvelle version du schéma sans instantané fait échouer les tests.
 
 ## [0.9.1] - 2027-03-22
 

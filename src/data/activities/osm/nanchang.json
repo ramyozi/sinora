@@ -1,0 +1,135 @@
+{
+  "added": [
+    {
+      "slug": "osm-nanchang-11-speed",
+      "source": "generated",
+      "title": {
+        "fr": "11 Speed",
+        "en": "11 Speed",
+        "zh": "拾壹速自行车主题港式茶餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'est du centre de Nanchang.",
+        "en": "Restaurant, 4 km east of central Nanchang.",
+        "zh": "位于南昌市中心东约4公里处的餐厅。"
+      },
+      "citySlug": "nanchang",
+      "district": {
+        "fr": "Nanchang",
+        "en": "Nanchang",
+        "zh": "南昌"
+      },
+      "coordinates": {
+        "lat": 28.6789951,
+        "lng": 115.8951713
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4172565522",
+        "url": "https://www.openstreetmap.org/node/4172565522",
+        "cuisine": "hong kong",
+        "hours": "10:00-21:00",
+        "address": "57号 中山路"
+      }
+    },
+    {
+      "slug": "osm-nanchang-manna",
+      "source": "generated",
+      "title": {
+        "fr": "Manna",
+        "en": "Manna",
+        "zh": "嗎娜 西餐廳"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km à l'ouest du centre de Nanchang.",
+        "en": "Restaurant, 5 km west of central Nanchang.",
+        "zh": "位于南昌市中心西约5公里处的餐厅。"
+      },
+      "citySlug": "nanchang",
+      "district": {
+        "fr": "Nanchang",
+        "en": "Nanchang",
+        "zh": "南昌"
+      },
+      "coordinates": {
+        "lat": 28.6669984,
+        "lng": 115.8085164
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4658086991",
+        "url": "https://www.openstreetmap.org/node/4658086991",
+        "cuisine": "pizza;italian_pizza;american",
+        "address": "梦立方广場二層28-30号 前湖大道"
+      }
+    }
+  ]
+}

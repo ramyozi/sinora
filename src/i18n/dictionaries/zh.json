@@ -1645,6 +1645,8 @@
       "descriptionInEnglish": "英文介绍，来自维基百科。",
       "voyageCredit": "文字:",
       "voyageNote": "本地点来自自由协作的旅行指南 Wikivoyage。实用信息可能有所变动,请以现场为准。",
+      "osmNote": "本地小店信息来自 OpenStreetMap，没有点评，营业时间和菜单可能已变，请以现场为准。",
+      "osmCredit": "OpenStreetMap 贡献者",
       "address": "地址",
       "website": "网站",
       "openInMaps": "在 Google 地图中查看"

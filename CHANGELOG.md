@@ -5,6 +5,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Activités : 777 adresses de quartier tirées d'OpenStreetMap dans 48 villes : petits restaurants, cantines de nouilles et de raviolis, fondues, grillades, maisons de thé, cafés, bars et marchés que les guides ignorent, comme Punk Rock Noodles à Gulou ou les crêpes Zizhang à Xi'an. Les chaînes sont écartées, les fiches les mieux renseignées (cuisine, horaires, adresse) passent en premier, la cuisine locale avant la pizza. Chaque fiche donne horaires, adresse et site quand ils sont connus, avec le crédit « © les contributeurs d'OpenStreetMap » (ODbL).
+
+### Modifié
+
+- Cartes d'activités : un bol remplace les étincelles comme icône des restaurants sans photo.
+
 ## [1.8.0] - 2027-08-25
 
 ### Ajouté

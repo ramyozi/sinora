@@ -1,0 +1,640 @@
+{
+  "added": [
+    {
+      "slug": "osm-nanning-vegetarian-vegan-buffet-for-10-yuan",
+      "source": "generated",
+      "title": {
+        "fr": "vegetarian vegan buffet for 10 yuan",
+        "en": "vegetarian vegan buffet for 10 yuan",
+        "zh": "莲邦素食"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 5 km à l'ouest du centre de Nanning.",
+        "en": "Vegetarian restaurant, 5 km west of central Nanning.",
+        "zh": "位于南宁市中心西约5公里处的素食餐厅。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8162888,
+        "lng": 108.3139565
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6693894585",
+        "url": "https://www.openstreetmap.org/node/6693894585",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-14:00, 17:00-19:30"
+      }
+    },
+    {
+      "slug": "osm-nanning-the-queens-head",
+      "source": "generated",
+      "title": {
+        "fr": "The Queens Head",
+        "en": "The Queens Head",
+        "zh": "英格兰酒吧"
+      },
+      "summary": {
+        "fr": "Bar à 5 km au sud-ouest du centre de Nanning.",
+        "en": "Bar, 5 km southwest of central Nanning.",
+        "zh": "位于南宁市中心西南约5公里处的酒吧。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.7967226,
+        "lng": 108.3275589
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/7136793148",
+        "url": "https://www.openstreetmap.org/node/7136793148",
+        "hours": "We-Mo 19:00+; Tu off",
+        "address": "No.22 Jiangbei Avenue"
+      }
+    },
+    {
+      "slug": "osm-nanning-tea-expert",
+      "source": "generated",
+      "title": {
+        "fr": "Tea Expert",
+        "en": "Tea Expert",
+        "zh": "萃茶师"
+      },
+      "summary": {
+        "fr": "Café à 5 km à l'ouest du centre de Nanning.",
+        "en": "Café, 5 km west of central Nanning.",
+        "zh": "位于南宁市中心西约5公里处的咖啡馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8178237,
+        "lng": 108.3190439
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6975879090",
+        "url": "https://www.openstreetmap.org/node/6975879090",
+        "cuisine": "bubble_tea"
+      }
+    },
+    {
+      "slug": "osm-nanning-halal-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Halal Restaurant",
+        "en": "Halal Restaurant",
+        "zh": "清真饭店"
+      },
+      "summary": {
+        "fr": "Restaurant halal à 5 km à l'ouest du centre de Nanning.",
+        "en": "Halal restaurant, 5 km west of central Nanning.",
+        "zh": "位于南宁市中心西约5公里处的清真餐厅。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8180131,
+        "lng": 108.3139531
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant halal",
+        "en": "Halal restaurant",
+        "zh": "清真餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/12432258688",
+        "url": "https://www.openstreetmap.org/node/12432258688"
+      }
+    },
+    {
+      "slug": "osm-nanning-langxi-comprehensive-market",
+      "source": "generated",
+      "title": {
+        "fr": "Langxi Comprehensive Market",
+        "en": "Langxi Comprehensive Market",
+        "zh": "埌西综合市场"
+      },
+      "summary": {
+        "fr": "Marché en plein centre de Nanning.",
+        "en": "Market, in central Nanning.",
+        "zh": "位于南宁市中心的市场。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8096482,
+        "lng": 108.3600975
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1052219612",
+        "url": "https://www.openstreetmap.org/way/1052219612"
+      }
+    },
+    {
+      "slug": "osm-nanning-citysweet",
+      "source": "generated",
+      "title": {
+        "fr": "CitySweet",
+        "en": "CitySweet",
+        "zh": "都市甜心"
+      },
+      "summary": {
+        "fr": "Café à 5 km à l'ouest du centre de Nanning.",
+        "en": "Café, 5 km west of central Nanning.",
+        "zh": "位于南宁市中心西约5公里处的咖啡馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8172248,
+        "lng": 108.3199093
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/7180445759",
+        "url": "https://www.openstreetmap.org/node/7180445759"
+      }
+    },
+    {
+      "slug": "osm-nanning-mr-u-taste",
+      "source": "generated",
+      "title": {
+        "fr": "Mr.U Taste",
+        "en": "Mr.U Taste",
+        "zh": "乌先生东南亚小馆"
+      },
+      "summary": {
+        "fr": "Café à 5 km à l'ouest du centre de Nanning.",
+        "en": "Café, 5 km west of central Nanning.",
+        "zh": "位于南宁市中心西约5公里处的咖啡馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8179588,
+        "lng": 108.3180248
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/7180441095",
+        "url": "https://www.openstreetmap.org/node/7180441095"
+      }
+    },
+    {
+      "slug": "osm-nanning-food-from-5-yuan",
+      "source": "generated",
+      "title": {
+        "fr": "Food from 5 yuan",
+        "en": "Food from 5 yuan",
+        "zh": "5元桂林米粉"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km à l'ouest du centre de Nanning.",
+        "en": "Restaurant, 5 km west of central Nanning.",
+        "zh": "位于南宁市中心西约5公里处的餐厅。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8245921,
+        "lng": 108.3185609
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13619397302",
+        "url": "https://www.openstreetmap.org/node/13619397302"
+      }
+    },
+    {
+      "slug": "osm-nanning-nanning-trade-market",
+      "source": "generated",
+      "title": {
+        "fr": "Nanning Trade Market",
+        "en": "Nanning Trade Market",
+        "zh": "南宁交易场"
+      },
+      "summary": {
+        "fr": "Marché à 6 km à l'ouest du centre de Nanning.",
+        "en": "Market, 6 km west of central Nanning.",
+        "zh": "位于南宁市中心西约6公里处的市场。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8227195,
+        "lng": 108.3121634
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1077683242",
+        "url": "https://www.openstreetmap.org/way/1077683242"
+      }
+    },
+    {
+      "slug": "osm-nanning-old-water-tower-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Old Water Tower Café",
+        "en": "Old Water Tower Café",
+        "zh": "老水塔咖啡"
+      },
+      "summary": {
+        "fr": "Café à 9 km au nord-ouest du centre de Nanning.",
+        "en": "Café, 9 km northwest of central Nanning.",
+        "zh": "位于南宁市中心西北约9公里处的咖啡馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8476087,
+        "lng": 108.2905072
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "relation/12863840",
+        "url": "https://www.openstreetmap.org/relation/12863840",
+        "cuisine": "steak_house;coffee_shop;pizza;pasta"
+      }
+    }
+  ]
+}

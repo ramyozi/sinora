@@ -1,0 +1,69 @@
+{
+  "added": [
+    {
+      "slug": "osm-fenghuang-ink-stone-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Ink Stone Coffee",
+        "en": "Ink Stone Coffee",
+        "zh": "砚咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Fenghuang.",
+        "en": "Café, in central Fenghuang.",
+        "zh": "位于凤凰古城市中心的咖啡馆。"
+      },
+      "citySlug": "fenghuang",
+      "district": {
+        "fr": "Fenghuang",
+        "en": "Fenghuang",
+        "zh": "凤凰古城"
+      },
+      "coordinates": {
+        "lat": 27.9519281,
+        "lng": 109.6034956
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/5714410123",
+        "url": "https://www.openstreetmap.org/node/5714410123",
+        "cuisine": "western",
+        "address": "138"
+      }
+    }
+  ]
+}

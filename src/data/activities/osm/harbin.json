@@ -1,0 +1,1089 @@
+{
+  "added": [
+    {
+      "slug": "osm-harbin-hot-pot-taidou",
+      "source": "generated",
+      "title": {
+        "fr": "Hot Pot Taidou",
+        "en": "Hot Pot Taidou",
+        "zh": "火锅泰斗"
+      },
+      "summary": {
+        "fr": "Fondue chinoise en plein centre d'Harbin.",
+        "en": "Hot pot restaurant, in central Harbin.",
+        "zh": "位于哈尔滨市中心的火锅店。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.8091074,
+        "lng": 126.5242065
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/12728579201",
+        "url": "https://www.openstreetmap.org/node/12728579201",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 10:00-22:00",
+        "address": "268 利源街"
+      }
+    },
+    {
+      "slug": "osm-harbin-secret-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Secret Garden",
+        "en": "Secret Garden",
+        "zh": "丽兹秘密花园西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km au sud-est du centre d'Harbin.",
+        "en": "Restaurant, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的餐厅。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7637919,
+        "lng": 126.5986287
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/12758848201",
+        "url": "https://www.openstreetmap.org/node/12758848201",
+        "hours": "Mo-Su 10:30-23:00",
+        "address": "6-6 爱建路"
+      }
+    },
+    {
+      "slug": "osm-harbin-bomele",
+      "source": "generated",
+      "title": {
+        "fr": "Bomele",
+        "en": "Bomele",
+        "zh": "芭米莉"
+      },
+      "summary": {
+        "fr": "Café à 7 km au sud-est du centre d'Harbin.",
+        "en": "Café, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的咖啡馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7678804,
+        "lng": 126.6142177
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/7057465085",
+        "url": "https://www.openstreetmap.org/node/7057465085",
+        "hours": "Mo-Su 09:30-21:00",
+        "address": "45 中央大街"
+      }
+    },
+    {
+      "slug": "osm-harbin-red-gate-imperial-banquet",
+      "source": "generated",
+      "title": {
+        "fr": "Red Gate Imperial Banquet",
+        "en": "Red Gate Imperial Banquet",
+        "zh": "红门御宴"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km à l'est du centre d'Harbin.",
+        "en": "Restaurant, 8 km east of central Harbin.",
+        "zh": "位于哈尔滨市中心东约8公里处的餐厅。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.779543,
+        "lng": 126.6326175
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/14272122601",
+        "url": "https://www.openstreetmap.org/node/14272122601",
+        "cuisine": "asian",
+        "address": "29 靖宇街"
+      }
+    },
+    {
+      "slug": "osm-harbin-xijiade-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Xijiade dumplings",
+        "en": "Xijiade dumplings",
+        "zh": "喜家德水饺"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 8 km au sud du centre d'Harbin.",
+        "en": "Dumpling house, 8 km south of central Harbin.",
+        "zh": "位于哈尔滨市中心南约8公里处的饺子馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7309553,
+        "lng": 126.5606356
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/8735833064",
+        "url": "https://www.openstreetmap.org/node/8735833064",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-harbin-tatoc-porque-boteman-estaba-cerrado",
+      "source": "generated",
+      "title": {
+        "fr": "TATOC - Porque Boteman estaba cerrado",
+        "en": "TATOC - Porque Boteman estaba cerrado",
+        "zh": "塔道斯西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km au sud-est du centre d'Harbin.",
+        "en": "Restaurant, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的餐厅。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7727996,
+        "lng": 126.6129985
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/8273520717",
+        "url": "https://www.openstreetmap.org/node/8273520717",
+        "cuisine": "russian"
+      }
+    },
+    {
+      "slug": "osm-harbin-harbin-memory",
+      "source": "generated",
+      "title": {
+        "fr": "Harbin memory",
+        "en": "Harbin memory",
+        "zh": "哈尔滨记忆"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre d'Harbin.",
+        "en": "Restaurant, 8 km south of central Harbin.",
+        "zh": "位于哈尔滨市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7337458,
+        "lng": 126.5583093
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/8736063414",
+        "url": "https://www.openstreetmap.org/node/8736063414",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-harbin-mama-liu-meat-in-casserole",
+      "source": "generated",
+      "title": {
+        "fr": "Mama Liu Meat in casserole",
+        "en": "Mama Liu Meat in casserole",
+        "zh": "刘老妈砂锅坛肉"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre d'Harbin.",
+        "en": "Restaurant, 8 km south of central Harbin.",
+        "zh": "位于哈尔滨市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7308458,
+        "lng": 126.5604495
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/8735833063",
+        "url": "https://www.openstreetmap.org/node/8735833063",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-harbin-dumpling-xi",
+      "source": "generated",
+      "title": {
+        "fr": "Dumpling XI",
+        "en": "Dumpling XI",
+        "zh": "喜家德虾"
+      },
+      "summary": {
+        "fr": "Raviolis chinois en plein centre d'Harbin.",
+        "en": "Dumpling house, in central Harbin.",
+        "zh": "位于哈尔滨市中心的饺子馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.8036312,
+        "lng": 126.5455617
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/12825662801",
+        "url": "https://www.openstreetmap.org/node/12825662801"
+      }
+    },
+    {
+      "slug": "osm-harbin-wangshixing",
+      "source": "generated",
+      "title": {
+        "fr": "Wangshixing",
+        "en": "Wangshixing",
+        "zh": "汪世兴京味烤鸭店(友谊路店)"
+      },
+      "summary": {
+        "fr": "Canard laqué à 7 km au sud-est du centre d'Harbin.",
+        "en": "Peking duck, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的烤鸭店。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7763443,
+        "lng": 126.6095028
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Canard laqué",
+        "en": "Peking duck",
+        "zh": "烤鸭店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/11904490170",
+        "url": "https://www.openstreetmap.org/node/11904490170"
+      }
+    },
+    {
+      "slug": "osm-harbin-dumpling-xi-1",
+      "source": "generated",
+      "title": {
+        "fr": "Dumpling XI (-1 этаж)",
+        "en": "Dumpling XI (-1 этаж)",
+        "zh": "喜家德虾"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 7 km au sud-est du centre d'Harbin.",
+        "en": "Dumpling house, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的饺子馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7767375,
+        "lng": 126.6109293
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/12823286101",
+        "url": "https://www.openstreetmap.org/node/12823286101"
+      }
+    },
+    {
+      "slug": "osm-harbin-bingcheng-chuanshuo-mutton-shashlik-barbecue",
+      "source": "generated",
+      "title": {
+        "fr": "Bingcheng Chuanshuo Mutton Shashlik Barbecue",
+        "en": "Bingcheng Chuanshuo Mutton Shashlik Barbecue",
+        "zh": "冰城串说·羊肉串烧烤"
+      },
+      "summary": {
+        "fr": "Grillades à 7 km au sud-est du centre d'Harbin.",
+        "en": "Barbecue, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的烧烤店。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.768355,
+        "lng": 126.6135413
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14333271301",
+        "url": "https://www.openstreetmap.org/node/14333271301"
+      }
+    },
+    {
+      "slug": "osm-harbin-russian-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Russian Coffee",
+        "en": "Russian Coffee",
+        "zh": "露西亚"
+      },
+      "summary": {
+        "fr": "Café à 7 km au sud-est du centre d'Harbin.",
+        "en": "Café, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的咖啡馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7753329,
+        "lng": 126.6125138
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/7085847902",
+        "url": "https://www.openstreetmap.org/node/7085847902"
+      }
+    },
+    {
+      "slug": "osm-harbin-xiao-zi-tai-tai",
+      "source": "generated",
+      "title": {
+        "fr": "Xiao Zi Tai Tai",
+        "en": "Xiao Zi Tai Tai",
+        "zh": "小资太太茶餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km au sud-est du centre d'Harbin.",
+        "en": "Restaurant, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的餐厅。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7713367,
+        "lng": 126.6124768
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/11919677975",
+        "url": "https://www.openstreetmap.org/node/11919677975"
+      }
+    },
+    {
+      "slug": "osm-harbin-laochang-savory-pancake-shangzhi-street-branch",
+      "source": "generated",
+      "title": {
+        "fr": "Laochang Savory Pancake (Shangzhi Street Branch)",
+        "en": "Laochang Savory Pancake (Shangzhi Street Branch)",
+        "zh": "老昌锅烙(尚志大街店)"
+      },
+      "summary": {
+        "fr": "Café à 7 km au sud-est du centre d'Harbin.",
+        "en": "Café, 7 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约7公里处的咖啡馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7717275,
+        "lng": 126.6159476
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13144391301",
+        "url": "https://www.openstreetmap.org/node/13144391301"
+      }
+    },
+    {
+      "slug": "osm-harbin-lishi-xunjianglao-street-casserole-pot-restaurant-gangtie-st",
+      "source": "generated",
+      "title": {
+        "fr": "Lishi Xunjianglao Street Casserole Pot Restaurant (Gangtie Street Shop)",
+        "en": "Lishi Xunjianglao Street Casserole Pot Restaurant (Gangtie Street Shop)",
+        "zh": "李氏熏酱老街砂锅居(钢铁街店)"
+      },
+      "summary": {
+        "fr": "Café à 8 km au sud-est du centre d'Harbin.",
+        "en": "Café, 8 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约8公里处的咖啡馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.742067,
+        "lng": 126.5893382
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13152270101",
+        "url": "https://www.openstreetmap.org/node/13152270101"
+      }
+    },
+    {
+      "slug": "osm-harbin-bafu-suanxiang-fried-chicken-shu-alley",
+      "source": "generated",
+      "title": {
+        "fr": "Bafu Suanxiang Fried Chicken & Shu Alley",
+        "en": "Bafu Suanxiang Fried Chicken & Shu Alley",
+        "zh": "霸夫蒜香炸鸡&薯条"
+      },
+      "summary": {
+        "fr": "Café à 8 km au sud-est du centre d'Harbin.",
+        "en": "Café, 8 km southeast of central Harbin.",
+        "zh": "位于哈尔滨市中心东南约8公里处的咖啡馆。"
+      },
+      "citySlug": "harbin",
+      "district": {
+        "fr": "Harbin",
+        "en": "Harbin",
+        "zh": "哈尔滨"
+      },
+      "coordinates": {
+        "lat": 45.7663226,
+        "lng": 126.6183927
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/14017304201",
+        "url": "https://www.openstreetmap.org/node/14017304201",
+        "cuisine": "burger;chicken;friture"
+      }
+    }
+  ]
+}

@@ -71,6 +71,11 @@ export function ActivityDetail({
   const gradient = groupGradient[meta.group];
   const im = activity.immersion;
   const v = activity.voyage;
+  const o = activity.osm;
+  // Infos pratiques : la fiche Wikivoyage d'abord, sinon OpenStreetMap.
+  const hours = v?.hours ?? o?.hours;
+  const address = v?.address ?? o?.address;
+  const website = v?.website ?? o?.website;
 
   const duration = formatDuration(
     activity.duration.minMinutes,
@@ -327,7 +332,24 @@ export function ActivityDetail({
               l'origine ouverte de la fiche. */}
           {activity.source === "generated" && (
             <p className="rounded-card border-border bg-surface-muted text-muted border p-3 text-xs">
-              {activity.slug.startsWith("wv-") ? d.voyageNote : d.generatedNote}
+              {o ? (
+                <>
+                  {d.osmNote}{" "}
+                  <a
+                    href={o.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-foreground underline"
+                  >
+                    © {d.osmCredit}
+                  </a>{" "}
+                  (ODbL)
+                </>
+              ) : activity.slug.startsWith("wv-") ? (
+                d.voyageNote
+              ) : (
+                d.generatedNote
+              )}
             </p>
           )}
         </div>
@@ -337,10 +359,10 @@ export function ActivityDetail({
           <h2 className="text-muted text-sm font-semibold tracking-wide uppercase">
             {d.practical}
           </h2>
-          {(activity.openingHours || v?.hours) && (
+          {(activity.openingHours || hours) && (
             <Practical icon={Ticket} label={d.openingHours}>
               {activity.openingHours?.[locale] ?? (
-                <span lang="en">{v?.hours}</span>
+                <span lang="en">{hours}</span>
               )}
             </Practical>
           )}
@@ -356,22 +378,20 @@ export function ActivityDetail({
               )}
             </Practical>
           )}
-          {v?.address && (
+          {address && (
             <Practical icon={MapPin} label={d.address}>
-              <span lang="en">{v.address}</span>
+              <span lang="en">{address}</span>
             </Practical>
           )}
-          {v?.website && (
+          {website && (
             <Practical icon={ExternalLink} label={d.website}>
               <a
-                href={v.website}
+                href={website}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-foreground break-all underline"
               >
-                {v.website
-                  .replace(/^https?:\/\/(www\.)?/, "")
-                  .replace(/\/$/, "")}
+                {website.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
               </a>
             </Practical>
           )}

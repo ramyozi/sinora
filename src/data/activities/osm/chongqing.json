@@ -1,0 +1,1661 @@
+{
+  "added": [
+    {
+      "slug": "osm-chongqing-bollywood-kitchen-hao",
+      "source": "generated",
+      "title": {
+        "fr": "Bollywood Kitchen Hao",
+        "en": "Bollywood Kitchen Hao",
+        "zh": "宝菜坞印度餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au nord-ouest du centre de Chongqing.",
+        "en": "Restaurant, 3 km northwest of central Chongqing.",
+        "zh": "位于重庆市中心西北约3公里处的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.578998,
+        "lng": 106.530209
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/5008753021",
+        "url": "https://www.openstreetmap.org/node/5008753021",
+        "cuisine": "indian",
+        "hours": "Mo-Su 11:00-14:30, 17:00-21:30",
+        "address": "6-6 星天广场好吃街"
+      }
+    },
+    {
+      "slug": "osm-chongqing-susu-fufu-vegetarian-hotpot",
+      "source": "generated",
+      "title": {
+        "fr": "Susu Fufu Vegetarian Hotpot",
+        "en": "Susu Fufu Vegetarian Hotpot",
+        "zh": "素素福福养生火锅"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 2 km à l'est du centre de Chongqing.",
+        "en": "Hot pot restaurant, 2 km east of central Chongqing.",
+        "zh": "位于重庆市中心东约2公里处的火锅店。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5559114,
+        "lng": 106.57513
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13938227965",
+        "url": "https://www.openstreetmap.org/node/13938227965",
+        "cuisine": "hotpot;chinese"
+      }
+    },
+    {
+      "slug": "osm-chongqing-yuwei-hot-pot",
+      "source": "generated",
+      "title": {
+        "fr": "Yuwei Hot Pot",
+        "en": "Yuwei Hot Pot",
+        "zh": "瑜味老火锅"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 3 km au sud-est du centre de Chongqing.",
+        "en": "Hot pot restaurant, 3 km southeast of central Chongqing.",
+        "zh": "位于重庆市中心东南约3公里处的火锅店。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5420457,
+        "lng": 106.5619785
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/8121513998",
+        "url": "https://www.openstreetmap.org/node/8121513998",
+        "cuisine": "hotpot"
+      }
+    },
+    {
+      "slug": "osm-chongqing-underground-zhicheng-old-hot-pot",
+      "source": "generated",
+      "title": {
+        "fr": "Underground Zhicheng Old Hot Pot",
+        "en": "Underground Zhicheng Old Hot Pot",
+        "zh": "地下之城老火锅"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 3 km au nord du centre de Chongqing.",
+        "en": "Hot pot restaurant, 3 km north of central Chongqing.",
+        "zh": "位于重庆市中心北约3公里处的火锅店。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5879707,
+        "lng": 106.5488563
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/11627243734",
+        "url": "https://www.openstreetmap.org/node/11627243734",
+        "cuisine": "重庆;hotpot"
+      }
+    },
+    {
+      "slug": "osm-chongqing-zhao-er-huo-guo-zong-dian",
+      "source": "generated",
+      "title": {
+        "fr": "Zhao Er Huo Guo Zong Dian",
+        "en": "Zhao Er Huo Guo Zong Dian",
+        "zh": "赵二火锅总店"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 3 km à l'est du centre de Chongqing.",
+        "en": "Regional cuisine, 3 km east of central Chongqing.",
+        "zh": "位于重庆市中心东约3公里处的地方菜馆。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5586155,
+        "lng": 106.5800949
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/4460519589",
+        "url": "https://www.openstreetmap.org/node/4460519589",
+        "cuisine": "chinese;regional"
+      }
+    },
+    {
+      "slug": "osm-chongqing-tzl-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "TZL Coffee",
+        "en": "TZL Coffee",
+        "zh": "筒子楼咖啡"
+      },
+      "summary": {
+        "fr": "Café à 4 km au sud-est du centre de Chongqing.",
+        "en": "Café, 4 km southeast of central Chongqing.",
+        "zh": "位于重庆市中心东南约4公里处的咖啡馆。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5466155,
+        "lng": 106.5845679
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/11991238579",
+        "url": "https://www.openstreetmap.org/node/11991238579",
+        "cuisine": "coffee_shop",
+        "hours": "Mo-Su 10:00-20:00",
+        "website": "https://tzl-coffee.github.io/",
+        "address": "32 Haitangxi"
+      }
+    },
+    {
+      "slug": "osm-chongqing-super-li-bandeng-mian",
+      "source": "generated",
+      "title": {
+        "fr": "Super Li Bandeng Mian",
+        "en": "Super Li Bandeng Mian",
+        "zh": "超级李板凳面（总店)"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km à l'est du centre de Chongqing.",
+        "en": "Noodle shop, 3 km east of central Chongqing.",
+        "zh": "位于重庆市中心东约3公里处的面馆。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5661577,
+        "lng": 106.5795981
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13649952401",
+        "url": "https://www.openstreetmap.org/node/13649952401",
+        "cuisine": "chinese;noodles"
+      }
+    },
+    {
+      "slug": "osm-chongqing-pipayuan",
+      "source": "generated",
+      "title": {
+        "fr": "PipaYuan",
+        "en": "PipaYuan",
+        "zh": "枇杷园"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 8 km au sud-est du centre de Chongqing.",
+        "en": "Hot pot restaurant, 8 km southeast of central Chongqing.",
+        "zh": "位于重庆市中心东南约8公里处的火锅店。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.4938873,
+        "lng": 106.5846556
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "way/1418050551",
+        "url": "https://www.openstreetmap.org/way/1418050551",
+        "cuisine": "hotpot"
+      }
+    },
+    {
+      "slug": "osm-chongqing-sususu-vegetarian-buffet-and-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Sususu Vegetarian Buffet and Restaurant",
+        "en": "Sususu Vegetarian Buffet and Restaurant",
+        "zh": "素素素素食自助餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 2 km à l'est du centre de Chongqing.",
+        "en": "Vegetarian restaurant, 2 km east of central Chongqing.",
+        "zh": "位于重庆市中心东约2公里处的素食餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5595513,
+        "lng": 106.5731901
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13904433701",
+        "url": "https://www.openstreetmap.org/node/13904433701",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-chongqing-harbin-dumplins",
+      "source": "generated",
+      "title": {
+        "fr": "Harbin Dumplins",
+        "en": "Harbin Dumplins",
+        "zh": "哈尔滨饺子"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 4 km au sud du centre de Chongqing.",
+        "en": "Dumpling house, 4 km south of central Chongqing.",
+        "zh": "位于重庆市中心南约4公里处的饺子馆。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5262347,
+        "lng": 106.5590417
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4140410224",
+        "url": "https://www.openstreetmap.org/node/4140410224",
+        "cuisine": "dumplings"
+      }
+    },
+    {
+      "slug": "osm-chongqing-chao-shang-gian-xian",
+      "source": "generated",
+      "title": {
+        "fr": "CHAO SHANG GIAN XIAN",
+        "en": "CHAO SHANG GIAN XIAN",
+        "zh": "潮上干线"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Chongqing.",
+        "en": "Restaurant, in central Chongqing.",
+        "zh": "位于重庆市中心的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.573615,
+        "lng": 106.5568145
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13142558201",
+        "url": "https://www.openstreetmap.org/node/13142558201",
+        "cuisine": "asian;chinese;grill"
+      }
+    },
+    {
+      "slug": "osm-chongqing-weiweida-sushi",
+      "source": "generated",
+      "title": {
+        "fr": "Weiweida Sushi",
+        "en": "Weiweida Sushi",
+        "zh": "唯唯达寿司"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km au sud du centre de Chongqing.",
+        "en": "Restaurant, 4 km south of central Chongqing.",
+        "zh": "位于重庆市中心南约4公里处的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.528794,
+        "lng": 106.5609656
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4140410229",
+        "url": "https://www.openstreetmap.org/node/4140410229",
+        "cuisine": "sushi"
+      }
+    },
+    {
+      "slug": "osm-chongqing-south-mountain-spring-bean-jelly",
+      "source": "generated",
+      "title": {
+        "fr": "South Mountain Spring Bean Jelly",
+        "en": "South Mountain Spring Bean Jelly",
+        "zh": "南山泉水豆花"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au sud-est du centre de Chongqing.",
+        "en": "Restaurant, 5 km southeast of central Chongqing.",
+        "zh": "位于重庆市中心东南约5公里处的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5439233,
+        "lng": 106.6028315
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4139789932",
+        "url": "https://www.openstreetmap.org/node/4139789932",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-chongqing-guizhou-nong-jia-yang-rou-fen",
+      "source": "generated",
+      "title": {
+        "fr": "Guizhou Nong Jia Yang Rou Fen",
+        "en": "Guizhou Nong Jia Yang Rou Fen",
+        "zh": "贵州农家羊肉粉"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-ouest du centre de Chongqing.",
+        "en": "Restaurant, 2 km southwest of central Chongqing.",
+        "zh": "位于重庆市中心西南约2公里处的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5508662,
+        "lng": 106.5329498
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14415526801",
+        "url": "https://www.openstreetmap.org/node/14415526801",
+        "address": "鹅岭正街"
+      }
+    },
+    {
+      "slug": "osm-chongqing-tipsy-chuan",
+      "source": "generated",
+      "title": {
+        "fr": "Tipsy Chuan",
+        "en": "Tipsy Chuan",
+        "zh": "醉隐川老灶川菜"
+      },
+      "summary": {
+        "fr": "Restaurant sichuanais à 3 km à l'est du centre de Chongqing.",
+        "en": "Sichuan restaurant, 3 km east of central Chongqing.",
+        "zh": "位于重庆市中心东约3公里处的川菜馆。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5597224,
+        "lng": 106.5775696
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant sichuanais",
+        "en": "Sichuan restaurant",
+        "zh": "川菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14423845901",
+        "url": "https://www.openstreetmap.org/node/14423845901"
+      }
+    },
+    {
+      "slug": "osm-chongqing-sparkling-sky-bar-30-north",
+      "source": "generated",
+      "title": {
+        "fr": "Sparkling Sky Bar 30° North",
+        "en": "Sparkling Sky Bar 30° North",
+        "zh": "北纬30°重庆之眼"
+      },
+      "summary": {
+        "fr": "Bar à 4 km au nord-est du centre de Chongqing.",
+        "en": "Bar, 4 km northeast of central Chongqing.",
+        "zh": "位于重庆市中心东北约4公里处的酒吧。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5808623,
+        "lng": 106.582319
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13149280417",
+        "url": "https://www.openstreetmap.org/node/13149280417"
+      }
+    },
+    {
+      "slug": "osm-chongqing-ginkgo-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Ginkgo coffee",
+        "en": "Ginkgo coffee",
+        "zh": "银杏咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Chongqing.",
+        "en": "Café, in central Chongqing.",
+        "zh": "位于重庆市中心的咖啡馆。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5714586,
+        "lng": 106.5407216
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13518459502",
+        "url": "https://www.openstreetmap.org/node/13518459502"
+      }
+    },
+    {
+      "slug": "osm-chongqing-jiangbei-tea-house",
+      "source": "generated",
+      "title": {
+        "fr": "Jiangbei Tea House",
+        "en": "Jiangbei Tea House",
+        "zh": "江北茶园"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Chongqing.",
+        "en": "Café, in central Chongqing.",
+        "zh": "位于重庆市中心的咖啡馆。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5753344,
+        "lng": 106.548104
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8179894792",
+        "url": "https://www.openstreetmap.org/node/8179894792"
+      }
+    },
+    {
+      "slug": "osm-chongqing-lanhill-ice-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Lanhill Ice Bar",
+        "en": "Lanhill Ice Bar",
+        "zh": "朗丘冰吧"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au sud-est du centre de Chongqing.",
+        "en": "Bar, 2 km southeast of central Chongqing.",
+        "zh": "位于重庆市中心东南约2公里处的酒吧。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5526453,
+        "lng": 106.5646439
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/14411537101",
+        "url": "https://www.openstreetmap.org/node/14411537101"
+      }
+    },
+    {
+      "slug": "osm-chongqing-ye-shui-gou-market",
+      "source": "generated",
+      "title": {
+        "fr": "Ye Shui Gou Market",
+        "en": "Ye Shui Gou Market",
+        "zh": "野水沟市场"
+      },
+      "summary": {
+        "fr": "Marché à 2 km au nord-ouest du centre de Chongqing.",
+        "en": "Market, 2 km northwest of central Chongqing.",
+        "zh": "位于重庆市中心西北约2公里处的市场。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5742428,
+        "lng": 106.5322003
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/14068942301",
+        "url": "https://www.openstreetmap.org/node/14068942301"
+      }
+    },
+    {
+      "slug": "osm-chongqing-wadingding-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Wadingding Cafe",
+        "en": "Wadingding Cafe",
+        "zh": "瓦顶顶"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km à l'est du centre de Chongqing.",
+        "en": "Restaurant, 3 km east of central Chongqing.",
+        "zh": "位于重庆市中心东约3公里处的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5633814,
+        "lng": 106.5775578
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13920702130",
+        "url": "https://www.openstreetmap.org/node/13920702130"
+      }
+    },
+    {
+      "slug": "osm-chongqing-taisho-market",
+      "source": "generated",
+      "title": {
+        "fr": "Taisho Market",
+        "en": "Taisho Market",
+        "zh": "大正小商品市场"
+      },
+      "summary": {
+        "fr": "Marché à 3 km à l'est du centre de Chongqing.",
+        "en": "Market, 3 km east of central Chongqing.",
+        "zh": "位于重庆市中心东约3公里处的市场。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5644556,
+        "lng": 106.5810661
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8106182183",
+        "url": "https://www.openstreetmap.org/node/8106182183"
+      }
+    },
+    {
+      "slug": "osm-chongqing-xiaomei-stewed-food",
+      "source": "generated",
+      "title": {
+        "fr": "Xiaomei Stewed Food",
+        "en": "Xiaomei Stewed Food",
+        "zh": "小妹卤菜"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km au sud du centre de Chongqing.",
+        "en": "Restaurant, 4 km south of central Chongqing.",
+        "zh": "位于重庆市中心南约4公里处的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5287034,
+        "lng": 106.5582938
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4139046099",
+        "url": "https://www.openstreetmap.org/node/4139046099"
+      }
+    },
+    {
+      "slug": "osm-chongqing-li-laowu-spicy-chicken",
+      "source": "generated",
+      "title": {
+        "fr": "Li Laowu Spicy Chicken",
+        "en": "Li Laowu Spicy Chicken",
+        "zh": "李老五口水鸡"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km au sud du centre de Chongqing.",
+        "en": "Restaurant, 4 km south of central Chongqing.",
+        "zh": "位于重庆市中心南约4公里处的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5286221,
+        "lng": 106.5580223
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4139046100",
+        "url": "https://www.openstreetmap.org/node/4139046100"
+      }
+    },
+    {
+      "slug": "osm-chongqing-binhui-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Binhui Restaurant",
+        "en": "Binhui Restaurant",
+        "zh": "滨湖餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au sud-est du centre de Chongqing.",
+        "en": "Restaurant, 6 km southeast of central Chongqing.",
+        "zh": "位于重庆市中心东南约6公里处的餐厅。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5255908,
+        "lng": 106.6015228
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1501045061",
+        "url": "https://www.openstreetmap.org/way/1501045061"
+      }
+    },
+    {
+      "slug": "osm-chongqing-san-mao-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "San Mao Coffee",
+        "en": "San Mao Coffee",
+        "zh": "三毛咖啡"
+      },
+      "summary": {
+        "fr": "Café à 5 km au sud-est du centre de Chongqing.",
+        "en": "Café, 5 km southeast of central Chongqing.",
+        "zh": "位于重庆市中心东南约5公里处的咖啡馆。"
+      },
+      "citySlug": "chongqing",
+      "district": {
+        "fr": "Chongqing",
+        "en": "Chongqing",
+        "zh": "重庆"
+      },
+      "coordinates": {
+        "lat": 29.5408102,
+        "lng": 106.5980172
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 40,
+      "badges": [],
+      "osm": {
+        "id": "node/13516105302",
+        "url": "https://www.openstreetmap.org/node/13516105302"
+      }
+    }
+  ]
+}

@@ -1645,6 +1645,8 @@
       "descriptionInEnglish": "",
       "voyageCredit": "Text:",
       "voyageNote": "Place taken from Wikivoyage, the free collaborative travel guide. Practical details may vary: check on site.",
+      "osmNote": "Neighbourhood spot from OpenStreetMap, without reviews: hours and menu may have changed, check on site.",
+      "osmCredit": "OpenStreetMap contributors",
       "address": "Address",
       "website": "Website",
       "openInMaps": "Open in Google Maps"

@@ -1,0 +1,2537 @@
+{
+  "added": [
+    {
+      "slug": "osm-pekin-punk-rock-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Punk Rock Noodles",
+        "en": "Punk Rock Noodles",
+        "zh": "鼓楼吃面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km au nord du centre de Pékin.",
+        "en": "Noodle shop, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的面馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.939726,
+        "lng": 116.4004629
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/6926285886",
+        "url": "https://www.openstreetmap.org/node/6926285886",
+        "cuisine": "noodle",
+        "hours": "Mo-Su 12:00-02:00",
+        "address": "25 Donggong Jie"
+      }
+    },
+    {
+      "slug": "osm-pekin-liu-ji-zhi-zi-hu-fang-qiao",
+      "source": "generated",
+      "title": {
+        "fr": "Liu Ji Zhi Zi (Hu Fang Qiao)",
+        "en": "Liu Ji Zhi Zi (Hu Fang Qiao)",
+        "zh": "刘记炙子烤肉(虎坊桥店)"
+      },
+      "summary": {
+        "fr": "Grillades à 3 km au sud-ouest du centre de Pékin.",
+        "en": "Barbecue, 3 km southwest of central Beijing.",
+        "zh": "位于北京市中心西南约3公里处的烧烤店。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8868702,
+        "lng": 116.3790156
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/14301586702",
+        "url": "https://www.openstreetmap.org/node/14301586702",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-22:30",
+        "website": "https://ru.trip.com/travel-guide/Beijing-1-restaurant/Liuji-Zhizi-Barbecue-(Hufang-Bridge-Branch)-11086108?locale=ru-RU&curr=RUB",
+        "address": "85 腊竹胡同"
+      }
+    },
+    {
+      "slug": "osm-pekin-beijing-mutton-in-hot-pot",
+      "source": "generated",
+      "title": {
+        "fr": "Beijing Mutton In Hot Pot",
+        "en": "Beijing Mutton In Hot Pot",
+        "zh": "裕德孚老北京涮羊肉"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 4 km au nord du centre de Pékin.",
+        "en": "Hot pot restaurant, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的火锅店。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9393799,
+        "lng": 116.4120886
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/6926698385",
+        "url": "https://www.openstreetmap.org/node/6926698385",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 17:00-02:00",
+        "address": "264 东直门内大街"
+      }
+    },
+    {
+      "slug": "osm-pekin-ya-under-clouds-yunnan",
+      "source": "generated",
+      "title": {
+        "fr": "Ya Under Clouds Yunnan",
+        "en": "Ya Under Clouds Yunnan",
+        "zh": "崖 Under Clouds 云南餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au nord-est du centre de Pékin.",
+        "en": "Restaurant, 2 km northeast of central Beijing.",
+        "zh": "位于北京市中心东北约2公里处的餐厅。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9176836,
+        "lng": 116.4260455
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4269440793",
+        "url": "https://www.openstreetmap.org/node/4269440793",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:30-21:30",
+        "address": "8 大方家胡同"
+      }
+    },
+    {
+      "slug": "osm-pekin-vegetarian-and-dumpling",
+      "source": "generated",
+      "title": {
+        "fr": "Vegetarian and Dumpling",
+        "en": "Vegetarian and Dumpling",
+        "zh": "食玖城饺子宴"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 3 km au nord du centre de Pékin.",
+        "en": "Dumpling house, 3 km north of central Beijing.",
+        "zh": "位于北京市中心北约3公里处的饺子馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9286111,
+        "lng": 116.4112001
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4167796591",
+        "url": "https://www.openstreetmap.org/node/4167796591",
+        "cuisine": "dumplings",
+        "hours": "Mo-Su 10:00-22:00",
+        "address": "318-2 东四北大街"
+      }
+    },
+    {
+      "slug": "osm-pekin-zhendidaojingweifu-xianchengkao-duck38-g200",
+      "source": "generated",
+      "title": {
+        "fr": "Zhendidaojingweifu xianchengkao Duck38,G200",
+        "en": "Zhendidaojingweifu xianchengkao Duck38,G200",
+        "zh": "真地道·鲜橙烤鸭·北京菜(朝外大街东大桥店)"
+      },
+      "summary": {
+        "fr": "Canard laqué à 3 km au nord-est du centre de Pékin.",
+        "en": "Peking duck, 3 km northeast of central Beijing.",
+        "zh": "位于北京市中心东北约3公里处的烤鸭店。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9225722,
+        "lng": 116.4324343
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Canard laqué",
+        "en": "Peking duck",
+        "zh": "烤鸭店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/14301613101",
+        "url": "https://www.openstreetmap.org/node/14301613101",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-14:30, 17:00-21:30",
+        "address": "38 朝外南街"
+      }
+    },
+    {
+      "slug": "osm-pekin-peking-chamber",
+      "source": "generated",
+      "title": {
+        "fr": "Peking Chamber",
+        "en": "Peking Chamber",
+        "zh": "四季氏福烤鸭店（西单汉光店）"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 3 km à l'ouest du centre de Pékin.",
+        "en": "Regional cuisine, 3 km west of central Beijing.",
+        "zh": "位于北京市中心西约3公里处的地方菜馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9080895,
+        "lng": 116.3690025
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/12927871701",
+        "url": "https://www.openstreetmap.org/node/12927871701",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "slug": "osm-pekin-fantastic-dumpling-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Fantastic dumpling restaurant",
+        "en": "Fantastic dumpling restaurant",
+        "zh": "惠丰饺子楼"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 4 km au nord-ouest du centre de Pékin.",
+        "en": "Dumpling house, 4 km northwest of central Beijing.",
+        "zh": "位于北京市中心西北约4公里处的饺子馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9245258,
+        "lng": 116.3669593
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4832607821",
+        "url": "https://www.openstreetmap.org/node/4832607821",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 06:00-09:00, 11:00-21:00",
+        "address": "199 西四北大街"
+      }
+    },
+    {
+      "slug": "osm-pekin-pipicat-jianghu-barbecue-bistro",
+      "source": "generated",
+      "title": {
+        "fr": "PipiCat Jianghu Barbecue Bistro",
+        "en": "PipiCat Jianghu Barbecue Bistro",
+        "zh": "啤啤猫江湖烧烤小酒馆"
+      },
+      "summary": {
+        "fr": "Bar à 4 km au nord-est du centre de Pékin.",
+        "en": "Bar, 4 km northeast of central Beijing.",
+        "zh": "位于北京市中心东北约4公里处的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9333532,
+        "lng": 116.4379716
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4174668490",
+        "url": "https://www.openstreetmap.org/node/4174668490",
+        "cuisine": "barbecue",
+        "address": "101内F1 工人体育场北路"
+      }
+    },
+    {
+      "slug": "osm-pekin-xian-r-lao-man",
+      "source": "generated",
+      "title": {
+        "fr": "Xian'r Lao Man",
+        "en": "Xian'r Lao Man",
+        "zh": "馅老满"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 4 km au nord du centre de Pékin.",
+        "en": "Dumpling house, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的饺子馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9416823,
+        "lng": 116.402474
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/2686612097",
+        "url": "https://www.openstreetmap.org/node/2686612097",
+        "cuisine": "chinese;dumpling",
+        "address": "252 安定门内大街"
+      }
+    },
+    {
+      "slug": "osm-pekin-wujin-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Wujin Cafe",
+        "en": "Wujin Cafe",
+        "zh": "五金咖啡"
+      },
+      "summary": {
+        "fr": "Café à 4 km au nord du centre de Pékin.",
+        "en": "Café, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的咖啡馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9425697,
+        "lng": 116.4041717
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4414027091",
+        "url": "https://www.openstreetmap.org/node/4414027091",
+        "cuisine": "brunch",
+        "hours": "Irregular hours",
+        "website": "http://www.wujinbeijing.raniaho.com/",
+        "address": "38 箭厂胡同"
+      }
+    },
+    {
+      "slug": "osm-pekin-meeting-quadrangle",
+      "source": "generated",
+      "title": {
+        "fr": "Meeting Quadrangle",
+        "en": "Meeting Quadrangle",
+        "zh": "遇见四合院"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 5 km au nord-est du centre de Pékin.",
+        "en": "Hot pot restaurant, 5 km northeast of central Beijing.",
+        "zh": "位于北京市中心东北约5公里处的火锅店。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9224359,
+        "lng": 116.4613653
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/11353562166",
+        "url": "https://www.openstreetmap.org/node/11353562166",
+        "cuisine": "chinese;hotpot",
+        "address": "北京市团结湖路52号"
+      }
+    },
+    {
+      "slug": "osm-pekin-hua-jia-yi-yuan",
+      "source": "generated",
+      "title": {
+        "fr": "Hua Jia Yi Yuan",
+        "en": "Hua Jia Yi Yuan",
+        "zh": "花家怡园"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km au nord-est du centre de Pékin.",
+        "en": "Restaurant, 7 km northeast of central Beijing.",
+        "zh": "位于北京市中心东北约7公里处的餐厅。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9571836,
+        "lng": 116.4411678
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/5421715522",
+        "url": "https://www.openstreetmap.org/node/5421715522",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 10:00-22:00",
+        "address": "3 Dangxiao Lu, Jing’anli"
+      }
+    },
+    {
+      "slug": "osm-pekin-hefu-noodle",
+      "source": "generated",
+      "title": {
+        "fr": "Hefu Noodle",
+        "en": "Hefu Noodle",
+        "zh": "和府拉面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles en plein centre de Pékin.",
+        "en": "Noodle shop, in central Beijing.",
+        "zh": "位于北京市中心的面馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9126029,
+        "lng": 116.4047575
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/7592109684",
+        "url": "https://www.openstreetmap.org/node/7592109684",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-pekin-rice-noodle",
+      "source": "generated",
+      "title": {
+        "fr": "Rice Noodle",
+        "en": "Rice Noodle",
+        "zh": "米线"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles en plein centre de Pékin.",
+        "en": "Noodle shop, in central Beijing.",
+        "zh": "位于北京市中心的面馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9151779,
+        "lng": 116.4046074
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/4894718824",
+        "url": "https://www.openstreetmap.org/node/4894718824",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-pekin-fang-zhuan-chang-michelin-stars",
+      "source": "generated",
+      "title": {
+        "fr": "Fang Zhuan Chang (Michelin stars)",
+        "en": "Fang Zhuan Chang (Michelin stars)",
+        "zh": "方砖厂69号炸酱面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km au sud-ouest du centre de Pékin.",
+        "en": "Noodle shop, 2 km southwest of central Beijing.",
+        "zh": "位于北京市中心西南约2公里处的面馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8950223,
+        "lng": 116.3916551
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13459373801",
+        "url": "https://www.openstreetmap.org/node/13459373801",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-pekin-siji-mingfu",
+      "source": "generated",
+      "title": {
+        "fr": "Siji Mingfu",
+        "en": "Siji Mingfu",
+        "zh": "四季民福烤鸭店大栅栏店"
+      },
+      "summary": {
+        "fr": "Canard laqué à 2 km au sud-ouest du centre de Pékin.",
+        "en": "Peking duck, 2 km southwest of central Beijing.",
+        "zh": "位于北京市中心西南约2公里处的烤鸭店。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8943255,
+        "lng": 116.3904167
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Canard laqué",
+        "en": "Peking duck",
+        "zh": "烤鸭店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/14182053387",
+        "url": "https://www.openstreetmap.org/node/14182053387",
+        "cuisine": "peking_duck"
+      }
+    },
+    {
+      "slug": "osm-pekin-vege-tiger-vegan-buffet",
+      "source": "generated",
+      "title": {
+        "fr": "Vege-Tiger Vegan Buffet",
+        "en": "Vege-Tiger Vegan Buffet",
+        "zh": "素虎净素"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km à l'ouest du centre de Pékin.",
+        "en": "Restaurant, 2 km west of central Beijing.",
+        "zh": "位于北京市中心西约2公里处的餐厅。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8983513,
+        "lng": 116.3869367
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6390479986",
+        "url": "https://www.openstreetmap.org/node/6390479986",
+        "cuisine": "asian",
+        "hours": "Mo-Su 11:00-14:00, 17:00-20:30",
+        "address": "前门西大街"
+      }
+    },
+    {
+      "slug": "osm-pekin-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Noodles",
+        "en": "Noodles",
+        "zh": "面条"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km au nord du centre de Pékin.",
+        "en": "Noodle shop, 2 km north of central Beijing.",
+        "zh": "位于北京市中心北约2公里处的面馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9255998,
+        "lng": 116.4111917
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/4109376190",
+        "url": "https://www.openstreetmap.org/node/4109376190",
+        "cuisine": "noodle",
+        "hours": "Mo-Su 06:00-23:00"
+      }
+    },
+    {
+      "slug": "osm-pekin-beijing-overbridge-hongyunlou-roast-duck-shop",
+      "source": "generated",
+      "title": {
+        "fr": "Beijing Overbridge Hongyunlou Roast Duck Shop",
+        "en": "Beijing Overbridge Hongyunlou Roast Duck Shop",
+        "zh": "天橋鴻運樓烤鴨店"
+      },
+      "summary": {
+        "fr": "Canard laqué à 3 km au sud-ouest du centre de Pékin.",
+        "en": "Peking duck, 3 km southwest of central Beijing.",
+        "zh": "位于北京市中心西南约3公里处的烤鸭店。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8798859,
+        "lng": 116.3865626
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Canard laqué",
+        "en": "Peking duck",
+        "zh": "烤鸭店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/5931279085",
+        "url": "https://www.openstreetmap.org/node/5931279085",
+        "cuisine": "chinese",
+        "address": "31 南纬路"
+      }
+    },
+    {
+      "slug": "osm-pekin-enter-mian",
+      "source": "generated",
+      "title": {
+        "fr": "Enter Mian",
+        "en": "Enter Mian",
+        "zh": "里·面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km au nord-ouest du centre de Pékin.",
+        "en": "Noodle shop, 4 km northwest of central Beijing.",
+        "zh": "位于北京市中心西北约4公里处的面馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9367023,
+        "lng": 116.3893634
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13456445350",
+        "url": "https://www.openstreetmap.org/node/13456445350",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-pekin-kongliang-hotpot-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Kongliang Hotpot Restaurant",
+        "en": "Kongliang Hotpot Restaurant",
+        "zh": "孔亮火锅"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 4 km au nord du centre de Pékin.",
+        "en": "Hot pot restaurant, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的火锅店。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9394094,
+        "lng": 116.4146661
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/294123632",
+        "url": "https://www.openstreetmap.org/node/294123632",
+        "cuisine": "hotpot"
+      }
+    },
+    {
+      "slug": "osm-pekin-muslim-special-beef-noodle",
+      "source": "generated",
+      "title": {
+        "fr": "Muslim Special Beef Noodle",
+        "en": "Muslim Special Beef Noodle",
+        "zh": "穆斯林美食 頂香牛肉面"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud-ouest du centre de Pékin.",
+        "en": "Café, 3 km southwest of central Beijing.",
+        "zh": "位于北京市中心西南约3公里处的咖啡馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8796172,
+        "lng": 116.3862359
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5770952555",
+        "url": "https://www.openstreetmap.org/node/5770952555",
+        "cuisine": "chinese;beef_bowl;local",
+        "address": "31-15 南纬路"
+      }
+    },
+    {
+      "slug": "osm-pekin-little-divel-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Little Divel Bar",
+        "en": "Little Divel Bar",
+        "zh": "小魔王酒吧Little Divel Bar"
+      },
+      "summary": {
+        "fr": "Bar à 4 km au nord du centre de Pékin.",
+        "en": "Bar, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.941338,
+        "lng": 116.4098428
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/12843665001",
+        "url": "https://www.openstreetmap.org/node/12843665001",
+        "hours": "Mo-Su 17:30-02:00",
+        "address": "雍和宫大街179号4幢1层 交道口北二条"
+      }
+    },
+    {
+      "slug": "osm-pekin-nbeer-pub",
+      "source": "generated",
+      "title": {
+        "fr": "NBeer Pub",
+        "en": "NBeer Pub",
+        "zh": "牛啤堂"
+      },
+      "summary": {
+        "fr": "Bar à 5 km au nord-ouest du centre de Pékin.",
+        "en": "Bar, 5 km northwest of central Beijing.",
+        "zh": "位于北京市中心西北约5公里处的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9341165,
+        "lng": 116.3692462
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/2700874480",
+        "url": "https://www.openstreetmap.org/node/2700874480",
+        "hours": "15:00-2:00",
+        "address": "85 护国寺街"
+      }
+    },
+    {
+      "slug": "osm-pekin-blue-marlin",
+      "source": "generated",
+      "title": {
+        "fr": "Blue Marlin",
+        "en": "Blue Marlin",
+        "zh": "蓝枪鱼"
+      },
+      "summary": {
+        "fr": "Bar à 7 km au nord-est du centre de Pékin.",
+        "en": "Bar, 7 km northeast of central Beijing.",
+        "zh": "位于北京市中心东北约7公里处的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9517565,
+        "lng": 116.4581987
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "way/349936854",
+        "url": "https://www.openstreetmap.org/way/349936854",
+        "cuisine": "international",
+        "hours": "10:00-02:00"
+      }
+    },
+    {
+      "slug": "osm-pekin-the-courtyard-institute-chinese-tea-class",
+      "source": "generated",
+      "title": {
+        "fr": "The Courtyard Institute Chinese Tea Class",
+        "en": "The Courtyard Institute Chinese Tea Class",
+        "zh": "万怡学院中国茶课"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord du centre de Pékin.",
+        "en": "Café, 2 km north of central Beijing.",
+        "zh": "位于北京市中心北约2公里处的咖啡馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9241205,
+        "lng": 116.4009503
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5828376086",
+        "url": "https://www.openstreetmap.org/node/5828376086",
+        "cuisine": "chinese",
+        "address": "28 Zhong Lao Hutong"
+      }
+    },
+    {
+      "slug": "osm-pekin-cafe-cuore",
+      "source": "generated",
+      "title": {
+        "fr": "Café Cuore",
+        "en": "Café Cuore",
+        "zh": "初心咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au nord du centre de Pékin.",
+        "en": "Café, 3 km north of central Beijing.",
+        "zh": "位于北京市中心北约3公里处的咖啡馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9308624,
+        "lng": 116.4058592
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4376825107",
+        "url": "https://www.openstreetmap.org/node/4376825107",
+        "cuisine": "coffee_shop",
+        "hours": "11:00-21:00",
+        "address": "59号 汪芝麻胡同"
+      }
+    },
+    {
+      "slug": "osm-pekin-little-time-cat-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Little Time Cat Cafe",
+        "en": "Little Time Cat Cafe",
+        "zh": "小时光咖啡馆"
+      },
+      "summary": {
+        "fr": "Café à 4 km au nord du centre de Pékin.",
+        "en": "Café, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的咖啡馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9397415,
+        "lng": 116.3969027
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/6440043885",
+        "url": "https://www.openstreetmap.org/node/6440043885",
+        "cuisine": "international",
+        "address": "84 北锣鼓巷"
+      }
+    },
+    {
+      "slug": "osm-pekin-comptoirs-de-france",
+      "source": "generated",
+      "title": {
+        "fr": "Comptoirs de France",
+        "en": "Comptoirs de France",
+        "zh": "法派1855"
+      },
+      "summary": {
+        "fr": "Café à 5 km au nord-est du centre de Pékin.",
+        "en": "Café, 5 km northeast of central Beijing.",
+        "zh": "位于北京市中心东北约5公里处的咖啡馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9401605,
+        "lng": 116.4353888
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5273039128",
+        "url": "https://www.openstreetmap.org/node/5273039128",
+        "cuisine": "french;coffee_shop;cake",
+        "hours": "Mo-Su 07:00-20:30",
+        "address": "东直门外大街"
+      }
+    },
+    {
+      "slug": "osm-pekin-qu-shang",
+      "source": "generated",
+      "title": {
+        "fr": "Qu Shang",
+        "en": "Qu Shang",
+        "zh": "曲觞"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au sud-ouest du centre de Pékin.",
+        "en": "Bar, 2 km southwest of central Beijing.",
+        "zh": "位于北京市中心西南约2公里处的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8955168,
+        "lng": 116.3884309
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6187204385",
+        "url": "https://www.openstreetmap.org/node/6187204385",
+        "hours": "Mo-Su 11:00-00:00"
+      }
+    },
+    {
+      "slug": "osm-pekin-long-table-restaurant-bar",
+      "source": "generated",
+      "title": {
+        "fr": "LONG TABLE RESTAURANT BAR",
+        "en": "LONG TABLE RESTAURANT BAR",
+        "zh": "长桌餐吧"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au sud-ouest du centre de Pékin.",
+        "en": "Bar, 2 km southwest of central Beijing.",
+        "zh": "位于北京市中心西南约2公里处的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8935044,
+        "lng": 116.3861745
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6206922986",
+        "url": "https://www.openstreetmap.org/node/6206922986",
+        "address": "55 大栅栏西街"
+      }
+    },
+    {
+      "slug": "osm-pekin-overtone-taproom",
+      "source": "generated",
+      "title": {
+        "fr": "Overtone Taproom",
+        "en": "Overtone Taproom",
+        "zh": "overtone弦外之音·西餐(北新桥店)"
+      },
+      "summary": {
+        "fr": "Bar à 4 km au nord du centre de Pékin.",
+        "en": "Bar, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9365377,
+        "lng": 116.4109546
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13506870411",
+        "url": "https://www.openstreetmap.org/node/13506870411",
+        "hours": "Mo-Su 16:00-24:00",
+        "website": "https://www.overtonebrewing.com/",
+        "address": "二层右侧 北新桥街道东四北大街74号"
+      }
+    },
+    {
+      "slug": "osm-pekin-der-landgraf",
+      "source": "generated",
+      "title": {
+        "fr": "Der Landgraf",
+        "en": "Der Landgraf",
+        "zh": "兰特伯爵西餐厅·啤酒屋"
+      },
+      "summary": {
+        "fr": "Bar à 5 km au sud du centre de Pékin.",
+        "en": "Bar, 5 km south of central Beijing.",
+        "zh": "位于北京市中心南约5公里处的酒吧。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8642071,
+        "lng": 116.4267509
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4365589719",
+        "url": "https://www.openstreetmap.org/node/4365589719",
+        "cuisine": "german",
+        "website": "http://der-landgraf.com",
+        "address": "2 蒲方路"
+      }
+    },
+    {
+      "slug": "osm-pekin-tianya-hardware-and-electrical-machinery-city",
+      "source": "generated",
+      "title": {
+        "fr": "Tianya Hardware and Electrical Machinery City",
+        "en": "Tianya Hardware and Electrical Machinery City",
+        "zh": "天雅五金机电城"
+      },
+      "summary": {
+        "fr": "Marché à 8 km au sud du centre de Pékin.",
+        "en": "Market, 8 km south of central Beijing.",
+        "zh": "位于北京市中心南约8公里处的市场。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8358629,
+        "lng": 116.4422671
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5281864638",
+        "url": "https://www.openstreetmap.org/node/5281864638",
+        "address": "成寿寺路"
+      }
+    },
+    {
+      "slug": "osm-pekin-rushi-tea-house",
+      "source": "generated",
+      "title": {
+        "fr": "RuShi Tea House",
+        "en": "RuShi Tea House",
+        "zh": "如是茶楼"
+      },
+      "summary": {
+        "fr": "Maison de thé à 4 km au sud-ouest du centre de Pékin.",
+        "en": "Teahouse, 4 km southwest of central Beijing.",
+        "zh": "位于北京市中心西南约4公里处的茶馆。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.8869525,
+        "lng": 116.3692347
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13833625602",
+        "url": "https://www.openstreetmap.org/node/13833625602"
+      }
+    },
+    {
+      "slug": "osm-pekin-fruit-market",
+      "source": "generated",
+      "title": {
+        "fr": "Fruit Market",
+        "en": "Fruit Market",
+        "zh": "水果市场"
+      },
+      "summary": {
+        "fr": "Marché à 4 km au nord du centre de Pékin.",
+        "en": "Market, 4 km north of central Beijing.",
+        "zh": "位于北京市中心北约4公里处的市场。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9396953,
+        "lng": 116.4038024
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/2610841299",
+        "url": "https://www.openstreetmap.org/node/2610841299"
+      }
+    },
+    {
+      "slug": "osm-pekin-sihuan-market",
+      "source": "generated",
+      "title": {
+        "fr": "Sihuan Market",
+        "en": "Sihuan Market",
+        "zh": "四环市场"
+      },
+      "summary": {
+        "fr": "Marché à 5 km au nord-ouest du centre de Pékin.",
+        "en": "Market, 5 km northwest of central Beijing.",
+        "zh": "位于北京市中心西北约5公里处的市场。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9397916,
+        "lng": 116.3712092
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/33611055",
+        "url": "https://www.openstreetmap.org/way/33611055"
+      }
+    },
+    {
+      "slug": "osm-pekin-sanyuanli-market",
+      "source": "generated",
+      "title": {
+        "fr": "Sanyuanli Market",
+        "en": "Sanyuanli Market",
+        "zh": "新源里市场"
+      },
+      "summary": {
+        "fr": "Marché à 6 km au nord-est du centre de Pékin.",
+        "en": "Market, 6 km northeast of central Beijing.",
+        "zh": "位于北京市中心东北约6公里处的市场。"
+      },
+      "citySlug": "pekin",
+      "district": {
+        "fr": "Pékin",
+        "en": "Beijing",
+        "zh": "北京"
+      },
+      "coordinates": {
+        "lat": 39.9497883,
+        "lng": 116.4507342
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/199580953",
+        "url": "https://www.openstreetmap.org/way/199580953"
+      }
+    }
+  ]
+}

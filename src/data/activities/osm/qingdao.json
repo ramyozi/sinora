@@ -1,0 +1,1661 @@
+{
+  "added": [
+    {
+      "slug": "osm-qingdao-haijia-xiaoyuan",
+      "source": "generated",
+      "title": {
+        "fr": "Haijia Xiaoyuan",
+        "en": "Haijia Xiaoyuan",
+        "zh": "海佳小院"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 2 km à l'ouest du centre de Qingdao.",
+        "en": "Regional cuisine, 2 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约2公里处的地方菜馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0670677,
+        "lng": 120.3651859
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/7649906244",
+        "url": "https://www.openstreetmap.org/node/7649906244",
+        "cuisine": "regional;chinese;seafood",
+        "address": "206 延安三路"
+      }
+    },
+    {
+      "slug": "osm-qingdao-cc-bar",
+      "source": "generated",
+      "title": {
+        "fr": "CC Bar",
+        "en": "CC Bar",
+        "zh": "吸吸吧"
+      },
+      "summary": {
+        "fr": "Café à 4 km au nord du centre de Qingdao.",
+        "en": "Café, 4 km north of central Qingdao.",
+        "zh": "位于青岛市中心北约4公里处的咖啡馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.102485,
+        "lng": 120.3768831
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13701137334",
+        "url": "https://www.openstreetmap.org/node/13701137334",
+        "cuisine": "bubble_tea",
+        "hours": "24/7",
+        "address": "34 哈尔滨路"
+      }
+    },
+    {
+      "slug": "osm-qingdao-gyeongbokgung",
+      "source": "generated",
+      "title": {
+        "fr": "Gyeongbokgung",
+        "en": "Gyeongbokgung",
+        "zh": "景福宫"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-ouest du centre de Qingdao.",
+        "en": "Restaurant, 2 km southwest of central Qingdao.",
+        "zh": "位于青岛市中心西南约2公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0573462,
+        "lng": 120.3629241
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "way/1465251256",
+        "url": "https://www.openstreetmap.org/way/1465251256",
+        "cuisine": "korean",
+        "website": "http://jingfugong.com"
+      }
+    },
+    {
+      "slug": "osm-qingdao-foto",
+      "source": "generated",
+      "title": {
+        "fr": "Foto",
+        "en": "Foto",
+        "zh": "沸土"
+      },
+      "summary": {
+        "fr": "Bar à 4 km au nord-ouest du centre de Qingdao.",
+        "en": "Bar, 4 km northwest of central Qingdao.",
+        "zh": "位于青岛市中心西北约4公里处的酒吧。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0830431,
+        "lng": 120.3452901
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/14285321301",
+        "url": "https://www.openstreetmap.org/node/14285321301",
+        "cuisine": "coffee_shop",
+        "address": "35 辽宁路"
+      }
+    },
+    {
+      "slug": "osm-qingdao-fried-dumpling-popular-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Fried Dumpling Popular Restaurant",
+        "en": "Fried Dumpling Popular Restaurant",
+        "zh": "三鲜锅贴"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 6 km à l'ouest du centre de Qingdao.",
+        "en": "Dumpling house, 6 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约6公里处的饺子馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0693875,
+        "lng": 120.3133631
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5277965248",
+        "url": "https://www.openstreetmap.org/node/5277965248",
+        "cuisine": "fried_dumpling"
+      }
+    },
+    {
+      "slug": "osm-qingdao-raki",
+      "source": "generated",
+      "title": {
+        "fr": "Raki",
+        "en": "Raki",
+        "zh": "萝喜创意料理"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Qingdao.",
+        "en": "Restaurant, in central Qingdao.",
+        "zh": "位于青岛市中心的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0633606,
+        "lng": 120.375089
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/5291805757",
+        "url": "https://www.openstreetmap.org/node/5291805757",
+        "cuisine": "japanese"
+      }
+    },
+    {
+      "slug": "osm-qingdao-luyu",
+      "source": "generated",
+      "title": {
+        "fr": "LUYU",
+        "en": "LUYU",
+        "zh": "炉鱼"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Qingdao.",
+        "en": "Restaurant, in central Qingdao.",
+        "zh": "位于青岛市中心的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0664704,
+        "lng": 120.3723663
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13464207007",
+        "url": "https://www.openstreetmap.org/node/13464207007",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-qingdao-la-finca",
+      "source": "generated",
+      "title": {
+        "fr": "La Finca",
+        "en": "La Finca",
+        "zh": "领地 La Finca"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Qingdao.",
+        "en": "Café, in central Qingdao.",
+        "zh": "位于青岛市中心的咖啡馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0596357,
+        "lng": 120.3879594
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13470914966",
+        "url": "https://www.openstreetmap.org/node/13470914966",
+        "cuisine": "coffee_shop"
+      }
+    },
+    {
+      "slug": "osm-qingdao-hinoya-curry",
+      "source": "generated",
+      "title": {
+        "fr": "Hinoya Curry",
+        "en": "Hinoya Curry",
+        "zh": "日乃屋咖喱"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au nord du centre de Qingdao.",
+        "en": "Restaurant, 3 km north of central Qingdao.",
+        "zh": "位于青岛市中心北约3公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0896335,
+        "lng": 120.3742965
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/14348107470",
+        "url": "https://www.openstreetmap.org/node/14348107470",
+        "cuisine": "japanese;curry"
+      }
+    },
+    {
+      "slug": "osm-qingdao-swedish-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Swedish Café",
+        "en": "Swedish Café",
+        "zh": "宜家咖啡馆"
+      },
+      "summary": {
+        "fr": "Café à 8 km au nord-est du centre de Qingdao.",
+        "en": "Café, 8 km northeast of central Qingdao.",
+        "zh": "位于青岛市中心东北约8公里处的咖啡馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.1207584,
+        "lng": 120.4443471
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13786518515",
+        "url": "https://www.openstreetmap.org/node/13786518515",
+        "cuisine": "coffee_shop"
+      }
+    },
+    {
+      "slug": "osm-qingdao-qingdao-fushun-road-wholesale-market",
+      "source": "generated",
+      "title": {
+        "fr": "Qingdao Fushun Road Wholesale Market",
+        "en": "Qingdao Fushun Road Wholesale Market",
+        "zh": "青岛抚顺路批发市场"
+      },
+      "summary": {
+        "fr": "Marché à 3 km au nord du centre de Qingdao.",
+        "en": "Market, 3 km north of central Qingdao.",
+        "zh": "位于青岛市中心北约3公里处的市场。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0965719,
+        "lng": 120.3752212
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "relation/21386224",
+        "url": "https://www.openstreetmap.org/relation/21386224",
+        "address": "1 抚顺路"
+      }
+    },
+    {
+      "slug": "osm-qingdao-dumpling-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Dumpling Restaurant",
+        "en": "Dumpling Restaurant",
+        "zh": "燕姐馄饨"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 5 km au nord du centre de Qingdao.",
+        "en": "Dumpling house, 5 km north of central Qingdao.",
+        "zh": "位于青岛市中心北约5公里处的饺子馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.1090651,
+        "lng": 120.3713038
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5837394786",
+        "url": "https://www.openstreetmap.org/node/5837394786"
+      }
+    },
+    {
+      "slug": "osm-qingdao-huaqing-food-court",
+      "source": "generated",
+      "title": {
+        "fr": "Huaqing Food Court",
+        "en": "Huaqing Food Court",
+        "zh": "华青美食街"
+      },
+      "summary": {
+        "fr": "Aire de restauration en plein centre de Qingdao.",
+        "en": "Food court, in central Qingdao.",
+        "zh": "位于青岛市中心的美食广场。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0652276,
+        "lng": 120.3943874
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Aire de restauration",
+        "en": "Food court",
+        "zh": "美食广场"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/556172712",
+        "url": "https://www.openstreetmap.org/way/556172712"
+      }
+    },
+    {
+      "slug": "osm-qingdao-old-jack",
+      "source": "generated",
+      "title": {
+        "fr": "Old Jack",
+        "en": "Old Jack",
+        "zh": "老杰克酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Qingdao.",
+        "en": "Bar, in central Qingdao.",
+        "zh": "位于青岛市中心的酒吧。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0651626,
+        "lng": 120.3957436
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6615301166",
+        "url": "https://www.openstreetmap.org/node/6615301166"
+      }
+    },
+    {
+      "slug": "osm-qingdao-tsingtao-beer",
+      "source": "generated",
+      "title": {
+        "fr": "Tsingtao Beer",
+        "en": "Tsingtao Beer",
+        "zh": "青岛啤酒"
+      },
+      "summary": {
+        "fr": "Bar à 2 km à l'est du centre de Qingdao.",
+        "en": "Bar, 2 km east of central Qingdao.",
+        "zh": "位于青岛市中心东约2公里处的酒吧。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.064225,
+        "lng": 120.4038477
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/14401425090",
+        "url": "https://www.openstreetmap.org/node/14401425090"
+      }
+    },
+    {
+      "slug": "osm-qingdao-qingdao-meet-milano",
+      "source": "generated",
+      "title": {
+        "fr": "Qingdao Meet Milano",
+        "en": "Qingdao Meet Milano",
+        "zh": "青岛遇见米兰"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Qingdao.",
+        "en": "Restaurant, 3 km southwest of central Qingdao.",
+        "zh": "位于青岛市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0504218,
+        "lng": 120.3565429
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6976057607",
+        "url": "https://www.openstreetmap.org/node/6976057607"
+      }
+    },
+    {
+      "slug": "osm-qingdao-yatoo",
+      "source": "generated",
+      "title": {
+        "fr": "YATOO!",
+        "en": "YATOO!",
+        "zh": "YATOO!鸭途"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au nord-ouest du centre de Qingdao.",
+        "en": "Restaurant, 3 km northwest of central Qingdao.",
+        "zh": "位于青岛市中心西北约3公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0823198,
+        "lng": 120.3509971
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5352278291",
+        "url": "https://www.openstreetmap.org/node/5352278291"
+      }
+    },
+    {
+      "slug": "osm-qingdao-time-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Time Coffee",
+        "en": "Time Coffee",
+        "zh": "年代咖啡馆"
+      },
+      "summary": {
+        "fr": "Café à 5 km à l'ouest du centre de Qingdao.",
+        "en": "Café, 5 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约5公里处的咖啡馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0593653,
+        "lng": 120.331682
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/7652845021",
+        "url": "https://www.openstreetmap.org/node/7652845021"
+      }
+    },
+    {
+      "slug": "osm-qingdao-lone-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Lone Cafe",
+        "en": "Lone Cafe",
+        "zh": "小路咖啡馆"
+      },
+      "summary": {
+        "fr": "Café à 5 km à l'ouest du centre de Qingdao.",
+        "en": "Café, 5 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约5公里处的咖啡馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0627026,
+        "lng": 120.3268598
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/7652847050",
+        "url": "https://www.openstreetmap.org/node/7652847050"
+      }
+    },
+    {
+      "slug": "osm-qingdao-cool-cat-artisanal-beer",
+      "source": "generated",
+      "title": {
+        "fr": "Cool Cat Artisanal Beer",
+        "en": "Cool Cat Artisanal Beer",
+        "zh": "酷猫美术啤酒"
+      },
+      "summary": {
+        "fr": "Bar à 5 km à l'ouest du centre de Qingdao.",
+        "en": "Bar, 5 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约5公里处的酒吧。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0616867,
+        "lng": 120.3267972
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5272020460",
+        "url": "https://www.openstreetmap.org/node/5272020460"
+      }
+    },
+    {
+      "slug": "osm-qingdao-giraffe-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Giraffe Coffee",
+        "en": "Giraffe Coffee",
+        "zh": "长颈鹿咖啡"
+      },
+      "summary": {
+        "fr": "Café à 5 km à l'ouest du centre de Qingdao.",
+        "en": "Café, 5 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约5公里处的咖啡馆。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0631714,
+        "lng": 120.3264995
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4275166189",
+        "url": "https://www.openstreetmap.org/node/4275166189"
+      }
+    },
+    {
+      "slug": "osm-qingdao-xizhen-guotie",
+      "source": "generated",
+      "title": {
+        "fr": "Xizhen Guotie",
+        "en": "Xizhen Guotie",
+        "zh": "西镇锅贴"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km à l'ouest du centre de Qingdao.",
+        "en": "Restaurant, 7 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约7公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0602036,
+        "lng": 120.3010451
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13430601186",
+        "url": "https://www.openstreetmap.org/node/13430601186"
+      }
+    },
+    {
+      "slug": "osm-qingdao-molise",
+      "source": "generated",
+      "title": {
+        "fr": "Molise",
+        "en": "Molise",
+        "zh": "莫利塞"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au nord-ouest du centre de Qingdao.",
+        "en": "Restaurant, 5 km northwest of central Qingdao.",
+        "zh": "位于青岛市中心西北约5公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.1055313,
+        "lng": 120.3564275
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/14118875470",
+        "url": "https://www.openstreetmap.org/node/14118875470",
+        "cuisine": "italian"
+      }
+    },
+    {
+      "slug": "osm-qingdao-bierstube",
+      "source": "generated",
+      "title": {
+        "fr": "Bierstube",
+        "en": "Bierstube",
+        "zh": "柏斯图"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km à l'ouest du centre de Qingdao.",
+        "en": "Restaurant, 6 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约6公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0762626,
+        "lng": 120.3149218
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/4963048707",
+        "url": "https://www.openstreetmap.org/node/4963048707",
+        "cuisine": "german"
+      }
+    },
+    {
+      "slug": "osm-qingdao-rockpool-western-food-wine-cellar",
+      "source": "generated",
+      "title": {
+        "fr": "Rockpool western food wine cellar",
+        "en": "Rockpool western food wine cellar",
+        "zh": "岩池西式料理"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km à l'ouest du centre de Qingdao.",
+        "en": "Restaurant, 3 km west of central Qingdao.",
+        "zh": "位于青岛市中心西约3公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.056143,
+        "lng": 120.3483755
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 38,
+      "badges": [],
+      "osm": {
+        "id": "node/5599564932",
+        "url": "https://www.openstreetmap.org/node/5599564932"
+      }
+    },
+    {
+      "slug": "osm-qingdao-bai3-si1-tu2",
+      "source": "generated",
+      "title": {
+        "fr": "Bai3 si1 tu2",
+        "en": "Bai3 si1 tu2",
+        "zh": "柏斯图"
+      },
+      "summary": {
+        "fr": "Restaurant à 9 km au nord-est du centre de Qingdao.",
+        "en": "Restaurant, 9 km northeast of central Qingdao.",
+        "zh": "位于青岛市中心东北约9公里处的餐厅。"
+      },
+      "citySlug": "qingdao",
+      "district": {
+        "fr": "Qingdao",
+        "en": "Qingdao",
+        "zh": "青岛"
+      },
+      "coordinates": {
+        "lat": 36.0990408,
+        "lng": 120.4713005
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 38,
+      "badges": [],
+      "osm": {
+        "id": "node/4368932666",
+        "url": "https://www.openstreetmap.org/node/4368932666",
+        "cuisine": "german"
+      }
+    }
+  ]
+}

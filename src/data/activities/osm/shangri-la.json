@@ -1,0 +1,1093 @@
+{
+  "added": [
+    {
+      "slug": "osm-shangri-la-aguo-s-kitchen",
+      "source": "generated",
+      "title": {
+        "fr": "Aguo’s kitchen",
+        "en": "Aguo’s kitchen",
+        "zh": "Aguo的厨房"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km au sud du centre de Shangri-La.",
+        "en": "Noodle shop, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的面馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8157658,
+        "lng": 99.7029166
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/14034499301",
+        "url": "https://www.openstreetmap.org/node/14034499301",
+        "cuisine": "breakfast;chicken;chinese;local;noodle;tea",
+        "hours": "Mo-Su 09:00-23:00",
+        "address": "措廊"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-flying-tigers-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Flying Tigers Cafe",
+        "en": "Flying Tigers Cafe",
+        "zh": "飞虎西餐厅"
+      },
+      "summary": {
+        "fr": "Maison de thé à 2 km au sud du centre de Shangri-La.",
+        "en": "Teahouse, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的茶馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8143463,
+        "lng": 99.7042584
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/3758670738",
+        "url": "https://www.openstreetmap.org/node/3758670738",
+        "cuisine": "burger;international;french;tea;local;coffee_shop;steak_house;pasta;fine_dining;diner",
+        "hours": "Mo-Sa 11:30-22:00",
+        "website": "http://www.flyingtigerscafe.com",
+        "address": "78 hongxue gallery"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-tavern-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Tavern Restaurant",
+        "en": "Tavern Restaurant",
+        "zh": "韩府名苑韩国料理"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre de Shangri-La.",
+        "en": "Restaurant, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8177213,
+        "lng": 99.7047702
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4693446356",
+        "url": "https://www.openstreetmap.org/node/4693446356",
+        "cuisine": "korean",
+        "hours": "09:00 - 22:00"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-the-silent-holy-stones",
+      "source": "generated",
+      "title": {
+        "fr": "The Silent Holy Stones",
+        "en": "The Silent Holy Stones",
+        "zh": "静静的嘛呢石"
+      },
+      "summary": {
+        "fr": "Restaurant tibétain à 2 km au sud du centre de Shangri-La.",
+        "en": "Tibetan restaurant, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的藏餐馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8152513,
+        "lng": 99.7045915
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant tibétain",
+        "en": "Tibetan restaurant",
+        "zh": "藏餐馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5245311726",
+        "url": "https://www.openstreetmap.org/node/5245311726",
+        "cuisine": "tibetan"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-chaiqin-collectors-hot-pot-characteristics",
+      "source": "generated",
+      "title": {
+        "fr": "ChaiQin collectors hot pot characteristics",
+        "en": "ChaiQin collectors hot pot characteristics",
+        "zh": "钗琴藏家特色火锅"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 2 km au sud du centre de Shangri-La.",
+        "en": "Hot pot restaurant, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的火锅店。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8137791,
+        "lng": 99.706299
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/6174530886",
+        "url": "https://www.openstreetmap.org/node/6174530886",
+        "cuisine": "local"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-the-next-station",
+      "source": "generated",
+      "title": {
+        "fr": "The Next Station",
+        "en": "The Next Station",
+        "zh": "下一站奶茶"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Shangri-La.",
+        "en": "Café, in central Shangri-La.",
+        "zh": "位于香格里拉市中心的咖啡馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8267839,
+        "lng": 99.7088723
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4351058395",
+        "url": "https://www.openstreetmap.org/node/4351058395",
+        "cuisine": "bubble_tea"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-red-heart-snacks",
+      "source": "generated",
+      "title": {
+        "fr": "Red-Heart Snacks",
+        "en": "Red-Heart Snacks",
+        "zh": "红心小吃"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Shangri-La.",
+        "en": "Restaurant, in central Shangri-La.",
+        "zh": "位于香格里拉市中心的餐厅。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8231285,
+        "lng": 99.7038432
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6761110986",
+        "url": "https://www.openstreetmap.org/node/6761110986",
+        "cuisine": "local"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-tsongkha-tibetan-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Tsongkha Tibetan Restaurant",
+        "en": "Tsongkha Tibetan Restaurant",
+        "zh": "宗喀藏餐"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre de Shangri-La.",
+        "en": "Restaurant, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8162874,
+        "lng": 99.7041727
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6177732085",
+        "url": "https://www.openstreetmap.org/node/6177732085",
+        "cuisine": "local"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-the-raven-cafe-bar",
+      "source": "generated",
+      "title": {
+        "fr": "The Raven Cafe Bar",
+        "en": "The Raven Cafe Bar",
+        "zh": "乌鸦酒吧咖啡厅"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Shangri-La.",
+        "en": "Bar, in central Shangri-La.",
+        "zh": "位于香格里拉市中心的酒吧。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8241928,
+        "lng": 99.7050804
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/6713464685",
+        "url": "https://www.openstreetmap.org/node/6713464685",
+        "cuisine": "pizza;coffee_shop;pasta",
+        "address": "1 坛城南路"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-yin-tong-convenience-snack",
+      "source": "generated",
+      "title": {
+        "fr": "Yin Tong Convenience Snack",
+        "en": "Yin Tong Convenience Snack",
+        "zh": "银同牛肉火锅店"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 2 km au sud du centre de Shangri-La.",
+        "en": "Hot pot restaurant, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的火锅店。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8161323,
+        "lng": 99.7041746
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/6857877826",
+        "url": "https://www.openstreetmap.org/node/6857877826"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-numka",
+      "source": "generated",
+      "title": {
+        "fr": "Numka",
+        "en": "Numka",
+        "zh": "拿姆卡咖啡"
+      },
+      "summary": {
+        "fr": "Maison de thé à 2 km au sud du centre de Shangri-La.",
+        "en": "Teahouse, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的茶馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8132827,
+        "lng": 99.7051246
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5735319021",
+        "url": "https://www.openstreetmap.org/node/5735319021",
+        "cuisine": "asian;curry;breakfast;coffee_shop;pasta;sandwich;sushi;tea"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-rebgong-tibetan-restaurant-hot-pot-for-2ppl",
+      "source": "generated",
+      "title": {
+        "fr": "Rebgong tibetan restaurant (hot pot for 2ppl)",
+        "en": "Rebgong tibetan restaurant (hot pot for 2ppl)",
+        "zh": "热贡艺人"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 2 km au sud du centre de Shangri-La.",
+        "en": "Hot pot restaurant, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的火锅店。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.813123,
+        "lng": 99.7095834
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5963197087",
+        "url": "https://www.openstreetmap.org/node/5963197087"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-neko-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Neko Cafe",
+        "en": "Neko Cafe",
+        "zh": "猫的物语"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud du centre de Shangri-La.",
+        "en": "Café, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的咖啡馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8166714,
+        "lng": 99.7067889
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6176404086",
+        "url": "https://www.openstreetmap.org/node/6176404086"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-three-brother-s-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Three Brother's Cafe",
+        "en": "Three Brother's Cafe",
+        "zh": "三兄弟餐吧"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud du centre de Shangri-La.",
+        "en": "Café, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的咖啡馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8160392,
+        "lng": 99.7040129
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4349079402",
+        "url": "https://www.openstreetmap.org/node/4349079402"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-shangri-la-ama-butter-tea-sales",
+      "source": "generated",
+      "title": {
+        "fr": "Shangri-La Ama Butter Tea Sales",
+        "en": "Shangri-La Ama Butter Tea Sales",
+        "zh": "阿妈的酥油茶"
+      },
+      "summary": {
+        "fr": "Maison de thé à 2 km au sud du centre de Shangri-La.",
+        "en": "Teahouse, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的茶馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8156011,
+        "lng": 99.7045139
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6857882189",
+        "url": "https://www.openstreetmap.org/node/6857882189"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-xiao-cai-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Xiao Cai Café",
+        "en": "Xiao Cai Café",
+        "zh": "小菜咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud du centre de Shangri-La.",
+        "en": "Café, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的咖啡馆。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8152756,
+        "lng": 99.7059364
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5249803222",
+        "url": "https://www.openstreetmap.org/node/5249803222"
+      }
+    },
+    {
+      "slug": "osm-shangri-la-helen-s-pizza",
+      "source": "generated",
+      "title": {
+        "fr": "Helen's pizza",
+        "en": "Helen's pizza",
+        "zh": "海伦披萨屋"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre de Shangri-La.",
+        "en": "Restaurant, 2 km south of central Shangri-La.",
+        "zh": "位于香格里拉市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.8173233,
+        "lng": 99.7008095
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/10860027005",
+        "url": "https://www.openstreetmap.org/node/10860027005",
+        "cuisine": "pizza"
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "added": [
+    {
+      "slug": "osm-pingyao-hangzhou-xiaolongbao",
+      "source": "generated",
+      "title": {
+        "fr": "Hangzhou Xiaolongbao",
+        "en": "Hangzhou Xiaolongbao",
+        "zh": "杭州小笼包"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Pingyao.",
+        "en": "Restaurant, in central Pingyao.",
+        "zh": "位于平遥市中心的餐厅。"
+      },
+      "citySlug": "pingyao",
+      "district": {
+        "fr": "Pingyao",
+        "en": "Pingyao",
+        "zh": "平遥"
+      },
+      "coordinates": {
+        "lat": 37.1966719,
+        "lng": 112.1660604
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4839317221",
+        "url": "https://www.openstreetmap.org/node/4839317221"
+      }
+    },
+    {
+      "slug": "osm-pingyao-searocks-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Searocks Coffee",
+        "en": "Searocks Coffee",
+        "zh": "海岩咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord du centre de Pingyao.",
+        "en": "Café, 2 km north of central Pingyao.",
+        "zh": "位于平遥市中心北约2公里处的咖啡馆。"
+      },
+      "citySlug": "pingyao",
+      "district": {
+        "fr": "Pingyao",
+        "en": "Pingyao",
+        "zh": "平遥"
+      },
+      "coordinates": {
+        "lat": 37.204675,
+        "lng": 112.1759782
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5883245792",
+        "url": "https://www.openstreetmap.org/node/5883245792"
+      }
+    }
+  ]
+}

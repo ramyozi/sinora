@@ -1,0 +1,131 @@
+{
+  "added": [
+    {
+      "slug": "osm-luoyang-tiantianjian",
+      "source": "generated",
+      "title": {
+        "fr": "Tiantianjian",
+        "en": "Tiantianjian",
+        "zh": "天天见面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km au sud-est du centre de Luoyang.",
+        "en": "Noodle shop, 3 km southeast of central Luoyang.",
+        "zh": "位于洛阳市中心东南约3公里处的面馆。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.6042392,
+        "lng": 112.479106
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13461816343",
+        "url": "https://www.openstreetmap.org/node/13461816343",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-luoyang-guan-ji-shui-xi-laodian-famous-for-water-feast",
+      "source": "generated",
+      "title": {
+        "fr": "Guan Ji Shui Xi Laodian - famous for water feast",
+        "en": "Guan Ji Shui Xi Laodian - famous for water feast",
+        "zh": "管记水席老店"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km au nord du centre de Luoyang.",
+        "en": "Restaurant, 7 km north of central Luoyang.",
+        "zh": "位于洛阳市中心北约7公里处的餐厅。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.682503,
+        "lng": 112.4704463
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6814202686",
+        "url": "https://www.openstreetmap.org/node/6814202686"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1354 @@
+{
+  "added": [
+    {
+      "slug": "osm-xiamen-shacha-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Shacha Noodles",
+        "en": "Shacha Noodles",
+        "zh": "山丽妍沙茶面"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Café, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的咖啡馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4598147,
+        "lng": 118.0752538
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13437696503",
+        "url": "https://www.openstreetmap.org/node/13437696503",
+        "cuisine": "chinese;noodles",
+        "hours": "Mo-Su 11:30-20:30",
+        "website": "https://guide.michelin.com/en/fujian-province/xiamen_1031934/restaurant/shan-li-yan-sha-cha-mian",
+        "address": "285 大同路"
+      }
+    },
+    {
+      "slug": "osm-xiamen-dazhong-satay-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Dazhong Satay Noodles",
+        "en": "Dazhong Satay Noodles",
+        "zh": "大中沙茶面(中山路店)"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Noodle shop, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的面馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4565439,
+        "lng": 118.0720235
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13871661784",
+        "url": "https://www.openstreetmap.org/node/13871661784",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-xiamen-zhongran-seafood-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Zhongran Seafood Restaurant",
+        "en": "Zhongran Seafood Restaurant",
+        "zh": "中燃海鲜酒家"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Seafood restaurant, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的海鲜餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.456489,
+        "lng": 118.0698555
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/5240467821",
+        "url": "https://www.openstreetmap.org/node/5240467821",
+        "cuisine": "asian;chinese",
+        "address": "5-7 海后路"
+      }
+    },
+    {
+      "slug": "osm-xiamen-qingxin-yusu-vegetarian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Qīngxīn Yùsù Vegetarian Restaurant",
+        "en": "Qīngxīn Yùsù Vegetarian Restaurant",
+        "zh": "清心玉素素食馆"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 4 km à l'est du centre de Xiamen.",
+        "en": "Vegetarian restaurant, 4 km east of central Xiamen.",
+        "zh": "位于厦门市中心东约4公里处的素食餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4919052,
+        "lng": 118.1252469
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/11938888469",
+        "url": "https://www.openstreetmap.org/node/11938888469",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-13:30, 17:00-20:30"
+      }
+    },
+    {
+      "slug": "osm-xiamen-kaihe-shachamian",
+      "source": "generated",
+      "title": {
+        "fr": "Kaihe Shachamian",
+        "en": "Kaihe Shachamian",
+        "zh": "开禾沙茶面"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Restaurant, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4622856,
+        "lng": 118.0700857
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/11907691861",
+        "url": "https://www.openstreetmap.org/node/11907691861",
+        "cuisine": "chinese",
+        "hours": "24/7",
+        "address": "126 厦禾路"
+      }
+    },
+    {
+      "slug": "osm-xiamen-lusulin-buffet-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Lǜsùlín Buffet Restaurant",
+        "en": "Lǜsùlín Buffet Restaurant",
+        "zh": "绿素林自助餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km à l'est du centre de Xiamen.",
+        "en": "Restaurant, 3 km east of central Xiamen.",
+        "zh": "位于厦门市中心东约3公里处的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4813032,
+        "lng": 118.1177242
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/11939551469",
+        "url": "https://www.openstreetmap.org/node/11939551469",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:30-13:30, 17:30-20:30"
+      }
+    },
+    {
+      "slug": "osm-xiamen-huang-zehe-peanut-soup-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Huang Zehe Peanut Soup Restaurant",
+        "en": "Huang Zehe Peanut Soup Restaurant",
+        "zh": "黄则和花生汤"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Restaurant, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4559945,
+        "lng": 118.0710863
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5275085628",
+        "url": "https://www.openstreetmap.org/node/5275085628",
+        "hours": "Mo-Su 06:30-22:30",
+        "address": "22;20 中山路 Zhongshan Road"
+      }
+    },
+    {
+      "slug": "osm-xiamen-pans-and-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Pans and Dumplings",
+        "en": "Pans and Dumplings",
+        "zh": "盘子与饺子"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 2 km au sud du centre de Xiamen.",
+        "en": "Dumpling house, 2 km south of central Xiamen.",
+        "zh": "位于厦门市中心南约2公里处的饺子馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.46383,
+        "lng": 118.0831402
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/6361869085",
+        "url": "https://www.openstreetmap.org/node/6361869085",
+        "cuisine": "dumplings"
+      }
+    },
+    {
+      "slug": "osm-xiamen-bao-xiang-vegetarian-buffet",
+      "source": "generated",
+      "title": {
+        "fr": "Bǎo Xiāng Vegetarian Buffet",
+        "en": "Bǎo Xiāng Vegetarian Buffet",
+        "zh": "宝香素食自助餐"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 2 km à l'est du centre de Xiamen.",
+        "en": "Vegetarian restaurant, 2 km east of central Xiamen.",
+        "zh": "位于厦门市中心东约2公里处的素食餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4776789,
+        "lng": 118.1108245
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11936904069",
+        "url": "https://www.openstreetmap.org/node/11936904069",
+        "hours": "Mo-Su 11:00-14:00, 17:00-20:00"
+      }
+    },
+    {
+      "slug": "osm-xiamen-eighth-market",
+      "source": "generated",
+      "title": {
+        "fr": "Eighth Market",
+        "en": "Eighth Market",
+        "zh": "第八市场"
+      },
+      "summary": {
+        "fr": "Marché à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Market, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的市场。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4609565,
+        "lng": 118.0697108
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/10106607048",
+        "url": "https://www.openstreetmap.org/node/10106607048",
+        "hours": "Mo-Su 07:00-21:00",
+        "address": "开禾路"
+      }
+    },
+    {
+      "slug": "osm-xiamen-grassroots",
+      "source": "generated",
+      "title": {
+        "fr": "Grassroots",
+        "en": "Grassroots",
+        "zh": "草根堂私房菜 Cao Gen Tang"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'est du centre de Xiamen.",
+        "en": "Restaurant, 4 km east of central Xiamen.",
+        "zh": "位于厦门市中心东约4公里处的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4893126,
+        "lng": 118.1243544
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4775949268",
+        "url": "https://www.openstreetmap.org/node/4775949268",
+        "cuisine": "chinese",
+        "address": "26 凌香里"
+      }
+    },
+    {
+      "slug": "osm-xiamen-da-fang-vegetarian-palace",
+      "source": "generated",
+      "title": {
+        "fr": "Da Fang Vegetarian Palace",
+        "en": "Da Fang Vegetarian Palace",
+        "zh": "大方素菜馆"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 4 km au sud du centre de Xiamen.",
+        "en": "Vegetarian restaurant, 4 km south of central Xiamen.",
+        "zh": "位于厦门市中心南约4公里处的素食餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4429149,
+        "lng": 118.0878426
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11907723654",
+        "url": "https://www.openstreetmap.org/node/11907723654",
+        "address": "3 Nanhua Road"
+      }
+    },
+    {
+      "slug": "osm-xiamen-adai-ginger-duck",
+      "source": "generated",
+      "title": {
+        "fr": "Adai Ginger Duck",
+        "en": "Adai Ginger Duck",
+        "zh": "阿呆姜母鸭(大同路店)"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Restaurant, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4599499,
+        "lng": 118.0759965
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13871661786",
+        "url": "https://www.openstreetmap.org/node/13871661786",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-xiamen-restaurant-de-soupes-mijotees-en-jarre-de-xiangcun",
+      "source": "generated",
+      "title": {
+        "fr": "Restaurant de soupes mijotées en jarre de Xiāngcūn",
+        "en": "Restaurant de soupes mijotées en jarre de Xiāngcūn",
+        "zh": "香村瓦缸煨汤馆"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Restaurant, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4574942,
+        "lng": 118.0769642
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/1843122384",
+        "url": "https://www.openstreetmap.org/node/1843122384",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-xiamen-seaview-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Seaview Restaurant",
+        "en": "Seaview Restaurant",
+        "zh": "鹭江宾馆观海厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Xiamen.",
+        "en": "Restaurant, 3 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4561354,
+        "lng": 118.0696136
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/11907731659",
+        "url": "https://www.openstreetmap.org/node/11907731659",
+        "cuisine": "chinese",
+        "address": "54"
+      }
+    },
+    {
+      "slug": "osm-xiamen-tox-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Tox Coffee",
+        "en": "Tox Coffee",
+        "zh": "第肆咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud-ouest du centre de Xiamen.",
+        "en": "Café, 2 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约2公里处的咖啡馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4653826,
+        "lng": 118.0742993
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8542978318",
+        "url": "https://www.openstreetmap.org/node/8542978318"
+      }
+    },
+    {
+      "slug": "osm-xiamen-garden-coffee-shop",
+      "source": "generated",
+      "title": {
+        "fr": "Garden Coffee Shop",
+        "en": "Garden Coffee Shop",
+        "zh": "沁园咖啡厅"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud du centre de Xiamen.",
+        "en": "Café, 2 km south of central Xiamen.",
+        "zh": "位于厦门市中心南约2公里处的咖啡馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4589046,
+        "lng": 118.0875635
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4780427276",
+        "url": "https://www.openstreetmap.org/node/4780427276"
+      }
+    },
+    {
+      "slug": "osm-xiamen-cost-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Cost Coffee",
+        "en": "Cost Coffee",
+        "zh": "中国邮政咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km à l'est du centre de Xiamen.",
+        "en": "Café, 2 km east of central Xiamen.",
+        "zh": "位于厦门市中心东约2公里处的咖啡馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.478336,
+        "lng": 118.1136093
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/9521285342",
+        "url": "https://www.openstreetmap.org/node/9521285342"
+      }
+    },
+    {
+      "slug": "osm-xiamen-koi-blezz",
+      "source": "generated",
+      "title": {
+        "fr": "Koi Blezz",
+        "en": "Koi Blezz",
+        "zh": "鲤岚"
+      },
+      "summary": {
+        "fr": "Bar à 3 km à l'est du centre de Xiamen.",
+        "en": "Bar, 3 km east of central Xiamen.",
+        "zh": "位于厦门市中心东约3公里处的酒吧。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4817762,
+        "lng": 118.1185625
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13961837708",
+        "url": "https://www.openstreetmap.org/node/13961837708"
+      }
+    },
+    {
+      "slug": "osm-xiamen-yi-xi-shui-chan",
+      "source": "generated",
+      "title": {
+        "fr": "Yi Xi Shui Chan",
+        "en": "Yi Xi Shui Chan",
+        "zh": "一席水产"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km au sud-ouest du centre de Xiamen.",
+        "en": "Restaurant, 4 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约4公里处的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4500276,
+        "lng": 118.0654479
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8389914409",
+        "url": "https://www.openstreetmap.org/node/8389914409"
+      }
+    },
+    {
+      "slug": "osm-xiamen-ankara-ice-cream",
+      "source": "generated",
+      "title": {
+        "fr": "Ankara Ice Cream",
+        "en": "Ankara Ice Cream",
+        "zh": "安卡拉冰淇淋"
+      },
+      "summary": {
+        "fr": "Café à 4 km au sud-ouest du centre de Xiamen.",
+        "en": "Café, 4 km southwest of central Xiamen.",
+        "zh": "位于厦门市中心西南约4公里处的咖啡馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen",
+        "en": "Xiamen",
+        "zh": "厦门"
+      },
+      "coordinates": {
+        "lat": 24.4464655,
+        "lng": 118.0664043
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8389951002",
+        "url": "https://www.openstreetmap.org/node/8389951002"
+      }
+    }
+  ]
+}

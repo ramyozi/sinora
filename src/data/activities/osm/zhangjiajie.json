@@ -1,0 +1,325 @@
+{
+  "added": [
+    {
+      "slug": "osm-zhangjiajie-jieshangrenjia-resaurant",
+      "source": "generated",
+      "title": {
+        "fr": "jieshangrenjia resaurant",
+        "en": "jieshangrenjia resaurant",
+        "zh": "界上人家餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Zhangjiajie.",
+        "en": "Restaurant, in central Zhangjiajie.",
+        "zh": "位于张家界市中心的餐厅。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.1082424,
+        "lng": 110.4760008
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6031210429",
+        "url": "https://www.openstreetmap.org/node/6031210429",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 09:00-21:00",
+        "address": "hetianju Modern City"
+      }
+    },
+    {
+      "slug": "osm-zhangjiajie-zhangjiajie-fresh-fish-even-fresher-by-third-madam",
+      "source": "generated",
+      "title": {
+        "fr": "Zhangjiajie Fresh Fish - Even Fresher by Third Madam",
+        "en": "Zhangjiajie Fresh Fish - Even Fresher by Third Madam",
+        "zh": "张家界吃鱼鲜三娘更鲜"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au nord-ouest du centre de Zhangjiajie.",
+        "en": "Restaurant, 2 km northwest of central Zhangjiajie.",
+        "zh": "位于张家界市中心西北约2公里处的餐厅。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.128055,
+        "lng": 110.4611524
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/12473301383",
+        "url": "https://www.openstreetmap.org/node/12473301383",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-zhangjiajie-zhu-agen",
+      "source": "generated",
+      "title": {
+        "fr": "Zhu Agen",
+        "en": "Zhu Agen",
+        "zh": "朱阿根"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Zhangjiajie.",
+        "en": "Café, in central Zhangjiajie.",
+        "zh": "位于张家界市中心的咖啡馆。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.127563,
+        "lng": 110.4826082
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13158047401",
+        "url": "https://www.openstreetmap.org/node/13158047401",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-zhangjiajie-cherrry-bay-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Cherrry Bay Restaurant",
+        "en": "Cherrry Bay Restaurant",
+        "zh": "樱桃湾"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre de Zhangjiajie.",
+        "en": "Restaurant, 8 km south of central Zhangjiajie.",
+        "zh": "位于张家界市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.0420147,
+        "lng": 110.4780816
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/2706468439",
+        "url": "https://www.openstreetmap.org/node/2706468439",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-zhangjiajie-authentic-jinshi-beef-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Authentic Jinshi Beef Noodles",
+        "en": "Authentic Jinshi Beef Noodles",
+        "zh": "正宗津市牛肉粉面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles en plein centre de Zhangjiajie.",
+        "en": "Noodle shop, in central Zhangjiajie.",
+        "zh": "位于张家界市中心的面馆。"
+      },
+      "citySlug": "zhangjiajie",
+      "district": {
+        "fr": "Zhangjiajie",
+        "en": "Zhangjiajie",
+        "zh": "张家界"
+      },
+      "coordinates": {
+        "lat": 29.1105362,
+        "lng": 110.4793125
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/12177552736",
+        "url": "https://www.openstreetmap.org/node/12177552736"
+      }
+    }
+  ]
+}

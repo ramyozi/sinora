@@ -1,0 +1,703 @@
+{
+  "added": [
+    {
+      "slug": "osm-foshan-yinggei-noodle",
+      "source": "generated",
+      "title": {
+        "fr": "Yinggei Noodle",
+        "en": "Yinggei Noodle",
+        "zh": "应记面家"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais en plein centre de Foshan.",
+        "en": "Cantonese restaurant, in central Foshan.",
+        "zh": "位于佛山市中心的粤菜馆。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0281319,
+        "lng": 113.1146352
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13207424889",
+        "url": "https://www.openstreetmap.org/node/13207424889",
+        "cuisine": "cantonese;dim_sum;noodle;云吞面;wonton-noodles",
+        "hours": "Mo-Su 06:00-21:30",
+        "address": "171 福宁路"
+      }
+    },
+    {
+      "slug": "osm-foshan-jo-s-tea",
+      "source": "generated",
+      "title": {
+        "fr": "Jo's Tea",
+        "en": "Jo's Tea",
+        "zh": "茶救星球"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord-ouest du centre de Foshan.",
+        "en": "Café, 2 km northwest of central Foshan.",
+        "zh": "位于佛山市中心西北约2公里处的咖啡馆。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0288769,
+        "lng": 113.1085456
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13037357765",
+        "url": "https://www.openstreetmap.org/node/13037357765",
+        "cuisine": "bubble_tea"
+      }
+    },
+    {
+      "slug": "osm-foshan-linlee",
+      "source": "generated",
+      "title": {
+        "fr": "LINLEE",
+        "en": "LINLEE",
+        "zh": "鄰里"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord-ouest du centre de Foshan.",
+        "en": "Café, 2 km northwest of central Foshan.",
+        "zh": "位于佛山市中心西北约2公里处的咖啡馆。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0289442,
+        "lng": 113.1085476
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13037357764",
+        "url": "https://www.openstreetmap.org/node/13037357764",
+        "cuisine": "bubble_tea"
+      }
+    },
+    {
+      "slug": "osm-foshan-lok-yan-lee-espresso-wine",
+      "source": "generated",
+      "title": {
+        "fr": "Lok Yan Lee Espresso & Wine",
+        "en": "Lok Yan Lee Espresso & Wine",
+        "zh": "乐仁里Espresso & Wine"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Foshan.",
+        "en": "Café, in central Foshan.",
+        "zh": "位于佛山市中心的咖啡馆。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0290836,
+        "lng": 113.1179111
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13029842337",
+        "url": "https://www.openstreetmap.org/node/13029842337"
+      }
+    },
+    {
+      "slug": "osm-foshan-sundog",
+      "source": "generated",
+      "title": {
+        "fr": "SUNDOG",
+        "en": "SUNDOG",
+        "zh": "SUNDOG 咖啡馆"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Foshan.",
+        "en": "Café, in central Foshan.",
+        "zh": "位于佛山市中心的咖啡馆。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.028237,
+        "lng": 113.1162188
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13030727812",
+        "url": "https://www.openstreetmap.org/node/13030727812"
+      }
+    },
+    {
+      "slug": "osm-foshan-not-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "NOT COFFEE",
+        "en": "NOT COFFEE",
+        "zh": "無咖啡NOT COFFEE"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Foshan.",
+        "en": "Café, in central Foshan.",
+        "zh": "位于佛山市中心的咖啡馆。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0287987,
+        "lng": 113.1162436
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13029842382",
+        "url": "https://www.openstreetmap.org/node/13029842382"
+      }
+    },
+    {
+      "slug": "osm-foshan-jufeng-market",
+      "source": "generated",
+      "title": {
+        "fr": "Jufeng Market",
+        "en": "Jufeng Market",
+        "zh": "聚丰市场"
+      },
+      "summary": {
+        "fr": "Marché en plein centre de Foshan.",
+        "en": "Market, in central Foshan.",
+        "zh": "位于佛山市中心的市场。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0327755,
+        "lng": 113.124339
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/587872361",
+        "url": "https://www.openstreetmap.org/way/587872361"
+      }
+    },
+    {
+      "slug": "osm-foshan-ice-slush",
+      "source": "generated",
+      "title": {
+        "fr": "Ice Slush",
+        "en": "Ice Slush",
+        "zh": "哥顿斯雪糕"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord-ouest du centre de Foshan.",
+        "en": "Café, 2 km northwest of central Foshan.",
+        "zh": "位于佛山市中心西北约2公里处的咖啡馆。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0287498,
+        "lng": 113.1085517
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13037357767",
+        "url": "https://www.openstreetmap.org/node/13037357767"
+      }
+    },
+    {
+      "slug": "osm-foshan-meiguiyuan-market",
+      "source": "generated",
+      "title": {
+        "fr": "Meiguiyuan Market",
+        "en": "Meiguiyuan Market",
+        "zh": "玫瑰园市场"
+      },
+      "summary": {
+        "fr": "Marché à 2 km au sud-ouest du centre de Foshan.",
+        "en": "Market, 2 km southwest of central Foshan.",
+        "zh": "位于佛山市中心西南约2公里处的市场。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0083456,
+        "lng": 113.1145203
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/325408486",
+        "url": "https://www.openstreetmap.org/way/325408486"
+      }
+    },
+    {
+      "slug": "osm-foshan-lecong-market",
+      "source": "generated",
+      "title": {
+        "fr": "Lecong Market",
+        "en": "Lecong Market",
+        "zh": "乐从市场"
+      },
+      "summary": {
+        "fr": "Marché à 8 km au sud-ouest du centre de Foshan.",
+        "en": "Market, 8 km southwest of central Foshan.",
+        "zh": "位于佛山市中心西南约8公里处的市场。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 22.9623756,
+        "lng": 113.0810357
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/397913801",
+        "url": "https://www.openstreetmap.org/way/397913801"
+      }
+    },
+    {
+      "slug": "osm-foshan-frida-s-tacos-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Frida's Tacos & Bar",
+        "en": "Frida's Tacos & Bar",
+        "zh": "弗丽达墨西哥餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Foshan.",
+        "en": "Restaurant, in central Foshan.",
+        "zh": "位于佛山市中心的餐厅。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.030824,
+        "lng": 113.1133737
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/13033948660",
+        "url": "https://www.openstreetmap.org/node/13033948660",
+        "cuisine": "mexican"
+      }
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "added": [
+    {
+      "slug": "osm-dunhuang-golden-bowl-of-beef-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Golden bowl of beef noodles",
+        "en": "Golden bowl of beef noodles",
+        "zh": "金大碗牛肉面"
+      },
+      "summary": {
+        "fr": "Cuisine régionale en plein centre de Dunhuang.",
+        "en": "Regional cuisine, in central Dunhuang.",
+        "zh": "位于敦煌市中心的地方菜馆。"
+      },
+      "citySlug": "dunhuang",
+      "district": {
+        "fr": "Dunhuang",
+        "en": "Dunhuang",
+        "zh": "敦煌"
+      },
+      "coordinates": {
+        "lat": 40.144041,
+        "lng": 94.6530296
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/4430226175",
+        "url": "https://www.openstreetmap.org/node/4430226175",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "slug": "osm-dunhuang-pony-barbecue",
+      "source": "generated",
+      "title": {
+        "fr": "Pony barbecue",
+        "en": "Pony barbecue",
+        "zh": "小马烧烤"
+      },
+      "summary": {
+        "fr": "Cuisine régionale en plein centre de Dunhuang.",
+        "en": "Regional cuisine, in central Dunhuang.",
+        "zh": "位于敦煌市中心的地方菜馆。"
+      },
+      "citySlug": "dunhuang",
+      "district": {
+        "fr": "Dunhuang",
+        "en": "Dunhuang",
+        "zh": "敦煌"
+      },
+      "coordinates": {
+        "lat": 40.1405595,
+        "lng": 94.6486152
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/4432374008",
+        "url": "https://www.openstreetmap.org/node/4432374008",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "slug": "osm-dunhuang-xinjiang-grill",
+      "source": "generated",
+      "title": {
+        "fr": "Xinjiang Grill",
+        "en": "Xinjiang Grill",
+        "zh": "西域秘烤"
+      },
+      "summary": {
+        "fr": "Grillades en plein centre de Dunhuang.",
+        "en": "Barbecue, in central Dunhuang.",
+        "zh": "位于敦煌市中心的烧烤店。"
+      },
+      "citySlug": "dunhuang",
+      "district": {
+        "fr": "Dunhuang",
+        "en": "Dunhuang",
+        "zh": "敦煌"
+      },
+      "coordinates": {
+        "lat": 40.1327474,
+        "lng": 94.6563714
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13008808902",
+        "url": "https://www.openstreetmap.org/node/13008808902",
+        "cuisine": "barbecue;chinese;grill"
+      }
+    },
+    {
+      "slug": "osm-dunhuang-famous-for-donkey-meat-yellow-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Famous for Donkey meat & yellow noodles",
+        "en": "Famous for Donkey meat & yellow noodles",
+        "zh": "敦煌市达记酱驴肉黄面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles en plein centre de Dunhuang.",
+        "en": "Noodle shop, in central Dunhuang.",
+        "zh": "位于敦煌市中心的面馆。"
+      },
+      "citySlug": "dunhuang",
+      "district": {
+        "fr": "Dunhuang",
+        "en": "Dunhuang",
+        "zh": "敦煌"
+      },
+      "coordinates": {
+        "lat": 40.137256,
+        "lng": 94.6599746
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/6871039587",
+        "url": "https://www.openstreetmap.org/node/6871039587"
+      }
+    },
+    {
+      "slug": "osm-dunhuang-shu-da-xia-hot-pot",
+      "source": "generated",
+      "title": {
+        "fr": "Shu Da Xia Hot Pot",
+        "en": "Shu Da Xia Hot Pot",
+        "zh": "蜀大侠(敦煌店)"
+      },
+      "summary": {
+        "fr": "Fondue chinoise en plein centre de Dunhuang.",
+        "en": "Hot pot restaurant, in central Dunhuang.",
+        "zh": "位于敦煌市中心的火锅店。"
+      },
+      "citySlug": "dunhuang",
+      "district": {
+        "fr": "Dunhuang",
+        "en": "Dunhuang",
+        "zh": "敦煌"
+      },
+      "coordinates": {
+        "lat": 40.1373335,
+        "lng": 94.6596704
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/6758596185",
+        "url": "https://www.openstreetmap.org/node/6758596185"
+      }
+    },
+    {
+      "slug": "osm-dunhuang-jin-pinshang-fashion-buffet",
+      "source": "generated",
+      "title": {
+        "fr": "Jin Pinshang Fashion Buffet",
+        "en": "Jin Pinshang Fashion Buffet",
+        "zh": "金品尚時尚自助"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Dunhuang.",
+        "en": "Restaurant, in central Dunhuang.",
+        "zh": "位于敦煌市中心的餐厅。"
+      },
+      "citySlug": "dunhuang",
+      "district": {
+        "fr": "Dunhuang",
+        "en": "Dunhuang",
+        "zh": "敦煌"
+      },
+      "coordinates": {
+        "lat": 40.135626,
+        "lng": 94.6608969
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5091001122",
+        "url": "https://www.openstreetmap.org/node/5091001122"
+      }
+    }
+  ]
+}

@@ -22,6 +22,7 @@ import {
   Telescope,
   Tent,
   TrainFront,
+  Soup,
   Trees,
   type LucideIcon,
 } from "lucide-react";
@@ -34,7 +35,7 @@ export const categoryIcon: Record<ActivityCategory, LucideIcon> = {
   viewpoint: Telescope,
   monument: Landmark,
   "historic-quarter": Building,
-  food: Sparkles,
+  food: Soup,
   cafe: Coffee,
   "tea-house": CupSoda,
   shopping: ShoppingBag,

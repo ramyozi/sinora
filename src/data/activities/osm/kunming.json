@@ -1,0 +1,2629 @@
+{
+  "added": [
+    {
+      "slug": "osm-kunming-juncai-wild-mushroom-hotpot",
+      "source": "generated",
+      "title": {
+        "fr": "Juncai Wild Mushroom Hotpot",
+        "en": "Juncai Wild Mushroom Hotpot",
+        "zh": "菌彩野生菌火锅"
+      },
+      "summary": {
+        "fr": "Restaurant du Yunnan en plein centre de Kunming.",
+        "en": "Yunnan restaurant, in central Kunming.",
+        "zh": "位于昆明市中心的云南菜馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0389978,
+        "lng": 102.7129251
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant du Yunnan",
+        "en": "Yunnan restaurant",
+        "zh": "云南菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13420308336",
+        "url": "https://www.openstreetmap.org/node/13420308336",
+        "cuisine": "yunnan;hotpot"
+      }
+    },
+    {
+      "slug": "osm-kunming-boss-diantnam-s-ricenoodle",
+      "source": "generated",
+      "title": {
+        "fr": "Boss Diantnam's Ricenoodle",
+        "en": "Boss Diantnam's Ricenoodle",
+        "zh": "滇老板米线"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km au sud du centre de Kunming.",
+        "en": "Noodle shop, 4 km south of central Kunming.",
+        "zh": "位于昆明市中心南约4公里处的面馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0033999,
+        "lng": 102.7215617
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/12361041689",
+        "url": "https://www.openstreetmap.org/node/12361041689",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-kunming-khum-chan-chao-thai-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Khum Chan Chao Thai restaurant",
+        "en": "Khum Chan Chao Thai restaurant",
+        "zh": "兰泰花园·泰国餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au nord-est du centre de Kunming.",
+        "en": "Restaurant, 6 km northeast of central Kunming.",
+        "zh": "位于昆明市中心东北约6公里处的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0785807,
+        "lng": 102.7636966
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/11095362683",
+        "url": "https://www.openstreetmap.org/node/11095362683",
+        "cuisine": "thai",
+        "hours": "11:30-20:30"
+      }
+    },
+    {
+      "slug": "osm-kunming-jianxin-yuan-baoshan-street",
+      "source": "generated",
+      "title": {
+        "fr": "Jianxin Yuan (Baoshan Street)",
+        "en": "Jianxin Yuan (Baoshan Street)",
+        "zh": "建新园云南过桥米线"
+      },
+      "summary": {
+        "fr": "Restaurant du Yunnan en plein centre de Kunming.",
+        "en": "Yunnan restaurant, in central Kunming.",
+        "zh": "位于昆明市中心的云南菜馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0389717,
+        "lng": 102.7120653
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant du Yunnan",
+        "en": "Yunnan restaurant",
+        "zh": "云南菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13420308298",
+        "url": "https://www.openstreetmap.org/node/13420308298",
+        "cuisine": "yunnan;rice_noodle"
+      }
+    },
+    {
+      "slug": "osm-kunming-1910-la-gare-du-sud",
+      "source": "generated",
+      "title": {
+        "fr": "1910 La Gare du Sud",
+        "en": "1910 La Gare du Sud",
+        "zh": "1910火车南站"
+      },
+      "summary": {
+        "fr": "Cuisine régionale en plein centre de Kunming.",
+        "en": "Regional cuisine, in central Kunming.",
+        "zh": "位于昆明市中心的地方菜馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.032906,
+        "lng": 102.712613
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/3761478182",
+        "url": "https://www.openstreetmap.org/node/3761478182",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "slug": "osm-kunming-shangshan-teahouse",
+      "source": "generated",
+      "title": {
+        "fr": "Shangshan Teahouse",
+        "en": "Shangshan Teahouse",
+        "zh": "上山喝茶"
+      },
+      "summary": {
+        "fr": "Maison de thé en plein centre de Kunming.",
+        "en": "Teahouse, in central Kunming.",
+        "zh": "位于昆明市中心的茶馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0421915,
+        "lng": 102.7078604
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13769279341",
+        "url": "https://www.openstreetmap.org/node/13769279341",
+        "cuisine": "juice;tea"
+      }
+    },
+    {
+      "slug": "osm-kunming-laofangzi",
+      "source": "generated",
+      "title": {
+        "fr": "Laofangzi",
+        "en": "Laofangzi",
+        "zh": "老房子"
+      },
+      "summary": {
+        "fr": "Cuisine régionale en plein centre de Kunming.",
+        "en": "Regional cuisine, in central Kunming.",
+        "zh": "位于昆明市中心的地方菜馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0404458,
+        "lng": 102.7069109
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/2526480725",
+        "url": "https://www.openstreetmap.org/node/2526480725",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "slug": "osm-kunming-yingjiang-dai-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Yingjiang Dai Restaurant",
+        "en": "Yingjiang Dai Restaurant",
+        "zh": "盈江傣味园"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au nord-ouest du centre de Kunming.",
+        "en": "Restaurant, 2 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约2公里处的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0528003,
+        "lng": 102.7073942
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/2616914378",
+        "url": "https://www.openstreetmap.org/node/2616914378",
+        "cuisine": "Dai",
+        "address": "67 螺峰街"
+      }
+    },
+    {
+      "slug": "osm-kunming-dian-s-bistro",
+      "source": "generated",
+      "title": {
+        "fr": "Dian's Bistro",
+        "en": "Dian's Bistro",
+        "zh": "小翠滇食小馆"
+      },
+      "summary": {
+        "fr": "Restaurant du Yunnan à 2 km au nord-est du centre de Kunming.",
+        "en": "Yunnan restaurant, 2 km northeast of central Kunming.",
+        "zh": "位于昆明市中心东北约2公里处的云南菜馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0519971,
+        "lng": 102.7335526
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant du Yunnan",
+        "en": "Yunnan restaurant",
+        "zh": "云南菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13959611574",
+        "url": "https://www.openstreetmap.org/node/13959611574",
+        "cuisine": "yunnan"
+      }
+    },
+    {
+      "slug": "osm-kunming-salvador-s-coffee-house",
+      "source": "generated",
+      "title": {
+        "fr": "Salvador's Coffee House",
+        "en": "Salvador's Coffee House",
+        "zh": "萨尔瓦多"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au nord-ouest du centre de Kunming.",
+        "en": "Restaurant, 3 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约3公里处的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.054065,
+        "lng": 102.6972129
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/419787906",
+        "url": "https://www.openstreetmap.org/node/419787906",
+        "cuisine": "international",
+        "hours": "Mo-Su 09:00-23:00"
+      }
+    },
+    {
+      "slug": "osm-kunming-heavenly-mana",
+      "source": "generated",
+      "title": {
+        "fr": "Heavenly Mana",
+        "en": "Heavenly Mana",
+        "zh": "吗哪"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 3 km au nord-ouest du centre de Kunming.",
+        "en": "Regional cuisine, 3 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约3公里处的地方菜馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0541658,
+        "lng": 102.6972022
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/3245381990",
+        "url": "https://www.openstreetmap.org/node/3245381990",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "slug": "osm-kunming-joyiike-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "JOYIIKE COFFEE",
+        "en": "JOYIIKE COFFEE",
+        "zh": "云交咖啡"
+      },
+      "summary": {
+        "fr": "Café à 6 km au nord-est du centre de Kunming.",
+        "en": "Café, 6 km northeast of central Kunming.",
+        "zh": "位于昆明市中心东北约6公里处的咖啡馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.074668,
+        "lng": 102.7560206
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/11921535169",
+        "url": "https://www.openstreetmap.org/node/11921535169",
+        "cuisine": "coffee_shop",
+        "hours": "Mo-Su 09:00-18:00"
+      }
+    },
+    {
+      "slug": "osm-kunming-zhaolaoguan",
+      "source": "generated",
+      "title": {
+        "fr": "Zhaolaoguan",
+        "en": "Zhaolaoguan",
+        "zh": "赵老倌手工卷粉"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Kunming.",
+        "en": "Restaurant, in central Kunming.",
+        "zh": "位于昆明市中心的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0425318,
+        "lng": 102.7071385
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/6102592685",
+        "url": "https://www.openstreetmap.org/node/6102592685",
+        "cuisine": "kunming",
+        "address": "35附1;35附2 光华街"
+      }
+    },
+    {
+      "slug": "osm-kunming-juezhengjing-vegetarian",
+      "source": "generated",
+      "title": {
+        "fr": "Juezhengjing Vegetarian",
+        "en": "Juezhengjing Vegetarian",
+        "zh": "觉正净素食(民生街店)"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 2 km au nord-ouest du centre de Kunming.",
+        "en": "Vegetarian restaurant, 2 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约2公里处的素食餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0446959,
+        "lng": 102.7047235
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13921850498",
+        "url": "https://www.openstreetmap.org/node/13921850498",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-kunming-fuzhaoulou",
+      "source": "generated",
+      "title": {
+        "fr": "fuzhaoulou",
+        "en": "fuzhaoulou",
+        "zh": "福照楼"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre de Kunming.",
+        "en": "Restaurant, 2 km south of central Kunming.",
+        "zh": "位于昆明市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0234308,
+        "lng": 102.7192843
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4395794791",
+        "url": "https://www.openstreetmap.org/node/4395794791",
+        "cuisine": "滇菜",
+        "address": "北京路"
+      }
+    },
+    {
+      "slug": "osm-kunming-lost-garden-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Lost Garden Restaurant",
+        "en": "Lost Garden Restaurant",
+        "zh": "花园西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au nord-ouest du centre de Kunming.",
+        "en": "Restaurant, 2 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约2公里处的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0494738,
+        "lng": 102.7043952
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/2929645709",
+        "url": "https://www.openstreetmap.org/node/2929645709",
+        "cuisine": "pasta;pizza;western_breakfast",
+        "hours": "Tu-Su 08:00-21:30",
+        "website": "https://lostgardenguesthouse.com/",
+        "address": "7"
+      }
+    },
+    {
+      "slug": "osm-kunming-xin-geng-futian-vegetarian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Xin Geng Futian Vegetarian Restaurant",
+        "en": "Xin Geng Futian Vegetarian Restaurant",
+        "zh": "心耕福田素餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 2 km à l'ouest du centre de Kunming.",
+        "en": "Vegetarian restaurant, 2 km west of central Kunming.",
+        "zh": "位于昆明市中心西约2公里处的素食餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.044449,
+        "lng": 102.6999313
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11919578669",
+        "url": "https://www.openstreetmap.org/node/11919578669",
+        "hours": "Mo-Su 11:00-14:00, 17:00-20:00"
+      }
+    },
+    {
+      "slug": "osm-kunming-dingfengyuan",
+      "source": "generated",
+      "title": {
+        "fr": "Dǐngfēngyuán",
+        "en": "Dǐngfēngyuán",
+        "zh": "鼎丰园"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au nord-ouest du centre de Kunming.",
+        "en": "Restaurant, 2 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约2公里处的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0513729,
+        "lng": 102.6980274
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5730152022",
+        "url": "https://www.openstreetmap.org/node/5730152022",
+        "cuisine": "chinese",
+        "address": "仓园巷"
+      }
+    },
+    {
+      "slug": "osm-kunming-de-sheng-qiao-crossing-the-bridge-rice-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "De Sheng Qiao Crossing-the-Bridge Rice Noodles",
+        "en": "De Sheng Qiao Crossing-the-Bridge Rice Noodles",
+        "zh": "德胜桥过桥米线"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km à l'ouest du centre de Kunming.",
+        "en": "Noodle shop, 2 km west of central Kunming.",
+        "zh": "位于昆明市中心西约2公里处的面馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0445173,
+        "lng": 102.6943195
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13408193001",
+        "url": "https://www.openstreetmap.org/node/13408193001",
+        "cuisine": "rice_noodle"
+      }
+    },
+    {
+      "slug": "osm-kunming-red-bean-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Red bean garden",
+        "en": "Red bean garden",
+        "zh": "红豆园"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au nord-ouest du centre de Kunming.",
+        "en": "Restaurant, 3 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约3公里处的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0546616,
+        "lng": 102.6995746
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4389101590",
+        "url": "https://www.openstreetmap.org/node/4389101590",
+        "cuisine": "chinese;kunming",
+        "address": "142 文林街 Wenlin Street"
+      }
+    },
+    {
+      "slug": "osm-kunming-asia-arabic-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Asia Arabic Restaurant",
+        "en": "Asia Arabic Restaurant",
+        "zh": "阿萨中东料理"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Kunming.",
+        "en": "Restaurant, in central Kunming.",
+        "zh": "位于昆明市中心的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0376521,
+        "lng": 102.7116175
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13420308264",
+        "url": "https://www.openstreetmap.org/node/13420308264",
+        "cuisine": "arab"
+      }
+    },
+    {
+      "slug": "osm-kunming-coco",
+      "source": "generated",
+      "title": {
+        "fr": "Coco",
+        "en": "Coco",
+        "zh": "都可"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Kunming.",
+        "en": "Café, in central Kunming.",
+        "zh": "位于昆明市中心的咖啡馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.039686,
+        "lng": 102.707874
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4483826536",
+        "url": "https://www.openstreetmap.org/node/4483826536",
+        "cuisine": "bubble_tea"
+      }
+    },
+    {
+      "slug": "osm-kunming-tai-lai",
+      "source": "generated",
+      "title": {
+        "fr": "Tai Lai",
+        "en": "Tai Lai",
+        "zh": "泰莱"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km à l'ouest du centre de Kunming.",
+        "en": "Restaurant, 2 km west of central Kunming.",
+        "zh": "位于昆明市中心西约2公里处的餐厅。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0444531,
+        "lng": 102.7031187
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/2529005550",
+        "url": "https://www.openstreetmap.org/node/2529005550",
+        "cuisine": "thai"
+      }
+    },
+    {
+      "slug": "osm-kunming-beking-baking",
+      "source": "generated",
+      "title": {
+        "fr": "Beking Baking",
+        "en": "Beking Baking",
+        "zh": "贝青"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord-ouest du centre de Kunming.",
+        "en": "Café, 2 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约2公里处的咖啡馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0528299,
+        "lng": 102.7067891
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/12563228738",
+        "url": "https://www.openstreetmap.org/node/12563228738",
+        "hours": "Mo-Su 08:00-22:00"
+      }
+    },
+    {
+      "slug": "osm-kunming-fun-town",
+      "source": "generated",
+      "title": {
+        "fr": "Fun Town",
+        "en": "Fun Town",
+        "zh": "方堂"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord-ouest du centre de Kunming.",
+        "en": "Café, 2 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约2公里处的咖啡馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0479112,
+        "lng": 102.7011301
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6867237634",
+        "url": "https://www.openstreetmap.org/node/6867237634",
+        "hours": "Tu-Sa 11:00-24:00; Su 14:00-24:00"
+      }
+    },
+    {
+      "slug": "osm-kunming-donghua-xinying-farmers-market",
+      "source": "generated",
+      "title": {
+        "fr": "Donghua Xinying Farmers Market",
+        "en": "Donghua Xinying Farmers Market",
+        "zh": "东华新迎农贸市场"
+      },
+      "summary": {
+        "fr": "Marché à 2 km au nord-est du centre de Kunming.",
+        "en": "Market, 2 km northeast of central Kunming.",
+        "zh": "位于昆明市中心东北约2公里处的市场。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0522974,
+        "lng": 102.7346364
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "way/1530549038",
+        "url": "https://www.openstreetmap.org/way/1530549038",
+        "hours": "Mo-Su 8:00-19:00"
+      }
+    },
+    {
+      "slug": "osm-kunming-yunnan-pu-er-tea-special-clearance",
+      "source": "generated",
+      "title": {
+        "fr": "Yunnan Pu'er Tea Special Clearance",
+        "en": "Yunnan Pu'er Tea Special Clearance",
+        "zh": "云南普洱茶特价清仓"
+      },
+      "summary": {
+        "fr": "Maison de thé en plein centre de Kunming.",
+        "en": "Teahouse, in central Kunming.",
+        "zh": "位于昆明市中心的茶馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0376436,
+        "lng": 102.7115585
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13420308262",
+        "url": "https://www.openstreetmap.org/node/13420308262",
+        "address": "56 南强街"
+      }
+    },
+    {
+      "slug": "osm-kunming-nls-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "NLS Coffee",
+        "en": "NLS Coffee",
+        "zh": "南来盛咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Kunming.",
+        "en": "Café, in central Kunming.",
+        "zh": "位于昆明市中心的咖啡馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0410622,
+        "lng": 102.7070356
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13769279483",
+        "url": "https://www.openstreetmap.org/node/13769279483",
+        "address": "42 景星街"
+      }
+    },
+    {
+      "slug": "osm-kunming-taste-life-bar-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Taste Life Bar & Coffee",
+        "en": "Taste Life Bar & Coffee",
+        "zh": "叁口组·籽仔咖啡"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Kunming.",
+        "en": "Bar, in central Kunming.",
+        "zh": "位于昆明市中心的酒吧。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0434169,
+        "lng": 102.7077638
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13769279296",
+        "url": "https://www.openstreetmap.org/node/13769279296",
+        "address": "4 居仁巷"
+      }
+    },
+    {
+      "slug": "osm-kunming-humdinger-brewpub",
+      "source": "generated",
+      "title": {
+        "fr": "Humdinger Brewpub",
+        "en": "Humdinger Brewpub",
+        "zh": "玩啤"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Kunming.",
+        "en": "Bar, in central Kunming.",
+        "zh": "位于昆明市中心的酒吧。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.045824,
+        "lng": 102.7087694
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/3397956625",
+        "url": "https://www.openstreetmap.org/node/3397956625",
+        "address": "111 正义路"
+      }
+    },
+    {
+      "slug": "osm-kunming-baxy-super-premium-ice-cream-cake",
+      "source": "generated",
+      "title": {
+        "fr": "Baxy Super Premium Ice Cream Cake",
+        "en": "Baxy Super Premium Ice Cream Cake",
+        "zh": "八喜冰淇淋蛋糕"
+      },
+      "summary": {
+        "fr": "Café à 3 km au nord-ouest du centre de Kunming.",
+        "en": "Café, 3 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约3公里处的咖啡馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0525001,
+        "lng": 102.6870146
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13245170482",
+        "url": "https://www.openstreetmap.org/node/13245170482",
+        "address": "62 茭菱路"
+      }
+    },
+    {
+      "slug": "osm-kunming-o-reilly-irish-pub",
+      "source": "generated",
+      "title": {
+        "fr": "O'Reilly Irish Pub",
+        "en": "O'Reilly Irish Pub",
+        "zh": "O'Reilly's 欧瑞利斯爱尔兰酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Kunming.",
+        "en": "Bar, in central Kunming.",
+        "zh": "位于昆明市中心的酒吧。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0414429,
+        "lng": 102.7229865
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6153521985",
+        "url": "https://www.openstreetmap.org/node/6153521985"
+      }
+    },
+    {
+      "slug": "osm-kunming-craft-beer-pub",
+      "source": "generated",
+      "title": {
+        "fr": "Craft beer pub",
+        "en": "Craft beer pub",
+        "zh": "久禾居酒屋"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Kunming.",
+        "en": "Bar, in central Kunming.",
+        "zh": "位于昆明市中心的酒吧。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0356258,
+        "lng": 102.7094556
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5406912221",
+        "url": "https://www.openstreetmap.org/node/5406912221"
+      }
+    },
+    {
+      "slug": "osm-kunming-dark-forest-whisky-cocktail-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Dark Forest Whisky & Cocktail Bar",
+        "en": "Dark Forest Whisky & Cocktail Bar",
+        "zh": "黑森林"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Kunming.",
+        "en": "Bar, in central Kunming.",
+        "zh": "位于昆明市中心的酒吧。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0429831,
+        "lng": 102.7078517
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13769279324",
+        "url": "https://www.openstreetmap.org/node/13769279324"
+      }
+    },
+    {
+      "slug": "osm-kunming-misty-room",
+      "source": "generated",
+      "title": {
+        "fr": "Misty Room",
+        "en": "Misty Room",
+        "zh": "醚"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Kunming.",
+        "en": "Bar, in central Kunming.",
+        "zh": "位于昆明市中心的酒吧。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0428167,
+        "lng": 102.7077095
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13769279326",
+        "url": "https://www.openstreetmap.org/node/13769279326"
+      }
+    },
+    {
+      "slug": "osm-kunming-fans-still-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Fans Still Bar",
+        "en": "Fans Still Bar",
+        "zh": "迷尚"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Kunming.",
+        "en": "Bar, in central Kunming.",
+        "zh": "位于昆明市中心的酒吧。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0418228,
+        "lng": 102.7059788
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13769279006",
+        "url": "https://www.openstreetmap.org/node/13769279006"
+      }
+    },
+    {
+      "slug": "osm-kunming-luofeng-agricultural-trade-market",
+      "source": "generated",
+      "title": {
+        "fr": "Luofeng Agricultural Trade Market",
+        "en": "Luofeng Agricultural Trade Market",
+        "zh": "螺峰甄选省钱超市"
+      },
+      "summary": {
+        "fr": "Marché à 2 km au nord-ouest du centre de Kunming.",
+        "en": "Market, 2 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约2公里处的市场。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.050783,
+        "lng": 102.7102084
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1506896859",
+        "url": "https://www.openstreetmap.org/way/1506896859"
+      }
+    },
+    {
+      "slug": "osm-kunming-zhuanxin-marketplace",
+      "source": "generated",
+      "title": {
+        "fr": "Zhuanxin Marketplace",
+        "en": "Zhuanxin Marketplace",
+        "zh": "篆新农贸市场"
+      },
+      "summary": {
+        "fr": "Marché à 3 km à l'ouest du centre de Kunming.",
+        "en": "Market, 3 km west of central Kunming.",
+        "zh": "位于昆明市中心西约3公里处的市场。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0397791,
+        "lng": 102.6908344
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/37594906",
+        "url": "https://www.openstreetmap.org/way/37594906"
+      }
+    },
+    {
+      "slug": "osm-kunming-longxiang-market",
+      "source": "generated",
+      "title": {
+        "fr": "Longxiang Market",
+        "en": "Longxiang Market",
+        "zh": "龙翔农贸市场"
+      },
+      "summary": {
+        "fr": "Marché à 3 km au nord-ouest du centre de Kunming.",
+        "en": "Market, 3 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约3公里处的市场。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0535937,
+        "lng": 102.6949388
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/1595855121",
+        "url": "https://www.openstreetmap.org/node/1595855121"
+      }
+    },
+    {
+      "slug": "osm-kunming-yunnan-tea-wholesale-market",
+      "source": "generated",
+      "title": {
+        "fr": "Yunnan Tea Wholesale Market",
+        "en": "Yunnan Tea Wholesale Market",
+        "zh": "云南茶叶批发市场"
+      },
+      "summary": {
+        "fr": "Maison de thé à 4 km au nord du centre de Kunming.",
+        "en": "Teahouse, 4 km north of central Kunming.",
+        "zh": "位于昆明市中心北约4公里处的茶馆。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0742318,
+        "lng": 102.7282725
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1340488510",
+        "url": "https://www.openstreetmap.org/way/1340488510"
+      }
+    },
+    {
+      "slug": "osm-kunming-humdinger-jinding",
+      "source": "generated",
+      "title": {
+        "fr": "Humdinger (Jinding)",
+        "en": "Humdinger (Jinding)",
+        "zh": "玩啤"
+      },
+      "summary": {
+        "fr": "Bar à 6 km au nord-ouest du centre de Kunming.",
+        "en": "Bar, 6 km northwest of central Kunming.",
+        "zh": "位于昆明市中心西北约6公里处的酒吧。"
+      },
+      "citySlug": "kunming",
+      "district": {
+        "fr": "Kunming",
+        "en": "Kunming",
+        "zh": "昆明"
+      },
+      "coordinates": {
+        "lat": 25.0680145,
+        "lng": 102.674092
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8221314655",
+        "url": "https://www.openstreetmap.org/node/8221314655"
+      }
+    }
+  ]
+}

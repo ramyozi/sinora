@@ -1,0 +1,136 @@
+{
+  "added": [
+    {
+      "slug": "osm-datong-east-wheat",
+      "source": "generated",
+      "title": {
+        "fr": "East Wheat",
+        "en": "East Wheat",
+        "zh": "东方削面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km au nord-ouest du centre de Datong.",
+        "en": "Noodle shop, 2 km northwest of central Datong.",
+        "zh": "位于大同市中心西北约2公里处的面馆。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.0876215,
+        "lng": 113.2771686
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/11749689369",
+        "url": "https://www.openstreetmap.org/node/11749689369",
+        "cuisine": "noodles;regional",
+        "hours": "Mo-Su 06:45-22:00",
+        "address": "迎泽街"
+      }
+    },
+    {
+      "slug": "osm-datong-fenglinge",
+      "source": "generated",
+      "title": {
+        "fr": "Fenglinge",
+        "en": "Fenglinge",
+        "zh": "凤临阁"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au nord-ouest du centre de Datong.",
+        "en": "Restaurant, 2 km northwest of central Datong.",
+        "zh": "位于大同市中心西北约2公里处的餐厅。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.0904829,
+        "lng": 113.2905569
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/4315570395",
+        "url": "https://www.openstreetmap.org/node/4315570395",
+        "cuisine": "chinese",
+        "hours": "11:30-14:00,17:30-21:00",
+        "address": "Huayan Street"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2135 @@
+{
+  "added": [
+    {
+      "slug": "osm-shenzhen-dai-hei-chinese-noodle",
+      "source": "generated",
+      "title": {
+        "fr": "Dai Hei Chinese Noodle",
+        "en": "Dai Hei Chinese Noodle",
+        "zh": "大囍牛雜粉麵"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 8 km au sud-est du centre de Shenzhen.",
+        "en": "Cantonese restaurant, 8 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约8公里处的粤菜馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5024883,
+        "lng": 114.1258161
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13172353372",
+        "url": "https://www.openstreetmap.org/node/13172353372",
+        "cuisine": "cantonese;regional;local;hong_kong;beef_noodle",
+        "hours": "Mo-Su 06:30-22:00",
+        "address": "21 彩園路 Choi Yuen Road"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-tsui-wah-restaurant-the-university-of-hong-kong-shenzhen-hos",
+      "source": "generated",
+      "title": {
+        "fr": "Tsui Wah Restaurant (The University of Hong Kong-Shenzhen Hospital)",
+        "en": "Tsui Wah Restaurant (The University of Hong Kong-Shenzhen Hospital)",
+        "zh": "翠华餐厅(香港大学深圳医院店)"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km à l'ouest du centre de Shenzhen.",
+        "en": "Restaurant, 7 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约7公里处的餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5296922,
+        "lng": 113.9906974
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/9345244064",
+        "url": "https://www.openstreetmap.org/node/9345244064",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 07:00-20:30",
+        "website": "https://www.tsuiwah.com",
+        "address": "海园一路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-lotus-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Lotus Cafe",
+        "en": "Lotus Cafe",
+        "zh": "榮昌茶座"
+      },
+      "summary": {
+        "fr": "Restaurant à 9 km au sud-est du centre de Shenzhen.",
+        "en": "Restaurant, 9 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约9公里处的餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.4821983,
+        "lng": 114.1125609
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/2155438413",
+        "url": "https://www.openstreetmap.org/node/2155438413",
+        "cuisine": "chinese",
+        "hours": "Mo-Sa 07:30-18:00; Su 09:00-18:00",
+        "website": "http://www.lotuscafe.com.hk",
+        "address": "粉錦公路1 , 蓮塘尾"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-jiangkun-yu-s-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Jiangkun Yu's Noodles",
+        "en": "Jiangkun Yu's Noodles",
+        "zh": "江坤于記燴麵"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km au nord du centre de Shenzhen.",
+        "en": "Noodle shop, 3 km north of central Shenzhen.",
+        "zh": "位于深圳市中心北约3公里处的面馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5710723,
+        "lng": 114.0527218
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/9632449617",
+        "url": "https://www.openstreetmap.org/node/9632449617",
+        "cuisine": "burger;chinese;noodles",
+        "hours": "Mo-Su 09:00-14:30, 16:30-23:30",
+        "address": "89 梅林路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-xiao-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Xiao Noodles",
+        "en": "Xiao Noodles",
+        "zh": "遇见小面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 5 km à l'est du centre de Shenzhen.",
+        "en": "Noodle shop, 5 km east of central Shenzhen.",
+        "zh": "位于深圳市中心东约5公里处的面馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.543672,
+        "lng": 114.1048888
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13255293101",
+        "url": "https://www.openstreetmap.org/node/13255293101",
+        "cuisine": "noodle",
+        "website": "https://xiaonoodles.com/"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-hung-tao-store",
+      "source": "generated",
+      "title": {
+        "fr": "Hung Tao Store",
+        "en": "Hung Tao Store",
+        "zh": "鴻淘士多 (羅太豆花)"
+      },
+      "summary": {
+        "fr": "Café à 6 km au sud-est du centre de Shenzhen.",
+        "en": "Café, 6 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约6公里处的咖啡馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5190379,
+        "lng": 114.1135259
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4622006119",
+        "url": "https://www.openstreetmap.org/node/4622006119",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 10:00-18:00",
+        "address": "香港新界上水河上鄉95約快景路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-thai-boat",
+      "source": "generated",
+      "title": {
+        "fr": "Thai Boat",
+        "en": "Thai Boat",
+        "zh": "泰船"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud-est du centre de Shenzhen.",
+        "en": "Restaurant, 8 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约8公里处的餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.504514,
+        "lng": 114.1295979
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/7500587537",
+        "url": "https://www.openstreetmap.org/node/7500587537",
+        "cuisine": "thai",
+        "hours": "Mo-Su 11:00-21:00",
+        "address": "105 新成路 San Shing Avenue"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-fanlou",
+      "source": "generated",
+      "title": {
+        "fr": "Fanlou",
+        "en": "Fanlou",
+        "zh": "繁楼"
+      },
+      "summary": {
+        "fr": "Dim sum à 2 km à l'est du centre de Shenzhen.",
+        "en": "Dim sum restaurant, 2 km east of central Shenzhen.",
+        "zh": "位于深圳市中心东约2公里处的茶点。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5473812,
+        "lng": 114.0785236
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Dim sum",
+        "en": "Dim sum restaurant",
+        "zh": "茶点"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13157799326",
+        "url": "https://www.openstreetmap.org/node/13157799326",
+        "cuisine": "dim_sum"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-qingyuan-chicken-hotpot",
+      "source": "generated",
+      "title": {
+        "fr": "Qingyuan Chicken Hotpot",
+        "en": "Qingyuan Chicken Hotpot",
+        "zh": "清远鸡煲"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 9 km à l'ouest du centre de Shenzhen.",
+        "en": "Hot pot restaurant, 9 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约9公里处的火锅店。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5624658,
+        "lng": 113.9790549
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6989295449",
+        "url": "https://www.openstreetmap.org/node/6989295449",
+        "cuisine": "chicken;chinese",
+        "address": "12-9 龙珠七路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-ah-ma-handmade",
+      "source": "generated",
+      "title": {
+        "fr": "AH MA HANDMADE",
+        "en": "AH MA HANDMADE",
+        "zh": "阿嬷手作"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Shenzhen.",
+        "en": "Café, in central Shenzhen.",
+        "zh": "位于深圳市中心的咖啡馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5371105,
+        "lng": 114.0508295
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13257264997",
+        "url": "https://www.openstreetmap.org/node/13257264997",
+        "cuisine": "bubble_tea",
+        "website": "http://www.ahmahandmade.com/"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-zi-du-concept-sichuan-specialty",
+      "source": "generated",
+      "title": {
+        "fr": "Zi Du Concept Sichuan Specialty",
+        "en": "Zi Du Concept Sichuan Specialty",
+        "zh": "子都概念川菜"
+      },
+      "summary": {
+        "fr": "Restaurant sichuanais en plein centre de Shenzhen.",
+        "en": "Sichuan restaurant, in central Shenzhen.",
+        "zh": "位于深圳市中心的川菜馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.538959,
+        "lng": 114.0481343
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant sichuanais",
+        "en": "Sichuan restaurant",
+        "zh": "川菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/2526452599",
+        "url": "https://www.openstreetmap.org/node/2526452599",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-bashufeng",
+      "source": "generated",
+      "title": {
+        "fr": "Bashufeng",
+        "en": "Bashufeng",
+        "zh": "巴蜀风"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km à l'est du centre de Shenzhen.",
+        "en": "Restaurant, 3 km east of central Shenzhen.",
+        "zh": "位于深圳市中心东约3公里处的餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5491002,
+        "lng": 114.0874769
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/6642620298",
+        "url": "https://www.openstreetmap.org/node/6642620298",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 10:00-22:00"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-kong-yi-wilderness-teahouse",
+      "source": "generated",
+      "title": {
+        "fr": "Kong Yi Wilderness Teahouse",
+        "en": "Kong Yi Wilderness Teahouse",
+        "zh": "空一山野茶舍"
+      },
+      "summary": {
+        "fr": "Maison de thé à 3 km au nord-est du centre de Shenzhen.",
+        "en": "Teahouse, 3 km northeast of central Shenzhen.",
+        "zh": "位于深圳市中心东北约3公里处的茶馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5643948,
+        "lng": 114.0764372
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "way/1515519000",
+        "url": "https://www.openstreetmap.org/way/1515519000",
+        "cuisine": "tea"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-shanghai-min",
+      "source": "generated",
+      "title": {
+        "fr": "Shanghai Min",
+        "en": "Shanghai Min",
+        "zh": "小南国"
+      },
+      "summary": {
+        "fr": "Grillades à 8 km à l'ouest du centre de Shenzhen.",
+        "en": "Barbecue, 8 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约8公里处的烧烤店。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5291426,
+        "lng": 113.9860123
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "way/576513577",
+        "url": "https://www.openstreetmap.org/way/576513577",
+        "cuisine": "chinese;barbecue;international"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-cha-chin",
+      "source": "generated",
+      "title": {
+        "fr": "Cha Chin",
+        "en": "Cha Chin",
+        "zh": "柒阡"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud-est du centre de Shenzhen.",
+        "en": "Restaurant, 8 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约8公里处的餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5041778,
+        "lng": 114.1295629
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/12692611216",
+        "url": "https://www.openstreetmap.org/node/12692611216",
+        "cuisine": "dessert",
+        "address": "6 新祥街 San Cheung Street"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-antianmin-northern-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Antianmin Northern Dumplings",
+        "en": "Antianmin Northern Dumplings",
+        "zh": "安天民北方饺子"
+      },
+      "summary": {
+        "fr": "Raviolis chinois en plein centre de Shenzhen.",
+        "en": "Dumpling house, in central Shenzhen.",
+        "zh": "位于深圳市中心的饺子馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5379204,
+        "lng": 114.0634738
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13652414303",
+        "url": "https://www.openstreetmap.org/node/13652414303",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-three-brothers-kitchen",
+      "source": "generated",
+      "title": {
+        "fr": "Three brothers kitchen",
+        "en": "Three brothers kitchen",
+        "zh": "南园店"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km à l'est du centre de Shenzhen.",
+        "en": "Restaurant, 3 km east of central Shenzhen.",
+        "zh": "位于深圳市中心东约3公里处的餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5420193,
+        "lng": 114.0884601
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5695404221",
+        "url": "https://www.openstreetmap.org/node/5695404221",
+        "cuisine": "chinese",
+        "address": "77 松岭路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-xi-an-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Xi'an Noodles",
+        "en": "Xi'an Noodles",
+        "zh": "西安面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km à l'ouest du centre de Shenzhen.",
+        "en": "Noodle shop, 4 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约4公里处的面馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5334619,
+        "lng": 114.0211793
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/12092206276",
+        "url": "https://www.openstreetmap.org/node/12092206276",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-massimo",
+      "source": "generated",
+      "title": {
+        "fr": "Massimo",
+        "en": "Massimo",
+        "zh": "玛西莫"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km à l'est du centre de Shenzhen.",
+        "en": "Restaurant, 7 km east of central Shenzhen.",
+        "zh": "位于深圳市中心东约7公里处的餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5600124,
+        "lng": 114.1253504
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/14255363033",
+        "url": "https://www.openstreetmap.org/node/14255363033",
+        "cuisine": "italian",
+        "hours": "Mo-Su 10:00-23:00",
+        "address": "翠竹路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-fat-old-friend-nanning-old-friend-rice-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Fat Old Friend Nanning Old-Friend Rice Noodles",
+        "en": "Fat Old Friend Nanning Old-Friend Rice Noodles",
+        "zh": "胖老友· 南宁老友粉"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 7 km à l'ouest du centre de Shenzhen.",
+        "en": "Noodle shop, 7 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约7公里处的面馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5420373,
+        "lng": 113.9871228
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/6957238787",
+        "url": "https://www.openstreetmap.org/node/6957238787",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-ming-yuexuan-seafood-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Ming Yuexuan Seafood Restaurant",
+        "en": "Ming Yuexuan Seafood Restaurant",
+        "zh": "明悅軒海鮮酒家"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 8 km au sud du centre de Shenzhen.",
+        "en": "Seafood restaurant, 8 km south of central Shenzhen.",
+        "zh": "位于深圳市中心南约8公里处的海鲜餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.4723308,
+        "lng": 114.0498638
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "way/1368682574",
+        "url": "https://www.openstreetmap.org/way/1368682574",
+        "cuisine": "chinese",
+        "address": "10"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-ngan-lung-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Ngan Lung Restaurant",
+        "en": "Ngan Lung Restaurant",
+        "zh": "銀龍茶餐廳"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 8 km au sud-est du centre de Shenzhen.",
+        "en": "Cantonese restaurant, 8 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约8公里处的粤菜馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.50296,
+        "lng": 114.1248327
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13172353373",
+        "url": "https://www.openstreetmap.org/node/13172353373",
+        "cuisine": "cantonese;western;regional;local;hong_kong;international",
+        "address": "21 彩園路 Choi Yuen Road"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-pig-house",
+      "source": "generated",
+      "title": {
+        "fr": "Pig House",
+        "en": "Pig House",
+        "zh": "豬屋"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud-est du centre de Shenzhen.",
+        "en": "Restaurant, 8 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约8公里处的餐厅。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.504482,
+        "lng": 114.1300956
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11507864116",
+        "url": "https://www.openstreetmap.org/node/11507864116",
+        "cuisine": "japanese",
+        "address": "164 馬會道 Jockey Club Road"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-shek-wu-hui-farmers-produce-retailing-point",
+      "source": "generated",
+      "title": {
+        "fr": "Shek Wu Hui Farmers’ Produce Retailing Point",
+        "en": "Shek Wu Hui Farmers’ Produce Retailing Point",
+        "zh": "石湖墟農產品分銷點"
+      },
+      "summary": {
+        "fr": "Marché à 8 km au sud-est du centre de Shenzhen.",
+        "en": "Market, 8 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约8公里处的市场。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5044341,
+        "lng": 114.126352
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "way/722660295",
+        "url": "https://www.openstreetmap.org/way/722660295",
+        "hours": "Mar-Nov 06:00-10:00; Dec-Feb 06:00-11:00"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-futian-agricultural-products-wholesale-market",
+      "source": "generated",
+      "title": {
+        "fr": "Futian Agricultural Products Wholesale Market",
+        "en": "Futian Agricultural Products Wholesale Market",
+        "zh": "福田农产品批发市场"
+      },
+      "summary": {
+        "fr": "Marché à 4 km au nord-ouest du centre de Shenzhen.",
+        "en": "Market, 4 km northwest of central Shenzhen.",
+        "zh": "位于深圳市中心西北约4公里处的市场。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5656848,
+        "lng": 114.0309544
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/665333999",
+        "url": "https://www.openstreetmap.org/way/665333999",
+        "address": "110 梅林路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-better-ole",
+      "source": "generated",
+      "title": {
+        "fr": "Better 'Ole",
+        "en": "Better 'Ole",
+        "zh": "適雅餐廳"
+      },
+      "summary": {
+        "fr": "Bar à 8 km au sud-est du centre de Shenzhen.",
+        "en": "Bar, 8 km southeast of central Shenzhen.",
+        "zh": "位于深圳市中心东南约8公里处的酒吧。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.50392,
+        "lng": 114.12754
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/2155652810",
+        "url": "https://www.openstreetmap.org/node/2155652810",
+        "address": "35-39 符興街 Fu Hing Street"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-bantian-yayuan-market",
+      "source": "generated",
+      "title": {
+        "fr": "Bantian Yayuan Market",
+        "en": "Bantian Yayuan Market",
+        "zh": "坂田雅园市场"
+      },
+      "summary": {
+        "fr": "Marché à 9 km au nord du centre de Shenzhen.",
+        "en": "Market, 9 km north of central Shenzhen.",
+        "zh": "位于深圳市中心北约9公里处的市场。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.6221251,
+        "lng": 114.0577226
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "way/1451008715",
+        "url": "https://www.openstreetmap.org/way/1451008715",
+        "address": "26 雅园路"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-huimin-market-fuhua",
+      "source": "generated",
+      "title": {
+        "fr": "Huimin Market (Fuhua)",
+        "en": "Huimin Market (Fuhua)",
+        "zh": "惠民街市(福华店)"
+      },
+      "summary": {
+        "fr": "Marché en plein centre de Shenzhen.",
+        "en": "Market, in central Shenzhen.",
+        "zh": "位于深圳市中心的市场。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5358684,
+        "lng": 114.0654325
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/852635422",
+        "url": "https://www.openstreetmap.org/way/852635422"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-yimi-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "YIMI RESTAURANT",
+        "en": "YIMI RESTAURANT",
+        "zh": "伊米"
+      },
+      "summary": {
+        "fr": "Café à 4 km au nord-ouest du centre de Shenzhen.",
+        "en": "Café, 4 km northwest of central Shenzhen.",
+        "zh": "位于深圳市中心西北约4公里处的咖啡馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5603598,
+        "lng": 114.0273729
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/3687632806",
+        "url": "https://www.openstreetmap.org/node/3687632806"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-huaxiang-coffee-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Huaxiang Coffee Bar",
+        "en": "Huaxiang Coffee Bar",
+        "zh": "花香咖啡厅"
+      },
+      "summary": {
+        "fr": "Café à 4 km à l'ouest du centre de Shenzhen.",
+        "en": "Café, 4 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约4公里处的咖啡馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5451003,
+        "lng": 114.0178482
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/9929532607",
+        "url": "https://www.openstreetmap.org/node/9929532607"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-halo-place-2-moca-bar-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "HALO PLACE 2-MOCA-Bar & Cafe",
+        "en": "HALO PLACE 2-MOCA-Bar & Cafe",
+        "zh": "HALO广场二期MOCA-Bar & Cafe"
+      },
+      "summary": {
+        "fr": "Café à 5 km au nord-est du centre de Shenzhen.",
+        "en": "Café, 5 km northeast of central Shenzhen.",
+        "zh": "位于深圳市中心东北约5公里处的咖啡馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5611406,
+        "lng": 114.1024547
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1271754595",
+        "url": "https://www.openstreetmap.org/way/1271754595"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-inidian-curry-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Inidian Curry Cafe",
+        "en": "Inidian Curry Cafe",
+        "zh": "印度餐厅"
+      },
+      "summary": {
+        "fr": "Café à 6 km à l'est du centre de Shenzhen.",
+        "en": "Café, 6 km east of central Shenzhen.",
+        "zh": "位于深圳市中心东约6公里处的咖啡馆。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5377568,
+        "lng": 114.1133614
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5554352321",
+        "url": "https://www.openstreetmap.org/node/5554352321"
+      }
+    },
+    {
+      "slug": "osm-shenzhen-ink",
+      "source": "generated",
+      "title": {
+        "fr": "Ink",
+        "en": "Ink",
+        "zh": "八印"
+      },
+      "summary": {
+        "fr": "Bar à 7 km à l'ouest du centre de Shenzhen.",
+        "en": "Bar, 7 km west of central Shenzhen.",
+        "zh": "位于深圳市中心西约7公里处的酒吧。"
+      },
+      "citySlug": "shenzhen",
+      "district": {
+        "fr": "Shenzhen",
+        "en": "Shenzhen",
+        "zh": "深圳"
+      },
+      "coordinates": {
+        "lat": 22.5420365,
+        "lng": 113.9870291
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6957238988",
+        "url": "https://www.openstreetmap.org/node/6957238988"
+      }
+    }
+  ]
+}

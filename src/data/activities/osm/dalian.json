@@ -1,0 +1,1087 @@
+{
+  "added": [
+    {
+      "slug": "osm-dalian-wanbao-seafood-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Wanbao Seafood Restaurant",
+        "en": "Wanbao Seafood Restaurant",
+        "zh": "万宝海鲜舫"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 2 km à l'est du centre de Dalian.",
+        "en": "Seafood restaurant, 2 km east of central Dalian.",
+        "zh": "位于大连市中心东约2公里处的海鲜餐厅。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9129667,
+        "lng": 121.6338283
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/2186645036",
+        "url": "https://www.openstreetmap.org/node/2186645036",
+        "cuisine": "chinese;seafood;international",
+        "hours": "Mo-Su 11:00-22:00",
+        "address": "108 解放路"
+      }
+    },
+    {
+      "slug": "osm-dalian-kempi-deli",
+      "source": "generated",
+      "title": {
+        "fr": "Kempi-Deli",
+        "en": "Kempi-Deli",
+        "zh": "凯宾美食廊"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km à l'est du centre de Dalian.",
+        "en": "Restaurant, 2 km east of central Dalian.",
+        "zh": "位于大连市中心东约2公里处的餐厅。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9142674,
+        "lng": 121.6333337
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5920466585",
+        "url": "https://www.openstreetmap.org/node/5920466585",
+        "cuisine": "international",
+        "hours": "Mo-Su 09:00-21:30"
+      }
+    },
+    {
+      "slug": "osm-dalian-dumpling-xi",
+      "source": "generated",
+      "title": {
+        "fr": "Dumpling XI",
+        "en": "Dumpling XI",
+        "zh": "喜家德虾"
+      },
+      "summary": {
+        "fr": "Raviolis chinois en plein centre de Dalian.",
+        "en": "Dumpling house, in central Dalian.",
+        "zh": "位于大连市中心的饺子馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9093095,
+        "lng": 121.6056666
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/12925140601",
+        "url": "https://www.openstreetmap.org/node/12925140601",
+        "hours": "Mo-Su 07:00-21:00"
+      }
+    },
+    {
+      "slug": "osm-dalian-ma-s-dumpling-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Ma's Dumpling Restaurant",
+        "en": "Ma's Dumpling Restaurant",
+        "zh": "马家饺子馆"
+      },
+      "summary": {
+        "fr": "Raviolis chinois en plein centre de Dalian.",
+        "en": "Dumpling house, in central Dalian.",
+        "zh": "位于大连市中心的饺子馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9183684,
+        "lng": 121.6289465
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11911123569",
+        "url": "https://www.openstreetmap.org/node/11911123569",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-dalian-dumpling-tavern",
+      "source": "generated",
+      "title": {
+        "fr": "Dumpling tavern",
+        "en": "Dumpling tavern",
+        "zh": "锅贴小酒馆"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 4 km au sud-ouest du centre de Dalian.",
+        "en": "Dumpling house, 4 km southwest of central Dalian.",
+        "zh": "位于大连市中心西南约4公里处的饺子馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.8907502,
+        "lng": 121.5793116
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11911677269",
+        "url": "https://www.openstreetmap.org/node/11911677269",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-dalian-maan-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Maan Coffee",
+        "en": "Maan Coffee",
+        "zh": "漫咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km à l'est du centre de Dalian.",
+        "en": "Café, 2 km east of central Dalian.",
+        "zh": "位于大连市中心东约2公里处的咖啡馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.91339,
+        "lng": 121.6395245
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/8964633073",
+        "url": "https://www.openstreetmap.org/node/8964633073"
+      }
+    },
+    {
+      "slug": "osm-dalian-shrimp-dampings",
+      "source": "generated",
+      "title": {
+        "fr": "Shrimp Dampings",
+        "en": "Shrimp Dampings",
+        "zh": "喜家德"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud-est du centre de Dalian.",
+        "en": "Café, 3 km southeast of central Dalian.",
+        "zh": "位于大连市中心东南约3公里处的咖啡馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.8969837,
+        "lng": 121.6413008
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/12115953001",
+        "url": "https://www.openstreetmap.org/node/12115953001",
+        "address": "解放路"
+      }
+    },
+    {
+      "slug": "osm-dalian-he-tian-peaceful-vegetarian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Hé Tián Peaceful Vegetarian Restaurant",
+        "en": "Hé Tián Peaceful Vegetarian Restaurant",
+        "zh": "荷恬·精致蔬食料理店"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 3 km au sud-ouest du centre de Dalian.",
+        "en": "Vegetarian restaurant, 3 km southwest of central Dalian.",
+        "zh": "位于大连市中心西南约3公里处的素食餐厅。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.8989719,
+        "lng": 121.5804208
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14314647601",
+        "url": "https://www.openstreetmap.org/node/14314647601"
+      }
+    },
+    {
+      "slug": "osm-dalian-good-beans-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "GOOD BEANS COFFEE",
+        "en": "GOOD BEANS COFFEE",
+        "zh": "好豆咖啡"
+      },
+      "summary": {
+        "fr": "Café à 6 km à l'est du centre de Dalian.",
+        "en": "Café, 6 km east of central Dalian.",
+        "zh": "位于大连市中心东约6公里处的咖啡馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9230234,
+        "lng": 121.6886019
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14301537702",
+        "url": "https://www.openstreetmap.org/node/14301537702",
+        "address": "港东街"
+      }
+    },
+    {
+      "slug": "osm-dalian-izmir-turkish-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Izmir Turkish Cafe",
+        "en": "Izmir Turkish Cafe",
+        "zh": "伊兹土耳其餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Dalian.",
+        "en": "Restaurant, in central Dalian.",
+        "zh": "位于大连市中心的餐厅。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.921266,
+        "lng": 121.6250989
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13022488901",
+        "url": "https://www.openstreetmap.org/node/13022488901"
+      }
+    },
+    {
+      "slug": "osm-dalian-maria-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Maria Café",
+        "en": "Maria Café",
+        "zh": "玛莉亚咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord-est du centre de Dalian.",
+        "en": "Café, 2 km northeast of central Dalian.",
+        "zh": "位于大连市中心东北约2公里处的咖啡馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.927798,
+        "lng": 121.6289355
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8963051298",
+        "url": "https://www.openstreetmap.org/node/8963051298"
+      }
+    },
+    {
+      "slug": "osm-dalian-bashi-curry-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Аbashi Curry Restaurant",
+        "en": "Аbashi Curry Restaurant",
+        "zh": "亚桥咖喱"
+      },
+      "summary": {
+        "fr": "Café à 2 km à l'est du centre de Dalian.",
+        "en": "Café, 2 km east of central Dalian.",
+        "zh": "位于大连市中心东约2公里处的咖啡馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9151194,
+        "lng": 121.6388976
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/12213161801",
+        "url": "https://www.openstreetmap.org/node/12213161801"
+      }
+    },
+    {
+      "slug": "osm-dalian-din-tai-fung",
+      "source": "generated",
+      "title": {
+        "fr": "Din Tai Fung",
+        "en": "Din Tai Fung",
+        "zh": "鼎泰丰"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km à l'est du centre de Dalian.",
+        "en": "Restaurant, 2 km east of central Dalian.",
+        "zh": "位于大连市中心东约2公里处的餐厅。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9217349,
+        "lng": 121.6408543
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4938174123",
+        "url": "https://www.openstreetmap.org/node/4938174123"
+      }
+    },
+    {
+      "slug": "osm-dalian-tsingtao-1903",
+      "source": "generated",
+      "title": {
+        "fr": "Tsingtao 1903",
+        "en": "Tsingtao 1903",
+        "zh": "程二胖"
+      },
+      "summary": {
+        "fr": "Bar à 3 km à l'est du centre de Dalian.",
+        "en": "Bar, 3 km east of central Dalian.",
+        "zh": "位于大连市中心东约3公里处的酒吧。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9113236,
+        "lng": 121.6434011
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8960191938",
+        "url": "https://www.openstreetmap.org/node/8960191938"
+      }
+    },
+    {
+      "slug": "osm-dalian-amazing-koala-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Amazing Koala Cafe",
+        "en": "Amazing Koala Cafe",
+        "zh": "了不起的考拉"
+      },
+      "summary": {
+        "fr": "Café à 7 km au sud-ouest du centre de Dalian.",
+        "en": "Café, 7 km southwest of central Dalian.",
+        "zh": "位于大连市中心西南约7公里处的咖啡馆。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.8692649,
+        "lng": 121.5559433
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5107396122",
+        "url": "https://www.openstreetmap.org/node/5107396122"
+      }
+    },
+    {
+      "slug": "osm-dalian-marco-polo-ristorante-trattoria",
+      "source": "generated",
+      "title": {
+        "fr": "Marco Polo Ristorante & Trattoria",
+        "en": "Marco Polo Ristorante & Trattoria",
+        "zh": "马可波罗西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km à l'est du centre de Dalian.",
+        "en": "Restaurant, 2 km east of central Dalian.",
+        "zh": "位于大连市中心东约2公里处的餐厅。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.9139602,
+        "lng": 121.6333894
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/5922560185",
+        "url": "https://www.openstreetmap.org/node/5922560185",
+        "cuisine": "italian"
+      }
+    },
+    {
+      "slug": "osm-dalian-paulaner",
+      "source": "generated",
+      "title": {
+        "fr": "Paulaner",
+        "en": "Paulaner",
+        "zh": "普拉那啤酒坊"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km à l'est du centre de Dalian.",
+        "en": "Restaurant, 2 km east of central Dalian.",
+        "zh": "位于大连市中心东约2公里处的餐厅。"
+      },
+      "citySlug": "dalian",
+      "district": {
+        "fr": "Dalian",
+        "en": "Dalian",
+        "zh": "大连"
+      },
+      "coordinates": {
+        "lat": 38.91477,
+        "lng": 121.633398
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/5456413932",
+        "url": "https://www.openstreetmap.org/node/5456413932",
+        "cuisine": "german"
+      }
+    }
+  ]
+}

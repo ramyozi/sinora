@@ -1,0 +1,1739 @@
+{
+  "added": [
+    {
+      "slug": "osm-chengdu-lotus-vegetarian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Lotus Vegetarian Restaurant",
+        "en": "Lotus Vegetarian Restaurant",
+        "zh": "清水荷花食坊"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 6 km au nord du centre de Chengdu.",
+        "en": "Regional cuisine, 6 km north of central Chengdu.",
+        "zh": "位于成都市中心北约6公里处的地方菜馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6277212,
+        "lng": 104.0813048
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/3736830991",
+        "url": "https://www.openstreetmap.org/node/3736830991",
+        "cuisine": "regional",
+        "address": "武侯区郭家桥北街5号附3号(近川大南门)."
+      }
+    },
+    {
+      "slug": "osm-chengdu-amazing-hot-pot",
+      "source": "generated",
+      "title": {
+        "fr": "Amazing Hot Pot",
+        "en": "Amazing Hot Pot",
+        "zh": "小龙坎老火锅"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 5 km au sud du centre de Chengdu.",
+        "en": "Hot pot restaurant, 5 km south of central Chengdu.",
+        "zh": "位于成都市中心南约5公里处的火锅店。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.5249261,
+        "lng": 104.0527333
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6546834785",
+        "url": "https://www.openstreetmap.org/node/6546834785",
+        "cuisine": "hotpot"
+      }
+    },
+    {
+      "slug": "osm-chengdu-he-s-bbq",
+      "source": "generated",
+      "title": {
+        "fr": "He’s BBQ",
+        "en": "He’s BBQ",
+        "zh": "何师烧烤"
+      },
+      "summary": {
+        "fr": "Grillades à 8 km au nord du centre de Chengdu.",
+        "en": "Barbecue, 8 km north of central Chengdu.",
+        "zh": "位于成都市中心北约8公里处的烧烤店。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6435122,
+        "lng": 104.0359749
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/3691384584",
+        "url": "https://www.openstreetmap.org/node/3691384584",
+        "cuisine": "barbecue"
+      }
+    },
+    {
+      "slug": "osm-chengdu-wumnig-hotpot",
+      "source": "generated",
+      "title": {
+        "fr": "Wumnig Hotpot",
+        "en": "Wumnig Hotpot",
+        "zh": "吴铭怀旧火锅（武侯祠店）"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 8 km au nord du centre de Chengdu.",
+        "en": "Hot pot restaurant, 8 km north of central Chengdu.",
+        "zh": "位于成都市中心北约8公里处的火锅店。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6463762,
+        "lng": 104.0448995
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6378704085",
+        "url": "https://www.openstreetmap.org/node/6378704085",
+        "cuisine": "hotpot"
+      }
+    },
+    {
+      "slug": "osm-chengdu-chi-wu-an-chuan",
+      "source": "generated",
+      "title": {
+        "fr": "CHÍ WÙ ĀN CHUAN",
+        "en": "CHÍ WÙ ĀN CHUAN",
+        "zh": "驰鹜安·川"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Chengdu.",
+        "en": "Restaurant, 3 km southwest of central Chengdu.",
+        "zh": "位于成都市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.5530246,
+        "lng": 104.0452431
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/14191266148",
+        "url": "https://www.openstreetmap.org/node/14191266148",
+        "cuisine": "chinese",
+        "hours": "10:30-22:00",
+        "address": "777 天府二街"
+      }
+    },
+    {
+      "slug": "osm-chengdu-yard",
+      "source": "generated",
+      "title": {
+        "fr": "Yard",
+        "en": "Yard",
+        "zh": "院子"
+      },
+      "summary": {
+        "fr": "Maison de thé à 6 km au nord du centre de Chengdu.",
+        "en": "Teahouse, 6 km north of central Chengdu.",
+        "zh": "位于成都市中心北约6公里处的茶馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6256924,
+        "lng": 104.0579833
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/12847122760",
+        "url": "https://www.openstreetmap.org/node/12847122760",
+        "cuisine": "tea"
+      }
+    },
+    {
+      "slug": "osm-chengdu-3-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "3 coffee",
+        "en": "3 coffee",
+        "zh": "3号咖啡馆"
+      },
+      "summary": {
+        "fr": "Café à 6 km au nord du centre de Chengdu.",
+        "en": "Café, 6 km north of central Chengdu.",
+        "zh": "位于成都市中心北约6公里处的咖啡馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6268383,
+        "lng": 104.075162
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/2712251857",
+        "url": "https://www.openstreetmap.org/node/2712251857",
+        "hours": "10:00-01:00",
+        "website": "https://site.douban.com/threecoffee/",
+        "address": "141 科华北路"
+      }
+    },
+    {
+      "slug": "osm-chengdu-pizza-corner",
+      "source": "generated",
+      "title": {
+        "fr": "Pizza Corner",
+        "en": "Pizza Corner",
+        "zh": "披萨角"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au nord du centre de Chengdu.",
+        "en": "Restaurant, 6 km north of central Chengdu.",
+        "zh": "位于成都市中心北约6公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6277464,
+        "lng": 104.073934
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4235449698",
+        "url": "https://www.openstreetmap.org/node/4235449698",
+        "cuisine": "pizza",
+        "hours": "Mo-Su 12:00-02:00",
+        "website": "https://pizzacornerchengdu.com",
+        "address": "56 科华北路"
+      }
+    },
+    {
+      "slug": "osm-chengdu-omnomnom",
+      "source": "generated",
+      "title": {
+        "fr": "Omnomnom",
+        "en": "Omnomnom",
+        "zh": "Omnomnom大目"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km au nord du centre de Chengdu.",
+        "en": "Restaurant, 4 km north of central Chengdu.",
+        "zh": "位于成都市中心北约4公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6074013,
+        "lng": 104.0539611
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/6202774486",
+        "url": "https://www.openstreetmap.org/node/6202774486",
+        "cuisine": "russian",
+        "address": "131 广和二街"
+      }
+    },
+    {
+      "slug": "osm-chengdu-cafe-g1",
+      "source": "generated",
+      "title": {
+        "fr": "Cafe G1",
+        "en": "Cafe G1",
+        "zh": "G1咖啡厅"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud du centre de Chengdu.",
+        "en": "Café, 3 km south of central Chengdu.",
+        "zh": "位于成都市中心南约3公里处的咖啡馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.550003,
+        "lng": 104.0643015
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6202774386",
+        "url": "https://www.openstreetmap.org/node/6202774386",
+        "cuisine": "pasta;coffee_shop;breakfast;sandwich",
+        "hours": "Mo-Su 09:00-21:30",
+        "address": "88 天府三街"
+      }
+    },
+    {
+      "slug": "osm-chengdu-crescendo-fields",
+      "source": "generated",
+      "title": {
+        "fr": "Crescendo@FIELDS",
+        "en": "Crescendo@FIELDS",
+        "zh": "Crescendo@FIELDS 十域"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Chengdu.",
+        "en": "Restaurant, 3 km southwest of central Chengdu.",
+        "zh": "位于成都市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.5531528,
+        "lng": 104.0452541
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/14191266147",
+        "url": "https://www.openstreetmap.org/node/14191266147",
+        "cuisine": "western;asian;brunch",
+        "hours": "10:30-23:00",
+        "website": "https://www.fieldsrestaurants.com/crescendo",
+        "address": "777 天府二街"
+      }
+    },
+    {
+      "slug": "osm-chengdu-guaiwei-mian-the-strange-flavour-noodles-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Guaiwei Mian - The \"Strange Flavour Noodles\" Restaurant",
+        "en": "Guaiwei Mian - The \"Strange Flavour Noodles\" Restaurant",
+        "zh": "怪味面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 8 km au nord du centre de Chengdu.",
+        "en": "Noodle shop, 8 km north of central Chengdu.",
+        "zh": "位于成都市中心北约8公里处的面馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6402455,
+        "lng": 104.0732132
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6554840185",
+        "url": "https://www.openstreetmap.org/node/6554840185",
+        "address": "88 Xinnan Lu"
+      }
+    },
+    {
+      "slug": "osm-chengdu-utopia-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Utopia Cafe",
+        "en": "Utopia Cafe",
+        "zh": "乌托邦咖啡"
+      },
+      "summary": {
+        "fr": "Café à 8 km au nord du centre de Chengdu.",
+        "en": "Café, 8 km north of central Chengdu.",
+        "zh": "位于成都市中心北约8公里处的咖啡馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6466525,
+        "lng": 104.0443308
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4674356890",
+        "url": "https://www.openstreetmap.org/node/4674356890",
+        "cuisine": "asian"
+      }
+    },
+    {
+      "slug": "osm-chengdu-qiujinxiaochao",
+      "source": "generated",
+      "title": {
+        "fr": "QiuJinXiaoChao",
+        "en": "QiuJinXiaoChao",
+        "zh": "秋金小炒"
+      },
+      "summary": {
+        "fr": "Restaurant à 9 km au nord du centre de Chengdu.",
+        "en": "Restaurant, 9 km north of central Chengdu.",
+        "zh": "位于成都市中心北约9公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6517771,
+        "lng": 104.0750011
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6861986085",
+        "url": "https://www.openstreetmap.org/node/6861986085",
+        "hours": "Mo-Su 11:30-22:30"
+      }
+    },
+    {
+      "slug": "osm-chengdu-peter-s-tex-mex-grill",
+      "source": "generated",
+      "title": {
+        "fr": "Peter's Tex-Mex Grill",
+        "en": "Peter's Tex-Mex Grill",
+        "zh": "彼德西餐"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au nord du centre de Chengdu.",
+        "en": "Restaurant, 5 km north of central Chengdu.",
+        "zh": "位于成都市中心北约5公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6172416,
+        "lng": 104.0603956
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/2728411138",
+        "url": "https://www.openstreetmap.org/node/2728411138",
+        "address": "桐梓林东路"
+      }
+    },
+    {
+      "slug": "osm-chengdu-little-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Little bar",
+        "en": "Little bar",
+        "zh": "小酒馆"
+      },
+      "summary": {
+        "fr": "Bar à 7 km au nord du centre de Chengdu.",
+        "en": "Bar, 7 km north of central Chengdu.",
+        "zh": "位于成都市中心北约7公里处的酒吧。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6320139,
+        "lng": 104.0537947
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4786942321",
+        "url": "https://www.openstreetmap.org/node/4786942321",
+        "address": "55号 玉林西路"
+      }
+    },
+    {
+      "slug": "osm-chengdu-machu-picchu",
+      "source": "generated",
+      "title": {
+        "fr": "Machu Picchu",
+        "en": "Machu Picchu",
+        "zh": "马丘比丘咖啡馆"
+      },
+      "summary": {
+        "fr": "Bar à 7 km au nord du centre de Chengdu.",
+        "en": "Bar, 7 km north of central Chengdu.",
+        "zh": "位于成都市中心北约7公里处的酒吧。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6345019,
+        "lng": 104.058271
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/2712421557",
+        "url": "https://www.openstreetmap.org/node/2712421557",
+        "address": "1 玉林北街"
+      }
+    },
+    {
+      "slug": "osm-chengdu-kaffestugan",
+      "source": "generated",
+      "title": {
+        "fr": "Kaffestugan",
+        "en": "Kaffestugan",
+        "zh": "咖啡斯特加"
+      },
+      "summary": {
+        "fr": "Café à 7 km au nord du centre de Chengdu.",
+        "en": "Café, 7 km north of central Chengdu.",
+        "zh": "位于成都市中心北约7公里处的咖啡馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6389852,
+        "lng": 104.0790834
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/2710601124",
+        "url": "https://www.openstreetmap.org/node/2710601124",
+        "address": "一环路南一段9号凯悦新城2楼9号"
+      }
+    },
+    {
+      "slug": "osm-chengdu-wei-chang-jia",
+      "source": "generated",
+      "title": {
+        "fr": "Wei Chang Jia",
+        "en": "Wei Chang Jia",
+        "zh": "味常家"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au nord du centre de Chengdu.",
+        "en": "Restaurant, 8 km north of central Chengdu.",
+        "zh": "位于成都市中心北约8公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6432896,
+        "lng": 104.0997053
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/12829660272",
+        "url": "https://www.openstreetmap.org/node/12829660272"
+      }
+    },
+    {
+      "slug": "osm-chengdu-si-chang",
+      "source": "generated",
+      "title": {
+        "fr": "Si Chang",
+        "en": "Si Chang",
+        "zh": "私藏"
+      },
+      "summary": {
+        "fr": "Café à 9 km au nord du centre de Chengdu.",
+        "en": "Café, 9 km north of central Chengdu.",
+        "zh": "位于成都市中心北约9公里处的咖啡馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6487835,
+        "lng": 104.080139
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/6280200285",
+        "url": "https://www.openstreetmap.org/node/6280200285",
+        "address": "清莲下街"
+      }
+    },
+    {
+      "slug": "osm-chengdu-qing-an",
+      "source": "generated",
+      "title": {
+        "fr": "Qing An",
+        "en": "Qing An",
+        "zh": "轻安"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-ouest du centre de Chengdu.",
+        "en": "Restaurant, 2 km southwest of central Chengdu.",
+        "zh": "位于成都市中心西南约2公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.56079,
+        "lng": 104.0462172
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5606084123",
+        "url": "https://www.openstreetmap.org/node/5606084123"
+      }
+    },
+    {
+      "slug": "osm-chengdu-miyuan-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Miyuan coffee",
+        "en": "Miyuan coffee",
+        "zh": "弥远咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au nord-est du centre de Chengdu.",
+        "en": "Café, 3 km northeast of central Chengdu.",
+        "zh": "位于成都市中心东北约3公里处的咖啡馆。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.5937679,
+        "lng": 104.0785988
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/11164201005",
+        "url": "https://www.openstreetmap.org/node/11164201005"
+      }
+    },
+    {
+      "slug": "osm-chengdu-yimin-marketplace",
+      "source": "generated",
+      "title": {
+        "fr": "Yimin Marketplace",
+        "en": "Yimin Marketplace",
+        "zh": "益民菜市"
+      },
+      "summary": {
+        "fr": "Marché à 4 km au nord du centre de Chengdu.",
+        "en": "Market, 4 km north of central Chengdu.",
+        "zh": "位于成都市中心北约4公里处的市场。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6079901,
+        "lng": 104.078958
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/2717955072",
+        "url": "https://www.openstreetmap.org/node/2717955072"
+      }
+    },
+    {
+      "slug": "osm-chengdu-fulong-community-farmers-market",
+      "source": "generated",
+      "title": {
+        "fr": "Fulong Community Farmers Market",
+        "en": "Fulong Community Farmers Market",
+        "zh": "伏龙社区农贸市场"
+      },
+      "summary": {
+        "fr": "Marché à 5 km au sud du centre de Chengdu.",
+        "en": "Market, 5 km south of central Chengdu.",
+        "zh": "位于成都市中心南约5公里处的市场。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.5322112,
+        "lng": 104.0522594
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6243620587",
+        "url": "https://www.openstreetmap.org/node/6243620587"
+      }
+    },
+    {
+      "slug": "osm-chengdu-dunbar",
+      "source": "generated",
+      "title": {
+        "fr": "Dunbar",
+        "en": "Dunbar",
+        "zh": "敦壩"
+      },
+      "summary": {
+        "fr": "Bar à 6 km à l'est du centre de Chengdu.",
+        "en": "Bar, 6 km east of central Chengdu.",
+        "zh": "位于成都市中心东约6公里处的酒吧。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.5853766,
+        "lng": 104.132625
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/9739419225",
+        "url": "https://www.openstreetmap.org/node/9739419225"
+      }
+    },
+    {
+      "slug": "osm-chengdu-jah-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Jah Bar",
+        "en": "Jah Bar",
+        "zh": "家酒吧"
+      },
+      "summary": {
+        "fr": "Bar à 9 km au nord du centre de Chengdu.",
+        "en": "Bar, 9 km north of central Chengdu.",
+        "zh": "位于成都市中心北约9公里处的酒吧。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.648885,
+        "lng": 104.058175
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/14352067401",
+        "url": "https://www.openstreetmap.org/node/14352067401"
+      }
+    },
+    {
+      "slug": "osm-chengdu-old-house",
+      "source": "generated",
+      "title": {
+        "fr": "Old House",
+        "en": "Old House",
+        "zh": "老家子"
+      },
+      "summary": {
+        "fr": "Restaurant à 9 km au nord du centre de Chengdu.",
+        "en": "Restaurant, 9 km north of central Chengdu.",
+        "zh": "位于成都市中心北约9公里处的餐厅。"
+      },
+      "citySlug": "chengdu",
+      "district": {
+        "fr": "Chengdu",
+        "en": "Chengdu",
+        "zh": "成都"
+      },
+      "coordinates": {
+        "lat": 30.6466122,
+        "lng": 104.0433717
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/1756176916",
+        "url": "https://www.openstreetmap.org/node/1756176916",
+        "cuisine": "chinese"
+      }
+    }
+  ]
+}

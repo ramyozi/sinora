@@ -1,0 +1,896 @@
+{
+  "added": [
+    {
+      "slug": "osm-xian-best-spinach-noodles-cheap",
+      "source": "generated",
+      "title": {
+        "fr": "Best Spinach Noodles! (Cheap)",
+        "en": "Best Spinach Noodles! (Cheap)",
+        "zh": "家乡手擀菠菜面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 9 km au sud du centre de Xi'an.",
+        "en": "Noodle shop, 9 km south of central Xi'an.",
+        "zh": "位于西安市中心南约9公里处的面馆。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2639512,
+        "lng": 108.9469466
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/6524133185",
+        "url": "https://www.openstreetmap.org/node/6524133185",
+        "cuisine": "chinese;noodle",
+        "address": "17 Nanchang Alley"
+      }
+    },
+    {
+      "slug": "osm-xian-xifu-noodle-house",
+      "source": "generated",
+      "title": {
+        "fr": "Xifu Noodle House",
+        "en": "Xifu Noodle House",
+        "zh": "西府面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 8 km au sud du centre de Xi'an.",
+        "en": "Noodle shop, 8 km south of central Xi'an.",
+        "zh": "位于西安市中心南约8公里处的面馆。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.271177,
+        "lng": 108.9402172
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/4829598374",
+        "url": "https://www.openstreetmap.org/node/4829598374",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-xian-traditional-tea-shop",
+      "source": "generated",
+      "title": {
+        "fr": "Traditional Tea Shop",
+        "en": "Traditional Tea Shop",
+        "zh": "Fun coffee 自烘焙咖啡"
+      },
+      "summary": {
+        "fr": "Maison de thé à 9 km au sud du centre de Xi'an.",
+        "en": "Teahouse, 9 km south of central Xi'an.",
+        "zh": "位于西安市中心南约9公里处的茶馆。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2626082,
+        "lng": 108.9315491
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/4784109424",
+        "url": "https://www.openstreetmap.org/node/4784109424",
+        "cuisine": "tea",
+        "address": "58 Daxuexi Alley Street"
+      }
+    },
+    {
+      "slug": "osm-xian-zizhang-pancakes",
+      "source": "generated",
+      "title": {
+        "fr": "Zizhang Pancakes",
+        "en": "Zizhang Pancakes",
+        "zh": "子长煎饼"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre de Xi'an.",
+        "en": "Restaurant, 8 km south of central Xi'an.",
+        "zh": "位于西安市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2711965,
+        "lng": 108.9410956
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4829598386",
+        "url": "https://www.openstreetmap.org/node/4829598386",
+        "cuisine": "pancake",
+        "hours": "Mo-Su 08:00-22:00"
+      }
+    },
+    {
+      "slug": "osm-xian-big-filling-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Big Filling Dumplings",
+        "en": "Big Filling Dumplings",
+        "zh": "特特香大馅饺子"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 7 km au sud du centre de Xi'an.",
+        "en": "Dumpling house, 7 km south of central Xi'an.",
+        "zh": "位于西安市中心南约7公里处的饺子馆。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2752288,
+        "lng": 108.9448721
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5817819656",
+        "url": "https://www.openstreetmap.org/node/5817819656",
+        "cuisine": "dumplings"
+      }
+    },
+    {
+      "slug": "osm-xian-defachang",
+      "source": "generated",
+      "title": {
+        "fr": "Defachang",
+        "en": "Defachang",
+        "zh": "德发长饺子馆"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 9 km au sud du centre de Xi'an.",
+        "en": "Dumpling house, 9 km south of central Xi'an.",
+        "zh": "位于西安市中心南约9公里处的饺子馆。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2618672,
+        "lng": 108.9406983
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4516349189",
+        "url": "https://www.openstreetmap.org/node/4516349189",
+        "cuisine": "dumplings"
+      }
+    },
+    {
+      "slug": "osm-xian-sally-s-dumplings-jm-kitchen",
+      "source": "generated",
+      "title": {
+        "fr": "Sally's Dumplings - JM Kitchen",
+        "en": "Sally's Dumplings - JM Kitchen",
+        "zh": "静明素舍"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 9 km au sud du centre de Xi'an.",
+        "en": "Dumpling house, 9 km south of central Xi'an.",
+        "zh": "位于西安市中心南约9公里处的饺子馆。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2627145,
+        "lng": 108.9323953
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/7418424881",
+        "url": "https://www.openstreetmap.org/node/7418424881",
+        "address": "Jianhua W Lane"
+      }
+    },
+    {
+      "slug": "osm-xian-shuhuiyuan-canteen",
+      "source": "generated",
+      "title": {
+        "fr": "Shuhuiyuan Canteen",
+        "en": "Shuhuiyuan Canteen",
+        "zh": "树蕙园餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au nord-ouest du centre de Xi'an.",
+        "en": "Restaurant, 5 km northwest of central Xi'an.",
+        "zh": "位于西安市中心西北约5公里处的餐厅。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.3739117,
+        "lng": 108.9048729
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/255695909",
+        "url": "https://www.openstreetmap.org/way/255695909"
+      }
+    },
+    {
+      "slug": "osm-xian-tianxingjian-canteen",
+      "source": "generated",
+      "title": {
+        "fr": "Tianxingjian Canteen",
+        "en": "Tianxingjian Canteen",
+        "zh": "天行健餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au nord-ouest du centre de Xi'an.",
+        "en": "Restaurant, 5 km northwest of central Xi'an.",
+        "zh": "位于西安市中心西北约5公里处的餐厅。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.3763983,
+        "lng": 108.9023842
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1194022842",
+        "url": "https://www.openstreetmap.org/way/1194022842"
+      }
+    },
+    {
+      "slug": "osm-xian-zilanyuan-canteen",
+      "source": "generated",
+      "title": {
+        "fr": "Zilanyuan Canteen",
+        "en": "Zilanyuan Canteen",
+        "zh": "滋兰苑餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au nord-ouest du centre de Xi'an.",
+        "en": "Restaurant, 5 km northwest of central Xi'an.",
+        "zh": "位于西安市中心西北约5公里处的餐厅。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.3709735,
+        "lng": 108.8944843
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/255695910",
+        "url": "https://www.openstreetmap.org/way/255695910"
+      }
+    },
+    {
+      "slug": "osm-xian-caiqinyuan-canteen",
+      "source": "generated",
+      "title": {
+        "fr": "Caiqinyuan Canteen",
+        "en": "Caiqinyuan Canteen",
+        "zh": "采芹苑餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au nord-ouest du centre de Xi'an.",
+        "en": "Restaurant, 6 km northwest of central Xi'an.",
+        "zh": "位于西安市中心西北约6公里处的餐厅。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.370121,
+        "lng": 108.8903514
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/831071198",
+        "url": "https://www.openstreetmap.org/way/831071198"
+      }
+    },
+    {
+      "slug": "osm-xian-fast-food",
+      "source": "generated",
+      "title": {
+        "fr": "Fast Food",
+        "en": "Fast Food",
+        "zh": "快餐"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au sud du centre de Xi'an.",
+        "en": "Restaurant, 6 km south of central Xi'an.",
+        "zh": "位于西安市中心南约6公里处的餐厅。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2856343,
+        "lng": 108.9434502
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4846868022",
+        "url": "https://www.openstreetmap.org/node/4846868022"
+      }
+    },
+    {
+      "slug": "osm-xian-yan-yan-fried-rice",
+      "source": "generated",
+      "title": {
+        "fr": "Yan Yan Fried Rice",
+        "en": "Yan Yan Fried Rice",
+        "zh": "燕燕炒米"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre de Xi'an.",
+        "en": "Restaurant, 8 km south of central Xi'an.",
+        "zh": "位于西安市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2661289,
+        "lng": 108.9359108
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4829597921",
+        "url": "https://www.openstreetmap.org/node/4829597921"
+      }
+    },
+    {
+      "slug": "osm-xian-lou-beilou-fanzhuang",
+      "source": "generated",
+      "title": {
+        "fr": "Lou BeiLou FanZhuang",
+        "en": "Lou BeiLou FanZhuang",
+        "zh": "楼北楼羊肉泡馍"
+      },
+      "summary": {
+        "fr": "Restaurant à 9 km au sud du centre de Xi'an.",
+        "en": "Restaurant, 9 km south of central Xi'an.",
+        "zh": "位于西安市中心南约9公里处的餐厅。"
+      },
+      "citySlug": "xian",
+      "district": {
+        "fr": "Xi'an",
+        "en": "Xi'an",
+        "zh": "西安"
+      },
+      "coordinates": {
+        "lat": 34.2649734,
+        "lng": 108.9391696
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/11778584369",
+        "url": "https://www.openstreetmap.org/node/11778584369"
+      }
+    }
+  ]
+}

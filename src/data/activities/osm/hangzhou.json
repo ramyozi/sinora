@@ -1,0 +1,2264 @@
+{
+  "added": [
+    {
+      "slug": "osm-hangzhou-xiucai-mutton-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Xiucai Mutton Noodles",
+        "en": "Xiucai Mutton Noodles",
+        "zh": "秀才羊肉面馆"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud du centre d'Hangzhou.",
+        "en": "Café, 3 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约3公里处的咖啡馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.251897,
+        "lng": 120.1649287
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13789866101",
+        "url": "https://www.openstreetmap.org/node/13789866101",
+        "cuisine": "chinese;noodles",
+        "hours": "Mo-Su 10:30-23:00",
+        "address": "3-9 积善坊巷"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-brewgang-kitchen-craft-beer",
+      "source": "generated",
+      "title": {
+        "fr": "Brewgang Kitchen & Craft Beer",
+        "en": "Brewgang Kitchen & Craft Beer",
+        "zh": "上乘精酿餐吧"
+      },
+      "summary": {
+        "fr": "Grillades à 4 km au sud du centre d'Hangzhou.",
+        "en": "Barbecue, 4 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约4公里处的烧烤店。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2385102,
+        "lng": 120.1665
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/6720359185",
+        "url": "https://www.openstreetmap.org/node/6720359185",
+        "cuisine": "barbecue",
+        "hours": "Mo-Su 11:00-01:00",
+        "address": "422-434 中山南路"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-black-rainbow-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Black rainbow coffee",
+        "en": "Black rainbow coffee",
+        "zh": "黑彩虹咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre d'Hangzhou.",
+        "en": "Café, in central Hangzhou.",
+        "zh": "位于杭州市中心的咖啡馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2698435,
+        "lng": 120.1655534
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/7056675386",
+        "url": "https://www.openstreetmap.org/node/7056675386",
+        "cuisine": "coffee_shop",
+        "hours": "Mo-Su 12:00-20:00",
+        "address": "58 屏风街"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-restaurante-hangzhou",
+      "source": "generated",
+      "title": {
+        "fr": "Restaurante Hangzhou",
+        "en": "Restaurante Hangzhou",
+        "zh": "杭州酒家"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre d'Hangzhou.",
+        "en": "Restaurant, 2 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2541825,
+        "lng": 120.1593517
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4499485892",
+        "url": "https://www.openstreetmap.org/node/4499485892",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-14:00,17:00-20:30",
+        "address": "205 延安路"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-midtown-brewery",
+      "source": "generated",
+      "title": {
+        "fr": "Midtown Brewery",
+        "en": "Midtown Brewery",
+        "zh": "城中啤酒"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Hangzhou.",
+        "en": "Bar, in central Hangzhou.",
+        "zh": "位于杭州市中心的酒吧。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2619116,
+        "lng": 120.1577241
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6942785285",
+        "url": "https://www.openstreetmap.org/node/6942785285",
+        "hours": "Mo-Su 11:30-01:00",
+        "website": "http://www.shangri-la.com/mobile/hangzhou/midtownshangrila/dining/restaurants/midtown-brewery/",
+        "address": "6 长寿路 Changshou Road"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-kama-bbq",
+      "source": "generated",
+      "title": {
+        "fr": "Kama BBQ",
+        "en": "Kama BBQ",
+        "zh": "卡玛巴西烧烤"
+      },
+      "summary": {
+        "fr": "Grillades à 2 km au nord-ouest du centre d'Hangzhou.",
+        "en": "Barbecue, 2 km northwest of central Hangzhou.",
+        "zh": "位于杭州市中心西北约2公里处的烧烤店。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.287047,
+        "lng": 120.1464766
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/388044886",
+        "url": "https://www.openstreetmap.org/node/388044886",
+        "cuisine": "barbecue"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-fantastiger",
+      "source": "generated",
+      "title": {
+        "fr": "Fantastiger",
+        "en": "Fantastiger",
+        "zh": "米分米分"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud du centre d'Hangzhou.",
+        "en": "Restaurant, 3 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约3公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2456488,
+        "lng": 120.1661578
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6121167117",
+        "url": "https://www.openstreetmap.org/node/6121167117",
+        "cuisine": "vietnamese",
+        "hours": "Mo-Su 11:00-21:00",
+        "address": "142 中山中路"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-new-zhou-ji-home-cooking",
+      "source": "generated",
+      "title": {
+        "fr": "New Zhou Ji Home Cooking",
+        "en": "New Zhou Ji Home Cooking",
+        "zh": "新周记家常菜"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 4 km au sud du centre d'Hangzhou.",
+        "en": "Regional cuisine, 4 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约4公里处的地方菜馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2400186,
+        "lng": 120.1663143
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/5018661862",
+        "url": "https://www.openstreetmap.org/node/5018661862",
+        "cuisine": "regional",
+        "address": "2-3 十五奎巷"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-know-bamboo",
+      "source": "generated",
+      "title": {
+        "fr": "Know Bamboo",
+        "en": "Know Bamboo",
+        "zh": "知竹餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 6 km au sud-ouest du centre d'Hangzhou.",
+        "en": "Noodle shop, 6 km southwest of central Hangzhou.",
+        "zh": "位于杭州市中心西南约6公里处的面馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2413683,
+        "lng": 120.1011998
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/11762610176",
+        "url": "https://www.openstreetmap.org/node/11762610176",
+        "cuisine": "noodle",
+        "address": "69 天竺路"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-be-for-time",
+      "source": "generated",
+      "title": {
+        "fr": "Be For Time",
+        "en": "Be For Time",
+        "zh": "避风塘"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais en plein centre d'Hangzhou.",
+        "en": "Cantonese restaurant, in central Hangzhou.",
+        "zh": "位于杭州市中心的粤菜馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2722299,
+        "lng": 120.1611174
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/46585854",
+        "url": "https://www.openstreetmap.org/node/46585854",
+        "cuisine": "cantonese"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-forest-fahai-cocktail-and-whiskey-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Forest Fahai cocktail and whiskey bar",
+        "en": "Forest Fahai cocktail and whiskey bar",
+        "zh": "Foret法海"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au sud-ouest du centre d'Hangzhou.",
+        "en": "Bar, 2 km southwest of central Hangzhou.",
+        "zh": "位于杭州市中心西南约2公里处的酒吧。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2618459,
+        "lng": 120.1452463
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/11532719569",
+        "url": "https://www.openstreetmap.org/node/11532719569",
+        "hours": "Mo-Su 10:30-02:00",
+        "address": "29 北山街"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-jz-club",
+      "source": "generated",
+      "title": {
+        "fr": "JZ Club",
+        "en": "JZ Club",
+        "zh": "黄楼"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au sud du centre d'Hangzhou.",
+        "en": "Bar, 2 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约2公里处的酒吧。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2518475,
+        "lng": 120.157334
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/315804020",
+        "url": "https://www.openstreetmap.org/node/315804020",
+        "hours": "Mo-Su 19:00-02:00",
+        "address": "101-107 柳营路"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-imagine-casa",
+      "source": "generated",
+      "title": {
+        "fr": "Imagine Casa",
+        "en": "Imagine Casa",
+        "zh": "咖飒咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud du centre d'Hangzhou.",
+        "en": "Café, 3 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约3公里处的咖啡馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2457044,
+        "lng": 120.1582957
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/11383598485",
+        "url": "https://www.openstreetmap.org/node/11383598485",
+        "hours": "Mo-Su 10:00-24:00",
+        "address": "44 Jiaheli"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-l-amour-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "L'amour Coffee",
+        "en": "L'amour Coffee",
+        "zh": "拉姆咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud du centre d'Hangzhou.",
+        "en": "Café, 3 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约3公里处的咖啡馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2457149,
+        "lng": 120.1585321
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/11383598486",
+        "url": "https://www.openstreetmap.org/node/11383598486",
+        "hours": "Mo-Su 09:00-01:00",
+        "address": "30 延安路 Yan'an Road"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-mocha-cat-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Mocha Cat Cafe",
+        "en": "Mocha Cat Cafe",
+        "zh": "MOCHA猫咪咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud du centre d'Hangzhou.",
+        "en": "Café, 3 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约3公里处的咖啡馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2457149,
+        "lng": 120.1587389
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/11383598487",
+        "url": "https://www.openstreetmap.org/node/11383598487",
+        "hours": "Mo-Su 10:00-21:30",
+        "address": "22 Jiaheli"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-900-bowls",
+      "source": "generated",
+      "title": {
+        "fr": "900 Bowls",
+        "en": "900 Bowls",
+        "zh": "九佰碗"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km à l'est du centre d'Hangzhou.",
+        "en": "Noodle shop, 4 km east of central Hangzhou.",
+        "zh": "位于杭州市中心东约4公里处的面馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2675565,
+        "lng": 120.19601
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/150097307",
+        "url": "https://www.openstreetmap.org/node/150097307",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-jundu",
+      "source": "generated",
+      "title": {
+        "fr": "Jundu",
+        "en": "Jundu",
+        "zh": "君度酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Hangzhou.",
+        "en": "Bar, in central Hangzhou.",
+        "zh": "位于杭州市中心的酒吧。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2629686,
+        "lng": 120.1497859
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/188351869",
+        "url": "https://www.openstreetmap.org/node/188351869",
+        "hours": "We,Fr,Sa 20:30-01:00",
+        "address": "昭庆寺里街"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-tiantianwang",
+      "source": "generated",
+      "title": {
+        "fr": "Tiantianwang",
+        "en": "Tiantianwang",
+        "zh": "天天旺酒楼"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre d'Hangzhou.",
+        "en": "Restaurant, 2 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2580919,
+        "lng": 120.1564054
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5072661721",
+        "url": "https://www.openstreetmap.org/node/5072661721",
+        "cuisine": "chinese",
+        "address": "3 白傅路"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-chuan-wei-guan",
+      "source": "generated",
+      "title": {
+        "fr": "Chuan Wei Guan",
+        "en": "Chuan Wei Guan",
+        "zh": "川味观"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-est du centre d'Hangzhou.",
+        "en": "Restaurant, 2 km southeast of central Hangzhou.",
+        "zh": "位于杭州市中心东南约2公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.267155,
+        "lng": 120.1743931
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/343473399",
+        "url": "https://www.openstreetmap.org/node/343473399",
+        "cuisine": "chinese",
+        "address": "80 凤起路"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-green-tea-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Green Tea Restaurant",
+        "en": "Green Tea Restaurant",
+        "zh": "绿茶"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre d'Hangzhou.",
+        "en": "Restaurant, 2 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2541542,
+        "lng": 120.1598624
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11760029871",
+        "url": "https://www.openstreetmap.org/node/11760029871",
+        "hours": "Mo-Su 10:30-23:00",
+        "address": "98 延安路 Yan'an Road"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-yuanlu-sushi",
+      "source": "generated",
+      "title": {
+        "fr": "Yuanlu Sushi",
+        "en": "Yuanlu Sushi",
+        "zh": "元绿回转寿司"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km à l'ouest du centre d'Hangzhou.",
+        "en": "Restaurant, 3 km west of central Hangzhou.",
+        "zh": "位于杭州市中心西约3公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2787447,
+        "lng": 120.1222178
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/35278382",
+        "url": "https://www.openstreetmap.org/node/35278382",
+        "cuisine": "sushi"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-shuyu-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Shuyu Coffee",
+        "en": "Shuyu Coffee",
+        "zh": "舒羽咖啡"
+      },
+      "summary": {
+        "fr": "Café à 6 km au nord du centre d'Hangzhou.",
+        "en": "Café, 6 km north of central Hangzhou.",
+        "zh": "位于杭州市中心北约6公里处的咖啡馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.3203785,
+        "lng": 120.1341585
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/6796434685",
+        "url": "https://www.openstreetmap.org/node/6796434685",
+        "hours": "10:00-24:00",
+        "address": "1 西直街"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-ancient-shop-good-food",
+      "source": "generated",
+      "title": {
+        "fr": "Ancient Shop Good Food",
+        "en": "Ancient Shop Good Food",
+        "zh": "古铺良食"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre d'Hangzhou.",
+        "en": "Restaurant, 2 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2580532,
+        "lng": 120.1589852
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/5074820723",
+        "url": "https://www.openstreetmap.org/node/5074820723",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-wade-s-bar-grill-wensan",
+      "source": "generated",
+      "title": {
+        "fr": "Wade's Bar & Grill (Wensan)",
+        "en": "Wade's Bar & Grill (Wensan)",
+        "zh": "味德西餐酒吧"
+      },
+      "summary": {
+        "fr": "Bar à 3 km à l'ouest du centre d'Hangzhou.",
+        "en": "Bar, 3 km west of central Hangzhou.",
+        "zh": "位于杭州市中心西约3公里处的酒吧。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2773617,
+        "lng": 120.1212388
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4920573721",
+        "url": "https://www.openstreetmap.org/node/4920573721",
+        "cuisine": "steak_house;american",
+        "hours": "Mo-Su 10:30-01:00"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-blan-bunny-s-tea",
+      "source": "generated",
+      "title": {
+        "fr": "Blan Bunny's Tea",
+        "en": "Blan Bunny's Tea",
+        "zh": "布兰兔的植物庄园"
+      },
+      "summary": {
+        "fr": "Maison de thé à 4 km au sud du centre d'Hangzhou.",
+        "en": "Teahouse, 4 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约4公里处的茶馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.241928,
+        "lng": 120.1663672
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6440806044",
+        "url": "https://www.openstreetmap.org/node/6440806044",
+        "website": "https://blanbunnytea.com/",
+        "address": "54 中山中路"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-angry-bbq",
+      "source": "generated",
+      "title": {
+        "fr": "Angry BBQ",
+        "en": "Angry BBQ",
+        "zh": "臻火烧烤"
+      },
+      "summary": {
+        "fr": "Grillades en plein centre d'Hangzhou.",
+        "en": "Barbecue, in central Hangzhou.",
+        "zh": "位于杭州市中心的烧烤店。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2692658,
+        "lng": 120.1627397
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/6795655286",
+        "url": "https://www.openstreetmap.org/node/6795655286",
+        "cuisine": "american",
+        "address": "24 百井坊巷"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-dongyishun",
+      "source": "generated",
+      "title": {
+        "fr": "Dongyishun",
+        "en": "Dongyishun",
+        "zh": "东伊顺"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km au sud du centre d'Hangzhou.",
+        "en": "Restaurant, 4 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约4公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2428803,
+        "lng": 120.1646148
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/6440803072",
+        "url": "https://www.openstreetmap.org/node/6440803072",
+        "address": "101 高银街"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-common-s-place",
+      "source": "generated",
+      "title": {
+        "fr": "Common's Place",
+        "en": "Common's Place",
+        "zh": "凡人咖啡馆"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Hangzhou.",
+        "en": "Bar, in central Hangzhou.",
+        "zh": "位于杭州市中心的酒吧。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2722625,
+        "lng": 120.1569953
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/33616639",
+        "url": "https://www.openstreetmap.org/node/33616639"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-grandma-s-kitchen",
+      "source": "generated",
+      "title": {
+        "fr": "Grandma's Kitchen",
+        "en": "Grandma's Kitchen",
+        "zh": "外婆家"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Hangzhou.",
+        "en": "Restaurant, in central Hangzhou.",
+        "zh": "位于杭州市中心的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2730457,
+        "lng": 120.1658024
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/188351595",
+        "url": "https://www.openstreetmap.org/node/188351595"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-new-white-deer-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "New White Deer Restaurant",
+        "en": "New White Deer Restaurant",
+        "zh": "新白鹿酒店"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Hangzhou.",
+        "en": "Restaurant, in central Hangzhou.",
+        "zh": "位于杭州市中心的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2640357,
+        "lng": 120.1547109
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/27246222",
+        "url": "https://www.openstreetmap.org/node/27246222"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-trueman-brewing",
+      "source": "generated",
+      "title": {
+        "fr": "Trueman Brewing",
+        "en": "Trueman Brewing",
+        "zh": "楚门津醸"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Hangzhou.",
+        "en": "Bar, in central Hangzhou.",
+        "zh": "位于杭州市中心的酒吧。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2692623,
+        "lng": 120.1662004
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13131026801",
+        "url": "https://www.openstreetmap.org/node/13131026801"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-casablanca",
+      "source": "generated",
+      "title": {
+        "fr": "Casablanca",
+        "en": "Casablanca",
+        "zh": "卡萨布兰卡音乐餐吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Hangzhou.",
+        "en": "Bar, in central Hangzhou.",
+        "zh": "位于杭州市中心的酒吧。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2627569,
+        "lng": 120.1526002
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/976825050",
+        "url": "https://www.openstreetmap.org/way/976825050"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-zhi-wei-guan",
+      "source": "generated",
+      "title": {
+        "fr": "Zhi wei guan",
+        "en": "Zhi wei guan",
+        "zh": "知味观"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre d'Hangzhou.",
+        "en": "Restaurant, 2 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2549745,
+        "lng": 120.1588329
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5559409121",
+        "url": "https://www.openstreetmap.org/node/5559409121"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-huagang-teahouse",
+      "source": "generated",
+      "title": {
+        "fr": "Huagang Teahouse",
+        "en": "Huagang Teahouse",
+        "zh": "花港茶室"
+      },
+      "summary": {
+        "fr": "Maison de thé à 5 km au sud du centre d'Hangzhou.",
+        "en": "Teahouse, 5 km south of central Hangzhou.",
+        "zh": "位于杭州市中心南约5公里处的茶馆。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2311149,
+        "lng": 120.1358942
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/675833158",
+        "url": "https://www.openstreetmap.org/way/675833158"
+      }
+    },
+    {
+      "slug": "osm-hangzhou-medusa",
+      "source": "generated",
+      "title": {
+        "fr": "Medusa",
+        "en": "Medusa",
+        "zh": "美杜莎"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'ouest du centre d'Hangzhou.",
+        "en": "Restaurant, 4 km west of central Hangzhou.",
+        "zh": "位于杭州市中心西约4公里处的餐厅。"
+      },
+      "citySlug": "hangzhou",
+      "district": {
+        "fr": "Hangzhou",
+        "en": "Hangzhou",
+        "zh": "杭州"
+      },
+      "coordinates": {
+        "lat": 30.2819197,
+        "lng": 120.1154354
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 38,
+      "badges": [],
+      "osm": {
+        "id": "node/317790452",
+        "url": "https://www.openstreetmap.org/node/317790452",
+        "cuisine": "western"
+      }
+    }
+  ]
+}

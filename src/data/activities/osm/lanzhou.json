@@ -1,0 +1,1020 @@
+{
+  "added": [
+    {
+      "slug": "osm-lanzhou-shemu-beef-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Shemu Beef Noodles",
+        "en": "Shemu Beef Noodles",
+        "zh": "佘穆牛肉面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles en plein centre de Lanzhou.",
+        "en": "Noodle shop, in central Lanzhou.",
+        "zh": "位于兰州市中心的面馆。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0512368,
+        "lng": 103.8434728
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4641696389",
+        "url": "https://www.openstreetmap.org/node/4641696389",
+        "cuisine": "local",
+        "address": "平凉路"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-peach-blossom-island",
+      "source": "generated",
+      "title": {
+        "fr": "Peach Blossom Island",
+        "en": "Peach Blossom Island",
+        "zh": "桃花岛"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au sud-est du centre de Lanzhou.",
+        "en": "Restaurant, 5 km southeast of central Lanzhou.",
+        "zh": "位于兰州市中心东南约5公里处的餐厅。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.036714,
+        "lng": 103.8795864
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/6510421887",
+        "url": "https://www.openstreetmap.org/node/6510421887",
+        "cuisine": "chinese",
+        "address": "404 嘉峪关南路"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-zhengning-road-snack-night-market",
+      "source": "generated",
+      "title": {
+        "fr": "Zhengning Road Snack Night Market",
+        "en": "Zhengning Road Snack Night Market",
+        "zh": "正宁路小吃夜市"
+      },
+      "summary": {
+        "fr": "Marché de nuit à 2 km au sud-ouest du centre de Lanzhou.",
+        "en": "Night market, 2 km southwest of central Lanzhou.",
+        "zh": "位于兰州市中心西南约2公里处的夜市。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0537937,
+        "lng": 103.8188232
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché de nuit",
+        "en": "Night market",
+        "zh": "夜市"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "way/485470086",
+        "url": "https://www.openstreetmap.org/way/485470086",
+        "hours": "Mo-Sa 18:00-04:00; Su 18:00-0:00",
+        "address": "正宁路"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-wumulei-penghui-beef-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Wumulei Penghui Beef Noodles",
+        "en": "Wumulei Penghui Beef Noodles",
+        "zh": "吾穆勒蓬灰牛肉面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 6 km au nord-ouest du centre de Lanzhou.",
+        "en": "Noodle shop, 6 km northwest of central Lanzhou.",
+        "zh": "位于兰州市中心西北约6公里处的面馆。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0824942,
+        "lng": 103.7749776
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4641688289",
+        "url": "https://www.openstreetmap.org/node/4641688289",
+        "address": "2168 北滨河西路"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-blue-cuisine",
+      "source": "generated",
+      "title": {
+        "fr": "Blue Cuisine",
+        "en": "Blue Cuisine",
+        "zh": "那蓝CUISINE"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lanzhou.",
+        "en": "Restaurant, in central Lanzhou.",
+        "zh": "位于兰州市中心的餐厅。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0574153,
+        "lng": 103.8186194
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4632964590",
+        "url": "https://www.openstreetmap.org/node/4632964590",
+        "address": "343 武都路"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-wanwanxiang-grill",
+      "source": "generated",
+      "title": {
+        "fr": "Wanwanxiang Grill",
+        "en": "Wanwanxiang Grill",
+        "zh": "万碗香烤肉"
+      },
+      "summary": {
+        "fr": "Grillades à 6 km à l'ouest du centre de Lanzhou.",
+        "en": "Barbecue, 6 km west of central Lanzhou.",
+        "zh": "位于兰州市中心西约6公里处的烧烤店。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0730167,
+        "lng": 103.7694699
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4633677974",
+        "url": "https://www.openstreetmap.org/node/4633677974"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-vegetable-market",
+      "source": "generated",
+      "title": {
+        "fr": "Vegetable Market",
+        "en": "Vegetable Market",
+        "zh": "菜市场"
+      },
+      "summary": {
+        "fr": "Marché en plein centre de Lanzhou.",
+        "en": "Market, in central Lanzhou.",
+        "zh": "位于兰州市中心的市场。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0602126,
+        "lng": 103.8285587
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/464766839",
+        "url": "https://www.openstreetmap.org/way/464766839"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-antiques-marketplace",
+      "source": "generated",
+      "title": {
+        "fr": "Antiques Marketplace",
+        "en": "Antiques Marketplace",
+        "zh": "兰州古玩市场"
+      },
+      "summary": {
+        "fr": "Marché en plein centre de Lanzhou.",
+        "en": "Market, in central Lanzhou.",
+        "zh": "位于兰州市中心的市场。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0608096,
+        "lng": 103.8201155
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/425568009",
+        "url": "https://www.openstreetmap.org/way/425568009"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-eco-restaurant-of-people-hotel",
+      "source": "generated",
+      "title": {
+        "fr": "Eco Restaurant of People Hotel",
+        "en": "Eco Restaurant of People Hotel",
+        "zh": "人民饭店生态酒店"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lanzhou.",
+        "en": "Restaurant, in central Lanzhou.",
+        "zh": "位于兰州市中心的餐厅。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0593433,
+        "lng": 103.8198982
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4227993720",
+        "url": "https://www.openstreetmap.org/node/4227993720"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-place-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Place Cafe",
+        "en": "Place Cafe",
+        "zh": "空间咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Lanzhou.",
+        "en": "Café, in central Lanzhou.",
+        "zh": "位于兰州市中心的咖啡馆。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0570952,
+        "lng": 103.8189062
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6401385456",
+        "url": "https://www.openstreetmap.org/node/6401385456"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-air-force-one",
+      "source": "generated",
+      "title": {
+        "fr": "Air Force One",
+        "en": "Air Force One",
+        "zh": "空军一号"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km à l'ouest du centre de Lanzhou.",
+        "en": "Restaurant, 2 km west of central Lanzhou.",
+        "zh": "位于兰州市中心西约2公里处的餐厅。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0599545,
+        "lng": 103.8169309
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/9407570595",
+        "url": "https://www.openstreetmap.org/node/9407570595"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-cange-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Cange coffee",
+        "en": "Cange coffee",
+        "zh": "尚睿 淳咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud-ouest du centre de Lanzhou.",
+        "en": "Café, 2 km southwest of central Lanzhou.",
+        "zh": "位于兰州市中心西南约2公里处的咖啡馆。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0473806,
+        "lng": 103.8206025
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5608915623",
+        "url": "https://www.openstreetmap.org/node/5608915623"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-yijiangnan",
+      "source": "generated",
+      "title": {
+        "fr": "Yijiangnan",
+        "en": "Yijiangnan",
+        "zh": "忆江南饭庄"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-est du centre de Lanzhou.",
+        "en": "Restaurant, 2 km southeast of central Lanzhou.",
+        "zh": "位于兰州市中心东南约2公里处的餐厅。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.052778,
+        "lng": 103.8540904
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4691319768",
+        "url": "https://www.openstreetmap.org/node/4691319768"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-staff-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Staff restaurant",
+        "en": "Staff restaurant",
+        "zh": "教工餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-est du centre de Lanzhou.",
+        "en": "Restaurant, 3 km southeast of central Lanzhou.",
+        "zh": "位于兰州市中心东南约3公里处的餐厅。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0457081,
+        "lng": 103.8624292
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4596393037",
+        "url": "https://www.openstreetmap.org/node/4596393037"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-legend",
+      "source": "generated",
+      "title": {
+        "fr": "Legend",
+        "en": "Legend",
+        "zh": "王子"
+      },
+      "summary": {
+        "fr": "Bar à 6 km à l'ouest du centre de Lanzhou.",
+        "en": "Bar, 6 km west of central Lanzhou.",
+        "zh": "位于兰州市中心西约6公里处的酒吧。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.0703063,
+        "lng": 103.7701744
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6516132087",
+        "url": "https://www.openstreetmap.org/node/6516132087"
+      }
+    },
+    {
+      "slug": "osm-lanzhou-langjing-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Langjing café",
+        "en": "Langjing café",
+        "zh": "朗境持福咖啡生活馆"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Lanzhou.",
+        "en": "Café, in central Lanzhou.",
+        "zh": "位于兰州市中心的咖啡馆。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.062681,
+        "lng": 103.8201809
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 40,
+      "badges": [],
+      "osm": {
+        "id": "node/11124271187",
+        "url": "https://www.openstreetmap.org/node/11124271187"
+      }
+    }
+  ]
+}

@@ -75,6 +75,50 @@ function roundKm(km: number): number {
   return km < 10 ? Math.round(km) : Math.round(km / 5) * 5;
 }
 
+const DIRECTIONS_EN = [
+  "north",
+  "northeast",
+  "east",
+  "southeast",
+  "south",
+  "southwest",
+  "west",
+  "northwest",
+];
+
+/**
+ * Résumé « type + position » dans les trois langues, par exemple « Café à
+ * 3 km au nord du centre de Chengdu. ».
+ */
+export function placeSummary(
+  sub: LocalizedText,
+  zone: LocalizedText | null,
+  coordinates: { lat: number; lng: number },
+  city: CityRef,
+): LocalizedText {
+  const km = distanceKm(city.coordinates, coordinates);
+  const s = sector(city.coordinates, coordinates);
+  const rounded = Math.max(2, roundKm(km));
+  const central = km < CENTRAL_KM;
+  const whereFr = central
+    ? `en plein centre ${ofCity(city.name.fr)}`
+    : `à ${rounded} km ${towards(DIRECTIONS_FR[s]!)} du centre ${ofCity(city.name.fr)}`;
+  const whereEn = central
+    ? `in central ${city.name.en}`
+    : `${rounded} km ${DIRECTIONS_EN[s]} of central ${city.name.en}`;
+  return {
+    fr: zone
+      ? `${sub.fr} du quartier ${zone.fr}, ${whereFr}.`
+      : `${sub.fr} ${whereFr}.`,
+    en: zone
+      ? `${sub.en} in ${zone.en}, ${whereEn}.`
+      : `${sub.en}, ${whereEn}.`,
+    zh: central
+      ? `位于${city.name.zh}市中心的${sub.zh}。`
+      : `位于${city.name.zh}市中心${DIRECTIONS_ZH[s]}约${rounded}公里处的${sub.zh}。`,
+  };
+}
+
 /** Le résumé français se limite-t-il à « Type à Ville. » ? */
 export function isGenericSummary(activity: Activity, city: CityRef): boolean {
   const fr = activity.summary.fr.trim();

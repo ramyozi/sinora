@@ -1,0 +1,762 @@
+{
+  "added": [
+    {
+      "slug": "osm-kachgar-nuran-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Nuran Restaurant",
+        "en": "Nuran Restaurant",
+        "zh": "诺澜美食"
+      },
+      "summary": {
+        "fr": "Maison de thé en plein centre de Kachgar.",
+        "en": "Teahouse, in central Kashgar.",
+        "zh": "位于喀什市中心的茶馆。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.46842,
+        "lng": 75.9866872
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5133038723",
+        "url": "https://www.openstreetmap.org/node/5133038723",
+        "cuisine": "chinese;tea;regional;international"
+      }
+    },
+    {
+      "slug": "osm-kachgar-five-loaves-and-two-fish",
+      "source": "generated",
+      "title": {
+        "fr": "Five loaves and two fish",
+        "en": "Five loaves and two fish",
+        "zh": "五饼二鱼菜单"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Kachgar.",
+        "en": "Restaurant, in central Kashgar.",
+        "zh": "位于喀什市中心的餐厅。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.473904,
+        "lng": 75.9895576
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13172381201",
+        "url": "https://www.openstreetmap.org/node/13172381201",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-kachgar-kashgar-cornor-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Kashgar cornor coffee",
+        "en": "Kashgar cornor coffee",
+        "zh": "老城角落"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Kachgar.",
+        "en": "Café, in central Kashgar.",
+        "zh": "位于喀什市中心的咖啡馆。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.4689077,
+        "lng": 75.9912356
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5559868261",
+        "url": "https://www.openstreetmap.org/node/5559868261"
+      }
+    },
+    {
+      "slug": "osm-kachgar-moongate",
+      "source": "generated",
+      "title": {
+        "fr": "Moongate",
+        "en": "Moongate",
+        "zh": "月光之门"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Kachgar.",
+        "en": "Café, in central Kashgar.",
+        "zh": "位于喀什市中心的咖啡馆。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.4722721,
+        "lng": 75.9923865
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/12769857001",
+        "url": "https://www.openstreetmap.org/node/12769857001"
+      }
+    },
+    {
+      "slug": "osm-kachgar-a-hundred-year-old-tea-house",
+      "source": "generated",
+      "title": {
+        "fr": "A Hundred Year Old Tea House",
+        "en": "A Hundred Year Old Tea House",
+        "zh": "百年老茶馆"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Kachgar.",
+        "en": "Café, in central Kashgar.",
+        "zh": "位于喀什市中心的咖啡馆。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.4704963,
+        "lng": 75.9829892
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5733063562",
+        "url": "https://www.openstreetmap.org/node/5733063562"
+      }
+    },
+    {
+      "slug": "osm-kachgar-muse-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "MUSE CAFE",
+        "en": "MUSE CAFE",
+        "zh": "沐色咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Kachgar.",
+        "en": "Café, in central Kashgar.",
+        "zh": "位于喀什市中心的咖啡馆。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.471394,
+        "lng": 75.9810289
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/13166906101",
+        "url": "https://www.openstreetmap.org/node/13166906101"
+      }
+    },
+    {
+      "slug": "osm-kachgar-herembag-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Herembag Restaurant",
+        "en": "Herembag Restaurant",
+        "zh": "海尔巴格大饭店"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Kachgar.",
+        "en": "Restaurant, in central Kashgar.",
+        "zh": "位于喀什市中心的餐厅。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.4737087,
+        "lng": 75.9798391
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6482194505",
+        "url": "https://www.openstreetmap.org/node/6482194505"
+      }
+    },
+    {
+      "slug": "osm-kachgar-chapanda",
+      "source": "generated",
+      "title": {
+        "fr": "ChaPanda",
+        "en": "ChaPanda",
+        "zh": "茶百道"
+      },
+      "summary": {
+        "fr": "Maison de thé à 3 km au nord-est du centre de Kachgar.",
+        "en": "Teahouse, 3 km northeast of central Kashgar.",
+        "zh": "位于喀什市中心东北约3公里处的茶馆。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.4863955,
+        "lng": 76.0238323
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/12995391117",
+        "url": "https://www.openstreetmap.org/node/12995391117"
+      }
+    },
+    {
+      "slug": "osm-kachgar-animal-market",
+      "source": "generated",
+      "title": {
+        "fr": "Animal Market",
+        "en": "Animal Market",
+        "zh": "牛羊巴扎"
+      },
+      "summary": {
+        "fr": "Marché à 8 km au nord-ouest du centre de Kachgar.",
+        "en": "Market, 8 km northwest of central Kashgar.",
+        "zh": "位于喀什市中心西北约8公里处的市场。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.5224425,
+        "lng": 75.9319536
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/184521703",
+        "url": "https://www.openstreetmap.org/way/184521703"
+      }
+    },
+    {
+      "slug": "osm-kachgar-kashgar-new-bazaar",
+      "source": "generated",
+      "title": {
+        "fr": "Kashgar New Bazaar",
+        "en": "Kashgar New Bazaar",
+        "zh": "喀什新巴扎"
+      },
+      "summary": {
+        "fr": "Marché à 8 km au sud-ouest du centre de Kachgar.",
+        "en": "Market, 8 km southwest of central Kashgar.",
+        "zh": "位于喀什市中心西南约8公里处的市场。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.4122172,
+        "lng": 75.9258177
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1062539853",
+        "url": "https://www.openstreetmap.org/way/1062539853"
+      }
+    },
+    {
+      "slug": "osm-kachgar-botong-international-automobile-city",
+      "source": "generated",
+      "title": {
+        "fr": "Botong International Automobile City",
+        "en": "Botong International Automobile City",
+        "zh": "泊通国际汽车城"
+      },
+      "summary": {
+        "fr": "Marché à 9 km au sud-ouest du centre de Kachgar.",
+        "en": "Market, 9 km southwest of central Kashgar.",
+        "zh": "位于喀什市中心西南约9公里处的市场。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.4244591,
+        "lng": 75.9084427
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1321804095",
+        "url": "https://www.openstreetmap.org/way/1321804095"
+      }
+    },
+    {
+      "slug": "osm-kachgar-new-faraway-building-materials-market",
+      "source": "generated",
+      "title": {
+        "fr": "New Faraway Building Materials Market",
+        "en": "New Faraway Building Materials Market",
+        "zh": "新远方建材市场"
+      },
+      "summary": {
+        "fr": "Marché à 9 km au nord du centre de Kachgar.",
+        "en": "Market, 9 km north of central Kashgar.",
+        "zh": "位于喀什市中心北约9公里处的市场。"
+      },
+      "citySlug": "kachgar",
+      "district": {
+        "fr": "Kachgar",
+        "en": "Kashgar",
+        "zh": "喀什"
+      },
+      "coordinates": {
+        "lat": 39.5519618,
+        "lng": 75.9804985
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/970173775",
+        "url": "https://www.openstreetmap.org/way/970173775"
+      }
+    }
+  ]
+}

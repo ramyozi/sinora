@@ -1,0 +1,54 @@
+name: Adresses OpenStreetMap
+
+# Récupère les restaurants, cafés, maisons de thé, bars et marchés nommés
+# autour des villes (Overpass limite les appels par adresse IP : on le fait
+# ici plutôt qu'en local), puis les transforme avec scripts/osm/build.mts.
+# Les éléments bruts et les fichiers produits sont joints à l'exécution.
+on:
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: "Villes (slugs séparés par des espaces), vide pour toutes"
+        required: false
+        default: ""
+  pull_request:
+    paths:
+      - scripts/osm/**
+      - src/services/activities/osm/**
+      - .github/workflows/osm-places.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: osm-places-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/osm/fetch.mts osm ${{ inputs.cities }}
+        env:
+          FORCE_COLOR: "0"
+      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/osm/build.mts osm
+        if: hashFiles('scripts/osm/build.mts') != ''
+        env:
+          FORCE_COLOR: "0"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osm-places
+          path: |
+            osm/
+            src/data/activities/osm/

@@ -1,0 +1,196 @@
+{
+  "added": [
+    {
+      "slug": "osm-hohhot-amugulang-homemade-mongolian-food",
+      "source": "generated",
+      "title": {
+        "fr": "Amugulang Homemade Mongolian Food",
+        "en": "Amugulang Homemade Mongolian Food",
+        "zh": "阿木古郎蒙餐"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km au sud-ouest du centre d'Hohhot.",
+        "en": "Restaurant, 7 km southwest of central Hohhot.",
+        "zh": "位于呼和浩特市中心西南约7公里处的餐厅。"
+      },
+      "citySlug": "hohhot",
+      "district": {
+        "fr": "Hohhot",
+        "en": "Hohhot",
+        "zh": "呼和浩特"
+      },
+      "coordinates": {
+        "lat": 40.8089275,
+        "lng": 111.6802435
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4451590789",
+        "url": "https://www.openstreetmap.org/node/4451590789",
+        "hours": "Mo-Su 08:00-12:00",
+        "address": "满都海西巷"
+      }
+    },
+    {
+      "slug": "osm-hohhot-grandma",
+      "source": "generated",
+      "title": {
+        "fr": "Grandma",
+        "en": "Grandma",
+        "zh": "格日勒阿媽 蒙古餐"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km à l'ouest du centre d'Hohhot.",
+        "en": "Restaurant, 8 km west of central Hohhot.",
+        "zh": "位于呼和浩特市中心西约8公里处的餐厅。"
+      },
+      "citySlug": "hohhot",
+      "district": {
+        "fr": "Hohhot",
+        "en": "Hohhot",
+        "zh": "呼和浩特"
+      },
+      "coordinates": {
+        "lat": 40.8213626,
+        "lng": 111.6603022
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5828095686",
+        "url": "https://www.openstreetmap.org/node/5828095686",
+        "cuisine": "asian"
+      }
+    },
+    {
+      "slug": "osm-hohhot-narenkhan-mongolian-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Narenkhan Mongolian Bar",
+        "en": "Narenkhan Mongolian Bar",
+        "zh": "那仁汗酒吧"
+      },
+      "summary": {
+        "fr": "Bar à 5 km au sud-ouest du centre d'Hohhot.",
+        "en": "Bar, 5 km southwest of central Hohhot.",
+        "zh": "位于呼和浩特市中心西南约5公里处的酒吧。"
+      },
+      "citySlug": "hohhot",
+      "district": {
+        "fr": "Hohhot",
+        "en": "Hohhot",
+        "zh": "呼和浩特"
+      },
+      "coordinates": {
+        "lat": 40.8210847,
+        "lng": 111.6983965
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4452123121",
+        "url": "https://www.openstreetmap.org/node/4452123121"
+      }
+    }
+  ]
+}

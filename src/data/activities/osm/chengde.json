@@ -1,0 +1,200 @@
+{
+  "added": [
+    {
+      "slug": "osm-chengde-zhigang-chicken-hot-pot",
+      "source": "generated",
+      "title": {
+        "fr": "Zhigang chicken hot pot",
+        "en": "Zhigang chicken hot pot",
+        "zh": "志刚火锅鸡"
+      },
+      "summary": {
+        "fr": "Restaurant hui (halal) à 3 km à l'ouest du centre de Chengde.",
+        "en": "Halal restaurant, 3 km west of central Chengde.",
+        "zh": "位于承德市中心西约3公里处的清真餐厅。"
+      },
+      "citySlug": "chengde",
+      "district": {
+        "fr": "Chengde",
+        "en": "Chengde",
+        "zh": "承德"
+      },
+      "coordinates": {
+        "lat": 40.9739941,
+        "lng": 117.9328748
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant hui (halal)",
+        "en": "Halal restaurant",
+        "zh": "清真餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/8662467417",
+        "url": "https://www.openstreetmap.org/node/8662467417",
+        "cuisine": "chicken;chinese;muslim",
+        "hours": "Mo-Su 10:30-22:30",
+        "address": "7号 东兴路"
+      }
+    },
+    {
+      "slug": "osm-chengde-hunting-barbecue-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Hunting Barbecue Bar",
+        "en": "Hunting Barbecue Bar",
+        "zh": "围猎烧烤酒馆"
+      },
+      "summary": {
+        "fr": "Grillades à 3 km à l'ouest du centre de Chengde.",
+        "en": "Barbecue, 3 km west of central Chengde.",
+        "zh": "位于承德市中心西约3公里处的烧烤店。"
+      },
+      "citySlug": "chengde",
+      "district": {
+        "fr": "Chengde",
+        "en": "Chengde",
+        "zh": "承德"
+      },
+      "coordinates": {
+        "lat": 40.9634096,
+        "lng": 117.9294771
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/11736109769",
+        "url": "https://www.openstreetmap.org/node/11736109769",
+        "cuisine": "barbecue;regional;seafood",
+        "address": "翠桥路"
+      }
+    },
+    {
+      "slug": "osm-chengde-milu-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Milu Coffee",
+        "en": "Milu Coffee",
+        "zh": "迷麓咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km à l'ouest du centre de Chengde.",
+        "en": "Café, 2 km west of central Chengde.",
+        "zh": "位于承德市中心西约2公里处的咖啡馆。"
+      },
+      "citySlug": "chengde",
+      "district": {
+        "fr": "Chengde",
+        "en": "Chengde",
+        "zh": "承德"
+      },
+      "coordinates": {
+        "lat": 40.973459,
+        "lng": 117.9377199
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11730199769",
+        "url": "https://www.openstreetmap.org/node/11730199769",
+        "hours": "Mo-Su 09:00-22:00",
+        "address": "武烈路"
+      }
+    }
+  ]
+}

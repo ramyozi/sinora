@@ -1,0 +1,2148 @@
+{
+  "added": [
+    {
+      "slug": "osm-guangzhou-catch",
+      "source": "generated",
+      "title": {
+        "fr": "Catch",
+        "en": "Catch",
+        "zh": "佰鲜汇"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 6 km à l'est du centre de Guangzhou.",
+        "en": "Seafood restaurant, 6 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约6公里处的海鲜餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1203668,
+        "lng": 113.3180967
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/2697112616",
+        "url": "https://www.openstreetmap.org/node/2697112616",
+        "cuisine": "seafood",
+        "hours": "18:00-22:00",
+        "website": "https://www.fourseasons.com/guangzhou/dining/restaurants/catch/",
+        "address": "5号 珠江西路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-bingsheng-pin-wei",
+      "source": "generated",
+      "title": {
+        "fr": "BingSheng Pin Wei",
+        "en": "BingSheng Pin Wei",
+        "zh": "炳胜"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 3 km au sud-est du centre de Guangzhou.",
+        "en": "Seafood restaurant, 3 km southeast of central Guangzhou.",
+        "zh": "位于广州市中心东南约3公里处的海鲜餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1081048,
+        "lng": 113.2810218
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/5066962559",
+        "url": "https://www.openstreetmap.org/node/5066962559",
+        "cuisine": "chinese;seafood",
+        "hours": "Mo-Su 11:00-23:00",
+        "website": "http://bingsheng.com",
+        "address": "东晓路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-jiang-by-chef-fei",
+      "source": "generated",
+      "title": {
+        "fr": "Jiang by Chef Fei",
+        "en": "Jiang by Chef Fei",
+        "zh": "江"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 7 km à l'est du centre de Guangzhou.",
+        "en": "Cantonese restaurant, 7 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约7公里处的粤菜馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1372342,
+        "lng": 113.3277885
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/12802603654",
+        "url": "https://www.openstreetmap.org/node/12802603654",
+        "cuisine": "cantonese",
+        "hours": "Mo-Su 17:30-22:00; Mo-Fr 11:30-14:30; Sa-Su 10:00-15:00;",
+        "website": "https://www.mandarinoriental.com/en/guangzhou/tianhe/dine/jiang-by-chef-fei"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-teamotea",
+      "source": "generated",
+      "title": {
+        "fr": "Teamotea",
+        "en": "Teamotea",
+        "zh": "龙哥茶"
+      },
+      "summary": {
+        "fr": "Café à 5 km au sud-ouest du centre de Guangzhou.",
+        "en": "Café, 5 km southwest of central Guangzhou.",
+        "zh": "位于广州市中心西南约5公里处的咖啡馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.105548,
+        "lng": 113.2208116
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/4882714921",
+        "url": "https://www.openstreetmap.org/node/4882714921",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 09:00-19:00",
+        "website": "https://teamotea.shop/",
+        "address": "芳村大道中"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-yu-yue-heen",
+      "source": "generated",
+      "title": {
+        "fr": "YU YUE HEEN",
+        "en": "YU YUE HEEN",
+        "zh": "愉悦轩"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km à l'est du centre de Guangzhou.",
+        "en": "Restaurant, 6 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约6公里处的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1200055,
+        "lng": 113.3179945
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/2697112609",
+        "url": "https://www.openstreetmap.org/node/2697112609",
+        "cuisine": "chinese/cantonese",
+        "hours": "11:30-14:30,17:30-22:30",
+        "website": "https://www.fourseasons.com/guangzhou/dining/restaurants/yu_yue_heen/",
+        "address": "5号 珠江西路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-kumoi",
+      "source": "generated",
+      "title": {
+        "fr": "Kumoi",
+        "en": "Kumoi",
+        "zh": "云居"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km à l'est du centre de Guangzhou.",
+        "en": "Restaurant, 6 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约6公里处的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1202114,
+        "lng": 113.318094
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/2697112603",
+        "url": "https://www.openstreetmap.org/node/2697112603",
+        "cuisine": "japanese",
+        "hours": "11:30-14:30,17:30-22:30",
+        "website": "https://www.fourseasons.com/guangzhou/dining/restaurants/kumoi/",
+        "address": "5号 珠江西路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-da-ge-fan",
+      "source": "generated",
+      "title": {
+        "fr": "Da Ge Fan",
+        "en": "Da Ge Fan",
+        "zh": "大鸽饭"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 8 km au nord-est du centre de Guangzhou.",
+        "en": "Cantonese restaurant, 8 km northeast of central Guangzhou.",
+        "zh": "位于广州市中心东北约8公里处的粤菜馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1820105,
+        "lng": 113.3153619
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/13081628692",
+        "url": "https://www.openstreetmap.org/node/13081628692",
+        "cuisine": "chinese;cantonese",
+        "hours": "11:00- 14:30, 17:00-21:30"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-gwong-zeoi-ca-zai",
+      "source": "generated",
+      "title": {
+        "fr": "Gwong Zeoi Ca Zai",
+        "en": "Gwong Zeoi Ca Zai",
+        "zh": "广聚茶仔"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-ouest du centre de Guangzhou.",
+        "en": "Restaurant, 2 km southwest of central Guangzhou.",
+        "zh": "位于广州市中心西南约2公里处的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1185275,
+        "lng": 113.2479901
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/6989114685",
+        "url": "https://www.openstreetmap.org/node/6989114685",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 09:00-21:00",
+        "address": "222 人民南路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-nanxin-milk-desserts-expert",
+      "source": "generated",
+      "title": {
+        "fr": "Nanxin Milk Desserts Expert",
+        "en": "Nanxin Milk Desserts Expert",
+        "zh": "南信牛奶甜品专家"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Guangzhou.",
+        "en": "Restaurant, 3 km southwest of central Guangzhou.",
+        "zh": "位于广州市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1161502,
+        "lng": 113.2375682
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4590296305",
+        "url": "https://www.openstreetmap.org/node/4590296305",
+        "cuisine": "dessert",
+        "hours": "Mo-Su 09:30-23:00",
+        "address": "47 第十甫路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-bingsheng-taste",
+      "source": "generated",
+      "title": {
+        "fr": "Bingsheng Taste",
+        "en": "Bingsheng Taste",
+        "zh": "炳胜品味"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 7 km à l'est du centre de Guangzhou.",
+        "en": "Seafood restaurant, 7 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约7公里处的海鲜餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1369963,
+        "lng": 113.3289704
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13025790901",
+        "url": "https://www.openstreetmap.org/node/13025790901",
+        "cuisine": "seafood",
+        "website": "https://www.bingsheng.com/",
+        "address": "168 天河东路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-greenland-vegetarian-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Greenland vegetarian cafe",
+        "en": "Greenland vegetarian cafe",
+        "zh": "绿源素食馆"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 8 km à l'est du centre de Guangzhou.",
+        "en": "Vegetarian restaurant, 8 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约8公里处的素食餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1426294,
+        "lng": 113.3369604
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4735438426",
+        "url": "https://www.openstreetmap.org/node/4735438426",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-20:00",
+        "address": "龙口中路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-dayang",
+      "source": "generated",
+      "title": {
+        "fr": "Dayang",
+        "en": "Dayang",
+        "zh": "达杨原味炖品"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais en plein centre de Guangzhou.",
+        "en": "Cantonese restaurant, in central Guangzhou.",
+        "zh": "位于广州市中心的粤菜馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1252247,
+        "lng": 113.2687523
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/5343892927",
+        "url": "https://www.openstreetmap.org/node/5343892927",
+        "cuisine": "cantonese",
+        "address": "160号-1铺 文明路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-xiaonoodles",
+      "source": "generated",
+      "title": {
+        "fr": "XiaoNoodles",
+        "en": "XiaoNoodles",
+        "zh": "遇见小面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km à l'ouest du centre de Guangzhou.",
+        "en": "Noodle shop, 3 km west of central Guangzhou.",
+        "zh": "位于广州市中心西约3公里处的面馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1338558,
+        "lng": 113.2393637
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13036419106",
+        "url": "https://www.openstreetmap.org/node/13036419106",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-tai-ping-koon-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Tai Ping Koon Restaurant",
+        "en": "Tai Ping Koon Restaurant",
+        "zh": "太平馆餐厅"
+      },
+      "summary": {
+        "fr": "Cuisine régionale en plein centre de Guangzhou.",
+        "en": "Regional cuisine, in central Guangzhou.",
+        "zh": "位于广州市中心的地方菜馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1290201,
+        "lng": 113.2637334
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "way/521490018",
+        "url": "https://www.openstreetmap.org/way/521490018",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-chiu-gee-cantonese-desserts",
+      "source": "generated",
+      "title": {
+        "fr": "Chiu Gee Cantonese desserts",
+        "en": "Chiu Gee Cantonese desserts",
+        "zh": "赵记传承·中式甜品"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud-ouest du centre de Guangzhou.",
+        "en": "Café, 2 km southwest of central Guangzhou.",
+        "zh": "位于广州市中心西南约2公里处的咖啡馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1162617,
+        "lng": 113.2549813
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13805302601",
+        "url": "https://www.openstreetmap.org/node/13805302601",
+        "cuisine": "ice_cream;regional"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-sanhe-food-variety-of-local-food",
+      "source": "generated",
+      "title": {
+        "fr": "sanhe food, variety of local food",
+        "en": "sanhe food, variety of local food",
+        "zh": "三和美食"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 2 km à l'ouest du centre de Guangzhou.",
+        "en": "Cantonese restaurant, 2 km west of central Guangzhou.",
+        "zh": "位于广州市中心西约2公里处的粤菜馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1318763,
+        "lng": 113.2470541
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/12098257932",
+        "url": "https://www.openstreetmap.org/node/12098257932",
+        "cuisine": "cantonese"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-rongyi-fa-beef-offal-shop",
+      "source": "generated",
+      "title": {
+        "fr": "Rongyi Fa Beef Offal Shop",
+        "en": "Rongyi Fa Beef Offal Shop",
+        "zh": "容意发牛杂店"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-ouest du centre de Guangzhou.",
+        "en": "Restaurant, 2 km southwest of central Guangzhou.",
+        "zh": "位于广州市中心西南约2公里处的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.12073,
+        "lng": 113.2492522
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5349257922",
+        "url": "https://www.openstreetmap.org/node/5349257922",
+        "cuisine": "chinese;asian",
+        "address": "56號 诗书路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-zhanji",
+      "source": "generated",
+      "title": {
+        "fr": "Zhanji",
+        "en": "Zhanji",
+        "zh": "湛记餐馆"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Guangzhou.",
+        "en": "Restaurant, 3 km southwest of central Guangzhou.",
+        "zh": "位于广州市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1149709,
+        "lng": 113.2348174
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/6342991343",
+        "url": "https://www.openstreetmap.org/node/6342991343",
+        "cuisine": "chinese",
+        "address": "174 丛桂路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-earning-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Earning Coffee",
+        "en": "Earning Coffee",
+        "zh": "恩宁公啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud-ouest du centre de Guangzhou.",
+        "en": "Café, 3 km southwest of central Guangzhou.",
+        "zh": "位于广州市中心西南约3公里处的咖啡馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1167357,
+        "lng": 113.2332946
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/7760570187",
+        "url": "https://www.openstreetmap.org/node/7760570187",
+        "hours": "Fr-Mo 10:00-21:00; Tu-Th 10:00-18:00",
+        "address": "153 恩宁路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-daily-craft",
+      "source": "generated",
+      "title": {
+        "fr": "Daily Craft",
+        "en": "Daily Craft",
+        "zh": "日照工场"
+      },
+      "summary": {
+        "fr": "Maison de thé à 5 km à l'est du centre de Guangzhou.",
+        "en": "Teahouse, 5 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约5公里处的茶馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1183882,
+        "lng": 113.3080445
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5281075822",
+        "url": "https://www.openstreetmap.org/node/5281075822",
+        "cuisine": "sandwich;bagel;breakfast;tea;cake;coffee_shop",
+        "hours": "Mo-Su 08:30-20:00",
+        "address": "明月二路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-qingchun-pumen-igc-tianhui-guangchang-branch",
+      "source": "generated",
+      "title": {
+        "fr": "Qingchun Pumen (IGC Tianhui Guangchang Branch)",
+        "en": "Qingchun Pumen (IGC Tianhui Guangchang Branch)",
+        "zh": "庆春朴门(广州首店)"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 6 km à l'est du centre de Guangzhou.",
+        "en": "Cantonese restaurant, 6 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约6公里处的粤菜馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1186451,
+        "lng": 113.325818
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13959608735",
+        "url": "https://www.openstreetmap.org/node/13959608735",
+        "cuisine": "cantonese;chinese;international"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-hobbylab-coffee-fun",
+      "source": "generated",
+      "title": {
+        "fr": "Hobbylab - Coffee & Fun",
+        "en": "Hobbylab - Coffee & Fun",
+        "zh": "不止咖啡"
+      },
+      "summary": {
+        "fr": "Maison de thé à 7 km à l'est du centre de Guangzhou.",
+        "en": "Teahouse, 7 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约7公里处的茶馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1476143,
+        "lng": 113.3248438
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5289145522",
+        "url": "https://www.openstreetmap.org/node/5289145522",
+        "cuisine": "sandwich;international;breakfast;ice_cream;tea;cake;coffee_shop;noodles;pasta",
+        "hours": "Su-Th 09:30-23:00; Fr-Sa 09:00-23:30",
+        "address": "华庭路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-mezomd",
+      "source": "generated",
+      "title": {
+        "fr": "Mezomd",
+        "en": "Mezomd",
+        "zh": "曼索帝"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 7 km à l'est du centre de Guangzhou.",
+        "en": "Seafood restaurant, 7 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约7公里处的海鲜餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1178791,
+        "lng": 113.3345852
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/10750204152",
+        "url": "https://www.openstreetmap.org/node/10750204152",
+        "cuisine": "spanish;seafood"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-shunjing-new-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Shunjing New Restaurant",
+        "en": "Shunjing New Restaurant",
+        "zh": "顺景新酒家"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 8 km à l'ouest du centre de Guangzhou.",
+        "en": "Regional cuisine, 8 km west of central Guangzhou.",
+        "zh": "位于广州市中心西约8公里处的地方菜馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1572804,
+        "lng": 113.188324
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "way/366282376",
+        "url": "https://www.openstreetmap.org/way/366282376",
+        "cuisine": "regional"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-he-yuan",
+      "source": "generated",
+      "title": {
+        "fr": "He Yuan",
+        "en": "He Yuan",
+        "zh": "和苑"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud du centre de Guangzhou.",
+        "en": "Restaurant, 2 km south of central Guangzhou.",
+        "zh": "位于广州市中心南约2公里处的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1162215,
+        "lng": 113.2590803
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11145366606",
+        "url": "https://www.openstreetmap.org/node/11145366606",
+        "website": "https://www.openrice.com.cn/zh/guangzhou/r-%E5%92%8C%E8%8B%91-%E6%B5%B7%E7%8F%A0%E5%BB%A3%E5%A0%B4-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-%E9%BB%9E%E5%BF%83-r7950134",
+        "address": "11 侨光西路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-baihua-traditional-dessert-shop",
+      "source": "generated",
+      "title": {
+        "fr": "Baihua Traditional Dessert Shop",
+        "en": "Baihua Traditional Dessert Shop",
+        "zh": "百花甜品"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Guangzhou.",
+        "en": "Café, in central Guangzhou.",
+        "zh": "位于广州市中心的咖啡馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1251697,
+        "lng": 113.2701817
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4131821469",
+        "url": "https://www.openstreetmap.org/node/4131821469",
+        "cuisine": "dessert"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-kafelaku-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Kafelaku Coffee",
+        "en": "Kafelaku Coffee",
+        "zh": "猫屎咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud-ouest du centre de Guangzhou.",
+        "en": "Café, 3 km southwest of central Guangzhou.",
+        "zh": "位于广州市中心西南约3公里处的咖啡馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1117594,
+        "lng": 113.2465158
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/12709430012",
+        "url": "https://www.openstreetmap.org/node/12709430012",
+        "cuisine": "coffee_shop"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-the-mandarin-cake-shop",
+      "source": "generated",
+      "title": {
+        "fr": "The Mandarin Cake Shop",
+        "en": "The Mandarin Cake Shop",
+        "zh": "文华饼店"
+      },
+      "summary": {
+        "fr": "Café à 7 km à l'est du centre de Guangzhou.",
+        "en": "Café, 7 km east of central Guangzhou.",
+        "zh": "位于广州市中心东约7公里处的咖啡馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1370319,
+        "lng": 113.327716
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/12802625350",
+        "url": "https://www.openstreetmap.org/node/12802625350",
+        "hours": "Mo-Su 09:00-20:00",
+        "website": "https://www.mandarinoriental.com/en/guangzhou/tianhe/dine/the-mandarin-cake-shop"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-shengxian-dashatou-second-hand-trade-market",
+      "source": "generated",
+      "title": {
+        "fr": "Shengxian Dashatou Second-Hand Trade Market",
+        "en": "Shengxian Dashatou Second-Hand Trade Market",
+        "zh": "盛贤大沙头旧货市场"
+      },
+      "summary": {
+        "fr": "Marché à 2 km au sud-est du centre de Guangzhou.",
+        "en": "Market, 2 km southeast of central Guangzhou.",
+        "zh": "位于广州市中心东南约2公里处的市场。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1191824,
+        "lng": 113.2797191
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4624001289",
+        "url": "https://www.openstreetmap.org/node/4624001289",
+        "address": "2 绿荫路"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-dull-people-republic-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Dull People Republic Bar",
+        "en": "Dull People Republic Bar",
+        "zh": "无趣人类商店(农讲所店)"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Guangzhou.",
+        "en": "Bar, in central Guangzhou.",
+        "zh": "位于广州市中心的酒吧。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.12642,
+        "lng": 113.2696646
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/11968882698",
+        "url": "https://www.openstreetmap.org/node/11968882698"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-aoxun-digital-mobile-phones-town-centr",
+      "source": "generated",
+      "title": {
+        "fr": "Aoxun Digital Mobile Phones Town Centr",
+        "en": "Aoxun Digital Mobile Phones Town Centr",
+        "zh": "澳讯数码手机城"
+      },
+      "summary": {
+        "fr": "Marché à 2 km au sud-est du centre de Guangzhou.",
+        "en": "Market, 2 km southeast of central Guangzhou.",
+        "zh": "位于广州市中心东南约2公里处的市场。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1196421,
+        "lng": 113.2809945
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4624001189",
+        "url": "https://www.openstreetmap.org/node/4624001189"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-qiankou-marketplace",
+      "source": "generated",
+      "title": {
+        "fr": "QianKou Marketplace",
+        "en": "QianKou Marketplace",
+        "zh": "堑口市场"
+      },
+      "summary": {
+        "fr": "Marché à 2 km au sud du centre de Guangzhou.",
+        "en": "Market, 2 km south of central Guangzhou.",
+        "zh": "位于广州市中心南约2公里处的市场。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1112847,
+        "lng": 113.2580131
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/2468396866",
+        "url": "https://www.openstreetmap.org/node/2468396866"
+      }
+    },
+    {
+      "slug": "osm-guangzhou-xicun-market",
+      "source": "generated",
+      "title": {
+        "fr": "Xicun Market",
+        "en": "Xicun Market",
+        "zh": "西村市场"
+      },
+      "summary": {
+        "fr": "Marché à 3 km au nord-ouest du centre de Guangzhou.",
+        "en": "Market, 3 km northwest of central Guangzhou.",
+        "zh": "位于广州市中心西北约3公里处的市场。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Guangzhou",
+        "en": "Guangzhou",
+        "zh": "广州"
+      },
+      "coordinates": {
+        "lat": 23.1435963,
+        "lng": 113.2382716
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/11968523747",
+        "url": "https://www.openstreetmap.org/node/11968523747"
+      }
+    }
+  ]
+}

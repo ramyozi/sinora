@@ -1645,6 +1645,8 @@
       "descriptionInEnglish": "Description en anglais, tirée de Wikipédia.",
       "voyageCredit": "Texte :",
       "voyageNote": "Lieu tiré de Wikivoyage, le guide de voyage libre et collaboratif. Les détails pratiques peuvent varier : vérifiez sur place.",
+      "osmNote": "Adresse de quartier tirée d'OpenStreetMap, sans avis : horaires et carte peuvent avoir changé, vérifiez sur place.",
+      "osmCredit": "les contributeurs d'OpenStreetMap",
       "address": "Adresse",
       "website": "Site web",
       "openInMaps": "Voir dans Google Maps"

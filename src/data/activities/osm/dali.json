@@ -1,0 +1,132 @@
+{
+  "added": [
+    {
+      "slug": "osm-dali-yuan-zhi-mao-cai-sichuan-hotpot",
+      "source": "generated",
+      "title": {
+        "fr": "Yuan Zhi Mao Cai (Sichuan Hotpot)",
+        "en": "Yuan Zhi Mao Cai (Sichuan Hotpot)",
+        "zh": "原汁冒菜"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 3 km à l'ouest du centre de Dali.",
+        "en": "Hot pot restaurant, 3 km west of central Dali.",
+        "zh": "位于大理市中心西约3公里处的火锅店。"
+      },
+      "citySlug": "dali",
+      "district": {
+        "fr": "Dali",
+        "en": "Dali",
+        "zh": "大理"
+      },
+      "coordinates": {
+        "lat": 25.5976372,
+        "lng": 100.2398992
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/5464627721",
+        "url": "https://www.openstreetmap.org/node/5464627721",
+        "cuisine": "hotpot"
+      }
+    },
+    {
+      "slug": "osm-dali-dongbei-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Dongbei dumplings",
+        "en": "Dongbei dumplings",
+        "zh": "东北饺子"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 3 km à l'ouest du centre de Dali.",
+        "en": "Dumpling house, 3 km west of central Dali.",
+        "zh": "位于大理市中心西约3公里处的饺子馆。"
+      },
+      "citySlug": "dali",
+      "district": {
+        "fr": "Dali",
+        "en": "Dali",
+        "zh": "大理"
+      },
+      "coordinates": {
+        "lat": 25.5978257,
+        "lng": 100.2406542
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4742624625",
+        "url": "https://www.openstreetmap.org/node/4742624625",
+        "cuisine": "chinese"
+      }
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "added": [
+    {
+      "slug": "osm-huangshan-quan-xing-restaurant-local-food",
+      "source": "generated",
+      "title": {
+        "fr": "quan xing - restaurant local food",
+        "en": "quan xing - restaurant local food",
+        "zh": "全兴大酒楼"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au sud du centre d'Huangshan.",
+        "en": "Restaurant, 6 km south of central Huangshan.",
+        "zh": "位于黄山市中心南约6公里处的餐厅。"
+      },
+      "citySlug": "huangshan",
+      "district": {
+        "fr": "Huangshan",
+        "en": "Huangshan",
+        "zh": "黄山"
+      },
+      "coordinates": {
+        "lat": 30.0815004,
+        "lng": 118.1864084
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/6832241885",
+        "url": "https://www.openstreetmap.org/node/6832241885",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 07:00-21:00",
+        "address": "50号全兴大酒楼 沿溪西街"
+      }
+    },
+    {
+      "slug": "osm-huangshan-cao-family-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Cao Family Restaurant",
+        "en": "Cao Family Restaurant",
+        "zh": "曹家食坊"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au sud du centre d'Huangshan.",
+        "en": "Restaurant, 5 km south of central Huangshan.",
+        "zh": "位于黄山市中心南约5公里处的餐厅。"
+      },
+      "citySlug": "huangshan",
+      "district": {
+        "fr": "Huangshan",
+        "en": "Huangshan",
+        "zh": "黄山"
+      },
+      "coordinates": {
+        "lat": 30.0842719,
+        "lng": 118.1849631
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/14214272401",
+        "url": "https://www.openstreetmap.org/node/14214272401",
+        "hours": "Mo-Su 10:00-22:00",
+        "address": "汤泉路"
+      }
+    },
+    {
+      "slug": "osm-huangshan-jade-screen-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Jade Screen Restaurant",
+        "en": "Jade Screen Restaurant",
+        "zh": "玉屏楼餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Huangshan.",
+        "en": "Restaurant, in central Huangshan.",
+        "zh": "位于黄山市中心的餐厅。"
+      },
+      "citySlug": "huangshan",
+      "district": {
+        "fr": "Huangshan",
+        "en": "Huangshan",
+        "zh": "黄山"
+      },
+      "coordinates": {
+        "lat": 30.1249412,
+        "lng": 118.1703532
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/2239672955",
+        "url": "https://www.openstreetmap.org/node/2239672955"
+      }
+    }
+  ]
+}

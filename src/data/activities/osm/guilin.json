@@ -1,0 +1,1729 @@
+{
+  "added": [
+    {
+      "slug": "osm-guilin-liriver-cuisine",
+      "source": "generated",
+      "title": {
+        "fr": "Liriver Cuisine",
+        "en": "Liriver Cuisine",
+        "zh": "桂林粥城"
+      },
+      "summary": {
+        "fr": "Cuisine régionale en plein centre de Guilin.",
+        "en": "Regional cuisine, in central Guilin.",
+        "zh": "位于桂林市中心的地方菜馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2760187,
+        "lng": 110.2909579
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/4466208792",
+        "url": "https://www.openstreetmap.org/node/4466208792",
+        "cuisine": "regional;seafood",
+        "hours": "24/7",
+        "address": "3 杉湖北路"
+      }
+    },
+    {
+      "slug": "osm-guilin-rice-noodles-pub",
+      "source": "generated",
+      "title": {
+        "fr": "Rice Noodles Pub",
+        "en": "Rice Noodles Pub",
+        "zh": "乱了粉库"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Guilin.",
+        "en": "Café, in central Guilin.",
+        "zh": "位于桂林市中心的咖啡馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2794634,
+        "lng": 110.2938215
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/4469989789",
+        "url": "https://www.openstreetmap.org/node/4469989789",
+        "cuisine": "local;asian;coffee_shop;chinese;pasta;noodles",
+        "address": "142 正阳路"
+      }
+    },
+    {
+      "slug": "osm-guilin-nengren-temple-vegetarian-buffet",
+      "source": "generated",
+      "title": {
+        "fr": "Nengren Temple Vegetarian Buffet",
+        "en": "Nengren Temple Vegetarian Buffet",
+        "zh": "能仁素食馆"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien en plein centre de Guilin.",
+        "en": "Vegetarian restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的素食餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2826074,
+        "lng": 110.2820142
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4327992241",
+        "url": "https://www.openstreetmap.org/node/4327992241",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 09:00-21:00",
+        "address": "6 丽君路"
+      }
+    },
+    {
+      "slug": "osm-guilin-tasty-castle",
+      "source": "generated",
+      "title": {
+        "fr": "Tasty Castle",
+        "en": "Tasty Castle",
+        "zh": "好吃堡"
+      },
+      "summary": {
+        "fr": "Fruits de mer en plein centre de Guilin.",
+        "en": "Seafood restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的海鲜餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2753989,
+        "lng": 110.2929201
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6323004014",
+        "url": "https://www.openstreetmap.org/node/6323004014",
+        "cuisine": "seafood"
+      }
+    },
+    {
+      "slug": "osm-guilin-chunji-roast-goose",
+      "source": "generated",
+      "title": {
+        "fr": "Chunji Roast Goose",
+        "en": "Chunji Roast Goose",
+        "zh": "椿记烧鹅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2715943,
+        "lng": 110.2850579
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5470054424",
+        "url": "https://www.openstreetmap.org/node/5470054424",
+        "cuisine": "chinese",
+        "address": "2 中山中路"
+      }
+    },
+    {
+      "slug": "osm-guilin-forest-gump-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Forest Gump Restaurant",
+        "en": "Forest Gump Restaurant",
+        "zh": "阿甘酒家"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.277978,
+        "lng": 110.2941955
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5827035785",
+        "url": "https://www.openstreetmap.org/node/5827035785",
+        "cuisine": "chinese",
+        "address": "3 依仁路"
+      }
+    },
+    {
+      "slug": "osm-guilin-emissivity-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Emissivity Cafe",
+        "en": "Emissivity Cafe",
+        "zh": "黑度咖啡店"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Guilin.",
+        "en": "Café, in central Guilin.",
+        "zh": "位于桂林市中心的咖啡馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2834453,
+        "lng": 110.292425
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11906467370",
+        "url": "https://www.openstreetmap.org/node/11906467370",
+        "hours": "Mo-Su 10:00-00:00",
+        "address": "1 和平巷"
+      }
+    },
+    {
+      "slug": "osm-guilin-thai-marry-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Thai Marry Restaurant",
+        "en": "Thai Marry Restaurant",
+        "zh": "泰美麗"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2762829,
+        "lng": 110.2928682
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6323004026",
+        "url": "https://www.openstreetmap.org/node/6323004026",
+        "cuisine": "thai"
+      }
+    },
+    {
+      "slug": "osm-guilin-back-garden-irish-pub",
+      "source": "generated",
+      "title": {
+        "fr": "Back Garden Irish Pub",
+        "en": "Back Garden Irish Pub",
+        "zh": "后园爱尔兰酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Guilin.",
+        "en": "Bar, in central Guilin.",
+        "zh": "位于桂林市中心的酒吧。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.276864,
+        "lng": 110.2933901
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/5576193322",
+        "url": "https://www.openstreetmap.org/node/5576193322",
+        "address": "4 正阳步行街"
+      }
+    },
+    {
+      "slug": "osm-guilin-spanish-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Spanish Restaurant",
+        "en": "Spanish Restaurant",
+        "zh": "唐吉诃德西班牙餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2762739,
+        "lng": 110.2941765
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6323244731",
+        "url": "https://www.openstreetmap.org/node/6323244731",
+        "cuisine": "spanish"
+      }
+    },
+    {
+      "slug": "osm-guilin-kali-mirch-indian-cuisine",
+      "source": "generated",
+      "title": {
+        "fr": "Kali Mirch Indian Cuisine",
+        "en": "Kali Mirch Indian Cuisine",
+        "zh": "黑胡椒印度餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2769606,
+        "lng": 110.2939079
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/5540112121",
+        "url": "https://www.openstreetmap.org/node/5540112121",
+        "cuisine": "indian"
+      }
+    },
+    {
+      "slug": "osm-guilin-cathay-chinese-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Cathay Chinese Restaurant",
+        "en": "Cathay Chinese Restaurant",
+        "zh": "国泰中餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2770687,
+        "lng": 110.2950465
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6323137519",
+        "url": "https://www.openstreetmap.org/node/6323137519",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-guilin-smart-lounge-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Smart Lounge Bar",
+        "en": "Smart Lounge Bar",
+        "zh": "非常时髦西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2765563,
+        "lng": 110.2913302
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5054068121",
+        "url": "https://www.openstreetmap.org/node/5054068121"
+      }
+    },
+    {
+      "slug": "osm-guilin-tong-lai-rice-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Tong Lai Rice Noodles",
+        "en": "Tong Lai Rice Noodles",
+        "zh": "同来米粉"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles en plein centre de Guilin.",
+        "en": "Noodle shop, in central Guilin.",
+        "zh": "位于桂林市中心的面馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2720207,
+        "lng": 110.285348
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5470054425",
+        "url": "https://www.openstreetmap.org/node/5470054425"
+      }
+    },
+    {
+      "slug": "osm-guilin-rosemary-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Rosemary cafe",
+        "en": "Rosemary cafe",
+        "zh": "迷迭香"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Guilin.",
+        "en": "Café, in central Guilin.",
+        "zh": "位于桂林市中心的咖啡馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.27794,
+        "lng": 110.2944387
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5054068021",
+        "url": "https://www.openstreetmap.org/node/5054068021",
+        "cuisine": "pizza;mexican;coffee_shop",
+        "address": "1-3 依仁路"
+      }
+    },
+    {
+      "slug": "osm-guilin-mcfound",
+      "source": "generated",
+      "title": {
+        "fr": "Mcfound",
+        "en": "Mcfound",
+        "zh": "麦香坊"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2759181,
+        "lng": 110.2808205
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4607527290",
+        "url": "https://www.openstreetmap.org/node/4607527290",
+        "address": "7 信义路"
+      }
+    },
+    {
+      "slug": "osm-guilin-scoozi-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Scoozi bar",
+        "en": "Scoozi bar",
+        "zh": "斯意酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Guilin.",
+        "en": "Bar, in central Guilin.",
+        "zh": "位于桂林市中心的酒吧。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2833844,
+        "lng": 110.2856452
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4464471290",
+        "url": "https://www.openstreetmap.org/node/4464471290",
+        "address": "翊武路"
+      }
+    },
+    {
+      "slug": "osm-guilin-dream-drunk-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Dream Drunk Bar",
+        "en": "Dream Drunk Bar",
+        "zh": "梦想沉醉"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Guilin.",
+        "en": "Bar, in central Guilin.",
+        "zh": "位于桂林市中心的酒吧。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2762047,
+        "lng": 110.2925758
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6323004021",
+        "url": "https://www.openstreetmap.org/node/6323004021"
+      }
+    },
+    {
+      "slug": "osm-guilin-s-p-coffee-bar",
+      "source": "generated",
+      "title": {
+        "fr": "S P Coffee & Bar",
+        "en": "S P Coffee & Bar",
+        "zh": "上品咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Guilin.",
+        "en": "Café, in central Guilin.",
+        "zh": "位于桂林市中心的咖啡馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2764948,
+        "lng": 110.2923679
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4470911890",
+        "url": "https://www.openstreetmap.org/node/4470911890"
+      }
+    },
+    {
+      "slug": "osm-guilin-buluoto",
+      "source": "generated",
+      "title": {
+        "fr": "Buluoto",
+        "en": "Buluoto",
+        "zh": "贝依咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Guilin.",
+        "en": "Café, in central Guilin.",
+        "zh": "位于桂林市中心的咖啡馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2764777,
+        "lng": 110.2926944
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/1364086531",
+        "url": "https://www.openstreetmap.org/node/1364086531"
+      }
+    },
+    {
+      "slug": "osm-guilin-side-street-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Side Street Bar",
+        "en": "Side Street Bar",
+        "zh": "畔街酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Guilin.",
+        "en": "Bar, in central Guilin.",
+        "zh": "位于桂林市中心的酒吧。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2765719,
+        "lng": 110.2929856
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6323004030",
+        "url": "https://www.openstreetmap.org/node/6323004030"
+      }
+    },
+    {
+      "slug": "osm-guilin-jimmy-internet-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Jimmy internet cafe",
+        "en": "Jimmy internet cafe",
+        "zh": "吉米网咖"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Guilin.",
+        "en": "Café, in central Guilin.",
+        "zh": "位于桂林市中心的咖啡馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2796708,
+        "lng": 110.2914318
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5199833821",
+        "url": "https://www.openstreetmap.org/node/5199833821"
+      }
+    },
+    {
+      "slug": "osm-guilin-rong-coffe",
+      "source": "generated",
+      "title": {
+        "fr": "Rong Coffe",
+        "en": "Rong Coffe",
+        "zh": "榕咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Guilin.",
+        "en": "Café, in central Guilin.",
+        "zh": "位于桂林市中心的咖啡馆。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2778667,
+        "lng": 110.2828949
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5470071821",
+        "url": "https://www.openstreetmap.org/node/5470071821"
+      }
+    },
+    {
+      "slug": "osm-guilin-six-sence-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Six Sence Restaurant",
+        "en": "Six Sence Restaurant",
+        "zh": "六感食堂"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Guilin.",
+        "en": "Restaurant, in central Guilin.",
+        "zh": "位于桂林市中心的餐厅。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.2827335,
+        "lng": 110.2970291
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6508803988",
+        "url": "https://www.openstreetmap.org/node/6508803988"
+      }
+    },
+    {
+      "slug": "osm-guilin-railroad-food-market",
+      "source": "generated",
+      "title": {
+        "fr": "Railroad food market",
+        "en": "Railroad food market",
+        "zh": "铁路菜市"
+      },
+      "summary": {
+        "fr": "Marché à 4 km au nord du centre de Guilin.",
+        "en": "Market, 4 km north of central Guilin.",
+        "zh": "位于桂林市中心北约4公里处的市场。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.3131247,
+        "lng": 110.2907056
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/253929541",
+        "url": "https://www.openstreetmap.org/way/253929541"
+      }
+    },
+    {
+      "slug": "osm-guilin-guilin-wujiao-electromechanical-wholesale-market",
+      "source": "generated",
+      "title": {
+        "fr": "Guilin Wujiao electromechanical wholesale market",
+        "en": "Guilin Wujiao electromechanical wholesale market",
+        "zh": "桂林市五交机电综合批发市场"
+      },
+      "summary": {
+        "fr": "Marché à 5 km au nord du centre de Guilin.",
+        "en": "Market, 5 km north of central Guilin.",
+        "zh": "位于桂林市中心北约5公里处的市场。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.3213438,
+        "lng": 110.3014302
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/2716757348",
+        "url": "https://www.openstreetmap.org/node/2716757348"
+      }
+    },
+    {
+      "slug": "osm-guilin-food-court",
+      "source": "generated",
+      "title": {
+        "fr": "Food Court",
+        "en": "Food Court",
+        "zh": "美食街"
+      },
+      "summary": {
+        "fr": "Aire de restauration à 7 km au nord du centre de Guilin.",
+        "en": "Food court, 7 km north of central Guilin.",
+        "zh": "位于桂林市中心北约7公里处的美食广场。"
+      },
+      "citySlug": "guilin",
+      "district": {
+        "fr": "Guilin",
+        "en": "Guilin",
+        "zh": "桂林"
+      },
+      "coordinates": {
+        "lat": 25.3316771,
+        "lng": 110.2975017
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Aire de restauration",
+        "en": "Food court",
+        "zh": "美食广场"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6669175453",
+        "url": "https://www.openstreetmap.org/node/6669175453"
+      }
+    }
+  ]
+}

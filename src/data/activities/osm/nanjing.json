@@ -1,0 +1,2011 @@
+{
+  "added": [
+    {
+      "slug": "osm-nanjing-men-tong-bing-sutt",
+      "source": "generated",
+      "title": {
+        "fr": "Men Tong Bing Sutt",
+        "en": "Men Tong Bing Sutt",
+        "zh": "文通冰室"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Cantonese restaurant, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的粤菜馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0427831,
+        "lng": 118.7794825
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13894099550",
+        "url": "https://www.openstreetmap.org/node/13894099550",
+        "cuisine": "chinese;cantonese",
+        "hours": "Mo-Su 10:30-21:30",
+        "address": "1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-xiaoman-shougong-fen",
+      "source": "generated",
+      "title": {
+        "fr": "Xiǎomǎn Shǒugōng Fěn",
+        "en": "Xiǎomǎn Shǒugōng Fěn",
+        "zh": "小满手工粉"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Noodle shop, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的面馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0430619,
+        "lng": 118.7792469
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13894999769",
+        "url": "https://www.openstreetmap.org/node/13894999769",
+        "cuisine": "noodle;chinese",
+        "hours": "Mo-Su 10:00-21:30",
+        "address": "1-G-A-026 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-yueye-hongcha",
+      "source": "generated",
+      "title": {
+        "fr": "Yuèyè Hóngchá",
+        "en": "Yuèyè Hóngchá",
+        "zh": "月叶红茶"
+      },
+      "summary": {
+        "fr": "Maison de thé à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Teahouse, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的茶馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0424377,
+        "lng": 118.7794537
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13894099595",
+        "url": "https://www.openstreetmap.org/node/13894099595",
+        "cuisine": "tea",
+        "hours": "Mo-Su 10:00-22:00",
+        "address": "1-A-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-sushi-yakitori",
+      "source": "generated",
+      "title": {
+        "fr": "Sushi Yakitori",
+        "en": "Sushi Yakitori",
+        "zh": "眷屋深夜食堂（长乐坊店）"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au sud du centre de Nankin.",
+        "en": "Restaurant, 5 km south of central Nanjing.",
+        "zh": "位于南京市中心南约5公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0179426,
+        "lng": 118.784948
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/14433655701",
+        "url": "https://www.openstreetmap.org/node/14433655701",
+        "cuisine": "japanese;sushi",
+        "hours": "Mo-Fr 11:00-14:00, 17:00-02:00; Sa-Su 11:00-02:00",
+        "address": "长乐路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-xita-laotaitai",
+      "source": "generated",
+      "title": {
+        "fr": "Xītǎ Lǎotàitai",
+        "en": "Xītǎ Lǎotàitai",
+        "zh": "西塔老太太"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-ouest du centre de Nankin.",
+        "en": "Restaurant, 2 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约2公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0433567,
+        "lng": 118.7803479
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13898471566",
+        "url": "https://www.openstreetmap.org/node/13898471566",
+        "cuisine": "korean",
+        "hours": "Mo-Fr 11:00-14:00,16:00-21:00; Sa-Su 10:30-21:30",
+        "address": "1-B-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-yipin-niupai-xiao-huoguo",
+      "source": "generated",
+      "title": {
+        "fr": "Yīpǐn Niúpái Xiǎo Huǒguō",
+        "en": "Yīpǐn Niúpái Xiǎo Huǒguō",
+        "zh": "一品牛排小火锅"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 2 km au sud-ouest du centre de Nankin.",
+        "en": "Hot pot restaurant, 2 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约2公里处的火锅店。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0434425,
+        "lng": 118.7799989
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13898471543",
+        "url": "https://www.openstreetmap.org/node/13898471543",
+        "cuisine": "hotpot;steak;chinese",
+        "hours": "Mo-Su 10:00-21:00",
+        "address": "1-A-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-jiangnan-li",
+      "source": "generated",
+      "title": {
+        "fr": "Jiāngnán Lǐ",
+        "en": "Jiāngnán Lǐ",
+        "zh": "江南里"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au sud-ouest du centre de Nankin.",
+        "en": "Restaurant, 2 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约2公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0432846,
+        "lng": 118.7799455
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13898280229",
+        "url": "https://www.openstreetmap.org/node/13898280229",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 10:30-21:00",
+        "address": "1-B-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-shu-xia",
+      "source": "generated",
+      "title": {
+        "fr": "Shù Xià",
+        "en": "Shù Xià",
+        "zh": "树夏"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud-ouest du centre de Nankin.",
+        "en": "Café, 2 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约2公里处的咖啡馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0434002,
+        "lng": 118.7794895
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13895949858",
+        "url": "https://www.openstreetmap.org/node/13895949858",
+        "cuisine": "juice",
+        "hours": "Mo-Su 09:00-22:00",
+        "address": "1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-chi-nai",
+      "source": "generated",
+      "title": {
+        "fr": "Chí Nài",
+        "en": "Chí Nài",
+        "zh": "池奈"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Restaurant, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0432402,
+        "lng": 118.7793687
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13894999777",
+        "url": "https://www.openstreetmap.org/node/13894999777",
+        "cuisine": "japanese;curry",
+        "hours": "Mo-Su 10:00-21:00",
+        "address": "1-A-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-dingfei-jiuxian-mian",
+      "source": "generated",
+      "title": {
+        "fr": "Dǐngfèi Jiǔxiān Miàn",
+        "en": "Dǐngfèi Jiǔxiān Miàn",
+        "zh": "鼎沸九鲜面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Noodle shop, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的面馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0426798,
+        "lng": 118.7792317
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13894099576",
+        "url": "https://www.openstreetmap.org/node/13894099576",
+        "cuisine": "noodle;chinese",
+        "address": "1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-shunxiaoman-local-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "ShunXiaoMan Local restaurant",
+        "en": "ShunXiaoMan Local restaurant",
+        "zh": "顺小满土菜院子"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 4 km au sud du centre de Nankin.",
+        "en": "Seafood restaurant, 4 km south of central Nanjing.",
+        "zh": "位于南京市中心南约4公里处的海鲜餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0262118,
+        "lng": 118.7814836
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13147496001",
+        "url": "https://www.openstreetmap.org/node/13147496001",
+        "cuisine": "chinese;seafood"
+      }
+    },
+    {
+      "slug": "osm-nanjing-giangyen-seafood-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Giangyen Seafood Restaurant",
+        "en": "Giangyen Seafood Restaurant",
+        "zh": "江宴海鲜餐厅"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 4 km au sud-ouest du centre de Nankin.",
+        "en": "Seafood restaurant, 4 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约4公里处的海鲜餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0249537,
+        "lng": 118.7790534
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/7658329085",
+        "url": "https://www.openstreetmap.org/node/7658329085",
+        "cuisine": "fish;chinese;local",
+        "address": "1 升州路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-aping-niuza",
+      "source": "generated",
+      "title": {
+        "fr": "Āpíng Niúzá",
+        "en": "Āpíng Niúzá",
+        "zh": "阿平牛杂"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Cantonese restaurant, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的粤菜馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0425605,
+        "lng": 118.7795181
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13894099581",
+        "url": "https://www.openstreetmap.org/node/13894099581",
+        "cuisine": "cantonese;chinese",
+        "address": "1-A-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-yu-ben-yu",
+      "source": "generated",
+      "title": {
+        "fr": "Yú Běn Yú",
+        "en": "Yú Běn Yú",
+        "zh": "鱼本鱼"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Seafood restaurant, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的海鲜餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0424173,
+        "lng": 118.7795069
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13894099597",
+        "url": "https://www.openstreetmap.org/node/13894099597",
+        "cuisine": "japanese;seafood",
+        "address": "1-A-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-baozai-huang-lawei-baozai-fan",
+      "source": "generated",
+      "title": {
+        "fr": "Bāozǎi Huáng Làwèi Bāozǎi Fàn",
+        "en": "Bāozǎi Huáng Làwèi Bāozǎi Fàn",
+        "zh": "煲仔皇腊味煲仔饭"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Cantonese restaurant, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的粤菜馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0423091,
+        "lng": 118.7795653
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13895949873",
+        "url": "https://www.openstreetmap.org/node/13895949873",
+        "cuisine": "cantonese;chinese",
+        "address": "1-A-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-the-boots",
+      "source": "generated",
+      "title": {
+        "fr": "The Boots",
+        "en": "The Boots",
+        "zh": "The Boots 泥靴"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Restaurant, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0430155,
+        "lng": 118.7770545
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13891562066",
+        "url": "https://www.openstreetmap.org/node/13891562066",
+        "cuisine": "american;western",
+        "hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-21:30; Su 11:00-21:00",
+        "address": "29号金陵中环西区B1层A-B1-33 王府大街"
+      }
+    },
+    {
+      "slug": "osm-nanjing-jlc-market",
+      "source": "generated",
+      "title": {
+        "fr": "JLC Market",
+        "en": "JLC Market",
+        "zh": "金陵中环市集"
+      },
+      "summary": {
+        "fr": "Marché à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Market, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的市场。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0429822,
+        "lng": 118.7763895
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13898941203",
+        "url": "https://www.openstreetmap.org/node/13898941203",
+        "website": "https://www.hongkongland.com",
+        "address": "金陵中环西区外广场"
+      }
+    },
+    {
+      "slug": "osm-nanjing-inagiku",
+      "source": "generated",
+      "title": {
+        "fr": "Inagiku",
+        "en": "Inagiku",
+        "zh": "稲菊"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Restaurant, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0413054,
+        "lng": 118.7755823
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/1553458949",
+        "url": "https://www.openstreetmap.org/node/1553458949",
+        "cuisine": "japanese"
+      }
+    },
+    {
+      "slug": "osm-nanjing-old-uncle-s",
+      "source": "generated",
+      "title": {
+        "fr": "Old Uncle's",
+        "en": "Old Uncle's",
+        "zh": "老娘舅"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au sud du centre de Nankin.",
+        "en": "Restaurant, 5 km south of central Nanjing.",
+        "zh": "位于南京市中心南约5公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0164406,
+        "lng": 118.7892932
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13208034366",
+        "url": "https://www.openstreetmap.org/node/13208034366",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-nanjing-mi-spice",
+      "source": "generated",
+      "title": {
+        "fr": "Mi Spice",
+        "en": "Mi Spice",
+        "zh": "米辣"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au sud du centre de Nankin.",
+        "en": "Restaurant, 5 km south of central Nanjing.",
+        "zh": "位于南京市中心南约5公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.012963,
+        "lng": 118.7818647
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "way/1052394345",
+        "url": "https://www.openstreetmap.org/way/1052394345",
+        "cuisine": "asian"
+      }
+    },
+    {
+      "slug": "osm-nanjing-not-expensive-guizhou-village-cuisine",
+      "source": "generated",
+      "title": {
+        "fr": "Not Expensive Guizhou Village Cuisine",
+        "en": "Not Expensive Guizhou Village Cuisine",
+        "zh": "不贵贵州村里菜"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au nord-ouest du centre de Nankin.",
+        "en": "Restaurant, 3 km northwest of central Nanjing.",
+        "zh": "位于南京市中心西北约3公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0689932,
+        "lng": 118.7723687
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14442701401",
+        "url": "https://www.openstreetmap.org/node/14442701401",
+        "address": "湖北路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-mannai-rougui-chufang",
+      "source": "generated",
+      "title": {
+        "fr": "Mànnài Ròuguì Chúfáng",
+        "en": "Mànnài Ròuguì Chúfáng",
+        "zh": "曼奈肉桂厨房"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Restaurant, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0425314,
+        "lng": 118.7796942
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13898280218",
+        "url": "https://www.openstreetmap.org/node/13898280218",
+        "cuisine": "chinese",
+        "address": "1-A-B1 中山南路"
+      }
+    },
+    {
+      "slug": "osm-nanjing-jinzhou-barbeque",
+      "source": "generated",
+      "title": {
+        "fr": "Jinzhou Barbeque",
+        "en": "Jinzhou Barbeque",
+        "zh": "锦州烧烤"
+      },
+      "summary": {
+        "fr": "Grillades à 3 km à l'ouest du centre de Nankin.",
+        "en": "Barbecue, 3 km west of central Nanjing.",
+        "zh": "位于南京市中心西约3公里处的烧烤店。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0637076,
+        "lng": 118.7688651
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14447817001",
+        "url": "https://www.openstreetmap.org/node/14447817001"
+      }
+    },
+    {
+      "slug": "osm-nanjing-chaos-chimney",
+      "source": "generated",
+      "title": {
+        "fr": "Chaos Chimney",
+        "en": "Chaos Chimney",
+        "zh": "烟囱卷冰淇淋"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud-ouest du centre de Nankin.",
+        "en": "Café, 3 km southwest of central Nanjing.",
+        "zh": "位于南京市中心西南约3公里处的咖啡馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0428725,
+        "lng": 118.7769419
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13891562195",
+        "url": "https://www.openstreetmap.org/node/13891562195",
+        "hours": "Mo-Su 10:00-22:00",
+        "address": "29号金陵中环西区B1层 王府大街"
+      }
+    },
+    {
+      "slug": "osm-nanjing-borders-corner",
+      "source": "generated",
+      "title": {
+        "fr": "Borders Corner",
+        "en": "Borders Corner",
+        "zh": "边界咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km à l'ouest du centre de Nankin.",
+        "en": "Café, 3 km west of central Nanjing.",
+        "zh": "位于南京市中心西约3公里处的咖啡馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0636779,
+        "lng": 118.7683127
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14454867501",
+        "url": "https://www.openstreetmap.org/node/14454867501",
+        "address": "23号 西桥"
+      }
+    },
+    {
+      "slug": "osm-nanjing-atm-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "atm coffee",
+        "en": "atm coffee",
+        "zh": "此刻咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km à l'ouest du centre de Nankin.",
+        "en": "Café, 3 km west of central Nanjing.",
+        "zh": "位于南京市中心西约3公里处的咖啡馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0641739,
+        "lng": 118.7676354
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/14454867001",
+        "url": "https://www.openstreetmap.org/node/14454867001",
+        "address": "西桥"
+      }
+    },
+    {
+      "slug": "osm-nanjing-tree-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Tree Coffee",
+        "en": "Tree Coffee",
+        "zh": "树咖啡"
+      },
+      "summary": {
+        "fr": "Café à 5 km au sud du centre de Nankin.",
+        "en": "Café, 5 km south of central Nanjing.",
+        "zh": "位于南京市中心南约5公里处的咖啡馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0131327,
+        "lng": 118.7832846
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/8780191771",
+        "url": "https://www.openstreetmap.org/node/8780191771",
+        "address": "58 中营"
+      }
+    },
+    {
+      "slug": "osm-nanjing-partyktv",
+      "source": "generated",
+      "title": {
+        "fr": "PartyKTV",
+        "en": "PartyKTV",
+        "zh": "Party时代KTV"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au sud du centre de Nankin.",
+        "en": "Bar, 2 km south of central Nanjing.",
+        "zh": "位于南京市中心南约2公里处的酒吧。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0428326,
+        "lng": 118.7887204
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/1492963343",
+        "url": "https://www.openstreetmap.org/node/1492963343"
+      }
+    },
+    {
+      "slug": "osm-nanjing-blue-gulf-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Blue Gulf Coffee",
+        "en": "Blue Gulf Coffee",
+        "zh": "蓝湾咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km à l'ouest du centre de Nankin.",
+        "en": "Café, 3 km west of central Nanjing.",
+        "zh": "位于南京市中心西约3公里处的咖啡馆。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0527802,
+        "lng": 118.7711087
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/1604425696",
+        "url": "https://www.openstreetmap.org/node/1604425696"
+      }
+    },
+    {
+      "slug": "osm-nanjing-huanbei-market",
+      "source": "generated",
+      "title": {
+        "fr": "Huanbei Market",
+        "en": "Huanbei Market",
+        "zh": "环北市场"
+      },
+      "summary": {
+        "fr": "Marché à 4 km au sud du centre de Nankin.",
+        "en": "Market, 4 km south of central Nanjing.",
+        "zh": "位于南京市中心南约4公里处的市场。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0282881,
+        "lng": 118.7934995
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/162316075",
+        "url": "https://www.openstreetmap.org/way/162316075"
+      }
+    },
+    {
+      "slug": "osm-nanjing-mytown",
+      "source": "generated",
+      "title": {
+        "fr": "Mytown",
+        "en": "Mytown",
+        "zh": "麦田小酒馆"
+      },
+      "summary": {
+        "fr": "Bar à 5 km au sud du centre de Nankin.",
+        "en": "Bar, 5 km south of central Nanjing.",
+        "zh": "位于南京市中心南约5公里处的酒吧。"
+      },
+      "citySlug": "nanjing",
+      "district": {
+        "fr": "Nankin",
+        "en": "Nanjing",
+        "zh": "南京"
+      },
+      "coordinates": {
+        "lat": 32.0130507,
+        "lng": 118.7822678
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8771995696",
+        "url": "https://www.openstreetmap.org/node/8771995696"
+      }
+    }
+  ]
+}

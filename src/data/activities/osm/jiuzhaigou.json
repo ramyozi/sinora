@@ -1,0 +1,131 @@
+{
+  "added": [
+    {
+      "slug": "osm-jiuzhaigou-chongqing-small-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Chongqing Small Noodles",
+        "en": "Chongqing Small Noodles",
+        "zh": "重庆小面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km au nord-ouest du centre de Jiuzhaigou.",
+        "en": "Noodle shop, 2 km northwest of central Jiuzhaigou.",
+        "zh": "位于九寨沟市中心西北约2公里处的面馆。"
+      },
+      "citySlug": "jiuzhaigou",
+      "district": {
+        "fr": "Jiuzhaigou",
+        "en": "Jiuzhaigou",
+        "zh": "九寨沟"
+      },
+      "coordinates": {
+        "lat": 33.2740292,
+        "lng": 103.9016408
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4488272590",
+        "url": "https://www.openstreetmap.org/node/4488272590",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-jiuzhaigou-tibetan-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Tibetan Restaurant",
+        "en": "Tibetan Restaurant",
+        "zh": "西藏饭店"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au nord-ouest du centre de Jiuzhaigou.",
+        "en": "Restaurant, 2 km northwest of central Jiuzhaigou.",
+        "zh": "位于九寨沟市中心西北约2公里处的餐厅。"
+      },
+      "citySlug": "jiuzhaigou",
+      "district": {
+        "fr": "Jiuzhaigou",
+        "en": "Jiuzhaigou",
+        "zh": "九寨沟"
+      },
+      "coordinates": {
+        "lat": 33.2743084,
+        "lng": 103.9020986
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4488272589",
+        "url": "https://www.openstreetmap.org/node/4488272589"
+      }
+    }
+  ]
+}

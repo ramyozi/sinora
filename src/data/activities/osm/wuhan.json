@@ -1,0 +1,1029 @@
+{
+  "added": [
+    {
+      "slug": "osm-wuhan-teahouse",
+      "source": "generated",
+      "title": {
+        "fr": "Teahouse",
+        "en": "Teahouse",
+        "zh": "春雪吃茶屋"
+      },
+      "summary": {
+        "fr": "Café à 2 km à l'ouest du centre de Wuhan.",
+        "en": "Café, 2 km west of central Wuhan.",
+        "zh": "位于武汉市中心西约2公里处的咖啡馆。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.590523,
+        "lng": 114.2884827
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/14255176161",
+        "url": "https://www.openstreetmap.org/node/14255176161",
+        "cuisine": "coffee_shop",
+        "hours": "Tu-Su 10:30-21:00",
+        "address": "30号附6 交易街"
+      }
+    },
+    {
+      "slug": "osm-wuhan-yangyang-fresh-beef-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "YangYang Fresh Beef Noodles",
+        "en": "YangYang Fresh Beef Noodles",
+        "zh": "阳阳生烫牛肉面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km au nord-ouest du centre de Wuhan.",
+        "en": "Noodle shop, 2 km northwest of central Wuhan.",
+        "zh": "位于武汉市中心西北约2公里处的面馆。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.6010649,
+        "lng": 114.2927757
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/11813493487",
+        "url": "https://www.openstreetmap.org/node/11813493487",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-wuhan-tori-spice-kitchen",
+      "source": "generated",
+      "title": {
+        "fr": "tori spice kitchen",
+        "en": "tori spice kitchen",
+        "zh": "脱力香料厨房"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Wuhan.",
+        "en": "Restaurant, in central Wuhan.",
+        "zh": "位于武汉市中心的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5921064,
+        "lng": 114.2926574
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/11817582669",
+        "url": "https://www.openstreetmap.org/node/11817582669",
+        "hours": "We-Su 09:00-18:00",
+        "address": "25 黄兴路"
+      }
+    },
+    {
+      "slug": "osm-wuhan-clay-indian-pakistani-punjabi-dhaba",
+      "source": "generated",
+      "title": {
+        "fr": "Clay Indian Pakistani Punjabi Dhaba",
+        "en": "Clay Indian Pakistani Punjabi Dhaba",
+        "zh": "红土CLAY新派印度餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'ouest du centre de Wuhan.",
+        "en": "Restaurant, 4 km west of central Wuhan.",
+        "zh": "位于武汉市中心西约4公里处的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.59145,
+        "lng": 114.258646
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13264945301",
+        "url": "https://www.openstreetmap.org/node/13264945301",
+        "cuisine": "indian"
+      }
+    },
+    {
+      "slug": "osm-wuhan-siping-niuza",
+      "source": "generated",
+      "title": {
+        "fr": "Sìpíng Niúzá",
+        "en": "Sìpíng Niúzá",
+        "zh": "四平牛杂"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Wuhan.",
+        "en": "Restaurant, in central Wuhan.",
+        "zh": "位于武汉市中心的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5976226,
+        "lng": 114.2983007
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4728230919",
+        "url": "https://www.openstreetmap.org/node/4728230919",
+        "website": "https://youtu.be/Wza_nSeLH9M?t=8m39s"
+      }
+    },
+    {
+      "slug": "osm-wuhan-daily-coffeee",
+      "source": "generated",
+      "title": {
+        "fr": "Daily Coffeee",
+        "en": "Daily Coffeee",
+        "zh": "每日咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au nord-ouest du centre de Wuhan.",
+        "en": "Café, 3 km northwest of central Wuhan.",
+        "zh": "位于武汉市中心西北约3公里处的咖啡馆。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.6044617,
+        "lng": 114.2803686
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/11832487280",
+        "url": "https://www.openstreetmap.org/node/11832487280",
+        "cuisine": "coffee_shop"
+      }
+    },
+    {
+      "slug": "osm-wuhan-reganmian",
+      "source": "generated",
+      "title": {
+        "fr": "Reganmian",
+        "en": "Reganmian",
+        "zh": "天天红油赵师傅热干面"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au sud du centre de Wuhan.",
+        "en": "Restaurant, 5 km south of central Wuhan.",
+        "zh": "位于武汉市中心南约5公里处的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5504911,
+        "lng": 114.300686
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4728230917",
+        "url": "https://www.openstreetmap.org/node/4728230917",
+        "website": "https://youtube.com/watch?v=Wza_nSeLH9M"
+      }
+    },
+    {
+      "slug": "osm-wuhan-number-73-east-lake",
+      "source": "generated",
+      "title": {
+        "fr": "Number 73 East Lake",
+        "en": "Number 73 East Lake",
+        "zh": "东湖73号"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au sud-est du centre de Wuhan.",
+        "en": "Restaurant, 6 km southeast of central Wuhan.",
+        "zh": "位于武汉市中心东南约6公里处的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5652583,
+        "lng": 114.3639288
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/11707542028",
+        "url": "https://www.openstreetmap.org/node/11707542028",
+        "hours": "Mo-Su 09:30-23:00"
+      }
+    },
+    {
+      "slug": "osm-wuhan-whu1893-express",
+      "source": "generated",
+      "title": {
+        "fr": "WHU1893 express",
+        "en": "WHU1893 express",
+        "zh": "珞珈数咖"
+      },
+      "summary": {
+        "fr": "Café à 8 km au sud-est du centre de Wuhan.",
+        "en": "Café, 8 km southeast of central Wuhan.",
+        "zh": "位于武汉市中心东南约8公里处的咖啡馆。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5370594,
+        "lng": 114.3519534
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13746460381",
+        "url": "https://www.openstreetmap.org/node/13746460381",
+        "hours": "Mo-Su 08:00-19:00"
+      }
+    },
+    {
+      "slug": "osm-wuhan-holllcafe",
+      "source": "generated",
+      "title": {
+        "fr": "HOLLLCAFE",
+        "en": "HOLLLCAFE",
+        "zh": "湖山"
+      },
+      "summary": {
+        "fr": "Café à 8 km au sud-est du centre de Wuhan.",
+        "en": "Café, 8 km southeast of central Wuhan.",
+        "zh": "位于武汉市中心东南约8公里处的咖啡馆。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.544355,
+        "lng": 114.3680248
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13621559699",
+        "url": "https://www.openstreetmap.org/node/13621559699",
+        "hours": "Mo-Su 08:30-21:30"
+      }
+    },
+    {
+      "slug": "osm-wuhan-guai-wei-yiyuan-lu-shaobing",
+      "source": "generated",
+      "title": {
+        "fr": "Guài Wèi Yīyuán Lù Shāobǐng",
+        "en": "Guài Wèi Yīyuán Lù Shāobǐng",
+        "zh": "怪味一元路烧饼"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Wuhan.",
+        "en": "Restaurant, in central Wuhan.",
+        "zh": "位于武汉市中心的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5955069,
+        "lng": 114.2973454
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4728230918",
+        "url": "https://www.openstreetmap.org/node/4728230918",
+        "website": "https://youtu.be/Wza_nSeLH9M?t=7m6s"
+      }
+    },
+    {
+      "slug": "osm-wuhan-magic-mushroom-cinnamon-bao",
+      "source": "generated",
+      "title": {
+        "fr": "MAGIC mushroom cinnamon bao",
+        "en": "MAGIC mushroom cinnamon bao",
+        "zh": "毛氏气泡包"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Wuhan.",
+        "en": "Restaurant, in central Wuhan.",
+        "zh": "位于武汉市中心的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.6058801,
+        "lng": 114.3023013
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4728230916",
+        "url": "https://www.openstreetmap.org/node/4728230916",
+        "website": "https://youtu.be/Wza_nSeLH9M?t=4m11s"
+      }
+    },
+    {
+      "slug": "osm-wuhan-love-pizza-napoletana",
+      "source": "generated",
+      "title": {
+        "fr": "Love.Pizza Napoletana",
+        "en": "Love.Pizza Napoletana",
+        "zh": "爱·那不勒斯披萨"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'ouest du centre de Wuhan.",
+        "en": "Restaurant, 4 km west of central Wuhan.",
+        "zh": "位于武汉市中心西约4公里处的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5951885,
+        "lng": 114.264995
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/11827253514",
+        "url": "https://www.openstreetmap.org/node/11827253514",
+        "cuisine": "pizza",
+        "hours": "Mo-Su 11:30-20:00"
+      }
+    },
+    {
+      "slug": "osm-wuhan-four-seasons-love-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Four Seasons Love Restaurant",
+        "en": "Four Seasons Love Restaurant",
+        "zh": "四季恋餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'ouest du centre de Wuhan.",
+        "en": "Restaurant, 4 km west of central Wuhan.",
+        "zh": "位于武汉市中心西约4公里处的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5989626,
+        "lng": 114.2676392
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/2290383100",
+        "url": "https://www.openstreetmap.org/node/2290383100"
+      }
+    },
+    {
+      "slug": "osm-wuhan-south-china-fruit-wholesale-market",
+      "source": "generated",
+      "title": {
+        "fr": "South China Fruit Wholesale Market",
+        "en": "South China Fruit Wholesale Market",
+        "zh": "华南水果批发市场"
+      },
+      "summary": {
+        "fr": "Marché à 6 km au nord-ouest du centre de Wuhan.",
+        "en": "Market, 6 km northwest of central Wuhan.",
+        "zh": "位于武汉市中心西北约6公里处的市场。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.6245467,
+        "lng": 114.2537784
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/378853165",
+        "url": "https://www.openstreetmap.org/way/378853165"
+      }
+    },
+    {
+      "slug": "osm-wuhan-yu-shenxiang-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Yu ShenXiang Restaurant",
+        "en": "Yu ShenXiang Restaurant",
+        "zh": "玉生香餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km au sud du centre de Wuhan.",
+        "en": "Restaurant, 7 km south of central Wuhan.",
+        "zh": "位于武汉市中心南约7公里处的餐厅。"
+      },
+      "citySlug": "wuhan",
+      "district": {
+        "fr": "Wuhan",
+        "en": "Wuhan",
+        "zh": "武汉"
+      },
+      "coordinates": {
+        "lat": 30.5342536,
+        "lng": 114.3297778
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/702411696",
+        "url": "https://www.openstreetmap.org/way/702411696"
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "added": [
+    {
+      "slug": "osm-jinan-lao-chuan-cun",
+      "source": "generated",
+      "title": {
+        "fr": "Lao Chuan Cun",
+        "en": "Lao Chuan Cun",
+        "zh": "老传村"
+      },
+      "summary": {
+        "fr": "Restaurant sichuanais à 7 km à l'ouest du centre de Jinan.",
+        "en": "Sichuan restaurant, 7 km west of central Jinan.",
+        "zh": "位于济南市中心西约7公里处的川菜馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.668477,
+        "lng": 117.050442
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant sichuanais",
+        "en": "Sichuan restaurant",
+        "zh": "川菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/499237577",
+        "url": "https://www.openstreetmap.org/node/499237577",
+        "cuisine": "sichuan"
+      }
+    },
+    {
+      "slug": "osm-jinan-bollywood-taco",
+      "source": "generated",
+      "title": {
+        "fr": "Bollywood Taco",
+        "en": "Bollywood Taco",
+        "zh": "宝来坞印度餐厅 BOLLYWOOD"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km à l'ouest du centre de Jinan.",
+        "en": "Restaurant, 7 km west of central Jinan.",
+        "zh": "位于济南市中心西约7公里处的餐厅。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6523212,
+        "lng": 117.0452757
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/7082295685",
+        "url": "https://www.openstreetmap.org/node/7082295685",
+        "cuisine": "mexican;indian",
+        "hours": "Mo-Su 11:30-10:00",
+        "website": "https://www.facebook.com/Bollywood-Taco-Restaurant-104247924310668/",
+        "address": "21 羊头峪东沟街"
+      }
+    },
+    {
+      "slug": "osm-jinan-niupitang-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Niupitang Bar",
+        "en": "Niupitang Bar",
+        "zh": "牛啤糖"
+      },
+      "summary": {
+        "fr": "Bar à 9 km à l'ouest du centre de Jinan.",
+        "en": "Bar, 9 km west of central Jinan.",
+        "zh": "位于济南市中心西约9公里处的酒吧。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6720859,
+        "lng": 117.0226569
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4563002790",
+        "url": "https://www.openstreetmap.org/node/4563002790",
+        "cuisine": "steak_house;pizza;seafood;barbecue;friture",
+        "address": "2 县西巷"
+      }
+    },
+    {
+      "slug": "osm-jinan-banana-leaf",
+      "source": "generated",
+      "title": {
+        "fr": "Banana Leaf",
+        "en": "Banana Leaf",
+        "zh": "泰蕉叶"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km à l'ouest du centre de Jinan.",
+        "en": "Restaurant, 8 km west of central Jinan.",
+        "zh": "位于济南市中心西约8公里处的餐厅。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6614809,
+        "lng": 117.0310909
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/472695026",
+        "url": "https://www.openstreetmap.org/node/472695026",
+        "cuisine": "thai"
+      }
+    }
+  ]
+}

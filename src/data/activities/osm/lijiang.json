@@ -1,0 +1,1987 @@
+{
+  "added": [
+    {
+      "slug": "osm-lijiang-lucky-vegetarian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Lucky Vegetarian Restaurant",
+        "en": "Lucky Vegetarian Restaurant",
+        "zh": "吉祥素食餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien en plein centre de Lijiang.",
+        "en": "Vegetarian restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的素食餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8694548,
+        "lng": 100.2235751
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/11304291669",
+        "url": "https://www.openstreetmap.org/node/11304291669",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:30-13:30, 17:30-20:00",
+        "address": "金凯街"
+      }
+    },
+    {
+      "slug": "osm-lijiang-xiaoguoba-naxi-cuisine-dian-chu-xiao-guo-ba-naxi-food",
+      "source": "generated",
+      "title": {
+        "fr": "Xiaoguoba Naxi Cuisine;Dian Chu Xiao Guo ba (Naxi Food)",
+        "en": "Xiaoguoba Naxi Cuisine;Dian Chu Xiao Guo ba (Naxi Food)",
+        "zh": "滇厨餐厅·小锅巴纳西美食"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8754896,
+        "lng": 100.236974
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/5636879921",
+        "url": "https://www.openstreetmap.org/node/5636879921",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 10:30-15:00, 17:00-22:30",
+        "address": "五一街"
+      }
+    },
+    {
+      "slug": "osm-lijiang-dafugui-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Dafugui Café",
+        "en": "Dafugui Café",
+        "zh": "大富贵咖啡馆"
+      },
+      "summary": {
+        "fr": "Café à 2 km à l'est du centre de Lijiang.",
+        "en": "Café, 2 km east of central Lijiang.",
+        "zh": "位于丽江市中心东约2公里处的咖啡馆。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8770532,
+        "lng": 100.2402009
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/8258940818",
+        "url": "https://www.openstreetmap.org/node/8258940818",
+        "cuisine": "cake;coffee_shop",
+        "hours": "Mo-Su 09:00-20:00"
+      }
+    },
+    {
+      "slug": "osm-lijiang-zhazha-rice-noodles-gucheng-branch",
+      "source": "generated",
+      "title": {
+        "fr": "Zhazha Rice Noodles (Gucheng Branch)",
+        "en": "Zhazha Rice Noodles (Gucheng Branch)",
+        "zh": "渣渣米线"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles en plein centre de Lijiang.",
+        "en": "Noodle shop, in central Lijiang.",
+        "zh": "位于丽江市中心的面馆。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8713997,
+        "lng": 100.2328975
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13745832701",
+        "url": "https://www.openstreetmap.org/node/13745832701",
+        "hours": "Mo-Su 08:00-01:00",
+        "address": "75 忠义巷"
+      }
+    },
+    {
+      "slug": "osm-lijiang-yunyao-stone-pot-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Yunyao Stone Pot Restaurant",
+        "en": "Yunyao Stone Pot Restaurant",
+        "zh": "云肴石锅餐厅"
+      },
+      "summary": {
+        "fr": "Grillades en plein centre de Lijiang.",
+        "en": "Barbecue, in central Lijiang.",
+        "zh": "位于丽江市中心的烧烤店。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8723423,
+        "lng": 100.233935
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/9188757757",
+        "url": "https://www.openstreetmap.org/node/9188757757",
+        "cuisine": "barbecue;hotpot"
+      }
+    },
+    {
+      "slug": "osm-lijiang-shiqiao-food-court",
+      "source": "generated",
+      "title": {
+        "fr": "Shiqiao Food Court",
+        "en": "Shiqiao Food Court",
+        "zh": "大石桥美食城"
+      },
+      "summary": {
+        "fr": "Grillades en plein centre de Lijiang.",
+        "en": "Barbecue, in central Lijiang.",
+        "zh": "位于丽江市中心的烧烤店。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8757062,
+        "lng": 100.2339778
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/1514144411",
+        "url": "https://www.openstreetmap.org/node/1514144411",
+        "cuisine": "barbecue"
+      }
+    },
+    {
+      "slug": "osm-lijiang-muwang-yanyu-hot-pot-yinyu-branch",
+      "source": "generated",
+      "title": {
+        "fr": "Muwang Yanyu Hot Pot (Yinyu Branch)",
+        "en": "Muwang Yanyu Hot Pot (Yinyu Branch)",
+        "zh": "木王宴语"
+      },
+      "summary": {
+        "fr": "Fondue chinoise en plein centre de Lijiang.",
+        "en": "Hot pot restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的火锅店。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8751426,
+        "lng": 100.2363793
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13740147101",
+        "url": "https://www.openstreetmap.org/node/13740147101",
+        "hours": "Mo-Su 10:30-22:00",
+        "address": "16 饮玉巷"
+      }
+    },
+    {
+      "slug": "osm-lijiang-auntie-s-boiled-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Auntie‘s Boiled Dumplings",
+        "en": "Auntie‘s Boiled Dumplings",
+        "zh": "大妈水饺"
+      },
+      "summary": {
+        "fr": "Raviolis chinois en plein centre de Lijiang.",
+        "en": "Dumpling house, in central Lijiang.",
+        "zh": "位于丽江市中心的饺子馆。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8744415,
+        "lng": 100.2371208
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/5739272825",
+        "url": "https://www.openstreetmap.org/node/5739272825",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-lijiang-the-prince-of-yunnan",
+      "source": "generated",
+      "title": {
+        "fr": "The Prince of Yunnan",
+        "en": "The Prince of Yunnan",
+        "zh": "滇西王子"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8727346,
+        "lng": 100.2392432
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13740140501",
+        "url": "https://www.openstreetmap.org/node/13740140501",
+        "hours": "Mo-Su 11:00-22:30",
+        "address": "31 七一街"
+      }
+    },
+    {
+      "slug": "osm-lijiang-ama-lapaigu-south-gate-old-store",
+      "source": "generated",
+      "title": {
+        "fr": "Ama Lapaigu (South Gate Old Store)",
+        "en": "Ama Lapaigu (South Gate Old Store)",
+        "zh": "阿妈腊排骨"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km à l'est du centre de Lijiang.",
+        "en": "Restaurant, 2 km east of central Lijiang.",
+        "zh": "位于丽江市中心东约2公里处的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8696608,
+        "lng": 100.2422698
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/11068664126",
+        "url": "https://www.openstreetmap.org/node/11068664126",
+        "hours": "Mo-Su 11:00-22:30",
+        "address": "163 祥和路"
+      }
+    },
+    {
+      "slug": "osm-lijiang-curry-with-rice",
+      "source": "generated",
+      "title": {
+        "fr": "Curry with Rice",
+        "en": "Curry with Rice",
+        "zh": "咖喱咖喱"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8689036,
+        "lng": 100.2311932
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13848893501",
+        "url": "https://www.openstreetmap.org/node/13848893501",
+        "cuisine": "curry"
+      }
+    },
+    {
+      "slug": "osm-lijiang-zhongyi-market",
+      "source": "generated",
+      "title": {
+        "fr": "Zhongyi Market",
+        "en": "Zhongyi Market",
+        "zh": "忠义市场"
+      },
+      "summary": {
+        "fr": "Marché en plein centre de Lijiang.",
+        "en": "Market, in central Lijiang.",
+        "zh": "位于丽江市中心的市场。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.870218,
+        "lng": 100.2343183
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "way/995071791",
+        "url": "https://www.openstreetmap.org/way/995071791",
+        "hours": "Mo-Su 06:00-18:00"
+      }
+    },
+    {
+      "slug": "osm-lijiang-a-gong-maoniurou",
+      "source": "generated",
+      "title": {
+        "fr": "A Gong Maoniurou",
+        "en": "A Gong Maoniurou",
+        "zh": "阿公牦牛肉"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8680655,
+        "lng": 100.2351826
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13413074302",
+        "url": "https://www.openstreetmap.org/node/13413074302",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-lijiang-neighbor-w-s-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Neighbor W‘s Restaurant",
+        "en": "Neighbor W‘s Restaurant",
+        "zh": "隔壁老王"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8750657,
+        "lng": 100.2362897
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/5739272824",
+        "url": "https://www.openstreetmap.org/node/5739272824",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-lijiang-apo-qingla-hot-pot-flagship",
+      "source": "generated",
+      "title": {
+        "fr": "Apo Qingla Hot Pot (Flagship)",
+        "en": "Apo Qingla Hot Pot (Flagship)",
+        "zh": "阿婆情腊"
+      },
+      "summary": {
+        "fr": "Fondue chinoise en plein centre de Lijiang.",
+        "en": "Hot pot restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的火锅店。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8776391,
+        "lng": 100.2356982
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13745820601",
+        "url": "https://www.openstreetmap.org/node/13745820601",
+        "address": "38 五一街兴仁上段"
+      }
+    },
+    {
+      "slug": "osm-lijiang-naxi-princess-yak-milk-tea-sifang-street-branch",
+      "source": "generated",
+      "title": {
+        "fr": "Naxi Princess Yak Milk Tea (Sifang Street Branch)",
+        "en": "Naxi Princess Yak Milk Tea (Sifang Street Branch)",
+        "zh": "纳西公主牦牛"
+      },
+      "summary": {
+        "fr": "Maison de thé en plein centre de Lijiang.",
+        "en": "Teahouse, in central Lijiang.",
+        "zh": "位于丽江市中心的茶馆。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8751704,
+        "lng": 100.2336664
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13745874001",
+        "url": "https://www.openstreetmap.org/node/13745874001",
+        "address": "98 七一街"
+      }
+    },
+    {
+      "slug": "osm-lijiang-a-ma-yi-naxi-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "A Ma Yi Naxi Restaurant",
+        "en": "A Ma Yi Naxi Restaurant",
+        "zh": "阿媽意纳西美食"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8728646,
+        "lng": 100.2400877
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13740119501",
+        "url": "https://www.openstreetmap.org/node/13740119501",
+        "address": "五一街"
+      }
+    },
+    {
+      "slug": "osm-lijiang-lihe-restaurant-longtang-guangchang-branch",
+      "source": "generated",
+      "title": {
+        "fr": "Lihe Restaurant (Longtang Guangchang Branch)",
+        "en": "Lihe Restaurant (Longtang Guangchang Branch)",
+        "zh": "丽鹤饭店"
+      },
+      "summary": {
+        "fr": "Restaurant à 2 km au nord du centre de Lijiang.",
+        "en": "Restaurant, 2 km north of central Lijiang.",
+        "zh": "位于丽江市中心北约2公里处的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8862873,
+        "lng": 100.2311966
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/13745507801",
+        "url": "https://www.openstreetmap.org/node/13745507801",
+        "address": "54 民主路"
+      }
+    },
+    {
+      "slug": "osm-lijiang-brother-homemade-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Brother Homemade Noodles",
+        "en": "Brother Homemade Noodles",
+        "zh": "小哥米线"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 6 km au nord du centre de Lijiang.",
+        "en": "Noodle shop, 6 km north of central Lijiang.",
+        "zh": "位于丽江市中心北约6公里处的面馆。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.9226775,
+        "lng": 100.2050725
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/6919963689",
+        "url": "https://www.openstreetmap.org/node/6919963689"
+      }
+    },
+    {
+      "slug": "osm-lijiang-the-mushroom-king",
+      "source": "generated",
+      "title": {
+        "fr": "The Mushroom King",
+        "en": "The Mushroom King",
+        "zh": "滇菌王"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8702278,
+        "lng": 100.2291486
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/9188820555",
+        "url": "https://www.openstreetmap.org/node/9188820555"
+      }
+    },
+    {
+      "slug": "osm-lijiang-naxi-baba-butter-tea",
+      "source": "generated",
+      "title": {
+        "fr": "Naxi Baba butter tea",
+        "en": "Naxi Baba butter tea",
+        "zh": "纳西粑粑酥油茶馆"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8687171,
+        "lng": 100.2294854
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5237523221",
+        "url": "https://www.openstreetmap.org/node/5237523221"
+      }
+    },
+    {
+      "slug": "osm-lijiang-le-petit-paris-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Le Petit Paris Bar",
+        "en": "Le Petit Paris Bar",
+        "zh": "小吧黎酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Lijiang.",
+        "en": "Bar, in central Lijiang.",
+        "zh": "位于丽江市中心的酒吧。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8762934,
+        "lng": 100.2326015
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4146368701",
+        "url": "https://www.openstreetmap.org/node/4146368701"
+      }
+    },
+    {
+      "slug": "osm-lijiang-amayi-naxi-snacks",
+      "source": "generated",
+      "title": {
+        "fr": "Āmāyì Nàxī Snacks",
+        "en": "Āmāyì Nàxī Snacks",
+        "zh": "阿妈意纳西饮食院"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8760761,
+        "lng": 100.2342241
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5260850123",
+        "url": "https://www.openstreetmap.org/node/5260850123"
+      }
+    },
+    {
+      "slug": "osm-lijiang-n-s-kitchen-travel-advice",
+      "source": "generated",
+      "title": {
+        "fr": "N's kitchen & Travel Advice",
+        "en": "N's kitchen & Travel Advice",
+        "zh": "二楼小厨"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Lijiang.",
+        "en": "Restaurant, in central Lijiang.",
+        "zh": "位于丽江市中心的餐厅。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8774675,
+        "lng": 100.2336887
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/1519351401",
+        "url": "https://www.openstreetmap.org/node/1519351401",
+        "cuisine": "international;travel_Advice;burger;pizza",
+        "address": "Xingyi Street,Jishan Alley"
+      }
+    },
+    {
+      "slug": "osm-lijiang-wish-you-were-here",
+      "source": "generated",
+      "title": {
+        "fr": "Wish you were here",
+        "en": "Wish you were here",
+        "zh": "希望你也在这里"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Lijiang.",
+        "en": "Bar, in central Lijiang.",
+        "zh": "位于丽江市中心的酒吧。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8746921,
+        "lng": 100.2370337
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6369873489",
+        "url": "https://www.openstreetmap.org/node/6369873489"
+      }
+    },
+    {
+      "slug": "osm-lijiang-stone-crows",
+      "source": "generated",
+      "title": {
+        "fr": "Stone Crows",
+        "en": "Stone Crows",
+        "zh": "乌鸦飞了酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Lijiang.",
+        "en": "Bar, in central Lijiang.",
+        "zh": "位于丽江市中心的酒吧。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8761813,
+        "lng": 100.2375046
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4349313291",
+        "url": "https://www.openstreetmap.org/node/4349313291"
+      }
+    },
+    {
+      "slug": "osm-lijiang-story-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Story Bar",
+        "en": "Story Bar",
+        "zh": "故事酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Lijiang.",
+        "en": "Bar, in central Lijiang.",
+        "zh": "位于丽江市中心的酒吧。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.876324,
+        "lng": 100.2380194
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8258995921",
+        "url": "https://www.openstreetmap.org/node/8258995921"
+      }
+    },
+    {
+      "slug": "osm-lijiang-zhaoqing-market",
+      "source": "generated",
+      "title": {
+        "fr": "Zhaoqing Market",
+        "en": "Zhaoqing Market",
+        "zh": "昭庆市场"
+      },
+      "summary": {
+        "fr": "Marché en plein centre de Lijiang.",
+        "en": "Market, in central Lijiang.",
+        "zh": "位于丽江市中心的市场。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8657613,
+        "lng": 100.2373685
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/995090163",
+        "url": "https://www.openstreetmap.org/way/995090163"
+      }
+    },
+    {
+      "slug": "osm-lijiang-night-cat",
+      "source": "generated",
+      "title": {
+        "fr": "Night Cat",
+        "en": "Night Cat",
+        "zh": "夜猫"
+      },
+      "summary": {
+        "fr": "Bar à 2 km à l'est du centre de Lijiang.",
+        "en": "Bar, 2 km east of central Lijiang.",
+        "zh": "位于丽江市中心东约2公里处的酒吧。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.869903,
+        "lng": 100.2404165
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4142593689",
+        "url": "https://www.openstreetmap.org/node/4142593689"
+      }
+    },
+    {
+      "slug": "osm-lijiang-shangji-market",
+      "source": "generated",
+      "title": {
+        "fr": "Shangji Market",
+        "en": "Shangji Market",
+        "zh": "上吉市场"
+      },
+      "summary": {
+        "fr": "Marché à 5 km au sud du centre de Lijiang.",
+        "en": "Market, 5 km south of central Lijiang.",
+        "zh": "位于丽江市中心南约5公里处的市场。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8336617,
+        "lng": 100.2426988
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/995092922",
+        "url": "https://www.openstreetmap.org/way/995092922"
+      }
+    },
+    {
+      "slug": "osm-lijiang-suren",
+      "source": "generated",
+      "title": {
+        "fr": "Suren",
+        "en": "Suren",
+        "zh": "素人"
+      },
+      "summary": {
+        "fr": "Café à 6 km au nord du centre de Lijiang.",
+        "en": "Café, 6 km north of central Lijiang.",
+        "zh": "位于丽江市中心北约6公里处的咖啡馆。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.9257833,
+        "lng": 100.2092019
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/13146610601",
+        "url": "https://www.openstreetmap.org/node/13146610601",
+        "cuisine": "cake;coffee_shop;italian;italian_pizza"
+      }
+    }
+  ]
+}

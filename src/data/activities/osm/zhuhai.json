@@ -1,0 +1,1750 @@
+{
+  "added": [
+    {
+      "slug": "osm-zhuhai-de-feng-delicacy",
+      "source": "generated",
+      "title": {
+        "fr": "De Feng Delicacy",
+        "en": "De Feng Delicacy",
+        "zh": "德丰咖啡美食"
+      },
+      "summary": {
+        "fr": "Café à 9 km au sud-ouest du centre de Zhuhai.",
+        "en": "Café, 9 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约9公里处的咖啡馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1983342,
+        "lng": 113.538246
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/14235522415",
+        "url": "https://www.openstreetmap.org/node/14235522415",
+        "cuisine": "coffee_shop;chinese;noodle;bubble_tea;breakfast;fish;dessert;udon",
+        "hours": "Mo-Su 09:00-20:30",
+        "address": "快艇頭街(米街) Rua dos Faitiões"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-nobel-house-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Nobel House Restaurant",
+        "en": "Nobel House Restaurant",
+        "zh": "陶香居酒家"
+      },
+      "summary": {
+        "fr": "Dim sum à 9 km au sud du centre de Zhuhai.",
+        "en": "Dim sum restaurant, 9 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约9公里处的茶点。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1954948,
+        "lng": 113.5537223
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Dim sum",
+        "en": "Dim sum restaurant",
+        "zh": "茶点"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/12475181401",
+        "url": "https://www.openstreetmap.org/node/12475181401",
+        "cuisine": "chinese;local;dim_sum",
+        "hours": "9:00-15:00,18:00-23:00",
+        "address": "564 高美士街 Rua de Luís Gonzaga Gomes"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-terra-mar",
+      "source": "generated",
+      "title": {
+        "fr": "Terra Mar",
+        "en": "Terra Mar",
+        "zh": "蒂曼南欧餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 9 km au sud du centre de Zhuhai.",
+        "en": "Restaurant, 9 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约9公里处的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1949931,
+        "lng": 113.5557154
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/10682262327",
+        "url": "https://www.openstreetmap.org/node/10682262327",
+        "cuisine": "南歐",
+        "hours": "Tu-Su 12:00-00:00",
+        "website": "https://www.fishermanswharf.com.mo/terra-mar/",
+        "address": "G/F 友誼大馬路 Avenida da Amizade"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-nam-peng-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Nam Peng Cafe",
+        "en": "Nam Peng Cafe",
+        "zh": "南屏雅敘"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 9 km au sud-ouest du centre de Zhuhai.",
+        "en": "Regional cuisine, 9 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约9公里处的地方菜馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1980262,
+        "lng": 113.5378756
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/4230462791",
+        "url": "https://www.openstreetmap.org/node/4230462791",
+        "cuisine": "regional",
+        "hours": "Mo-Su 06:30-18:30",
+        "address": "85-85A地下 十月初五日街 (泗𠵼街) Rua de Cinco de Outubro"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-lok-kei",
+      "source": "generated",
+      "title": {
+        "fr": "Lok Kei",
+        "en": "Lok Kei",
+        "zh": "六记粥面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 9 km au sud-ouest du centre de Zhuhai.",
+        "en": "Noodle shop, 9 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约9公里处的面馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2009802,
+        "lng": 113.5371524
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4298669593",
+        "url": "https://www.openstreetmap.org/node/4298669593",
+        "cuisine": "local;noodles",
+        "address": "1-D 仁慕巷 Travessa da Saudade"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-cafe-de-novo-tomato",
+      "source": "generated",
+      "title": {
+        "fr": "Cafe de Novo Tomato",
+        "en": "Cafe de Novo Tomato",
+        "zh": "番茄屋葡式美食"
+      },
+      "summary": {
+        "fr": "Restaurant à 9 km au sud-ouest du centre de Zhuhai.",
+        "en": "Restaurant, 9 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约9公里处的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1957056,
+        "lng": 113.5425459
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/6926778185",
+        "url": "https://www.openstreetmap.org/node/6926778185",
+        "cuisine": "portuguese",
+        "hours": "Mo-Su 11:30-22:00",
+        "address": "4 連安後巷 Travessa de Don Quixote"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-guang-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Guang Noodles",
+        "en": "Guang Noodles",
+        "zh": "面上有光"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km au sud du centre de Zhuhai.",
+        "en": "Noodle shop, 3 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约3公里处的面馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2440443,
+        "lng": 113.5656072
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/8687603717",
+        "url": "https://www.openstreetmap.org/node/8687603717",
+        "cuisine": "noodle"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-the-irish-clover-bar-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "The Irish Clover Bar & Restaurant",
+        "en": "The Irish Clover Bar & Restaurant",
+        "zh": "爱尔兰四叶草酒吧"
+      },
+      "summary": {
+        "fr": "Café à 5 km au sud du centre de Zhuhai.",
+        "en": "Café, 5 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约5公里处的咖啡馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.230594,
+        "lng": 113.5590985
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/5665462336",
+        "url": "https://www.openstreetmap.org/node/5665462336",
+        "cuisine": "burger;international;irish;sausage;coffee_shop;steak_house;american;pizza;chicken;fish_and_chips;barbecue",
+        "hours": "Su-Th 17:00-01:00; Fr-Sa 17:00-02:30",
+        "website": "https://www.theirishclover.com/",
+        "address": "105 海湾雅苑"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-chuan-baozi",
+      "source": "generated",
+      "title": {
+        "fr": "Chuan Baozi",
+        "en": "Chuan Baozi",
+        "zh": "川包子"
+      },
+      "summary": {
+        "fr": "Restaurant sichuanais à 2 km au sud du centre de Zhuhai.",
+        "en": "Sichuan restaurant, 2 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约2公里处的川菜馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2518397,
+        "lng": 113.5746618
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant sichuanais",
+        "en": "Sichuan restaurant",
+        "zh": "川菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/1749752760",
+        "url": "https://www.openstreetmap.org/node/1749752760",
+        "cuisine": "sichuan"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-chuancheng",
+      "source": "generated",
+      "title": {
+        "fr": "Chuancheng",
+        "en": "Chuancheng",
+        "zh": "川城"
+      },
+      "summary": {
+        "fr": "Restaurant sichuanais à 2 km au sud du centre de Zhuhai.",
+        "en": "Sichuan restaurant, 2 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约2公里处的川菜馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2518274,
+        "lng": 113.574238
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant sichuanais",
+        "en": "Sichuan restaurant",
+        "zh": "川菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/1749752805",
+        "url": "https://www.openstreetmap.org/node/1749752805",
+        "cuisine": "sichuan"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-hunanren",
+      "source": "generated",
+      "title": {
+        "fr": "Hunanren",
+        "en": "Hunanren",
+        "zh": "湖南人"
+      },
+      "summary": {
+        "fr": "Restaurant du Hunan à 2 km au sud du centre de Zhuhai.",
+        "en": "Hunan restaurant, 2 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约2公里处的湘菜馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.251593,
+        "lng": 113.5743122
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant du Hunan",
+        "en": "Hunan restaurant",
+        "zh": "湘菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/1748636382",
+        "url": "https://www.openstreetmap.org/node/1748636382",
+        "cuisine": "hunan"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-cart-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Cart Noodles",
+        "en": "Cart Noodles",
+        "zh": "車仔記"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 8 km au sud du centre de Zhuhai.",
+        "en": "Noodle shop, 8 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约8公里处的面馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2069229,
+        "lng": 113.5500229
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4818508468",
+        "url": "https://www.openstreetmap.org/node/4818508468",
+        "hours": "Mo-Su 10:30-22:00",
+        "address": "黑沙環馬路 Estrada da Areia Preta"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-sushimitei-japanese-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Sushimitei Japanese Restaurant",
+        "en": "Sushimitei Japanese Restaurant",
+        "zh": "鮨味亭日本創作料理"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre de Zhuhai.",
+        "en": "Restaurant, 8 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2016992,
+        "lng": 113.5524522
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5255642615",
+        "url": "https://www.openstreetmap.org/node/5255642615",
+        "cuisine": "japanese",
+        "address": "81 鮑思高圓形地 Rotunda de S. João Bosco"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-gem-kitchen",
+      "source": "generated",
+      "title": {
+        "fr": "GEM Kitchen",
+        "en": "GEM Kitchen",
+        "zh": "珍厨中菜厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre de Zhuhai.",
+        "en": "Restaurant, 8 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1970642,
+        "lng": 113.5555175
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/3100104708",
+        "url": "https://www.openstreetmap.org/node/3100104708",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-15:00,18:00-23:00"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-lai-kei-sorvetes",
+      "source": "generated",
+      "title": {
+        "fr": "Lai Kei Sorvetes",
+        "en": "Lai Kei Sorvetes",
+        "zh": "禮記雪糕"
+      },
+      "summary": {
+        "fr": "Café à 9 km au sud du centre de Zhuhai.",
+        "en": "Café, 9 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约9公里处的咖啡馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1962828,
+        "lng": 113.5453437
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4394221994",
+        "url": "https://www.openstreetmap.org/node/4394221994",
+        "cuisine": "ice_cream",
+        "website": "https://laikei-icecream.com/"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-spicy-hot-soup-and-rice-noodles-roll",
+      "source": "generated",
+      "title": {
+        "fr": "Spicy Hot Soup and Rice Noodles Roll",
+        "en": "Spicy Hot Soup and Rice Noodles Roll",
+        "zh": "胡辣汤和肠粉"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 5 km au sud-ouest du centre de Zhuhai.",
+        "en": "Noodle shop, 5 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约5公里处的面馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2425349,
+        "lng": 113.5416283
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/6467380985",
+        "url": "https://www.openstreetmap.org/node/6467380985",
+        "cuisine": "breakfast"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-red-market",
+      "source": "generated",
+      "title": {
+        "fr": "Red Market",
+        "en": "Red Market",
+        "zh": "紅街市"
+      },
+      "summary": {
+        "fr": "Marché à 8 km au sud-ouest du centre de Zhuhai.",
+        "en": "Market, 8 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约8公里处的市场。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2053985,
+        "lng": 113.5448003
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "way/306158878",
+        "url": "https://www.openstreetmap.org/way/306158878",
+        "hours": "07:30-19:30",
+        "address": "1-5 罅些喇提督市東街 Rua Leste do Mercado Almirante Lacerda"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-kong-yifan-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Kong Yifan dumplings",
+        "en": "Kong Yifan dumplings",
+        "zh": "孔一凡饺子（南 湾 国际 店)"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 8 km au sud-ouest du centre de Zhuhai.",
+        "en": "Dumpling house, 8 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约8公里处的饺子馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2257574,
+        "lng": 113.5141145
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/7888570185",
+        "url": "https://www.openstreetmap.org/node/7888570185",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-vitasoy",
+      "source": "generated",
+      "title": {
+        "fr": "Vitasoy",
+        "en": "Vitasoy",
+        "zh": "玫瑰咖啡室"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre de Zhuhai.",
+        "en": "Restaurant, 8 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1999421,
+        "lng": 113.5494623
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4235366295",
+        "url": "https://www.openstreetmap.org/node/4235366295",
+        "hours": "Mo-Su 07:00-18:00",
+        "address": "23 士多鳥拜斯大馬路 Avenida de Sidónio Pais"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-jackpot-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Jackpot Noodles",
+        "en": "Jackpot Noodles",
+        "zh": "发财粥面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 8 km au sud du centre de Zhuhai.",
+        "en": "Noodle shop, 8 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约8公里处的面馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1966781,
+        "lng": 113.5557637
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/3100104710",
+        "url": "https://www.openstreetmap.org/node/3100104710",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-yunnan",
+      "source": "generated",
+      "title": {
+        "fr": "Yunnan",
+        "en": "Yunnan",
+        "zh": "云南"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au sud-ouest du centre de Zhuhai.",
+        "en": "Restaurant, 6 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约6公里处的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2250509,
+        "lng": 113.5475771
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/1764652793",
+        "url": "https://www.openstreetmap.org/node/1764652793",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-iao-hon-complex-food-center",
+      "source": "generated",
+      "title": {
+        "fr": "Iao Hon Complex Food Center",
+        "en": "Iao Hon Complex Food Center",
+        "zh": "祐漢熟食中心"
+      },
+      "summary": {
+        "fr": "Aire de restauration à 7 km au sud du centre de Zhuhai.",
+        "en": "Food court, 7 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约7公里处的美食广场。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2111634,
+        "lng": 113.5518138
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Aire de restauration",
+        "en": "Food court",
+        "zh": "美食广场"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/6040814460",
+        "url": "https://www.openstreetmap.org/node/6040814460",
+        "hours": "07:00-21:00"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-alves-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Alves Café",
+        "en": "Alves Café",
+        "zh": "阿維斯咖啡"
+      },
+      "summary": {
+        "fr": "Café à 8 km au sud du centre de Zhuhai.",
+        "en": "Café, 8 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约8公里处的咖啡馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2017288,
+        "lng": 113.5528123
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4829652507",
+        "url": "https://www.openstreetmap.org/node/4829652507",
+        "hours": "Mo-Su 07:00-21:30",
+        "address": "水塘馬路 Estrada do Reservatório"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-xiawan-farmers-market",
+      "source": "generated",
+      "title": {
+        "fr": "Xiawan Farmers Market",
+        "en": "Xiawan Farmers Market",
+        "zh": "夏湾农贸市场"
+      },
+      "summary": {
+        "fr": "Marché à 7 km au sud-ouest du centre de Zhuhai.",
+        "en": "Market, 7 km southwest of central Zhuhai.",
+        "zh": "位于珠海市中心西南约7公里处的市场。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2187182,
+        "lng": 113.5387443
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/173426830",
+        "url": "https://www.openstreetmap.org/way/173426830"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-chongwei-market",
+      "source": "generated",
+      "title": {
+        "fr": "Chongwei Market",
+        "en": "Chongwei Market",
+        "zh": "冲尾市场"
+      },
+      "summary": {
+        "fr": "Marché à 7 km à l'ouest du centre de Zhuhai.",
+        "en": "Market, 7 km west of central Zhuhai.",
+        "zh": "位于珠海市中心西约7公里处的市场。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2547097,
+        "lng": 113.5077704
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/12464948501",
+        "url": "https://www.openstreetmap.org/node/12464948501"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-good-luck-corner",
+      "source": "generated",
+      "title": {
+        "fr": "Good Luck Corner",
+        "en": "Good Luck Corner",
+        "zh": "运财阁"
+      },
+      "summary": {
+        "fr": "Bar à 8 km au sud du centre de Zhuhai.",
+        "en": "Bar, 8 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约8公里处的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.197251,
+        "lng": 113.5557102
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/3100110601",
+        "url": "https://www.openstreetmap.org/node/3100110601"
+      }
+    },
+    {
+      "slug": "osm-zhuhai-kingpin-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Kingpin Bar",
+        "en": "Kingpin Bar",
+        "zh": "富豪吧"
+      },
+      "summary": {
+        "fr": "Bar à 8 km au sud du centre de Zhuhai.",
+        "en": "Bar, 8 km south of central Zhuhai.",
+        "zh": "位于珠海市中心南约8公里处的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1968486,
+        "lng": 113.5553971
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/3100104705",
+        "url": "https://www.openstreetmap.org/node/3100104705"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2824 @@
+{
+  "added": [
+    {
+      "slug": "osm-hong-kong-sichuan-house",
+      "source": "generated",
+      "title": {
+        "fr": "Sichuan House",
+        "en": "Sichuan House",
+        "zh": "霸王川莊"
+      },
+      "summary": {
+        "fr": "Restaurant sichuanais à 2 km au sud du centre d'Hong Kong.",
+        "en": "Sichuan restaurant, 2 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约2公里处的川菜馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2972129,
+        "lng": 114.1717283
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant sichuanais",
+        "en": "Sichuan restaurant",
+        "zh": "川菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/5158972021",
+        "url": "https://www.openstreetmap.org/node/5158972021",
+        "cuisine": "sichuan",
+        "hours": "12:00-15:30,17:30-22:00",
+        "website": "https://www.sichuanhouse.com.hk/",
+        "address": "63 彌敦道 Nathan Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-mak-s-noodle",
+      "source": "generated",
+      "title": {
+        "fr": "Mak's Noodle",
+        "en": "Mak's Noodle",
+        "zh": "麥奀雲吞麵世家"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km au sud du centre d'Hong Kong.",
+        "en": "Noodle shop, 4 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约4公里处的面馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.283,
+        "lng": 114.15463
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/4207227078",
+        "url": "https://www.openstreetmap.org/node/4207227078",
+        "cuisine": "noodle",
+        "hours": "Mo-Su,PH 11:30-21:00",
+        "website": "https://www.maksnoodle.com/",
+        "address": "77 威靈頓街 Wellington Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-megan-s-kitchen",
+      "source": "generated",
+      "title": {
+        "fr": "Megan's Kitchen",
+        "en": "Megan's Kitchen",
+        "zh": "美味廚"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 5 km au sud du centre d'Hong Kong.",
+        "en": "Hot pot restaurant, 5 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约5公里处的火锅店。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2769101,
+        "lng": 114.1770143
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/4265608189",
+        "url": "https://www.openstreetmap.org/node/4265608189",
+        "cuisine": "hotpot;chinese;cantonese;seafood",
+        "hours": "Mo-Su 12:00-15:00,18:00-23:30",
+        "website": "https://meganskitchen.com/",
+        "address": "165 灣仔道 Wan Chai Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-noodles-dimension",
+      "source": "generated",
+      "title": {
+        "fr": "Noodles Dimension",
+        "en": "Noodles Dimension",
+        "zh": "麵賜園"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles en plein centre d'Hong Kong.",
+        "en": "Noodle shop, in central Hong Kong.",
+        "zh": "位于香港市中心的面馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3181505,
+        "lng": 114.1709104
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/9885348578",
+        "url": "https://www.openstreetmap.org/node/9885348578",
+        "cuisine": "noodle",
+        "hours": "Mo-Su 12:00-22:00",
+        "address": "36 通菜街 Tung Choi Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-one-dim-sum",
+      "source": "generated",
+      "title": {
+        "fr": "One Dim Sum",
+        "en": "One Dim Sum",
+        "zh": "一點心"
+      },
+      "summary": {
+        "fr": "Dim sum en plein centre d'Hong Kong.",
+        "en": "Dim sum restaurant, in central Hong Kong.",
+        "zh": "位于香港市中心的茶点。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3254914,
+        "lng": 114.1692011
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Dim sum",
+        "en": "Dim sum restaurant",
+        "zh": "茶点"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/2195651220",
+        "url": "https://www.openstreetmap.org/node/2195651220",
+        "cuisine": "dim_sum;cantonese",
+        "hours": "Mo-Fr 11:00-00:30; Sa-Su,PH 10:00-00:30",
+        "address": "209A-209B 通菜街 Tung Choi Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-tin-kee-dumpling-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Tin Kee Dumpling Restaurant",
+        "en": "Tin Kee Dumpling Restaurant",
+        "zh": "甜記餃子"
+      },
+      "summary": {
+        "fr": "Raviolis chinois en plein centre d'Hong Kong.",
+        "en": "Dumpling house, in central Hong Kong.",
+        "zh": "位于香港市中心的饺子馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3262056,
+        "lng": 114.1673986
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/9894680313",
+        "url": "https://www.openstreetmap.org/node/9894680313",
+        "cuisine": "dumpling",
+        "hours": "Mo-Su 11:30-22:00",
+        "address": "450-454 砵蘭街 Portland Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-tai-wo-tang",
+      "source": "generated",
+      "title": {
+        "fr": "Tai Wo Tang",
+        "en": "Tai Wo Tang",
+        "zh": "大和堂"
+      },
+      "summary": {
+        "fr": "Café à 2 km au nord-est du centre d'Hong Kong.",
+        "en": "Café, 2 km northeast of central Hong Kong.",
+        "zh": "位于香港市中心东北约2公里处的咖啡馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3285761,
+        "lng": 114.1893608
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/7168873285",
+        "url": "https://www.openstreetmap.org/node/7168873285",
+        "cuisine": "regional",
+        "hours": "Mo-Fr 08:00-18:00; Sa,Su 08:00-18:00",
+        "website": "https://www.taiwotang1932.com/",
+        "address": "24 衙前塱道 Nga Tsin Long Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-wow-charsiu",
+      "source": "generated",
+      "title": {
+        "fr": "WOW Charsiu",
+        "en": "WOW Charsiu",
+        "zh": "好叉好味"
+      },
+      "summary": {
+        "fr": "Grillades à 4 km au sud-ouest du centre d'Hong Kong.",
+        "en": "Barbecue, 4 km southwest of central Hong Kong.",
+        "zh": "位于香港市中心西南约4公里处的烧烤店。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2854001,
+        "lng": 114.1516104
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/8282987517",
+        "url": "https://www.openstreetmap.org/node/8282987517",
+        "cuisine": "barbecue;chinese",
+        "hours": "Mo-Sa 11:30-20:30",
+        "website": "https://www.wowcharsiu.com/",
+        "address": "14 禧利街 Hillier Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-dragon-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Dragon Restaurant",
+        "en": "Dragon Restaurant",
+        "zh": "龍記飯店"
+      },
+      "summary": {
+        "fr": "Grillades à 4 km au sud du centre d'Hong Kong.",
+        "en": "Barbecue, 4 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约4公里处的烧烤店。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2837088,
+        "lng": 114.1555398
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/6387037715",
+        "url": "https://www.openstreetmap.org/node/6387037715",
+        "cuisine": "barbecue;chinese",
+        "hours": "Mo-Su 07:00-22:00",
+        "website": "https://www.facebook.com/lungkeerestaurant/",
+        "address": "12 域多利皇后街 Queen Victoria Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-innoveggie",
+      "source": "generated",
+      "title": {
+        "fr": "InnoVeggie",
+        "en": "InnoVeggie",
+        "zh": "素食分子"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 4 km au sud-est du centre d'Hong Kong.",
+        "en": "Regional cuisine, 4 km southeast of central Hong Kong.",
+        "zh": "位于香港市中心东南约4公里处的地方菜馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2895137,
+        "lng": 114.1960933
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "way/820386825",
+        "url": "https://www.openstreetmap.org/way/820386825",
+        "cuisine": "regional",
+        "hours": "Mo-Su,PH 11:30-21:30",
+        "address": "2-4 堡壘街 Fort Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-two-three-bowl-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Two Three Bowl Dumplings",
+        "en": "Two Three Bowl Dumplings",
+        "zh": "兩三碗餃子"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 5 km au nord-est du centre d'Hong Kong.",
+        "en": "Dumpling house, 5 km northeast of central Hong Kong.",
+        "zh": "位于香港市中心东北约5公里处的饺子馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.346688,
+        "lng": 114.2024685
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/10116614475",
+        "url": "https://www.openstreetmap.org/node/10116614475",
+        "cuisine": "dumpling",
+        "hours": "Mo-Su 11:00-00:00",
+        "address": "20 毓華里 Yuk Wah Crescent"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-ming-ming-cart-noodle-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Ming Ming Cart Noodle Bar",
+        "en": "Ming Ming Cart Noodle Bar",
+        "zh": "明明車仔麵專門店"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 5 km au sud du centre d'Hong Kong.",
+        "en": "Noodle shop, 5 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约5公里处的面馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.277694,
+        "lng": 114.171822
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/4281425790",
+        "url": "https://www.openstreetmap.org/node/4281425790",
+        "cuisine": "noodle",
+        "hours": "Mo-Fr 10:30-01:00;Sa,Su,PH 11:30-01:00",
+        "address": "89 軒尼詩道 Hennessy Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-lei-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Lei Garden",
+        "en": "Lei Garden",
+        "zh": "利苑"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais à 5 km au sud du centre d'Hong Kong.",
+        "en": "Cantonese restaurant, 5 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约5公里处的粤菜馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.27827,
+        "lng": 114.17869
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/1298704660",
+        "url": "https://www.openstreetmap.org/node/1298704660",
+        "cuisine": "cantonese",
+        "hours": "Mo-Su,PH 11:30-15:00, 18:00-23:00",
+        "website": "https://www.leigarden.hk/",
+        "address": "338 軒尼詩道 Hennessy Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-little-sheep-village-hot-pot-buffet",
+      "source": "generated",
+      "title": {
+        "fr": "Little Sheep Village Hot Pot Buffet",
+        "en": "Little Sheep Village Hot Pot Buffet",
+        "zh": "小羊村火鍋"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 5 km au sud du centre d'Hong Kong.",
+        "en": "Hot pot restaurant, 5 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约5公里处的火锅店。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2778326,
+        "lng": 114.1795464
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13982174668",
+        "url": "https://www.openstreetmap.org/node/13982174668",
+        "cuisine": "hotpot",
+        "hours": "Monday to Saturday 11:00am–10:00pm; Sunday 10:00am–10:00pm",
+        "address": "223-227 灣仔道 Wan Chai Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-kam-cheung-pork-noodle",
+      "source": "generated",
+      "title": {
+        "fr": "Kam Cheung Pork Noodle",
+        "en": "Kam Cheung Pork Noodle",
+        "zh": "金祥排骨麵"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 5 km au sud-ouest du centre d'Hong Kong.",
+        "en": "Noodle shop, 5 km southwest of central Hong Kong.",
+        "zh": "位于香港市中心西南约5公里处的面馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2871965,
+        "lng": 114.1388436
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/6339252885",
+        "url": "https://www.openstreetmap.org/node/6339252885",
+        "cuisine": "chinese;noodle",
+        "hours": "08:00-23:00; Tu off",
+        "address": "316 德輔道西 Des Voeux Road West"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-cheung-wo-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Cheung Wo Noodles",
+        "en": "Cheung Wo Noodles",
+        "zh": "暢和麵家"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 5 km au sud-ouest du centre d'Hong Kong.",
+        "en": "Noodle shop, 5 km southwest of central Hong Kong.",
+        "zh": "位于香港市中心西南约5公里处的面馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2855414,
+        "lng": 114.135582
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/10119007375",
+        "url": "https://www.openstreetmap.org/node/10119007375",
+        "cuisine": "noodle",
+        "hours": "12:00-21:00; Tu off",
+        "address": "35 山道 Hill Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-lung-shun-hin-seafood-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Lung Shun Hin Seafood Restaurant",
+        "en": "Lung Shun Hin Seafood Restaurant",
+        "zh": "龍順軒海鮮酒家"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 7 km au nord-ouest du centre d'Hong Kong.",
+        "en": "Seafood restaurant, 7 km northwest of central Hong Kong.",
+        "zh": "位于香港市中心西北约7公里处的海鲜餐厅。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3606402,
+        "lng": 114.1223184
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/14454558501",
+        "url": "https://www.openstreetmap.org/node/14454558501",
+        "cuisine": "breakfast;local;seafood;tea",
+        "hours": "Mo-Su 06:30-22:00",
+        "address": "新界葵盛西邨商場32至33號1樓"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-on-lee-noodle-shop",
+      "source": "generated",
+      "title": {
+        "fr": "On Lee Noodle Shop",
+        "en": "On Lee Noodle Shop",
+        "zh": "安利魚蛋粉麵"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 8 km au sud-est du centre d'Hong Kong.",
+        "en": "Noodle shop, 8 km southeast of central Hong Kong.",
+        "zh": "位于香港市中心东南约8公里处的面馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.280352,
+        "lng": 114.23039
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/2772537334",
+        "url": "https://www.openstreetmap.org/node/2772537334",
+        "cuisine": "noodle",
+        "hours": "Th off; Fr-We,PH 09:00-19:00",
+        "address": "22 筲箕灣東大街 Shau Kei Wan Main Street East"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-good-news-bbq",
+      "source": "generated",
+      "title": {
+        "fr": "Good News BBQ",
+        "en": "Good News BBQ",
+        "zh": "好燒式"
+      },
+      "summary": {
+        "fr": "Grillades en plein centre d'Hong Kong.",
+        "en": "Barbecue, in central Hong Kong.",
+        "zh": "位于香港市中心的烧烤店。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3149256,
+        "lng": 114.1697031
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13166959103",
+        "url": "https://www.openstreetmap.org/node/13166959103",
+        "cuisine": "barbecue",
+        "website": "https://www.facebook.com/share/1BL77cHBVm/",
+        "address": "110 砵蘭街 Portland Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-ju-xing-home",
+      "source": "generated",
+      "title": {
+        "fr": "Ju Xing Home",
+        "en": "Ju Xing Home",
+        "zh": "聚興家"
+      },
+      "summary": {
+        "fr": "Restaurant cantonais en plein centre d'Hong Kong.",
+        "en": "Cantonese restaurant, in central Hong Kong.",
+        "zh": "位于香港市中心的粤菜馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.325504,
+        "lng": 114.1675456
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant cantonais",
+        "en": "Cantonese restaurant",
+        "zh": "粤菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/6018824686",
+        "url": "https://www.openstreetmap.org/node/6018824686",
+        "cuisine": "cantonese;seafood",
+        "hours": "Mo-Su 11:00-24:00",
+        "address": "418 砵蘭街 Portland Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-brother-yu",
+      "source": "generated",
+      "title": {
+        "fr": "Brother Yu",
+        "en": "Brother Yu",
+        "zh": "渝老大"
+      },
+      "summary": {
+        "fr": "Restaurant sichuanais en plein centre d'Hong Kong.",
+        "en": "Sichuan restaurant, in central Hong Kong.",
+        "zh": "位于香港市中心的川菜馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3260669,
+        "lng": 114.1674277
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant sichuanais",
+        "en": "Sichuan restaurant",
+        "zh": "川菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/14421861069",
+        "url": "https://www.openstreetmap.org/node/14421861069",
+        "cuisine": "sichuan",
+        "hours": "Mo-Su 12:00-03:00",
+        "address": "444 砵蘭街 Portland Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-lin-heung-tea-house",
+      "source": "generated",
+      "title": {
+        "fr": "Lin Heung Tea House",
+        "en": "Lin Heung Tea House",
+        "zh": "蓮香樓"
+      },
+      "summary": {
+        "fr": "Maison de thé à 2 km au sud du centre d'Hong Kong.",
+        "en": "Teahouse, 2 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约2公里处的茶馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3007535,
+        "lng": 114.173377
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/14498089448",
+        "url": "https://www.openstreetmap.org/node/14498089448",
+        "cuisine": "tea;chinese",
+        "hours": "24/7",
+        "website": "https://linheung-hk.com"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-bubble-lee",
+      "source": "generated",
+      "title": {
+        "fr": "Bubble Lee",
+        "en": "Bubble Lee",
+        "zh": "李圓圓"
+      },
+      "summary": {
+        "fr": "Café à 3 km au nord-ouest du centre d'Hong Kong.",
+        "en": "Café, 3 km northwest of central Hong Kong.",
+        "zh": "位于香港市中心西北约3公里处的咖啡馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3366907,
+        "lng": 114.1478721
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/10138325878",
+        "url": "https://www.openstreetmap.org/node/10138325878",
+        "cuisine": "bubble_tea",
+        "hours": "Mo-Su 11:30-21:00",
+        "website": "https://www.bubbleleehk.com/",
+        "address": "883 長沙灣道 Cheung Sha Wan Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-sing-heung-yuen",
+      "source": "generated",
+      "title": {
+        "fr": "Sing Heung Yuen",
+        "en": "Sing Heung Yuen",
+        "zh": "勝香園"
+      },
+      "summary": {
+        "fr": "Café à 4 km au sud-ouest du centre d'Hong Kong.",
+        "en": "Café, 4 km southwest of central Hong Kong.",
+        "zh": "位于香港市中心西南约4公里处的咖啡馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.284123,
+        "lng": 114.1525359
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/4106960593",
+        "url": "https://www.openstreetmap.org/node/4106960593",
+        "cuisine": "noodle",
+        "hours": "Mo-Sa 08:00-16:30; PH off",
+        "address": "美輪街 Mee Lun Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-browny-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Browny Cafe",
+        "en": "Browny Cafe",
+        "zh": "咖啡賞館"
+      },
+      "summary": {
+        "fr": "Maison de thé à 8 km au nord-ouest du centre d'Hong Kong.",
+        "en": "Teahouse, 8 km northwest of central Hong Kong.",
+        "zh": "位于香港市中心西北约8公里处的茶馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3707701,
+        "lng": 114.1202938
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/4550330092",
+        "url": "https://www.openstreetmap.org/node/4550330092",
+        "cuisine": "tea;cake;coffee_shop",
+        "hours": "Mo-Su 11:00-22:00",
+        "address": "66A 西樓角路 Sai Lau Kok Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-bone-studio",
+      "source": "generated",
+      "title": {
+        "fr": "Bone Studio",
+        "en": "Bone Studio",
+        "zh": "骨子裡"
+      },
+      "summary": {
+        "fr": "Café en plein centre d'Hong Kong.",
+        "en": "Café, in central Hong Kong.",
+        "zh": "位于香港市中心的咖啡馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3167372,
+        "lng": 114.1680263
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13994293328",
+        "url": "https://www.openstreetmap.org/node/13994293328",
+        "cuisine": "coffee_shop",
+        "hours": "Mo-Su 10:00-18:30",
+        "website": "https://www.bonestudio.store/",
+        "address": "32B 山東街 Shantung Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-the-egg-house",
+      "source": "generated",
+      "title": {
+        "fr": "The Egg House",
+        "en": "The Egg House",
+        "zh": "雞蛋屋"
+      },
+      "summary": {
+        "fr": "Café en plein centre d'Hong Kong.",
+        "en": "Café, in central Hong Kong.",
+        "zh": "位于香港市中心的咖啡馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3152063,
+        "lng": 114.1699941
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/9887934715",
+        "url": "https://www.openstreetmap.org/node/9887934715",
+        "cuisine": "taiwanese;japanese",
+        "hours": "Tu-Su 12:00-22:00",
+        "address": "577 彌敦道 Nathan Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-two-three-four",
+      "source": "generated",
+      "title": {
+        "fr": "Two Three Four",
+        "en": "Two Three Four",
+        "zh": "廿三廿四"
+      },
+      "summary": {
+        "fr": "Café en plein centre d'Hong Kong.",
+        "en": "Café, in central Hong Kong.",
+        "zh": "位于香港市中心的咖啡馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3289404,
+        "lng": 114.1668111
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/9435512607",
+        "url": "https://www.openstreetmap.org/node/9435512607",
+        "cuisine": "bubble_tea",
+        "hours": "Mo-Th 12:00-21:00; Fr-Su 12:00-22:00",
+        "address": "72-74 大埔道 Tai Po Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-fantastic-tea",
+      "source": "generated",
+      "title": {
+        "fr": "Fantastic Tea",
+        "en": "Fantastic Tea",
+        "zh": "臻茶"
+      },
+      "summary": {
+        "fr": "Maison de thé à 2 km au nord-ouest du centre d'Hong Kong.",
+        "en": "Teahouse, 2 km northwest of central Hong Kong.",
+        "zh": "位于香港市中心西北约2公里处的茶馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3316112,
+        "lng": 114.1625163
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/9434076101",
+        "url": "https://www.openstreetmap.org/node/9434076101",
+        "cuisine": "tea",
+        "website": "https://www.instagram.com/fantastictea.ssp/",
+        "address": "131-134 福華街 Fuk Wa Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-luna-mare",
+      "source": "generated",
+      "title": {
+        "fr": "Luna Mare",
+        "en": "Luna Mare",
+        "zh": "月海"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Hong Kong.",
+        "en": "Bar, in central Hong Kong.",
+        "zh": "位于香港市中心的酒吧。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3174835,
+        "lng": 114.1725954
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4855625628",
+        "url": "https://www.openstreetmap.org/node/4855625628",
+        "hours": "Mo-Su 16:30-02:30",
+        "address": "15 黑布街 Hak Po Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-bound",
+      "source": "generated",
+      "title": {
+        "fr": "Bound",
+        "en": "Bound",
+        "zh": "界限佳坊"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Hong Kong.",
+        "en": "Bar, in central Hong Kong.",
+        "zh": "位于香港市中心的酒吧。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3263362,
+        "lng": 114.1669082
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4860721015",
+        "url": "https://www.openstreetmap.org/node/4860721015",
+        "hours": "Mo-Su 12:00-02:00",
+        "address": "32 界限街 Boundary Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-yau-ma-tei-market",
+      "source": "generated",
+      "title": {
+        "fr": "Yau Ma Tei Market",
+        "en": "Yau Ma Tei Market",
+        "zh": "油麻地街市"
+      },
+      "summary": {
+        "fr": "Marché en plein centre d'Hong Kong.",
+        "en": "Market, in central Hong Kong.",
+        "zh": "位于香港市中心的市场。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3084852,
+        "lng": 114.1693673
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "relation/2145575",
+        "url": "https://www.openstreetmap.org/relation/2145575",
+        "hours": "08:00-20:00",
+        "address": "20 甘肅街 Kansu Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-temple-street-night-market",
+      "source": "generated",
+      "title": {
+        "fr": "Temple Street Night Market",
+        "en": "Temple Street Night Market",
+        "zh": "廟街夜市"
+      },
+      "summary": {
+        "fr": "Marché de nuit en plein centre d'Hong Kong.",
+        "en": "Night market, in central Hong Kong.",
+        "zh": "位于香港市中心的夜市。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3070206,
+        "lng": 114.1701351
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché de nuit",
+        "en": "Night market",
+        "zh": "夜市"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "way/880775625",
+        "url": "https://www.openstreetmap.org/way/880775625",
+        "hours": "14:00-24:00",
+        "address": "廟街 Temple Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-ap-liu-street-electronics-street",
+      "source": "generated",
+      "title": {
+        "fr": "Ap Liu Street Electronics Street",
+        "en": "Ap Liu Street Electronics Street",
+        "zh": "鴨寮街電器街"
+      },
+      "summary": {
+        "fr": "Marché en plein centre d'Hong Kong.",
+        "en": "Market, in central Hong Kong.",
+        "zh": "位于香港市中心的市场。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3302619,
+        "lng": 114.1619025
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "way/903370559",
+        "url": "https://www.openstreetmap.org/way/903370559",
+        "hours": "12:00-21:00",
+        "address": "鴨寮街 Apliu Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-north-point-market",
+      "source": "generated",
+      "title": {
+        "fr": "North Point Market",
+        "en": "North Point Market",
+        "zh": "北角街市"
+      },
+      "summary": {
+        "fr": "Marché à 5 km au sud-est du centre d'Hong Kong.",
+        "en": "Market, 5 km southeast of central Hong Kong.",
+        "zh": "位于香港市中心东南约5公里处的市场。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2912203,
+        "lng": 114.2054683
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "way/101959065",
+        "url": "https://www.openstreetmap.org/way/101959065",
+        "hours": "06:00-20:00",
+        "address": "160 七姊妹道 Tsat Tsz Mui Road"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-sharetea",
+      "source": "generated",
+      "title": {
+        "fr": "Sharetea",
+        "en": "Sharetea",
+        "zh": "歇腳亭"
+      },
+      "summary": {
+        "fr": "Maison de thé à 4 km au nord-est du centre d'Hong Kong.",
+        "en": "Teahouse, 4 km northeast of central Hong Kong.",
+        "zh": "位于香港市中心东北约4公里处的茶馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3412547,
+        "lng": 114.1943588
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/8408840323",
+        "url": "https://www.openstreetmap.org/node/8408840323",
+        "hours": "11:30-22:00"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-lam-kie-yuen-tea-shop",
+      "source": "generated",
+      "title": {
+        "fr": "Lam Kie Yuen Tea Shop",
+        "en": "Lam Kie Yuen Tea Shop",
+        "zh": "林奇苑茶行"
+      },
+      "summary": {
+        "fr": "Maison de thé à 4 km au sud-ouest du centre d'Hong Kong.",
+        "en": "Teahouse, 4 km southwest of central Hong Kong.",
+        "zh": "位于香港市中心西南约4公里处的茶馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2860932,
+        "lng": 114.150896
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/1095724539",
+        "url": "https://www.openstreetmap.org/node/1095724539",
+        "website": "https://lkytea.com/"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-shan-de-taiwan-tea",
+      "source": "generated",
+      "title": {
+        "fr": "Shan De Taiwan Tea",
+        "en": "Shan De Taiwan Tea",
+        "zh": "杉德茶業"
+      },
+      "summary": {
+        "fr": "Maison de thé à 4 km au sud-ouest du centre d'Hong Kong.",
+        "en": "Teahouse, 4 km southwest of central Hong Kong.",
+        "zh": "位于香港市中心西南约4公里处的茶馆。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2843678,
+        "lng": 114.1518535
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4100908515",
+        "url": "https://www.openstreetmap.org/node/4100908515",
+        "address": "Shop 3 G/F 49-51 歌賦街 Gough Street"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-lobby-lounge",
+      "source": "generated",
+      "title": {
+        "fr": "Lobby Lounge",
+        "en": "Lobby Lounge",
+        "zh": "大堂酒廊"
+      },
+      "summary": {
+        "fr": "Bar à 3 km au sud du centre d'Hong Kong.",
+        "en": "Bar, 3 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约3公里处的酒吧。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2934254,
+        "lng": 114.1738937
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/4824790221",
+        "url": "https://www.openstreetmap.org/node/4824790221"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-zhang-men",
+      "source": "generated",
+      "title": {
+        "fr": "Zhang Men",
+        "en": "Zhang Men",
+        "zh": "掌門"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Hong Kong.",
+        "en": "Bar, in central Hong Kong.",
+        "zh": "位于香港市中心的酒吧。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.3193211,
+        "lng": 114.1727287
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5020575022",
+        "url": "https://www.openstreetmap.org/node/5020575022"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-cafe-de-fontaine",
+      "source": "generated",
+      "title": {
+        "fr": "Cafe de Fontaine",
+        "en": "Cafe de Fontaine",
+        "zh": "噴泉咖啡屋"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au sud-est du centre d'Hong Kong.",
+        "en": "Bar, 2 km southeast of central Hong Kong.",
+        "zh": "位于香港市中心东南约2公里处的酒吧。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2997714,
+        "lng": 114.1783491
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/2441266963",
+        "url": "https://www.openstreetmap.org/node/2441266963"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-sea-you-lounge",
+      "source": "generated",
+      "title": {
+        "fr": "Sea You Lounge",
+        "en": "Sea You Lounge",
+        "zh": "日夜酒室"
+      },
+      "summary": {
+        "fr": "Bar à 3 km au sud du centre d'Hong Kong.",
+        "en": "Bar, 3 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约3公里处的酒吧。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2935406,
+        "lng": 114.1689037
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6346245085",
+        "url": "https://www.openstreetmap.org/node/6346245085"
+      }
+    },
+    {
+      "slug": "osm-hong-kong-pier-lounge",
+      "source": "generated",
+      "title": {
+        "fr": "Pier Lounge",
+        "en": "Pier Lounge",
+        "zh": "Pier酒廊"
+      },
+      "summary": {
+        "fr": "Bar à 8 km au sud du centre d'Hong Kong.",
+        "en": "Bar, 8 km south of central Hong Kong.",
+        "zh": "位于香港市中心南约8公里处的酒吧。"
+      },
+      "citySlug": "hong-kong",
+      "district": {
+        "fr": "Hong Kong",
+        "en": "Hong Kong",
+        "zh": "香港"
+      },
+      "coordinates": {
+        "lat": 22.2480522,
+        "lng": 114.1756194
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6159587550",
+        "url": "https://www.openstreetmap.org/node/6159587550"
+      }
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "added": [
+    {
+      "slug": "osm-urumqi-wu-jia-niu-rice-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Wu Jia Niu Rice Noodles",
+        "en": "Wu Jia Niu Rice Noodles",
+        "zh": "吴佳牛米粉"
+      },
+      "summary": {
+        "fr": "Café à 8 km au nord-ouest du centre d'Ürümqi.",
+        "en": "Café, 8 km northwest of central Urumqi.",
+        "zh": "位于乌鲁木齐市中心西北约8公里处的咖啡馆。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.8733391,
+        "lng": 87.5361675
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/12139621702",
+        "url": "https://www.openstreetmap.org/node/12139621702",
+        "cuisine": "chinese",
+        "address": "55 广州路"
+      }
+    },
+    {
+      "slug": "osm-urumqi-vegetarian-vegan-buddhist-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Vegetarian Vegan Buddhist Restaurant",
+        "en": "Vegetarian Vegan Buddhist Restaurant",
+        "zh": "缘起素食"
+      },
+      "summary": {
+        "fr": "Restaurant végétarien à 4 km à l'ouest du centre d'Ürümqi.",
+        "en": "Vegetarian restaurant, 4 km west of central Urumqi.",
+        "zh": "位于乌鲁木齐市中心西约4公里处的素食餐厅。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.8343425,
+        "lng": 87.5684825
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant végétarien",
+        "en": "Vegetarian restaurant",
+        "zh": "素食餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/4483316192",
+        "url": "https://www.openstreetmap.org/node/4483316192",
+        "address": "2 阿勒泰路嘉和园内"
+      }
+    },
+    {
+      "slug": "osm-urumqi-hualing-market",
+      "source": "generated",
+      "title": {
+        "fr": "Hualing Market",
+        "en": "Hualing Market",
+        "zh": "华凌市场 خۇالىڭ بازىرى"
+      },
+      "summary": {
+        "fr": "Marché à 2 km au sud-ouest du centre d'Ürümqi.",
+        "en": "Market, 2 km southwest of central Urumqi.",
+        "zh": "位于乌鲁木齐市中心西南约2公里处的市场。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.8181495,
+        "lng": 87.6004908
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/1412649747",
+        "url": "https://www.openstreetmap.org/way/1412649747"
+      }
+    },
+    {
+      "slug": "osm-urumqi-huoyan-mountain-mingyuan-store",
+      "source": "generated",
+      "title": {
+        "fr": "Huoyan Mountain (Mingyuan Store)",
+        "en": "Huoyan Mountain (Mingyuan Store)",
+        "zh": "火宴山（明园店）"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km au sud-ouest du centre d'Ürümqi.",
+        "en": "Restaurant, 3 km southwest of central Urumqi.",
+        "zh": "位于乌鲁木齐市中心西南约3公里处的餐厅。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.8161878,
+        "lng": 87.5879886
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 40,
+      "badges": [],
+      "osm": {
+        "id": "node/3168059318",
+        "url": "https://www.openstreetmap.org/node/3168059318"
+      }
+    }
+  ]
+}

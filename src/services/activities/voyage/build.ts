@@ -43,7 +43,7 @@ export const SPARSE_CITY = 40;
 const CJK = /[\u3400-\u9fff]/;
 
 // Chaînes internationales : sans intérêt pour un voyageur.
-const CHAINS =
+export const CHAINS =
   /\b(mcdonald'?s|kfc|pizza hut|starbucks|burger king|subway|costa coffee|dicos|papa john'?s|domino'?s|hard rock cafe|haagen-dazs|dairy queen|tim hortons|wagas|element fresh|blue frog|ikea|walmart|carrefour)\b/i;
 
 export function commonsUrl(file: string): string {
@@ -281,7 +281,7 @@ export function budgetFrom(
   return "premium";
 }
 
-function slugify(text: string): string {
+export function slugify(text: string): string {
   return text
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")

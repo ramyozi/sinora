@@ -1,0 +1,2428 @@
+{
+  "added": [
+    {
+      "slug": "osm-shanghai-yuxin-sichuan-dish",
+      "source": "generated",
+      "title": {
+        "fr": "Yuxin Sichuan Dish",
+        "en": "Yuxin Sichuan Dish",
+        "zh": "渝信川菜"
+      },
+      "summary": {
+        "fr": "Restaurant sichuanais en plein centre de Shanghai.",
+        "en": "Sichuan restaurant, in central Shanghai.",
+        "zh": "位于上海市中心的川菜馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2374148,
+        "lng": 121.4782803
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant sichuanais",
+        "en": "Sichuan restaurant",
+        "zh": "川菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/4715998892",
+        "url": "https://www.openstreetmap.org/node/4715998892",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-14:30, 17:00-21:30",
+        "website": "http://yuxing1997.com",
+        "address": "399 九江路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-yong-feng-mian-guan-hongpu",
+      "source": "generated",
+      "title": {
+        "fr": "Yong Feng Mian Guan (Hongpu)",
+        "en": "Yong Feng Mian Guan (Hongpu)",
+        "zh": "永丰面馆(汉口路店)"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Shanghai.",
+        "en": "Café, in central Shanghai.",
+        "zh": "位于上海市中心的咖啡馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2376249,
+        "lng": 121.4795586
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13850348701",
+        "url": "https://www.openstreetmap.org/node/13850348701",
+        "cuisine": "noodle",
+        "hours": "Mo-Su 08:00-20:50",
+        "address": "320 汉口路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-yang-s-dumplings",
+      "source": "generated",
+      "title": {
+        "fr": "Yang's Dumplings",
+        "en": "Yang's Dumplings",
+        "zh": "小楊生煎"
+      },
+      "summary": {
+        "fr": "Raviolis chinois en plein centre de Shanghai.",
+        "en": "Dumpling house, in central Shanghai.",
+        "zh": "位于上海市中心的饺子馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2411817,
+        "lng": 121.4792172
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/4685192194",
+        "url": "https://www.openstreetmap.org/node/4685192194",
+        "cuisine": "asian",
+        "hours": "Mo-Su 06:30-21:00",
+        "website": "http://xysjg.com",
+        "address": "178 宁波路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-xinle-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Xinle Noodles",
+        "en": "Xinle Noodles",
+        "zh": "心樂麵館XINLE NOODLES(进贤路店)"
+      },
+      "summary": {
+        "fr": "Café à 2 km au sud-ouest du centre de Shanghai.",
+        "en": "Café, 2 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约2公里处的咖啡馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2236072,
+        "lng": 121.4555351
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13784333101",
+        "url": "https://www.openstreetmap.org/node/13784333101",
+        "cuisine": "chinese;noodles",
+        "hours": "Tu-Sa 00:00-24:00; Su 00:00-20:30; Mo 10:00-00:00",
+        "address": "120 进贤路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-ming-cheng-huangyu-noodle-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Míng Chéng Huángyú Noodle Restaurant",
+        "en": "Míng Chéng Huángyú Noodle Restaurant",
+        "zh": "明呈黄鱼面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km au sud-ouest du centre de Shanghai.",
+        "en": "Noodle shop, 4 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约4公里处的面馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2000718,
+        "lng": 121.4579526
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13649810401",
+        "url": "https://www.openstreetmap.org/node/13649810401",
+        "cuisine": "chinese;noodles",
+        "hours": "Mo-Su 09:00-21:00",
+        "address": "1370 Xietu Road"
+      }
+    },
+    {
+      "slug": "osm-shanghai-hu-xian-noodle-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Hu Xian Noodle Restaurant",
+        "en": "Hu Xian Noodle Restaurant",
+        "zh": "沪鲜面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km au nord-est du centre de Shanghai.",
+        "en": "Noodle shop, 4 km northeast of central Shanghai.",
+        "zh": "位于上海市中心东北约4公里处的面馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2532242,
+        "lng": 121.5074608
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "osm": {
+        "id": "node/13649858401",
+        "url": "https://www.openstreetmap.org/node/13649858401",
+        "cuisine": "chinese;noodles",
+        "hours": "Mo-Su 07:00-19:30",
+        "address": "61 杨树浦路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-dahuchun-sheng-jian-bao",
+      "source": "generated",
+      "title": {
+        "fr": "Dahuchun Sheng Jian Bao",
+        "en": "Dahuchun Sheng Jian Bao",
+        "zh": "大壶春生煎包"
+      },
+      "summary": {
+        "fr": "Cuisine régionale en plein centre de Shanghai.",
+        "en": "Regional cuisine, in central Shanghai.",
+        "zh": "位于上海市中心的地方菜馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.234203,
+        "lng": 121.475311
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/5241943021",
+        "url": "https://www.openstreetmap.org/node/5241943021",
+        "cuisine": "regional",
+        "hours": "Mo-Su 07:00-19:00",
+        "address": "136 浙江中路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-panxiaoshao-the-bund-store",
+      "source": "generated",
+      "title": {
+        "fr": "Panxiaoshao The Bund Store",
+        "en": "Panxiaoshao The Bund Store",
+        "zh": "潘小烧云南烧烤"
+      },
+      "summary": {
+        "fr": "Grillades en plein centre de Shanghai.",
+        "en": "Barbecue, in central Shanghai.",
+        "zh": "位于上海市中心的烧烤店。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2390776,
+        "lng": 121.4820871
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Grillades",
+        "en": "Barbecue",
+        "zh": "烧烤店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/12921470601",
+        "url": "https://www.openstreetmap.org/node/12921470601",
+        "cuisine": "barbecue",
+        "address": "255 九江路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-wuyouxian",
+      "source": "generated",
+      "title": {
+        "fr": "Wuyouxian",
+        "en": "Wuyouxian",
+        "zh": "屋有鲜"
+      },
+      "summary": {
+        "fr": "Cuisine régionale à 2 km au sud-ouest du centre de Shanghai.",
+        "en": "Regional cuisine, 2 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约2公里处的地方菜馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2239442,
+        "lng": 121.4559517
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/12851660001",
+        "url": "https://www.openstreetmap.org/node/12851660001",
+        "cuisine": "chinese;regional",
+        "hours": "Mo-Su 09:00-19:30",
+        "address": "7-103 茂名南路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-shun-feng-noodle-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Shun Feng Noodle Restaurant",
+        "en": "Shun Feng Noodle Restaurant",
+        "zh": "顺风面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km au sud du centre de Shanghai.",
+        "en": "Noodle shop, 3 km south of central Shanghai.",
+        "zh": "位于上海市中心南约3公里处的面馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2048376,
+        "lng": 121.4666902
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/12921500501",
+        "url": "https://www.openstreetmap.org/node/12921500501",
+        "cuisine": "noodle",
+        "address": "南塘浜路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-cejerdary-pudong-riverside",
+      "source": "generated",
+      "title": {
+        "fr": "CEJERDARY (Pudong Riverside)",
+        "en": "CEJERDARY (Pudong Riverside)",
+        "zh": "蟹家大院（滨江店）"
+      },
+      "summary": {
+        "fr": "Fruits de mer à 4 km au nord-est du centre de Shanghai.",
+        "en": "Seafood restaurant, 4 km northeast of central Shanghai.",
+        "zh": "位于上海市中心东北约4公里处的海鲜餐厅。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2465836,
+        "lng": 121.5104626
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fruits de mer",
+        "en": "Seafood restaurant",
+        "zh": "海鲜餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/14332389701",
+        "url": "https://www.openstreetmap.org/node/14332389701",
+        "cuisine": "chinese;seafood;noodle",
+        "hours": "Mo-Su 11:00-21:30",
+        "website": "https://www.tfl69.com/",
+        "address": "1777 滨江大道"
+      }
+    },
+    {
+      "slug": "osm-shanghai-shou-gan-bocai-mian",
+      "source": "generated",
+      "title": {
+        "fr": "Shou Gan Bòcài Miàn",
+        "en": "Shou Gan Bòcài Miàn",
+        "zh": "手擀菠菜面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km au nord-ouest du centre de Shanghai.",
+        "en": "Noodle shop, 4 km northwest of central Shanghai.",
+        "zh": "位于上海市中心西北约4公里处的面馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2457747,
+        "lng": 121.4321352
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/13649818101",
+        "url": "https://www.openstreetmap.org/node/13649818101",
+        "cuisine": "chinese;noodles",
+        "hours": "24/7",
+        "address": "1370-3 西康路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-shang-mian-fang-su-ya-da-mian",
+      "source": "generated",
+      "title": {
+        "fr": "Shàng miàn Fáng Sũ Ya Dà Miàn",
+        "en": "Shàng miàn Fáng Sũ Ya Dà Miàn",
+        "zh": "上面坊酥鸭大面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km à l'ouest du centre de Shanghai.",
+        "en": "Noodle shop, 4 km west of central Shanghai.",
+        "zh": "位于上海市中心西约4公里处的面馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2201933,
+        "lng": 121.4285228
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/13649877102",
+        "url": "https://www.openstreetmap.org/node/13649877102",
+        "cuisine": "chinese;noodles",
+        "hours": "Mo-Su 10:30-20:30",
+        "address": "178 东诸安浜路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-currylounge",
+      "source": "generated",
+      "title": {
+        "fr": "CurryLounge",
+        "en": "CurryLounge",
+        "zh": "咖喱小馆"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km à l'ouest du centre de Shanghai.",
+        "en": "Restaurant, 5 km west of central Shanghai.",
+        "zh": "位于上海市中心西约5公里处的餐厅。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2322258,
+        "lng": 121.4226372
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/9992168217",
+        "url": "https://www.openstreetmap.org/node/9992168217",
+        "cuisine": "indian",
+        "hours": "Mo-Su 11:00-14:30, 17:00-22:00",
+        "website": "https://Currylounge.club",
+        "address": "1118 1118 Changshou road"
+      }
+    },
+    {
+      "slug": "osm-shanghai-northwest-cuisine-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Northwest Cuisine Restaurant",
+        "en": "Northwest Cuisine Restaurant",
+        "zh": "西北风味餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre de Shanghai.",
+        "en": "Restaurant, in central Shanghai.",
+        "zh": "位于上海市中心的餐厅。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2357793,
+        "lng": 121.4748245
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/4721435590",
+        "url": "https://www.openstreetmap.org/node/4721435590",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-21:00",
+        "address": "589 汉口路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-kirisame-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Kirisame Coffee",
+        "en": "Kirisame Coffee",
+        "zh": "雾雨咖啡店"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Shanghai.",
+        "en": "Café, in central Shanghai.",
+        "zh": "位于上海市中心的咖啡馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2387385,
+        "lng": 121.4707523
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/14155567761",
+        "url": "https://www.openstreetmap.org/node/14155567761",
+        "cuisine": "coffee_shop",
+        "hours": "Mo-Su 8:30-17:30",
+        "address": "18号 云南北路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-fuhe-noodle-restaurant-kunshan-branch",
+      "source": "generated",
+      "title": {
+        "fr": "Fuhe Noodle Restaurant (Kunshan Branch)",
+        "en": "Fuhe Noodle Restaurant (Kunshan Branch)",
+        "zh": "福和面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km au nord-est du centre de Shanghai.",
+        "en": "Noodle shop, 2 km northeast of central Shanghai.",
+        "zh": "位于上海市中心东北约2公里处的面馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2485392,
+        "lng": 121.4829642
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13649874601",
+        "url": "https://www.openstreetmap.org/node/13649874601",
+        "cuisine": "chinese;noodles",
+        "address": "乍浦路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-lao-difang-mianguan",
+      "source": "generated",
+      "title": {
+        "fr": "Lao Difãng Miầnguan",
+        "en": "Lao Difãng Miầnguan",
+        "zh": "老地方面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 2 km au sud du centre de Shanghai.",
+        "en": "Noodle shop, 2 km south of central Shanghai.",
+        "zh": "位于上海市中心南约2公里处的面馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2113935,
+        "lng": 121.4659773
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13649867901",
+        "url": "https://www.openstreetmap.org/node/13649867901",
+        "cuisine": "chinese;noodles",
+        "address": "107 思南路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-anhui-cuisine-chaipan-wonton",
+      "source": "generated",
+      "title": {
+        "fr": "Anhui Cuisine Chaipan Wonton",
+        "en": "Anhui Cuisine Chaipan Wonton",
+        "zh": "安徽料理柴爿馄饨"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 3 km au sud du centre de Shanghai.",
+        "en": "Dumpling house, 3 km south of central Shanghai.",
+        "zh": "位于上海市中心南约3公里处的饺子馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2040918,
+        "lng": 121.4793903
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13649612411",
+        "url": "https://www.openstreetmap.org/node/13649612411",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 09:00-17:00",
+        "address": "691 瞿溪路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-huxilao-longtang-noodle-house",
+      "source": "generated",
+      "title": {
+        "fr": "Huxilao Longtang Noodle House",
+        "en": "Huxilao Longtang Noodle House",
+        "zh": "沪西老弄堂面馆"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km à l'ouest du centre de Shanghai.",
+        "en": "Noodle shop, 3 km west of central Shanghai.",
+        "zh": "位于上海市中心西约3公里处的面馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2269684,
+        "lng": 121.438461
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/12566949648",
+        "url": "https://www.openstreetmap.org/node/12566949648",
+        "cuisine": "chinese;noodles",
+        "address": "1738 北京西路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-ren-he-guan",
+      "source": "generated",
+      "title": {
+        "fr": "Ren He Guan",
+        "en": "Ren He Guan",
+        "zh": "人和馆"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km au sud-ouest du centre de Shanghai.",
+        "en": "Restaurant, 4 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约4公里处的餐厅。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2036624,
+        "lng": 121.4537364
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/6482593373",
+        "url": "https://www.openstreetmap.org/node/6482593373",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 11:00-14:00, 17:00-21:30",
+        "address": "407 肇嘉浜路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-denglong-huntun",
+      "source": "generated",
+      "title": {
+        "fr": "Denglóng Húntún",
+        "en": "Denglóng Húntún",
+        "zh": "灯笼馄饨"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 4 km au sud-ouest du centre de Shanghai.",
+        "en": "Dumpling house, 4 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约4公里处的饺子馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2023026,
+        "lng": 121.4408606
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13649669601",
+        "url": "https://www.openstreetmap.org/node/13649669601",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 08:00-20:00",
+        "address": "663 West Jianguo Road"
+      }
+    },
+    {
+      "slug": "osm-shanghai-alin-wonton-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Alin Wonton Restaurant",
+        "en": "Alin Wonton Restaurant",
+        "zh": "阿麟馄饨"
+      },
+      "summary": {
+        "fr": "Raviolis chinois à 5 km au nord-ouest du centre de Shanghai.",
+        "en": "Dumpling house, 5 km northwest of central Shanghai.",
+        "zh": "位于上海市中心西北约5公里处的饺子馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2737194,
+        "lng": 121.4525057
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Raviolis chinois",
+        "en": "Dumpling house",
+        "zh": "饺子馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/13649611610",
+        "url": "https://www.openstreetmap.org/node/13649611610",
+        "cuisine": "chinese",
+        "hours": "Mo-Sa 06:00-22:00",
+        "address": "172 延长路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-borsh-kompot",
+      "source": "generated",
+      "title": {
+        "fr": "Borsh & Kompot",
+        "en": "Borsh & Kompot",
+        "zh": "罗宋娃娃"
+      },
+      "summary": {
+        "fr": "Café à 5 km à l'ouest du centre de Shanghai.",
+        "en": "Café, 5 km west of central Shanghai.",
+        "zh": "位于上海市中心西约5公里处的咖啡馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2206035,
+        "lng": 121.4177516
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/11816385469",
+        "url": "https://www.openstreetmap.org/node/11816385469",
+        "cuisine": "russian",
+        "hours": "Mo-Su 11:00-00:00",
+        "address": "1411 愚园路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-m3-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "m3 coffee",
+        "en": "m3 coffee",
+        "zh": "三立方"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Shanghai.",
+        "en": "Café, in central Shanghai.",
+        "zh": "位于上海市中心的咖啡馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2327611,
+        "lng": 121.4771845
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13759106401",
+        "url": "https://www.openstreetmap.org/node/13759106401",
+        "cuisine": "coffee_shop",
+        "hours": "Mo-Su 08:00-16:00",
+        "address": "550 延安东路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-m3-offee",
+      "source": "generated",
+      "title": {
+        "fr": "m3 сoffee",
+        "en": "m3 сoffee",
+        "zh": "三立方咖啡"
+      },
+      "summary": {
+        "fr": "Café à 3 km au sud-ouest du centre de Shanghai.",
+        "en": "Café, 3 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约3公里处的咖啡馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2129578,
+        "lng": 121.4537631
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/13759082702",
+        "url": "https://www.openstreetmap.org/node/13759082702",
+        "cuisine": "cake;coffee_shop",
+        "hours": "Mo-Su 09:00-20:00",
+        "address": "58 永康路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-bar-constellation-no-3",
+      "source": "generated",
+      "title": {
+        "fr": "Bar Constellation No. 3",
+        "en": "Bar Constellation No. 3",
+        "zh": "酒池星座"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Shanghai.",
+        "en": "Bar, in central Shanghai.",
+        "zh": "位于上海市中心的酒吧。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2316346,
+        "lng": 121.4661329
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4397696184",
+        "url": "https://www.openstreetmap.org/node/4397696184",
+        "hours": "Mo-Su 19:00-02:00",
+        "address": "253 黄陂北路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-captain-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Captain Bar",
+        "en": "Captain Bar",
+        "zh": "船长酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Shanghai.",
+        "en": "Bar, in central Shanghai.",
+        "zh": "位于上海市中心的酒吧。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2373006,
+        "lng": 121.4849665
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/784179386",
+        "url": "https://www.openstreetmap.org/node/784179386",
+        "hours": "Mo-Su 12:00-01:00",
+        "address": "37 福州路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-tor-bund-no-1-terrace-bar",
+      "source": "generated",
+      "title": {
+        "fr": "TOR Bund No.1 Terrace Bar",
+        "en": "TOR Bund No.1 Terrace Bar",
+        "zh": "TOR外滩一号·露台酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Shanghai.",
+        "en": "Bar, in central Shanghai.",
+        "zh": "位于上海市中心的酒吧。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2354964,
+        "lng": 121.4869013
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/13850314001",
+        "url": "https://www.openstreetmap.org/node/13850314001",
+        "hours": "Mo-Su 14:00-02:00",
+        "address": "1 中山东一路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-beer-lady",
+      "source": "generated",
+      "title": {
+        "fr": "Beer lady",
+        "en": "Beer lady",
+        "zh": "啤酒阿姨"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au nord-ouest du centre de Shanghai.",
+        "en": "Bar, 2 km northwest of central Shanghai.",
+        "zh": "位于上海市中心西北约2公里处的酒吧。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2420013,
+        "lng": 121.4619902
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5376831022",
+        "url": "https://www.openstreetmap.org/node/5376831022",
+        "hours": "24/7",
+        "address": "1247 南苏州路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-aloe",
+      "source": "generated",
+      "title": {
+        "fr": "aloe",
+        "en": "aloe",
+        "zh": "炉烩"
+      },
+      "summary": {
+        "fr": "Bar à 5 km au sud-ouest du centre de Shanghai.",
+        "en": "Bar, 5 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约5公里处的酒吧。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2077105,
+        "lng": 121.4334754
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/3106551392",
+        "url": "https://www.openstreetmap.org/node/3106551392",
+        "hours": "Mo-Su 17:00-02:00",
+        "address": "37 泰安路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-mingri-brewing",
+      "source": "generated",
+      "title": {
+        "fr": "Mingri Brewing",
+        "en": "Mingri Brewing",
+        "zh": "明日酿造"
+      },
+      "summary": {
+        "fr": "Bar à 2 km au nord-ouest du centre de Shanghai.",
+        "en": "Bar, 2 km northwest of central Shanghai.",
+        "zh": "位于上海市中心西北约2公里处的酒吧。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2416043,
+        "lng": 121.4625497
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/13673199601",
+        "url": "https://www.openstreetmap.org/node/13673199601",
+        "hours": "Mo-Su 11:00-02:00",
+        "address": "356 新闸路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-come-out",
+      "source": "generated",
+      "title": {
+        "fr": "Come Out",
+        "en": "Come Out",
+        "zh": "出来喝酒"
+      },
+      "summary": {
+        "fr": "Bar à 3 km à l'ouest du centre de Shanghai.",
+        "en": "Bar, 3 km west of central Shanghai.",
+        "zh": "位于上海市中心西约3公里处的酒吧。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2320502,
+        "lng": 121.4379778
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/12142475001",
+        "url": "https://www.openstreetmap.org/node/12142475001",
+        "hours": "Mo-Su 17:30-02:00",
+        "address": "372 胶州路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-found-158-datong-mill",
+      "source": "generated",
+      "title": {
+        "fr": "Found 158 (Datong Mill)",
+        "en": "Found 158 (Datong Mill)",
+        "zh": "大同坊"
+      },
+      "summary": {
+        "fr": "Bar en plein centre de Shanghai.",
+        "en": "Bar, in central Shanghai.",
+        "zh": "位于上海市中心的酒吧。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2252041,
+        "lng": 121.4617683
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5535127325",
+        "url": "https://www.openstreetmap.org/node/5535127325",
+        "cuisine": "american;bagel;bavarian;burger;german;barbecue;international;italian_pizza;coffee_shop;brazilian;mexican;pizza;steak_house;turkish"
+      }
+    },
+    {
+      "slug": "osm-shanghai-monopoly-of-tea-sales",
+      "source": "generated",
+      "title": {
+        "fr": "Monopoly of Tea Sales",
+        "en": "Monopoly of Tea Sales",
+        "zh": "茶叶专卖"
+      },
+      "summary": {
+        "fr": "Maison de thé à 4 km au sud-ouest du centre de Shanghai.",
+        "en": "Teahouse, 4 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约4公里处的茶馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2144932,
+        "lng": 121.4412455
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/7093129103",
+        "url": "https://www.openstreetmap.org/node/7093129103",
+        "address": "五原路"
+      }
+    },
+    {
+      "slug": "osm-shanghai-marriage-market",
+      "source": "generated",
+      "title": {
+        "fr": "Marriage Market",
+        "en": "Marriage Market",
+        "zh": "相亲角"
+      },
+      "summary": {
+        "fr": "Marché en plein centre de Shanghai.",
+        "en": "Market, in central Shanghai.",
+        "zh": "位于上海市中心的市场。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.2341824,
+        "lng": 121.4681674
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "none",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6576727888",
+        "url": "https://www.openstreetmap.org/node/6576727888"
+      }
+    },
+    {
+      "slug": "osm-shanghai-tearoom",
+      "source": "generated",
+      "title": {
+        "fr": "Tearoom",
+        "en": "Tearoom",
+        "zh": "茶室"
+      },
+      "summary": {
+        "fr": "Maison de thé à 2 km au sud-ouest du centre de Shanghai.",
+        "en": "Teahouse, 2 km southwest of central Shanghai.",
+        "zh": "位于上海市中心西南约2公里处的茶馆。"
+      },
+      "citySlug": "shanghai",
+      "district": {
+        "fr": "Shanghai",
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "coordinates": {
+        "lat": 31.218924,
+        "lng": 121.464101
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "way/734421245",
+        "url": "https://www.openstreetmap.org/way/734421245"
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "added": [
+    {
+      "slug": "osm-hefei-a-family-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "A Family Restaurant",
+        "en": "A Family Restaurant",
+        "zh": "一家人酒楼"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au nord-est du centre d'Hefei.",
+        "en": "Restaurant, 6 km northeast of central Hefei.",
+        "zh": "位于合肥市中心东北约6公里处的餐厅。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8660997,
+        "lng": 117.2535901
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/9341160256",
+        "url": "https://www.openstreetmap.org/node/9341160256",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-hefei-coffee-shop",
+      "source": "generated",
+      "title": {
+        "fr": "Coffee Shop",
+        "en": "Coffee Shop",
+        "zh": "鹿岛自然科普营地"
+      },
+      "summary": {
+        "fr": "Café à 8 km au nord-est du centre d'Hefei.",
+        "en": "Café, 8 km northeast of central Hefei.",
+        "zh": "位于合肥市中心东北约8公里处的咖啡馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8735142,
+        "lng": 117.2882223
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/13406995935",
+        "url": "https://www.openstreetmap.org/node/13406995935",
+        "cuisine": "coffee_shop"
+      }
+    },
+    {
+      "slug": "osm-hefei-macao-imperial-tea",
+      "source": "generated",
+      "title": {
+        "fr": "Macao Imperial Tea",
+        "en": "Macao Imperial Tea",
+        "zh": "澳門皇茶"
+      },
+      "summary": {
+        "fr": "Café à 7 km au nord-est du centre d'Hefei.",
+        "en": "Café, 7 km northeast of central Hefei.",
+        "zh": "位于合肥市中心东北约7公里处的咖啡馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8800509,
+        "lng": 117.2620684
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/6639414086",
+        "url": "https://www.openstreetmap.org/node/6639414086"
+      }
+    }
+  ]
+}

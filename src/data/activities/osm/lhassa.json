@@ -1,0 +1,519 @@
+{
+  "added": [
+    {
+      "slug": "osm-lhassa-cmgd-coffe",
+      "source": "generated",
+      "title": {
+        "fr": "CMGD COFFE",
+        "en": "CMGD COFFE",
+        "zh": "赤美衮登咖啡"
+      },
+      "summary": {
+        "fr": "Café à 9 km à l'ouest du centre de Lhassa.",
+        "en": "Café, 9 km west of central Lhasa.",
+        "zh": "位于拉萨市中心西约9公里处的咖啡馆。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6625335,
+        "lng": 91.0829599
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/8185851317",
+        "url": "https://www.openstreetmap.org/node/8185851317",
+        "cuisine": "cake;coffee_shop",
+        "hours": "Mo-Su 09:00-22:00",
+        "address": "188号 北京西路"
+      }
+    },
+    {
+      "slug": "osm-lhassa-dunya-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Dunya restaurant",
+        "en": "Dunya restaurant",
+        "zh": "顿尼亚餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km à l'ouest du centre de Lhassa.",
+        "en": "Noodle shop, 4 km west of central Lhasa.",
+        "zh": "位于拉萨市中心西约4公里处的面馆。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.655688,
+        "lng": 91.1311012
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4357441992",
+        "url": "https://www.openstreetmap.org/node/4357441992",
+        "cuisine": "burger;noodles;pasta;curry;italian_pizza;local",
+        "hours": "Mo-Su 08:00-10:00, 17:00-23:00",
+        "address": "100 北京东路"
+      }
+    },
+    {
+      "slug": "osm-lhassa-third-eye-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Third Eye Restaurant",
+        "en": "Third Eye Restaurant",
+        "zh": "尼泊尔雪莲餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 3 km à l'ouest du centre de Lhassa.",
+        "en": "Restaurant, 3 km west of central Lhasa.",
+        "zh": "位于拉萨市中心西约3公里处的餐厅。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6546894,
+        "lng": 91.1368592
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/10794149205",
+        "url": "https://www.openstreetmap.org/node/10794149205",
+        "cuisine": "curry"
+      }
+    },
+    {
+      "slug": "osm-lhassa-amdonorzen-tibetan-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "AmdoNorzen Tibetan Restaurant",
+        "en": "AmdoNorzen Tibetan Restaurant",
+        "zh": "安多诺增藏餐"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'ouest du centre de Lhassa.",
+        "en": "Restaurant, 4 km west of central Lhasa.",
+        "zh": "位于拉萨市中心西约4公里处的餐厅。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6546261,
+        "lng": 91.134819
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/4797417022",
+        "url": "https://www.openstreetmap.org/node/4797417022",
+        "cuisine": "local"
+      }
+    },
+    {
+      "slug": "osm-lhassa-woeser-zedroe-tibetan-reataurant",
+      "source": "generated",
+      "title": {
+        "fr": "Woeser Zedroe Tibetan Reataurant",
+        "en": "Woeser Zedroe Tibetan Reataurant",
+        "zh": "光明商店餐馆"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'ouest du centre de Lhassa.",
+        "en": "Restaurant, 4 km west of central Lhasa.",
+        "zh": "位于拉萨市中心西约4公里处的餐厅。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6536501,
+        "lng": 91.1292704
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/5596091221",
+        "url": "https://www.openstreetmap.org/node/5596091221",
+        "cuisine": "local"
+      }
+    },
+    {
+      "slug": "osm-lhassa-chongqing-noodle-house",
+      "source": "generated",
+      "title": {
+        "fr": "Chongqing noodle house",
+        "en": "Chongqing noodle house",
+        "zh": "重庆小面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 4 km à l'ouest du centre de Lhassa.",
+        "en": "Noodle shop, 4 km west of central Lhasa.",
+        "zh": "位于拉萨市中心西约4公里处的面馆。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6551941,
+        "lng": 91.1346527
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/5598229121",
+        "url": "https://www.openstreetmap.org/node/5598229121"
+      }
+    },
+    {
+      "slug": "osm-lhassa-lhasa-namaste",
+      "source": "generated",
+      "title": {
+        "fr": "Lhasa Namaste",
+        "en": "Lhasa Namaste",
+        "zh": "娜玛瑟德餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'ouest du centre de Lhassa.",
+        "en": "Restaurant, 4 km west of central Lhasa.",
+        "zh": "位于拉萨市中心西约4公里处的餐厅。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6524501,
+        "lng": 91.1274539
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/9164450917",
+        "url": "https://www.openstreetmap.org/node/9164450917",
+        "address": "2nd floor"
+      }
+    },
+    {
+      "slug": "osm-lhassa-snowland-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Snowland Restaurant",
+        "en": "Snowland Restaurant",
+        "zh": "雪域餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'ouest du centre de Lhassa.",
+        "en": "Restaurant, 4 km west of central Lhasa.",
+        "zh": "位于拉萨市中心西约4公里处的餐厅。"
+      },
+      "citySlug": "lhassa",
+      "district": {
+        "fr": "Lhassa",
+        "en": "Lhasa",
+        "zh": "拉萨"
+      },
+      "coordinates": {
+        "lat": 29.6543783,
+        "lng": 91.1299661
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 42,
+      "badges": [],
+      "osm": {
+        "id": "node/4796090121",
+        "url": "https://www.openstreetmap.org/node/4796090121",
+        "cuisine": "local;chinese;indian;pizza"
+      }
+    }
+  ]
+}

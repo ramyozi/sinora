@@ -150,6 +150,18 @@ export interface ActivityVoyage {
   website?: string;
 }
 
+// Adresse tiree d'OpenStreetMap (ODbL) : infos pratiques telles que saisies
+// par les contributeurs, sans avis.
+export interface ActivityOsm {
+  /** Element OpenStreetMap (« node/123 », « way/456 »). */
+  id: string;
+  url: string;
+  cuisine?: string;
+  hours?: string;
+  website?: string;
+  address?: string;
+}
+
 // Modele principal d'une activite.
 //
 // Les champs marques optionnels ne sont pas toujours disponibles pour les
@@ -241,6 +253,8 @@ export interface Activity {
   // --- Guide de terrain ---
   /** Fiche Wikivoyage du lieu, en anglais. */
   voyage?: ActivityVoyage;
+  /** Fiche OpenStreetMap du lieu (adresses de quartier). */
+  osm?: ActivityOsm;
 
   // --- Liens produit ---
   /** Slugs d'autres activites liees. */

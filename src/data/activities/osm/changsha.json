@@ -1,0 +1,709 @@
+{
+  "added": [
+    {
+      "slug": "osm-changsha-aizi-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Aizi Noodles",
+        "en": "Aizi Noodles",
+        "zh": "矮子粉店"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 3 km au sud-est du centre de Changsha.",
+        "en": "Noodle shop, 3 km southeast of central Changsha.",
+        "zh": "位于长沙市中心东南约3公里处的面馆。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.213027,
+        "lng": 112.96928
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/4393335792",
+        "url": "https://www.openstreetmap.org/node/4393335792",
+        "cuisine": "chinese;noodles",
+        "hours": "Mo-Su 06:30-02:30"
+      }
+    },
+    {
+      "slug": "osm-changsha-kaka-hot-pot",
+      "source": "generated",
+      "title": {
+        "fr": "KaKa Hot Pot",
+        "en": "KaKa Hot Pot",
+        "zh": "咖咖火锅"
+      },
+      "summary": {
+        "fr": "Fondue chinoise à 5 km au sud-est du centre de Changsha.",
+        "en": "Hot pot restaurant, 5 km southeast of central Changsha.",
+        "zh": "位于长沙市中心东南约5公里处的火锅店。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1915251,
+        "lng": 112.9699146
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Fondue chinoise",
+        "en": "Hot pot restaurant",
+        "zh": "火锅店"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/11697718363",
+        "url": "https://www.openstreetmap.org/node/11697718363",
+        "cuisine": "chinese;hotpot"
+      }
+    },
+    {
+      "slug": "osm-changsha-lanzhou-noodles-china",
+      "source": "generated",
+      "title": {
+        "fr": "Lanzhou noodles, China",
+        "en": "Lanzhou noodles, China",
+        "zh": "中国兰州拉面"
+      },
+      "summary": {
+        "fr": "Restaurant de nouilles à 6 km au sud du centre de Changsha.",
+        "en": "Noodle shop, 6 km south of central Changsha.",
+        "zh": "位于长沙市中心南约6公里处的面馆。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1699392,
+        "lng": 112.934072
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant de nouilles",
+        "en": "Noodle shop",
+        "zh": "面馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/9299427873",
+        "url": "https://www.openstreetmap.org/node/9299427873",
+        "cuisine": "chinese;noodles"
+      }
+    },
+    {
+      "slug": "osm-changsha-wenheyou",
+      "source": "generated",
+      "title": {
+        "fr": "Wenheyou",
+        "en": "Wenheyou",
+        "zh": "文和友"
+      },
+      "summary": {
+        "fr": "Restaurant à 5 km au sud-est du centre de Changsha.",
+        "en": "Restaurant, 5 km southeast of central Changsha.",
+        "zh": "位于长沙市中心东南约5公里处的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1923571,
+        "lng": 112.9641942
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/10796263239",
+        "url": "https://www.openstreetmap.org/node/10796263239",
+        "hours": "Mo-Su,PH 11:00-03:00",
+        "address": "36号 湘江中路"
+      }
+    },
+    {
+      "slug": "osm-changsha-shenghua-cafeteria-building",
+      "source": "generated",
+      "title": {
+        "fr": "Shenghua Cafeteria Building",
+        "en": "Shenghua Cafeteria Building",
+        "zh": "中南大学二食堂"
+      },
+      "summary": {
+        "fr": "Restaurant à 7 km au sud du centre de Changsha.",
+        "en": "Restaurant, 7 km south of central Changsha.",
+        "zh": "位于长沙市中心南约7公里处的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1624862,
+        "lng": 112.9299892
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "osm": {
+        "id": "node/1660218369",
+        "url": "https://www.openstreetmap.org/node/1660218369",
+        "cuisine": "chinese",
+        "hours": "Mo-Su,PH 06:00-22:00",
+        "website": "http://hqjt.csu.edu.cn/"
+      }
+    },
+    {
+      "slug": "osm-changsha-tai-zhen-da",
+      "source": "generated",
+      "title": {
+        "fr": "Tai Zhen Da",
+        "en": "Tai Zhen Da",
+        "zh": "泰真打"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au sud du centre de Changsha.",
+        "en": "Restaurant, 6 km south of central Changsha.",
+        "zh": "位于长沙市中心南约6公里处的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1700013,
+        "lng": 112.934448
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/9299427886",
+        "url": "https://www.openstreetmap.org/node/9299427886",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-changsha-the-8th-cafeteria-of-centel-south-universtiy",
+      "source": "generated",
+      "title": {
+        "fr": "The 8th Cafeteria of Centel South Universtiy",
+        "en": "The 8th Cafeteria of Centel South Universtiy",
+        "zh": "中南大学八食堂"
+      },
+      "summary": {
+        "fr": "Restaurant à 8 km au sud du centre de Changsha.",
+        "en": "Restaurant, 8 km south of central Changsha.",
+        "zh": "位于长沙市中心南约8公里处的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.16041,
+        "lng": 112.9317231
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 46,
+      "badges": [],
+      "osm": {
+        "id": "node/1308886013",
+        "url": "https://www.openstreetmap.org/node/1308886013",
+        "cuisine": "chinese",
+        "website": "http://hqjt.csu.edu.cn/"
+      }
+    },
+    {
+      "slug": "osm-changsha-tea-gogames",
+      "source": "generated",
+      "title": {
+        "fr": "tea gogames",
+        "en": "tea gogames",
+        "zh": "茶谷轩茶楼（棋社）"
+      },
+      "summary": {
+        "fr": "Café en plein centre de Changsha.",
+        "en": "Café, in central Changsha.",
+        "zh": "位于长沙市中心的咖啡馆。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.2343458,
+        "lng": 112.9423474
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/8230479217",
+        "url": "https://www.openstreetmap.org/node/8230479217"
+      }
+    },
+    {
+      "slug": "osm-changsha-tiantai-station",
+      "source": "generated",
+      "title": {
+        "fr": "Tiantai station",
+        "en": "Tiantai station",
+        "zh": "天台驿站"
+      },
+      "summary": {
+        "fr": "Bar à 6 km au sud du centre de Changsha.",
+        "en": "Bar, 6 km south of central Changsha.",
+        "zh": "位于长沙市中心南约6公里处的酒吧。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1699142,
+        "lng": 112.9342702
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/9299427875",
+        "url": "https://www.openstreetmap.org/node/9299427875"
+      }
+    },
+    {
+      "slug": "osm-changsha-living-room-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Living Room Coffee",
+        "en": "Living Room Coffee",
+        "zh": "起居室咖啡"
+      },
+      "summary": {
+        "fr": "Café à 7 km au sud-est du centre de Changsha.",
+        "en": "Café, 7 km southeast of central Changsha.",
+        "zh": "位于长沙市中心东南约7公里处的咖啡馆。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1941609,
+        "lng": 112.9970691
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/11891785669",
+        "url": "https://www.openstreetmap.org/node/11891785669"
+      }
+    },
+    {
+      "slug": "osm-changsha-upper-seat",
+      "source": "generated",
+      "title": {
+        "fr": "upper seat",
+        "en": "upper seat",
+        "zh": "上座"
+      },
+      "summary": {
+        "fr": "Restaurant à 9 km au sud du centre de Changsha.",
+        "en": "Restaurant, 9 km south of central Changsha.",
+        "zh": "位于长沙市中心南约9公里处的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1491241,
+        "lng": 112.9355572
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/5377819123",
+        "url": "https://www.openstreetmap.org/node/5377819123"
+      }
+    }
+  ]
+}

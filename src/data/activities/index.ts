@@ -4,6 +4,7 @@ import { chengduActivities } from "./dataset/chengdu";
 import { xianActivities } from "./dataset/xian";
 import { generatedActivities } from "./generated";
 import { voyageByCity } from "./voyage";
+import { osmByCity } from "./osm";
 import { withPlaceSummary } from "./summary";
 import { getAllCities } from "../cities";
 import { voyageAliasRedirects } from "../../services/activities/voyage/build";
@@ -112,6 +113,10 @@ export const activities: Activity[] = [
     c.added
       .filter((a) => !baseSlugs.has(a.slug) && !isExcludedGenerated(a.slug))
       .map(placed),
+  ),
+  // Adresses de quartier OpenStreetMap (restaurants, cafes, bars, marches).
+  ...Object.values(osmByCity).flatMap((c) =>
+    c.added.filter((a) => !isExcludedGenerated(a.slug)),
   ),
 ];
 

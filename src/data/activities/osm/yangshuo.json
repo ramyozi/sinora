@@ -1,0 +1,1099 @@
+{
+  "added": [
+    {
+      "slug": "osm-yangshuo-mojo-rooftop-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Mojo Rooftop Bar",
+        "en": "Mojo Rooftop Bar",
+        "zh": "Mojo屋顶酒吧"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Yangshuo.",
+        "en": "Bar, in central Yangshuo.",
+        "zh": "位于阳朔市中心的酒吧。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7792795,
+        "lng": 110.4921055
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 58,
+      "badges": [],
+      "osm": {
+        "id": "node/5906502386",
+        "url": "https://www.openstreetmap.org/node/5906502386",
+        "cuisine": "no",
+        "hours": "Mo-Su 19:00-03:00",
+        "website": "https://www.facebook.com/mojorooftopbar/",
+        "address": "20 西街"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-home-cooking-place",
+      "source": "generated",
+      "title": {
+        "fr": "Home Cooking Place",
+        "en": "Home Cooking Place",
+        "zh": "闲来私房菜"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Yangshuo.",
+        "en": "Restaurant, in central Yangshuo.",
+        "zh": "位于阳朔市中心的餐厅。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7765357,
+        "lng": 110.4883948
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 56,
+      "badges": [],
+      "osm": {
+        "id": "node/11945263969",
+        "url": "https://www.openstreetmap.org/node/11945263969",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 10:30-21:30",
+        "website": "https://www.homecookingplace.com/",
+        "address": "115D New West Street"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-ganga-impression-namo-namo-indian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Ganga Impression Namo Namo Indian Restaurant",
+        "en": "Ganga Impression Namo Namo Indian Restaurant",
+        "zh": "恒河·印象印度餐厅(桂花路店)"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Yangshuo.",
+        "en": "Restaurant, in central Yangshuo.",
+        "zh": "位于阳朔市中心的餐厅。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7793164,
+        "lng": 110.4897876
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/6953570185",
+        "url": "https://www.openstreetmap.org/node/6953570185",
+        "cuisine": "indian",
+        "hours": "Mo-Su 15:00-22:00",
+        "address": "110B 叠翠路"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-lucy-s-cafe-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Lucy's Cafe & Bar",
+        "en": "Lucy's Cafe & Bar",
+        "zh": "露茜餐吧"
+      },
+      "summary": {
+        "fr": "Café en plein centre d'Yangshuo.",
+        "en": "Café, in central Yangshuo.",
+        "zh": "位于阳朔市中心的咖啡馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7787827,
+        "lng": 110.4895853
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 54,
+      "badges": [],
+      "osm": {
+        "id": "node/5001106821",
+        "url": "https://www.openstreetmap.org/node/5001106821",
+        "cuisine": "chinese",
+        "hours": "Mo-Su 10:00-23:00",
+        "address": "30 桂花路"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-pure-lotus-vegerarian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Pure Lotus Vegerarian Restaurant",
+        "en": "Pure Lotus Vegerarian Restaurant",
+        "zh": "暗香疏影素菜馆"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Yangshuo.",
+        "en": "Restaurant, in central Yangshuo.",
+        "zh": "位于阳朔市中心的餐厅。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7791664,
+        "lng": 110.4917334
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/5617462921",
+        "url": "https://www.openstreetmap.org/node/5617462921",
+        "hours": "24/7",
+        "address": "26 West Street"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-rock-n-grill-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Rock n Grill Restaurant",
+        "en": "Rock n Grill Restaurant",
+        "zh": "山色西餐厅·音乐餐厅"
+      },
+      "summary": {
+        "fr": "Cuisine régionale en plein centre d'Yangshuo.",
+        "en": "Regional cuisine, in central Yangshuo.",
+        "zh": "位于阳朔市中心的地方菜馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7781812,
+        "lng": 110.4896288
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Cuisine régionale",
+        "en": "Regional cuisine",
+        "zh": "地方菜馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/837060355",
+        "url": "https://www.openstreetmap.org/node/837060355",
+        "cuisine": "Asian_and_Western;regional"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-zermo-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Zermo Coffee",
+        "en": "Zermo Coffee",
+        "zh": "泽而沐咖啡"
+      },
+      "summary": {
+        "fr": "Café en plein centre d'Yangshuo.",
+        "en": "Café, in central Yangshuo.",
+        "zh": "位于阳朔市中心的咖啡馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.781184,
+        "lng": 110.4903656
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/12743996501",
+        "url": "https://www.openstreetmap.org/node/12743996501",
+        "cuisine": "coffee_shop",
+        "hours": "Mo-Su 09:00-22:00"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-simple-peach-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Simple Peach Coffee",
+        "en": "Simple Peach Coffee",
+        "zh": "朴桃咖啡"
+      },
+      "summary": {
+        "fr": "Café à 2 km à l'ouest du centre d'Yangshuo.",
+        "en": "Café, 2 km west of central Yangshuo.",
+        "zh": "位于阳朔市中心西约2公里处的咖啡馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7739354,
+        "lng": 110.4757476
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 52,
+      "badges": [],
+      "osm": {
+        "id": "node/4290504641",
+        "url": "https://www.openstreetmap.org/node/4290504641",
+        "hours": "Mo-Su 09:00-23:00",
+        "address": "41 城北路"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-rosewood",
+      "source": "generated",
+      "title": {
+        "fr": "Rosewood",
+        "en": "Rosewood",
+        "zh": "玫瑰木餐厅(阳朔西街店)"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Yangshuo.",
+        "en": "Restaurant, in central Yangshuo.",
+        "zh": "位于阳朔市中心的餐厅。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7786319,
+        "lng": 110.4906917
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/9144676085",
+        "url": "https://www.openstreetmap.org/node/9144676085",
+        "cuisine": "international;hong-kongese"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-guilin-fragrant-xiaochao",
+      "source": "generated",
+      "title": {
+        "fr": "Guilin Fragrant Xiaochao",
+        "en": "Guilin Fragrant Xiaochao",
+        "zh": "桂香小炒店"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Yangshuo.",
+        "en": "Restaurant, in central Yangshuo.",
+        "zh": "位于阳朔市中心的餐厅。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7855858,
+        "lng": 110.4874384
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/5745362521",
+        "url": "https://www.openstreetmap.org/node/5745362521",
+        "cuisine": "chinese"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-herbs-forest",
+      "source": "generated",
+      "title": {
+        "fr": "Herbs Forest",
+        "en": "Herbs Forest",
+        "zh": "香草森林"
+      },
+      "summary": {
+        "fr": "Maison de thé à 5 km au sud-ouest du centre d'Yangshuo.",
+        "en": "Teahouse, 5 km southwest of central Yangshuo.",
+        "zh": "位于阳朔市中心西南约5公里处的茶馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7586809,
+        "lng": 110.4494226
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 48,
+      "badges": [],
+      "osm": {
+        "id": "node/5222887525",
+        "url": "https://www.openstreetmap.org/node/5222887525",
+        "cuisine": "sandwich;tea;coffee_shop"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-pica-pica-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Pica Pica Bar",
+        "en": "Pica Pica Bar",
+        "zh": "喜鹊音乐酒馆(西街店)"
+      },
+      "summary": {
+        "fr": "Bar en plein centre d'Yangshuo.",
+        "en": "Bar, in central Yangshuo.",
+        "zh": "位于阳朔市中心的酒吧。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7787848,
+        "lng": 110.4907308
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/9144676221",
+        "url": "https://www.openstreetmap.org/node/9144676221"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-cloud-nine",
+      "source": "generated",
+      "title": {
+        "fr": "Cloud Nine",
+        "en": "Cloud Nine",
+        "zh": "聚福楼"
+      },
+      "summary": {
+        "fr": "Restaurant en plein centre d'Yangshuo.",
+        "en": "Restaurant, in central Yangshuo.",
+        "zh": "位于阳朔市中心的餐厅。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.777458,
+        "lng": 110.4898304
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/837060349",
+        "url": "https://www.openstreetmap.org/node/837060349"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-ran-cafe-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Ran Café Bar",
+        "en": "Ran Café Bar",
+        "zh": "乱了咖啡吧"
+      },
+      "summary": {
+        "fr": "Café en plein centre d'Yangshuo.",
+        "en": "Café, in central Yangshuo.",
+        "zh": "位于阳朔市中心的咖啡馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7786392,
+        "lng": 110.4897346
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4367713197",
+        "url": "https://www.openstreetmap.org/node/4367713197"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-twin-peaks-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Twin Peaks Cafe",
+        "en": "Twin Peaks Cafe",
+        "zh": "李萍咖啡屋"
+      },
+      "summary": {
+        "fr": "Café en plein centre d'Yangshuo.",
+        "en": "Café, in central Yangshuo.",
+        "zh": "位于阳朔市中心的咖啡馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.778902,
+        "lng": 110.4895024
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/4290504637",
+        "url": "https://www.openstreetmap.org/node/4290504637"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-li-river-farmer-s-inn",
+      "source": "generated",
+      "title": {
+        "fr": "li river farmer's inn",
+        "en": "li river farmer's inn",
+        "zh": "狮龙鼎锅饭"
+      },
+      "summary": {
+        "fr": "Restaurant à 4 km à l'est du centre d'Yangshuo.",
+        "en": "Restaurant, 4 km east of central Yangshuo.",
+        "zh": "位于阳朔市中心东约4公里处的餐厅。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7726731,
+        "lng": 110.5323276
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/3098270640",
+        "url": "https://www.openstreetmap.org/node/3098270640"
+      }
+    },
+    {
+      "slug": "osm-yangshuo-yangshuo-village-inn",
+      "source": "generated",
+      "title": {
+        "fr": "Yangshuo Village Inn",
+        "en": "Yangshuo Village Inn",
+        "zh": "听月楼"
+      },
+      "summary": {
+        "fr": "Restaurant à 6 km au sud du centre d'Yangshuo.",
+        "en": "Restaurant, 6 km south of central Yangshuo.",
+        "zh": "位于阳朔市中心南约6公里处的餐厅。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.722743,
+        "lng": 110.47461
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 90
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 80,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 44,
+      "badges": [],
+      "osm": {
+        "id": "node/2668118397",
+        "url": "https://www.openstreetmap.org/node/2668118397"
+      }
+    }
+  ]
+}

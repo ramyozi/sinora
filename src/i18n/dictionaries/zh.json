@@ -1870,6 +1870,25 @@
       "prepare": "准备",
       "myTrip": "我的行程",
       "main": "主导航"
+    },
+    "home": {
+      "kicker": "{cities} 座城市，{places} 个地点，每月活动一览",
+      "title": "{month}去中国哪里？",
+      "search": "城市、地点或活动",
+      "searchLabel": "搜索",
+      "citiesTitle": "当季城市",
+      "allCities": "全部城市",
+      "inMonth": "{month}活动",
+      "agenda": "完整日程",
+      "noEvents": "本月暂无公布的活动。",
+      "wants": "想要",
+      "prepTitle": "出发准备",
+      "prepText": "签证、eSIM、移动支付、应用：出发前要办好的事。",
+      "places": "{n} 个地点",
+      "addresses": "{n} 个地点",
+      "visa": "签证",
+      "esim": "eSIM",
+      "pay": "支付"
     }
   }
 }

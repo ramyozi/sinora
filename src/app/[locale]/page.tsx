@@ -28,6 +28,8 @@ import { UpcomingEvents } from "@/components/home/upcoming-events";
 import { Themes } from "@/components/home/themes";
 import { Cities } from "@/components/home/cities";
 import { CtaBand } from "@/components/home/cta-band";
+import { V2Home } from "@/components/v2/home/home";
+import { getUi } from "@/lib/ui-version.server";
 
 // Les apercus (temps fort, evenements du mois) suivent la date du jour.
 export const revalidate = 3600;
@@ -90,6 +92,59 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
     .filter(([, list]) => list.length >= MIN_THEME_ACTIVITIES)
     .sort((a, b) => b[1].length - a[1].length)
     .slice(0, MAX_THEMES);
+
+  if ((await getUi()) === "v2") {
+    const signCities = getFeaturedCities().slice(0, 6);
+    const placesByCity = new Map<string, number>();
+    for (const a of activities) {
+      placesByCity.set(a.citySlug, (placesByCity.get(a.citySlug) ?? 0) + 1);
+    }
+    const monthEvents = upcomingHighlights(events, today, 4, 45);
+    const v2Themes = themeCategories.slice(0, 4);
+    const [signImages, eventImages, v2ThemeImages] = await Promise.all([
+      Promise.all(signCities.map((c) => getWikiLeadImage(c.wikiTitle))),
+      Promise.all(
+        monthEvents.map(({ event }) =>
+          eventImage(
+            event,
+            cities.find((c) => c.slug === event.citySlug)?.wikiTitle,
+          ),
+        ),
+      ),
+      Promise.all(v2Themes.map(([, list]) => firstImage(list))),
+    ]);
+    return (
+      <V2Home
+        locale={locale}
+        dict={dict}
+        data={{
+          today,
+          cityCount: cities.length,
+          activityCount: activities.length,
+          hero: signImages[0] ?? null,
+          quickCities: signCities.slice(0, 4).map((c) => ({
+            slug: c.slug,
+            name: c.name[locale],
+          })),
+          signs: signCities.map((city, i) => ({
+            city,
+            places: placesByCity.get(city.slug) ?? 0,
+            image: signImages[i] ?? null,
+          })),
+          events: monthEvents.map((h, i) => ({
+            ...h,
+            image: eventImages[i] ?? null,
+            city: cities.find((c) => c.slug === h.event.citySlug) ?? null,
+          })),
+          themes: v2Themes.map(([category, list], i) => ({
+            category,
+            count: list.length,
+            image: v2ThemeImages[i] ?? null,
+          })),
+        }}
+      />
+    );
+  }
 
   const featured = getFeaturedCities().slice(0, 3);
   const upcoming = upcomingHighlights(events, today, 3);

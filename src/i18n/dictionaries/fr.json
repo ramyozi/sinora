@@ -1870,6 +1870,25 @@
       "prepare": "Préparer",
       "myTrip": "Mon voyage",
       "main": "Navigation principale"
+    },
+    "home": {
+      "kicker": "{cities} villes, {places} lieux, l'agenda mois par mois",
+      "title": "Où partir en Chine en {month} ?",
+      "search": "Ville, lieu ou événement",
+      "searchLabel": "Rechercher",
+      "citiesTitle": "Villes du moment",
+      "allCities": "Toutes les villes",
+      "inMonth": "En {month}",
+      "agenda": "Agenda complet",
+      "noEvents": "Rien d'annoncé pour l'instant ce mois-ci.",
+      "wants": "Envie de",
+      "prepTitle": "Préparer le départ",
+      "prepText": "Visa, eSIM, paiement mobile, applis : ce qu'il faut régler avant de partir.",
+      "places": "{n} lieux",
+      "addresses": "{n} adresses",
+      "visa": "Visa",
+      "esim": "eSIM",
+      "pay": "Paiement"
     }
   }
 }

@@ -214,3 +214,12 @@ a.s-row:hover, a.s-lrow:hover { background: var(--s-sb); }
 @media (prefers-reduced-motion: reduce) {
   .s-rail { scroll-behavior: auto; }
 }
+
+/* Titres posés sur fond marine ou sur photo */
+.s-gnavy .s-h2, .s-photo .s-h2 { color: #fff; }
+@media (min-width: 1024px) {
+  .s-rail.s-rail-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); overflow: visible; max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+  .s-rail.s-rail-grid img { height: 120px; }
+}
+@media (min-width: 1280px) { .s-rail.s-rail-grid { padding: 0; } }
+.s-photo .s-wrap > p, .s-photo .s-wrap > h1 { text-shadow: 0 1px 14px rgba(11,30,59,.7); }

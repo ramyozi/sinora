@@ -1870,6 +1870,25 @@
       "prepare": "Prepare",
       "myTrip": "My trip",
       "main": "Main navigation"
+    },
+    "home": {
+      "kicker": "{cities} cities, {places} places, the events month by month",
+      "title": "Where to go in China in {month}?",
+      "search": "City, place or event",
+      "searchLabel": "Search",
+      "citiesTitle": "Cities right now",
+      "allCities": "All cities",
+      "inMonth": "In {month}",
+      "agenda": "Full calendar",
+      "noEvents": "Nothing announced yet this month.",
+      "wants": "In the mood for",
+      "prepTitle": "Get ready to go",
+      "prepText": "Visa, eSIM, mobile payment, apps: what to sort out before you leave.",
+      "places": "{n} places",
+      "addresses": "{n} places",
+      "visa": "Visa",
+      "esim": "eSIM",
+      "pay": "Payment"
     }
   }
 }

@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.7.0] - 2027-03-08
+
+Huit grandes villes bien mieux couvertes en événements : Canton, Hong Kong, Suzhou, Guilin, Harbin, Hangzhou, Xiamen et Nankin.
+
 ### Ajouté
 
 - Événements, deuxième vague : 39 rendez-vous sourcés pour Canton, Harbin, Hangzhou, Hong Kong, Nankin, Suzhou, Guilin et Xiamen (fêtes des lanternes, marchés aux fleurs de Canton, fête des brioches de Cheung Chau, dragon de feu de Tai Hang, sculptures sur neige de l'île du Soleil, festival de la bière de Harbin, nocturnes des jardins de Suzhou, Sanyuesan, festival de musique de Gulangyu, marathons). Les dates 2027 non encore publiées portent le badge « Dates estimées ».
@@ -142,7 +146,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/ramyozi/sinora/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/ramyozi/sinora/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/ramyozi/sinora/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/ramyozi/sinora/compare/v0.3.0...v0.4.0

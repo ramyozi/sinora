@@ -5,6 +5,7 @@ export type UiVersion = "v1" | "v2";
 
 export const UI_COOKIE = "sinora-ui";
 /** Invitation à essayer la bêta refermée par le visiteur. */
+/** Ancien cookie de l'invitation refermable, effacé au retour de la bêta. */
 export const UI_INVITE_COOKIE = "sinora-ui-invite";
 export const UI_COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
 

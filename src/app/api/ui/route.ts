@@ -23,12 +23,9 @@ export function GET(request: NextRequest) {
     });
   } else if (version === "v1") {
     response.cookies.delete(UI_COOKIE);
-    // Revenu de la bêta : inutile de la lui reproposer en bandeau.
-    response.cookies.set(UI_INVITE_COOKIE, "off", {
-      path: "/",
-      maxAge: UI_COOKIE_MAX_AGE,
-      sameSite: "lax",
-    });
+    // Ancien réglage « invitation refermée » : le bandeau est désormais
+    // toujours affiché, on efface le cookie devenu inutile.
+    response.cookies.delete(UI_INVITE_COOKIE);
   }
   return response;
 }

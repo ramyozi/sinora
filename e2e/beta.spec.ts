@@ -14,7 +14,7 @@ test("l'interface actuelle reste celle par défaut et propose la bêta", async (
 }) => {
   await page.goto("/fr");
   await expect(page.locator("html")).not.toHaveAttribute("data-ui", "v2");
-  await page.getByRole("link", { name: "Essayer la bêta" }).click();
+  await page.getByRole("link", { name: /version améliorée/ }).click();
   await expect(page.locator("html")).toHaveAttribute("data-ui", "v2");
   await expect(page).toHaveURL(/\/fr$/);
 });
@@ -35,10 +35,10 @@ test("le lien ?ui=beta active la bêta et le menu la retire", async ({
     .click();
   await expect(page).toHaveURL(/\/fr\/events$/);
   await expect(page.locator("html")).not.toHaveAttribute("data-ui", "v2");
-  // Revenu de la bêta : plus d'invitation.
-  await expect(page.getByRole("link", { name: "Essayer la bêta" })).toHaveCount(
-    0,
-  );
+  // Revenu de la bêta : le bandeau reste là pour y retourner.
+  await expect(
+    page.getByRole("link", { name: /version améliorée/ }),
+  ).toBeVisible();
 });
 
 test.describe("dans la bêta", () => {

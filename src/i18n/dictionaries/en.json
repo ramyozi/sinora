@@ -1848,9 +1848,7 @@
     "range": "{from} to {to} of {total}"
   },
   "beta": {
-    "invite": "A new interface is coming to Sinora.",
     "inviteAction": "Try the beta",
-    "dismiss": "Close the invitation",
     "footerLink": "Try the new interface (beta)",
     "badge": "Beta",
     "back": "Back to the current interface",
@@ -2005,6 +2003,7 @@
       "dayMany": "{n} days",
       "noDates": "Dates to pick"
     },
-    "settings": "Settings"
+    "settings": "Settings",
+    "marquee": "We're building an improved Sinora: new interface, dark mode and seasonal themes."
   }
 }

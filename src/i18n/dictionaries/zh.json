@@ -1846,9 +1846,7 @@
     "range": "第 {from} 至 {to} 项，共 {total} 项"
   },
   "beta": {
-    "invite": "Sinora 新界面即将上线。",
     "inviteAction": "试用测试版",
-    "dismiss": "关闭邀请",
     "footerLink": "试用新界面（测试版）",
     "badge": "测试版",
     "back": "返回当前界面",
@@ -2003,6 +2001,7 @@
       "dayMany": "{n} 天",
       "noDates": "日期待定"
     },
-    "settings": "设置"
+    "settings": "设置",
+    "marquee": "我们正在打造全新的 Sinora：新界面、深色模式和节日主题。"
   }
 }

@@ -18,7 +18,7 @@ import { V2Header } from "@/components/v2/shell/header";
 import { V2Footer } from "@/components/v2/shell/footer";
 import { TabBar } from "@/components/v2/shell/tab-bar";
 import { tabItems } from "@/components/v2/shell/nav-items";
-import { getUi, isUiInviteDismissed } from "@/lib/ui-version.server";
+import { getUi } from "@/lib/ui-version.server";
 import { getSeason, isSeasonDisabled } from "@/lib/season-theme.server";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -96,10 +96,7 @@ export default async function LocaleLayout({
   // (sans la classe) avec le DOM client (avec la classe) et drop la classe.
   const themeCookie = (await cookies()).get("theme")?.value;
   const themeClass = themeCookie === "dark" ? "dark" : "";
-  const [ui, inviteDismissed] = await Promise.all([
-    getUi(),
-    isUiInviteDismissed(),
-  ]);
+  const ui = await getUi();
 
   const v2 = ui === "v2";
   const [season, seasonDisabled] = v2
@@ -141,7 +138,7 @@ export default async function LocaleLayout({
         ) : (
           <Header locale={locale} dict={dict} />
         )}
-        {!v2 && !inviteDismissed ? <BetaInvite labels={dict.beta} /> : null}
+        {!v2 ? <BetaInvite labels={dict.beta} /> : null}
         <main className="flex-1">{children}</main>
         {v2 ? (
           <>

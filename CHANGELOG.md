@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Partage : un lien vers un événement, une ville ou une activité montre sa photo dans l'aperçu (WhatsApp, LinkedIn, iMessage…), au lieu de l'image générique du site.
+
 ## [1.2.1] - 2027-07-16
 
 Correctif urgent, envoyé en production : aperçus de partage, photos et météo qui disparaissaient sous la charge des API publiques.

@@ -33,4 +33,18 @@ describe("withSocial", () => {
       images: [{ url: "/zh/opengraph-image", width: 1200, height: 630 }],
     });
   });
+
+  it("partage la photo de la page quand elle existe", () => {
+    const withPhoto = withSocial(
+      "fr",
+      { title: "Cerisiers de Yuyuantan - Sinora" },
+      { url: "https://upload.wikimedia.org/a.jpg", alt: "Cerisiers" },
+    );
+    expect(withPhoto.openGraph).toMatchObject({
+      images: [{ url: "https://upload.wikimedia.org/a.jpg", alt: "Cerisiers" }],
+    });
+    expect(withPhoto.twitter).toMatchObject({
+      images: ["https://upload.wikimedia.org/a.jpg"],
+    });
+  });
 });

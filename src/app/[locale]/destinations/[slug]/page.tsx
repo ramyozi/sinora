@@ -40,12 +40,17 @@ export async function generateMetadata({
   if (!isLocale(locale) || !city) return {};
 
   const name = city.name[locale];
-  return withSocial(locale, {
-    title: `${name} - Sinora`,
-    description: city.summary[locale],
-    alternates: { canonical: `/${locale}/destinations/${slug}` },
-    openGraph: { description: city.tagline[locale], type: "article" },
-  });
+  const photo = await getWikiLeadImage(city.wikiTitle);
+  return withSocial(
+    locale,
+    {
+      title: `${name} - Sinora`,
+      description: city.summary[locale],
+      alternates: { canonical: `/${locale}/destinations/${slug}` },
+      openGraph: { description: city.tagline[locale], type: "article" },
+    },
+    photo ? { url: photo.url, alt: name } : null,
+  );
 }
 
 export default async function CityPage({

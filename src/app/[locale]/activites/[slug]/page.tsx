@@ -53,11 +53,16 @@ export async function generateMetadata({
   if (!isLocale(locale)) return {};
   const activity = getActivityBySlug(slug);
   if (!activity) return {};
-  return withSocial(locale, {
-    title: `${activity.title[locale]} - Sinora`,
-    description: activity.summary[locale],
-    alternates: { canonical: `/${locale}/activites/${slug}` },
-  });
+  const photo = await resolveCover(activity);
+  return withSocial(
+    locale,
+    {
+      title: `${activity.title[locale]} - Sinora`,
+      description: activity.summary[locale],
+      alternates: { canonical: `/${locale}/activites/${slug}` },
+    },
+    photo ? { url: photo.url, alt: activity.title[locale] } : null,
+  );
 }
 
 export default async function ActivityPage({

@@ -3,16 +3,16 @@ import { withSocial } from "@/lib/page-metadata";
 import { notFound, permanentRedirect } from "next/navigation";
 import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
-import { getAllCities, type City } from "@/data/cities";
+import { getAllCities, getCityBySlug, type City } from "@/data/cities";
 import {
   getAllEvents,
   EVENT_SLUG_REDIRECTS,
   getEventBySlug,
   getSimilarEvents,
-  type EventOccurrence,
   type SinoraEvent,
 } from "@/data/events";
 import { getWikiLeadImage } from "@/lib/api/providers/wiki-image";
+import { relevantOccurrence } from "@/data/events/relevant";
 import { Container } from "@/components/ui/container";
 import {
   EventDetail,
@@ -35,28 +35,15 @@ export async function generateMetadata({
   if (!isLocale(locale)) return {};
   const event = getEventBySlug(slug);
   if (!event) return {};
-  return withSocial(locale, {
-    title: `${event.title[locale]} - Sinora`,
-    description: event.summary[locale],
-    alternates: { canonical: `/${locale}/events/${slug}` },
-  });
-}
-
-// Choisit l'occurrence pertinente : celle en cours, sinon la prochaine
-// future, sinon la derniere connue.
-function relevantOccurrence(event: SinoraEvent): EventOccurrence {
-  const today = new Date().toISOString().slice(0, 10);
-  const ongoing = event.occurrences.find(
-    (o) => o.start <= today && o.end >= today,
-  );
-  if (ongoing) return ongoing;
-  const upcoming = event.occurrences
-    .filter((o) => o.start > today)
-    .sort((a, b) => a.start.localeCompare(b.start));
-  if (upcoming[0]) return upcoming[0];
-  return (
-    [...event.occurrences].sort((a, b) => b.start.localeCompare(a.start))[0] ??
-    event.occurrences[0]
+  const photo = await resolveImage(event, getCityBySlug(event.citySlug));
+  return withSocial(
+    locale,
+    {
+      title: `${event.title[locale]} - Sinora`,
+      description: event.summary[locale],
+      alternates: { canonical: `/${locale}/events/${slug}` },
+    },
+    photo ? { url: photo.url, alt: event.title[locale] } : null,
   );
 }
 

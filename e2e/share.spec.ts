@@ -24,10 +24,15 @@ test.describe("aperçus de partage", () => {
         .getAttribute("content");
       expect(content).toBeTruthy();
       const url = new URL(content!);
-      const response = await request.get(url.pathname + url.search);
-      expect(response.status()).toBe(200);
-      expect(response.headers()["content-type"]).toContain("image/png");
-      expect((await response.body()).byteLength).toBeGreaterThan(10_000);
+      if (url.hostname === "upload.wikimedia.org") {
+        // Photo de la page (événement, ville) : un JPEG ou PNG Wikimedia.
+        expect(url.pathname).toMatch(/\.(jpe?g|png)$/i);
+      } else {
+        const response = await request.get(url.pathname + url.search);
+        expect(response.status()).toBe(200);
+        expect(response.headers()["content-type"]).toContain("image/png");
+        expect((await response.body()).byteLength).toBeGreaterThan(10_000);
+      }
 
       // Le titre partagé est celui de la page, pas celui de l'accueil.
       const ogTitle = await page

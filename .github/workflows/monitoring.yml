@@ -38,8 +38,8 @@ jobs:
         run: sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources
       - run: pnpm exec playwright install --with-deps chromium
 
-      - name: Tests de fumée sur la production
-        run: pnpm exec playwright test e2e/smoke.spec.ts e2e/external.spec.ts --project=desktop
+      - name: Tests de fumée et aperçus de partage sur la production
+        run: pnpm exec playwright test e2e/smoke.spec.ts e2e/external.spec.ts e2e/share.spec.ts --project=desktop
 
       - name: Signaler l'échec
         if: failure()

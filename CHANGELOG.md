@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.7.0] - 2027-08-19
+
 ### Ajouté
 
 - Activités : 1 099 nouveaux lieux tirés de Wikivoyage, le guide de voyage libre, dans 45 villes : restaurants, bars, cafés, musées, temples, parcs et sites que les sources précédentes ne connaissaient pas, comme la tour de la Cloche de Xi'an, la tour de la Perle de l'Orient à Shanghai ou le temple Wuhou de Chengdu. Hong Kong en gagne 125, Pékin 160.
@@ -323,7 +325,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.6.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.7.0...HEAD
+[1.7.0]: https://github.com/ramyozi/sinora/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/ramyozi/sinora/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/ramyozi/sinora/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/ramyozi/sinora/compare/v1.3.0...v1.4.0

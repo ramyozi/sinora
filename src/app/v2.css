@@ -917,3 +917,51 @@ html[data-ui="v2"][data-season] .s-logo {
   height: 16px;
   opacity: 0.75;
 }
+
+/* Photo entière des pages de détail, sur fond flouté de la même photo. */
+.s-whole {
+  position: relative;
+  display: flex;
+  min-height: 56px;
+  justify-content: center;
+  overflow: hidden;
+  background: #0b1e3b;
+  isolation: isolate;
+}
+.s-whole-blur {
+  z-index: -1;
+  filter: blur(28px) brightness(0.6);
+  transform: scale(1.15);
+}
+.s-whole-img {
+  position: relative;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: min(70vh, 540px);
+}
+.s-backpill {
+  border-radius: 999px;
+  background: rgba(11, 30, 59, 0.55);
+  backdrop-filter: blur(6px);
+}
+
+/* Rangées défilantes de l'interface actuelle : la bêta a une marge de 16 px
+   (et non 20) sur mobile, la rangée doit s'y caler pour ne pas déborder. */
+@media (max-width: 639.98px) {
+  html[data-ui="v2"] .s-wrap [data-rail] {
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    scroll-padding-left: 16px;
+  }
+}
+/* Dans un bloc photo, la photo entière passe au-dessus de son fond flouté. */
+.s-photo > img.s-whole-blur {
+  z-index: -3;
+}
+.s-photo > img.object-contain {
+  object-fit: contain;
+}

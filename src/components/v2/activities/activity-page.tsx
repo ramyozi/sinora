@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { ChevronLeft, Clock, Plus, Users, Wallet } from "lucide-react";
+import { Clock, Plus, Users, Wallet } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Activity } from "@/data/activities";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { localizedPath } from "@/lib/navigation";
 import { formatDuration } from "@/components/activities/activity-visuals";
-import { Backdrop } from "@/components/v2/ui/primitives";
+import { PhotoHero } from "@/components/v2/ui/primitives";
 
 /**
  * En-tête de la page activité de la bêta : photo, nom en caractères, faits
@@ -51,38 +51,36 @@ export function V2ActivityPage({
 
   return (
     <article className="pb-8">
-      <section className="s-photo s-gnavy flex min-h-[300px] items-end lg:min-h-[420px]">
-        <Backdrop image={cover} priority />
-        {!cover && activity.title.zh ? (
-          // Sans photo : le nom chinois en filigrane, comme une enseigne.
-          <span
-            aria-hidden
-            lang="zh-Hans"
-            className="s-hz pointer-events-none absolute top-6 right-4 text-[clamp(96px,22vw,220px)] leading-none text-white/10 select-none lg:right-16"
-          >
-            {Array.from(activity.title.zh.trim()).slice(0, 2).join("")}
-          </span>
+      <PhotoHero
+        image={cover}
+        back={{
+          href: `${localizedPath("/activites", locale)}?city=${activity.citySlug}`,
+          label: cityName,
+        }}
+        watermark={
+          !cover && activity.title.zh ? (
+            // Sans photo : le nom chinois en filigrane, comme une enseigne.
+            <span
+              aria-hidden
+              lang="zh-Hans"
+              className="s-hz pointer-events-none absolute -top-2 right-4 text-[clamp(96px,22vw,200px)] leading-none text-white/10 select-none lg:right-16"
+            >
+              {Array.from(activity.title.zh.trim()).slice(0, 2).join("")}
+            </span>
+          ) : null
+        }
+      >
+        <span className="s-tag">{a.categories[activity.category]}</span>
+        <h1 className="s-h1 relative mt-2 max-w-[24ch] text-white">
+          {activity.title[locale]}
+        </h1>
+        {activity.title.zh && locale !== "zh" ? (
+          <p lang="zh-Hans" className="s-hz mt-1 text-[20px] text-white/90">
+            {activity.title.zh}
+          </p>
         ) : null}
-        <Link
-          href={`${localizedPath("/activites", locale)}?city=${activity.citySlug}`}
-          className="s-ib absolute top-1 left-1 text-white! lg:top-4 lg:left-6"
-        >
-          <ChevronLeft className="size-5" aria-hidden />
-          {cityName}
-        </Link>
-        <div className="s-wrap w-full pb-5 lg:pb-10">
-          <span className="s-tag">{a.categories[activity.category]}</span>
-          <h1 className="s-h1 mt-2 max-w-[24ch] text-white">
-            {activity.title[locale]}
-          </h1>
-          {activity.title.zh && locale !== "zh" ? (
-            <p lang="zh-Hans" className="s-hz mt-1 text-[20px] text-white/90">
-              {activity.title.zh}
-            </p>
-          ) : null}
-          <p className="s-sm mt-1 text-[#dfe6f0]">{place}</p>
-        </div>
-      </section>
+        <p className="s-sm mt-1 text-[#dfe6f0]">{place}</p>
+      </PhotoHero>
 
       <div className="border-b border-[var(--s-bd)] bg-[var(--s-card)]">
         <div className="s-kv border-b-0 lg:mx-auto lg:max-w-[1200px]">

@@ -47,12 +47,15 @@ export function ResponsiveRemoteImage({
   alt,
   className,
   priority = false,
+  fill = true,
 }: {
   url: string;
   largeUrl?: string;
   alt: string;
   className?: string;
   priority?: boolean;
+  /** Faux : l'image garde sa taille naturelle au lieu de couvrir son parent. */
+  fill?: boolean;
 }) {
   const [failed, setFailed] = useState(false);
   if (failed) return null;
@@ -77,7 +80,7 @@ export function ResponsiveRemoteImage({
       decoding="async"
       loading={priority ? "eager" : "lazy"}
       fetchPriority={priority ? "high" : "auto"}
-      className={`absolute inset-0 h-full w-full ${className ?? ""}`}
+      className={`${fill ? "absolute inset-0 h-full w-full" : ""} ${className ?? ""}`}
       onError={() => setFailed(true)}
     />
   );

@@ -1,7 +1,6 @@
 import Link from "next/link";
 import {
   CalendarDays,
-  ChevronLeft,
   Clock,
   ExternalLink,
   MapPin,
@@ -22,8 +21,8 @@ import { MapNavigationMenu } from "@/components/ui/map-navigation-menu";
 import { EventShareButton } from "@/components/events/event-share";
 import type { SimilarEntry } from "@/components/events/event-detail";
 import {
-  Backdrop,
   EventRow,
+  PhotoHero,
   regionClass,
   SectionHead,
 } from "@/components/v2/ui/primitives";
@@ -141,32 +140,23 @@ export function V2EventPage({
 
   return (
     <article className="pb-8">
-      <section className="s-photo s-gnavy flex min-h-[300px] items-end lg:min-h-[420px]">
-        <Backdrop image={cover} priority />
-        <Link
-          href={path("/events")}
-          className="s-ib absolute top-1 left-1 text-white! lg:top-4 lg:left-6"
-        >
-          <ChevronLeft className="size-5" aria-hidden />
-          {d.backToList}
-        </Link>
-        <div className="s-wrap w-full pb-5 lg:pb-10">
-          <div className="flex flex-wrap gap-1.5">
-            <span className="s-tag">{ev.categories[event.category]}</span>
-            {ongoing ? (
-              <span className="s-tag s-glass">{d.ongoing}</span>
-            ) : null}
-          </div>
-          <h1 className="s-h1 mt-2 max-w-[24ch] text-white">
-            {event.title[locale]}
-          </h1>
-          <p className="s-sm mt-1.5 text-[#dfe6f0]">
-            {[city?.name[locale], event.venue?.[locale]]
-              .filter(Boolean)
-              .join(", ")}
-          </p>
+      <PhotoHero
+        image={cover}
+        back={{ href: path("/events"), label: d.backToList }}
+      >
+        <div className="flex flex-wrap gap-1.5">
+          <span className="s-tag">{ev.categories[event.category]}</span>
+          {ongoing ? <span className="s-tag s-glass">{d.ongoing}</span> : null}
         </div>
-      </section>
+        <h1 className="s-h1 mt-2 max-w-[24ch] text-white">
+          {event.title[locale]}
+        </h1>
+        <p className="s-sm mt-1.5 text-[#dfe6f0]">
+          {[city?.name[locale], event.venue?.[locale]]
+            .filter(Boolean)
+            .join(", ")}
+        </p>
+      </PhotoHero>
 
       <div className="border-b border-[var(--s-bd)] bg-[var(--s-card)]">
         <div className="s-kv border-b-0 lg:mx-auto lg:max-w-[1200px]">

@@ -62,7 +62,7 @@ export function V2CityPage({
   return (
     <article>
       <section className="s-photo s-gnavy flex min-h-[330px] items-end lg:min-h-[440px]">
-        <Backdrop image={data.image} priority />
+        <Backdrop image={data.image} priority whole />
         <Link
           href={path("/destinations")}
           className="s-ib absolute top-1 left-1 text-white! lg:top-4 lg:left-6"

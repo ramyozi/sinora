@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 
 /** Une image distante : seule l'URL de la vignette sert ici. */
@@ -37,11 +37,31 @@ export function SectionHead({
 export function Backdrop({
   image,
   priority = false,
+  whole = false,
 }: {
   image: WikiLeadImage | null | undefined;
   priority?: boolean;
+  /** Photo entière sur fond flouté d'elle-même, au lieu d'être recadrée. */
+  whole?: boolean;
 }) {
   if (!image) return null;
+  if (whole)
+    return (
+      <>
+        <ResponsiveRemoteImage
+          url={image.url}
+          alt=""
+          className="s-whole-blur object-cover"
+        />
+        <ResponsiveRemoteImage
+          url={image.url}
+          largeUrl={image.largeUrl}
+          alt=""
+          className="object-contain"
+          priority={priority}
+        />
+      </>
+    );
   return (
     <ResponsiveRemoteImage
       url={image.url}
@@ -50,6 +70,63 @@ export function Backdrop({
       className="object-cover"
       priority={priority}
     />
+  );
+}
+
+/**
+ * En-tête des pages de détail : la photo entière (jamais recadrée), sur un
+ * fond flouté de la même photo pour les formats étroits, puis le titre dans
+ * un bandeau marine.
+ */
+export function PhotoHero({
+  image,
+  back,
+  watermark,
+  children,
+}: {
+  image: WikiLeadImage | null | undefined;
+  back: { href: string; label: string };
+  watermark?: React.ReactNode;
+  children: React.ReactNode;
+}) {
+  const backLink = (
+    <Link
+      href={back.href}
+      className="s-ib s-backpill absolute top-2 left-2 z-10 pr-3 text-white! lg:top-4 lg:left-6"
+    >
+      <ChevronLeft className="size-5" aria-hidden />
+      {back.label}
+    </Link>
+  );
+  return (
+    <section className="s-gnavy relative">
+      {image ? (
+        <div className="s-whole">
+          <ResponsiveRemoteImage
+            url={image.url}
+            alt=""
+            className="s-whole-blur object-cover"
+          />
+          <ResponsiveRemoteImage
+            url={image.url}
+            largeUrl={image.largeUrl}
+            alt=""
+            className="s-whole-img"
+            fill={false}
+            priority
+          />
+          {backLink}
+        </div>
+      ) : (
+        backLink
+      )}
+      <div
+        className={`s-wrap relative w-full overflow-hidden pb-5 lg:pb-8 ${image ? "pt-4 lg:pt-6" : "pt-16 lg:pt-20"}`}
+      >
+        {watermark}
+        {children}
+      </div>
+    </section>
   );
 }
 
@@ -76,6 +153,26 @@ export function Thumb({
 }) {
   const size = fill ? undefined : { width, height };
   if (!image && fallback) return fallback({ className, style: size });
+  if (image && fallback) {
+    // La vignette dessinée reste dessous : si la photo ne se charge pas, on
+    // la voit au lieu d'un trou.
+    return (
+      <span
+        className={`${className} relative block flex-none overflow-hidden rounded-md`}
+        style={size}
+      >
+        {fallback({ className: "absolute inset-0 h-full w-full" })}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={throughSite(image.url)}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+      </span>
+    );
+  }
   if (!image) {
     return (
       <span

@@ -5,6 +5,17 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.4.0] - 2027-12-11
+
+### Ajouté
+
+- Agenda : cinq événements ont maintenant leur propre photo au lieu de celle de leur ville (marché de nuit des qilou de Wuzhou, lanternes sur les remparts de Xiangyang, oiseaux du lac de sable de Yinchuan, floraison du parc Zhongshan de Qingdao, fête des torches de Dali). 51 événements sur 95 en ont une.
+
+### Modifié
+
+- Recherche de photos : Openverse s'ajoute à Wikimedia Commons, avec un accès enregistré et un cache de 30 jours. La recherche des photos d'événements se lance seule chaque matin.
+- Vérification des types avec TypeScript 7 (`pnpm typecheck`), dix fois plus rapide. TypeScript 6 reste installé pour ESLint.
+
 ## [3.3.1] - 2027-12-08
 
 ### Modifié
@@ -523,7 +534,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.3.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.4.0...HEAD
+[3.4.0]: https://github.com/ramyozi/sinora/compare/v3.3.1...v3.4.0
 [3.3.1]: https://github.com/ramyozi/sinora/compare/v3.3.0...v3.3.1
 [3.3.0]: https://github.com/ramyozi/sinora/compare/v3.2.0...v3.3.0
 [3.2.0]: https://github.com/ramyozi/sinora/compare/v3.1.0...v3.2.0

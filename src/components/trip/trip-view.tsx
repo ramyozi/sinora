@@ -11,7 +11,6 @@ import type { TripActivity, TripCity, TripEvent } from "./build-plan";
 import { TripHeader } from "./trip-header";
 import { DayPlanSection } from "./day-plan-section";
 import { TripEventsPanel } from "./trip-events-panel";
-import { TripClimate } from "./trip-climate";
 import { TripPrint } from "./trip-print";
 
 interface Props {
@@ -84,12 +83,6 @@ export function TripView({
           dict={dict}
           cityMap={cityMap}
           events={events}
-        />
-        <TripClimate
-          trip={trip}
-          cityMap={cityMap}
-          locale={locale}
-          dict={dict}
         />
         <TripEventsPanel
           trip={trip}

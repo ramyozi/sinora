@@ -2,6 +2,9 @@ name: Génération climat (temporaire)
 on:
   push:
     branches: [data/climate-run]
+concurrency:
+  group: climate-run
+  cancel-in-progress: true
 jobs:
   climate:
     runs-on: ubuntu-latest

@@ -13,6 +13,8 @@ import { DayPlanSection } from "./day-plan-section";
 import { TripEventsPanel } from "./trip-events-panel";
 import { TripClimate } from "./trip-climate";
 import { TripPrint } from "./trip-print";
+import type { CityRegion } from "@/data/cities";
+import { TripStages } from "@/components/v2/trip/trip-stages";
 
 interface Props {
   tripId: string;
@@ -21,6 +23,8 @@ interface Props {
   cities: TripCity[];
   events: TripEvent[];
   activities: TripActivity[];
+  /** Bêta 2.0 : région de chaque ville, pour la frise des étapes. */
+  regions?: Record<string, CityRegion>;
 }
 
 export function TripView({
@@ -30,6 +34,7 @@ export function TripView({
   cities,
   events,
   activities,
+  regions,
 }: Props) {
   const hydrated = useJournalHydrated();
   const trip = useJournalStore((s) => s.trips.find((t) => t.id === tripId));
@@ -85,6 +90,15 @@ export function TripView({
           cityMap={cityMap}
           events={events}
         />
+        {regions && (
+          <TripStages
+            trip={trip}
+            locale={locale}
+            dict={dict}
+            cityMap={cityMap}
+            regions={regions}
+          />
+        )}
         <TripClimate
           trip={trip}
           cityMap={cityMap}

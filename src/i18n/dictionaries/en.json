@@ -1998,6 +1998,12 @@
           "tip": "Dumplings in the north, tangyuan in the south, and skating on Beijing's frozen lakes."
         }
       }
+    },
+    "trip": {
+      "stages": "Stops",
+      "dayOne": "1 day",
+      "dayMany": "{n} days",
+      "noDates": "Dates to pick"
     }
   }
 }

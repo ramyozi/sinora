@@ -1998,6 +1998,12 @@
           "tip": "Raviolis au nord, boulettes tangyuan au sud, et patin sur les lacs gelés de Pékin."
         }
       }
+    },
+    "trip": {
+      "stages": "Étapes",
+      "dayOne": "1 jour",
+      "dayMany": "{n} jours",
+      "noDates": "Dates à choisir"
     }
   }
 }

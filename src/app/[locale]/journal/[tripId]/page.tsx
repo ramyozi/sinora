@@ -8,6 +8,8 @@ import { Container } from "@/components/ui/container";
 import { TripView } from "@/components/trip/trip-view";
 import { ChinesePlacesProvider } from "@/components/trip/chinese-card";
 import { getChinesePlaces } from "@/lib/chinese-places";
+import { getAllCities } from "@/data/cities";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -34,6 +36,10 @@ export default async function TripPage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
   const { cities, events, activities } = getTripCatalog(locale);
+  const regions =
+    (await getUi()) === "v2"
+      ? Object.fromEntries(getAllCities().map((c) => [c.slug, c.region]))
+      : undefined;
 
   return (
     <Container className="py-6 sm:py-10">
@@ -45,6 +51,7 @@ export default async function TripPage({
           cities={cities}
           events={events}
           activities={activities}
+          regions={regions}
         />
       </ChinesePlacesProvider>
     </Container>

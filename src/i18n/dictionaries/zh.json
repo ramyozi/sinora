@@ -1877,6 +1877,7 @@
       "main": "主导航"
     },
     "home": {
+      "tripDay": "第 {n} 天，共 {m} 天",
       "kicker": "{cities} 座城市，{places} 个地点，每月活动一览",
       "title": "{month}去中国哪里？",
       "search": "城市、地点或活动",

@@ -1879,6 +1879,7 @@
       "main": "Navigation principale"
     },
     "home": {
+      "tripDay": "Jour {n} sur {m}",
       "kicker": "{cities} villes, {places} lieux, l'agenda mois par mois",
       "title": "Où partir en Chine en {month} ?",
       "search": "Ville, lieu ou événement",

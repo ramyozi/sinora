@@ -9,12 +9,15 @@ import type { EventCategory, EventCrowd, SinoraEvent } from "@/data/events";
 import {
   EVENT_SORTS,
   ONGOING_GROUP,
+  applyRelaxation,
   filterEntries,
+  filterRelaxations,
   groupByMonth,
   selectOccurrences,
   sortEntries,
   type EventFilterState,
   type EventSort,
+  type FilterRelaxation,
 } from "@/data/events/filters";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import type { EventCity } from "@/components/events/event-card";
@@ -35,6 +38,8 @@ import { monthCounts, monthRange } from "./months";
 const PAGE_SIZE = 24;
 const CROWDS: EventCrowd[] = ["calme", "modere", "dense", "extreme"];
 const RADII = [50, 100, 200, 300];
+// En dessous, la liste propose des pistes pour élargir la recherche.
+const FEW_RESULTS = 3;
 
 function toggle<T>(list: T[], value: T): T[] {
   return list.includes(value)
@@ -127,6 +132,83 @@ export function V2EventsExplorer({
     state.sort === "date"
       ? groupByMonth(visible, today)
       : [{ month: "", entries: visible }];
+
+  // Liste vide ou presque : pistes d'assouplissement avec leur nombre de
+  // résultats, calculé sur le même moteur. Une piste n'est gardée que si elle
+  // en apporte davantage.
+  const suggestions =
+    results.length >= FEW_RESULTS
+      ? []
+      : filterRelaxations(state, RADII)
+          .map((relaxation) => {
+            const next = applyRelaxation(state, relaxation);
+            const count = filterEntries(
+              selectOccurrences(events, today, next.from, next.to),
+              next,
+              { distanceKm },
+            ).length;
+            return { relaxation, count };
+          })
+          .filter((x) => x.count > results.length);
+
+  function suggestionLabel(r: FilterRelaxation): string {
+    const s = f.suggest;
+    switch (r.kind) {
+      case "radius":
+        return fmt(s.radius, { n: r.radiusKm });
+      case "widen-dates":
+        return s.widenDates;
+      case "without-query":
+        return s.withoutQuery;
+      case "without-categories":
+        return s.withoutCategories;
+      case "without-crowds":
+        return s.withoutCrowds;
+      case "without-cities":
+        return s.withoutCities;
+      case "without-dates":
+        return s.withoutDates;
+    }
+  }
+
+  function applySuggestion(r: FilterRelaxation) {
+    switch (r.kind) {
+      case "radius":
+        return url.setMany({ radius: String(r.radiusKm) });
+      case "widen-dates":
+        return url.setMany({ from: r.from, to: r.to });
+      case "without-query":
+        return setQuery("");
+      case "without-categories":
+        return url.setMany({ category: null });
+      case "without-crowds":
+        return url.setMany({ crowd: null });
+      case "without-cities":
+        return url.setMany({ city: null, radius: null });
+      case "without-dates":
+        return url.setMany({ from: null, to: null });
+    }
+  }
+
+  const suggestionChips =
+    suggestions.length > 0 ? (
+      <ul className="s-chips mt-3 flex-wrap">
+        {suggestions.map(({ relaxation, count }) => (
+          <li key={relaxation.kind}>
+            <button
+              type="button"
+              className="s-chip"
+              onClick={() => applySuggestion(relaxation)}
+            >
+              {suggestionLabel(relaxation)}
+              <span className="ml-1.5 opacity-75">
+                {count === 1 ? f.resultsOne : fmt(f.results, { n: count })}
+              </span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    ) : null;
 
   // Densité : nombre d'événements par mois avec les autres filtres actifs.
   const density = monthCounts(
@@ -416,9 +498,19 @@ export function V2EventsExplorer({
 
           <div id="events-results" className="scroll-mt-24">
             {results.length === 0 ? (
-              <p className="s-card s-mut mt-3 p-4">
-                {activeCount > 0 || query ? f.suggest.title : ev.empty}
-              </p>
+              <div className="s-card mt-3 p-4">
+                <p className="s-mut">
+                  {activeCount > 0 || query ? f.suggest.title : ev.empty}
+                </p>
+                {activeCount > 0 || query ? (
+                  <>
+                    <p className="s-sm s-mut mt-1">
+                      {suggestions.length > 0 ? f.suggest.hint : f.suggest.none}
+                    </p>
+                    {suggestionChips}
+                  </>
+                ) : null}
+              </div>
             ) : view === "calendar" ? (
               <EventsCalendar
                 entries={results}
@@ -526,8 +618,28 @@ export function V2EventsExplorer({
                 </section>
               ))
             )}
+            {results.length > 0 && suggestions.length > 0 ? (
+              <div data-testid="events-few" className="s-card mt-5 p-4">
+                <p className="font-semibold">
+                  {results.length === 1
+                    ? f.suggest.fewOne
+                    : fmt(f.suggest.few, { n: results.length })}
+                </p>
+                <p className="s-sm s-mut mt-1">{f.suggest.hint}</p>
+                {suggestionChips}
+              </div>
+            ) : null}
             {view === "calendar" ? null : (
               <div className="mt-5">
+                {totalPages > 1 ? (
+                  <p className="s-sm s-mut mb-2 text-center">
+                    {fmt(dict.pagination.range, {
+                      from: (page - 1) * PAGE_SIZE + 1,
+                      to: (page - 1) * PAGE_SIZE + visible.length,
+                      total: results.length,
+                    })}
+                  </p>
+                ) : null}
                 <Pagination
                   page={page}
                   totalPages={totalPages}

@@ -1879,6 +1879,7 @@
       "main": "Main navigation"
     },
     "home": {
+      "tripDay": "Day {n} of {m}",
       "kicker": "{cities} cities, {places} places, the events month by month",
       "title": "Where to go in China in {month}?",
       "search": "City, place or event",

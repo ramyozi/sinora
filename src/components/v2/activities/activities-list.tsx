@@ -55,6 +55,7 @@ export function V2ActivitiesList({
   sorts,
   page,
   totalPages,
+  pageSize,
   view,
   points,
 }: {
@@ -69,6 +70,8 @@ export function V2ActivitiesList({
   sorts: string[];
   page: number;
   totalPages: number;
+  /** Lieux par page, pour le compteur « 25 à 48 sur n ». */
+  pageSize: number;
   view: ListView;
   /** Lieux de toute la recherche pour la vue carte (plafonnés). */
   points: ActivityPoint[];
@@ -287,6 +290,15 @@ export function V2ActivitiesList({
           )}
           {view === "map" ? null : (
             <div className="mt-5">
+              {totalPages > 1 ? (
+                <p className="s-sm s-mut mb-2 text-center">
+                  {fmt(dict.pagination.range, {
+                    from: (page - 1) * pageSize + 1,
+                    to: (page - 1) * pageSize + entries.length,
+                    total,
+                  })}
+                </p>
+              ) : null}
               <Pagination
                 page={page}
                 totalPages={totalPages}

@@ -10,9 +10,11 @@ test.describe("pagination", () => {
       .locator("#events-results a[href*='/events/']")
       .first();
     const first = await firstCard.getAttribute("href");
+    await expect(page.getByText(/^1 à 24 sur \d+$/)).toBeVisible();
     await nav.getByRole("link", { name: "Page suivante" }).click();
     await expect(page).toHaveURL(/[?&]page=2/);
     await expect(firstCard).not.toHaveAttribute("href", first!);
+    await expect(page.getByText(/^25 à 48 sur \d+$/)).toBeVisible();
 
     // Une recherche ramène à la première page.
     await page.getByPlaceholder(/Rechercher un événement/).fill("lanternes");
@@ -26,6 +28,7 @@ test.describe("pagination", () => {
       .getByRole("link", { name: "Page précédente" })
       .click();
     await expect(page).toHaveURL(/[?&]page=2/);
+    await expect(page.getByText(/^25 à 48 sur \d+$/)).toBeVisible();
   });
 
   test("une page hors limites revient à la dernière", async ({ page }) => {

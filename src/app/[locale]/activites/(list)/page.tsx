@@ -186,6 +186,7 @@ export default async function ActivitiesPage({
         sorts={ACTIVITY_SORTS}
         page={page}
         totalPages={totalPages}
+        pageSize={PAGE_SIZE}
         view={view}
         points={points}
       />

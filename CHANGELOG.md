@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Corrigé
+
+- Événements : 7 photos remplacées par des images de la bonne saison et du bon lieu (cerisiers en fleurs de Yuyuantan et de Qinglong, ginkgos dorés du temple Guanyin, coucher de soleil sur le lac de l'Ouest, lac Jinji de nuit, prairies de la montagne des Fées). 12 événements dont la photo Wikipédia montrait une carte satellite, une mauvaise saison ou un simple portail (marathon et débâcle de Harbin, Collines parfumées, ginkgos de Chengdu...) affichent désormais une photo de leur ville.
+
 ### Modifié
 
 - Activités : les 1 800 lieux dont le résumé se limitait à « Musée à Pékin. » indiquent désormais leur position, par exemple « Musée à 20 km au sud du centre de Pékin. » ou « Bar du quartier Gulou, à 4 km au nord du centre de Pékin. », en français comme en chinois. Les résumés chinois tirés de Wikipédia sont gardés.

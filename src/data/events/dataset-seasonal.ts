@@ -55,6 +55,7 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-longqing-gorge-ice-lantern",
+    wikiImage: false,
     title: {
       fr: "Festival des lanternes de glace de Longqingxia",
       en: "Longqing Gorge Ice Lantern Festival",
@@ -87,6 +88,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-yuyuantan-cherry-blossom",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Yuyuantan_Park_Cherry_Blossom_Buds,_Beijing.jpg",
     title: {
       fr: "Cerisiers en fleurs de Yuyuantan",
       en: "Yuyuantan Cherry Blossom Festival",
@@ -307,6 +310,7 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-fragrant-hills-red-leaves",
+    wikiImage: false,
     title: {
       fr: "Feuilles rouges des Collines parfumées",
       en: "Fragrant Hills Red Leaf Festival",
@@ -458,6 +462,7 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "chengdu-longquanyi-peach-blossom",
+    wikiImage: false,
     title: {
       fr: "Festival des fleurs de pêcher de Longquanyi",
       en: "Longquanyi Peach Blossom Festival",
@@ -568,6 +573,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   // ===== XI'AN, CHENGDU, TIANJIN, CHONGQING (v0.6.0) =====
   seasonal({
     slug: "xian-qinglong-cherry-blossom",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Yinghua_xjtu.jpg",
     title: {
       fr: "Cerisiers du temple Qinglong",
       en: "Qinglong Temple cherry blossoms",
@@ -665,6 +672,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "xian-guanyin-temple-ginkgo",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%95%BF%E5%AE%89_%E5%8F%A4%E8%A7%82%E9%9F%B3%E7%A6%85%E5%AF%BA%E5%8D%83%E5%B9%B4%E5%8F%A4%E6%A0%91_15.jpg",
     title: {
       fr: "Ginkgo millénaire du temple Guanyin",
       en: "Ancient Guanyin Temple ginkgo",
@@ -822,6 +831,7 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "chengdu-ginkgo-season",
+    wikiImage: false,
     title: {
       fr: "Saison des ginkgos de Chengdu",
       en: "Chengdu ginkgo season",
@@ -1194,6 +1204,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "chongqing-fairy-mountain-music-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%AD%A6%E9%9A%86%E4%BB%99%E5%A5%B3%E5%B1%B1_-_panoramio.jpg",
     title: {
       fr: "Festival de musique en camping des monts Fairy",
       en: "Fairy Mountain Camping Music Festival",

@@ -45,6 +45,21 @@ describe("photo d'un événement", () => {
     expect(image).toEqual({ url: "city" });
   });
 
+  it("saute l'image de l'article quand elle a été écartée", async () => {
+    lead.mockResolvedValueOnce({ url: "city" });
+    const image = await resolveEventImage(
+      {
+        ...(base as object),
+        wikiTitle: "Songhua River",
+        wikiImage: false,
+      } as never,
+      "Harbin",
+    );
+    expect(lead).toHaveBeenCalledTimes(1);
+    expect(lead).toHaveBeenCalledWith("Harbin");
+    expect(image).toEqual({ url: "city" });
+  });
+
   it("donne la page Commons du fichier", () => {
     expect(
       commonsPage(

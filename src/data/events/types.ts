@@ -68,6 +68,11 @@ export interface SinoraEvent {
   wikiTitle?: string;
   /** URL d'image directe (utilise quand wikiTitle est absent). */
   imageUrl?: string;
+  /**
+   * `false` quand l'image de l'article Wikipédia ne montre pas l'événement
+   * (carte, satellite, mauvaise saison) : on passe à la photo de la ville.
+   */
+  wikiImage?: false;
   /** Occurrences connues (anneees specifiques). Au moins 2026 et 2027. */
   occurrences: EventOccurrence[];
   /** Tags emotionnels pour filtrage niche. */

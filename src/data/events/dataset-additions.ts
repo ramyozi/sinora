@@ -661,6 +661,7 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== XIAMEN =====
   ev({
     slug: "xiamen-marathon",
+    wikiImage: false,
     title: {
       fr: "Marathon de Xiamen",
       en: "Xiamen Marathon",

@@ -1,15 +1,27 @@
 # Requêtes ciblées : slug | requête | requête
 # Seuls les slugs listés ici sont traités.
-chongqing-wushan-red-leaves | 巫峡 红叶 | 巫山红叶 | 巫峡 秋 | Wu Gorge autumn
-shanghai-cherry-blossom-festival | 顾村公园 樱花 | 上海 樱花 | cherry blossom Shanghai Gucun
-harbin-river-thaw-week | 松花江 开江 | 哈尔滨 松花江 冰 | Songhua River ice Harbin spring
-datong-lantern | 大同 灯会 | 大同古城 灯笼 | Datong lanterns
-nanjing-xuanwu-lotus | 玄武湖 荷花 | 南京 荷花 | Xuanwu lotus
-tianjin-happy-valley-ice-snow | 天津欢乐谷 | 天津 冰雪节 | 天津 冰雪
-tianjin-beer-festival | 天津 啤酒节 | 啤酒节 中国
-harbin-beer-festival | 哈尔滨 啤酒节 | 哈尔滨啤酒节
-xiamen-marathon | 厦门马拉松 | 厦门 马拉松
-dalian-international-marathon | 大连马拉松 | 大连 马拉松
-chengdu-marathon | 成都马拉松 | 成都 马拉松
-tianjin-wudadao-crabapple | 五大道 海棠 | 天津 海棠
-chengdu-longquanyi-peach-blossom | 龙泉驿 桃花 | 成都 桃花
+harbin-marathon | Harbin Marathon | 哈尔滨马拉松 | Harbin runners Central Street
+harbin-river-thaw-week | Songhua River ice floes | 松花江 流冰 | Songhua River spring ice
+harbin-beer-festival | Harbin beer festival | 哈尔滨啤酒节 | Harbin beer garden
+tianjin-beer-festival | Tianjin beer festival | 天津 啤酒节 | beer festival China
+beijing-fragrant-hills-red-leaves | Fragrant Hills autumn | 香山 红叶 | Xiangshan red leaves
+beijing-yuyuantan-cherry-blossom | Yuyuantan cherry blossom | 玉渊潭 樱花 | Beijing cherry blossom
+beijing-longqing-gorge-ice-lantern | Longqing Gorge ice festival | 龙庆峡 冰灯 | Longqing Gorge winter
+xian-qinglong-cherry-blossom | Qinglong Temple cherry blossom | 青龙寺 樱花 | Xi'an cherry blossom
+xian-guanyin-temple-ginkgo | Guanyin Temple ginkgo Xi'an | 古观音禅寺 银杏 | ginkgo yellow temple
+chengdu-ginkgo-season | Chengdu ginkgo autumn | 成都 银杏 | ginkgo avenue yellow
+chengdu-longquanyi-peach-blossom | Longquanyi peach blossom | 龙泉驿 桃花 | peach blossom Sichuan
+suzhou-jinji-lake-half-marathon | Jinji Lake night | 金鸡湖 夜景 | Suzhou half marathon
+suzhou-dragon-boat-jinji | Suzhou dragon boat | 苏州 龙舟 | dragon boat race lake
+hk-stanley-dragon-boat | Stanley dragon boat race | 赤柱 龙舟 | Hong Kong dragon boat
+guangzhou-spring-lantern-fair | Guangzhou lantern fair | 越秀公园 灯会 | Yuexiu Park lantern
+guangzhou-nansha-lantern-carnival | Nansha lantern | 南沙 灯会 | Chinese lantern festival display
+xian-summer-square-evenings | Xingqing Palace Park | 兴庆宫公园 | Xingqinggong lake
+xiamen-marathon | Xiamen Marathon | 厦门马拉松 | Xiamen Island Ring Road
+nanjing-xianlin-half-marathon | Nanjing half marathon | 南京 马拉松 | Nanjing runners
+nanjing-marathon | Nanjing Marathon | 南京马拉松 | Xuanwu Lake marathon
+hangzhou-womens-half-marathon | West Lake sunset | 西湖 日落 | West Lake Hangzhou boats
+dalian-international-marathon | Dalian Marathon | 大连马拉松 | Dalian Xinghai Square
+tianjin-marathon | Tianjin Marathon | 天津马拉松 | Tianjin Haihe night
+chengdu-open-tennis | Chengdu Open tennis | 成都网球公开赛 | tennis match China
+chongqing-fairy-mountain-music-festival | Wulong Fairy Mountain | 武隆 仙女山 | Fairy Mountain grassland

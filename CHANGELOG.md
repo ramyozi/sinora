@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.1.1] - 2027-06-08
+
 ### Ajouté
 
 - Événements pour des mois encore vides : défilé de nuit du Nouvel An chinois (Hong Kong, février), lanternes de la Mi-Automne du parc culturel (Canton, septembre), pruniers de Xiangxuehai et salon floral du mont Shangfang (Suzhou, février et avril). Suzhou passe à 11 mois couverts, Canton et Hong Kong à 10.
@@ -227,7 +229,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/ramyozi/sinora/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/ramyozi/sinora/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/ramyozi/sinora/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ramyozi/sinora/compare/v0.9.1...v1.0.0

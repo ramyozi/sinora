@@ -2,6 +2,8 @@
 // Creative Commons (Flickr, musées, banques d'images libres). Sert quand
 // Wikimedia Commons n'a pas assez de photos pour une famille de lieux.
 
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
 import { type FileInfo, sleep, UA } from "./commons";
 
 interface OpenverseImage {
@@ -24,7 +26,43 @@ export function openverseLicense(code: string, version?: string | null) {
   return `CC ${c.toUpperCase()}${version ? ` ${version}` : ""}`;
 }
 
+// Accès anonyme : 20 appels par minute et 200 par jour. Trois garde-fous :
+// - chaque réponse est gardée 30 jours dans un cache (OPENVERSE_CACHE, conservé
+//   entre deux exécutions par l'Action) : une recherche déjà faite ne coûte rien ;
+// - un budget d'appels par exécution (OPENVERSE_BUDGET, 150 par défaut) ;
+// - à la première limite atteinte, plus aucun appel jusqu'à la fin.
+const CACHE_DAYS = 30;
+const cachePath = process.env.OPENVERSE_CACHE;
+let budget = Number(process.env.OPENVERSE_BUDGET ?? 150);
 let blocked = false;
+let calls = 0;
+let hits = 0;
+
+type Cache = Record<string, { at: string; results: OpenverseImage[] }>;
+let cache: Cache | null = null;
+
+function loadCache(): Cache {
+  if (cache) return cache;
+  cache = {};
+  if (cachePath && existsSync(cachePath)) {
+    const limit = Date.now() - CACHE_DAYS * 86_400_000;
+    const all = JSON.parse(readFileSync(cachePath, "utf8")) as Cache;
+    for (const [k, v] of Object.entries(all))
+      if (Date.parse(v.at) > limit) cache[k] = v;
+  }
+  return cache;
+}
+
+function saveCache() {
+  if (!cachePath || !cache) return;
+  mkdirSync(dirname(cachePath), { recursive: true });
+  writeFileSync(cachePath, JSON.stringify(cache));
+}
+
+/** Bilan des appels, à afficher en fin d'exécution. */
+export function openverseStats() {
+  return { calls, cached: hits, blocked };
+}
 
 /** Photos libres et larges pour une recherche donnée. */
 export async function openverseSearch(
@@ -32,6 +70,7 @@ export async function openverseSearch(
   pages = 3,
 ): Promise<Map<string, FileInfo>> {
   const out = new Map<string, FileInfo>();
+  const known = loadCache();
   for (let page = 1; page <= pages; page++) {
     const params = new URLSearchParams({
       q: query,
@@ -41,22 +80,29 @@ export async function openverseSearch(
       page_size: "20",
       page: String(page),
     });
-    // Accès anonyme : 20 appels par minute, 200 par jour. Un appel toutes
-    // les 3,5 s reste sous la première limite. Si la limite du jour tombe,
-    // Openverse est laissé de côté pour le reste de l'exécution.
-    if (blocked) return out;
-    await sleep(3500);
-    const res = await fetch(`https://api.openverse.org/v1/images/?${params}`, {
-      headers: { "User-Agent": UA },
-    }).catch(() => null);
-    if (res?.status === 429) {
-      blocked = true;
-      console.log(`Openverse : limite atteinte à « ${query} », arrêt.`);
-      return out;
+    const key = params.toString();
+    let results = known[key]?.results;
+    if (results) hits++;
+    else {
+      if (blocked || budget <= 0) return out;
+      await sleep(3500);
+      budget--;
+      calls++;
+      const res = await fetch(
+        `https://api.openverse.org/v1/images/?${params}`,
+        { headers: { "User-Agent": UA } },
+      ).catch(() => null);
+      if (res?.status === 429) {
+        blocked = true;
+        console.log(`Openverse : limite atteinte à « ${query} », arrêt.`);
+        return out;
+      }
+      if (!res?.ok) return out;
+      results =
+        ((await res.json()) as { results?: OpenverseImage[] }).results ?? [];
+      known[key] = { at: new Date().toISOString(), results };
+      saveCache();
     }
-    const results: OpenverseImage[] = res?.ok
-      ? (((await res.json()) as { results?: OpenverseImage[] }).results ?? [])
-      : [];
     for (const r of results) {
       out.set(`openverse:${r.foreign_landing_url}`, {
         url: r.url,

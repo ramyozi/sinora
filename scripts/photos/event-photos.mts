@@ -3,7 +3,7 @@ import { getAllCities } from "../../src/data/cities/index";
 import { events } from "../../src/data/events/index";
 import { isPhotoUrl } from "../../src/lib/wikimedia";
 import { commonsFileInfo, isFreeLicense, mediawiki, sleep } from "./commons";
-import { commonsTitle, openverseSearch } from "./openverse";
+import { commonsTitle, openverseSearch, openverseStats } from "./openverse";
 
 // ============================================================================
 // Photos Wikimedia Commons pour les événements sans image propre
@@ -82,12 +82,14 @@ for (const e of targets) {
   // En tête : la recherche Commons a déjà été relue lors des passes
   // précédentes, les trouvailles d'Openverse sont les nouveautés.
   const fresh: typeof picks = [];
+  // Le lieu n'est cherché que si le titre ne donne rien : un appel de moins.
   for (const q of openQueries) {
     for (const f of (await openverseSearch(q, 1)).values()) {
       const title = commonsTitle(f.url);
       if (title && isPhotoUrl(title) && !fresh.some((p) => p.title === title))
         fresh.push({ title, query: `openverse: ${q}` });
     }
+    if (fresh.length) break;
   }
   picks.splice(
     0,
@@ -117,6 +119,10 @@ for (const [slug, picks] of [...found].sort(([a], [b]) => a.localeCompare(b))) {
     .slice(0, 6);
 }
 writeFileSync(out, `${JSON.stringify(result, null, 2)}\n`);
+const ov = openverseStats();
+console.log(
+  `Openverse : ${ov.calls} appels, ${ov.cached} réponses du cache${ov.blocked ? ", limite atteinte" : ""}`,
+);
 const withPhoto = Object.values(result).filter((r) => r.length > 0).length;
 console.log(
   `${withPhoto}/${targets.length} événements avec au moins une photo`,

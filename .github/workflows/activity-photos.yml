@@ -4,7 +4,13 @@ name: Photos des lieux
 # (Commons limite les appels par adresse IP : on le fait ici plutôt qu'en
 # local). Le fichier produit est joint à l'exécution, à relire avant de
 # l'ajouter à src/data/activities/photos.json.
+#
+# Chaque matin, une exécution automatique cherche les photos d'événements
+# (mode events). Les réponses d'Openverse sont gardées dans le cache de
+# l'Action : une recherche déjà faite ne consomme pas le quota du jour.
 on:
+  schedule:
+    - cron: "23 4 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -19,8 +25,13 @@ on:
 permissions:
   contents: read
 
+env:
+  MODE: ${{ inputs.mode || (github.event_name == 'schedule' && 'events') || 'photos' }}
+  OPENVERSE_CACHE: .cache/openverse.json
+  OPENVERSE_BUDGET: 150
+
 concurrency:
-  group: activity-photos-${{ github.ref }}-${{ inputs.mode }}
+  group: activity-photos-${{ github.ref }}-${{ inputs.mode || github.event_name }}
   cancel-in-progress: true
 
 jobs:
@@ -37,28 +48,47 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - if: ${{ inputs.mode == '' || inputs.mode == 'photos' }}
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/openverse.json
+          key: openverse-${{ github.run_id }}
+          restore-keys: openverse-
+      - if: ${{ env.MODE == 'photos' }}
         run: pnpm exec tsx --tsconfig tsconfig.json scripts/photos/activity-photos.mts photos.json ${{ inputs.slugs }}
-      - if: ${{ inputs.mode == 'more' }}
+      - if: ${{ env.MODE == 'more' }}
         run: pnpm exec tsx --tsconfig tsconfig.json scripts/photos/activity-photos-more.mts photos.json
-      - if: ${{ inputs.mode == 'candidates' }}
+      - if: ${{ env.MODE == 'candidates' }}
         run: |
           pnpm exec tsx --tsconfig tsconfig.json scripts/photos/illustration-candidates.mts candidates.json ${{ inputs.slugs }}
           pip install --quiet pillow
           python3 scripts/photos/contact-sheets.py candidates.json sheets
-      - if: ${{ inputs.mode == 'import' }}
+      - if: ${{ env.MODE == 'import' }}
         run: |
           pip install --quiet pillow
           python3 scripts/photos/import-illustrations.py import
-      - if: ${{ inputs.mode == 'events' }}
+      - if: ${{ env.MODE == 'events' }}
         run: |
           pnpm exec tsx --tsconfig tsconfig.json scripts/photos/event-photos.mts event-photos.json ${{ inputs.slugs }}
           pip install --quiet pillow
           python3 scripts/photos/contact-sheets.py event-photos-sheets.json sheets
+          python3 - >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json
+          picks = json.load(open("event-photos.json"))
+          new = {s: [p for p in ps if p["query"].startswith("openverse")] for s, ps in picks.items()}
+          new = {s: ps for s, ps in new.items() if ps}
+          print(f"### Photos d'événements\n\n{len(picks)} événements avec des candidates, dont {len(new)} avec des trouvailles d'Openverse.\n")
+          for s, ps in new.items():
+              print(f"- `{s}` : {len(ps)}")
+          PY
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.cache/openverse.json') != ''
+        with:
+          path: .cache/openverse.json
+          key: openverse-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: activity-photos-${{ inputs.mode || 'photos' }}
+          name: activity-photos-${{ env.MODE }}
           path: |
             photos.json
             candidates.json

@@ -5,6 +5,8 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { getTripCatalog } from "@/lib/trip-catalog";
 import { Container } from "@/components/ui/container";
 import { TripView } from "@/components/trip/trip-view";
+import { ChinesePlacesProvider } from "@/components/trip/chinese-card";
+import { getChinesePlaces } from "@/lib/chinese-places";
 
 export async function generateMetadata({
   params,
@@ -34,14 +36,16 @@ export default async function TripPage({
 
   return (
     <Container className="py-6 sm:py-10">
-      <TripView
-        tripId={tripId}
-        locale={locale}
-        dict={dict}
-        cities={cities}
-        events={events}
-        activities={activities}
-      />
+      <ChinesePlacesProvider places={getChinesePlaces()}>
+        <TripView
+          tripId={tripId}
+          locale={locale}
+          dict={dict}
+          cities={cities}
+          events={events}
+          activities={activities}
+        />
+      </ChinesePlacesProvider>
     </Container>
   );
 }

@@ -1241,6 +1241,13 @@
         "distanceFrom": "距{city} {n} 公里",
         "noNearby": "此范围内暂无其他城市。",
         "nearbyOn": "可前往：{dates}"
+      },
+      "chineseCard": {
+        "open": "显示中文卡片",
+        "title": "现场出示",
+        "takeMeHint": "请带我去这里。",
+        "close": "关闭",
+        "openMap": "在高德地图中打开"
       }
     },
     "nextTrip": {

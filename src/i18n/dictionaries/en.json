@@ -1241,6 +1241,13 @@
         "distanceFrom": "{n} km from {city}",
         "noNearby": "No city in this radius yet.",
         "nearbyOn": "Reachable: {dates}"
+      },
+      "chineseCard": {
+        "open": "Show in Chinese",
+        "title": "Show this on the spot",
+        "takeMeHint": "\"Please take me here.\"",
+        "close": "Close",
+        "openMap": "Open in Amap"
       }
     },
     "nextTrip": {

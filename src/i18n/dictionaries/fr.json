@@ -1241,6 +1241,13 @@
         "distanceFrom": "À {n} km de {city}",
         "noNearby": "Aucune ville du catalogue dans ce rayon.",
         "nearbyOn": "Accessible : {dates}"
+      },
+      "chineseCard": {
+        "open": "Montrer en chinois",
+        "title": "À montrer sur place",
+        "takeMeHint": "« Merci de m'emmener ici. »",
+        "close": "Fermer",
+        "openMap": "Ouvrir dans Amap"
       }
     },
     "nextTrip": {

@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Ajouté
 
+- Programme du voyage : pour chaque activité ou événement, une fiche plein écran à montrer sur place, avec « 请带我去这里 » (« Merci de m'emmener ici »), le nom du lieu en grands caractères chinois, son district et sa ville, et un lien vers Amap. Disponible hors ligne.
 - Hors ligne : Sinora s'installe comme une application et reste consultable sans réseau. Les pages visitées sont gardées sur l'appareil, et le bouton « Préparer pour le hors ligne » d'un voyage enregistre d'un coup le voyage, ses villes, ses événements et ses activités, avec leurs photos. Un bandeau signale l'absence de réseau, et une page dédiée remplace les pages non enregistrées.
 
 ### Modifié

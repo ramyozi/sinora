@@ -21,6 +21,7 @@ import { localizedPath } from "@/lib/navigation";
 import { formatIsoDate } from "@/lib/format";
 import { DayItemForm } from "./day-item-form";
 import { KIND_ICONS, KIND_TONES } from "./item-kinds";
+import { ChineseCardButton, useChinesePlace } from "./chinese-card";
 
 interface Props {
   item: DailyItem;
@@ -54,6 +55,7 @@ export function DayItemRow({
   const moveDayItem = useJournalStore((s) => s.moveDayItem);
   const moveItemToDay = useJournalStore((s) => s.moveItemToDay);
   const [editing, setEditing] = useState(false);
+  const place = useChinesePlace(item.ref);
 
   if (editing) {
     return (
@@ -116,6 +118,13 @@ export function DayItemRow({
         {item.note && <p className="text-muted mt-0.5 text-xs">{item.note}</p>}
       </div>
       <div className="flex shrink-0 items-center gap-0.5 opacity-100 sm:opacity-0 sm:transition-opacity sm:group-focus-within:opacity-100 sm:group-hover:opacity-100">
+        {place && (
+          <ChineseCardButton
+            place={place}
+            dict={dict}
+            className={`${iconButton} text-accent`}
+          />
+        )}
         <button
           type="button"
           className={iconButton}

@@ -12,7 +12,6 @@ import {
 } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import type { City } from "@/data/cities";
 import type { EventCategory, EventCrowd, SinoraEvent } from "@/data/events";
 import {
   EVENT_SORTS,
@@ -36,7 +35,7 @@ import { haversineKm } from "@/lib/geo";
 import { fmt, formatIsoDate } from "@/lib/format";
 import { useToday } from "@/components/trip/trip-phase";
 import { isIsoDate } from "@/features/travel-journal/lib/day-plan";
-import { EventCard } from "./event-card";
+import { EventCard, type EventCity } from "./event-card";
 
 /** Cartes affichées par lot. */
 const PAGE_SIZE = 24;
@@ -45,8 +44,8 @@ const FEW_RESULTS = 3;
 
 interface Props {
   events: SinoraEvent[];
-  cityBySlug: Record<string, City>;
-  imageBySlug: Record<string, WikiLeadImage | null>;
+  cityBySlug: Record<string, EventCity>;
+  imageBySlug: Record<string, Pick<WikiLeadImage, "url"> | null>;
   /** Date du rendu serveur, utilisee avant que le navigateur ne donne la sienne. */
   serverToday: string;
   locale: Locale;

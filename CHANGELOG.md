@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Événements : la page de liste pèse 44 % de moins (90 Ko compressés au lieu de 160). Elle n'envoie plus au navigateur que ce dont les filtres et les cartes ont besoin : plus de descriptions longues ni d'occurrences passées, résumé dans la langue affichée seulement, villes réduites à leur nom et leurs coordonnées.
 - Une adresse inconnue (événement, ville, activité) répond enfin 404 au lieu de 200, et les anciennes adresses d'activités sont redirigées par le serveur (308) au lieu de l'être dans le navigateur. L'écran de chargement global, qui forçait le code 200, est remplacé par un écran propre aux pages de liste.
 - Activités : 14 lieux apparaissaient deux fois sous deux noms (Shanghai Disney Resort et Shanghai Disneyland, Seven Star Park et Qixing à Guilin, mosquée du Phénix à Hangzhou, Black Dragon Pool à Kunming, résidence de Song Qingling à Hankou...). Ils sont fusionnés et les anciennes adresses redirigent vers la fiche gardée.
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { isLocale } from "@/i18n/config";
+import { isLocale, type Locale } from "@/i18n/config";
 import { withSocial } from "@/lib/page-metadata";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities, type City } from "@/data/cities";
@@ -32,6 +32,32 @@ export async function generateMetadata({
     description: dict.events.meta.description,
     alternates: { canonical: `/${locale}/events` },
   });
+}
+
+// Ce que l'explorateur (composant client) reçoit d'un événement : les
+// champs des filtres, de la recherche et des cartes. Le reste (description
+// longue, conseils, liens, occurrences passées, résumé dans les autres
+// langues) resterait dans le HTML sans servir.
+function explorerEvent(
+  event: SinoraEvent,
+  locale: Locale,
+  today: string,
+): SinoraEvent {
+  return {
+    slug: event.slug,
+    title: event.title,
+    summary: { fr: "", en: "", zh: "", [locale]: event.summary[locale] },
+    category: event.category,
+    citySlug: event.citySlug,
+    ...(event.venue && { venue: event.venue }),
+    crowd: event.crowd,
+    eventPriority: event.eventPriority,
+    travelImpact: event.travelImpact,
+    recommendedStayExtensionDays: event.recommendedStayExtensionDays,
+    occurrences: event.occurrences.filter((o) => o.end >= today),
+    popularityScore: event.popularityScore ?? defaultPopularity(event),
+    ...(event.edition && { edition: event.edition }),
+  };
 }
 
 interface DisplayEntry {
@@ -139,13 +165,22 @@ export default async function EventsPage({
           />
         )}
         <EventsExplorer
-          events={entries.map(({ event }) => ({
-            ...event,
-            popularityScore: event.popularityScore ?? defaultPopularity(event),
-          }))}
+          events={entries.map(({ event }) =>
+            explorerEvent(event, locale, dateKey(today)),
+          )}
           serverToday={dateKey(today)}
-          cityBySlug={cityBySlug}
-          imageBySlug={imageBySlug}
+          cityBySlug={Object.fromEntries(
+            allCities.map((c) => [
+              c.slug,
+              { slug: c.slug, name: c.name, coordinates: c.coordinates },
+            ]),
+          )}
+          imageBySlug={Object.fromEntries(
+            Object.entries(imageBySlug).map(([slug, img]) => [
+              slug,
+              img ? { url: img.url } : null,
+            ]),
+          )}
           locale={locale}
           dict={dict}
         />

@@ -11,6 +11,9 @@ import {
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { City } from "@/data/cities";
+
+/** Ce qu'une carte d'événement lit d'une ville. */
+export type EventCity = Pick<City, "slug" | "name" | "coordinates">;
 import type {
   EventCategory,
   EventCrowd,
@@ -45,8 +48,8 @@ interface Props {
   event: SinoraEvent;
   /** Occurrence pertinente a afficher (la plus proche dans le futur). */
   occurrence: EventOccurrence;
-  city: City | undefined;
-  image: WikiLeadImage | null;
+  city: EventCity | undefined;
+  image: Pick<WikiLeadImage, "url"> | null;
   locale: Locale;
   dict: Dictionary;
   /** Situation par rapport a aujourd'hui ("En cours", "Dans 3 jours"). */

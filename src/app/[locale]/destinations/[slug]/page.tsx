@@ -24,6 +24,7 @@ import { LazyCityMap } from "@/components/destinations/lazy-city-map";
 import { WeatherCard } from "@/components/destinations/weather-card";
 import { ClimateChart } from "@/components/destinations/climate-chart";
 import { CityExplore } from "@/components/destinations/city-explore";
+import { resolveEventImage } from "@/lib/event-image";
 import { getAllActivities } from "@/data/activities";
 import { sortByEditorialScore } from "@/data/activities/scoring";
 import { upcomingEventsForCity } from "@/data/events";
@@ -104,9 +105,7 @@ export default async function CityPage({
     ),
     Promise.all(
       topEvents.map(
-        async ({ event }) =>
-          (event.wikiTitle ? await getWikiLeadImage(event.wikiTitle) : null) ??
-          image,
+        async ({ event }) => (await resolveEventImage(event)) ?? image,
       ),
     ),
   ]);

@@ -6,7 +6,7 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { getAllCities, type City } from "@/data/cities";
 import { defaultPopularity, events, type EventOccurrence } from "@/data/events";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
-import { getWikiLeadImage } from "@/lib/api/providers/wiki-image";
+import { resolveEventImage } from "@/lib/event-image";
 import { Container } from "@/components/ui/container";
 import { EventsExplorer } from "@/components/events/events-explorer";
 import {
@@ -86,20 +86,11 @@ export default async function EventsPage({
     allCities.map((c) => [c.slug, c]),
   );
 
-  // Pre-fetch images en parallel. Fallback : si l'event n'a pas de wikiTitle,
-  // on retombe sur l'image de la ville hote pour garantir un visuel.
+  // Photo choisie, sinon article Wikipédia, sinon ville hôte.
   const images = await Promise.all(
-    entries.map(async ({ event }) => {
-      if (event.wikiTitle) {
-        const direct = await getWikiLeadImage(event.wikiTitle);
-        if (direct) return direct;
-      }
-      const host = cityBySlug[event.citySlug];
-      if (host?.wikiTitle) {
-        return getWikiLeadImage(host.wikiTitle);
-      }
-      return null;
-    }),
+    entries.map(({ event }) =>
+      resolveEventImage(event, cityBySlug[event.citySlug]?.wikiTitle),
+    ),
   );
   const imageBySlug: Record<string, WikiLeadImage | null> = Object.fromEntries(
     entries.map(({ event }, i) => [event.slug, images[i] ?? null]),

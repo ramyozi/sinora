@@ -6,6 +6,8 @@ export const events: SinoraEvent[] = [
   // ===== HIVER =====
   {
     slug: "harbin-ice-snow",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Harbin_International_Snow_And_Ice_Festival_(196186661).jpeg",
     title: {
       fr: "Festival international de la glace et de la neige de Harbin",
       en: "Harbin International Ice and Snow Festival",
@@ -204,6 +206,8 @@ export const events: SinoraEvent[] = [
   // ===== PRINTEMPS =====
   {
     slug: "qingming",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Burning_joss_paper_on_the_Tomb_Sweeping_Day.jpg",
     title: {
       fr: "Qingming (Fête des Morts)",
       en: "Qingming Festival",
@@ -229,6 +233,8 @@ export const events: SinoraEvent[] = [
   },
   {
     slug: "luoyang-peony",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B4%9B%E9%98%B3%E7%89%A1%E4%B8%B9.jpg",
     title: {
       fr: "Festival des Pivoines de Luoyang",
       en: "Luoyang Peony Festival",
@@ -280,6 +286,8 @@ export const events: SinoraEvent[] = [
   // ===== ETE =====
   {
     slug: "dragon-boat",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon_Boat_Festival_in_Datang_002.jpg",
     title: {
       fr: "Fête du Bateau-Dragon (Duanwu)",
       en: "Dragon Boat Festival (Duanwu)",
@@ -305,6 +313,8 @@ export const events: SinoraEvent[] = [
   },
   {
     slug: "shanghai-international-film-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Shanghai_International_Film_Festival_Closing_Ceremony_Red_Carpet.jpg",
     title: {
       fr: "Festival international du film de Shanghai",
       en: "Shanghai International Film Festival",
@@ -333,6 +343,8 @@ export const events: SinoraEvent[] = [
   // ===== AUTOMNE =====
   {
     slug: "mid-autumn",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Mid-Autumn_Festival-beijing.jpg",
     title: {
       fr: "Fête de la Mi-Automne",
       en: "Mid-Autumn Festival",
@@ -358,6 +370,8 @@ export const events: SinoraEvent[] = [
   },
   {
     slug: "golden-week",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Tiananmen_Square_-_National_Day_2004.JPG",
     title: {
       fr: "Golden Week (Fête nationale)",
       en: "Golden Week (National Day)",
@@ -382,6 +396,8 @@ export const events: SinoraEvent[] = [
   },
   {
     slug: "qingdao-beer",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%9D%92%E5%B2%9B%E8%A5%BF%E6%B5%B7%E5%B2%B8%E9%87%91%E6%B2%99%E6%BB%A9%E5%95%A4%E9%85%92%E5%9F%8E%E4%B8%BB%E5%85%A5%E5%8F%A302.jpg",
     title: {
       fr: "Festival de la Bière de Qingdao",
       en: "Qingdao International Beer Festival",

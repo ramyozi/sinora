@@ -90,6 +90,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "high",
       travelImpact: "must-include",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%B6%8A%E7%A7%80%E8%A5%BF%E6%B9%96%E8%8A%B1%E5%B8%82_201902.jpg",
       wikiTitle: "Guangzhou",
       niche: ["photography", "food"],
       popularityScore: 72,
@@ -180,6 +182,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/One_World_One_Dream_%26_Southern_Square_Light_Show_for_Canton_Tower_(Night).jpg",
       wikiTitle: "Canton Tower",
       niche: ["nightlife", "photography"],
       isVerified: true,
@@ -202,6 +206,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Guangzhou_Marathon_2012.11.18_10-38-33.jpg",
       wikiTitle: "Canton Tower",
       niche: ["sport"],
       isVerified: true,
@@ -289,6 +295,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%AD%E5%B7%9E.%E8%BF%90%E6%B2%B3%E5%B9%BF%E5%9C%BA%EF%BC%88%E5%85%83%E5%AE%B5%E7%81%AF%E4%BC%9A%EF%BC%89_-_panoramio_(1).jpg",
       wikiTitle: "Xixi National Wetland Park",
       niche: ["family", "photography"],
       isVerified: true,
@@ -363,6 +371,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/2014_Hangzhou_International_Marathon_29.jpg",
       wikiTitle: "West Lake",
       niche: ["sport"],
       isVerified: true,
@@ -442,6 +452,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Crowd_cheering,_Hong_Kong_Sevens_2009.jpg",
       wikiTitle: "Hong Kong Sevens",
       niche: ["sport", "nightlife"],
       popularityScore: 60,
@@ -525,6 +537,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Kong_Book_Fair_banner_20060724.jpg",
       wikiTitle: "Hong Kong Book Fair",
       niche: ["art", "family"],
       isVerified: true,
@@ -552,6 +566,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Urban_Mid-Autumn_Lantern_Carnival_2017_(2).jpg",
       wikiTitle: "Victoria Park, Hong Kong",
       niche: ["family", "photography"],
       isVerified: true,
@@ -579,6 +595,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "high",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Tai_Hang_Fire_Dragon_Dance_2024_02.jpg",
       wikiTitle: "Tai Hang Fire Dragon Dance",
       niche: ["photography"],
       popularityScore: 70,
@@ -609,6 +627,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/HK_%E4%B8%AD%E7%92%B0_Central_night_%E9%A6%99%E6%B8%AF%E7%BE%8E%E9%85%92%E4%BD%B3%E9%A4%9A%E5%B7%A1%E7%A6%AE_10th_Hong_Kong_Wine_%26_Dine_Festival_name_sign_lighting_October_2018_IX2.jpg",
       wikiTitle: "Victoria Harbour",
       niche: ["food", "nightlife"],
       isVerified: true,
@@ -771,6 +791,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Suzhou_2006_09-46.jpg",
       wikiTitle: "Classical Gardens of Suzhou",
       niche: ["photography", "nightlife"],
       isVerified: true,
@@ -830,6 +852,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "detour",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Globe-shaped_lanterns_over_a_street_at_night,_Yangshuo.jpg",
       wikiTitle: "Yangshuo County",
       niche: ["family"],
       isVerified: true,
@@ -999,6 +1023,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8E%A6%E9%97%A8%E5%B8%82%E9%BC%93%E6%B5%AA%E5%B1%BF%E9%9F%B3%E4%B9%90%E5%8E%85_-_panoramio.jpg",
       wikiTitle: "Gulangyu",
       niche: ["art"],
       isVerified: true,
@@ -1025,6 +1051,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Bobing.JPG",
       wikiTitle: "Xiamen",
       niche: ["family", "food"],
       popularityScore: 55,
@@ -1055,6 +1083,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Gu_Lang_Yu_Piano_Museum_20161231.jpg",
       wikiTitle: "Gulangyu",
       niche: ["art"],
       isVerified: true,
@@ -1117,6 +1147,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/An_unusually_long_dragon_boat_by_the_lakeside_(35803017163).jpg",
       wikiTitle: "Xixi National Wetland Park",
       niche: ["tradition", "photography"],
       isVerified: true,
@@ -1149,6 +1181,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%BE%8D%E8%88%9F%E6%B1%A0%E7%95%94%E5%8D%97%E8%BC%9D%E4%BA%AD_Nanhui_Pavilion_beside_Dragon_Boat_Pond_-_panoramio.jpg",
       wikiTitle: "Jimei District",
       niche: ["tradition", "sport"],
       isVerified: true,
@@ -1281,6 +1315,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "detour",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Qixia_Mountain_Autumn.jpg",
       wikiTitle: "Qixia Temple",
       niche: ["nature", "photography"],
       isVerified: true,
@@ -1525,6 +1561,8 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "medium",
       travelImpact: "none",
       recommendedStayExtensionDays: 0,
+      imageUrl:
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cathay_Pacific_International_Chinese_New_Year_Night_Parade.jpg",
       wikiTitle: "Tsim Sha Tsui",
       niche: ["tradition"],
       isVerified: true,

@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Événements : 62 événements montrent désormais une photo de l'événement lui-même (sculptures de glace à Harbin, lanternes, bateaux-dragons, fleurs, foule du Hong Kong Sevens) au lieu d'une vue générale de la ville ou d'un monument. Chaque photo choisie est vérifiée sur Wikimedia Commons par le contrôle des données.
 - Événements : filtrée sur une ville, la page n'affiche plus le bandeau national « En ce moment en Chine » sous le titre « Événements à Chengdu ».
 
 ### Ajouté

@@ -1,0 +1,43 @@
+# Requêtes ciblées : slug | requête | requête
+beijing-winter-ice-season | Shichahai ice skating | Houhai frozen lake skating
+beijing-longqing-gorge-ice-lantern | Longqing Gorge ice lantern | Longqingxia ice festival
+tianjin-canal-peach-blossom | Tianjin peach blossom | Taohuadi Tianjin
+tianjin-happy-valley-ice-snow | Tianjin snow festival | Tianjin ice sculpture
+guangzhou-spring-lantern-fair | Yuexiu Park lantern | Guangzhou lantern festival
+guangzhou-nansha-lantern-carnival | Nansha lantern | Nansha Tianhou Palace
+chongqing-spring-lantern-festival | Chongqing lantern festival | Chongqing lanterns night
+chongqing-wushan-red-leaves | Wushan red leaves | Three Gorges autumn leaves
+beijing-yuyuantan-cherry-blossom | Yuyuantan cherry blossom | Yuyuantan Park sakura
+xian-qinglong-cherry-blossom | Qinglong Temple cherry blossom | Qinglong Temple Xi'an sakura
+beijing-pinggu-peach-blossom | Pinggu peach blossom | Beijing peach blossom
+chengdu-longquanyi-peach-blossom | Longquanyi peach blossom | Longquan peach blossom
+beijing-fragrant-hills-red-leaves | Fragrant Hills autumn leaves | Xiangshan red leaves
+nanjing-qixia-maple-season | Qixia Mountain maple | Qixia autumn leaves
+nanjing-xuanwu-lotus | Xuanwu Lake lotus | Nanjing lotus
+hangzhou-west-lake-lotus | West Lake lotus | Quyuan Fenghe lotus
+harbin-river-thaw-week | Songhua River ice | Songhua River spring ice
+guilin-yangshuo-lantern-festival | Yangshuo West Street night | Yangshuo lanterns
+hangzhou-xixi-dragon-boat | Xixi dragon boat | Hangzhou dragon boat
+xiamen-jimei-dragon-boat | Jimei dragon boat | Xiamen dragon boat race
+suzhou-dragon-boat-jinji | Suzhou dragon boat | Jinji Lake dragon boat
+suzhou-garden-night-tours | Master of the Nets Garden night | Suzhou garden night
+xiamen-mid-autumn-bobing | bobing mooncake dice | Xiamen bobing
+xiamen-gulangyu-piano-week | Gulangyu piano museum | Gulangyu piano
+xiamen-gulangyu-music-festival | Gulangyu concert hall | Gulangyu music
+qingming | Qingming tomb sweeping | Qingming festival China
+golden-week | National Day Tiananmen crowd | China National Day holiday crowd
+tianjin-wudadao-crabapple | Wudadao Tianjin | Tianjin crabapple blossom
+harbin-beer-festival | Harbin beer festival | Harbin beer
+datong-lantern | Datong lantern | Datong city wall night
+spring-festival | Ditan temple fair | Beijing Spring Festival temple fair
+shaolin-kungfu | Shaolin monks kung fu Songshan | Shaolin Temple martial arts
+guangzhou-flower-markets | Guangzhou flower market | Guangzhou Spring Festival flower fair
+beijing-marathon | Beijing Marathon Tiananmen | Beijing marathon runners
+suzhou-flower-show | Shangfangshan tulip | Suzhou tulip
+hk-stanley-dragon-boat | Stanley dragon boat | Stanley Main Beach dragon boat
+guangzhou-dragon-boat-races | Guangzhou dragon boat | Liwan dragon boat
+xian-big-wild-goose-concert | Big Wild Goose Pagoda fountain | Dayan Pagoda fountain show
+hk-sevens | Hong Kong Sevens rugby | Hong Kong Stadium sevens
+chongqing-urban-art-festival | Huangjueping graffiti | Sichuan Fine Arts Institute graffiti
+beijing-comicon | Beijing cosplay | Beijing anime convention
+dalian-international-marathon | Dalian marathon | Dalian Xinghai Square marathon

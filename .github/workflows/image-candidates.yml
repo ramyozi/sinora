@@ -4,6 +4,11 @@ name: Photos candidates des événements
 # événement et produit des planches contact numérotées (artefact). Lancé à
 # la main : la recherche Commons est limitée par adresse IP.
 on:
+  # Aussi sur les PR qui touchent l'outil : c'est ainsi qu'on le lance
+  # quand le déclenchement manuel n'est pas disponible.
+  pull_request:
+    paths:
+      - "scripts/curation/**"
   workflow_dispatch:
     inputs:
       slugs:
@@ -35,7 +40,8 @@ jobs:
       - run: pip install pillow
       - name: Candidats et planches
         working-directory: curation
-        run: python3 ../scripts/curation/image-candidates.py events.json ${{ inputs.slugs }}
+        run: |
+          QUERIES=../scripts/curation/queries.txt python3 ../scripts/curation/image-candidates.py events.json ${{ inputs.slugs }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -70,6 +70,19 @@ describe("catalogue d'evenements", () => {
 
   // Une ville majeure doit toujours avoir quelque chose a proposer, quel que
   // soit le mois du voyage.
+  it("ne choisit que des photos Wikimedia Commons en JPEG ou PNG", () => {
+    const bad = events
+      .filter((e) => e.imageUrl)
+      .filter(
+        (e) =>
+          !/^https:\/\/commons\.wikimedia\.org\/wiki\/Special:FilePath\/[^/?#]+\.(jpe?g|png)$/i.test(
+            e.imageUrl!,
+          ),
+      )
+      .map((e) => e.slug);
+    expect(bad).toEqual([]);
+  });
+
   it("donne à chaque événement un titre Wikipedia explicite", () => {
     const missing = events.filter((e) => !e.wikiTitle).map((e) => e.slug);
     expect(missing).toEqual([]);

@@ -13,6 +13,7 @@ import {
 } from "@/data/events";
 import { getWikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { relevantOccurrence } from "@/data/events/relevant";
+import { resolveEventImage } from "@/lib/event-image";
 import { Container } from "@/components/ui/container";
 import {
   EventDetail,
@@ -47,18 +48,9 @@ export async function generateMetadata({
   );
 }
 
-// Resout l'image d'un evenement : article Wikipedia, sinon image directe.
-async function resolveImage(event: SinoraEvent, host: City | undefined) {
-  if (event.wikiTitle) {
-    const image = await getWikiLeadImage(event.wikiTitle);
-    if (image) return image;
-  }
-  if (event.imageUrl) {
-    return { url: event.imageUrl, width: 0, height: 0, articleUrl: "" };
-  }
-  // Repli : image de la ville hote, pour ne jamais laisser un hero vide.
-  if (host?.wikiTitle) return getWikiLeadImage(host.wikiTitle);
-  return null;
+// Photo choisie, sinon article Wikipédia, sinon ville hôte.
+function resolveImage(event: SinoraEvent, host: City | undefined) {
+  return resolveEventImage(event, host?.wikiTitle);
 }
 
 export default async function EventPage({

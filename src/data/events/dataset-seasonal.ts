@@ -20,6 +20,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   // ===== PEKIN =====
   seasonal({
     slug: "beijing-winter-ice-season",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Shichahai_1.JPG",
     title: {
       fr: "Saison des glaces de Pékin",
       en: "Beijing winter ice season",
@@ -113,6 +115,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-international-film-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Taken_on_the_opening_day_of_the_16th_Beijing_International_Film_Festival,_at_the_Filmmakers'_Home_activity_space_of_the_China_Film_Association.jpg",
     title: {
       fr: "Festival international du film de Pékin",
       en: "Beijing International Film Festival",
@@ -145,6 +149,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-pinggu-peach-blossom",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Peach_Blossom_(148451573).jpeg",
     title: {
       fr: "Festival des fleurs de pêcher de Pinggu",
       en: "Pinggu International Peach Blossom Festival",
@@ -173,6 +179,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-dangdai-art-fair",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%85%A8%E5%9B%BD%E5%86%9C%E4%B8%9A%E5%B1%95%E8%A7%88%E9%A6%86.jpg",
     title: {
       fr: "Foire d'art Beijing Dangdai",
       en: "Beijing Dangdai Art Fair",
@@ -205,6 +213,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-international-book-fair",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Changchun_Publishing_House_at_35th_Beijing_Book_Fair_(20230224145449).jpg",
     title: {
       fr: "Foire internationale du livre de Pékin",
       en: "Beijing International Book Fair",
@@ -236,6 +246,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-lotus-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%B0%90%E8%B6%A3%E5%9B%AD_Garden_of_Harmonious_Interests_%D0%A1%D0%B0%D0%B4_%D0%B3%D0%B0%D1%80%D0%BC%D0%BE%D0%BD%D0%B8%D0%B8_%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2_(7844897020).jpg",
     title: {
       fr: "Saison des lotus de Pékin",
       en: "Beijing lotus season",
@@ -267,6 +279,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "beijing-design-week",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/China_Millennium_Monument-Opening_Ceremony%C2%A9BJDW,2011_3.JPG",
     title: {
       fr: "Beijing Design Week",
       en: "Beijing Design Week",
@@ -326,6 +340,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   // ===== SHANGHAI =====
   seasonal({
     slug: "shanghai-yuyuan-lantern-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai_Yuyuan_Garden_Lantern_Festival_2026.jpg",
     title: {
       fr: "Fête des lanternes du jardin Yuyuan",
       en: "Yuyuan Garden Lantern Festival",
@@ -354,6 +370,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "shanghai-cherry-blossom-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Shanghai_Cherry_Blossom_Festival_in_Gucun_Park.JPG",
     title: {
       fr: "Festival des cerisiers de Shanghai",
       en: "Shanghai Cherry Blossom Festival",
@@ -415,6 +433,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   // ===== AUTRES GRANDES VILLES =====
   seasonal({
     slug: "xian-marathon",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%A5%BF%E5%AE%89%E5%9B%BD%E9%99%85%E9%A9%AC%E6%8B%89%E6%9D%BE%E4%B9%8B%E9%9B%81%E5%A1%94%E8%A5%BF%E8%B7%AF_22.jpg",
     title: { fr: "Marathon de Xi'an", en: "Xi'an Marathon", zh: "西安马拉松" },
     summary: {
       fr: "Départ au pied des remparts de la porte Yongning, sur un parcours qui traverse la ville historique.",
@@ -861,6 +881,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "tianjin-canal-peach-blossom",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%A1%83%E8%8A%B1%E5%9B%AD%E5%86%85%E9%A3%8E%E6%99%AF.jpg",
     title: {
       fr: "Fête des fleurs de pêcher du Grand Canal",
       en: "Tianjin Canal Peach Blossom Festival",
@@ -954,6 +976,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "chongqing-spring-lantern-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Red_lanterns_and_phoenix_lantern_display_at_Shibati_entrance,_Chongqing.jpg",
     title: {
       fr: "Grande fête des lanternes sur l'eau de Chongqing",
       en: "Chongqing Spring Water Lantern Festival",
@@ -1043,6 +1067,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "chongqing-food-carnival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Street_food_stand_in_Chongqing,_China_(2019).jpg",
     title: {
       fr: "Carnaval gastronomique de Chongqing",
       en: "Chongqing Food Carnival",
@@ -1071,6 +1097,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "chongqing-urban-art-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Grafitti_Street,_Tuyajie,_Jiulongpo,_Huangjueping,_Chongqing,_People's_Republic_of_China.jpg",
     title: {
       fr: "Festival des arts urbains « Open June »",
       en: 'Chongqing Urban Art Festival "Open June"',
@@ -1255,6 +1283,8 @@ export const eventsSeasonal: SinoraEvent[] = [
   }),
   seasonal({
     slug: "tianjin-may-music-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/China_Tianjin_5227691.jpg",
     title: {
       fr: "Festival de musique de mai de Tianjin",
       en: "Tianjin May Music Festival",

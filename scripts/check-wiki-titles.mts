@@ -82,13 +82,49 @@ for (let i = 0; i < titles.length; i += 50) {
   }
 }
 
+// Photos choisies à la main : le fichier Commons doit toujours exister.
+const files = new Map<string, string>();
+for (const e of getAllEvents()) {
+  const m = e.imageUrl?.match(/Special:FilePath\/([^?#]+)/);
+  if (m)
+    files.set(`File:${decodeURIComponent(m[1]!).replace(/_/g, " ")}`, e.slug);
+}
+const missingFiles: string[] = [];
+const fileTitles = [...files.keys()];
+for (let i = 0; i < fileTitles.length; i += 50) {
+  const params = new URLSearchParams({
+    action: "query",
+    format: "json",
+    formatversion: "2",
+    titles: fileTitles.slice(i, i + 50).join("|"),
+  });
+  const res = await fetch(`https://commons.wikimedia.org/w/api.php?${params}`, {
+    headers: {
+      "User-Agent": "Sinora/1.4 (+https://github.com/ramyozi/sinora)",
+    },
+  });
+  if (!res.ok) throw new Error(`Commons a répondu ${res.status}`);
+  const data = (await res.json()) as {
+    query: { normalized?: { from: string; to: string }[]; pages: Page[] };
+  };
+  const back = new Map(
+    (data.query.normalized ?? []).map((n) => [n.to, n.from]),
+  );
+  for (const page of data.query.pages) {
+    if (page.missing) missingFiles.push(back.get(page.title) ?? page.title);
+  }
+}
+for (const f of missingFiles) uses.set(f, [`photo ${files.get(f)}`]);
+
 const show = (label: string, list: string[]) => {
   if (list.length === 0) return;
   console.log(`\n${label} (${list.length}) :`);
   for (const t of list) console.log(`  - ${t}  [${uses.get(t)!.join(", ")}]`);
 };
-console.log(`${titles.length} titres vérifiés.`);
+console.log(`${titles.length} titres et ${files.size} photos vérifiés.`);
 show("Pages introuvables", missing);
+show("Photos Commons introuvables", missingFiles);
 show("Pages d'homonymie", disambiguation);
 show("Pages sans image libre (repli sur une autre image)", noImage);
-if (missing.length + disambiguation.length > 0) process.exit(1);
+if (missing.length + disambiguation.length + missingFiles.length > 0)
+  process.exit(1);

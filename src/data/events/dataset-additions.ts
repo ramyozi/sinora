@@ -47,6 +47,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "beijing-international-music-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/2026%E5%B9%B4%E5%8C%97%E4%BA%AC%E8%B6%85%E7%BA%A7%E8%8D%89%E8%8E%93%E9%9F%B3%E4%B9%90%E8%8A%82%E7%8E%B0%E5%9C%BA.jpg",
     title: {
       fr: "Festival international de musique de Pékin",
       en: "Beijing International Music Festival",
@@ -75,6 +77,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "beijing-marathon",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/2014_Beijing_Marathon_Medal.jpg",
     title: {
       fr: "Marathon de Pékin",
       en: "Beijing Marathon",
@@ -130,6 +134,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== SHANGHAI =====
   ev({
     slug: "shanghai-comicup",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai_Comicup_21_Cosplay.jpg",
     wikiTitle: "Shanghai New International Expo Centre",
     title: {
       fr: "Comicup Shanghai",
@@ -162,6 +168,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-chinajoy",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/ChinaJoy_2025_-_General_13.jpg",
     title: {
       fr: "ChinaJoy (Shanghai)",
       en: "ChinaJoy",
@@ -215,6 +223,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-art021",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Baptiste_Tavernier_-_ART021.jpg",
     title: {
       fr: "ART021 Shanghai",
       en: "ART021 Shanghai",
@@ -242,6 +252,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-marathon",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Shanghai_International_Marathon_2016.jpg",
     title: {
       fr: "Marathon de Shanghai",
       en: "Shanghai Marathon",
@@ -269,6 +281,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-mid-autumn-yuyuan",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/China-Shanghai-YuGarden-the_Lantern_Festival-2012_1846.JPG",
     title: {
       fr: "Lanternes de Yu Garden",
       en: "Yu Garden Lantern Festival",
@@ -297,6 +311,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== XI'AN =====
   ev({
     slug: "xian-lantern",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Lantern_dragon_on_the_City_wall_of_Xi'an.JPG",
     title: {
       fr: "Fête des lanternes de la muraille de Xi'an",
       en: "Xi'an Lantern Show",
@@ -351,6 +367,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "chengdu-hotpot-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Chengdu_hot_pot.jpg",
     title: {
       fr: "Festival du Hotpot de Chengdu",
       en: "Chengdu Hotpot Festival",
@@ -431,6 +449,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== HARBIN =====
   ev({
     slug: "harbin-summer-music-concerts",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Harbin_new_Concert_Hall_01.JPG",
     title: {
       fr: "Concerts de l'été de Harbin",
       en: "Harbin Summer Music Concert",
@@ -513,6 +533,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== KUNMING / YUNNAN =====
   ev({
     slug: "dali-three-pagodas",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Festival_Time_in_Dali_(48418711482).jpg",
     title: {
       fr: "Fête des Trois Pagodes (Bai)",
       en: "Three Pagodas Bai Festival",
@@ -539,6 +561,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "yunnan-torch-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Torch_Festival_in_Eshan_02.jpg",
     title: {
       fr: "Festival des Torches (Yi)",
       en: "Yi Torch Festival",
@@ -681,6 +705,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== NANJING =====
   ev({
     slug: "nanjing-plum-blossom",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Ming_Temples_Nanjing_Plum_Blossom_Festival.jpg",
     title: {
       fr: "Festival des Pruniers en fleurs",
       en: "Plum Blossom Festival",
@@ -822,6 +848,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== URUMQI =====
   ev({
     slug: "urumqi-grape-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%B2%E6%9E%9C%E5%BA%97.China_Xinjiang_Urumqi_Welcome_you_to_tour_the,_%D0%9A%D0%B8%D1%82%D0%B0%D0%B9_%D0%A1%D0%B8%D0%BD%D1%8C%D1%86%D0%B7_-_panoramio.jpg",
     title: {
       fr: "Festival du Raisin de Turpan (depuis Urumqi)",
       en: "Turpan Grape Festival",
@@ -850,6 +878,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== HOHHOT / MONGOLIE INTERIEURE =====
   ev({
     slug: "naadam-hohhot",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Naadam_Festival_2.jpg",
     title: { fr: "Festival Naadam", en: "Naadam Festival", zh: "那达慕大会" },
     summary: {
       fr: "Lutte mongole, tir à l'arc, courses de chevaux dans la steppe près de Hohhot.",
@@ -901,6 +931,8 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "dalian-beach-culture-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/2018_Dalian_Festival_Beer_House_3rd.jpg",
     title: {
       fr: "Festival international de la culture de plage de Dalian",
       en: "Dalian International Beach Culture Festival",
@@ -931,6 +963,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== ZHENGZHOU / SHAOLIN =====
   ev({
     slug: "shaolin-summer-camp",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Shi_DeRu_and_Shi_DeYang.jpg",
     title: {
       fr: "Camp d'été Shaolin",
       en: "Shaolin Summer Camp",
@@ -989,6 +1023,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== PINGYAO =====
   ev({
     slug: "pingyao-photo-festival",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Almond_Chu_exhibtiion_02.jpg",
     title: {
       fr: "Festival international de la photo de Pingyao",
       en: "Pingyao International Photo Festival",
@@ -1047,6 +1083,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== MACAO =====
   ev({
     slug: "macao-grand-prix",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/70th_MACAU_GRAND_PRIX_(108).jpg",
     title: {
       fr: "Macao Grand Prix",
       en: "Macau Grand Prix",
@@ -1076,6 +1114,8 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== HONG KONG =====
   ev({
     slug: "hk-art-basel",
+    imageUrl:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Max_Zorn_-_2012_-_International_Art_Fair_Hong_Kong.jpg",
     title: {
       fr: "Art Basel Hong Kong",
       en: "Art Basel Hong Kong",

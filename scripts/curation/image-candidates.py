@@ -6,6 +6,9 @@ planches contact numérotées (sheets/*.jpg) pour choisir à l'œil la photo
 qui montre vraiment l'événement.
 
 Usage : python3 image-candidates.py events.json [slug ...]
+Avec un fichier QUERIES (variable d'environnement) au format
+« slug | requête | requête », seuls ces événements sont traités, avec ces
+requêtes en plus des requêtes automatiques.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
 import concurrent.futures as cf
@@ -86,17 +89,26 @@ def infos(files):
 def main():
     events = json.load(open(sys.argv[1]))
     only = set(sys.argv[2:])
+    extra = {}
+    qfile = os.environ.get("QUERIES")
+    if qfile and os.path.exists(qfile):
+        for line in open(qfile, encoding="utf-8"):
+            parts = [p.strip() for p in line.split("|")]
+            if parts[0] and not parts[0].startswith("#"):
+                extra[parts[0]] = [p for p in parts[1:] if p]
+        only |= set(extra)
     if only:
         events = [e for e in events if e["slug"] in only]
     current = current_images(events)
     cands = {}
     for e in events:
         files = [current[e["wikiTitle"]]] if e.get("wikiTitle") in current else []
-        for q in (e["title"], f'{e["city"]} {e["venue"] or ""} {KW.get(e["category"], "")}'):
+        queries = extra.get(e["slug"], []) + [e["title"], f'{e["city"]} {e["venue"] or ""} {KW.get(e["category"], "")}']
+        for q in queries:
             for f in search(" ".join(q.split())):
                 if f not in files and not SKIP.search(f):
                     files.append(f)
-        cands[e["slug"]] = files[:PER_EVENT + 4]
+        cands[e["slug"]] = files[:PER_EVENT + 6]
         print(e["slug"], len(cands[e["slug"]]), flush=True)
 
     meta = infos(sorted({f for fs in cands.values() for f in fs}))

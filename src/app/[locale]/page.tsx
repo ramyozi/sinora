@@ -21,6 +21,7 @@ import {
   upcomingEventCount,
   upcomingHighlights,
 } from "@/lib/home-highlights";
+import { resolveEventImage } from "@/lib/event-image";
 import { Hero } from "@/components/home/hero";
 import { HowItWorks } from "@/components/home/how-it-works";
 import { UpcomingEvents } from "@/components/home/upcoming-events";
@@ -62,18 +63,8 @@ async function firstImage(list: Activity[]): Promise<WikiLeadImage | null> {
   return null;
 }
 
-async function eventImage(
-  event: SinoraEvent,
-  hostWikiTitle: string | undefined,
-): Promise<WikiLeadImage | null> {
-  if (event.wikiTitle) {
-    const image = await getWikiLeadImage(event.wikiTitle);
-    if (image) return image;
-  }
-  if (event.imageUrl) {
-    return { url: event.imageUrl, width: 0, height: 0, articleUrl: "" };
-  }
-  return hostWikiTitle ? getWikiLeadImage(hostWikiTitle) : null;
+function eventImage(event: SinoraEvent, hostWikiTitle: string | undefined) {
+  return resolveEventImage(event, hostWikiTitle);
 }
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {

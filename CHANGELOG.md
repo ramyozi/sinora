@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.6.0] - 2027-02-20
+
+Une recherche qui comprend les noms de ville dans les trois langues, des événements sur la plupart des mois à Xi'an, Chengdu, Tianjin et Chongqing, et une mise en production séparée de l'intégration.
+
 ### Ajouté
 
 - Événements : 25 rendez-vous sourcés pour Xi'an, Chengdu, Tianjin et Chongqing (fêtes des lanternes, floraisons, ginkgos, foire du temple de Wuhou, festival de Dazu, saison des nuits d'été de Chongqing, feuilles rouges de Wushan, festivals de musique et de bière). Chongqing couvre désormais les douze mois de 2027, Chengdu onze, Tianjin dix et Xi'an huit. Les dates 2027 non encore publiées portent le badge « Dates estimées ».
@@ -134,7 +138,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/ramyozi/sinora/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/ramyozi/sinora/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/ramyozi/sinora/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/ramyozi/sinora/compare/v0.2.0...v0.3.0

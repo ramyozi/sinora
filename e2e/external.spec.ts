@@ -42,7 +42,7 @@ test("la carte charge son style par le domaine du site", async ({ page }) => {
     { timeout: 15000 },
   );
   await page.goto("/fr/destinations/pekin");
-  await page.mouse.wheel(0, 3000);
+  await page.getByTestId("city-map").scrollIntoViewIfNeeded();
   const response = await style;
   expect(response.status()).toBe(200);
   expect(response.headers()["content-type"]).toContain("json");
@@ -58,7 +58,7 @@ test.describe("carte indisponible", () => {
   }) => {
     await page.route("**/media/map/**", (route) => route.abort());
     await page.goto("/fr/destinations/pekin");
-    await page.mouse.wheel(0, 3000);
+    await page.getByTestId("city-map").scrollIntoViewIfNeeded();
     await expect(
       page.getByRole("status").filter({ hasText: "La carte ne se charge pas" }),
     ).toBeVisible({ timeout: 20000 });

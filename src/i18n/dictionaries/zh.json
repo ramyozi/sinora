@@ -236,7 +236,8 @@
         "today": "今天开始",
         "tomorrow": "明天开始",
         "inDays": "{n} 天后开始"
-      }
+      },
+      "showMore": "再显示 {n} 个"
     }
   },
   "destinations": {

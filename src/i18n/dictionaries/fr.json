@@ -236,7 +236,8 @@
         "today": "Commence aujourd'hui",
         "tomorrow": "Commence demain",
         "inDays": "Dans {n} jours"
-      }
+      },
+      "showMore": "Afficher {n} de plus"
     }
   },
   "destinations": {

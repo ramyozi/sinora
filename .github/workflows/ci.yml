@@ -46,6 +46,21 @@ jobs:
           path: test-results/
           retention-days: 7
 
+      # Budgets de performance et d'accessibilité : bureau et mobile, médiane
+      # de trois mesures par page. Seuils dans lighthouserc*.json. Les photos
+      # (/media, relayées depuis Wikimedia) sont bloquées pendant la mesure :
+      # leur débit dépend du réseau des machines de CI, pas du code.
+      - name: Budgets Lighthouse
+        run: |
+          export CHROME_PATH="$(command -v google-chrome || command -v google-chrome-stable)"
+          pnpm test:lighthouse
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lighthouse
+          path: .lighthouseci/
+          retention-days: 14
+
   # Publie automatiquement la version de package.json quand elle arrive sur
   # main (recette) et qu'aucun tag ne lui correspond encore. Le corps de la
   # release est la section du CHANGELOG : pas de changelog, pas de release.

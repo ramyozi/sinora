@@ -13,6 +13,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
+- Performances sur mobile : la bibliothèque de cartes (environ 1 Mo) ne se charge plus qu'à l'approche de la carte, les grandes images choisissent leur taille selon l'écran (une page ville passe de 2,1 Mo à 0,5 Mo), la liste des événements s'affiche par lots de 24, et le pied de page ne saute plus pendant le chargement. Score Lighthouse mobile : de 64 à 92 sur une page ville, de 63 à 92 sur les événements.
+- Budgets Lighthouse en CI : une PR échoue sous 90 en performance sur bureau, 80 sur mobile, 100 en accessibilité et 95 en bonnes pratiques et référencement, sur l'accueil, les événements, une page ville et le carnet.
 - Surveillance de la production : toutes les six heures, les tests de fumée tournent contre le site en ligne et une issue est ouverte en cas d'échec. Les tests de bout en bout acceptent `E2E_BASE_URL` pour viser un site déjà déployé.
 - Événements : chaque fiche porte désormais un titre Wikipedia explicite pour sa photo (52 fiches complétées), et un test l'exige.
 - Carnet : un instantané réel par version du stockage local sert de base à des tests de migration complets (migration, import de sauvegarde, rechargement depuis le navigateur). Une nouvelle version du schéma sans instantané fait échouer les tests.

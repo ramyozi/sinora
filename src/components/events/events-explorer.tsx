@@ -36,6 +36,9 @@ import { useToday } from "@/components/trip/trip-phase";
 import { isIsoDate } from "@/features/travel-journal/lib/day-plan";
 import { EventCard } from "./event-card";
 
+/** Cartes affichées par lot. */
+const PAGE_SIZE = 24;
+
 interface Props {
   events: SinoraEvent[];
   cityBySlug: Record<string, City>;
@@ -115,10 +118,18 @@ export function EventsExplorer({
     state.sort,
     (e) => e.title[locale],
   );
+  // Affichage par lots : la liste complète (plus de 130 cartes) alourdissait
+  // la page et son chargement sur mobile. Le lot repart à zéro quand les
+  // filtres changent.
+  const filterKey = JSON.stringify(state);
+  const [paging, setPaging] = useState({ key: filterKey, shown: PAGE_SIZE });
+  const shown = paging.key === filterKey ? paging.shown : PAGE_SIZE;
+  const visible = results.slice(0, shown);
+  const remaining = results.length - visible.length;
   const groups =
     state.sort === "date"
-      ? groupByMonth(results, today)
-      : [{ month: "", entries: results }];
+      ? groupByMonth(visible, today)
+      : [{ month: "", entries: visible }];
 
   // Quand rien ne correspond : pistes d'assouplissement avec leur nombre de
   // resultats, calcule sur le meme moteur que la liste.
@@ -540,6 +551,19 @@ export function EventsExplorer({
               </div>
             </section>
           ))}
+          {remaining > 0 && (
+            <div className="flex justify-center">
+              <button
+                type="button"
+                onClick={() =>
+                  setPaging({ key: filterKey, shown: shown + PAGE_SIZE })
+                }
+                className="border-border text-foreground hover:border-accent/40 hover:text-accent inline-flex h-11 items-center rounded-full border px-6 text-sm font-medium transition-colors"
+              >
+                {fmt(f.showMore, { n: Math.min(PAGE_SIZE, remaining) })}
+              </button>
+            </div>
+          )}
         </div>
       )}
     </div>

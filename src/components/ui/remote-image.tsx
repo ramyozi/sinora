@@ -34,3 +34,51 @@ export function RemoteImage({ alt, onError, src, ...props }: ImageProps) {
     />
   );
 }
+
+/**
+ * Grande image Wikimedia (bannière) : vignette 960 px, 1280 px et version
+ * large, le navigateur choisit selon l'écran. Évite de charger 1920 px sur
+ * un téléphone. Seules des URL déjà valides sont proposées : la 1280 n'est
+ * déduite que si la version large est une vignette 1920.
+ */
+export function ResponsiveRemoteImage({
+  url,
+  largeUrl,
+  alt,
+  className,
+  priority = false,
+}: {
+  url: string;
+  largeUrl?: string;
+  alt: string;
+  className?: string;
+  priority?: boolean;
+}) {
+  const [failed, setFailed] = useState(false);
+  if (failed) return null;
+  const sources: [string, number][] = [[url, 960]];
+  if (largeUrl && largeUrl !== url) {
+    if (largeUrl.includes("/1920px-")) {
+      sources.push([largeUrl.replace("/1920px-", "/1280px-"), 1280]);
+    }
+    sources.push([largeUrl, 1920]);
+  }
+  const srcSet = sources
+    .map(([src, w]) => `${throughSite(src)} ${w}w`)
+    .join(", ");
+  return (
+    // srcset Wikimedia fait main : next/image non optimisé ne crée pas de variantes.
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={throughSite(url)}
+      srcSet={srcSet}
+      sizes="100vw"
+      alt={alt}
+      decoding="async"
+      loading={priority ? "eager" : "lazy"}
+      fetchPriority={priority ? "high" : "auto"}
+      className={`absolute inset-0 h-full w-full ${className ?? ""}`}
+      onError={() => setFailed(true)}
+    />
+  );
+}

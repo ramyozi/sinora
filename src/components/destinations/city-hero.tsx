@@ -1,4 +1,4 @@
-import { RemoteImage } from "@/components/ui/remote-image";
+import { ResponsiveRemoteImage } from "@/components/ui/remote-image";
 import Link from "next/link";
 import { ArrowLeft, Sparkles } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -26,12 +26,11 @@ export function CityHero({
     <header className="relative overflow-hidden" data-city-hero>
       {image ? (
         <>
-          <RemoteImage
-            src={image.largeUrl ?? image.url}
+          <ResponsiveRemoteImage
+            url={image.url}
+            largeUrl={image.largeUrl}
             alt={city.name[locale]}
-            fill
             priority
-            sizes="100vw"
             className="-z-10 object-cover"
           />
           <div

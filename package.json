@@ -12,7 +12,8 @@
     "generate:activities": "tsx scripts/generate-activities.mts",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "test:lighthouse": "lhci autorun --config=lighthouserc.json && lhci autorun --config=lighthouserc.mobile.json"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -26,6 +27,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@lhci/cli": "0.18",
     "@playwright/test": "1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",

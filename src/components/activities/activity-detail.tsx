@@ -1,4 +1,7 @@
-import { RemoteImage } from "@/components/ui/remote-image";
+import {
+  RemoteImage,
+  ResponsiveRemoteImage,
+} from "@/components/ui/remote-image";
 import Link from "next/link";
 import {
   AlertTriangle,
@@ -95,11 +98,10 @@ export function ActivityDetail({
       >
         <div className="relative aspect-[21/9] min-h-[240px]">
           {cover ? (
-            <RemoteImage
-              src={cover.largeUrl ?? cover.url}
+            <ResponsiveRemoteImage
+              url={cover.url}
+              largeUrl={cover.largeUrl}
               alt={activity.title[locale]}
-              fill
-              sizes="100vw"
               priority
               className="object-cover"
             />

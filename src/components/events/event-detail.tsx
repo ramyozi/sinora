@@ -1,4 +1,7 @@
-import { RemoteImage } from "@/components/ui/remote-image";
+import {
+  RemoteImage,
+  ResponsiveRemoteImage,
+} from "@/components/ui/remote-image";
 import { onImageBadge } from "@/lib/badge";
 import Link from "next/link";
 import {
@@ -135,11 +138,10 @@ export function EventDetail({
       <header className="rounded-card bg-surface-muted relative overflow-hidden">
         <div className="relative aspect-[4/3] sm:aspect-[21/9] sm:min-h-[240px]">
           {cover ? (
-            <RemoteImage
-              src={cover.largeUrl ?? cover.url}
+            <ResponsiveRemoteImage
+              url={cover.url}
+              largeUrl={cover.largeUrl}
               alt={event.title[locale]}
-              fill
-              sizes="100vw"
               priority
               className="object-cover"
             />

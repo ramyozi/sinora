@@ -7,7 +7,19 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import type { City } from "@/data/cities";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { CityCard } from "./city-card";
-import { ExplorationMap } from "./exploration-map";
+import dynamic from "next/dynamic";
+
+// Chargée seulement quand la vue carte est choisie (bibliothèque d'environ
+// 1 Mo).
+const ExplorationMap = dynamic(
+  () => import("./exploration-map").then((m) => m.ExplorationMap),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="rounded-card border-border bg-surface-muted h-[70vh] w-full border" />
+    ),
+  },
+);
 
 type View = "map" | "grid";
 
@@ -34,7 +46,7 @@ export function DestinationsExplorer({
         <div
           role="tablist"
           aria-label={exp.viewSwitchLabel}
-          className="inline-flex rounded-full border border-border bg-surface p-1 text-sm"
+          className="border-border bg-surface inline-flex rounded-full border p-1 text-sm"
         >
           <button
             type="button"

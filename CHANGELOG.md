@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.0.1] - 2027-05-17
+
 ### Ajouté
 
 - Événements pour des mois encore vides : saison des érables du mont Qixia et lotus du lac Xuanwu (Nankin), cloches du Nouvel An au temple Hanshan (Suzhou), concert en plein air à la Grande Pagode de l'oie sauvage et soirées d'été au parc Xingqing (Xi'an). Nankin passe de 6 à 11 mois couverts en 2027.
@@ -210,7 +212,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/ramyozi/sinora/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ramyozi/sinora/compare/v0.9.1...v1.0.0
 [0.9.1]: https://github.com/ramyozi/sinora/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/ramyozi/sinora/compare/v0.8.0...v0.9.0

@@ -5,6 +5,13 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.7.1] - 2027-11-13
+
+### Corrigé
+
+- Bêta 2.0 : sur les petits téléphones (320 px), le bouton Filtres de l'agenda ne sort plus de l'écran.
+- Calendrier de l'agenda : jour courant lisible en thème sombre, et événements déjà commencés marqués « en cours » dans la liste du mois.
+
 ## [2.7.0] - 2027-11-09
 
 ### Ajouté
@@ -453,7 +460,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.7.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.7.1...HEAD
+[2.7.1]: https://github.com/ramyozi/sinora/compare/v2.7.0...v2.7.1
 [2.7.0]: https://github.com/ramyozi/sinora/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/ramyozi/sinora/compare/v2.5.0...v2.6.0
 [2.5.0]: https://github.com/ramyozi/sinora/compare/v2.4.0...v2.5.0

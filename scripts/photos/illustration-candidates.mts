@@ -1,5 +1,12 @@
 import { readFileSync, writeFileSync } from "node:fs";
-import { commonsFileInfo, isFreeLicense, mediawiki, sleep } from "./commons";
+import {
+  commonsFileInfo,
+  type FileInfo,
+  isFreeLicense,
+  mediawiki,
+  sleep,
+} from "./commons";
+import { openverseSearch } from "./openverse";
 
 // ============================================================================
 // Candidats pour les photos d'illustration
@@ -41,6 +48,24 @@ const SOURCES: Record<string, string[]> = {
     "search:intitle:kebab Urumqi",
     "search:intitle:kebab Turpan",
     "search:intitle:Yanji",
+    "openverse:chuanr skewers",
+    "openverse:lamb skewers Beijing",
+    "openverse:Chinese barbecue skewers",
+    "openverse:Xinjiang kebab",
+    "openverse:Kashgar kebab",
+    "openverse:Yanji barbecue",
+    "openverse:shaokao",
+    "openverse:Chinese street food skewers grill",
+    "openverse:Muslim Quarter Xi'an skewers",
+    "openverse:Chinese kebab",
+    "openverse:Uyghur kebab",
+    "openverse:Xinjiang barbecue",
+    "openverse:Beijing skewers",
+    "openverse:Wangfujing skewers",
+    "openverse:Harbin barbecue",
+    "openverse:Urumqi kebab",
+    "openverse:yang rou chuan",
+    "openverse:Chinese barbecue",
   ],
   dimsum: ["Dim sum", "Har gow", "Siu mai", "Char siu bao"],
   japanese: ["Sushi", "Ramen"],
@@ -125,14 +150,30 @@ const kept = new Set(
     ) as Record<string, { page: string }[]>,
   )
     .flat()
-    .map((p) => decodeURIComponent(p.page.split("/wiki/")[1] ?? "")),
+    .flatMap((p) => [
+      p.page,
+      decodeURIComponent(p.page.split("/wiki/")[1] ?? ""),
+    ]),
 );
 
 const result: Record<string, unknown[]> = {};
 for (const [key, categories] of Object.entries(SOURCES)) {
   if (only.size && !only.has(key)) continue;
   const titles: string[] = [];
+  const outside = new Map<string, FileInfo>();
   for (const category of categories) {
+    // « openverse: » : recherche sur Openverse (Flickr et autres banques
+    // libres), quand Commons ne suffit pas.
+    if (category.startsWith("openverse:")) {
+      const found = await openverseSearch(category.slice("openverse:".length));
+      for (const [id, f] of found) {
+        if (!kept.has(f.page)) outside.set(id, f);
+      }
+      console.log(`${key} / ${category} : ${found.size} fichiers`);
+      // Openverse limite les appels anonymes : on espace les recherches.
+      await sleep(4000);
+      continue;
+    }
     // « search: » : recherche plein texte dans les fichiers, pour les sujets
     // sans catégorie Commons bien remplie.
     const query = category.startsWith("search:")
@@ -170,14 +211,26 @@ for (const [key, categories] of Object.entries(SOURCES)) {
     await sleep(300);
   }
   const info = await commonsFileInfo(titles, 360);
-  result[key] = [...info]
-    .filter(
-      ([, f]) =>
-        f.width >= 1200 &&
-        f.width >= f.height * 1.2 &&
-        isFreeLicense(f.license),
-    )
-    .sort(([, a], [, b]) => b.width * b.height - a.width * a.height)
+  // Openverse sert souvent la version 1024 px de Flickr, et parfois sans
+  // taille (0) : seuil plus bas, la planche tranche.
+  const usable = (f: FileInfo, outsideCommons: boolean) =>
+    ((outsideCommons && f.width === 0) ||
+      (f.width >= (outsideCommons ? 1000 : 1200) &&
+        f.width >= f.height * 1.2)) &&
+    isFreeLicense(f.license);
+  const bySize = (a: FileInfo, b: FileInfo) =>
+    b.width * b.height - a.width * a.height;
+  // Les photos Openverse passent en tête : elles complètent Commons.
+  const others = [...outside]
+    .filter(([, f]) => usable(f, true))
+    .sort(([, a], [, b]) => bySize(a, b))
+    .slice(0, 24);
+  result[key] = [
+    ...others,
+    ...[...info]
+      .filter(([, f]) => usable(f, false))
+      .sort(([, a], [, b]) => bySize(a, b)),
+  ]
     .slice(0, 36)
     .map(([title, f]) => ({ title, ...f }));
   console.log(`${key} : ${result[key].length} candidats`);

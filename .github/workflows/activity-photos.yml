@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "photos (première passe), more (deuxième passe), candidates (illustrations) ou events (photos des événements)"
+        description: "photos (première passe), more (deuxième passe), candidates (illustrations), import (copie des illustrations hors Commons) ou events (photos des événements)"
         required: false
         default: photos
       slugs:
@@ -46,6 +46,10 @@ jobs:
           pnpm exec tsx --tsconfig tsconfig.json scripts/photos/illustration-candidates.mts candidates.json ${{ inputs.slugs }}
           pip install --quiet pillow
           python3 scripts/photos/contact-sheets.py candidates.json sheets
+      - if: ${{ inputs.mode == 'import' }}
+        run: |
+          pip install --quiet pillow
+          python3 scripts/photos/import-illustrations.py import
       - if: ${{ inputs.mode == 'events' }}
         run: |
           pnpm exec tsx --tsconfig tsconfig.json scripts/photos/event-photos.mts event-photos.json ${{ inputs.slugs }}
@@ -62,3 +66,4 @@ jobs:
             event-photos-sheets.json
             event-photos-credits.json
             sheets/
+            import/

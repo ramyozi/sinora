@@ -129,6 +129,11 @@ export function ActivityDetail({
                 </div>
               )}
               <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+              {cover && activity.coverIsIllustration ? (
+                <span className="bg-background/85 text-foreground absolute top-3 right-3 rounded-full px-3 py-1 text-xs font-medium backdrop-blur">
+                  {a.illustrationNote}
+                </span>
+              ) : null}
 
               <div className="absolute inset-x-0 bottom-0 p-5 sm:p-7">
                 <div className="flex flex-wrap items-center gap-2">
@@ -563,6 +568,9 @@ export function ActivityDetail({
                       image={image}
                       width={76}
                       height={76}
+                      caption={
+                        r.coverIsIllustration ? a.illustration : undefined
+                      }
                       fallback={(p) => (
                         <ActivityTile
                           category={r.category}

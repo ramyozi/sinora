@@ -66,6 +66,11 @@ export function ActivityCardCompact({
             <Icon className="size-6" />
           </div>
         )}
+        {image && activity.coverIsIllustration ? (
+          <span className="bg-background/85 text-foreground absolute inset-x-1 bottom-1 truncate rounded px-1 text-center text-[10px] font-medium backdrop-blur">
+            {a.illustration}
+          </span>
+        ) : null}
       </div>
 
       {/* Contenu condense. */}

@@ -1650,7 +1650,9 @@
       "address": "Adresse",
       "website": "Site web",
       "openInMaps": "Voir dans Google Maps"
-    }
+    },
+    "illustration": "Illustration",
+    "illustrationNote": "Photo d'illustration, ce n'est pas le lieu lui-même."
   },
   "themes": {
     "title": "Quelle envie pour ce voyage ?",

@@ -29,6 +29,7 @@ import {
 import { V2ActivitiesList } from "@/components/v2/activities/activities-list";
 import { getUi } from "@/lib/ui-version.server";
 import { fmt } from "@/lib/format";
+import { ownPhotosFirst } from "@/data/activities/illustrations";
 
 export async function generateMetadata({
   params,
@@ -77,8 +78,11 @@ export default async function ActivitiesPage({
     ? (sortParam as ActivitySort)
     : "editorial";
   const filtered = applyFilters(ranked, filters);
+  // Les lieux photographiés passent devant ceux qui n'ont qu'une illustration.
   const results =
-    sort === "editorial" ? filtered : sortActivities(filtered, sort);
+    sort === "editorial"
+      ? ownPhotosFirst(filtered)
+      : sortActivities(filtered, sort);
   const totalPages = Math.ceil(results.length / PAGE_SIZE);
   const page = clampPage(
     typeof sp.page === "string" ? sp.page : null,

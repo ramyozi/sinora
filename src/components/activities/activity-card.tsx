@@ -77,6 +77,11 @@ export function ActivityCard({
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
           )}
+          {image && activity.coverIsIllustration ? (
+            <span className="bg-background/85 text-foreground absolute right-2 bottom-2 z-10 rounded-full px-2 py-0.5 text-[10px] font-medium backdrop-blur">
+              {a.illustration}
+            </span>
+          ) : null}
           {!image && (
             <div
               className="text-foreground/40 absolute inset-0 grid place-items-center"

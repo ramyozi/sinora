@@ -12,6 +12,7 @@ import { isExcludedGenerated, REPLACED_GENERATED_SLUGS } from "./excluded";
 import { computeEditorialScore } from "./scoring";
 import type { Activity } from "./types";
 import commonsPhotos from "./photos.json";
+import { illustrationFor } from "./illustrations";
 
 // ============================================================================
 // Point d'entree du module Activites
@@ -132,6 +133,20 @@ for (const [i, a] of activities.entries()) {
       ...a,
       coverImageUrl: photo.url,
       coverImageAttribution: photo.page,
+    };
+}
+
+// Les lieux restés sans photo recoivent une photo d'illustration de leur
+// type (plat, boisson, detail d'architecture), signalee comme telle.
+for (const [i, a] of activities.entries()) {
+  if (a.coverImageUrl || a.coverWikiTitle) continue;
+  const picture = illustrationFor(a);
+  if (picture)
+    activities[i] = {
+      ...a,
+      coverImageUrl: picture.url,
+      coverImageAttribution: picture.page,
+      coverIsIllustration: true,
     };
 }
 

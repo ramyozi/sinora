@@ -173,6 +173,11 @@ export function V2ActivitiesList({
                       image={image}
                       width={76}
                       height={76}
+                      caption={
+                        activity.coverIsIllustration
+                          ? dict.activities.illustration
+                          : undefined
+                      }
                       fallback={(p) => (
                         <ActivityTile
                           category={activity.category}

@@ -82,10 +82,13 @@ export function PhotoHero({
   image,
   back,
   watermark,
+  caption,
   children,
 }: {
   image: WikiLeadImage | null | undefined;
   back: { href: string; label: string };
+  /** Mention sous la photo, pour une photo d'illustration. */
+  caption?: string;
   watermark?: React.ReactNode;
   children: React.ReactNode;
 }) {
@@ -116,6 +119,7 @@ export function PhotoHero({
             priority
           />
           {backLink}
+          {caption ? <span className="s-illu s-illu-lg">{caption}</span> : null}
         </div>
       ) : (
         backLink
@@ -138,6 +142,7 @@ export function Thumb({
   height = 72,
   fill = false,
   fallback,
+  caption,
 }: {
   image: Img | null | undefined;
   className?: string;
@@ -146,6 +151,8 @@ export function Thumb({
   /** La taille vient de `className` au lieu de width et height. */
   fill?: boolean;
   /** Affiché à la place de l'image quand elle manque, à la même taille. */
+  /** Petite mention posée sur la photo (« Illustration »). */
+  caption?: string;
   fallback?: (size: {
     className: string;
     style?: React.CSSProperties;
@@ -170,6 +177,7 @@ export function Thumb({
           decoding="async"
           className="absolute inset-0 h-full w-full object-cover"
         />
+        {caption ? <span className="s-illu">{caption}</span> : null}
       </span>
     );
   }

@@ -237,6 +237,8 @@ export interface Activity {
   coverImageUrl?: string;
   /** Page d'attribution de l'image (Wikipedia / Wikimedia Commons). */
   coverImageAttribution?: string;
+  /** Vrai si la photo illustre le type de lieu sans montrer le lieu lui-même. */
+  coverIsIllustration?: boolean;
   /** Galerie : titres Wikipedia additionnels. */
   galleryWikiTitles?: string[];
 

@@ -1,4 +1,5 @@
 import { citySearchTerms } from "@/data/cities/search-terms";
+import { ownPhotosFirst } from "./illustrations";
 import type { Locale } from "@/i18n/config";
 import type { Season } from "@/data/cities/types";
 import { budgetRank, difficultyRank } from "./tags";
@@ -244,7 +245,8 @@ export function sortActivities(
   activities: Activity[],
   sort: ActivitySort,
 ): Activity[] {
-  const copy = [...activities];
+  // À égalité, les lieux photographiés passent devant.
+  const copy = ownPhotosFirst(activities);
   switch (sort) {
     case "rating":
       return copy.sort(

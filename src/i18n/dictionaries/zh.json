@@ -1650,7 +1650,9 @@
       "address": "地址",
       "website": "网站",
       "openInMaps": "在 Google 地图中查看"
-    }
+    },
+    "illustration": "示意图",
+    "illustrationNote": "示意图，并非该地点实拍。"
   },
   "themes": {
     "title": "这次旅行想做什么?",

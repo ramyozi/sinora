@@ -1650,7 +1650,9 @@
       "address": "Address",
       "website": "Website",
       "openInMaps": "Open in Google Maps"
-    }
+    },
+    "illustration": "Illustration",
+    "illustrationNote": "Illustrative photo, not this place itself."
   },
   "themes": {
     "title": "What are you in the mood for?",

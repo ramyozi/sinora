@@ -31,6 +31,7 @@ import { CtaBand } from "@/components/home/cta-band";
 import { V2Home } from "@/components/v2/home/home";
 import { getUi } from "@/lib/ui-version.server";
 import { getSeason } from "@/lib/season-theme.server";
+import { hasOwnPhoto } from "@/data/activities/illustrations";
 
 // Les apercus (temps fort, evenements du mois) suivent la date du jour.
 export const revalidate = 3600;
@@ -56,9 +57,7 @@ async function activityImage(
 
 /** Première image disponible parmi les meilleures activités d'un thème. */
 async function firstImage(list: Activity[]): Promise<WikiLeadImage | null> {
-  const candidates = list
-    .filter((a) => a.coverImageUrl || a.coverWikiTitle)
-    .slice(0, 4);
+  const candidates = list.filter(hasOwnPhoto).slice(0, 4);
   for (const activity of candidates) {
     const image = await activityImage(activity);
     if (image) return image;

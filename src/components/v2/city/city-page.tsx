@@ -72,12 +72,15 @@ export function V2CityPage({
         <div className="s-wrap flex w-full items-end gap-3.5 pb-[18px] lg:pb-10">
           <div
             lang="zh-Hans"
+            aria-hidden={city.name[locale] !== city.name.zh}
             className="s-hz text-[64px] leading-[.95] lg:text-[112px]"
           >
             {city.name.zh}
           </div>
           <div>
-            <h1 className="s-h1 text-[30px] lg:text-[56px]">
+            <h1
+              className={`s-h1 text-[30px] lg:text-[56px] ${city.name[locale] === city.name.zh ? "sr-only" : ""}`}
+            >
               {city.name[locale]}
             </h1>
             <span className={`s-badge mt-1.5 ${regionClass(city.region)}`}>

@@ -356,7 +356,9 @@ export function V2EventPage({
                   >
                     {city.name.zh}
                   </span>
-                  <span className="s-b">{city.name[locale]}</span>
+                  {city.name[locale] !== city.name.zh ? (
+                    <span className="s-b">{city.name[locale]}</span>
+                  ) : null}
                 </span>
                 <span className={`s-badge ${regionClass(city.region)}`}>
                   {dict.labels.regions[city.region]}

@@ -179,7 +179,9 @@ export function CitiesExplorer({
                               >
                                 {city.name.zh}
                               </span>
-                              <span className="s-b">{city.name[locale]}</span>
+                              {city.name[locale] !== city.name.zh ? (
+                                <span className="s-b">{city.name[locale]}</span>
+                              ) : null}
                             </div>
                             <div className="s-m">
                               <span>{city.tagline[locale]}</span>

@@ -24,10 +24,7 @@ export function V2Header({
   const menuItems = [tabItems(locale, dict)[0], ...links];
   return (
     <header className="s-head print:hidden">
-      <Link
-        href={localizedPath("/", locale)}
-        className="s-brand"
-      >
+      <Link href={localizedPath("/", locale)} className="s-brand">
         <SinoraMark />
         Sinora
         <span className="s-betatag">{dict.beta.badge}</span>

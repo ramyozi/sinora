@@ -56,9 +56,11 @@ export function SeasonBanner({
           <h2 className="s-h2" style={{ color: "#fff" }}>
             {theme.name}
           </h2>
-          <span lang="zh-Hans" className="s-hz text-[22px] text-white/85">
-            {def.hanzi}
-          </span>
+          {theme.name !== def.hanzi ? (
+            <span lang="zh-Hans" className="s-hz text-[22px] text-white/85">
+              {def.hanzi}
+            </span>
+          ) : null}
         </div>
         <p className="s-sm mt-0.5 text-white/85 first-letter:uppercase">
           {formatIsoDate(day, locale, {

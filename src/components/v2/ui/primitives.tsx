@@ -127,7 +127,7 @@ export function CitySign({
         <div className="s-hz" lang="zh-Hans">
           {hanzi}
         </div>
-        <div className="s-name">{name}</div>
+        {name !== hanzi ? <div className="s-name">{name}</div> : null}
         {sub ? <div className="s-xs s-mut mt-0.5">{sub}</div> : null}
       </div>
       <div className={`s-band ${regionClass(region)}`}>{regionLabel}</div>

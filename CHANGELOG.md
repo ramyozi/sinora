@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2027-07-12
+
+Préparer utile et pages plus vivantes : quatre outils interactifs (visa, budget, phrases, checklists), un hub de préparation qui suit votre voyage, et une refonte de l'accueil et de la page À propos.
+
 ### Ajouté
 
 - Visa : vérificateur « Ai-je besoin d'un visa ? ». Selon la nationalité, la durée, le motif et l'itinéraire, il répond : sans visa pendant 30 jours, transit 240 h, ou visa nécessaire avec son type.
@@ -249,7 +253,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/ramyozi/sinora/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/ramyozi/sinora/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/ramyozi/sinora/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/ramyozi/sinora/compare/v1.0.0...v1.0.1

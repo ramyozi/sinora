@@ -1,0 +1,45 @@
+name: Photos candidates des événements
+
+# Cherche sur Wikimedia Commons des photos qui montrent vraiment chaque
+# événement et produit des planches contact numérotées (artefact). Lancé à
+# la main : la recherche Commons est limitée par adresse IP.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Slugs séparés par des espaces (vide : tous les événements)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: mkdir -p curation
+      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/curation/dump-events.mts curation/events.json
+        env:
+          FORCE_COLOR: "0"
+      - run: pip install pillow
+      - name: Candidats et planches
+        working-directory: curation
+        run: python3 ../scripts/curation/image-candidates.py events.json ${{ inputs.slugs }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: image-candidates
+          path: |
+            curation/candidates.json
+            curation/sheets/

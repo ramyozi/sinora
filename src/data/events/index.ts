@@ -3,6 +3,7 @@ import { eventsAdditions } from "./dataset-additions";
 import { eventsSeasonal } from "./dataset-seasonal";
 import { eventsWave2 } from "./dataset-wave2";
 import { eventsWave3 } from "./dataset-wave3";
+import { eventsWave4 } from "./dataset-wave4";
 import { buildFestivalEditions } from "./festivals";
 import { getAllCities } from "@/data/cities";
 import { placesWithin } from "@/lib/geo";
@@ -29,6 +30,7 @@ export const events: SinoraEvent[] = [
   ...eventsSeasonal,
   ...eventsWave2,
   ...eventsWave3,
+  ...eventsWave4,
 ];
 
 // Grandes fêtes déclinées dans chaque ville (festivals.ts). Elles ne servent

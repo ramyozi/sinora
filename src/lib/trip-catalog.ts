@@ -37,6 +37,9 @@ export function getTripCatalog(locale: Locale): {
     occurrences: e.occurrences,
     popularityScore: e.popularityScore ?? defaultPopularity(e),
     ...(e.edition ? { edition: e.edition } : {}),
+    ...(e.eventPriority === "high" && e.recommendedStayExtensionDays >= 1
+      ? { stayExtraDays: e.recommendedStayExtensionDays }
+      : {}),
   }));
 
   // Les meilleures activites de chaque ville, triees par score editorial :

@@ -10,6 +10,7 @@ import type { Note, NoteCategory } from "../types/note";
 import type { DailyDay, DailyItem } from "../types/daily";
 import type { TripDates } from "@/data/routes/duration";
 import { insertChronologically, reindexDay } from "../lib/day-items";
+import { extendStay } from "../lib/extend-stay";
 
 // Entree d'un item de programme : seuls le libelle et le type sont requis.
 export type DayItemInput = Pick<DailyItem, "label" | "kind"> &
@@ -62,6 +63,12 @@ export interface JournalActions {
   /** Remplace le programme du voyage par les jours fournis. */
   applyDayPlan: (tripId: string, plan: DayPlanInput[]) => void;
   clearDayPlan: (tripId: string) => void;
+  /** Ajoute un jour dans la même ville après `afterDate` et décale la suite. */
+  extendStay: (
+    tripId: string,
+    afterDate: string,
+    dayLabel: (n: number) => string,
+  ) => void;
   updateDay: (
     dayId: string,
     patch: Partial<Pick<DailyDay, "label" | "body" | "citySlug">>,
@@ -306,6 +313,35 @@ export const useJournalStore = create<JournalStore>()(
           return {
             days: state.days.filter((d) => d.tripId !== tripId),
             dayItems: state.dayItems.filter((i) => !dayIds.has(i.dayId)),
+          };
+        });
+      },
+
+      extendStay: (tripId, afterDate, dayLabel) => {
+        const now = nowIso();
+        set((state) => {
+          const own = state.days.filter((d) => d.tripId === tripId);
+          const result = extendStay(own, afterDate, dayLabel, (d) => ({
+            ...d,
+            id: makeId("day"),
+            createdAt: now,
+            updatedAt: now,
+          }));
+          if (!result) return state;
+          return {
+            days: [
+              ...state.days.filter((d) => d.tripId !== tripId),
+              ...result.days,
+            ],
+            trips: state.trips.map((t) =>
+              t.id === tripId && t.dates.end && t.dates.end < result.lastDate
+                ? {
+                    ...t,
+                    dates: { ...t.dates, end: result.lastDate },
+                    updatedAt: now,
+                  }
+                : t,
+            ),
           };
         });
       },

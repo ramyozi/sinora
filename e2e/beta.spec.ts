@@ -292,3 +292,54 @@ test("un voyage à plusieurs villes affiche les trajets entre les étapes", asyn
   await expect(stages.getByText("Wuhan - Changsha")).toBeVisible();
   await expect(stages.getByText(/indicatif/).first()).toBeVisible();
 });
+
+test.describe("périodes de foule et séjour allongé", () => {
+  async function createBaseTrip(
+    page: import("@playwright/test").Page,
+    city: string,
+    start: string,
+    end: string,
+  ) {
+    await page.goto("/fr/route-planner?mode=base");
+    await page.getByLabel("Ville de base").selectOption(city);
+    await page.getByLabel("Départ").fill(start);
+    await page.getByLabel("Retour").fill(end);
+    await page
+      .getByRole("button", { name: "Créer le voyage et son programme" })
+      .click();
+    await expect(page).toHaveURL(/\/fr\/journal\/[^/?]+/);
+    return page.getByRole("region", { name: "Étapes" });
+  }
+
+  test("un voyage début mai prévient des congés du 1er mai", async ({
+    page,
+  }) => {
+    const stages = await createBaseTrip(
+      page,
+      "pekin",
+      "2027-05-01",
+      "2027-05-05",
+    );
+    const note = stages.getByRole("note", {
+      name: "Périodes de forte affluence",
+    });
+    await expect(note).toContainText("Congés du 1er mai");
+    await expect(note).toContainText("15 jours avant");
+  });
+
+  test("Lhassa pendant le Shoton propose de rester un jour de plus", async ({
+    page,
+  }) => {
+    const stages = await createBaseTrip(
+      page,
+      "lhassa",
+      "2027-07-30",
+      "2027-08-02",
+    );
+    await expect(stages.getByText("4 jours")).toBeVisible();
+    await stages
+      .getByRole("button", { name: /Rester un jour de plus pour Shoton/ })
+      .click();
+    await expect(stages.getByText("5 jours")).toBeVisible();
+  });
+});

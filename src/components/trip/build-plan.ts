@@ -85,6 +85,8 @@ export interface TripEvent {
   popularityScore: number;
   /** Fête déclinée dans la ville (voir data/events/festivals.ts). */
   edition?: string;
+  /** Jours de plus conseillés pour un événement majeur (priorité haute). */
+  stayExtraDays?: number;
 }
 
 /** Activite suggeree, deja triee par score editorial pour sa ville. */

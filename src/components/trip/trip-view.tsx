@@ -97,6 +97,7 @@ export function TripView({
             dict={dict}
             cityMap={cityMap}
             regions={regions}
+            events={events}
           />
         )}
         <TripClimate

@@ -6,10 +6,17 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import { useJournalStore, type SavedTrip } from "@/features/travel-journal";
 import { normalizeStops } from "@/features/travel-journal/lib/day-plan";
 import { resolveRoute } from "@/data/routes";
+import { peakWindowsForStay } from "@/data/routes/calendar";
 import { fmt } from "@/lib/format";
-import type { TripCity } from "@/components/trip/build-plan";
+import type { TripCity, TripEvent } from "@/components/trip/build-plan";
 import { regionClass } from "../ui/primitives";
 import { tripStages } from "./stages";
+
+function nextDay(iso: string): string {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + 1);
+  return d.toISOString().slice(0, 10);
+}
 
 function shortDate(iso: string, locale: Locale): string {
   return new Date(`${iso}T00:00:00Z`).toLocaleDateString(locale, {
@@ -26,8 +33,10 @@ export function TripStages({
   dict,
   cityMap,
   regions,
+  events = [],
 }: {
   trip: SavedTrip;
+  events?: TripEvent[];
   locale: Locale;
   dict: Dictionary;
   cityMap: Map<string, TripCity>;
@@ -36,6 +45,7 @@ export function TripStages({
   const t = dict.beta.trip;
   const modes = dict.routePlanner.modes;
   const allDays = useJournalStore((s) => s.days);
+  const extendStay = useJournalStore((s) => s.extendStay);
   const days = allDays.filter((d) => d.tripId === trip.id);
   const stages = tripStages(days, normalizeStops(trip.cities).stops);
   if (stages.length === 0) return null;
@@ -48,6 +58,28 @@ export function TripStages({
       : fmt(t.legDurationMin, { h, m: String(m).padStart(2, "0") });
   };
   const name = (slug: string) => cityMap.get(slug)?.name ?? slug;
+  const peaks =
+    trip.dates.start && trip.dates.end
+      ? peakWindowsForStay(trip.dates.start, trip.dates.end)
+      : [];
+  const peakLabels = dict.routePlanner.context.peakLabels;
+  // Un événement majeur qui continue après la fin de l'étape (ou commence le
+  // lendemain) : on propose de rester un jour de plus.
+  const stayFor = (stage: (typeof stages)[number]) => {
+    if (!stage.start || !stage.end) return null;
+    const after = nextDay(stage.end);
+    return (
+      events
+        .filter((e) => e.citySlug === stage.slug && e.stayExtraDays)
+        .filter((e) =>
+          e.occurrences.some(
+            (o) =>
+              o.start <= after && o.end > stage.end! && o.end >= stage.start!,
+          ),
+        )
+        .sort((a, b) => b.popularityScore - a.popularityScore)[0] ?? null
+    );
+  };
   const legs = resolveRoute(stages.map((s) => s.slug)).filter(
     (l) => l.from !== l.to,
   );
@@ -57,9 +89,37 @@ export function TripStages({
       <h2 id="trip-stages" className="s-h2">
         {t.stages}
       </h2>
+      {peaks.length > 0 ? (
+        <div
+          role="note"
+          aria-label={t.crowdsTitle}
+          className="mt-3 rounded-lg border border-[var(--s-warnbd)] bg-[var(--s-warn)] p-3"
+        >
+          <p className="text-sm font-semibold">{t.crowdsTitle}</p>
+          <ul className="s-sm mt-1">
+            {peaks.map((p) => (
+              <li key={`${p.kind}-${p.start}`}>
+                {peakLabels[p.kind]} :{" "}
+                {p.start === p.end
+                  ? shortDate(p.start, locale)
+                  : fmt(t.crowdsDates, {
+                      start: shortDate(p.start, locale),
+                      end: shortDate(p.end, locale),
+                    })}
+              </li>
+            ))}
+          </ul>
+          <p className="s-sm mt-1 text-[var(--s-mut)]">
+            {peaks.some((p) => p.kind !== "summer-peak")
+              ? t.crowdsAdvice
+              : t.crowdsSummer}
+          </p>
+        </div>
+      ) : null}
       <ol className="mt-3 flex gap-1.5 overflow-x-auto pb-1">
         {stages.map((s, i) => {
           const region = regions[s.slug];
+          const stay = stayFor(s);
           return (
             <li
               key={`${s.slug}-${i}`}
@@ -84,6 +144,19 @@ export function TripStages({
               ) : (
                 <p className="s-sm text-[var(--s-mut)]">{t.noDates}</p>
               )}
+              {stay ? (
+                <button
+                  type="button"
+                  className="s-sm mt-1 text-left font-semibold text-[var(--s-red-text)] underline underline-offset-2"
+                  onClick={() =>
+                    extendStay(trip.id, s.end!, (n) =>
+                      fmt(dict.journal.trip.plan.dayLabel, { n }),
+                    )
+                  }
+                >
+                  {fmt(t.stayLonger, { event: stay.title })}
+                </button>
+              ) : null}
             </li>
           );
         })}

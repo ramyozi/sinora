@@ -140,6 +140,26 @@ test.describe("dans la bêta", () => {
     await expect(page.locator("html")).not.toHaveAttribute("data-navigating");
   });
 
+  test("le menu des cartes passe au-dessus du reste de la page", async ({
+    page,
+  }) => {
+    await page.goto("/fr/events/chongqing-wushan-red-leaves");
+    await page.getByRole("button", { name: "Voir sur une carte" }).click();
+    const item = page.getByRole("menuitem", { name: /Google Maps/ });
+    await expect(item).toBeVisible();
+    // Le point au centre de l'entrée doit appartenir au menu, pas à une
+    // carte voisine qui le recouvrirait.
+    const onTop = await item.evaluate((el) => {
+      const r = el.getBoundingClientRect();
+      const hit = document.elementFromPoint(
+        r.left + r.width / 2,
+        r.top + r.height / 2,
+      );
+      return !!hit && el.contains(hit);
+    });
+    expect(onTop).toBe(true);
+  });
+
   test("la recherche de l'accueil filtre les villes", async ({ page }) => {
     await page.goto("/fr/destinations?q=gui");
     await expect(

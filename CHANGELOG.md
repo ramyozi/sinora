@@ -5,6 +5,12 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.3.1] - 2027-12-08
+
+### Modifié
+
+- Lieux : les barbecues ont maintenant huit illustrations à eux (brochettes ouïghoures de Pékin, chuanr du Nord-Est, aire de shaokao de Haikou...), au lieu de quatre. Deux barbecues voisins n'ont plus la même photo.
+
 ## [3.3.0] - 2027-12-07
 
 ### Ajouté
@@ -517,7 +523,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.3.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.3.1...HEAD
+[3.3.1]: https://github.com/ramyozi/sinora/compare/v3.3.0...v3.3.1
 [3.3.0]: https://github.com/ramyozi/sinora/compare/v3.2.0...v3.3.0
 [3.2.0]: https://github.com/ramyozi/sinora/compare/v3.1.0...v3.2.0
 [3.1.0]: https://github.com/ramyozi/sinora/compare/v3.0.0...v3.1.0

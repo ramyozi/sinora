@@ -1,0 +1,1195 @@
+{
+  "enrich": {
+    "gen-changsha-jiandu-museum-7082008": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Changsha Bamboo Slips Museum",
+      "text": "This museum contains ancient carved bamboo slips and a series of pottery artifacts. The building is architecturally interesting, as bamboo grows out of one side of it.",
+      "address": "92 Baisha Road, Tianxin District (天心区白沙路92号)",
+      "directions": "next to Tianxin Pavilion (Tianxinge); about 740 m east of Nanmenkou metro station on Line 1; Bus routes 122, 130, 167, 171 North, 171 South, 311, 314, 402, 406, 803 and 908",
+      "hours": "09:00-17:00, no entry after 16:30, closed on Tuesdays and during Chinese New Year",
+      "price": "Free with identification",
+      "website": "http://www.chinajiandu.cn/"
+    },
+    "gen-changsha-planning-exhibition-hall-5960455": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Changsha Museum",
+      "text": "The main exhibition hall is a large modern building inside Binjiang Culture Park, which is a nice park for a stroll. The other main sight is the former site of the Hunan CCP committee, where the rooms where Mao lived are preserved.",
+      "address": "3 Binjiang Culture Park, Xinhe Delta, Kaifu District (开福区新河三角洲滨江文化园3号)",
+      "directions": "Bus nos. 520 and 804. The nearest metro station is the Beichen Delta metro station on Line 1, which is about 1 km from the museum",
+      "hours": "09:00-17:00, no tickets issued after 16:00, no entry permitted after 16:30, closed on Mondays and during Chinese New Year",
+      "price": "Free",
+      "website": "http://www.csm.hn.cn/"
+    },
+    "gen-hunan-museum-of-geology-2256966": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "The Geological Museum of Hunan",
+      "text": "Foreign visitors should register at the enquiries desk before entering the exhibition halls.",
+      "address": "49 Shanmuchong West Road, Tianxin District (天心区杉木冲西路49号)",
+      "directions": "about 800 m southwest of the Provincial Government metro station on Line 1; a short distance west of the Hunan Science and Technology Museum",
+      "hours": "09:00-16:30, closed on Mondays",
+      "price": "Free",
+      "website": "http://www.hndzbwg.com/"
+    },
+    "gen-hunan-museum-9856520": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Hunan Provincial Museum",
+      "text": "See the Han era tomb of Xin Zui, the Marquess of Dai, and her 2,100-year-old preserved body. Her body was still moist and flexible when they found her, with completely elastic skin, and looks more real than Ho Chi Minh. Also at the museum are many exhibits on all kinds of Han Dynasty artifacts, including pottery, lacquerware and an impressive collection of silk.",
+      "address": "50 Dongfeng Road, Kaifu District (开福区东风路50号)",
+      "directions": "about 1.5 km east of Wenchangge metro station on Line 1; Bus routes 3, 112, 113, 131, 136, 146, 150, 203, 22, 358 and 901",
+      "hours": "Tue-Sun 09:00-17:00, expect to get kicked out 20 minutes before closing, on a first come first serve basis, your ticket will have a time stamped on it that will show when you are allowed to enter the exam. Show up early in the morning if you want to get in right away, otherwise you might have to pick up a ticket and then return in a few hours to enter",
+      "price": "Free",
+      "website": "http://www.hnmuseum.com/en"
+    },
+    "gen-dufu-jiangge-4229071": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Dufu Pavilion",
+      "text": "The pavilion houses a museum dedicated to the Chinese poet Dufu and contains pictures and information on other famous Chinese poets as well. There is a beautiful tea house on the top floor, and the balconies offer nice views over the river, city and Orange Island, if the weather allows. There is no English. All information is in Chinese.",
+      "address": "108 Xiangjiang Middle Road, Tianxin District (天心区湘江中路108号)",
+      "directions": "east side of the river on Xiangjiang Middle Road (湘江中路) west of Nanmenkou (南门口) metro station on Line 1; Bus routes 1, 123, 171 North, 171 South, 222, 406 and 804",
+      "hours": "Summer: 09:00-18:00, winter: 09:00-17:30",
+      "price": "¥11"
+    },
+    "gen-site-of-hunan-first-normal-university-6952101": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Hunan First Normal University",
+      "text": "Founded in 1903 and built on the former site of an old Song Dynasty academy. The institution's best-known student was Mao Zedong, who undertook his secondary studies here from 1913 to 1918 when it was known as the Hunan First Normal School. From 1921 to 1923, Mao was the principal of the school's affiliated primary school. Today, Hunan First Normal University has two campuses. The old campus in Tianxin District features a museum about Mao Zedong. The new campus is in Yuelu District.",
+      "address": "356 Shuyuan Road, Tianxin District (天心区书院路356号)",
+      "directions": "Bus routes 1, 55, 122, 134, 137, 139, 160, 222, 225, 311, 358, 365, 416, 804, 901, 906 and 908; the nearest metro station is Nanmenkou Station on Line 1, which is about 900 metres from the university",
+      "hours": "Tue-Sun 09:00-17:00, closed Mon",
+      "price": "Free",
+      "website": "http://english.hnfnu.edu.cn/"
+    },
+    "gen-yuelu-academy-2516791": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Yuelu Academy",
+      "text": "The Thousand-Year-Old center of culture and learning of southern China. Established in 976, it is the spiritual predecessor to what is now Hunan University. Rich in history and beautiful period architecture, a visit to the academy will put you in touch with the ancient elites of southern China. You can find all the history on the website and then visit the academy yourself, wandering through its courtyards and open classrooms, admiring the curved eaves and bamboo gardens to get the real experience.",
+      "address": "Hunan University, Yueshan South Road, Yuelu District (岳麓区麓山南路湖南大学内)",
+      "directions": "on the west side of Hunan University's main campus",
+      "hours": "May to October: 07:30-18:00. November to April: 08:00-17:30. The Museum of Chinese Academies (中国书院博物馆) opens and shuts 30 minutes later than the other sights",
+      "price": "¥40",
+      "website": "http://www-en.hnu.edu.cn/info/1073/2005.htm"
+    },
+    "gen-mawangdui-9104893": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Mawangdui Han Tombs",
+      "text": "While this may sound like a tourist attraction, it is simply the ditch in which the tombs were uncovered. There are no artifacts present as everything is now in the Hunan Provincial Museum.",
+      "address": "89 Guhan Road, Furong District (芙蓉区古汉路89号)",
+      "directions": "the nearest bus stop is Mawangdui Hospital South (马王堆医院南), which is served by bus routes 112, 204, 501 North, 501 South and w108",
+      "hours": "09:00-17:00, no entry after 16:15",
+      "price": "¥2"
+    },
+    "gen-tianxin-pavilion-1120086": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Tianxin Pavilion",
+      "text": "This pavilion is next to the ancient city wall. Cannons that have been used to defend the city are perched in the wall.",
+      "address": "17 Tianxin Road, Tianxin District (天心区天心路17号)",
+      "directions": "about 600 metres east of Nanmenkou metro station on Line 1; Bus routes 2, 143, 145, 358, 803 and 901",
+      "hours": "Summer: 07:30-17:30. Winter: 07:30-17:00",
+      "price": "Entry to the park is free. Entry to the pavilion is ¥32",
+      "website": "http://en.hntxg.cn/"
+    },
+    "gen-autumn-admiring-pavilion-4591392": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Autumn-Admiring Pavilion",
+      "text": "Founded in the 57th year of the Qianlong reign of the Qing Dynasty (1792), it was founded by Luo Dian, the head of the Yuelu Academy in the Qing Dynasty. Originally named Hongye Pavilion, it was later renamed Aiwan Pavilion by Bi Yuan, the governor of Huguang, according to the poem \"Stop and sit in the evening of the maple forest, and the frost leaves are red than the flowers in February\".",
+      "address": "Yuelu Mountain Qingfeng Gorge Middle, West Bank of Xiangjiang River",
+      "directions": "take the No.1 bus in Changsha city, which usually passes through Aiwanting (Orange Island Head); you can take this route from different places in the city and then take it to the terminal or the closest station to the Love Evening Pavilion",
+      "hours": "09:00, 17:00",
+      "price": "free",
+      "website": "http://www.guowailvyou.com/destination/aiwanting/"
+    },
+    "gen-kaifu-temple-changsha-1065820": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Kaifu Temple",
+      "text": "This temple only charges ¥10 and you get a package of incense. It is really quite beautiful and is one of the few functioning temples in Changsha. Inside there is a fairly good vegetarian restaurant, don't be fooled by the menu, all the meat is fake!",
+      "address": "136 Kaifu Temple Street, Xinehe, Kaifu District (开福区新河开福寺路136号)",
+      "directions": "Kaifu Temple Metro Station, Line 1",
+      "hours": "06:30-18:00",
+      "website": "http://kaifusi.com/"
+    },
+    "gen-lushan-temple-1175199": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Lushan Temple",
+      "text": "One of the oldest temples in Hunan Province, It was founded in 267 AD, but has been destroyed six times, the most recent time being during World War II when the temple was bombed by the Japanese airforce. The current buildings largely date from the 1980s. The only surviving structure from the previous rebuild is the Guanyin Pavilion, which lies at the tail end of the complex.",
+      "address": "Yuelu Mountain National Scenic Area, 58 Denggao Road, Yuelu District (岳麓区登高路58号岳麓山国家重点风景名胜区内)",
+      "directions": "800 metres west of the Yuelu Academy",
+      "hours": "08:00-18:00 (April to October), 08:30-17:30 (November to March)",
+      "price": "Free"
+    },
+    "gen-changsha-ecological-zoo-9255587": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Changsha Ecological Zoo",
+      "text": "Covering an area of around 100 hectares, the Changsha Ecological Zoo is one of the largest zoos in Hunan Province. It is said to contain around 200 different species of animals from various parts of the world, including zebras, lions, tigers, monkeys, giraffes, pandas and other popular animals.",
+      "address": "(天心区芙蓉南路四段729号)",
+      "directions": "Bus routes 27, 125, 134, 209, 212, 289 and Changsha-Zhuzhou-Xiangtan Bus 201. You can take bus no. 134 from Shangshuangtang Metro Station, the southern terminus of Metro Line 1. The zoo is right next to Furong South Station on the main railway line, so you can also take a high-speed train there from Changsha Railway Station",
+      "hours": "09:00-16:20 (normal days), 09:00-16:50 (public holidays)",
+      "price": "¥42 (walking area), ¥42 (driving area), ¥77 (walking & driving areas combo ticket), ¥20 (elephant show), ¥20 (forest theatre), ¥120 (all-inclusive combo ticket)",
+      "website": "http://www.cszoo.com.cn/"
+    },
+    "gen-orange-isle-1318540": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Tangerine Island",
+      "text": "This beautifully landscaped park contains a large number of rose bushes, orange trees, a bamboo garden, and a gigantic sculpture of the head of Mao in his youth. Tickets for sightseeing busses that stop at five spots can be purchased for ¥20, and small cruise ships circle the island. Walking from the metro station to the Mao head is 3.3 km and takes about 35 min.",
+      "directions": "Juzizhou Metro Station, line 2",
+      "price": "Free",
+      "website": "https://www.csjzzjq.com/"
+    },
+    "gen-yu-stele-in-mount-yuelu-8704273": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Yuelu Mountain",
+      "text": "West of Hunan University, is the national renowned scenic spot, located on the west bank of Xiang River. Many foreigners and locals alike frequently climb this 300-m-tall mountain. At the foot of Yuelu Mountain is Yuelu Academy. You can also get up/down by shuttle bus (¥20) or cable car (¥30 up, ¥25 down, ¥50 both directions).",
+      "address": "Yuelu District (岳麓区)",
+      "directions": "on the west side of the river; the nearest metro station is Hunan University Metro Station on Line 4; the park is about 1 km west of the station",
+      "hours": "06:00-23:00",
+      "price": "Free",
+      "website": "http://en.yls.hnyls.com/"
+    },
+    "gen-window-of-the-world-6708169": {
+      "page": "Changsha",
+      "url": "https://en.wikivoyage.org/wiki/Changsha",
+      "name": "Colorful World",
+      "text": "Changsha's largest and most popular amusement park.",
+      "address": "485 San Yi Avenue, Kaifu District (开福区三一大道485号)",
+      "directions": "take bus no. 132, 136, 158, 216, 222, 358, 409, 501 North, 501 South, 701, 704, 808, 915 or x104 and get off at the Colorful World bus stop; you will find Colourful World on the north side of the car park",
+      "hours": "09:00-18:30 (extended to 08:30-22:00 during the months of July and August)",
+      "price": "¥200 (standard adult ticket), ¥100 (adults over 60 and children between 1.3 and 1.39 metres in height). Children under 1.3 metres in height can get in for free. Adults under 60 also pay only ¥100 if they enter after 18:00 (though this is only practical in July and August when the park is open till 22:00). The section of the park known as Water World charges an additional ¥100, which is not included in the standard ticket",
+      "website": "http://www.colorfulworld.cn/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-changsha-hunan-embroidery-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Hunan Embroidery Museum",
+        "en": "Hunan Embroidery Museum",
+        "zh": "湖南湘绣博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Changsha.",
+        "en": "This museum is on the second floor of a store that sells high-quality embroidery.",
+        "zh": "长沙的博物馆。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.201636,
+        "lng": 113.004399
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Hunan Embroidery Museum",
+        "text": "This museum is on the second floor of a store that sells high-quality embroidery. Visit and learn about the history of embroidery in Hunan. Special techniques have been locally-developed to achieve finer detail. At the end of the tour, you can visit the workshop where new items are being embroidered. The tour is free, and there is no pressure to buy.",
+        "address": "39 Chezhan North Road, Furong District (芙蓉区车站北路39号)",
+        "directions": "about 700 metres north of Changsha Railway Station metro station on Line 2; Bus routes 101, 112, 139, 148, 202, 263, 408, 501 North, 501 South, 602, 701 and 805",
+        "hours": "Summer: Mon-Fri 08:30-17:00, winter: Mon-Fri 08:30-16:30",
+        "price": "Free",
+        "website": "http://www.hnemb.com/"
+      }
+    },
+    {
+      "slug": "wv-changsha-hunan-science-and-technology-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Hunan Science and Technology Museum",
+        "en": "Hunan Science and Technology Museum",
+        "zh": "湖南省科技馆"
+      },
+      "summary": {
+        "fr": "Musée à Changsha.",
+        "en": "The museum consists of two separate buildings: Buildings A & B. Building A hosts the main exhibition halls while Building B contains the children's wing.",
+        "zh": "长沙的博物馆。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1110823447,
+        "lng": 112.9803541866
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Hunan Science and Technology Museum",
+        "text": "The museum consists of two separate buildings: Buildings A & B. Building A hosts the main exhibition halls while Building B contains the children's wing.",
+        "address": "9 Muchong West Road, Tianxin District (天心区杉木冲西路9号)",
+        "directions": "directly south of Exit 2 of the Provincial Government metro station on Line 1",
+        "hours": "Wed-Sun 09:00-16:00, no entry in last 20 minutes, closed Mon Tue",
+        "price": "Entry to the main exhibition halls is free. Entry to the children's wing is ¥15 (except for children under 0.8 metres in height, who are admitted for free)",
+        "website": "http://www.hnstm.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-changsha-longping-rice-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Longping Rice Museum",
+        "en": "Longping Rice Museum",
+        "zh": "隆平水稻博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Changsha.",
+        "en": "Museum founded in 2019 by the late Yuan Longping, a famous Chinese agronomist known as the 'Father of Hybrid Rice' for having developed the first hybrid rice varieties in the 1970s.",
+        "zh": "长沙的博物馆。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.19305,
+        "lng": 113.05362
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Longping Rice Museum",
+        "text": "Museum founded in 2019 by the late Yuan Longping, a famous Chinese agronomist known as the 'Father of Hybrid Rice' for having developed the first hybrid rice varieties in the 1970s. The museum has exhibitions on the history, culture and science of rice cultivation, as well as an exhibition on Yuan Longping and his achievements.",
+        "address": "668 Renmin Road East, Furong District (芙蓉区人民东路668号)",
+        "directions": "Longping Rice Museum Station, Line 6",
+        "hours": "Tue-Sun 09:00-17:00, no entry after 16:00; closed on Mondays",
+        "price": "Free",
+        "website": "http://www.furong.gov.cn/affairs/xxgk/gov2/lpsdbwg/"
+      }
+    },
+    {
+      "slug": "wv-changsha-hunan-university",
+      "source": "generated",
+      "title": {
+        "fr": "Hunan University",
+        "en": "Hunan University",
+        "zh": "湖南大学"
+      },
+      "summary": {
+        "fr": "Site à voir à Changsha.",
+        "en": "One of China's oldest universities. You will find lots of great places to eat in and around the studious atmosphere of the various campus' south of Yuelu Mountain.",
+        "zh": "长沙的景点。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.18932,
+        "lng": 112.9411
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunan_University05.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Hunan_University05.jpg",
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Hunan University",
+        "text": "One of China's oldest universities. You will find lots of great places to eat in and around the studious atmosphere of the various campus' south of Yuelu Mountain. There is a large statue of Mao Zedong on the campus grounds.",
+        "address": "2 Yueshan South Road, Yuelu District 岳麓区麓山南路2号",
+        "directions": "on the west side of the river; Hunan University Metro Station (Line 4); Bus routes Dakecheng 1, Dakecheng 2, Dakecheng 3 and the Lishen Bus Line",
+        "website": "http://www-en.hnu.edu.cn/"
+      }
+    },
+    {
+      "slug": "wv-changsha-jia-yi-s-former-residence",
+      "source": "generated",
+      "title": {
+        "fr": "Jia Yi's Former Residence",
+        "en": "Jia Yi's Former Residence",
+        "zh": "贾谊故居"
+      },
+      "summary": {
+        "fr": "Site à voir à Changsha.",
+        "en": "This courtyard contains a number of carved slate tablets and is worth a quick visit.",
+        "zh": "长沙的景点。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1960366667,
+        "lng": 112.9664493533
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Residence_of_Jia_Yi_in_Changsha.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Residence_of_Jia_Yi_in_Changsha.JPG",
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Jia Yi's Former Residence",
+        "text": "This courtyard contains a number of carved slate tablets and is worth a quick visit. It is located off of Taiping Street, a pedestrian street which sells traditional crafts, clothes and refreshments.",
+        "address": "28 Taiping Street, Tianxin District (天心区太平街28号)",
+        "directions": "on Taiping Street, a short walking street; nearby metro stations include Xiangjiang Middle Road and Wuyi Square; Bus routes 11, 18, 145, 308, 358 and 901 stop right outside the residence",
+        "hours": "Tue-Sun 09:00-11:30, 12:30-16:30, closed Mon",
+        "price": "Free with identification"
+      }
+    },
+    {
+      "slug": "wv-changsha-baisha-well-park",
+      "source": "generated",
+      "title": {
+        "fr": "Baisha Well Park",
+        "en": "Baisha Well Park",
+        "zh": "白沙古井公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Changsha.",
+        "en": "This is a local park that contains a well. Although the well is nearly dry, you can still see people filling up containers with the little water that is left.",
+        "zh": "长沙的公园。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1825467752,
+        "lng": 112.9749866578
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Baisha Well Park",
+        "text": "This is a local park that contains a well. Although the well is nearly dry, you can still see people filling up containers with the little water that is left.",
+        "address": "178 Baisha Road, Tianxin District (天心区白沙路178号)",
+        "directions": "Bus routes 69, 139, 145 and 803; about 800 metres north of Houjiatang Metro Station on Line 1; on the west side of Helong Stadium",
+        "hours": "08:00-18:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-changsha-changsha-sea-world",
+      "source": "generated",
+      "title": {
+        "fr": "Changsha Sea World",
+        "en": "Changsha Sea World",
+        "zh": "长沙海底世界"
+      },
+      "summary": {
+        "fr": "Site à voir à Changsha.",
+        "en": "Features Changsha's biggest aquarium. There is a water park here as well, but the water park is closed and will not reopen until some time in 2020.",
+        "zh": "长沙的景点。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.2353610193,
+        "lng": 113.0502424909
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Changsha Sea World",
+        "text": "Features Changsha's biggest aquarium. There is a water park here as well, but the water park is closed and will not reopen until some time in 2020.",
+        "address": "510 San Yi Avenue, Kaifu District (开福区三一大道501号)",
+        "directions": "take bus no. 132, 136, 158, 216, 222, 358, 409, 501 North, 501 South, 701, 704, 808, 915 or x104 and get off at Colorful World (长沙世界之窗); you will find Changsha Sea World on the southeast side of the car park",
+        "hours": "09:00-18:00",
+        "price": "¥150 (adults and children over 1.4 metres in height), ¥90 (children between 1.2 and 1.4 metres in height), ¥75 (adults over 65 years of age). Children under 1.2 metres in height may get in for free",
+        "website": "http://www.cshdsj.com.cn/"
+      }
+    },
+    {
+      "slug": "wv-changsha-hunan-forest-botanical-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Hunan Forest Botanical Garden",
+        "en": "Hunan Forest Botanical Garden",
+        "zh": "湖南省森林植物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Changsha.",
+        "en": "A large botanical garden in the city's south. Here you will find azaleas, magnolias, cherry trees, bamboo and various other plant species.",
+        "zh": "长沙的公园。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.1065099191,
+        "lng": 113.026270769
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Hunan Forest Botanical Garden",
+        "text": "A large botanical garden in the city's south. Here you will find azaleas, magnolias, cherry trees, bamboo and various other plant species. There is also a zoo, a golf club, an amusement park, a water park and a hotel. See here for the official map.",
+        "address": "111 Zhiwuyuan Road, Yuhua District (雨花区植物园路111号)",
+        "directions": "the garden may be entered from multiple directions; the west gate is accessible via bus nos. 7, 16, 17, 23, 102, 120, 123, 140, 141, 147, 152, 209, 210, 221, 229, 230, 262, 502, 701, 801, 802, 806 and shuttle bus 2 (穿梭巴士2号线); the north gate may be reached via bus nos. 16, 370, 602 and 938",
+        "hours": "Summer: 07:30-18:00. Winter: 08:00-17:30",
+        "price": "Entry to the garden is now free. The entry fee has been abolished",
+        "website": "http://www.hnsslzwy.com/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-changsha-xiangjiang-theatre",
+      "source": "generated",
+      "title": {
+        "fr": "Xiangjiang Theatre",
+        "en": "Xiangjiang Theatre",
+        "zh": "湘江剧场"
+      },
+      "summary": {
+        "fr": "Spectacle à Changsha.",
+        "en": "Owned and operated by the Hunan Xiang Opera Theatre Company (湖南省湘剧院), this theatre is mainly devoted to Xiang Opera.",
+        "zh": "长沙的演出。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.19348267,
+        "lng": 112.96786135
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Xiangjiang Theatre",
+        "text": "Owned and operated by the Hunan Xiang Opera Theatre Company (湖南省湘剧院), this theatre is mainly devoted to Xiang Opera. However, other theatre companies sometimes lease the theatre for their own shows. Hence it is sometimes possible to see Peking Opera and other traditional arts here too.",
+        "address": "Bozi Street, Tianxin District (天心区坡子街)",
+        "directions": "opposite Huoguodian, about 300 metres west of Huangxing Square Station on Metro Line 1",
+        "website": "http://www.hnxiangjuyuan.com/"
+      }
+    },
+    {
+      "slug": "wv-changsha-stroll-along-xiang-river-promenade-at-night",
+      "source": "generated",
+      "title": {
+        "fr": "Stroll along Xiang river promenade at night",
+        "en": "Stroll along Xiang river promenade at night",
+        "zh": "湘江"
+      },
+      "summary": {
+        "fr": "Site naturel à Changsha.",
+        "en": "Enjoy the nicely illuminated Dufu pavilion and Orange Island bridge during a stroll along the Xiang river promenade.",
+        "zh": "长沙的自然景观。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.19393,
+        "lng": 112.96362
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Stroll along Xiang river promenade at night",
+        "text": "Enjoy the nicely illuminated Dufu pavilion and Orange Island bridge during a stroll along the Xiang river promenade. Elderly locals come here to perform various group dances on the sidewalk, with music ranging from traditional Chinese over tango to pop!",
+        "directions": "north and south of Dufu pavilion"
+      }
+    },
+    {
+      "slug": "wv-changsha-huo-gong-dian",
+      "source": "generated",
+      "title": {
+        "fr": "Huo Gong Dian",
+        "en": "Huo Gong Dian",
+        "zh": "火宫殿"
+      },
+      "summary": {
+        "fr": "Restaurant à Changsha.",
+        "en": "Local Hunan cuisine. Chairman Mao ate here.",
+        "zh": "长沙的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.19386,
+        "lng": 112.96764
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Huo Gong Dian",
+        "text": "Local Hunan cuisine. Chairman Mao ate here. They come around with trolleys containing soup, dim sum, and so forth. You might enjoy Choudoufu (stinky tofu), Changsha Doupi, Pineapple bread (contains chunks and similar to some Indian breads), Yangrou Chuar (lamb kebabs), Niurou (beef in baskets, relatively fat-free), corn soup and vegetables which are cooked in front of you.",
+        "address": "78 Pozi St (坡子街)",
+        "directions": "behind Wal-Mart, on the snack street",
+        "price": "¥7-35 per item.",
+        "website": "http://www.huogongdian.com/"
+      }
+    },
+    {
+      "slug": "wv-changsha-taiping-old-street",
+      "source": "generated",
+      "title": {
+        "fr": "Taiping Old Street",
+        "en": "Taiping Old Street",
+        "zh": "太平老街"
+      },
+      "summary": {
+        "fr": "Restaurant à Changsha.",
+        "en": "This historic street is packed with small stores selling food and drink.",
+        "zh": "长沙的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.19656,
+        "lng": 112.96693
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Taiping Old Street",
+        "text": "This historic street is packed with small stores selling food and drink. Here you'll find everything from traditional sausages, stinky tofu, bubble tea, and ice cream, to seafood noodles. The old houses and narrow side alleys offer photo opportunities, and there are a few shops for souvenirs (packaged snacks, porcellain, etc.) There's also a workshop where you can try pottery.",
+        "address": "五一大道与太平街交叉口西南50米",
+        "directions": "between Wuyi Square (五一广场) and the river, south of Wuyi Dadao (五一大道) street"
+      }
+    },
+    {
+      "slug": "wv-changsha-changsha-walking-street",
+      "source": "generated",
+      "title": {
+        "fr": "Changsha Walking Street",
+        "en": "Changsha Walking Street",
+        "zh": "长沙步行街"
+      },
+      "summary": {
+        "fr": "Restaurant à Changsha.",
+        "en": "Tons of street food. See Do section for details.",
+        "zh": "长沙的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.19254,
+        "lng": 112.97128
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Changsha Walking Street",
+        "text": "Tons of street food. See Do section for details."
+      }
+    },
+    {
+      "slug": "wv-changsha-xiao-er-noodles-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Xiao'er Noodles Restaurant",
+        "en": "Xiao'er Noodles Restaurant",
+        "zh": "小二面店"
+      },
+      "summary": {
+        "fr": "Restaurant à Changsha.",
+        "en": "Noodles with tomato, green pepper or mushroom, with or without egg. Very simple and very delicious.",
+        "zh": "长沙的餐厅。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.21,
+        "lng": 112.968
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Xiao'er Noodles Restaurant",
+        "text": "Noodles with tomato, green pepper or mushroom, with or without egg. Very simple and very delicious. Small and crowded (for a reason).",
+        "address": "244 Tongtai St",
+        "hours": "10:00-14:00, 17:00-21:00",
+        "price": "¥18"
+      }
+    },
+    {
+      "slug": "wv-changsha-bean-aroma-coffee-roasters",
+      "source": "generated",
+      "title": {
+        "fr": "Bean Aroma Coffee Roasters",
+        "en": "Bean Aroma Coffee Roasters",
+        "zh": "Bean Aroma Coffee Roasters"
+      },
+      "summary": {
+        "fr": "Café à Changsha.",
+        "en": "A hidden cafe focusing on single-origin beans from Yunnan, roasted in-house.",
+        "zh": "长沙的咖啡馆。"
+      },
+      "citySlug": "changsha",
+      "district": {
+        "fr": "Changsha",
+        "en": "Changsha",
+        "zh": "长沙"
+      },
+      "coordinates": {
+        "lat": 28.2105,
+        "lng": 112.935
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Changsha",
+        "url": "https://en.wikivoyage.org/wiki/Changsha",
+        "name": "Bean Aroma Coffee Roasters",
+        "text": "A hidden cafe focusing on single-origin beans from Yunnan, roasted in-house. A quiet escape from the city's bustle, popular with local students and artists.",
+        "address": "Yuelu District",
+        "hours": "13:00-22:00",
+        "price": "¥¥"
+      }
+    }
+  ]
+}

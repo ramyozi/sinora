@@ -1,0 +1,2529 @@
+{
+  "enrich": {
+    "gen-zhuhai-fishing-girl-6049315": {
+      "page": "Zhuhai",
+      "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+      "name": "Zhuhai Fisher Girl",
+      "text": "Legend has it that an angel descended to earth one day and fell in love with the beauty of the land. Reluctant to return, she turned herself into a fisher girl, weaving nets and searching for precious pearls to earn a living. In addition, she unselfishly used her knowledge and powers to heal villagers who were ill, and so was well loved by one and all. Soon she met a young fisherman named Hai Peng and they fell in love. Not long after, however, Hai Peng heard and believed malicious accusations, and demanded the fisher girl to give him her magical bracelets as proof of her affection. The fisher girl tearfully explained the origin of the bracelets. While she was still the daughter of the South Sea Dragon King, the eight bracelets were given to her by the eight palace mistresses, to guard her against the thought of abandoning immortality. She would die if she even removed one. Tragically, Hai Peng did not believe her story and turned to leave. The fisher girl, to prove her love for Hai Peng, removed her bracelets and died in his arms instantly. Hai Peng was filled with remorse and grief. His great sorrow moved the Jiu Zhou Huan Elder, who taught him the way to bring the fisher girl back to life. For this he had to travel to the Jiu Zhou Island to find the Resurrection Grass, which must then be fed with man's blood. After much difficulty, Hai Peng found the grass and grew it with his own blood. Days turned to years, and the grass was finally ready and used to revive the fisher girl. Henceforth, the fisher girl became a true mortal. On the day of their wedding, all the girls together found a gigantic, magical pearl at the seashore. In gratitude, the fisher girl presented this to the reverent Elder.",
+      "address": "Lovers' Road",
+      "directions": "Bus 9 or 99 or the sightseeing bus"
+    },
+    "gen-zhuhai-opera-house-9730534": {
+      "page": "Zhuhai",
+      "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+      "name": "Zhuhai Opera House",
+      "text": "A shell-like theater which made itself a new symbol of Zhuhai. The shape is also originated from the legend of the Fisher Girl. It's the only theater located on an island in China.",
+      "address": "129 Yuwan Road, Yeli Island (野狸岛渔湾路129号)",
+      "directions": "The nearest bus stop is Riyuebei (日月贝), which is served by Bus No.Z11 only.",
+      "hours": "09:00-18:00",
+      "price": "Free",
+      "website": "https://zhgrandtheater.polyt.cn/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-zhuhai-guyuan-museum-of-art",
+      "source": "generated",
+      "title": {
+        "fr": "Guyuan Museum of Art",
+        "en": "Guyuan Museum of Art",
+        "zh": "古元美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Zhuhai.",
+        "en": "A museum displaying works by local artist Gu Yuan.",
+        "zh": "珠海的博物馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.286605,
+        "lng": 113.546793
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Guyuan Museum of Art",
+        "text": "A museum displaying works by local artist Gu Yuan.",
+        "address": "388 Meihua East Road (梅华东路388号)",
+        "directions": "There is a bus stop named after this museum. Buses that stop here include bus nos. 13, 16, 17, b5 and b6. Tram route 1 also stops here",
+        "hours": "09:00-17:00, no entry after 16:30, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.gyart.org/"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-new-yuanming-palace",
+      "source": "generated",
+      "title": {
+        "fr": "New Yuanming Palace",
+        "en": "New Yuanming Palace",
+        "zh": "圆明新园"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhuhai.",
+        "en": "An imitation of the now-destroyed Yuanming Palace in Beijing that covers an area of 1.39 km². Inside the park there is also 80,000 m² of lake.",
+        "zh": "珠海的景点。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.24344,
+        "lng": 113.53306
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FongWuSingGing.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:FongWuSingGing.jpg",
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "New Yuanming Palace",
+        "text": "An imitation of the now-destroyed Yuanming Palace in Beijing that covers an area of 1.39 km². Inside the park there is also 80,000 m² of lake. Along the lake are many places to hire motor boats and pedelos. The park has many attractions from ancient emperors' artifacts and traditional Chinese architecture to cable cars and floating restaurants. It offers amazing photo opportunities with the mountains as a backdrop and there are many little pagodas to distract yourself with. In the evening, at the Northern side of the park, there are impressive stage shows depicting traditional Chinese dances and stories in a Broadway style musical presentation. This is a must-see. Also, in the Northern most part of the park there is a sea-battle re-enactment using real boats, explosions and also a troop of cavalry to add to the realism. The ticket prices for these shows are ¥85 for adults, ¥60 for persons aged over 65, and ¥60 for children with a height of 150cm or less who carry a student card. You also have the opportunity to dress in the Emperor's clothes and have your picture taken for ¥40, which is quite expensive. You are allowed to take the pictures with your own camera.",
+        "directions": "At the foot of Big Shilin Mountain of Jiuzhou Road, to the northwest of Zhuhai City, take bus 1, 25, 30, or 60, it is a 15 minute bus ride from Gongbei Road",
+        "hours": "08:30-21:00",
+        "price": "Entrance to the park is free",
+        "website": "http://www.zhymxy.com.cn/"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-zhuhai-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Zhuhai Museum",
+        "en": "Zhuhai Museum",
+        "zh": "珠海市博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Zhuhai.",
+        "en": "A museum about the history of the Zhuhai region. The museum also hosts travelling exhibitions from other parts of China.",
+        "zh": "珠海的博物馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.26047,
+        "lng": 113.57423
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Zhuhai Museum",
+        "text": "A museum about the history of the Zhuhai region. The museum also hosts travelling exhibitions from other parts of China.",
+        "address": "191 Jingshan Road, Jida (吉大景山路191号)",
+        "directions": "The nearest bus stop is Jiuzhoucheng (九洲城), which is served by over twenty bus routes",
+        "hours": "09:00-17:00, no entry after 16:00, closed on Mondays",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-former-residence-of-su-zhaozheng",
+      "source": "generated",
+      "title": {
+        "fr": "Former residence of Su Zhaozheng",
+        "en": "Former residence of Su Zhaozheng",
+        "zh": "苏兆征故居"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhuhai.",
+        "en": "Former home of early 20th-century communist activist Su Zhaozheng (1885-1929).",
+        "zh": "珠海的景点。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.41479,
+        "lng": 113.64147
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%8B%8F%E5%85%86%E5%BE%81%E6%95%85%E5%B1%85%E7%9A%84%E8%9A%9D%E5%A3%B3%E5%A2%99.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E5%85%86%E5%BE%81%E6%95%85%E5%B1%85%E7%9A%84%E8%9A%9D%E5%A3%B3%E5%A2%99.jpg",
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Former residence of Su Zhaozheng",
+        "text": "Former home of early 20th-century communist activist Su Zhaozheng (1885-1929). The home has been turned into a museum with exhibits about the history of the area, Su's life, and his role in a major strike in Hong Kong. Unfortunately none of the information is in English. Don't miss the wall made of oyster shells and the various other well-preserved historic houses and structures in the neighborhood, including some old temples.",
+        "address": "461 Baishi Street, Qi'ao Island 唐家湾镇淇澳白石街461号",
+        "directions": "take bus K1, K2, K3, 3, 3A, 10, 10A, 68, or 69 to Tangjia Station 唐家站, then transfer to bus 85 to Qi'ao North Station 淇澳北站",
+        "hours": "09:30-17:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-martyrs-cemetery",
+      "source": "generated",
+      "title": {
+        "fr": "Martyrs Cemetery",
+        "en": "Martyrs Cemetery",
+        "zh": "烈士陵园"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhuhai.",
+        "en": "A memorial to the martyrs in the revolution in Zhuhai led by marshal Ye Jianying.",
+        "zh": "珠海的景点。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.279402,
+        "lng": 113.572798
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Martyrs Cemetery",
+        "text": "A memorial to the martyrs in the revolution in Zhuhai led by marshal Ye Jianying. It was transformed to a quiet place for citizens and tourists to relax and pay homage in the busy centre of the city now.",
+        "address": "1149 Fenghuang Road (凤凰路1149号)",
+        "directions": "The nearest bus stop is Baihuogongsi (百货公司), which is an important bus stop in Zhuhai.",
+        "hours": "06:00-19:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-meixi-royal-stone-archways",
+      "source": "generated",
+      "title": {
+        "fr": "Meixi Royal Stone Archways",
+        "en": "Meixi Royal Stone Archways",
+        "zh": "梅溪牌坊"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhuhai.",
+        "en": "Built in 1886 and extended in 1891 under the orders of Emperor Guangxu, it was a memorial to praise Chen Fang, a consul of the Qing Empire.",
+        "zh": "珠海的景点。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2891155,
+        "lng": 113.510202
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Meixi Royal Stone Archways",
+        "text": "Built in 1886 and extended in 1891 under the orders of Emperor Guangxu, it was a memorial to praise Chen Fang, a consul of the Qing Empire. It was partly damaged during the Cultural Revolution, but not seriously. Chen Fang's former residence, which is just a few hundred metres east of the arches, can also be visited.",
+        "address": "268 Lüyou Road, Qianshan (前山旅游路268号)",
+        "directions": "There is a bus stop named by this attraction, and it is served by many bus routes including routes 26, 36 and 70",
+        "hours": "09:00-17:30",
+        "price": "¥50",
+        "website": "http://www.zhmx.com/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-chimelong-ocean-kingdom",
+      "source": "generated",
+      "title": {
+        "fr": "Chimelong Ocean Kingdom",
+        "en": "Chimelong Ocean Kingdom",
+        "zh": "长隆海洋王国"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhuhai.",
+        "en": "One of China's most popular theme parks. Includes the largest oceanarium in the world.",
+        "zh": "珠海的景点。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.10072,
+        "lng": 113.53239
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Whale_Shark_Aquarium.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Whale_Shark_Aquarium.jpg",
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Chimelong Ocean Kingdom",
+        "text": "One of China's most popular theme parks. Includes the largest oceanarium in the world.",
+        "address": "Fuxiang Bay, Hengqin (横琴新区富祥湾)",
+        "directions": "The park is served by a number of public bus routes, including routes 14, 86, K10 and K11. There are also dedicated bus services from Zhuhai Airport, the Zhuhai Railway Station and the Jiuzhou Ferry Terminal, as well as from hotels owned by the Chimelong Group",
+        "hours": "09:00-20:30",
+        "price": "¥350",
+        "website": "http://oceankingdom-int.chimelong.com/Oceankingdom/EN/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-mangzhou-wetland-park",
+      "source": "generated",
+      "title": {
+        "fr": "Mangzhou Wetland Park",
+        "en": "Mangzhou Wetland Park",
+        "zh": "芒洲湿地公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Zhuhai.",
+        "en": "Located on the tip of Hengqin Island, the park is an excellent alternative to the Chimelong Ocean Kingdom if you don't want to pay for its ticket because the park is free.",
+        "zh": "珠海的公园。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.164176,
+        "lng": 113.440104
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Mangzhou Wetland Park",
+        "text": "Located on the tip of Hengqin Island, the park is an excellent alternative to the Chimelong Ocean Kingdom if you don't want to pay for its ticket because the park is free. It's a place to escape the noise of city, enjoy the sea wind and the flow of water on the pontoon.",
+        "address": "Qinhai North Road, Hengqin Island (横琴琴海北路)",
+        "directions": "The most northwestern part of Hengqin Island. The nearest bus stop is Mangzhou Wetland Park, which is served by bus no. Z58",
+        "hours": "09:00-19:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-qi-ao-mangrove-forest-wetland-park",
+      "source": "generated",
+      "title": {
+        "fr": "Qi'ao Mangrove Forest Wetland Park",
+        "en": "Qi'ao Mangrove Forest Wetland Park",
+        "zh": "淇澳红树林湿地公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Zhuhai.",
+        "en": "A province-level wetland preserve, also a good place to enjoy the nature and watch birds.",
+        "zh": "珠海的公园。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.432094,
+        "lng": 113.650603
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Qi'ao Mangrove Forest Wetland Park",
+        "text": "A province-level wetland preserve, also a good place to enjoy the nature and watch birds.",
+        "address": "Qi'ao Island (淇澳岛)",
+        "directions": "take bus K1, K2, K3, 3, 3A, 10, 10A, 68, or 69 to Tangjia Station 唐家站, then transfer to bus 85 to Qi'ao North Station 淇澳北站",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-lovers-road",
+      "source": "generated",
+      "title": {
+        "fr": "Lovers' Road",
+        "en": "Lovers' Road",
+        "zh": "情侣路"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhuhai.",
+        "en": "It stretches along a big chunk of Zhuhai's eastern coastline, from near the border with Macau to well past the Fisher Girl statue.",
+        "zh": "珠海的景点。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.23513,
+        "lng": 113.57111
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Lovers' Road",
+        "text": "It stretches along a big chunk of Zhuhai's eastern coastline, from near the border with Macau to well past the Fisher Girl statue. It's good for walking or biking, and offers a majestic view of the Macau skyline across the border, but the sea tends to be brown and muddy."
+      }
+    },
+    {
+      "slug": "wv-zhuhai-doumen-district-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Doumen District Museum",
+        "en": "Doumen District Museum",
+        "zh": "斗门区博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Zhuhai.",
+        "en": "A general museum with exhibits on the history of the district. The museum is also known as the Zhaozhen Museum, a name given to honour John C. Young (Rong Zhaozhen), a famous Chinese-American army colonel whose father was born in...",
+        "zh": "珠海的博物馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2074009886,
+        "lng": 113.2979871766
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Doumen District Museum",
+        "text": "A general museum with exhibits on the history of the district. The museum is also known as the Zhaozhen Museum, a name given to honour John C. Young (Rong Zhaozhen), a famous Chinese-American army colonel whose father was born in Doumen's Longtan Village.",
+        "address": "2233 Xidi Road, Jing'an Town (井岸镇西堤路2233号)",
+        "directions": "The nearest bus stop is Jianfeng Garden (尖峰花园), which is served by bus routes 303, 306, 308, 405, 411, 502, 503, 504, 510, 601 and 609, as well as the Gongbei-Xinhui bus line",
+        "hours": "09:00-17:00, closed on Mondays and the eve of Chinese New Year",
+        "price": "Free",
+        "website": "http://www.dmqbwg.com/"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-doumen-old-street",
+      "source": "generated",
+      "title": {
+        "fr": "Doumen Old Street",
+        "en": "Doumen Old Street",
+        "zh": "斗门旧街"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Zhuhai.",
+        "en": "A historic precinct featuring an agglomeration of old commercial buildings, most of which were built between the late 19th and early 20th centuries when Doumen was an important trading post.",
+        "zh": "珠海的历史街区。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2361045752,
+        "lng": 113.1920589778
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Doumen Old Street",
+        "text": "A historic precinct featuring an agglomeration of old commercial buildings, most of which were built between the late 19th and early 20th centuries when Doumen was an important trading post.",
+        "address": "Dama Road, Nanmen Village, Doumen Town (斗门镇南门村大马路)",
+        "directions": "Take bus K4 or 609 from the Xiangzhou Long-Distance Bus Station, get off at Nanmen (南门), then walk to Dama Road (大马路) via Erma Road (二马路)",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-jintai-buddhist-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Jintai Buddhist Temple",
+        "en": "Jintai Buddhist Temple",
+        "zh": "金台寺"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Zhuhai.",
+        "en": "Scenic temple built at the end of the Song Dynasty, over 1,000 years old and well worth a visit if you are in this area.",
+        "zh": "珠海的宗教场所。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.22742,
+        "lng": 113.22396
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Jintai Buddhist Temple",
+        "text": "Scenic temple built at the end of the Song Dynasty, over 1,000 years old and well worth a visit if you are in this area.",
+        "address": "Doumen Town (斗门镇)",
+        "directions": "Take bus K4 or 609 from the Xiangzhou Long-Distance Bus Station, then a rickshaw to the temple entrance",
+        "hours": "07:00-17:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-china-international-aviation-aerospace-exhibition",
+      "source": "generated",
+      "title": {
+        "fr": "China International Aviation & Aerospace Exhibition",
+        "en": "China International Aviation & Aerospace Exhibition",
+        "zh": "中国国际航空航天博览会"
+      },
+      "summary": {
+        "fr": "Musée à Zhuhai.",
+        "en": "Held every two years, it's the biggest airshow in China, attracting thousands of people and companies around the world including well-known Boeing, Airbus and Ilyushin.",
+        "zh": "珠海的博物馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.014599,
+        "lng": 113.382511
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "premium",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "China International Aviation & Aerospace Exhibition",
+        "text": "Held every two years, it's the biggest airshow in China, attracting thousands of people and companies around the world including well-known Boeing, Airbus and Ilyushin. This show has already become the top card of Zhuhai.",
+        "directions": "near Zhuhai Airport",
+        "hours": "09:00-17:00",
+        "price": "¥500",
+        "website": "http://www.airshow.com.cn/Category_1214/Index.aspx"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-imperial-yuwenquan-hot-springs",
+      "source": "generated",
+      "title": {
+        "fr": "Imperial Yuwenquan Hot Springs",
+        "en": "Imperial Yuwenquan Hot Springs",
+        "zh": "御温泉"
+      },
+      "summary": {
+        "fr": "Détente à Zhuhai.",
+        "en": "The first Japanese-style open air hot spring in China. There are over 20 kinds of hot springs, massage rooms and sauna rooms.",
+        "zh": "珠海的休闲。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.24941,
+        "lng": 113.19109
+      },
+      "category": "zen",
+      "subCategory": {
+        "fr": "Détente",
+        "en": "Relaxation",
+        "zh": "休闲"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Imperial Yuwenquan Hot Springs",
+        "text": "The first Japanese-style open air hot spring in China. There are over 20 kinds of hot springs, massage rooms and sauna rooms. This is considered to be one of the best spa resorts in China. From Gongbei it takes about two hours to get to there by bus, or an hour and ~¥130 one-way by taxi.",
+        "address": "Huangyang Avenue West (黄杨大道西)",
+        "directions": "In Doumen District, take bus 609",
+        "price": "¥188",
+        "website": "http://www.00800.com.cn"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-lost-city",
+      "source": "generated",
+      "title": {
+        "fr": "Lost City",
+        "en": "Lost City",
+        "zh": "梦幻水城"
+      },
+      "summary": {
+        "fr": "À faire à Zhuhai.",
+        "en": "A water park with an ancient Egyptian theme. Features numerous water slides, an 800-metre long lazy river, a 3000-square metre wave pool, and various other water-based amusements.",
+        "zh": "珠海的体验。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2456487178,
+        "lng": 113.5307990795
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Lost City",
+        "text": "A water park with an ancient Egyptian theme. Features numerous water slides, an 800-metre long lazy river, a 3000-square metre wave pool, and various other water-based amusements.",
+        "address": "Lanpu Road, Jiuzhou Avenue, Xiangzhou District (香洲区九洲大道兰埔路)",
+        "directions": "Take bus no. 1, 13, 25, 30, 62, 69, 991, 992 or b7 and get off at the New Yuanming Palace bus stop",
+        "hours": "April 26th to June 15th: 11:00-18:00 (weekdays), 10:00-18:30 (weekends and public holidays). June 16th to September 2nd: 10:00-22:00. September 3rd to October 7th: 11:00-18:00 (weekdays), 10:00-18:30 (weekends and public holidays). Closed from October 8th to April 25th",
+        "price": "¥135 (standard adult tickets), ¥95 (persons over 65), ¥95 (children between 1.2 and 1.5 metres in height). Children under 1.2 metres are free if accompanied by an adult",
+        "website": "http://www.lostcity.com.cn/"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-ocean-spring-resort",
+      "source": "generated",
+      "title": {
+        "fr": "Ocean Spring Resort",
+        "en": "Ocean Spring Resort",
+        "zh": "海泉湾旅游度假区"
+      },
+      "summary": {
+        "fr": "À faire à Zhuhai.",
+        "en": "A major tourist resort on Zhuhai's far west coast.",
+        "zh": "珠海的体验。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.0695421205,
+        "lng": 113.1100254986
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Ocean Spring Resort",
+        "text": "A major tourist resort on Zhuhai's far west coast.",
+        "address": "Haiquanwan Road, Pingsha Town, Gaolan Port Economic Zone (高栏港经济区平沙镇海泉湾路)",
+        "directions": "Bus routes 540, 608, 826-2 and z143. If coming here directly from Guangzhou, you may choose to arrive at the Pingsha Bus Station, which is only 10 km from the resort. There is also a special shuttle bus from the Jiuzhou Ferry Terminal, which makes a stopover at the Kee Kwan Bus Station in Gongbei. The shuttle bus charges ¥30 for a one-way ticket and ¥55 for a return ticket",
+        "website": "http://en.osrzh.com/"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-zhuhai-international-circuit",
+      "source": "generated",
+      "title": {
+        "fr": "Zhuhai International Circuit",
+        "en": "Zhuhai International Circuit",
+        "zh": "珠海国际赛车场"
+      },
+      "summary": {
+        "fr": "À faire à Zhuhai.",
+        "en": "Here you can watch and enjoy the atmosphere of international auto and motorcycle racing, including the FIA GT Championship, A1GP (World Cup of Motorsports), Asian Formula 3 Series, Asian Festival of Speed and ZIC's very own Pan Delta...",
+        "zh": "珠海的体验。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.367194,
+        "lng": 113.556389
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ZIC_office.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:ZIC_office.jpg",
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Zhuhai International Circuit",
+        "text": "Here you can watch and enjoy the atmosphere of international auto and motorcycle racing, including the FIA GT Championship, A1GP (World Cup of Motorsports), Asian Formula 3 Series, Asian Festival of Speed and ZIC's very own Pan Delta Super Racing Festival. It is also possible to take the ride of a lifetime by buckling up on board Asia's one-and-only 2-seater formula car and being driven by an ART Motorsports professional racing driver. Receive expert instruction and spend a half hour on the actual race course in a formula car for HK$1500. Enjoy the ride yourself, or with a group of friends in a full 30-minute session doing 2 to 3 laps each. You can also rent go karts and motorcycles for use on a separate track.",
+        "website": "http://www.zic.com.cn/en/"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-golden-gulf-golf-club",
+      "source": "generated",
+      "title": {
+        "fr": "Golden Gulf Golf Club",
+        "en": "Golden Gulf Golf Club",
+        "zh": "金湾高尔夫俱乐部"
+      },
+      "summary": {
+        "fr": "À faire à Zhuhai.",
+        "en": "Features a 27-hole golf course designed by Scottish golf champion Colin Montgomerie.",
+        "zh": "珠海的体验。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.1051042699,
+        "lng": 113.3639038424
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "premium",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Golden Gulf Golf Club",
+        "text": "Features a 27-hole golf course designed by Scottish golf champion Colin Montgomerie. Accommodation is available on-site at the Golden Gulf Golf Hotel (珠海金湾高尔夫酒店).",
+        "address": "2000 Jinwan Avenue, Jinwan District (金湾区金湾大道2000)",
+        "directions": "There is a bus stop just outside the golf club, which is served by bus routes 201, 207, 504, 801 and z102",
+        "hours": "07:00-18:00",
+        "price": "Prices for non-members start from ¥575",
+        "website": "http://www.zhggg.com/"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-macanese-vegetarian-buffet",
+      "source": "generated",
+      "title": {
+        "fr": "Macanese Vegetarian Buffet",
+        "en": "Macanese Vegetarian Buffet",
+        "zh": "澳门发嫂养生磨房"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "Buddhist vegetarian restaurant offering unlimited all you can eat vegetarian buffet including everything from cooked vegetarian Chinese dishes through cakes and pastries, cold dishes, noodle bar, fresh fruit, fresh real fruit juices,...",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.22181,
+        "lng": 113.55081
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Macanese Vegetarian Buffet",
+        "text": "Buddhist vegetarian restaurant offering unlimited all you can eat vegetarian buffet including everything from cooked vegetarian Chinese dishes through cakes and pastries, cold dishes, noodle bar, fresh fruit, fresh real fruit juices, various teas, various soups, even vegetarian pizza! Tremendously popular and great value.",
+        "address": "2A, Level 2, Laimeili Women's World, Xiangzhou District (香洲区来魅力女人世界2楼2A)",
+        "directions": "Level 2A, in the Laimeili Women's World (魅力女人世界) building southeast and diagonally opposite Bank of China on walking street. Look for the escalators up, then turn right twice.",
+        "hours": "Lunch roughly 11-3PM, dinner roughly 4:50-9PM",
+        "price": "¥46 (one off) or ¥35 (if buying 10x tickets)"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-azur-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Azur Restaurant",
+        "en": "Azur Restaurant",
+        "zh": "中蓝海西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "Very good Mediterranean cuisine with a Croatian chef. The menu is quite small and constantly changes according to seasons and what's freshly available on the market.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.236742,
+        "lng": 113.535464
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Azur Restaurant",
+        "text": "Very good Mediterranean cuisine with a Croatian chef. The menu is quite small and constantly changes according to seasons and what's freshly available on the market. Most of the items on the menu are handmade, including bread, pastas, gnocchi etc. They also do excellent events with great musicians from all over the world. They are linked to the Hong Kong Jazz Festival, and occasionally bands that play in Hong Kong also play at Azur.",
+        "address": "Shop 1-04, Building 9, Midtown, 2055 Jiuzhou Avenue West, Xiangzhou District (香洲区九州大道西2055号富华里9栋1-04室)",
+        "directions": "Buses that stop outside the Midtown (富华里) commercial complex include routes, 1, 14, 25, 30, 60, 202, 603, 605 609, 826-2, 992, b2, b7, b8, k6, k7 and k9.",
+        "hours": "10:00-02:00",
+        "price": "Main courses from ¥60-130"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-jenny-s-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Jenny's Cafe",
+        "en": "Jenny's Cafe",
+        "zh": "简一咖啡"
+      },
+      "summary": {
+        "fr": "Café à Zhuhai.",
+        "en": "A neat, cozy, jazz infused cafe serving mostly Chinese food but with an extensive and reasonably priced drinks menu that includes coffee, tea and some alcoholic drinks.",
+        "zh": "珠海的咖啡馆。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2731433728,
+        "lng": 113.572832851
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Jenny's Cafe",
+        "text": "A neat, cozy, jazz infused cafe serving mostly Chinese food but with an extensive and reasonably priced drinks menu that includes coffee, tea and some alcoholic drinks. (It's tucked back from the road, but easily seen due to the large signage around the door.)",
+        "address": "10 Haibin Road North, Xiangzhou District (香洲区海滨北路10号)",
+        "directions": "Bus 69 one stop past Jusco, it is on the right side of the road, just past the Cinema/Great Hall of Zhuai.",
+        "price": "average"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-may-flower-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "May Flower Restaurant",
+        "en": "May Flower Restaurant",
+        "zh": "皇朝五月花大酒楼"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "Offers excellent seafood. As in many places in this area, you pick your fish from tanks.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2568465948,
+        "lng": 113.5843407471
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "May Flower Restaurant",
+        "text": "Offers excellent seafood. As in many places in this area, you pick your fish from tanks. You may also pick your own vegetables and specify the cooking methods. This is not the kind of place to come if you like to pick things off a menu, but if you are willing to select your food while it is still swimming, it is a great choice. There is a large airplane attached to the front of the building.",
+        "address": "3F, Ridong Square, 49 Qinglü Middle Road, Xiangzhou District (香洲区情侣中路49号日东广场3楼; Xiāngzhōuqū Qínglǚzhōnglù Rìdōngguǎngchǎng)"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-amici-miei-authentic-italian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Amici Miei Authentic Italian Restaurant",
+        "en": "Amici Miei Authentic Italian Restaurant",
+        "zh": "Amici Miei Authentic Italian Restaurant"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "Truly authentic Italian cuisine, owned and operated by Italians, Amici Miei is the latest addition to Zhuhai's pizza scene.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2155377644,
+        "lng": 113.5208837747
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Amici Miei Authentic Italian Restaurant",
+        "text": "Truly authentic Italian cuisine, owned and operated by Italians, Amici Miei is the latest addition to Zhuhai's pizza scene.",
+        "address": "珠海市华伐世纪城",
+        "directions": "Enter Huafa Century City, turning right at the main entrance. Pass Starbucks and Amici Miei in on the right, on the second floor. Access on the waterfront."
+      }
+    },
+    {
+      "slug": "wv-zhuhai-mr-pizza",
+      "source": "generated",
+      "title": {
+        "fr": "Mr Pizza",
+        "en": "Mr Pizza",
+        "zh": "Mr Pizza"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "Imported wine is available here. The restaurant also has a small deli where you can buy cheese and other goodies.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.3638468791,
+        "lng": 113.5948497021
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Mr Pizza",
+        "text": "Imported wine is available here. The restaurant also has a small deli where you can buy cheese and other goodies. The first owner was an Englishman named Ken, but Mr. Pizza is now under new management.",
+        "address": "Level 2, K-Box Houfang, Tangren Commercial Street, Tangjia Town (唐家镇唐人街商业街K-BOX后方2楼)",
+        "directions": "The nearest bus stop is the Tangjia Market (唐家市场), which is served by bus routes 3a, 3, 10a, 10, 66, 68, 69, 85, k1, k2, k3, z75 and z76",
+        "price": "Pizza is ¥40-80. Happy Hour 17:30-19:00 with beer at half price"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-portofino-ristorante-italiano",
+      "source": "generated",
+      "title": {
+        "fr": "Portofino Ristorante Italiano",
+        "en": "Portofino Ristorante Italiano",
+        "zh": "波托菲诺餐厅酒吧"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "A reliable source of good Italian food. Two beers on tap.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2369056361,
+        "lng": 113.5354407555
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Portofino Ristorante Italiano",
+        "text": "A reliable source of good Italian food. Two beers on tap.",
+        "address": "102 Building 9, Midtown, 2021 Jiuzhou Avenue West, Xiangzhou District (香洲区九洲大道西2021号富华里9栋102室)",
+        "hours": "After 11:30AM or so",
+        "price": "¥100-120/pizza. Extremely expensive wine."
+      }
+    },
+    {
+      "slug": "wv-zhuhai-uncle-mike-s-pizza-and-chicken",
+      "source": "generated",
+      "title": {
+        "fr": "Uncle Mike's Pizza and Chicken",
+        "en": "Uncle Mike's Pizza and Chicken",
+        "zh": "Uncle Mike's Pizza and Chicken"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "Great pizza and chicken is now accompanied by a partner Italian Restaurant and the Down Under Pub.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.3631288791,
+        "lng": 113.5944367021
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Uncle Mike's Pizza and Chicken",
+        "text": "Great pizza and chicken is now accompanied by a partner Italian Restaurant and the Down Under Pub.",
+        "address": "10-105 Building 5, Tangren Street, 3399 Tangqi Road, Xiangzhou District (香洲区唐淇路3399号唐人街5栋105-10)",
+        "directions": "Under the Old Chinese Junk"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-deyuefang-seafood-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Deyuefang Seafood Restaurant",
+        "en": "Deyuefang Seafood Restaurant",
+        "zh": "得月肪海鮮酒樓"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "Large and popular high-end seafood place on an impressive looking boat in Xiangzhou harbour.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2811872706,
+        "lng": 113.5803875787
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Deyuefang Seafood Restaurant",
+        "text": "Large and popular high-end seafood place on an impressive looking boat in Xiangzhou harbour.",
+        "address": "Inside Mingting Park, Yeli Island, Xiangzhou District (香洲区野狸岛名亭公园内; Xiāngzhōuqū Yělídǎo Míngtínggōngyuánnèi)",
+        "directions": "From Gongbei, take bus 9 or the sightseeing bus along Qinglu Road (Lovers' Road) until you see the ship and bridge on your right, just as the bus turns left, get off the bus and walk across the bridge; from Jusco, walk south along the main street to the first corner and turn left, the bridge is one block ahead"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-the-old-chinese-junk",
+      "source": "generated",
+      "title": {
+        "fr": "The Old Chinese Junk",
+        "en": "The Old Chinese Junk",
+        "zh": "古船西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "The Old Chinese Junk in Tangjia is a rooftop restaurant and pub run by an Englishman named Mike.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.362621,
+        "lng": 113.593958
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "The Old Chinese Junk",
+        "text": "The Old Chinese Junk in Tangjia is a rooftop restaurant and pub run by an Englishman named Mike.",
+        "address": "5-401 Tangrenshangye Street, 3399 Tangqi Road, Tangjiawan District (唐家湾唐淇路3399号唐人商业街5栋401号; Tángjiāwān Tángqílù Tángrénshāngyèjiē",
+        "directions": "4th floor of the shopping-center-like-complex, near the Dragon Opera house, the bar is connected to the Longmen Hotel and can be reached using their elevator"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-sushi-oh",
+      "source": "generated",
+      "title": {
+        "fr": "Sushi-Oh",
+        "en": "Sushi-Oh",
+        "zh": "寿司皇"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhuhai.",
+        "en": "Good conveyor belt style sushi restaurant.",
+        "zh": "珠海的餐厅。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2783222706,
+        "lng": 113.5746435787
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Sushi-Oh",
+        "text": "Good conveyor belt style sushi restaurant.",
+        "address": "Shop 4009, Level 4, Section 2, Yangming Plaza, 1066 Fenghuang Road South, Xiangzhou District (香洲区凤凰南路1066号扬名广场二期4楼L4009铺)",
+        "directions": "Bus routes that stop near Yangming Plaza (扬名广场) include routes 2, 3, 3a, 6, 7, 8, 9, 12, 14, 26, 56, 69, 99, 204, 605, b2, b3, b5, b6, k3 and z11",
+        "price": "A bit pricey. An average meal costs over ¥100"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-no-88-bar",
+      "source": "generated",
+      "title": {
+        "fr": "No. 88 Bar",
+        "en": "No. 88 Bar",
+        "zh": "蚂蚁捌捌"
+      },
+      "summary": {
+        "fr": "Bar à Zhuhai.",
+        "en": "By far the most popular bar in Zhuhai is the no. 88 bar. It's on the corner and the first bar you see when you approach bar street.",
+        "zh": "珠海的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2292277222,
+        "lng": 113.5564144844
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "No. 88 Bar",
+        "text": "By far the most popular bar in Zhuhai is the no. 88 bar. It's on the corner and the first bar you see when you approach bar street. It's ¥380 for a dozen beers or ¥500 for a bottle of whiskey like Jack Daniel's or Chivas Regal. Beware of the bottle service though, you might get counterfeit alcohol and feel like crap afterwards. The best thing about this place is that most of the females that show up are customers themselves, as opposed to the other bars on bar street where most of the females work for the bar. open till 05:00.",
+        "address": "First Bar on Bar Street. 203-209 Shuiwan Road, Xiangzhou District (香洲区水湾路203-209号)",
+        "directions": "At the Corner of Bar Street (Shuiwan Road) and Lian'an Road. The nearest bus stop is Yinhai Xincun (银海新村), which is served by bus no. 4",
+        "price": "¥50"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-casa-pepe",
+      "source": "generated",
+      "title": {
+        "fr": "Casa Pepe",
+        "en": "Casa Pepe",
+        "zh": "安福会艺术餐厅"
+      },
+      "summary": {
+        "fr": "Bar à Zhuhai.",
+        "en": "Quiet place where you can sip red wine and have some fine dining. They have a private room in the back.",
+        "zh": "珠海的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2303217222,
+        "lng": 113.5574544844
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Casa Pepe",
+        "text": "Quiet place where you can sip red wine and have some fine dining. They have a private room in the back.",
+        "address": "215-217 Shuiwan Road, Xiangzhou District (香洲区水湾路215-217号)",
+        "directions": "The nearest bus stop is Yinhai Xincun (银海新村), which is served by bus no. 4."
+      }
+    },
+    {
+      "slug": "wv-zhuhai-cohiba",
+      "source": "generated",
+      "title": {
+        "fr": "Cohiba",
+        "en": "Cohiba",
+        "zh": "西洋会·葡国烧烤西餐·酒吧"
+      },
+      "summary": {
+        "fr": "Bar à Zhuhai.",
+        "en": "Older crowd with quiet outdoor seating and fireplace outside. Indoor seating with live singers and dancers.",
+        "zh": "珠海的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2295157222,
+        "lng": 113.5570214844
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Cohiba",
+        "text": "Older crowd with quiet outdoor seating and fireplace outside. Indoor seating with live singers and dancers. A nice break once in a while from the hardcore partying at Bar 88.",
+        "address": "203-209 Shuiwan Road (香洲区水湾路203-209号)",
+        "directions": "The nearest bus stop is Rihua Huayuan (日华花园), which is served by bus nos. 4, 9, 13 and 99",
+        "price": "¥20-30 for beer, more for cocktails"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-hill-cocktail",
+      "source": "generated",
+      "title": {
+        "fr": "Hill Cocktail",
+        "en": "Hill Cocktail",
+        "zh": "Hill Cocktail"
+      },
+      "summary": {
+        "fr": "Bar à Zhuhai.",
+        "en": "The only bar of its kind in Zhuhai where the bartenders actually mix cocktails according to specifications.",
+        "zh": "珠海的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2312817222,
+        "lng": 113.5573734844
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Hill Cocktail",
+        "text": "The only bar of its kind in Zhuhai where the bartenders actually mix cocktails according to specifications. For example a Long Island Ice Tea actually has 5 different kinds of alcohol in it. If you order this in other bars it's just a mix of lemon iced tea and vodka. Located in the basement of a hotel up the ramp from back street. It's a quiet setting - good for romancing a date you just met at the other clubs. The bar has another branch on the 19th floor of the Harbour View Hotel (怡景湾大酒店) in Jida.",
+        "address": "Basement level, 223 Shuiwan Road, Xiangzhou District 香洲区水湾路223号负一层地窖",
+        "directions": "The nearest bus stop is Yinhai Xincun (银海新村), which is served by bus no. 4"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-la-bohemia",
+      "source": "generated",
+      "title": {
+        "fr": "La Bohemia",
+        "en": "La Bohemia",
+        "zh": "桂缘葡国餐厅"
+      },
+      "summary": {
+        "fr": "Bar à Zhuhai.",
+        "en": "Aside from the hugely popular Friday night Latin dance parties, La Bohemia offers excellent Portuguese food, Mediterranean food and Asian dishes, as well as a large selection of fine wines and cocktails.",
+        "zh": "珠海的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2310127222,
+        "lng": 113.5582414844
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "La Bohemia",
+        "text": "Aside from the hugely popular Friday night Latin dance parties, La Bohemia offers excellent Portuguese food, Mediterranean food and Asian dishes, as well as a large selection of fine wines and cocktails.",
+        "address": "Level 1, Haiwan Haoyuan, 225 Shuiwan Road, Xiangzhou District (香洲区水湾路225号海湾豪苑1楼)",
+        "directions": "The first bar / restaurant on Bar Street when coming from the North East. The nearest bus stop is Yinhai Xincun (银海新村), which is served by bux no. 4"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-sea-sand",
+      "source": "generated",
+      "title": {
+        "fr": "Sea & Sand",
+        "en": "Sea & Sand",
+        "zh": "海沙吧"
+      },
+      "summary": {
+        "fr": "Bar à Zhuhai.",
+        "en": "Small karaoke lounge with private rooms on 2nd floor.",
+        "zh": "珠海的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.2224581539,
+        "lng": 113.5397104685
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Sea & Sand",
+        "text": "Small karaoke lounge with private rooms on 2nd floor.",
+        "address": "Shop E16, 3 Huaping, Road, Xiawan, Xiangzhou District (香洲区夏湾华平路3号E16号铺)",
+        "directions": "The nearest bus stop is Guoshou Dasha (国寿大厦), which is served by bus nos. 11, 35 and 62",
+        "price": "¥15 a beer"
+      }
+    },
+    {
+      "slug": "wv-zhuhai-dragon-union-opera-house",
+      "source": "generated",
+      "title": {
+        "fr": "Dragon Union Opera House",
+        "en": "Dragon Union Opera House",
+        "zh": "聚龙歌剧院"
+      },
+      "summary": {
+        "fr": "Bar à Zhuhai.",
+        "en": "a large entertainment venue inside the Dragon Union Hotel (聚龙酒店), occasionally featuring live, perhaps tacky, variety shows with acrobats, jugglers, rope climbers and singers, etc.",
+        "zh": "珠海的酒吧。"
+      },
+      "citySlug": "zhuhai",
+      "district": {
+        "fr": "Zhuhai",
+        "en": "Zhuhai",
+        "zh": "珠海"
+      },
+      "coordinates": {
+        "lat": 22.360331841,
+        "lng": 113.5930890628
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhuhai",
+        "url": "https://en.wikivoyage.org/wiki/Zhuhai",
+        "name": "Dragon Union Opera House",
+        "text": "a large entertainment venue inside the Dragon Union Hotel (聚龙酒店), occasionally featuring live, perhaps tacky, variety shows with acrobats, jugglers, rope climbers and singers, etc. Beer is expensive during shows. There is also a floor dedicated to massages. There are quite a few karaoke rooms available, complete with furniture, beds, food, drink, choice of girls, and optional adult entertainment options to fulfill your every need no matter how unusual. Known even in Hong Kong as a destination for those seeking an 'all inclusive' karaoke experience, it can be as tame or as involved as you want it to be.",
+        "address": "Dragon Union Hotel, Building D, Tangjia Commercial Plaza, Shanfang Road, Tangjiawan, Xiangzhou District (香洲区唐家湾山房路唐家商业广场D栋聚龙酒店内)",
+        "directions": "The nearest bus stop is Tangjia Market (唐家市场), which is served by bus nos. 3, 3a, 10, 10a, 66, 68, 69, 85, k1, k3, z75 and z76",
+        "website": "http://www.julonghotel.com/"
+      }
+    }
+  ]
+}

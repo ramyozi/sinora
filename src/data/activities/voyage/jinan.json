@@ -1,0 +1,2760 @@
+{
+  "enrich": {
+    "gen-daminghu-2616386": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Daming Lake Park",
+      "text": "A park situated on the northern and western banks, within which are cafes, pavilions, a 'strange stone' museum, and other ancient buildings. Scenic boat rides can be booked for around ¥20 per person.",
+      "address": "Baotuquan North Rd, Lixia District",
+      "price": "Free entrance to the park, inside are some small museums and mansions that cost ¥5 each"
+    },
+    "gen-jinan-confucian-temple-5974541": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Jinan Old Town",
+      "text": "A neighbourhood of alleys and traditional Chinese buildings immediately east of the Jinan Confucius Temple, an expansion with new faux-traditional Chinese architecture was completed in 2016. There are numerous springs, tea houses, the Hundred Flower Pond, and the former residence of 20th century Chinese scholar Lu Dahuang.",
+      "address": "Qushuiting Street, Lixia District",
+      "price": "Free"
+    },
+    "gen-baotu-spring-0190301": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Baotu Spring Park",
+      "text": "Must-see park immediately to the west of Quancheng Square surrounds the 'number 1 spring under heaven', Baotu Spring. Includes gardens, pavilions and a number of small museums and memorial halls dedicated to famous locals. AAAAA attraction.",
+      "address": "1 Baotuquan South Rd, Lixia District",
+      "price": "¥40/20 for regular/student ticket",
+      "website": "https://jnly.jinan.gov.cn/col38755/art/2023/art_38755_4761649.html"
+    },
+    "gen-black-tiger-spring-3607928": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Black Tiger Spring",
+      "text": "A famous spring alongside the city moat which flows out from the carved heads of tigers. The spring can be reached by a short walk eastwards along the city moat from Quancheng Square. A number of other springs in the vicinity flow into pools from which you can collect spring water.",
+      "price": "Free"
+    },
+    "gen-five-dragon-pool-0190302": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Five Dragon Pool Park",
+      "text": "A small park within which is a very deep pool of spring water, a few natural springs, pavilions and a temple for the Tang Dynasty army general Qin Qiong who lived in Jinan.",
+      "price": "Free"
+    },
+    "gen-jinan-liberation-pavilion-1921280": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Liberation Pavilion",
+      "text": "A large structure beside the city moat near the Black Tiger Spring, contains Jinan Liberation Memorial Hall at the top.",
+      "address": "Heihuquan Rd West",
+      "directions": "Inner side of the south-eastern corner of city moat",
+      "price": "Free"
+    },
+    "gen-spring-city-square-0379789": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Quancheng Square",
+      "text": "A large public square in the centre of Jinan, immediately east of Baotu Spring, south of the main shopping district, and west of the Science Museum. The eastern end of the square contains a musical fountain that displays an artistically directed light, water and music show occasionally throughout the day. A semicircular viewing structure stands next to the fountain and statues of famous ancient Shandong people can be viewed at the base. There is a shopping centre and supermarket beneath the square and entrances leading down can be found at the centre and around the edges of the square (avoid in heavy rain as this shopping centre has flooded in the past resulting in deaths). Locals come here to fly kites or play other traditional Chinese games.",
+      "price": "Free"
+    },
+    "gen-jinan-museum-5951853": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Jinan Archaeological Museum",
+      "text": "A small museum displaying the development of archaeological undertakings in Jinan.",
+      "address": "2 Qianfoshan West Rd, Lixia District"
+    },
+    "gen-thousand-buddha-mountain-2208134": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Qianfo Mountain Scenic Spot",
+      "text": "Must-see Jinan site, this famous park contains gardens, pavilions, a bizarre imitation cave with neon-lit Buddha art, an enormous golden Buddha, statues, the Shandong Revolutionary Martyr's Cemetery for the Revolution of 1911, and temples containing the ancient Buddha statues set into stone grottoes. The top of the hill has an impressive view over the city.",
+      "address": "Jingshiyi Rd, Lixia District",
+      "hours": "07:00-18:00",
+      "website": "http://www.jnqianfoshan.com/"
+    },
+    "gen-modern-buildings-of-former-jiaoji-railway-jinan--5918408": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Qingdao-Jinan Railway Gallery",
+      "text": "A museum showing the history and development of the Qingdao-Jinan railway.",
+      "address": "30 Station Rd, Shizhong District",
+      "hours": "09:00-11:00 and 14:00-17:00"
+    },
+    "gen-jinan-zoo-9097826": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Jinan Zoo",
+      "text": "Situated in the north-west of the city, this is a large zoo alongside the banks of the Xiaoqing River.",
+      "address": "87 Jieluo Road, Tianqiao District",
+      "hours": "06:30-17:30",
+      "price": "¥25",
+      "website": "http://www.jinanzoo.com/"
+    },
+    "gen-shandong-museum-4132844": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Shandong Art Museum",
+      "text": "A large modern art gallery immediately south-east of Shandong Museum, this has yet to make it on to some online mapping services despite being a significant new feature in Jinan's cultural scene. It displays international and national roaming exhibitions. Flip-flops not allowed.",
+      "address": "11777 Jingshi Rd, Lixia District (历下区经十路11777号)",
+      "directions": "next door to Shandong Museum",
+      "hours": "09:00-17:00, no entry after 16:00, closed on Mondays",
+      "price": "Free (ID required)",
+      "website": "http://www.sdam.org.cn/en/index.html"
+    },
+    "gen-jinan-baihua-park-9519658": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Baihua Park",
+      "text": "A park at the eastern end of the city that contains the Filial Piety Culture Museum.",
+      "address": "10 Min Ziqian Rd, Licheng District",
+      "price": "Free"
+    },
+    "gen-sacred-heart-cathedral-3814258": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Hongjialou Catholic Church",
+      "text": "A large European-styled Catholic Church at the eastern end of Jinan. Men are required to wear full-length trousers to enter.",
+      "address": "1 Hongjialou North Rd, Licheng District (历城区洪家楼北路1号)",
+      "hours": "Sun 08:00-19:00; Mon-Sat 09:00-11:30 and 13:30-16:00",
+      "price": "Free",
+      "website": "http://www.hjljt.org/"
+    },
+    "gen-four-gates-pagoda-1070358": {
+      "page": "Jinan",
+      "url": "https://en.wikivoyage.org/wiki/Jinan",
+      "name": "Four Gates Pagoda Scenic Area",
+      "text": "Contains the Sui dyntasty Four Gates Pagoda, Thousand Year Pine, and Tang dynasty Dragon-and-Tiger Pagoda and Minor Dragon-and-Tiger Pagoda,",
+      "address": "Licheng District",
+      "hours": "07:30-17:30",
+      "price": "¥40"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-jinan-minghu-art-gallery",
+      "source": "generated",
+      "title": {
+        "fr": "Minghu Art Gallery",
+        "en": "Minghu Art Gallery",
+        "zh": "明湖美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "An impressive modern pagoda standing on an island near the center of the lake containing examples of traditional Chinese arts.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6753,
+        "lng": 117.0262
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Minghu Art Gallery",
+        "text": "An impressive modern pagoda standing on an island near the center of the lake containing examples of traditional Chinese arts.",
+        "address": "Quehua Rd, Lixia District"
+      }
+    },
+    {
+      "slug": "wv-jinan-quancheng-park",
+      "source": "generated",
+      "title": {
+        "fr": "Quancheng Park",
+        "en": "Quancheng Park",
+        "zh": "泉城公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Jinan.",
+        "en": "A large public park to the south of Jinan city centre and west of Qianfu Mountain.",
+        "zh": "济南的公园。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6452,
+        "lng": 117.014
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Quancheng Park",
+        "text": "A large public park to the south of Jinan city centre and west of Qianfu Mountain. Paths lead through the densely planted park and around a central pond that contains swan-shaped boats that may be rented. A small children's amusement park stands beside the pond. At the eastern end is a small museum of ancient jades containing interesting examples from most Chinese dynasties (you may need to find an employee to ask them to unlock the door for you).",
+        "address": "No. 106 Jingshi Rd",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-jinan-hongjitang-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Hongjitang Museum",
+        "en": "Hongjitang Museum",
+        "zh": "宏济堂博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "A museum of traditional Chinese medicine based in a former building of the Hongjitang pharmaceutical company The building housing the museum was moved 8 meters in 2008 so that it would be saved from demolition.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6633,
+        "lng": 116.9813
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Hongjitang Museum",
+        "text": "A museum of traditional Chinese medicine based in a former building of the Hongjitang pharmaceutical company The building housing the museum was moved 8 meters in 2008 so that it would be saved from demolition.",
+        "address": "281 Jinger Rd, Huaiyin District"
+      }
+    },
+    {
+      "slug": "wv-jinan-qilu-coin-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Qilu Coin Museum",
+        "en": "Qilu Coin Museum",
+        "zh": "齐鲁钱币博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "Shows coins and paper money from over 4000 years of Shandong history.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.655,
+        "lng": 116.9858
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Qilu Coin Museum",
+        "text": "Shows coins and paper money from over 4000 years of Shandong history.",
+        "address": "382 Jingqi Rd, Shizhong District",
+        "directions": "Inside Jinan Branch of China People's Bank"
+      }
+    },
+    {
+      "slug": "wv-jinan-shandong-museum-of-letter-writing-culture",
+      "source": "generated",
+      "title": {
+        "fr": "Shandong Museum of Letter Writing Culture",
+        "en": "Shandong Museum of Letter Writing Culture",
+        "zh": "山东华夏书信文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "Includes exhibitions on the history of letter writing, ancient and modern letter writing, and the letter writing of famous people of Shandong.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6674,
+        "lng": 116.9853
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Shandong Museum of Letter Writing Culture",
+        "text": "Includes exhibitions on the history of letter writing, ancient and modern letter writing, and the letter writing of famous people of Shandong. Very little here for non-Chinese speakers apart from a collection of Chinese postcards although the old colonial building (formerly Jinan Telegraph Office) still has original features and is worth a quick look around.",
+        "address": "91 Jingyi Road, Shizhong District",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-jinan-zhongshan-park",
+      "source": "generated",
+      "title": {
+        "fr": "Zhongshan Park",
+        "en": "Zhongshan Park",
+        "zh": "中山公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Jinan.",
+        "en": "Jinan's oldest public park, which was rededicated mid-20th-century to the life and achievements of Chinese revolutionary and first president Sun-Yat Sen.",
+        "zh": "济南的公园。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.661,
+        "lng": 116.9833
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Zhongshan Park",
+        "text": "Jinan's oldest public park, which was rededicated mid-20th-century to the life and achievements of Chinese revolutionary and first president Sun-Yat Sen.",
+        "address": "132 Jingsan Rd, Shizhong District",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-jinan-huayang-palace",
+      "source": "generated",
+      "title": {
+        "fr": "Huayang Palace",
+        "en": "Huayang Palace",
+        "zh": "华阳宫"
+      },
+      "summary": {
+        "fr": "Site à voir à Jinan.",
+        "en": "Taoist temple at the foot of Hua Mountain. The mountain was site of a famous battle during the Spring & Autumn period.",
+        "zh": "济南的景点。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.728,
+        "lng": 117.064
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Huayang Palace",
+        "text": "Taoist temple at the foot of Hua Mountain. The mountain was site of a famous battle during the Spring & Autumn period. There is another small temple halfway up the mountain with a viewing platform. Hua Spring, another of Jinan's famous springs is also at this site.",
+        "hours": "08:00-17:00",
+        "price": "¥10 for the palace. Free to climb the mountain"
+      }
+    },
+    {
+      "slug": "wv-jinan-zhang-yanghao-s-tomb-park",
+      "source": "generated",
+      "title": {
+        "fr": "Zhang Yanghao's Tomb Park",
+        "en": "Zhang Yanghao's Tomb Park",
+        "zh": "张养浩墓公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Jinan.",
+        "en": "A short walk along the Xiluo River that flows into the Xiaoqing River, this small park contains the tomb of Yuan dynasty poet Zhang Yanghao and four of his family members.",
+        "zh": "济南的公园。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6967,
+        "lng": 117.0144
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Zhang Yanghao's Tomb Park",
+        "text": "A short walk along the Xiluo River that flows into the Xiaoqing River, this small park contains the tomb of Yuan dynasty poet Zhang Yanghao and four of his family members.",
+        "address": "Shuitun North Rd, Tianqiao District"
+      }
+    },
+    {
+      "slug": "wv-jinan-jinan-olympic-sports-center",
+      "source": "generated",
+      "title": {
+        "fr": "Jinan Olympic Sports Center",
+        "en": "Jinan Olympic Sports Center",
+        "zh": "济南奥林匹克体育中心"
+      },
+      "summary": {
+        "fr": "Site à voir à Jinan.",
+        "en": "A large complex holding the Jinan Olympic Sports Stadium, Gymnasium, Tennis Stadium, and Natatorium, as well as restaurants and cafes.",
+        "zh": "济南的景点。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6566,
+        "lng": 117.1141
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Jinan Olympic Sports Center",
+        "text": "A large complex holding the Jinan Olympic Sports Stadium, Gymnasium, Tennis Stadium, and Natatorium, as well as restaurants and cafes.",
+        "address": "Hening Rd, Lixia District",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-jinan-jinan-police-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Jinan Police Museum",
+        "en": "Jinan Police Museum",
+        "zh": "济南警察博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "A small museum displaying police related relics from the Qing Dynasty and relating the history of the Jinan police force from foundation in 1902.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6478,
+        "lng": 117.1187
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Jinan Police Museum",
+        "text": "A small museum displaying police related relics from the Qing Dynasty and relating the history of the Jinan police force from foundation in 1902.",
+        "address": "17777 Lvyou Rd, Lixia District",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-jinan-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Forest Park",
+        "en": "Forest Park",
+        "zh": "森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Jinan.",
+        "en": "Large well planned park with interesting walks and lots of activities taking place in the daytime.",
+        "zh": "济南的公园。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6699,
+        "lng": 116.937
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Forest Park",
+        "text": "Large well planned park with interesting walks and lots of activities taking place in the daytime.",
+        "address": "321 Zhang Zhuang Lu, Jinan",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-jinan-jinan-automobile-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Jinan Automobile Museum",
+        "en": "Jinan Automobile Museum",
+        "zh": "济南汽车博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "On the campus of Shandong Transport University, this is a museum dedicated to the history of automobiles.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6824,
+        "lng": 116.9607
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Jinan Automobile Museum",
+        "text": "On the campus of Shandong Transport University, this is a museum dedicated to the history of automobiles.",
+        "address": "118 Wuyingshanzhong Rd, Tianqiao District"
+      }
+    },
+    {
+      "slug": "wv-jinan-yellow-river-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Yellow River Forest Park",
+        "en": "Yellow River Forest Park",
+        "zh": "黄河森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Jinan.",
+        "en": "A riverside park and garden on the northern bank of the Yellow River, this is at the most northern end of the city proper.",
+        "zh": "济南的公园。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.7266,
+        "lng": 116.9883
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Yellow River Forest Park",
+        "text": "A riverside park and garden on the northern bank of the Yellow River, this is at the most northern end of the city proper. The river can be crossed via a busy and old-fashioned floating bridge to a small village beside the park. A beach area along the river is busy with locals fishing and barbecuing in good weather.",
+        "address": "309 Guodao Rd, Tianqiao District"
+      }
+    },
+    {
+      "slug": "wv-jinan-changqing-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Changqing Museum",
+        "en": "Changqing Museum",
+        "zh": "济南市长清区博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "Exhibits relics from the tomb of the Jibei King's Tomb from Western Han dynasty.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.3941,
+        "lng": 117.052
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Changqing Museum",
+        "text": "Exhibits relics from the tomb of the Jibei King's Tomb from Western Han dynasty.",
+        "address": "17017 Jingshi Rd, Changqing District"
+      }
+    },
+    {
+      "slug": "wv-jinan-changqing-qi-dynasty-s-great-wall-tourist-area",
+      "source": "generated",
+      "title": {
+        "fr": "Changqing Qi Dynasty's Great Wall Tourist Area",
+        "en": "Changqing Qi Dynasty's Great Wall Tourist Area",
+        "zh": "长清齐长城旅游区"
+      },
+      "summary": {
+        "fr": "Site à voir à Jinan.",
+        "en": "An open air museum for the Great Wall of the Qi State, a precursor to the Chinese Great Wall that was used in defence of the ancient state of Qi that ruled half of Shandong before the first imperial consolidation of China.",
+        "zh": "济南的景点。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.342959,
+        "lng": 116.632535
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Changqing Qi Dynasty's Great Wall Tourist Area",
+        "text": "An open air museum for the Great Wall of the Qi State, a precursor to the Chinese Great Wall that was used in defence of the ancient state of Qi that ruled half of Shandong before the first imperial consolidation of China.",
+        "address": "220 Zhangda Road, Changqing District"
+      }
+    },
+    {
+      "slug": "wv-jinan-five-peak-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Five Peak Mountain",
+        "en": "Five Peak Mountain",
+        "zh": "五峡山"
+      },
+      "summary": {
+        "fr": "Site naturel à Jinan.",
+        "en": "A large natural park 10 km south-east of Changqing town containing two temples and pavilions.",
+        "zh": "济南的自然景观。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.478,
+        "lng": 116.785
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Five Peak Mountain",
+        "text": "A large natural park 10 km south-east of Changqing town containing two temples and pavilions. AAA attraction.",
+        "hours": "08:00-17:20",
+        "price": "¥40"
+      }
+    },
+    {
+      "slug": "wv-jinan-guo-family-ancestral-hall",
+      "source": "generated",
+      "title": {
+        "fr": "Guo Family Ancestral Hall",
+        "en": "Guo Family Ancestral Hall",
+        "zh": "孝堂山郭氏墓石祠"
+      },
+      "summary": {
+        "fr": "Site à voir à Jinan.",
+        "en": "A funerary stone shrine from the Western Han dynasty on the bank of the Yellow River.",
+        "zh": "济南的景点。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.398489,
+        "lng": 116.605373
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Guo Family Ancestral Hall",
+        "text": "A funerary stone shrine from the Western Han dynasty on the bank of the Yellow River.",
+        "address": "Xiaotangshan, Changqing District"
+      }
+    },
+    {
+      "slug": "wv-jinan-jinan-international-garden-expo-park",
+      "source": "generated",
+      "title": {
+        "fr": "Jinan International Garden Expo Park",
+        "en": "Jinan International Garden Expo Park",
+        "zh": "济南国际园博园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Jinan.",
+        "en": "A large park with a number of different themed gardens. AAAA attraction.",
+        "zh": "济南的公园。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.54001,
+        "lng": 116.808405
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Jinan International Garden Expo Park",
+        "text": "A large park with a number of different themed gardens. AAAA attraction.",
+        "address": "Haitang Rd, Changqing District",
+        "hours": "08:30-16:30",
+        "price": "¥60"
+      }
+    },
+    {
+      "slug": "wv-jinan-lingyan-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Lingyan Temple",
+        "en": "Lingyan Temple",
+        "zh": "灵岩寺"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Jinan.",
+        "en": "A famous temple that was amongst the most important in China during the Tang dynasty, points of interest include the Pizhi Pagoda, Thousand Buddha Hall, and a stupa forest.",
+        "zh": "济南的宗教场所。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.36,
+        "lng": 116.967
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lingyansi.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Lingyansi.JPG",
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Lingyan Temple",
+        "text": "A famous temple that was amongst the most important in China during the Tang dynasty, points of interest include the Pizhi Pagoda, Thousand Buddha Hall, and a stupa forest.",
+        "address": "Wande Town, Changqing District"
+      }
+    },
+    {
+      "slug": "wv-jinan-shandong-traditional-medicine-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Shandong Traditional Medicine Museum",
+        "en": "Shandong Traditional Medicine Museum",
+        "zh": "山东省中医药文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "Museum at the Shandong College of Traditional Chinese Medicine.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.5517,
+        "lng": 116.753
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Shandong Traditional Medicine Museum",
+        "text": "Museum at the Shandong College of Traditional Chinese Medicine.",
+        "address": "University Road, Changqing District",
+        "website": "http://www.stcmchina.com/show-4-1-1.html"
+      }
+    },
+    {
+      "slug": "wv-jinan-baimai-springs",
+      "source": "generated",
+      "title": {
+        "fr": "Baimai Springs",
+        "en": "Baimai Springs",
+        "zh": "百脉泉"
+      },
+      "summary": {
+        "fr": "Site à voir à Jinan.",
+        "en": "Set within the Baimai Park in Zhangqiu district, this site was once the residence of Song dynasty poet Li Qingzhao.",
+        "zh": "济南的景点。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.72,
+        "lng": 117.531
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Baimai Springs",
+        "text": "Set within the Baimai Park in Zhangqiu district, this site was once the residence of Song dynasty poet Li Qingzhao. The park also contains other springs, a lake, historical buildings and a garden dedicated to the poet.",
+        "website": "http://www.baimaiquan.net.cn/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-jinan-wild-world-jinan",
+      "source": "generated",
+      "title": {
+        "fr": "Wild World Jinan",
+        "en": "Wild World Jinan",
+        "zh": "济南野生动物世界"
+      },
+      "summary": {
+        "fr": "Site à voir à Jinan.",
+        "en": "Wild Word Jinan has over 200 species in a 150-hectare park.",
+        "zh": "济南的景点。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.61856,
+        "lng": 117.46401
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Wild World Jinan",
+        "text": "Wild Word Jinan has over 200 species in a 150-hectare park.",
+        "address": "No. 26800 Route S243, Buxi Village, Bucun Town, Zhangqiu District (章丘区埠村镇埠西村S243线26800号)",
+        "directions": "Shuttle bus from Tourist Bus Station",
+        "hours": "Mon-Fri 08:30-17:00; Sat Sun 08:30-17:00; ticket sales end one hour before closing time",
+        "price": "¥160",
+        "website": "http://www.jnysdwsj.com/"
+      }
+    },
+    {
+      "slug": "wv-jinan-longdong-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "Longdong Scenic Area",
+        "en": "Longdong Scenic Area",
+        "zh": "龙洞风景区"
+      },
+      "summary": {
+        "fr": "Site à voir à Jinan.",
+        "en": "Includes the Dragon Cave, Buddha Ravine, Horse Hoof Ravine and a number of springs.",
+        "zh": "济南的景点。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6,
+        "lng": 117.108
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Longdong Scenic Area",
+        "text": "Includes the Dragon Cave, Buddha Ravine, Horse Hoof Ravine and a number of springs.",
+        "address": "Lixia District"
+      }
+    },
+    {
+      "slug": "wv-jinan-longshan-culture-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Longshan Culture Museum",
+        "en": "Longshan Culture Museum",
+        "zh": "龙山文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "Museum connected to the Chengziya Relic Site, displaying items from the prehistoric Longshan culture including the famous black shell pottery.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.734,
+        "lng": 117.356
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Longshan Culture Museum",
+        "text": "Museum connected to the Chengziya Relic Site, displaying items from the prehistoric Longshan culture including the famous black shell pottery.",
+        "address": "1 Longshan Town Administration West, Zhangqiu District"
+      }
+    },
+    {
+      "slug": "wv-jinan-red-leaves-valley",
+      "source": "generated",
+      "title": {
+        "fr": "Red Leaves Valley",
+        "en": "Red Leaves Valley",
+        "zh": "红叶谷"
+      },
+      "summary": {
+        "fr": "Site naturel à Jinan.",
+        "en": "A natural park in the mountains south of Jinan known for its autumn beauty.",
+        "zh": "济南的自然景观。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.5043,
+        "lng": 117.156
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Red Leaves Valley",
+        "text": "A natural park in the mountains south of Jinan known for its autumn beauty.",
+        "address": "327 Provincial Rd, Licheng District",
+        "directions": "Buses 65, 29, 88",
+        "website": "http://www.hongyegu.com.cn/"
+      }
+    },
+    {
+      "slug": "wv-jinan-jinan-international-convention-exhibition-center",
+      "source": "generated",
+      "title": {
+        "fr": "Jinan International Convention & Exhibition Center",
+        "en": "Jinan International Convention & Exhibition Center",
+        "zh": "济南国际会展中心"
+      },
+      "summary": {
+        "fr": "Musée à Jinan.",
+        "en": "Large conference center on the eastern outskirts of the city proper. Mostly holds industry and business fairs but there are occasional cultural exhibitions too.",
+        "zh": "济南的博物馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6854,
+        "lng": 117.1176
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Jinan International Convention & Exhibition Center",
+        "text": "Large conference center on the eastern outskirts of the city proper. Mostly holds industry and business fairs but there are occasional cultural exhibitions too.",
+        "address": "Huizha Rd, Lixia District"
+      }
+    },
+    {
+      "slug": "wv-jinan-minghu-ju",
+      "source": "generated",
+      "title": {
+        "fr": "Minghu Ju",
+        "en": "Minghu Ju",
+        "zh": "明湖居"
+      },
+      "summary": {
+        "fr": "À faire à Jinan.",
+        "en": "Qing Dynasty theater showing traditional operas with a restaurant and tea house.",
+        "zh": "济南的体验。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.67238,
+        "lng": 117.02204
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Minghu Ju",
+        "text": "Qing Dynasty theater showing traditional operas with a restaurant and tea house.",
+        "address": "29 Daminghu Rd, Lixia District"
+      }
+    },
+    {
+      "slug": "wv-jinan-shandong-acrobatics-troupe-theatre",
+      "source": "generated",
+      "title": {
+        "fr": "Shandong Acrobatics Troupe Theatre",
+        "en": "Shandong Acrobatics Troupe Theatre",
+        "zh": "山东省杂技团金奖演艺厅"
+      },
+      "summary": {
+        "fr": "Spectacle à Jinan.",
+        "en": "Home theatre of world class Chinese acrobatic troupe.",
+        "zh": "济南的演出。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6548,
+        "lng": 117.0444
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Shandong Acrobatics Troupe Theatre",
+        "text": "Home theatre of world class Chinese acrobatic troupe.",
+        "address": "71 Wenhua Road, Lixia District"
+      }
+    },
+    {
+      "slug": "wv-jinan-shandong-grand-theatre-opera-hall",
+      "source": "generated",
+      "title": {
+        "fr": "Shandong Grand Theatre Opera Hall",
+        "en": "Shandong Grand Theatre Opera Hall",
+        "zh": "山东省会大剧院歌剧厅"
+      },
+      "summary": {
+        "fr": "Spectacle à Jinan.",
+        "en": "Modern theatre in the new western area of the city near the western railway station.",
+        "zh": "济南的演出。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6691,
+        "lng": 116.9023
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Shandong Grand Theatre Opera Hall",
+        "text": "Modern theatre in the new western area of the city near the western railway station.",
+        "address": "Weihai Road, Huaiyin Qu, 250000"
+      }
+    },
+    {
+      "slug": "wv-jinan-huashan-lake-walking-trail",
+      "source": "generated",
+      "title": {
+        "fr": "Huashan Lake walking trail",
+        "en": "Huashan Lake walking trail",
+        "zh": "华山湖环湖步道"
+      },
+      "summary": {
+        "fr": "Randonnée à Jinan.",
+        "en": "A 9.5-km walking route around Huashan Lake, with views of Hua Hill and the surrounding wetlands.",
+        "zh": "济南的徒步。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.72515,
+        "lng": 117.05233
+      },
+      "category": "hiking",
+      "subCategory": {
+        "fr": "Randonnée",
+        "en": "Hike",
+        "zh": "徒步"
+      },
+      "difficulty": "moderate",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Huashan Lake walking trail",
+        "text": "A 9.5-km walking route around Huashan Lake, with views of Hua Hill and the surrounding wetlands. Suitable for walking, jogging, and sightseeing.",
+        "address": "Huashan Scenic Area, Licheng District",
+        "directions": "Western lakeside path junction, east of Jihua Road and Guanghua Avenue."
+      }
+    },
+    {
+      "slug": "wv-jinan-furong-street",
+      "source": "generated",
+      "title": {
+        "fr": "Furong Street",
+        "en": "Furong Street",
+        "zh": "芙容街"
+      },
+      "summary": {
+        "fr": "Restaurant à Jinan.",
+        "en": "Jinan's famous food street, a long narrow alley with traditional buildings holding scores of restaurants, canteens, bakeries and stalls.",
+        "zh": "济南的餐厅。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6675,
+        "lng": 117.017
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Furong Street",
+        "text": "Jinan's famous food street, a long narrow alley with traditional buildings holding scores of restaurants, canteens, bakeries and stalls. Foods range from traditional dishes and snacks to experimental desserts.",
+        "address": "Lixia District"
+      }
+    },
+    {
+      "slug": "wv-jinan-muslim-quarter",
+      "source": "generated",
+      "title": {
+        "fr": "Muslim Quarter",
+        "en": "Muslim Quarter",
+        "zh": "回民小区"
+      },
+      "summary": {
+        "fr": "Restaurant à Jinan.",
+        "en": "The authentic Muslim Quarter (Huimin Qu) is set among busy alleys in the city block immediately to the West of Baotu Spring.",
+        "zh": "济南的餐厅。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6614,
+        "lng": 117.0066
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Muslim Quarter",
+        "text": "The authentic Muslim Quarter (Huimin Qu) is set among busy alleys in the city block immediately to the West of Baotu Spring. There are many barbecue restaurants where one may eat lamb and drink beer; many have outdoor seating with tiny chairs and tables. There are a couple of mosques and market stalls with fresh fruits, vegetables, cloth and trinkets.",
+        "address": "Yinhuchi Street"
+      }
+    },
+    {
+      "slug": "wv-jinan-daguanyuan",
+      "source": "generated",
+      "title": {
+        "fr": "Daguanyuan",
+        "en": "Daguanyuan",
+        "zh": "大观园"
+      },
+      "summary": {
+        "fr": "Restaurant à Jinan.",
+        "en": "A shopping mall with fast food chains on the street, restaurants serving regional Chinese cuisines within an inner courtyard, and alleys of simple food stalls.",
+        "zh": "济南的餐厅。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6609,
+        "lng": 116.9906
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Daguanyuan",
+        "text": "A shopping mall with fast food chains on the street, restaurants serving regional Chinese cuisines within an inner courtyard, and alleys of simple food stalls.",
+        "address": "34 Xiaowei Er Rd, Shizhong District"
+      }
+    },
+    {
+      "slug": "wv-jinan-liancheng-international-shopping-centre",
+      "source": "generated",
+      "title": {
+        "fr": "Liancheng International Shopping Centre",
+        "en": "Liancheng International Shopping Centre",
+        "zh": "Liancheng International Shopping Centre"
+      },
+      "summary": {
+        "fr": "Restaurant à Jinan.",
+        "en": "Multi-storey shopping centre with a range of restaurants including a second branch of Tales of a Small Town, plus a food hall in the basement.",
+        "zh": "济南的餐厅。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6489,
+        "lng": 116.9751
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Liancheng International Shopping Centre",
+        "text": "Multi-storey shopping centre with a range of restaurants including a second branch of Tales of a Small Town, plus a food hall in the basement.",
+        "address": "Jingshi Rd, Shizhong District"
+      }
+    },
+    {
+      "slug": "wv-jinan-meishi-street",
+      "source": "generated",
+      "title": {
+        "fr": "Meishi Street",
+        "en": "Meishi Street",
+        "zh": "美食街"
+      },
+      "summary": {
+        "fr": "Restaurant à Jinan.",
+        "en": "Food street with restaurants and a snack center.",
+        "zh": "济南的餐厅。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6454,
+        "lng": 116.9981
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Meishi Street",
+        "text": "Food street with restaurants and a snack center.",
+        "address": "34 Jinshiyi Rd, Shizhong District"
+      }
+    },
+    {
+      "slug": "wv-jinan-silver-sky-revolving-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Silver Sky Revolving Restaurant",
+        "en": "Silver Sky Revolving Restaurant",
+        "zh": "Silver Sky Revolving Restaurant"
+      },
+      "summary": {
+        "fr": "Restaurant à Jinan.",
+        "en": "Extravagant restaurant at the top of the Sofitel Jinan Silver Plaza serves both Asian and Western dishes.",
+        "zh": "济南的餐厅。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6596,
+        "lng": 117.0254
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Silver Sky Revolving Restaurant",
+        "text": "Extravagant restaurant at the top of the Sofitel Jinan Silver Plaza serves both Asian and Western dishes.",
+        "address": "66 Luoyuan Avenue, Lixia District",
+        "hours": "11:30-14:30 and 17:30 - 21:30"
+      }
+    },
+    {
+      "slug": "wv-jinan-maan-coffee-ccpark",
+      "source": "generated",
+      "title": {
+        "fr": "Maan Coffee (CCPARK)",
+        "en": "Maan Coffee (CCPARK)",
+        "zh": "满咖啡"
+      },
+      "summary": {
+        "fr": "Café à Jinan.",
+        "en": "First Jinan branch of the trendy national coffee chain situated on the ground floor of the CCPARK shopping center, this Maan Coffee has an attractive interior and serves all types of coffee along with large desserts such as waffles and...",
+        "zh": "济南的咖啡馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6536,
+        "lng": 117.0233
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Maan Coffee (CCPARK)",
+        "text": "First Jinan branch of the trendy national coffee chain situated on the ground floor of the CCPARK shopping center, this Maan Coffee has an attractive interior and serves all types of coffee along with large desserts such as waffles and French toast. Free wifi connections and a late close at midnight.",
+        "address": "CCPARK, 1 Foshan Rd, Lixia District"
+      }
+    },
+    {
+      "slug": "wv-jinan-maan-coffee-greenland-puli-center",
+      "source": "generated",
+      "title": {
+        "fr": "Maan Coffee (Greenland Puli Center)",
+        "en": "Maan Coffee (Greenland Puli Center)",
+        "zh": "满咖啡"
+      },
+      "summary": {
+        "fr": "Café à Jinan.",
+        "en": "The city's second branch of the trendy national chain, this is situated at the bottom of the prominent Greenland Puli Center, Jinan's tallest and most prominent building.",
+        "zh": "济南的咖啡馆。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6628,
+        "lng": 117.0018
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Maan Coffee (Greenland Puli Center)",
+        "text": "The city's second branch of the trendy national chain, this is situated at the bottom of the prominent Greenland Puli Center, Jinan's tallest and most prominent building. Another attractive interior, free wifi and various coffees and desserts make this a pleasant spot for a late night break.",
+        "address": "Greenland Puli Center, 28 Gongqingtuan Road, Shizhong District"
+      }
+    },
+    {
+      "slug": "wv-jinan-old-town-ancient-photograph-house",
+      "source": "generated",
+      "title": {
+        "fr": "Old Town Ancient Photograph House",
+        "en": "Old Town Ancient Photograph House",
+        "zh": "老城故事照相馆"
+      },
+      "summary": {
+        "fr": "Bar à Jinan.",
+        "en": "In the centre of Jinan's Old Town, a short walk from the Daming Lake and Furong Street, this small coffee counter serves iced lattes and other drinks, perfect for exploring the alleys and springs of the Old Town on a hot summer day.",
+        "zh": "济南的酒吧。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.6699,
+        "lng": 117.0184
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "Old Town Ancient Photograph House",
+        "text": "In the centre of Jinan's Old Town, a short walk from the Daming Lake and Furong Street, this small coffee counter serves iced lattes and other drinks, perfect for exploring the alleys and springs of the Old Town on a hot summer day.",
+        "address": "9 Qushuiting Street, Lixia District",
+        "website": "http://weibo.com/oldcitystory"
+      }
+    },
+    {
+      "slug": "wv-jinan-english-corner",
+      "source": "generated",
+      "title": {
+        "fr": "English Corner",
+        "en": "English Corner",
+        "zh": "街角酒店"
+      },
+      "summary": {
+        "fr": "Bar à Jinan.",
+        "en": "Bar serving cold bottle beer near the Sofitel.",
+        "zh": "济南的酒吧。"
+      },
+      "citySlug": "jinan",
+      "district": {
+        "fr": "Jinan",
+        "en": "Jinan",
+        "zh": "济南"
+      },
+      "coordinates": {
+        "lat": 36.65921,
+        "lng": 117.02297
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Jinan",
+        "url": "https://en.wikivoyage.org/wiki/Jinan",
+        "name": "English Corner",
+        "text": "Bar serving cold bottle beer near the Sofitel.",
+        "address": "3 Foshan Street, Lixia District"
+      }
+    }
+  ]
+}

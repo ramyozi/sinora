@@ -6,6 +6,8 @@ import Link from "next/link";
 import {
   AlertTriangle,
   ArrowLeft,
+  BookOpen,
+  ExternalLink,
   Clock,
   Compass,
   Heart,
@@ -68,6 +70,7 @@ export function ActivityDetail({
   const Icon = categoryIcon[activity.category];
   const gradient = groupGradient[meta.group];
   const im = activity.immersion;
+  const v = activity.voyage;
 
   const duration = formatDuration(
     activity.duration.minMinutes,
@@ -133,7 +136,9 @@ export function ActivityDetail({
             <div className="mt-1.5 flex flex-wrap items-center gap-3 text-sm text-white/85">
               <span className="inline-flex items-center gap-1">
                 <MapPin className="size-4" />
-                {activity.district[locale]}, {cityName}
+                {activity.district[locale] === cityName
+                  ? cityName
+                  : `${activity.district[locale]}, ${cityName}`}
               </span>
               {activity.reviewCount > 0 && (
                 <span className="inline-flex items-center gap-1">
@@ -191,6 +196,46 @@ export function ActivityDetail({
           </p>
         )}
       </section>
+
+      {/* Fiche Wikivoyage : texte d'origine (anglais), avec sa source et sa
+          licence CC BY-SA comme l'exige celle-ci. */}
+      {v && (
+        <section className="rounded-card border-border bg-surface border p-5">
+          <h2 className="text-foreground flex items-center gap-2 text-lg font-semibold">
+            <BookOpen className="text-accent size-5" />
+            {d.voyageTitle}
+          </h2>
+          {d.voyageInEnglish && (
+            <p className="text-muted mt-1 text-xs">{d.voyageInEnglish}</p>
+          )}
+          <p
+            lang="en"
+            className="text-foreground mt-3 leading-relaxed text-pretty"
+          >
+            {v.text}
+          </p>
+          <p className="text-muted mt-3 text-xs">
+            {d.voyageCredit}{" "}
+            <a
+              href={v.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-foreground underline"
+            >
+              Wikivoyage
+            </a>
+            ,{" "}
+            <a
+              href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr"
+              target="_blank"
+              rel="noopener noreferrer license"
+              className="hover:text-foreground underline"
+            >
+              CC BY-SA 4.0
+            </a>
+          </p>
+        </section>
+      )}
 
       {/* Pourquoi y aller : section editoriale, absente du tier generated. */}
       {im && im.whyGo.length > 0 && (
@@ -268,7 +313,7 @@ export function ActivityDetail({
               l'origine ouverte de la fiche. */}
           {activity.source === "generated" && (
             <p className="rounded-card border-border bg-surface-muted text-muted border p-3 text-xs">
-              {d.generatedNote}
+              {activity.slug.startsWith("wv-") ? d.voyageNote : d.generatedNote}
             </p>
           )}
         </div>
@@ -278,19 +323,42 @@ export function ActivityDetail({
           <h2 className="text-muted text-sm font-semibold tracking-wide uppercase">
             {d.practical}
           </h2>
-          {activity.openingHours && (
+          {(activity.openingHours || v?.hours) && (
             <Practical icon={Ticket} label={d.openingHours}>
-              {activity.openingHours[locale]}
+              {activity.openingHours?.[locale] ?? (
+                <span lang="en">{v?.hours}</span>
+              )}
             </Practical>
           )}
-          {activity.pricing && (
+          {(activity.pricing || v?.price) && (
             <Practical icon={Wallet} label={d.pricing}>
-              {activity.pricing[locale]}
+              {activity.pricing?.[locale] ?? <span lang="en">{v?.price}</span>}
             </Practical>
           )}
-          {activity.transportTips && (
+          {(activity.transportTips || v?.directions) && (
             <Practical icon={Train} label={d.transport}>
-              {activity.transportTips[locale]}
+              {activity.transportTips?.[locale] ?? (
+                <span lang="en">{v?.directions}</span>
+              )}
+            </Practical>
+          )}
+          {v?.address && (
+            <Practical icon={MapPin} label={d.address}>
+              <span lang="en">{v.address}</span>
+            </Practical>
+          )}
+          {v?.website && (
+            <Practical icon={ExternalLink} label={d.website}>
+              <a
+                href={v.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-foreground break-all underline"
+              >
+                {v.website
+                  .replace(/^https?:\/\/(www\.)?/, "")
+                  .replace(/\/$/, "")}
+              </a>
             </Practical>
           )}
           <Practical icon={Sunrise} label={d.bestTime}>

@@ -1,0 +1,22 @@
+{
+  "enrich": {
+    "gen-id-kah-mosque-3318111": {
+      "page": "Kashgar",
+      "url": "https://en.wikivoyage.org/wiki/Kashgar",
+      "name": "Id Kah Mosque",
+      "text": "First built in 1442, it is distinctive for its yellow walls and Central Asian architecture. As with any place of worship, you should dress modestly, meaning your legs and shoulders should be covered, and women should wear a hijab. You should remove your shoes before entering the carpeted area. On Eid, you can see the local Uyghurs dancing on the square in front of the mosque.",
+      "hours": "Open 08:50-22:00 though closed during prayer times",
+      "price": "¥20"
+    },
+    "gen-afaq-khoja-mausoleum-3318848": {
+      "page": "Kashgar",
+      "url": "https://en.wikivoyage.org/wiki/Kashgar",
+      "name": "Tomb of Apak Hoja",
+      "text": "A massive, elegant building created in 1640 in typical Islamic style. Also a pilgrimage site. It claims to be the resting place of the legendary \"Fragrant Concubine\", although the traditional Uyghur tale of her rebellion against the Qing imperial family is omitted in the tomb's accompanying introduction.",
+      "directions": "from the city centre, Bus number 20 from Renmin Square or taxi",
+      "hours": "08:00-17:30, prayer day is Fri",
+      "price": "¥30"
+    }
+  },
+  "added": []
+}

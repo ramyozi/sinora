@@ -3,6 +3,7 @@ import { shanghaiActivities } from "./dataset/shanghai";
 import { chengduActivities } from "./dataset/chengdu";
 import { xianActivities } from "./dataset/xian";
 import { generatedActivities } from "./generated";
+import { voyageByCity } from "./voyage";
 import { isExcludedGenerated, REPLACED_GENERATED_SLUGS } from "./excluded";
 import { computeEditorialScore } from "./scoring";
 import type { Activity } from "./types";
@@ -78,10 +79,28 @@ export const curatedActivities: Activity[] = [
 // Le pipeline dedoublonne deja le genere contre le curated ; on filtre ici
 // par slug en plus, par securite, le curated gagnant toujours.
 const curatedSlugs = new Set(curatedActivities.map((a) => a.slug));
-export const activities: Activity[] = [
+const baseActivities: Activity[] = [
   ...curatedActivities,
   ...generatedActivities.filter(
     (a) => !curatedSlugs.has(a.slug) && !isExcludedGenerated(a.slug),
+  ),
+];
+
+// Fiches Wikivoyage : elles enrichissent les lieux deja connus et ajoutent
+// les autres (restaurants, bars, sites que les sources ouvertes ratent).
+const voyageEnrich = new Map(
+  Object.values(voyageByCity).flatMap((c) => Object.entries(c.enrich)),
+);
+const baseSlugs = new Set(baseActivities.map((a) => a.slug));
+export const activities: Activity[] = [
+  ...baseActivities.map((a) => {
+    const voyage = voyageEnrich.get(a.slug);
+    return voyage ? { ...a, voyage } : a;
+  }),
+  ...Object.values(voyageByCity).flatMap((c) =>
+    c.added.filter(
+      (a) => !baseSlugs.has(a.slug) && !isExcludedGenerated(a.slug),
+    ),
   ),
 ];
 

@@ -1,0 +1,45 @@
+{
+  "enrich": {
+    "gen-dazhao-temple-1281717": {
+      "page": "Hohhot",
+      "url": "https://en.wikivoyage.org/wiki/Hohhot",
+      "name": "Da Zhao Temple",
+      "text": "The oldest Buddhist monastery in the city constructed in 1579. A 2.5-meter silver statue of Sakyamuni Buddha is among the temples most precious treasures.",
+      "directions": "a lot of buses from almost everywhere go here",
+      "price": "¥30"
+    },
+    "gen-inner-mongolia-museum-3410768": {
+      "page": "Hohhot",
+      "url": "https://en.wikivoyage.org/wiki/Hohhot",
+      "name": "Inner Mongolia Museum",
+      "text": "Exhibitions of the flora and fauna and history of (Inner) Mongolia from the stone age until modern times, as well as on minerals and mining, space exploration, and dinosaurs. Although not all captions are in English there is still a lot of information available and it's not difficult to understand the exhibitions.",
+      "directions": "take bus 3 from Xinhua Square, various other buses from elsewhere in town also go there",
+      "price": "Free",
+      "website": "http://www.nmgbwy.com/"
+    },
+    "gen-zhaojun-tomb-6224632": {
+      "page": "Hohhot",
+      "url": "https://en.wikivoyage.org/wiki/Hohhot",
+      "name": "Zhaojun Museum",
+      "text": "Zhaojun Museum is a cultural attraction dedicated to Wang Zhaojun, a historical figure from the Western Han Dynasty. Her marriage to a Xiongnu leader is remembered as an important event in the history of relations between different communities in northern China. The museum includes exhibitions and outdoor historical areas around the traditional tomb site.Free admission. Closed every Tuesday.",
+      "address": "209 National Highway",
+      "directions": "southern outskirts of Hohhot"
+    },
+    "gen-residence-of-gurun-princess-kejing-1046616": {
+      "page": "Hohhot",
+      "url": "https://en.wikivoyage.org/wiki/Hohhot",
+      "name": "Princess Kejing's Mansion",
+      "text": "A historic residence from the Qing Dynasty. It is associated with Princess Kejing, a daughter of the Kangxi Emperor. The complex includes traditional courtyards, gates and halls. Visitors can learn about Qing Dynasty architecture and the historical connections between the imperial court and Mongolia.",
+      "address": "Xincheng District"
+    },
+    "gen-great-mosque-of-hohhot-1281714": {
+      "page": "Hohhot",
+      "url": "https://en.wikivoyage.org/wiki/Hohhot",
+      "name": "Great Mosque of Hohhot",
+      "text": "The oldest and largest mosque in the city built in 1693 in Chinese style. Architecturally, a beautiful and unique mosque well worth visiting. The well maintained mosque has an active community. Be sure to catch prayer at sunset which looks like it takes place on a movie set. Adjacent to the mosque is a street with Muslim vendors and restaurants.",
+      "address": "No. 28, Tongdao South Road, Huimin District",
+      "directions": "walk north for about 10 minutes from Da Zhao along the main road, it's on the right side"
+    }
+  },
+  "added": []
+}

@@ -5,6 +5,12 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Activités : 1 099 nouveaux lieux tirés de Wikivoyage, le guide de voyage libre, dans 45 villes : restaurants, bars, cafés, musées, temples, parcs et sites que les sources précédentes ne connaissaient pas, comme la tour de la Cloche de Xi'an, la tour de la Perle de l'Orient à Shanghai ou le temple Wuhou de Chengdu. Hong Kong en gagne 125, Pékin 160.
+- Activités : 543 lieux déjà présents reçoivent le mot du guide de terrain, avec horaires, prix, accès, adresse et site web quand Wikivoyage les donne.
+- Page activité : le texte de Wikivoyage est affiché tel quel, en anglais, avec sa source et sa licence (CC BY-SA 4.0). Les enseignes internationales (Pizza Hut, Starbucks...) sont écartées.
+
 ## [1.6.0] - 2027-08-14
 
 ### Modifié

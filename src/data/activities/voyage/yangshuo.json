@@ -1,0 +1,535 @@
+{
+  "enrich": {
+    "gen-moon-hill-4118179": {
+      "page": "Yangshuo",
+      "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+      "name": "Moon Hill",
+      "text": "Another popular scenic spot south of town. The main attraction is a hill with a huge hole in the shape of a moon. The hills here can be climbed for spectacular vistas from the top. There is a ¥15 entry fee. (There is also another dirt trail to the right of the entrance; follow it left, hop over the barbed wire and follow the stone steps up to reach the main path for free.) It is not an incredibly long trek to the top but the gradient and strange angle of the steps can do something strange to your legs on the way down. The Moon Hill Cafe at the base of the hill sells fairly mediocre food at ridiculously high prices, and you may need something after the trek up and down. Alternatively there are a few other places to choose from in nearby Moon Hill Village, and plenty of hawkers selling cool drinks. If it is a slow day, don't be surprised if a hawker follows you up the mountain to make a sale when you are thirsty. The hawkers are mostly harmless old farm women, but they are aggressive. ¥5 is a fair price for two bottles of cold water. They will try to sell it for triple that price. On the road back to Yangshuo, not far from Moon Hill, is the 'Big Banyan Tree' scenic area. A ¥20 entry fee gets you into this popular park by the Yulong river, featuring a 1,400-year-old banyan tree. Be sure to use the official entrance (ticket offices at the front), as hawkers will attempt to lure you into an alternative entrance that is lined with dozens of souvenir stalls.",
+      "directions": "take a Gaotian minibus Yangshuo bus terminal; if you plan to cycle, Moon Hill is about 8 km south of Yangshuo on the road to Wuzhou",
+      "hours": "Temporarily closed as of May 2025"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-yangshuo-yangdi-xingping-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "Yangdi-Xingping scenic area",
+        "en": "Yangdi-Xingping scenic area",
+        "zh": "杨堤风光"
+      },
+      "summary": {
+        "fr": "Site à voir à Yangshuo.",
+        "en": "This stretch along the Li River is probably the most renowned and popular.",
+        "zh": "阳朔的景点。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 25.000559,
+        "lng": 110.455306
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Yangdi-Xingping scenic area",
+        "text": "This stretch along the Li River is probably the most renowned and popular. The traditional bamboo rafts along this stretch have been replaced by rafts made of plastic pipe with two stroke motors. The \"raft experience\" is now a boom industry and hundreds of these small rafts cruise this route when the big tour boats have passed. The rafts are safe and the better operators provide life jackets. There is also a 24 km (5 to 6 hours) track for easy hiking along the Li river.",
+        "directions": "catch a direct river cruise from Yangshuo or get to Yangdi (90 min, ¥8) and Xingping (45 min, ¥5.5) by minibus from Yangshuo bus terminal, or cycle out there and then take boats or rafts to reach the scenic area"
+      }
+    },
+    {
+      "slug": "wv-yangshuo-yulong-river-valley",
+      "source": "generated",
+      "title": {
+        "fr": "Yulong River valley",
+        "en": "Yulong River valley",
+        "zh": "遇龙河谷"
+      },
+      "summary": {
+        "fr": "Site naturel à Yangshuo.",
+        "en": "The pretty valley is said to rival the Yangdi-Xingping stretch in terms of beauty.",
+        "zh": "阳朔的自然景观。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.777685,
+        "lng": 110.429965
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Yulong River valley",
+        "text": "The pretty valley is said to rival the Yangdi-Xingping stretch in terms of beauty. Besides rafting down the river on bamboo rafts, another popular way of seeing the valley is by cycling along riverside tracks. The journey will bring you through many farming villages and past several stone bridges across the river such as the Yulong Qiao and Fuli Qiao. Be warned though that the track is complicated and it is easy to get lost; using a local guide will ensure you stay on track.",
+        "directions": "turn west into a small road from the main Yangshuo bypass road just south of the Sinopec petrol station at the junction of Pantao Rd (there are road signs in Chinese). Or, use the road to Jinbao from Baisha town 9 km north of Yangshuo on the main road to Guilin. Minibuses from Yangshuo bus terminal to Jinbao go near Yulong village. The cycling track runs beside the river and you can access it through many alleys connected from the road."
+      }
+    },
+    {
+      "slug": "wv-yangshuo-assembling-dragon-cave",
+      "source": "generated",
+      "title": {
+        "fr": "Assembling Dragon Cave",
+        "en": "Assembling Dragon Cave",
+        "zh": "聚龙潭"
+      },
+      "summary": {
+        "fr": "Site naturel à Yangshuo.",
+        "en": "The Karst cave was so named because the grotesque peaks outside the cave look like dragons among the clouds.",
+        "zh": "阳朔的自然景观。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.728099,
+        "lng": 110.47835
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Assembling Dragon Cave",
+        "text": "The Karst cave was so named because the grotesque peaks outside the cave look like dragons among the clouds. Inside the Assembling Dragon Cave are beautiful sculptures of nature in the form of varied formations of stalactites and stalagmites. These formations are lit by colorful neon lights, together with sweet music in the background, making one feels like he/she is in the fairyland! The Magical Stone Palace is next to the exit of the Assembling Dragon Cave. The Magical Stone Palace is a big exhibition hall selling many kinds of stones to tourists.",
+        "directions": "6 km south of Yangshuo. It is in between the Big Banyan Tree and the Moon Hill"
+      }
+    },
+    {
+      "slug": "wv-yangshuo-yangshuo-park",
+      "source": "generated",
+      "title": {
+        "fr": "Yangshuo Park",
+        "en": "Yangshuo Park",
+        "zh": "阳朔公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Yangshuo.",
+        "en": "A great place to observe the locals playing cards, a national pastime so it would seem.",
+        "zh": "阳朔的公园。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.779322,
+        "lng": 110.485392
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Yangshuo Park",
+        "text": "A great place to observe the locals playing cards, a national pastime so it would seem. You’ll also see groups of women sitting around talking whilst doing their knitting, some even walk along the street whilst knitting and chatting.",
+        "address": "36 Diecui Road (叠翠路36号)",
+        "directions": "bus nos. 803, 805 and 806",
+        "hours": "Open all day",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-yangshuo-impression-liu-sanjie-theater",
+      "source": "generated",
+      "title": {
+        "fr": "Impression Liu Sanjie Theater",
+        "en": "Impression Liu Sanjie Theater",
+        "zh": "刘三姐水上公园"
+      },
+      "summary": {
+        "fr": "Spectacle à Yangshuo.",
+        "en": "Every evening from 8 to 9:10pm a live performance is held where the surrounding karst mountains are part of the show.",
+        "zh": "阳朔的演出。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.76921,
+        "lng": 110.502464
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Impression Liu Sanjie Theater",
+        "text": "Every evening from 8 to 9:10pm a live performance is held where the surrounding karst mountains are part of the show."
+      }
+    },
+    {
+      "slug": "wv-yangshuo-insight-adventures",
+      "source": "generated",
+      "title": {
+        "fr": "Insight Adventures",
+        "en": "Insight Adventures",
+        "zh": "芙蓉路12号"
+      },
+      "summary": {
+        "fr": "À faire à Yangshuo.",
+        "en": "Insight Adventures are the largest operator in Yangshuo and offer climbing and many other activities such as kayaking, caving, biking and abseiling.",
+        "zh": "阳朔的体验。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.7817,
+        "lng": 110.4903
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Insight Adventures",
+        "text": "Insight Adventures are the largest operator in Yangshuo and offer climbing and many other activities such as kayaking, caving, biking and abseiling. They are the most expensive outfit in town and offer a large staff of foreign and Chinese guides.",
+        "address": "Xian Qian Jie (off West Street)",
+        "website": "http://www.insight-adventures.com"
+      }
+    },
+    {
+      "slug": "wv-yangshuo-kelly-s-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Kelly's Cafe",
+        "en": "Kelly's Cafe",
+        "zh": "Kelly's Cafe"
+      },
+      "summary": {
+        "fr": "Café à Yangshuo.",
+        "en": "Great service and food, cheap beer. Foreigners living in Yangshuo often hang out here.",
+        "zh": "阳朔的咖啡馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.77885,
+        "lng": 110.49011
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Kelly's Cafe",
+        "text": "Great service and food, cheap beer. Foreigners living in Yangshuo often hang out here. Also offers free wireless Internet. The Kelly's Cafe on Guiha street is better than the one on the side street. They both have great milk shakes but their veggie burgers are not the best in town as claimed. Also, a nice view and an ample breakfast.",
+        "address": "Guihua Lu"
+      }
+    },
+    {
+      "slug": "wv-yangshuo-cafe-le-votre",
+      "source": "generated",
+      "title": {
+        "fr": "Cafe le Votre",
+        "en": "Cafe le Votre",
+        "zh": "Cafe le Votre"
+      },
+      "summary": {
+        "fr": "Café à Yangshuo.",
+        "en": "Set back from the street with a courtyard in front, is a brew pub with its own beer.",
+        "zh": "阳朔的咖啡馆。"
+      },
+      "citySlug": "yangshuo",
+      "district": {
+        "fr": "Yangshuo",
+        "en": "Yangshuo",
+        "zh": "阳朔"
+      },
+      "coordinates": {
+        "lat": 24.78,
+        "lng": 110.491
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Yangshuo",
+        "url": "https://en.wikivoyage.org/wiki/Yangshuo",
+        "name": "Cafe le Votre",
+        "text": "Set back from the street with a courtyard in front, is a brew pub with its own beer. They have two brews, a wheat beer and a dark beer, both are rare finds in China. They also have French and Chinese food; quality is good and prices relatively high. Their courtyard is a great place for people-watching, but unfortunately it is also convenient for touts to find you.",
+        "address": "West Street"
+      }
+    }
+  ]
+}

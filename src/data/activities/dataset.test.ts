@@ -70,7 +70,14 @@ describe("qualite du catalogue", () => {
   });
 
   it("ecrit les titres chinois en caracteres chinois", () => {
-    const latin = all.filter((a) => !/[\u4e00-\u9fff]/.test(a.title.zh));
+    // Exception : enseigne de bar ou de restaurant tirée de Wikivoyage, dont
+    // le nom latin est celui affiché sur place.
+    const signs = new Set(["food", "cafe", "nightlife", "tea-house"]);
+    const latin = all.filter(
+      (a) =>
+        !/[\u4e00-\u9fff]/.test(a.title.zh) &&
+        !(a.slug.startsWith("wv-") && signs.has(a.category)),
+    );
     expect(latin.map((a) => a.slug)).toEqual([]);
   });
 

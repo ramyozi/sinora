@@ -1,0 +1,982 @@
+{
+  "enrich": {
+    "gen-luoyang-longmen-museum-0239577": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Longmen Grottoes",
+      "text": "One of the finest Buddhist rock sculptural sites in China and a UNESCO World Heritage Site.",
+      "address": "12 kilometers south of Luoyang",
+      "directions": "Take Bus No. 81 from Luoyang Railway Station or Metro Line 2 to Longmen Station",
+      "hours": "0800-21:00",
+      "price": "¥120",
+      "website": "http:// https://www.lmsk.cn/"
+    },
+    "gen-white-horse-temple-8861022": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Baima Temple",
+      "text": "A must-visit in Luoyang, White Horse Temple is revered as China’s first officially sanctioned Buddhist temple and one of the oldest in the world, dating back nearly 2,000 years. Though it has been rebuilt multiple times, it retains its historical and spiritual significance, drawing numerous domestic tourists. The temple complex also includes an international section with temples donated by Thailand, Burma, and India. The Thai Temple features a Thai marble vihara and a replica of the Chinnarat Buddha statue. The India Buddha Hall, inspired by the Sanchi Stupa and constructed with Indian marble and granite, was opened in 2008 after being proposed during Indian Prime Minister Vajpayee's visit to the temple in 2003. The Burmese-style Buddha Hall, inspired by Yangon’s Shwedagon Pagoda, was completed in 2014 with gates and walls modeled after the Mandalay Palace.",
+      "address": "6 Luobai Road, Luolong District (洛龙区洛白路6号)",
+      "directions": "12 km east of the city centre; take bus no. 56, 58, 87 or 801",
+      "hours": "07:40-18:00",
+      "price": "Tickets are normally ¥35, but cost ¥50 on public holidays"
+    },
+    "gen-dingding-gate-0948766": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Dingding Gate Ruins Museum",
+      "text": "Built during the Sui and Tang dynasties when Luoyang was the capital of the Chinese empire, the Dingding Gate was the city's main gate up until the Song Dynasty when it was gradually abandoned. The ruins are housed inside a building complex that is designed to resemble what the gate may have looked like during its heyday.",
+      "address": "Gucheng Road, Luolong District (洛龙区古城路)",
+      "directions": "400 m west of the intersection of Gucheng Road and Longmen Avenue; take bus no. 3 or 55",
+      "hours": "Tue-Sun 09:00-17:00, no entry after 16:30, closed on Mondays",
+      "price": "¥30",
+      "website": "https://weibo.com/u/5508833692?is_all=1"
+    },
+    "gen-guanlin-9292975": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Guanlin Temple",
+      "text": "Commemorates Guan Yu, great warrior of the Kingdom of Shu and main character from, \"The Romance of the Three Kingdoms\". The temple is built over the mausoleum which houses the general god's head, and contains several halls dedicated to the deified man. The side halls are all under construction.",
+      "address": "2 Guanlin South Road, Luolong District (洛龙区关林南路2号)",
+      "directions": "bus 81 from the train station stops near here (at the intersection of Longmen Ave and Guanlin Rd) and then continues on to the Longmen Grottoes; there is also a bus stop just outside the temple, which is served by bus nos. 15, 39, 55, 58, 69, 71, 167 and 603",
+      "hours": "08:00-18:30",
+      "price": "¥40",
+      "website": "https://weibo.com/lyguanlin?is_all=1"
+    },
+    "gen-luoyang-museum-3431632": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Luoyang Museum",
+      "text": "The museum houses historical relics from Luoyang’s era as the capital of thirteen dynasties and serves as an important site for understanding the city’s cultural history.Very well done museum featuring an extensive collection of ancient Zhou Dynasty bronzes as well as Han and Tang Dynasty porcelains, nearly all of which were made and found in the area, giving a sense of the former grandeur of the ancient capital. The museum is sparkling and features broad, uncrowded exhibit rooms and efficient air conditioning, making it a good way to beat the summer heat after the Longmen Caves. Even those with only a passing interest in porcelain will be satisfied.",
+      "address": "Nietai Road",
+      "directions": "Take Bus No. 77 or Metro Line 2 to Wenbo Park Station",
+      "hours": "09:00-17:00, no entry after 16:30, closed on Mondays",
+      "price": "Free",
+      "website": "http://www.lymuseum.com/"
+    },
+    "gen-luoyang-museum-of-ancient-tombs-8689464": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Luoyang Ancient Tombs Museum",
+      "text": "The world's first museum dedicated to ancient tombs. It features restored tomb chambers from different dynasties where visitors can enter the underground palaces. It offers a unique and immersive way to learn about ancient Chinese burial customs and art.",
+      "address": "Airport Road, Laocheng District",
+      "directions": "Take bus to Airport Road Station, or take a taxi about 20 minutes from Luoyang Railway Station",
+      "hours": "09:00-17:00 (last entry 16:00, closed on Mondays)",
+      "price": "Free (passport and advance reservation required)"
+    },
+    "gen-temple-of-zhougong-7934983": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Duke of Zhou Temple Museum",
+      "text": "A memorial temple dedicated to the Duke of Zhou, a famous statesmen and aristocrat who acted as the regent of the Zhou Dynasty from 1042 BC to 1035 BC. The temple was commissioned in 618 AD by the Sui Dynasty general Wang Shichong and rebuilt during the Ming Dynasty.",
+      "address": "21 Dingding South Road, Laocheng District (老城区定鼎南路21号)",
+      "directions": "about 100 meters north of the intersection of Dingding South Road and Kaixuan Road; take bus no. 33, 52, 53, 55, 61, 65, 76, 81, 93, 206, 501, 505 North, 888, 889 or 909",
+      "hours": "Tue-Sun 09:00-17:00, closed on Mondays",
+      "price": "Free",
+      "website": "http://www.lyzgm.com/"
+    },
+    "gen-wangcheng-of-eastern-zhou-dynasty-5895285": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Museum of Luoyang Eastern Zhou Royal Horse and Chariot Pits",
+      "text": "A small archaeological museum on the site of a Zhou Dynasty king's tomb. As the museum's name indicates, the most notable feature of the tomb is the horse and chariot pits. Most striking of all is Pit No. 5, which contains the actual chariot ridden by the king and includes the remains of the six horses that pulled the chariot.",
+      "address": "226 Zhongzhou Middle Road, Xigong District (西工区中州中路226号)",
+      "directions": "take one of the following buses to Wangcheng Square (王城广场): bus nos. 1, 2, 4, 5, 40, 48, 50, 52, 56, 62, 77, 78, 81, 98, 103, 201, 206, 503, 807 or D1",
+      "hours": "09:00-18:00",
+      "price": "¥30"
+    },
+    "gen-erlitou-site-museum-of-the-xia-capital-5874740": {
+      "page": "Luoyang",
+      "url": "https://en.wikivoyage.org/wiki/Luoyang",
+      "name": "Erlitou Xia Capital Site Museum",
+      "text": "The ancient bronze age city of Erlitou is claimed by some archaeologists and historians to have been the capital of the Xia Dynasty, China's legendary first dynasty. Around 2000 artefacts from the site are displayed in this museum, which opened in October 2019.",
+      "address": "Gucheng Expressway, Yanshi (偃师市古城快速路)",
+      "directions": "Take bus no. 210 from Luoyang Longmen Station and get off at the final stop",
+      "hours": "09:00-17:00, no entry after 16:30, closed on Mondays",
+      "price": "Free",
+      "website": "https://www.eltxdmuseum.com/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-luoyang-china-national-flower-garden",
+      "source": "generated",
+      "title": {
+        "fr": "China National Flower Garden",
+        "en": "China National Flower Garden",
+        "zh": "中国国花园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Luoyang.",
+        "en": "China National Flower Garden (中国国花园) is a large botanical and cultural garden on the southern bank of the Luo River in Luoyang.",
+        "zh": "洛阳的公园。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.656435,
+        "lng": 112.451959
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "China National Flower Garden",
+        "text": "China National Flower Garden (中国国花园) is a large botanical and cultural garden on the southern bank of the Luo River in Luoyang. Established in 2001, the garden is dedicated primarily to the cultivation and display of tree peonies, the flower closely associated with the city. Its landscaped grounds combine flower gardens, lakes, pavilions and walking paths, with design elements inspired by the history and garden culture of the Sui and Tang dynasties. The garden is particularly popular during the annual Luoyang Peony Culture Festival. Peonies generally bloom from April to early May, although the best viewing period varies with the weather and individual varieties. The collection includes many peony varieties in different colours. Visitors can stroll through the themed garden areas, enjoy seasonal flower displays and learn about Luoyang's peony culture. The grounds also contain the Luoyang Jinshi Writing Museum (洛阳金石文字博物馆), which displays historical inscriptions and related objects.",
+        "address": "No. 2 Longmen Avenue, Luolong District",
+        "directions": "The garden is located on the south bank of the Luo River, near Luoyang Bridge South. Visitors can take a local bus to the China National Flower Garden stop near the east entrance, or to Mudan Bridge South near the west entrance. Taxis and ride-hailing services are also available. Search for \"中国国花园\" in a Chinese map app to find the appropriate entrance.",
+        "hours": "07:00-19:00"
+      }
+    },
+    {
+      "slug": "wv-luoyang-lijingmen-gate",
+      "source": "generated",
+      "title": {
+        "fr": "Lijingmen Gate",
+        "en": "Lijingmen Gate",
+        "zh": "丽景门"
+      },
+      "summary": {
+        "fr": "Site à voir à Luoyang.",
+        "en": "The grand reconstructed western gate of Luoyang's ancient city, complete with a moat, barbican, and upper-level temples.",
+        "zh": "洛阳的景点。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.68224,
+        "lng": 112.465315
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lijingmen_Gate_in_2026_-_2.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Lijingmen_Gate_in_2026_-_2.jpg",
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Lijingmen Gate",
+        "text": "The grand reconstructed western gate of Luoyang's ancient city, complete with a moat, barbican, and upper-level temples. Climbing the battlements offers elevated views over the old town rooftops, and the gate arch leads directly into the historic pedestrian market streets.",
+        "address": "Intersection of Jinye Rd and West St, Laocheng District",
+        "directions": "Metro Line 1 to Lijingmen Station (Exit A), then walk 5 min south",
+        "hours": "08:30-22:00 (gate tower); street level open 24/7",
+        "price": "Free at street level; ~¥45 to climb the ramparts and tower"
+      }
+    },
+    {
+      "slug": "wv-luoyang-luoyi-ancient-city",
+      "source": "generated",
+      "title": {
+        "fr": "Luoyi Ancient City",
+        "en": "Luoyi Ancient City",
+        "zh": "洛邑古城"
+      },
+      "summary": {
+        "fr": "Site à voir à Luoyang.",
+        "en": "A cultural tourism area built in the style of an ancient Chinese city.",
+        "zh": "洛阳的景点。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.682,
+        "lng": 112.479
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20230124_Luoyi_Ancient_City_05.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:20230124_Luoyi_Ancient_City_05.jpg",
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Luoyi Ancient City",
+        "text": "A cultural tourism area built in the style of an ancient Chinese city. It is known for its Tang Dynasty-style architecture, night views, and popularity as a Hanfu (traditional Chinese clothing) experience destination. The area includes the Wenfeng Pagoda and the site of the ancient Jin-Yuan city wall.",
+        "address": "North side of Jiudu East Road and Liulin Street, Laocheng District",
+        "directions": "Luoyigucheng metro station",
+        "hours": "09:00-22:30",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-luoyang-eighth-route-army-luoyang-office-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Eighth Route Army Luoyang Office Museum",
+        "en": "Eighth Route Army Luoyang Office Museum",
+        "zh": "八路军驻洛办事处纪念馆"
+      },
+      "summary": {
+        "fr": "Musée à Luoyang.",
+        "en": "The museum is inside a traditional Chinese mansion built in 1831 that was originally the home of a wealthy merchant.",
+        "zh": "洛阳的博物馆。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.67788116353488,
+        "lng": 112.4751222718965
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Eighth Route Army Luoyang Office Museum",
+        "text": "The museum is inside a traditional Chinese mansion built in 1831 that was originally the home of a wealthy merchant. Between 1938 and 1942, the mansion served as the Luoyang office of the Eighth Route Army, a Communist controlled group army that was created from the Red Army when the Communists and the Nationalists formed the Second United Front against Japan.",
+        "address": "222 Jiudu East Road, Laocheng District (老城区九都东路222号)",
+        "directions": "bus nos. 7, 16, 17, 23, 57, 74, 206, and 980",
+        "hours": "Tue-Sun 09:00-17:00, closed on Mondays",
+        "price": "Free",
+        "website": "http://wwj.ly.gov.cn/luobaban/"
+      }
+    },
+    {
+      "slug": "wv-luoyang-luoyang-go-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Luoyang Go Museum",
+        "en": "Luoyang Go Museum",
+        "zh": "洛阳围棋博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Luoyang.",
+        "en": "A private museum about go (围棋 wéiqí), a classic Chinese board game. The museum is owned by a devoted player who also runs a company which produces go equipment.",
+        "zh": "洛阳的博物馆。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.71013,
+        "lng": 112.421268
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Luoyang Go Museum",
+        "text": "A private museum about go (围棋 wéiqí), a classic Chinese board game. The museum is owned by a devoted player who also runs a company which produces go equipment.",
+        "address": "12 Airport Road, Laocheng District (老城区机场路12号)",
+        "directions": "on the east side of Luoyang Peony Garden; take bus no. 5, 16, 37, 46, 51, 66 or 91 and get off at the Guohua Road Public Bus Parking Lot (国花路公交停车场); the museum is about 500 meters north of the bus stop",
+        "hours": "09:00-11:30, 14:30-16:30, closed on Mondays",
+        "price": "Free",
+        "website": "https://www.weibo.com/u/2993220493"
+      }
+    },
+    {
+      "slug": "wv-luoyang-shangqing-temple-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Shangqing Temple Forest Park",
+        "en": "Shangqing Temple Forest Park",
+        "zh": "上清宫森林公园"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Luoyang.",
+        "en": "The centerpiece of the park is the Shangqing Temple, a Taoist Temple that was founded in the Tang Dynasty.",
+        "zh": "洛阳的宗教场所。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.7057,
+        "lng": 112.4526
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Shangqing Temple Forest Park",
+        "text": "The centerpiece of the park is the Shangqing Temple, a Taoist Temple that was founded in the Tang Dynasty. The temple has been rebuilt and renovated many times, partly due to damage caused by numerous disasters such as an earthquake in the 16th century and a Japanese bombing raid in World War II.",
+        "address": "National Highway 310, Laocheng District (老城区310国道)",
+        "directions": "take bus no. 47 to Shijiagou (史家沟), bus no. 995 or 997 to Shijiagou North (史家沟北) or bus no. 32, 47 or 301 to Weizi Road & JIngqi Road Intersection East (魏紫路经七路口东)",
+        "hours": "08:00-17:00 (temple)",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-luoyang-sui-and-tang-dynasties-grand-canal-culture-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Sui and Tang Dynasties Grand Canal Culture Museum",
+        "en": "Sui and Tang Dynasties Grand Canal Culture Museum",
+        "zh": "隋唐大运河文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Luoyang.",
+        "en": "When most people think of the Grand Canal of China, they usually think of the Beijing-Hangzhou canal.",
+        "zh": "洛阳的博物馆。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.674726,
+        "lng": 112.488142
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Sui and Tang Dynasties Grand Canal Culture Museum",
+        "text": "When most people think of the Grand Canal of China, they usually think of the Beijing-Hangzhou canal. In fact, during the Sui and Tang dynasties, the Grand Canal ran all the way to Luoyang. It was only during the Yuan Dynasty, after the capital was moved to Beijing, that Luoyang was cut from the route. This museum displays artifacts from the time when Luoyang was the northern terminus of the canal. The main highlight is two sunken ships that were discovered in 2013. Visitors are required to make a booking on the museum’s WeChat account before visiting the museum, though this requirement is waived if you happen to be over 60 years old. You must also show your ID card or passport before being allowed to enter and the information on your ID card or passport must be consistent with the information you provided when making the booking.",
+        "address": "Intersection of Binhe North Road and Xinyi Street, Laocheng District (老城区滨河北路与新伊大街交叉口)",
+        "directions": "about 2km south of Jiamaying Station on Metro Line 1; you can also get here via bus no. 79 or 106",
+        "hours": "09:00-17:00, closed on Mon - except when Mon falls on a public holiday",
+        "price": "Free",
+        "website": "https://www.stdyhwhbwg.com"
+      }
+    },
+    {
+      "slug": "wv-luoyang-wangcheng-park",
+      "source": "generated",
+      "title": {
+        "fr": "Wangcheng Park",
+        "en": "Wangcheng Park",
+        "zh": "王城公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Luoyang.",
+        "en": "One site of the Luoyang Peony Festival in April, something not to be missed.",
+        "zh": "洛阳的公园。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.6674,
+        "lng": 112.4144
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Wangcheng Park",
+        "text": "One site of the Luoyang Peony Festival in April, something not to be missed.",
+        "address": "312 Zhongzhou Middle Road, Xigong District (西工区中州中路312号)",
+        "directions": "there is a bus stop of the same name near the south gate, which is served by bus nos 9, 10, 11, 15, 19, 23, 32, 40, 50, 59, 99, 101, 101a, 102 and 103; to get to the north gate, take bus no. 78",
+        "hours": "07:00-19:00, no entry after 18:00",
+        "price": "Entry to the main area of the park is normally free except during the Peony Festival when there is a charge of ¥30. Entry to the zoo is ¥15",
+        "website": "http://www.lywch.cn/"
+      }
+    },
+    {
+      "slug": "wv-luoyang-yingtian-gate",
+      "source": "generated",
+      "title": {
+        "fr": "Yingtian Gate",
+        "en": "Yingtian Gate",
+        "zh": "应天门"
+      },
+      "summary": {
+        "fr": "Site à voir à Luoyang.",
+        "en": "A stunning historical reconstruction of the grand south gate of Luoyang City from the Sui and Tang Dynasties, restored in 2016.",
+        "zh": "洛阳的景点。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.6771,
+        "lng": 112.4547
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20231119_Yingtian_Gate_04.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:20231119_Yingtian_Gate_04.jpg",
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Yingtian Gate",
+        "text": "A stunning historical reconstruction of the grand south gate of Luoyang City from the Sui and Tang Dynasties, restored in 2016. The gate is particularly impressive at night, illuminated by golden lights, creating a lively atmosphere with many cosplayers and visitors exploring the area."
+      }
+    },
+    {
+      "slug": "wv-luoyang-du-fu-s-tomb",
+      "source": "generated",
+      "title": {
+        "fr": "Du Fu's Tomb",
+        "en": "Du Fu's Tomb",
+        "zh": "杜甫墓"
+      },
+      "summary": {
+        "fr": "Site à voir à Luoyang.",
+        "en": "This is allegedly the tomb of Du Fu (712-770 AD), a great poet of the Tang Dynasty who wrote more than 3000 poems during his lifetime.",
+        "zh": "洛阳的景点。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.7335,
+        "lng": 112.7399
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Du Fu's Tomb",
+        "text": "This is allegedly the tomb of Du Fu (712-770 AD), a great poet of the Tang Dynasty who wrote more than 3000 poems during his lifetime. According to some historical records, Du Fu was originally buried in Hunan Province but about 40 years later, his grandson Du Siye reburied his coffin at this location, so that he could lay beside the graves of his ancestors. Whether Du Fu is actually buried here, however, is a mystery. There are in fact no less than eight tombs in China that all claim to be Du Fu's Tomb.",
+        "address": "Yanshi (偃师市)",
+        "directions": "about 23 km east of central Luoyang, take bus no. 801 from Luoyang Bus Station and get off at Dulou (杜楼); the tomb is about 600 m north of the bus stop",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-luoyang-yuan-mausoleum",
+      "source": "generated",
+      "title": {
+        "fr": "Yuan Mausoleum",
+        "en": "Yuan Mausoleum",
+        "zh": "汉原陵"
+      },
+      "summary": {
+        "fr": "Site à voir à Luoyang.",
+        "en": "Located outside the city limits, this is the tomb of Emperor Guangwu, the first emperor of the Eastern Han Dynasty, who restored the Han Dynasty in AD 25 after it had been deposed by court official Wang Mang in AD 9.",
+        "zh": "洛阳的景点。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.843495,
+        "lng": 112.589168
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Yuan Mausoleum",
+        "text": "Located outside the city limits, this is the tomb of Emperor Guangwu, the first emperor of the Eastern Han Dynasty, who restored the Han Dynasty in AD 25 after it had been deposed by court official Wang Mang in AD 9.",
+        "address": "Baihe Town, Mengjin County (孟津县白鹤镇)",
+        "directions": "Get a bus to the Mengjin County Bus Station (for example bus nos. 301 or 302 from Luoyang Bus Station), then transfer to bus no. 315 and get off at Goukou (沟口); the tomb is about 2 km north of the bus stop",
+        "hours": "08:00-19:30",
+        "price": "¥30"
+      }
+    },
+    {
+      "slug": "wv-luoyang-lijingmen-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "Lijingmen Scenic Area",
+        "en": "Lijingmen Scenic Area",
+        "zh": "丽景门景区"
+      },
+      "summary": {
+        "fr": "À faire à Luoyang.",
+        "en": "Stroll along West Street from Lijingmeng Gate to the Luoyi Ancient City.",
+        "zh": "洛阳的体验。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.682328,
+        "lng": 112.466772
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_Lijingmen_Gate_towards_West_Street_in_2026.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:View_from_Lijingmen_Gate_towards_West_Street_in_2026.jpg",
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Lijingmen Scenic Area",
+        "text": "Stroll along West Street from Lijingmeng Gate to the Luoyi Ancient City. Plenty of bustling restaurants and lively atmosphere. Beautiful especially at night."
+      }
+    },
+    {
+      "slug": "wv-luoyang-xiao-jie-tian-fu",
+      "source": "generated",
+      "title": {
+        "fr": "Xiao Jie Tian Fu",
+        "en": "Xiao Jie Tian Fu",
+        "zh": "小街天府"
+      },
+      "summary": {
+        "fr": "Restaurant à Luoyang.",
+        "en": "This \"late-night eatery,\" frequented by locals in Luoyang, is a 24-hour food stall offering a wide variety of affordable snacks.",
+        "zh": "洛阳的餐厅。"
+      },
+      "citySlug": "luoyang",
+      "district": {
+        "fr": "Luoyang",
+        "en": "Luoyang",
+        "zh": "洛阳"
+      },
+      "coordinates": {
+        "lat": 34.672,
+        "lng": 112.4463
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Luoyang",
+        "url": "https://en.wikivoyage.org/wiki/Luoyang",
+        "name": "Xiao Jie Tian Fu",
+        "text": "This \"late-night eatery,\" frequented by locals in Luoyang, is a 24-hour food stall offering a wide variety of affordable snacks. From dan dan noodles to specialty hot pot tripe, the selection is extensive, making it perfect for tourists who want to try a variety of Luoyang delicacies in one go.",
+        "address": "80 meters east of the intersection of Xigong Street and Renmin East Road, Xigong District",
+        "hours": "24h",
+        "price": "¥34"
+      }
+    }
+  ]
+}

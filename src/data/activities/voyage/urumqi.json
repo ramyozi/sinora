@@ -1,0 +1,381 @@
+{
+  "enrich": {
+    "gen-xinjiang-international-grand-bazaar-6303157": {
+      "page": "Urumqi",
+      "url": "https://en.wikivoyage.org/wiki/Urumqi",
+      "name": "Grand Bazaar",
+      "text": "The Xinjiang International Grand Bazaar was once a traditional Islamic market area but has been redeveloped for mass tourism and is now Urumqi's local tourist trap along the lines of the kitschy \"ancient/old cities\" you find in the rest of China. Expect thick crowds of Han Chinese from Inner China, dawdling tour groups, aggressive hawkers, and inflated prices. That said, the architecture, though rebuilt, is worth a look. If you come just as it is getting dark you might see tight rope walkers performing with the minarets in the background. If you are after something more authentic, try the side streets around the bazaar and about the surrounding Erdaoqiao neighborhood. Nearby Donghuan Market (东环大市场/East Ring Great Market), though half-abandoned, has far better prices for spices, etc.",
+      "address": "8 Jiefang Road, Tianshan District (天山区解放南路8号)",
+      "directions": "the nearest bus stops are Heping Road South (和平南路) on the east side and Erdaoqiao (二道桥) on the west side"
+    },
+    "gen-hong-shan-park-4950536": {
+      "page": "Urumqi",
+      "url": "https://en.wikivoyage.org/wiki/Urumqi",
+      "name": "Red Mountain Park",
+      "text": "This pleasant park has, among other things, a Ferris wheel, a Buddhist temple and great views over the city. The park has a free entrance but you have to pay for some of the attractions.",
+      "address": "40 Bei Yi Lane, Hongshan Road, Shuimogou District (水磨沟区红山路北一巷40号)",
+      "directions": "Bus routes 7, 14, 17, 52, 68, 157, 301, 311, 537, 907, 910, 917, brt1, brt2, brt4, and brt71",
+      "hours": "April to October: 07:00-23:00; November to March: 08:30-21:00",
+      "price": "Free"
+    },
+    "gen-monument-to-the-martyrs-of-people-of-all-ethnic--9165960": {
+      "page": "Urumqi",
+      "url": "https://en.wikivoyage.org/wiki/Urumqi",
+      "name": "People's Park",
+      "text": "A wonderful place for people watching. Busy at all times of day but particularly in the early mornings and evenings, with people making music, singing, dancing, playing games, exercising, doing tai chi, practicing calligraphy, in fact pretty much any recreational activity. Not to be confused with People's Park in Midong District.",
+      "address": "3 Youhao Road South, Shayibake District (沙依巴克区友好南路3号)",
+      "directions": "take bus no. 8, 44, 58, 308, 903 or 912 and get off at the West Park (西公园) bus stop, which is just outside the park's south gate",
+      "hours": "08:30-21:30",
+      "price": "Free"
+    },
+    "gen-people-s-square-7165785": {
+      "page": "Urumqi",
+      "url": "https://en.wikivoyage.org/wiki/Urumqi",
+      "name": "People's Square",
+      "text": "A big square in the middle of town with an army monument in the middle.",
+      "address": "Zhongshan Road, Tianshan District (天山区中山路)",
+      "directions": "Bus routes 17 30, 36, 104, 501, 903, 907, 908, 920, 931 brt3, and brt71"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-urumqi-erdaoqiao-folk-instrument-maker-visit",
+      "source": "generated",
+      "title": {
+        "fr": "Erdaoqiao Folk Instrument Maker Visit",
+        "en": "Erdaoqiao Folk Instrument Maker Visit",
+        "zh": "二道桥民俗乐器制作家坊"
+      },
+      "summary": {
+        "fr": "Site à voir à Ürümqi.",
+        "en": "Visit the small workshop of a Uyghur craftsman specializing in making traditional instruments like the rawap and dutar.",
+        "zh": "乌鲁木齐的景点。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.7885,
+        "lng": 87.6172
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Urumqi",
+        "url": "https://en.wikivoyage.org/wiki/Urumqi",
+        "name": "Erdaoqiao Folk Instrument Maker Visit",
+        "text": "Visit the small workshop of a Uyghur craftsman specializing in making traditional instruments like the rawap and dutar. See the meticulous process from wood selection to stringing, and even try playing a few notes.",
+        "address": "Erdaoqiao Market area",
+        "hours": "By prior arrangement"
+      }
+    },
+    {
+      "slug": "wv-urumqi-dumpling-house",
+      "source": "generated",
+      "title": {
+        "fr": "Dumpling House",
+        "en": "Dumpling House",
+        "zh": "Dumpling House"
+      },
+      "summary": {
+        "fr": "Restaurant à Ürümqi.",
+        "en": "For an authentic local experience, just around the corner from the Rendezvous cafe, try here.",
+        "zh": "乌鲁木齐的餐厅。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.762164,
+        "lng": 87.62679
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Urumqi",
+        "url": "https://en.wikivoyage.org/wiki/Urumqi",
+        "name": "Dumpling House",
+        "text": "For an authentic local experience, just around the corner from the Rendezvous cafe, try here. They serve a form of fried, then steamed dumplings that are very popular with the local crowd, accompanied by a hot bowl of butter milk tea.",
+        "directions": "from Rendezvous on 960 Yan'an Rd, walk back towards the city. Take the first left (a small side street) and walk 250m. You should see the dumplings being prepared",
+        "price": "¥1-4"
+      }
+    },
+    {
+      "slug": "wv-urumqi-rendezvous",
+      "source": "generated",
+      "title": {
+        "fr": "Rendezvous",
+        "en": "Rendezvous",
+        "zh": "Rendezvous"
+      },
+      "summary": {
+        "fr": "Restaurant à Ürümqi.",
+        "en": "American-run. Also offers an excellent breakfast menu on the weekends, and their wraps are quite delicious.",
+        "zh": "乌鲁木齐的餐厅。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.760857,
+        "lng": 87.629128
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Urumqi",
+        "url": "https://en.wikivoyage.org/wiki/Urumqi",
+        "name": "Rendezvous",
+        "text": "American-run. Also offers an excellent breakfast menu on the weekends, and their wraps are quite delicious. Try the Enchilada if you are hungry or the Burgers. They also have a great range of cakes, some say the best chocolate cake in Urumqi. For the money, the best and cheapest Western food in Urumqi.",
+        "address": "960 Yan'an Rd",
+        "directions": "right by the Silk Road Hotel, on the 16, 63,106 and 912 bus routes",
+        "hours": "11:00-22:00",
+        "price": "¥20-50"
+      }
+    },
+    {
+      "slug": "wv-urumqi-eversun-coffee-minzhu-rd",
+      "source": "generated",
+      "title": {
+        "fr": "Eversun Coffee Minzhu Rd",
+        "en": "Eversun Coffee Minzhu Rd",
+        "zh": "一阳咖啡"
+      },
+      "summary": {
+        "fr": "Café à Ürümqi.",
+        "en": "A trendy local coffee chain with a comprehensive western menu including several steak options.",
+        "zh": "乌鲁木齐的咖啡馆。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.795646,
+        "lng": 87.61449
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Urumqi",
+        "url": "https://en.wikivoyage.org/wiki/Urumqi",
+        "name": "Eversun Coffee Minzhu Rd",
+        "text": "A trendy local coffee chain with a comprehensive western menu including several steak options. Eat and drink in a classy Urumqi establishment. Smoking is permitted, and there is live piano music some nights.",
+        "address": "Hongqi Rd and Mingzhu Rd",
+        "directions": "on the corner of Hongqi Rd and Mingzhu Rd, once at this busy roundabout, glance up and you should see the sign on level 4F",
+        "price": "¥50-120"
+      }
+    },
+    {
+      "slug": "wv-urumqi-the-texas-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "The Texas Cafe",
+        "en": "The Texas Cafe",
+        "zh": "德州咖啡屋"
+      },
+      "summary": {
+        "fr": "Café à Ürümqi.",
+        "en": "A Tex-Mex and classic American café. For comfort food try their fajita plates or tacos.",
+        "zh": "乌鲁木齐的咖啡馆。"
+      },
+      "citySlug": "urumqi",
+      "district": {
+        "fr": "Ürümqi",
+        "en": "Urumqi",
+        "zh": "乌鲁木齐"
+      },
+      "coordinates": {
+        "lat": 43.788455,
+        "lng": 87.613107
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Urumqi",
+        "url": "https://en.wikivoyage.org/wiki/Urumqi",
+        "name": "The Texas Cafe",
+        "text": "A Tex-Mex and classic American café. For comfort food try their fajita plates or tacos. They've got refried beans and homemade taco shells. The place is decorated with a lot of Texas memorabilia and it's somewhat of a Tex-Mex oasis there in Xinjiang. Also, they have a good selection of English books.",
+        "address": "Nanmen Mashixiaoqu",
+        "directions": "near Nanmen down the grapevine covered alley across from the south entrance to the computer market",
+        "hours": "13:00-23:00",
+        "price": "¥25-55",
+        "website": "http://texascafe.weebly.com"
+      }
+    }
+  ]
+}

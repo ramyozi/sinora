@@ -1,0 +1,83 @@
+{
+  "enrich": {
+    "gen-puning-temple-3208174": {
+      "page": "Chengde",
+      "url": "https://en.wikivoyage.org/wiki/Chengde",
+      "name": "Puning Temple",
+      "text": "This temple houses the awesome statue of Guanyin. She measures 22 m high and is the tallest wooden Buddhist statue in the world.",
+      "price": "¥80"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-chengde-chengde-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Chengde Museum",
+        "en": "Chengde Museum",
+        "zh": "承德博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Chengde.",
+        "en": "Visitors are expected to make an appointment before visiting. Appointments can be made on WeChat or by phone.",
+        "zh": "承德的博物馆。"
+      },
+      "citySlug": "chengde",
+      "district": {
+        "fr": "Chengde",
+        "en": "Chengde",
+        "zh": "承德"
+      },
+      "coordinates": {
+        "lat": 41.006474,
+        "lng": 117.943841
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Chengde",
+        "url": "https://en.wikivoyage.org/wiki/Chengde",
+        "name": "Chengde Museum",
+        "text": "Visitors are expected to make an appointment before visiting. Appointments can be made on WeChat or by phone.",
+        "address": "Puning Road, Shuangqiao District (双桥区普宁路)",
+        "directions": "take bus no. 6 or Tourist Bus 2",
+        "hours": "09:00-17:00, no entry after 16:00, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.chdmuseum.cn/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "enrich": {
+    "gen-ganden-sumtseling-monastery-7166845": {
+      "page": "Shangrila",
+      "url": "https://en.wikivoyage.org/wiki/Shangrila",
+      "name": "Songzanlin Monastery",
+      "text": "Impressive structure becoming less of a monastic institution, more of a tourist destination. The temple was restored by an architect named Xu Wei Han in 2005 to reflect its past glories. Minor restoration are still done (August 2017) which could limit access to some parts of the monastery.",
+      "directions": "on a hill a few kilometers north of town, take bus 3 (the green buses) heading north for ¥1, or a taxi for ¥20, it is the last stop",
+      "price": "¥85 (¥55 for students aged under 25)"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-shangri-la-pudacuo-or-putacuo-national-park",
+      "source": "generated",
+      "title": {
+        "fr": "Pudacuo (or Putacuo) National Park",
+        "en": "Pudacuo (or Putacuo) National Park",
+        "zh": "普达措国家公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Shangri-La.",
+        "en": "Take at least a half-day, if not a full day, to visit the park.",
+        "zh": "香格里拉的公园。"
+      },
+      "citySlug": "shangri-la",
+      "district": {
+        "fr": "Shangri-La",
+        "en": "Shangri-La",
+        "zh": "香格里拉"
+      },
+      "coordinates": {
+        "lat": 27.825,
+        "lng": 99.995278
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meadow_in_Pudacuo.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Meadow_in_Pudacuo.JPG",
+      "voyage": {
+        "page": "Shangrila",
+        "url": "https://en.wikivoyage.org/wiki/Shangrila",
+        "name": "Pudacuo (or Putacuo) National Park",
+        "text": "Take at least a half-day, if not a full day, to visit the park.",
+        "price": "¥190 admission fee + transport or tour",
+        "website": "http://www.puda-cuo.com"
+      }
+    }
+  ]
+}

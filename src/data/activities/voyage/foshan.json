@@ -1,0 +1,391 @@
+{
+  "enrich": {
+    "gen-foshan-ancestral-temple-5929060": {
+      "page": "Foshan",
+      "url": "https://en.wikivoyage.org/wiki/Foshan",
+      "name": "Zumiao Temple",
+      "text": "Inside is a Confucius temple, Memorial Hall of kung Fu legends Wong Fei-hung and Ip Man, and among other things regarding Foshan history. Lion dance at 10:00-10:40, 14:15-14:55, 15:30-16:10. Cantonese opera at Sat and Sun, the first and fifteenth of the lunar month and national holiday 14:00-15:30.",
+      "address": "No. 21 Zumiao Road, Chancheng District; 佛山市禅城区祖庙路21号, Fóshānshì chánchéngqū zǔmiào lù 21hào",
+      "directions": "Bus Routes: 101, 104B, 105, 106, 107, 109, 110, 111, 112, or 116 to bus stop Zumiao; 祖庙. Metro: Guang-Fo Line, get off at Zumiao station",
+      "hours": "Daily 08:30-18:00",
+      "price": "¥20",
+      "website": "http://www.fszumiao.com"
+    },
+    "gen-liang-s-garden-4250813": {
+      "page": "Foshan",
+      "url": "https://en.wikivoyage.org/wiki/Foshan",
+      "name": "Liang's Garden",
+      "text": "Formerly the residence of the Liang clan, the park is actually a large garden housing a number of traditional Chinese-style buildings. Well worth a visit.",
+      "hours": "9:00-17:00",
+      "price": "¥10"
+    },
+    "gen-zhongshan-park-7592394": {
+      "page": "Foshan",
+      "url": "https://en.wikivoyage.org/wiki/Foshan",
+      "name": "Zhongshan Park",
+      "text": "Offers nine specific scenic areas and family entertainment facilities.",
+      "directions": "Along Fenjiang River"
+    },
+    "gen-renshou-temple-8592172": {
+      "page": "Foshan",
+      "url": "https://en.wikivoyage.org/wiki/Foshan",
+      "name": "Renshou Temple",
+      "text": "Founded in 1925. The temple originally belonged to the Vajrayana school, but later was converted into a Chan (Zen) temple. Houses an exotic pagoda, and is an interesting mix of colorful Vajaryana icons and simple Chan aesthetics.",
+      "address": "Zumiao Road",
+      "hours": "8:00-17:00",
+      "price": "Free"
+    },
+    "gen-nanfeng-kiln-2279585": {
+      "page": "Foshan",
+      "url": "https://en.wikivoyage.org/wiki/Foshan",
+      "name": "Nanfeng Kiln",
+      "text": "A great place to see ceramics being made, and then to buy them. Founded during Zhengde period of Ming Dynasty (1506-1521). A reminder of Foshan's once great porcelain industry.",
+      "hours": "8:30-17:30",
+      "price": "¥25"
+    },
+    "gen-wong-fei-hung-memorial-hall-8083881": {
+      "page": "Foshan",
+      "url": "https://en.wikivoyage.org/wiki/Foshan",
+      "name": "Memorial Hall of Huang Feihung",
+      "text": "Museum commemorating this martial arts master. Inside Zumiao temple."
+    },
+    "gen-qiandeng-lake-park-0966168": {
+      "page": "Foshan",
+      "url": "https://en.wikivoyage.org/wiki/Foshan",
+      "name": "Qiandeng Lake Park",
+      "text": "Relax in a large urban park popular for walking, jogging, and evening light displays around the lake.",
+      "address": "Nanhai District",
+      "price": "free"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-foshan-sanshui-lotus-world",
+      "source": "generated",
+      "title": {
+        "fr": "Sanshui Lotus World",
+        "en": "Sanshui Lotus World",
+        "zh": "三水荷花世界"
+      },
+      "summary": {
+        "fr": "Site à voir à Foshan.",
+        "en": "The largest lotus ecological park in the world.",
+        "zh": "佛山的景点。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.1994,
+        "lng": 112.8992
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Foshan",
+        "url": "https://en.wikivoyage.org/wiki/Foshan",
+        "name": "Sanshui Lotus World",
+        "text": "The largest lotus ecological park in the world.",
+        "website": "http://www.sshhsj.com/"
+      }
+    },
+    {
+      "slug": "wv-foshan-sanshui-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Sanshui Forest Park",
+        "en": "Sanshui Forest Park",
+        "zh": "三水森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Foshan.",
+        "en": "A huge, beautiful park in Sanshui District. Attractions within the park include a giant reclining Buddha statue (108 meters long), a Confucian temple, and a lake with imported crocodiles.",
+        "zh": "佛山的公园。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.1899,
+        "lng": 112.8713
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Foshan",
+        "url": "https://en.wikivoyage.org/wiki/Foshan",
+        "name": "Sanshui Forest Park",
+        "text": "A huge, beautiful park in Sanshui District. Attractions within the park include a giant reclining Buddha statue (108 meters long), a Confucian temple, and a lake with imported crocodiles.",
+        "address": "13 Yundonghai Avenue (云东海大道13号)",
+        "price": "Free, ¥25 for the Confucian temple, ¥20 for the crocodile lake",
+        "website": "http://www.ssforestpark.com/index_e.php"
+      }
+    },
+    {
+      "slug": "wv-foshan-foshan-ancestral-temple-vegetarian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Foshan Ancestral Temple Vegetarian Restaurant",
+        "en": "Foshan Ancestral Temple Vegetarian Restaurant",
+        "zh": "Foshan Ancestral Temple Vegetarian Restaurant"
+      },
+      "summary": {
+        "fr": "Restaurant à Foshan.",
+        "en": "A popular vegetarian restaurant serving traditional Cantonese-style Buddhist cuisine.",
+        "zh": "佛山的餐厅。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0312,
+        "lng": 113.1184
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Foshan",
+        "url": "https://en.wikivoyage.org/wiki/Foshan",
+        "name": "Foshan Ancestral Temple Vegetarian Restaurant",
+        "text": "A popular vegetarian restaurant serving traditional Cantonese-style Buddhist cuisine.",
+        "address": "Near Foshan Ancestral Temple, Chancheng District"
+      }
+    },
+    {
+      "slug": "wv-foshan-lingnan-tiandi-restaurants",
+      "source": "generated",
+      "title": {
+        "fr": "Lingnan Tiandi Restaurants",
+        "en": "Lingnan Tiandi Restaurants",
+        "zh": "Lingnan Tiandi Restaurants"
+      },
+      "summary": {
+        "fr": "Restaurant à Foshan.",
+        "en": "A concentration of restaurants offering Cantonese dishes, desserts, and modern Chinese cuisine.",
+        "zh": "佛山的餐厅。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0304,
+        "lng": 113.1164
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Foshan",
+        "url": "https://en.wikivoyage.org/wiki/Foshan",
+        "name": "Lingnan Tiandi Restaurants",
+        "text": "A concentration of restaurants offering Cantonese dishes, desserts, and modern Chinese cuisine.",
+        "address": "Chancheng District"
+      }
+    },
+    {
+      "slug": "wv-foshan-downtown-foshan-milk-tea-shops",
+      "source": "generated",
+      "title": {
+        "fr": "Downtown Foshan Milk Tea Shops",
+        "en": "Downtown Foshan Milk Tea Shops",
+        "zh": "Downtown Foshan Milk Tea Shops"
+      },
+      "summary": {
+        "fr": "Maison de thé à Foshan.",
+        "en": "Numerous local and chain milk tea shops offering popular Chinese-style beverages.",
+        "zh": "佛山的茶馆。"
+      },
+      "citySlug": "foshan",
+      "district": {
+        "fr": "Foshan",
+        "en": "Foshan",
+        "zh": "佛山"
+      },
+      "coordinates": {
+        "lat": 23.0289,
+        "lng": 113.1152
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Foshan",
+        "url": "https://en.wikivoyage.org/wiki/Foshan",
+        "name": "Downtown Foshan Milk Tea Shops",
+        "text": "Numerous local and chain milk tea shops offering popular Chinese-style beverages.",
+        "address": "Chancheng District"
+      }
+    }
+  ]
+}

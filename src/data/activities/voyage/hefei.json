@@ -1,0 +1,1479 @@
+{
+  "enrich": {
+    "gen-three-kingdoms-site-park-0865594": {
+      "page": "Hefei",
+      "url": "https://en.wikivoyage.org/wiki/Hefei",
+      "name": "Three Kingdoms Ruins Park",
+      "text": "There are some minor pavilions etc. there, and the trees are very picturesque in Spring.",
+      "address": "庐阳区 Luyang district",
+      "directions": "north of the Botanical Gardens and a fair way out; take bus 114 to Botanic Gardens then change to bus 300",
+      "price": "25 kuai entry",
+      "website": "http://www.hfssg.gov.cn/DocHtml/2009/4/23/7167966546.html {{dead link|December 2020}}"
+    },
+    "gen-dashu-shan-0857095": {
+      "page": "Hefei",
+      "url": "https://en.wikivoyage.org/wiki/Hefei",
+      "name": "Dashu mountain",
+      "text": "The view across Hefei is great on a clear day and there is a TV tower at the top. It can get crowded on days when the weather is nice. The walk up to the top of the mountain takes about 30 minutes. The Hefei Zoo is near but not much; it's a long walking distance along Wangjiang road.",
+      "directions": "20 min by taxi or catch any bus that goes to the end of Changjiang Road (长江路) or Huangshan Road (黄山路)"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-hefei-lord-bao-park",
+      "source": "generated",
+      "title": {
+        "fr": "Lord Bao Park",
+        "en": "Lord Bao Park",
+        "zh": "包公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Hefei.",
+        "en": "The park is free, the attractions can be accessed for a through ticket of ¥50, you can also buy individual tickets for each attraction for ¥5-35.",
+        "zh": "合肥的公园。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.858,
+        "lng": 117.28535
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8C%85%E5%85%AC%E6%B1%A0_-_panoramio.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%8C%85%E5%85%AC%E6%B1%A0_-_panoramio.jpg",
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Lord Bao Park",
+        "text": "The park is free, the attractions can be accessed for a through ticket of ¥50, you can also buy individual tickets for each attraction for ¥5-35. This is a combination of a very pleasant park with tea houses, gardens, a lake, a tower and of course the restored underground tomb of Lord Bao himself as well as the tombs of his family. The park is worth walking through. The attractions and in particular the exhibition in Qingfeng Tower require a certain background on Chinese history. The park is dedicated to an imperial officer who lived roughly one thousand years ago and gained popularity by upright and impartial governance.",
+        "address": "芜湖路72号 72 Wuhu Road",
+        "hours": "08:00-18:00 in summer, 08:00-17:00 in winter",
+        "price": "¥50",
+        "website": "http://www.baogongyuan.com/main.html"
+      }
+    },
+    {
+      "slug": "wv-hefei-xiaoyaojin-park",
+      "source": "generated",
+      "title": {
+        "fr": "Xiaoyaojin Park",
+        "en": "Xiaoyaojin Park",
+        "zh": "逍遥津公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Hefei.",
+        "en": "Many amusement rides and duckboats for hire. Gets very crowded on weekends and holidays.",
+        "zh": "合肥的公园。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8714,
+        "lng": 117.2895
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Xiaoyaojin Park",
+        "text": "Many amusement rides and duckboats for hire. Gets very crowded on weekends and holidays.",
+        "address": "寿春路16号 Shòu chūn lù 16 hào"
+      }
+    },
+    {
+      "slug": "wv-hefei-xinghua-park",
+      "source": "generated",
+      "title": {
+        "fr": "Xinghua Park",
+        "en": "Xinghua Park",
+        "zh": "合肥杏花公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Hefei.",
+        "en": "Usually less crowded than Xiaoyaojin park. In spring and summer, people fly kites there and practice tai chi early.",
+        "zh": "合肥的公园。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8716,
+        "lng": 117.2682
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Xinghua Park",
+        "text": "Usually less crowded than Xiaoyaojin park. In spring and summer, people fly kites there and practice tai chi early. Has amusement rides and duckboats for hire.",
+        "address": "庐阳区淮河西路482号 Huáihé xī lù"
+      }
+    },
+    {
+      "slug": "wv-hefei-emerald-lake-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "Emerald Lake scenic area",
+        "en": "Emerald Lake scenic area",
+        "zh": "翡翠湖风景区"
+      },
+      "summary": {
+        "fr": "Site naturel à Hefei.",
+        "en": "Hire tandem bikes and pedal around the lake. Good place to have a picnic or read a book.",
+        "zh": "合肥的自然景观。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.7716,
+        "lng": 117.187
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Emerald Lake scenic area",
+        "text": "Hire tandem bikes and pedal around the lake. Good place to have a picnic or read a book. Few people and quiet.",
+        "address": "开发区大学城内 Development zone University City."
+      }
+    },
+    {
+      "slug": "wv-hefei-chao-lake",
+      "source": "generated",
+      "title": {
+        "fr": "Chao lake",
+        "en": "Chao lake",
+        "zh": "巢湖"
+      },
+      "summary": {
+        "fr": "Site naturel à Hefei.",
+        "en": "This is the great lakes of China. Sights on or around the lake include Lao Shan in the middle and Zhongmiao Temple on the northern bank.",
+        "zh": "合肥的自然景观。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.6918,
+        "lng": 117.336
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B7%A2%E6%B9%96%E9%A3%8E%E5%85%89001.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%B7%A2%E6%B9%96%E9%A3%8E%E5%85%89001.jpg",
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Chao lake",
+        "text": "This is the great lakes of China. Sights on or around the lake include Lao Shan in the middle and Zhongmiao Temple on the northern bank. There are also some natural springs. Catch bus at 合肥汽车站 (Hefei Bus station) at 明光路168号Míngguāng lù 168 hào."
+      }
+    },
+    {
+      "slug": "wv-hefei-zi-peng-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Zi Peng mountain",
+        "en": "Zi Peng mountain",
+        "zh": "紫蓬山"
+      },
+      "summary": {
+        "fr": "Site naturel à Hefei.",
+        "en": "肥西县 Feixi county. A forest park with some walking tracks.",
+        "zh": "合肥的自然景观。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.7159086,
+        "lng": 117.0028704
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Zi Peng mountain",
+        "text": "肥西县 Feixi county. A forest park with some walking tracks. There is a large Buddhist temple at the top of the mountain and multi-storey Buddhist statues carved into the side of the mountain. Best to have a driver/take a local. Stop somewhere to try 肥西老母鸡 Féixi lǎo mǔjī (famous Feixi old hen) for lunch. About 30-45 mins drive from Hefei.",
+        "website": "http://www.zps.gov.cn {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-hefei-anhui-hall-of-fame",
+      "source": "generated",
+      "title": {
+        "fr": "Anhui Hall of Fame",
+        "en": "Anhui Hall of Fame",
+        "zh": "安徽名人馆"
+      },
+      "summary": {
+        "fr": "Site à voir à Hefei.",
+        "en": "Has 50 wax figures of prominent people in Anhui history and 23 scenes.",
+        "zh": "合肥的景点。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.85333,
+        "lng": 117.17957
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Anhui Hall of Fame",
+        "text": "Has 50 wax figures of prominent people in Anhui history and 23 scenes.",
+        "address": "蜀山风景区 Shǔshān fēngjǐng qū Dashu shan scenic area"
+      }
+    },
+    {
+      "slug": "wv-hefei-anhui-museum-luyang-branch",
+      "source": "generated",
+      "title": {
+        "fr": "Anhui Museum - Luyang Branch",
+        "en": "Anhui Museum - Luyang Branch",
+        "zh": "安徽博物院庐阳馆"
+      },
+      "summary": {
+        "fr": "Musée à Hefei.",
+        "en": "Also known as ‘the old museum’, the Anhui Museum’s Luyang Branch has exhibitions on modern art and Communist Party history.",
+        "zh": "合肥的博物馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.86574,
+        "lng": 117.26963
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Anhui_Provincial_Museum_(9974205766).jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Old_Anhui_Provincial_Museum_(9974205766).jpg",
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Anhui Museum - Luyang Branch",
+        "text": "Also known as ‘the old museum’, the Anhui Museum’s Luyang Branch has exhibitions on modern art and Communist Party history.",
+        "address": "268 Anqing Road, Luyang District (庐阳区安庆路268号)",
+        "directions": "Metro lines 2 and 5, Sanxiaokou Station",
+        "hours": "09:00-17:00, last entry at 16:30, closed on Tuesdays",
+        "price": "Free",
+        "website": "http://www.ahm.cn"
+      }
+    },
+    {
+      "slug": "wv-hefei-memorial-museum-of-the-yangtze-river-crossing-campaign",
+      "source": "generated",
+      "title": {
+        "fr": "Memorial Museum of the Yangtze River Crossing Campaign",
+        "en": "Memorial Museum of the Yangtze River Crossing Campaign",
+        "zh": "渡江战役纪念馆"
+      },
+      "summary": {
+        "fr": "Musée à Hefei.",
+        "en": "Dedicated to the Yangtze River Crossing Campaign, a.major military campaign launched by the People’s Liberation Army in the final stages of the Chinese Civil War.",
+        "zh": "合肥的博物馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.712434,
+        "lng": 117.324414
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Memorial Museum of the Yangtze River Crossing Campaign",
+        "text": "Dedicated to the Yangtze River Crossing Campaign, a.major military campaign launched by the People’s Liberation Army in the final stages of the Chinese Civil War. The campaign was fought over a large area of the Yangtze basin and culminated in the successful capture of Nanjing, the capital of China during the Republican period. Another Yangtze River Crossing Campaign memorial museum can be found in Nanjing.",
+        "address": "299 Yunggu Road, Baohe District (包河区云谷路299号)",
+        "directions": "near the metro station of the same name on Line 5",
+        "hours": "09:00-17:00, no entry after 16:30, closed on Mon (except when Mon is a public holiday)",
+        "price": "Free",
+        "website": "http://www.djzyjng.cn/"
+      }
+    },
+    {
+      "slug": "wv-hefei-swan-lake",
+      "source": "generated",
+      "title": {
+        "fr": "Swan Lake",
+        "en": "Swan Lake",
+        "zh": "天鹅湖"
+      },
+      "summary": {
+        "fr": "Site naturel à Hefei.",
+        "en": "市蜀山区 Shushan district. There is an artificial beach there + 合肥大剧院 Héféi dà jùyuàn (Hefei Poly Grand Theater).",
+        "zh": "合肥的自然景观。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8138,
+        "lng": 117.2182
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Swan Lake",
+        "text": "市蜀山区 Shushan district. There is an artificial beach there + 合肥大剧院 Héféi dà jùyuàn (Hefei Poly Grand Theater). Live theater and concerts and MBox cinema.",
+        "website": "http://www.hfgrandtheatre.com"
+      }
+    },
+    {
+      "slug": "wv-hefei-hefei-happy-island",
+      "source": "generated",
+      "title": {
+        "fr": "Hefei Happy Island",
+        "en": "Hefei Happy Island",
+        "zh": "合肥欢乐岛"
+      },
+      "summary": {
+        "fr": "Site naturel à Hefei.",
+        "en": "A leisure and amusement park with rides, activities etc.",
+        "zh": "合肥的自然景观。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.78277,
+        "lng": 117.21286
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Hefei Happy Island",
+        "text": "A leisure and amusement park with rides, activities etc.",
+        "address": "合肥市经济开发区繁华大道315号 315 Fánhuá dàdào"
+      }
+    },
+    {
+      "slug": "wv-hefei-hefei-pedestrian-mall",
+      "source": "generated",
+      "title": {
+        "fr": "Hefei Pedestrian Mall",
+        "en": "Hefei Pedestrian Mall",
+        "zh": "合肥步行街"
+      },
+      "summary": {
+        "fr": "Marché et boutiques à Hefei.",
+        "en": "Along the mall is 李鸿章故居 Lihóngzhāng gùjū (Former residence of Li Hong Zhang) + 合肥明教寺 Héféi míngjiào sì (Mingjiao temple).",
+        "zh": "合肥的市场。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.86665,
+        "lng": 117.28866
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché et boutiques",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Hefei Pedestrian Mall",
+        "text": "Along the mall is 李鸿章故居 Lihóngzhāng gùjū (Former residence of Li Hong Zhang) + 合肥明教寺 Héféi míngjiào sì (Mingjiao temple). From the Suzhou lu end of the mall is 市政府广场 Shì zhèngfǔ guǎngchǎng (Municipal government square)."
+      }
+    },
+    {
+      "slug": "wv-hefei-sanhe-ancient-town",
+      "source": "generated",
+      "title": {
+        "fr": "Sanhe Ancient Town",
+        "en": "Sanhe Ancient Town",
+        "zh": "三河古镇"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Hefei.",
+        "en": "Day trip 40 km. Small but orderly town which is well known for its 米酒 Mǐjiǔ (rice wine).",
+        "zh": "合肥的历史街区。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.51477,
+        "lng": 117.24502
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Sanhe Ancient Town",
+        "text": "Day trip 40 km. Small but orderly town which is well known for its 米酒 Mǐjiǔ (rice wine). It has some cultural attractions like temples and pagodas. Unlike in other ancient towns, most of the buildings are newly built, if in a style resembling old Chinese houses. Streets are unusually wide and straight. It is a pleasant trip out of Hefei, especially if you have not visited any Chinese ancient towns yet. You may end up disappointed if you have seen other gǔzhèn before. Avoid visiting on weekends if you can.",
+        "directions": "40 km (1-1½ hours) south of Hefei by bus. The regular bus (¥15) departs at Xinya station (新亚汽车站) near the train station and stops over at the Southern Bus station (合肥南汽车站). From the bus stop in Sanhe, continue the street down for around 300 meters.",
+        "price": "No entrance fee.",
+        "website": "http://www.guzhensanhe.com"
+      }
+    },
+    {
+      "slug": "wv-hefei-li-hongzhang-hotchpotch",
+      "source": "generated",
+      "title": {
+        "fr": "Li Hongzhang Hotchpotch",
+        "en": "Li Hongzhang Hotchpotch",
+        "zh": "李鸿章杂烩"
+      },
+      "summary": {
+        "fr": "Restaurant à Hefei.",
+        "en": "A local restaurant known for serving a version of Li Hongzhang hotchpotch, a mixed stew with meat and vegetables.",
+        "zh": "合肥的餐厅。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.87632,
+        "lng": 117.27945
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Li Hongzhang Hotchpotch",
+        "text": "A local restaurant known for serving a version of Li Hongzhang hotchpotch, a mixed stew with meat and vegetables.",
+        "address": "No. 138 Bowang Road, Luyang District, Hefei (合肥市庐阳区博望路138号)",
+        "directions": "Located near the intersection of Bowang Road and Wuli Road."
+      }
+    },
+    {
+      "slug": "wv-hefei-qinhuai-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Qinhuai Restaurant",
+        "en": "Qinhuai Restaurant",
+        "zh": "秦淮饭店"
+      },
+      "summary": {
+        "fr": "Restaurant à Hefei.",
+        "en": "A restaurant offering Anhui and Chinese regional dishes.",
+        "zh": "合肥的餐厅。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8732,
+        "lng": 117.26718
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Qinhuai Restaurant",
+        "text": "A restaurant offering Anhui and Chinese regional dishes.",
+        "address": "No. 88 Huaihe Road, Luyang District, Hefei (合肥市庐阳区淮河路88号)",
+        "directions": "Located on Huaihe Road pedestrian street."
+      }
+    },
+    {
+      "slug": "wv-hefei-wan-dou-huang-tofu-pudding",
+      "source": "generated",
+      "title": {
+        "fr": "Wan Dou Huang (Tofu Pudding)",
+        "en": "Wan Dou Huang (Tofu Pudding)",
+        "zh": "万豆皇"
+      },
+      "summary": {
+        "fr": "Restaurant à Hefei.",
+        "en": "A small eatery known locally for tofu pudding and traditional snacks.",
+        "zh": "合肥的餐厅。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.82074,
+        "lng": 117.27419
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Wan Dou Huang (Tofu Pudding)",
+        "text": "A small eatery known locally for tofu pudding and traditional snacks.",
+        "address": "No. 15 Wuhu Road, Baohe District, Hefei (合肥市包河区芜湖路15号)",
+        "directions": "Located near the intersection of Wuhu Road and Qianjin Road."
+      }
+    },
+    {
+      "slug": "wv-hefei-shun-de-roast-duck",
+      "source": "generated",
+      "title": {
+        "fr": "Shun De Roast Duck",
+        "en": "Shun De Roast Duck",
+        "zh": "顺德烤鸭店"
+      },
+      "summary": {
+        "fr": "Restaurant à Hefei.",
+        "en": "A restaurant specializing in roast duck and northern Chinese dishes.",
+        "zh": "合肥的餐厅。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.82956,
+        "lng": 117.30288
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Shun De Roast Duck",
+        "text": "A restaurant specializing in roast duck and northern Chinese dishes.",
+        "address": "No. 56 Hefei Road, Baohe District, Hefei (合肥市包河区合肥路56号)",
+        "directions": "Located near Hefei Road shopping area."
+      }
+    },
+    {
+      "slug": "wv-hefei-coco-fresh-tea-juice-huaihe-road",
+      "source": "generated",
+      "title": {
+        "fr": "CoCo Fresh Tea & Juice (Huaihe Road)",
+        "en": "CoCo Fresh Tea & Juice (Huaihe Road)",
+        "zh": "都可"
+      },
+      "summary": {
+        "fr": "Maison de thé à Hefei.",
+        "en": "Chain tea and beverage shop offering milk tea and fruit tea drinks.",
+        "zh": "合肥的茶馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8731,
+        "lng": 117.2672
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "CoCo Fresh Tea & Juice (Huaihe Road)",
+        "text": "Chain tea and beverage shop offering milk tea and fruit tea drinks.",
+        "address": "Walking Street, 77 Huaihe Road, Luyang District, Hefei (合肥市庐阳区淮河路77号)",
+        "directions": "Located on Huaihe Road Pedestrian Street."
+      }
+    },
+    {
+      "slug": "wv-hefei-heytea-sanxiaokou",
+      "source": "generated",
+      "title": {
+        "fr": "Heytea (Sanxiaokou)",
+        "en": "Heytea (Sanxiaokou)",
+        "zh": "喜茶"
+      },
+      "summary": {
+        "fr": "Bar à Hefei.",
+        "en": "Tea beverage shop offering a variety of tea-based drinks.",
+        "zh": "合肥的酒吧。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.85744,
+        "lng": 117.2719
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Heytea (Sanxiaokou)",
+        "text": "Tea beverage shop offering a variety of tea-based drinks.",
+        "address": "No. 28 Sanxiaokou Pedestrian Street, Luyang District, Hefei (合肥市庐阳区三孝口步行街28号)",
+        "directions": "Located on Sanxiaokou Pedestrian Street."
+      }
+    },
+    {
+      "slug": "wv-hefei-mixue-ice-cream-tea-yuxin-bayi",
+      "source": "generated",
+      "title": {
+        "fr": "Mixue Ice Cream & Tea (Yuxin & Bayi)",
+        "en": "Mixue Ice Cream & Tea (Yuxin & Bayi)",
+        "zh": "蜜雪冰城"
+      },
+      "summary": {
+        "fr": "Maison de thé à Hefei.",
+        "en": "Chain beverage shop known for tea drinks and soft ice cream.",
+        "zh": "合肥的茶馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.8743,
+        "lng": 117.2804
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 62,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Mixue Ice Cream & Tea (Yuxin & Bayi)",
+        "text": "Chain beverage shop known for tea drinks and soft ice cream.",
+        "address": "Intersection of Yuxin Street and Bayi Avenue, Luyang District, Hefei (合肥市庐阳区育新街与八一大道交叉口)",
+        "directions": "Located near the junction of Yuxin Street and Bayi Avenue."
+      }
+    },
+    {
+      "slug": "wv-hefei-luckin-coffee-sanxiaokou",
+      "source": "generated",
+      "title": {
+        "fr": "Luckin Coffee (Sanxiaokou)",
+        "en": "Luckin Coffee (Sanxiaokou)",
+        "zh": "瑞幸咖啡"
+      },
+      "summary": {
+        "fr": "Café à Hefei.",
+        "en": "Coffee chain shop offering brewed coffee and other beverages.",
+        "zh": "合肥的咖啡馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.85788,
+        "lng": 117.2697
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 62,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Luckin Coffee (Sanxiaokou)",
+        "text": "Coffee chain shop offering brewed coffee and other beverages.",
+        "address": "No. 68 Changjiang Road, Luyang District, Hefei (合肥市庐阳区长江路68号)",
+        "directions": "Located near the Sanxiaokou commercial area."
+      }
+    },
+    {
+      "slug": "wv-hefei-tims-coffee-hefei-binhu",
+      "source": "generated",
+      "title": {
+        "fr": "Tims Coffee (Hefei Binhu)",
+        "en": "Tims Coffee (Hefei Binhu)",
+        "zh": "咖啡"
+      },
+      "summary": {
+        "fr": "Café à Hefei.",
+        "en": "Coffee and beverage shop serving espresso, tea, and related drinks.",
+        "zh": "合肥的咖啡馆。"
+      },
+      "citySlug": "hefei",
+      "district": {
+        "fr": "Hefei",
+        "en": "Hefei",
+        "zh": "合肥"
+      },
+      "coordinates": {
+        "lat": 31.85751,
+        "lng": 117.3478
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Hefei",
+        "url": "https://en.wikivoyage.org/wiki/Hefei",
+        "name": "Tims Coffee (Hefei Binhu)",
+        "text": "Coffee and beverage shop serving espresso, tea, and related drinks.",
+        "address": "Huizhou Avenue, Binhu New District, Hefei (合肥市包河区徽州大道)",
+        "directions": "Located along Huizhou Avenue in the Binhu New District area."
+      }
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "enrich": {
+    "gen-city-wall-of-xiangyang-5920362": {
+      "page": "Xiangyang",
+      "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+      "name": "Xiangyang Ancient City",
+      "text": "Xiangyang Ancient City, built during the Western Han dynasty, is one of the best-preserved ancient cities in China. The city wall stretches about 7.3 km, surrounded by water on three sides with a moat averaging 180 m wide. Known as “Iron Xiangyang,” it served as a key military and administrative center. Notable sites include Zhenhua Gate, Linhan Gate, Zhongxuan Tower, and Zhaoming Terrace. The site is a National Key Cultural Relic and a national 4A-level tourist attraction.",
+      "address": "128 Binjiang North Street, Xiangcheng District",
+      "directions": "take bus lines 6, 29, or 512 to Shizijie Stop, then walk about 980 meters to reach the site",
+      "hours": "24hours",
+      "price": "Free"
+    },
+    "gen-longzhong-scenic-spot-1979921": {
+      "page": "Xiangyang",
+      "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+      "name": "Gulongzhong Scenic Area",
+      "text": "Gulongzhong Scenic Area, a national 5A tourist attraction, is renowned as the retreat of Zhuge Liang during his youth and the site of the famous “Three Visits to the Thatched Cottage” and “Longzhong Plan” stories. Key sites include Zhuge’s Cottage, the Hall of Three Visits, and the Wuhou Shrine, with the preserved “Ten Views of Longzhong” from the Ming dynasty adding to its cultural and scenic appeal.",
+      "address": "No. 461-1 Longzhong Road, Xiangcheng District",
+      "directions": "take Bus No. 6 to Gulongzhong Tourist Center North Gate Station, then walk about 340 meters to reach the site",
+      "hours": "08:00-17:00",
+      "price": "¥82"
+    },
+    "gen-guangde-temple-476545": {
+      "page": "Xiangyang",
+      "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+      "name": "Guangde Temple",
+      "text": "Guangde Temple was built during the Tang dynasty and renamed during the Ming dynasty. It features traditional Ming and Qing architectural styles. Highlights include the Mahavira Hall, Sutra Library, and the brick-and-stone Duobao Pagoda, a national protected relic from the Ming period. The temple’s ancient ginkgo tree, revered since imperial times, adds to its rich historical and cultural significance.",
+      "address": "About 250m southwest of the intersection of Liujiaying Road and Longzhong Avenue, Xiangcheng District",
+      "directions": "take Bus No. 512 to Sangu Lukou Station, then walk about 439 meters to reach the site",
+      "hours": "08:00-18:00",
+      "price": "Free"
+    },
+    "gen-migong-temple-7004560": {
+      "page": "Xiangyang",
+      "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+      "name": "Mi Gong Temple",
+      "text": "Mi Gong Temple, built in memory of Mi Fu, a renowned calligrapher and painter of the Northern Song dynasty, dates back to the Yuan period and features preserved Qing-style architecture. The temple houses numerous stone inscriptions and rubbings, including reproductions of Mi Fu’s works. It’s an excellent place to appreciate traditional Chinese calligraphy and explore Xiangyang’s cultural heritage.",
+      "address": "No. 2 Jiefang Road, Fancheng District",
+      "directions": "take Bus No. 2 to Mi Gong Temple North Station, then walk about 206 meters to reach the site",
+      "hours": "08:00-17:30",
+      "price": "¥25"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-xiangyang-zhuge-liang-thatched-hut",
+      "source": "generated",
+      "title": {
+        "fr": "Zhuge Liang thatched hut",
+        "en": "Zhuge Liang thatched hut",
+        "zh": "诸葛草庐"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiangyang.",
+        "en": "The hut where Three Kingdoms warlord/Shu-Han King Liu Bei visited three times to recruit Zhuge Liang.",
+        "zh": "襄阳的景点。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 31.9904146,
+        "lng": 112.0305064
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Zhuge Liang thatched hut",
+        "text": "The hut where Three Kingdoms warlord/Shu-Han King Liu Bei visited three times to recruit Zhuge Liang. The scenic area is supposedly where Zhuge Liang lived and studied at the time. There's an academy where he studied, temple dedicated to him, a cave, and a well that he used. The hut is a replica but based supposedly on a very old one from Yuan dynasty. The temple has been rebuilt many times after burning down and expanded about once every dynasty.",
+        "address": "in Gulongzhong scenic area (古隆中) about 12 km west of old city",
+        "hours": "08:30-17:00",
+        "price": "87 RMB"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-tangcheng-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "Tangcheng Scenic Area",
+        "en": "Tangcheng Scenic Area",
+        "zh": "襄阳唐城风景区"
+      },
+      "summary": {
+        "fr": "À faire à Xiangyang.",
+        "en": "Tangcheng Scenic Area, a national 4A tourist attraction covering about 3.7 million square meters, features grand Tang-style architectural complexes such as the Triumph Tower, Mingde Gate, and Qinglong Temple.",
+        "zh": "襄阳的体验。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 31.99,
+        "lng": 112.19
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Tangcheng Scenic Area",
+        "text": "Tangcheng Scenic Area, a national 4A tourist attraction covering about 3.7 million square meters, features grand Tang-style architectural complexes such as the Triumph Tower, Mingde Gate, and Qinglong Temple. It serves as a filming location for many productions and hosts live performances that recreate the splendor of the Tang dynasty. Nearby shops offer costume and photography experiences, allowing visitors to dress up and capture the charm of the Tang era.",
+        "address": "Group 4, Shijiamiao Community, Xiangcheng District",
+        "hours": "08:30-17:30 (Day Session), 17:30-22:30 (Night Session)",
+        "price": "¥90"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-guanjia-lane",
+      "source": "generated",
+      "title": {
+        "fr": "Guanjia Lane",
+        "en": "Guanjia Lane",
+        "zh": "管家巷"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Xiangyang.",
+        "en": "Guanjia Lane is a historic street in the Ancient City that blends tradition and modern culture.",
+        "zh": "襄阳的历史街区。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.03,
+        "lng": 112.16
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Guanjia Lane",
+        "text": "Guanjia Lane is a historic street in the Ancient City that blends tradition and modern culture. Featuring Ming-Qing-style architecture, it offers local cuisine, traditional crafts, and immersive performances such as Poetic Xiangyang and Chivalrous Xiangyang.",
+        "address": "50m north of Xiangyang No. 33 Middle School, Gulou area",
+        "hours": "10:00-22:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-oct-fantasy-land-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "OCT Fantasy Land Scenic Area",
+        "en": "OCT Fantasy Land Scenic Area",
+        "zh": "华侨城奇幻乐园景区"
+      },
+      "summary": {
+        "fr": "À faire à Xiangyang.",
+        "en": "A large theme park featuring amusement rides, themed zones, and performances, integrating entertainment, cultural elements, and leisure facilities.",
+        "zh": "襄阳的体验。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.01,
+        "lng": 112.27
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "OCT Fantasy Land Scenic Area",
+        "text": "A large theme park featuring amusement rides, themed zones, and performances, integrating entertainment, cultural elements, and leisure facilities.",
+        "address": "In Wonder Town, OCT Fantasy Resort, Xiangzhou District",
+        "hours": "10:00-18:00 (Day Session)， 16:00-22:00 (Night Session)",
+        "price": "¥128",
+        "website": "https://www.xyoct.com/xyhqc/index.shtml"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-xin-shenyun-hanjiang-cruise",
+      "source": "generated",
+      "title": {
+        "fr": "Xin Shenyun Hanjiang Cruise",
+        "en": "Xin Shenyun Hanjiang Cruise",
+        "zh": "新神韵汉江游轮"
+      },
+      "summary": {
+        "fr": "Balade en bateau à Xiangyang.",
+        "en": "Xin Shenyun Hanjiang Cruise is a luxury sightseeing cruise featuring a ship design inspired by Three Kingdoms culture, with three observation decks and modern facilities.",
+        "zh": "襄阳的游船。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.04,
+        "lng": 112.15
+      },
+      "category": "cruise",
+      "subCategory": {
+        "fr": "Balade en bateau",
+        "en": "Boat trip",
+        "zh": "游船"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Xin Shenyun Hanjiang Cruise",
+        "text": "Xin Shenyun Hanjiang Cruise is a luxury sightseeing cruise featuring a ship design inspired by Three Kingdoms culture, with three observation decks and modern facilities. The route along the Hanjiang River offers views of landmarks such as Changhong Bridge, Wolong Bridge, and the ancient city walls. The cruise provides daytime historical and cultural tours as well as nighttime light show experiences, along with traditional performances and interactive activities.",
+        "address": "Longzikou Wharf, Yanjiang Avenue, Fancheng District",
+        "hours": "09:00-20:00",
+        "price": "¥78"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-yachun-wang",
+      "source": "generated",
+      "title": {
+        "fr": "Yachun Wang",
+        "en": "Yachun Wang",
+        "zh": "鸭唇王·襄阳特色菜·始于1998"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiangyang.",
+        "en": "“Yachun Wang” is a well-known specialty food brand in Xiangyang, featuring duck lips as its signature dish, combining Sichuan and Jingchu flavors with a crispy exterior and tender interior.",
+        "zh": "襄阳的餐厅。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.09,
+        "lng": 112.26
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Yachun Wang",
+        "text": "“Yachun Wang” is a well-known specialty food brand in Xiangyang, featuring duck lips as its signature dish, combining Sichuan and Jingchu flavors with a crispy exterior and tender interior. The brand also offers dishes such as the “Three Duck Treasures,” pickled fish, and lotus root with pork rib soup, showcasing Xiangyang’s rich, flavorful, and rustic cuisine.",
+        "address": "No. 28-1-006-010, Zone 7, Haoran Cultural Street, Dongjin Century City, Dongjin New District, Jingkai District",
+        "hours": "10:00-21:00",
+        "price": "¥50（per person on average）"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-xiao-s-kitchen",
+      "source": "generated",
+      "title": {
+        "fr": "Xiao’s Kitchen",
+        "en": "Xiao’s Kitchen",
+        "zh": "肖家厨房·襄阳菜·唐城·古城美食"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiangyang.",
+        "en": "Xiao’s Kitchen is a chain restaurant focusing on local Xiangyang flavors, offering classic Xiangyang dishes and homestyle food, combining traditional taste with a cozy atmosphere.",
+        "zh": "襄阳的餐厅。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.03,
+        "lng": 112.17
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Xiao’s Kitchen",
+        "text": "Xiao’s Kitchen is a chain restaurant focusing on local Xiangyang flavors, offering classic Xiangyang dishes and homestyle food, combining traditional taste with a cozy atmosphere.",
+        "address": "1st Floor, Longxin Jiayuan, Panggong 1st Road, Xiangcheng District",
+        "hours": "09:00-22:30",
+        "price": "¥66（per person on average）"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-xinguiyuan-jiuxuan-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Xinguiyuan Jiuxuan Restaurant",
+        "en": "Xinguiyuan Jiuxuan Restaurant",
+        "zh": "新贵园酒轩·随州菜"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiangyang.",
+        "en": "The restaurant specializes in Suizhou cuisine, featuring dishes such as turtle stew with chicken, steamed pork with rice flour, and Suizhou-style tofu skin, along with selected Sichuan, Hunan, Cantonese, and local flavors.",
+        "zh": "襄阳的餐厅。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.07,
+        "lng": 112.16
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Xinguiyuan Jiuxuan Restaurant",
+        "text": "The restaurant specializes in Suizhou cuisine, featuring dishes such as turtle stew with chicken, steamed pork with rice flour, and Suizhou-style tofu skin, along with selected Sichuan, Hunan, Cantonese, and local flavors.",
+        "address": "No. 33 Qinghe Road, Qilihe Subdistrict",
+        "directions": "take Bus 536 to Chunyuandong Road-Hanjiang Industrial Park Station, then walk 382 meters to reach the destination",
+        "hours": "09:00-21:30",
+        "price": "¥53（per person on average）"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-yelaixiang-barbecue",
+      "source": "generated",
+      "title": {
+        "fr": "Yelaixiang Barbecue",
+        "en": "Yelaixiang Barbecue",
+        "zh": "夜来香烧烤"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiangyang.",
+        "en": "This long-established spot specializes in charcoal-grilled items such as pork belly, yellow croaker, and oysters, and also serves hotpot, Hunan dishes, and simple stir-fries.",
+        "zh": "襄阳的餐厅。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.07,
+        "lng": 112.14
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Yelaixiang Barbecue",
+        "text": "This long-established spot specializes in charcoal-grilled items such as pork belly, yellow croaker, and oysters, and also serves hotpot, Hunan dishes, and simple stir-fries.",
+        "address": "No. 9 Changhong North Road, Wanda North Road",
+        "directions": "take Bus 532 to Wanda Plaza Station, then walk 441 meters to reach the destination",
+        "hours": "10:30-03:00",
+        "price": "¥47（per person on average）"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-laofancheng-beef-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Laofancheng Beef Noodles",
+        "en": "Laofancheng Beef Noodles",
+        "zh": "老樊城牛肉面"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiangyang.",
+        "en": "Laofancheng Beef Noodles is a noodle restaurant serving Xiangyang-style beef noodles, featuring alkaline noodles and beef broth with pieces of beef.",
+        "zh": "襄阳的餐厅。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.07,
+        "lng": 112.16
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Laofancheng Beef Noodles",
+        "text": "Laofancheng Beef Noodles is a noodle restaurant serving Xiangyang-style beef noodles, featuring alkaline noodles and beef broth with pieces of beef.",
+        "address": "No. 36-20 Qinghe Road, Fancheng District",
+        "directions": "take Bus 536 to Dongtai Station, then walk 188 meters to reach the destination",
+        "hours": "24hours",
+        "price": "¥11（per person on average）"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-bieyucheng-tea",
+      "source": "generated",
+      "title": {
+        "fr": "Bieyucheng Tea",
+        "en": "Bieyucheng Tea",
+        "zh": "别禹成茶"
+      },
+      "summary": {
+        "fr": "Maison de thé à Xiangyang.",
+        "en": "Bieyucheng Tea is a local tea brand from Xiangyang, specializing in beverages that combine traditional tea with modern milk tea and tea-based coffee.",
+        "zh": "襄阳的茶馆。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.07,
+        "lng": 112.14
+      },
+      "category": "tea-house",
+      "subCategory": {
+        "fr": "Maison de thé",
+        "en": "Teahouse",
+        "zh": "茶馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Bieyucheng Tea",
+        "text": "Bieyucheng Tea is a local tea brand from Xiangyang, specializing in beverages that combine traditional tea with modern milk tea and tea-based coffee. The drinks are lightly flavored with a strong tea aroma, and seasonal products are offered.",
+        "address": "3F, Wanda Plaza, No. 9 Changhong North Road, High-tech Zone",
+        "directions": "take Bus 532 to Zhuge Liang Square Station, then walk 476 meters to reach the destination",
+        "hours": "10:00-22:00",
+        "price": "¥14（per person on average）"
+      }
+    },
+    {
+      "slug": "wv-xiangyang-libo-milk-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Libo Milk & Coffee",
+        "en": "Libo Milk & Coffee",
+        "zh": "丽波奶咖"
+      },
+      "summary": {
+        "fr": "Café à Xiangyang.",
+        "en": "Libo Milk & Coffee is a local tea brand in Xiangyang, offering milk-based coffee, pure tea, fruit tea, and desserts.",
+        "zh": "襄阳的咖啡馆。"
+      },
+      "citySlug": "xiangyang",
+      "district": {
+        "fr": "Xiangyang",
+        "en": "Xiangyang",
+        "zh": "襄阳"
+      },
+      "coordinates": {
+        "lat": 32.01,
+        "lng": 112.13
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiangyang",
+        "url": "https://en.wikivoyage.org/wiki/Xiangyang",
+        "name": "Libo Milk & Coffee",
+        "text": "Libo Milk & Coffee is a local tea brand in Xiangyang, offering milk-based coffee, pure tea, fruit tea, and desserts. Its drinks feature a combination of milk and coffee flavors, with low-sugar and zero-calorie options available.",
+        "address": "No. 58 Huanshan South Road, Tanxi Subdistrict",
+        "directions": "take Bus 8, 28, or 29 to Yingpancun Station, then walk 331 meters to reach the destination",
+        "hours": "09:00-21:00‌",
+        "price": "¥34（per person on average）"
+      }
+    }
+  ]
+}

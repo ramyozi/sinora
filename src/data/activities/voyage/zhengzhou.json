@@ -1,0 +1,807 @@
+{
+  "enrich": {
+    "gen-zhengzhou-shang-city-site-203132": {
+      "page": "Zhengzhou",
+      "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+      "name": "Shang Dynasty Wall Ruins",
+      "text": "You can see remnants of the wall in the east side of town. Be warned: these mounds are not terribly impressive.",
+      "address": "Intersection of Dongda Street and Chengdong Road, Guancheng Hui District (管城回族区东大街与城东路交叉口)",
+      "directions": "a few hundred metres east of Dongda Street Metro Station on Line 2; Bus # 206 and s162",
+      "hours": "Normally open 09:00-17:00. Opens at 06:00 during the first 15 days of Chinese New Year",
+      "price": "Free"
+    },
+    "gen-erqi-memorial-tower-0973930": {
+      "page": "Zhengzhou",
+      "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+      "name": "Er Qi (February 7) Memorial Tower",
+      "text": "Museum inside a rather garish double pagoda that looms over February 7 Square. Inside there are exhibits explaining the city's development.",
+      "address": "Er Qi Square, 230 Er Qi Road, Er Qi District (二七区二七路230号二七广场)",
+      "directions": "just outside Er Qi Square Station on Metro Line 1",
+      "hours": "09:00-17:00, closed on Mondays",
+      "price": "Free",
+      "website": "http://www.zz27.com.cn/"
+    },
+    "gen-henan-museum-0044713": {
+      "page": "Zhengzhou",
+      "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+      "name": "Henan Museum",
+      "text": "This monolithic pyramid-shaped museum is worth a visit (the main building is under renovation as of August 2019, but the museum is still open). Learn about ancient civilizations in the area (most of which were not based in Zhengzhou, but nearby cities such as Kaifeng and Luoyang), and even see a dinosaur bone or two in the area. The museum is one of the three key museums in China along with one in Beijing. If you are into modern art, this is not the place for you. It generally has acceptable squat toilets on the first floor. There is an English audio tour you can rent, and there are cheapish lockers to store your stuff. Come to see old pottery from the Song dynasty, old bells, bronzes, things like that, but anything more recent does not have English captions. Don't miss the Ivory cabbage. Across the street is a coffee house that makes ok tea and coffee for about ¥30 and has comfortable chairs.",
+      "address": "8 Nongye Road, Jinshui District (金水区农业路8号)",
+      "directions": "in the north part of the city, 1 km west of Guanhutun Station on Metro Line 2; bus routes b2, b11, b18 and b102",
+      "hours": "09:00-17:30, closes at 17:00 in winter, no tickets issued in last 60 minutes, closed on Mondays",
+      "price": "Free",
+      "website": "http://english.chnmus.net/"
+    },
+    "gen-yellow-river-museum-1177848": {
+      "page": "Zhengzhou",
+      "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+      "name": "Yellow River Museum",
+      "text": "A natural history museum focused on the Yellow River.",
+      "address": "Northeast corner of the intersection of Yingbin Road and Huayuan Road, Huiji District (惠济区迎宾路花园路交叉口东北角)",
+      "directions": "bus # 32, 79, 196, 263, 270, y11 and tourist bus 6; you can take bus # 32, 270 and tourist bus 6 from the northern teminus of Metro Line 2",
+      "hours": "March 16th to November 15th: 09:00-17:00. November 16th to March 15th: 09:00-16:30, no entry in last 60 minutes, closed on Mondays",
+      "price": "Free"
+    },
+    "gen-people-s-park-zhengzhou-0115785": {
+      "page": "Zhengzhou",
+      "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+      "name": "People's Park",
+      "text": "Has a theme park inside with a quaint Ferris Wheel that is worth riding.",
+      "address": "97 Er Qi Road, Er Qi District (二七区北二七路97号)",
+      "directions": "bus # 6, 21, 28, 34, 603, 906, 966 and y6 will take you to the east gate; bus # 8, 78, 91, 100, 302, b20, y21 and Tourist Bus 16 will take you to the west gate; Metro Line 3, which is due for completion in late 2020, will include a station near the west gate",
+      "hours": "06:00-21:00",
+      "price": "Free"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-zhengzhou-zhengzhou-confucius-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Zhengzhou Confucius Temple",
+        "en": "Zhengzhou Confucius Temple",
+        "zh": "郑州文庙"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Zhengzhou.",
+        "en": "The Zhengzhou Confucius Temple is a historical building complex dedicated to Confucius.",
+        "zh": "郑州的宗教场所。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.749161,
+        "lng": 113.682317
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Zhengzhou Confucius Temple",
+        "text": "The Zhengzhou Confucius Temple is a historical building complex dedicated to Confucius. The first temple was built here in the first century AD, and it has been rebuilt several times after being damaged or destroyed by wars and fires. The Dacheng Hall, dating from the Qing Dynasty, is the main historic building in the complex, while many of the other buildings are modern reconstructions. The Dacheng Hall, which dates from the Qing Dynasty, is the main building of historical value. The other buildings that make up the complex are largely modern reconstructions.",
+        "address": "301 Dongda Street, Guancheng Hui District (管城回族区东大街301号)",
+        "directions": "near the metro station of the same name on Line 3",
+        "hours": "08:00-17:30",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-ruyi-lake",
+      "source": "generated",
+      "title": {
+        "fr": "Ruyi Lake",
+        "en": "Ruyi Lake",
+        "zh": "如意湖"
+      },
+      "summary": {
+        "fr": "Site naturel à Zhengzhou.",
+        "en": "The centrepiece of the Zhengzhou New Area, surrounded by an impressive ring of modern apartments, malls and office towers, including the Henan Arts Centre, and crowned by a JW Marriott designed like a Chinese lantern.",
+        "zh": "郑州的自然景观。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.77349,
+        "lng": 113.7204
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Ruyi Lake",
+        "text": "The centrepiece of the Zhengzhou New Area, surrounded by an impressive ring of modern apartments, malls and office towers, including the Henan Arts Centre, and crowned by a JW Marriott designed like a Chinese lantern. The area is lit up in a charmingly tacky fashion at night.",
+        "address": "Jinshui District (金水区)",
+        "directions": "Metro Line 1 to Exhibition Centre (会展中心) station"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-zhongyuan-tower",
+      "source": "generated",
+      "title": {
+        "fr": "Zhongyuan Tower",
+        "en": "Zhongyuan Tower",
+        "zh": "中原福塔"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhengzhou.",
+        "en": "This 388-metre high tower is the 10th tallest tower in the world and has great views of the city.",
+        "zh": "郑州的景点。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.723890292,
+        "lng": 113.7229134088
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HnzyftB.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:HnzyftB.jpg",
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Zhongyuan Tower",
+        "text": "This 388-metre high tower is the 10th tallest tower in the world and has great views of the city. On the third and fourth floors of the observation deck, you can see the largest panoramic painting in the world.",
+        "address": "1206 Hanghai East Road, Guancheng Hui District (管城回族区航海东路1206号)",
+        "directions": "Zhongyuan Tower Station, Metro Line 5",
+        "hours": "09:30-19:00",
+        "price": "Standard ticket price is ¥98. Children under 1.2 metres in height and adults over 70 may enter for free",
+        "website": "http://www.zhongyuanfuta.com/"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-henan-drama-fantasy-city",
+      "source": "generated",
+      "title": {
+        "fr": "Henan Drama Fantasy City",
+        "en": "Henan Drama Fantasy City",
+        "zh": "只有河南·戏剧幻城"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhengzhou.",
+        "en": "The park is built with 56 blocks, featuring yellow earthen walls as the main architectural style.",
+        "zh": "郑州的景点。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.799468,
+        "lng": 114.002787
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Henan Drama Fantasy City",
+        "text": "The park is built with 56 blocks, featuring yellow earthen walls as the main architectural style. It includes three large theaters and 18 small theaters. Through immersive theater, it tells stories about land, grain, and cultural heritage, while the three main theaters showcase Henan’s history and local culture, offering visitors an engaging, first-hand experience.",
+        "address": "Northwest corner of Ping’an Avenue and Guangxin Street intersection, Dameng Subdistrict",
+        "hours": "daily 10:00-20:00",
+        "price": "¥285 per person",
+        "website": "https://www.zhongmu.gov.cn/jqjd/5895435.jhtml"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-henan-geological-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Henan Geological Museum",
+        "en": "Henan Geological Museum",
+        "zh": "河南省地质博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Zhengzhou.",
+        "en": "Contains rock specimens, and many fossils, including dinosaur fossils.",
+        "zh": "郑州的博物馆。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.7667960731,
+        "lng": 113.7453037479
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Henan Geological Museum",
+        "text": "Contains rock specimens, and many fossils, including dinosaur fossils. Visitors are required to show their ID.",
+        "address": "18 Jinshui East Road, Zhengdong New District (郑东新区金水东路18)",
+        "directions": "just outside the western exits of Nongye South Road on Metro Line 1; bus routes 43, 47, 115, 186, b38, k901, k902, s131 and y13",
+        "hours": "09:00-16:30, no tickets issued after 16:00, closed on Mondays (except public holiday Mondays)",
+        "price": "Tickets are free",
+        "website": "http://www.hngm.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-henan-museum-of-science-and-technology",
+      "source": "generated",
+      "title": {
+        "fr": "Henan Museum of Science and Technology",
+        "en": "Henan Museum of Science and Technology",
+        "zh": "河南省科学技术馆"
+      },
+      "summary": {
+        "fr": "Musée à Zhengzhou.",
+        "en": "One of the largest science and technology museums in China. Before visiting the museum, visitors are expected to make a booking on the museum's WeChat account, which can be found by searching '河南省科技馆' on WeChat.",
+        "zh": "郑州的博物馆。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.777528,
+        "lng": 113.861286
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Henan Museum of Science and Technology",
+        "text": "One of the largest science and technology museums in China. Before visiting the museum, visitors are expected to make a booking on the museum's WeChat account, which can be found by searching '河南省科技馆' on WeChat. The booking must be done at least two days before the day you intend to visit.",
+        "address": "Northeast side of intersection of Zhengkai Avenue and Yangqiao Avenue, Zhongmu County (中牟县郑开大道与杨桥大道交叉口东北侧)",
+        "directions": "the easiest way to get here is probably to get bus no. 312 from outside Exit B of the Zhengzhou Sports Center station on Metro Line 1",
+        "hours": "Thu-Sun 09:30-17:00",
+        "price": "General entry is free, movie tickets cost ¥30, entry tickets to the children's amusement park are also ¥30",
+        "website": "https://www.hstm.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-yellow-river-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "Yellow River Scenic Area",
+        "en": "Yellow River Scenic Area",
+        "zh": "黄河风景区"
+      },
+      "summary": {
+        "fr": "Site naturel à Zhengzhou.",
+        "en": "Scenic area consisting of five scenic spots, Five Dragons Peak, Camel Mountain Range, Yueshan Temple, Stone Figures, and the Ancient City of Liubang and Xiangyu.",
+        "zh": "郑州的自然景观。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.950911,
+        "lng": 113.519703
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/First_Emperors%2C_Yellow_River_Park%2C_Zhengzhou%2C_Henan_Province.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:First_Emperors%2C_Yellow_River_Park%2C_Zhengzhou%2C_Henan_Province.jpg",
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Yellow River Scenic Area",
+        "text": "Scenic area consisting of five scenic spots, Five Dragons Peak, Camel Mountain Range, Yueshan Temple, Stone Figures, and the Ancient City of Liubang and Xiangyu.",
+        "address": "No. 1 Yellow River South Bank, Jiangshan Road, Huiji District (惠济区江山路黄河南岸1号)",
+        "directions": "take Tourist Bus 16 (游16路) from Zhengzhou Railway Station; you can also take a train, though the Yellow River Scenic Area Station (黄河景区站) is about 2 km from the scenic area",
+        "hours": "06:30-19:00 (June to September), 06:00-19:30 (October to May)",
+        "price": "¥60"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-zhengzhou-zoo",
+      "source": "generated",
+      "title": {
+        "fr": "Zhengzhou Zoo",
+        "en": "Zhengzhou Zoo",
+        "zh": "郑州市动物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Zhengzhou.",
+        "en": "More depressing than it is impressive in any way. Some of their imported animals include turkeys and coyotes which might be interesting for a local but hardly for a foreigner.",
+        "zh": "郑州的公园。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.7905,
+        "lng": 113.6792
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Zhengzhou Zoo",
+        "text": "More depressing than it is impressive in any way. Some of their imported animals include turkeys and coyotes which might be interesting for a local but hardly for a foreigner. If you generally enjoy zoos, you may very well walk away sad at how the animals are cared for, or not in this case.",
+        "address": "103 Huayuan Road, Jinshui District (金水区花园路103号)",
+        "directions": "just outside Guanhutun Station on Metro Line 2",
+        "hours": "07:30-17:30 (winter and spring), 07:30-18:00 (summer and autumn)",
+        "price": "Entry fee is ¥30, cable car tickets are ¥10 one-way",
+        "website": "http://www.zhengzhouzoo.cn/"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-yellow-emperor-s-palace",
+      "source": "generated",
+      "title": {
+        "fr": "Yellow Emperor's Palace",
+        "en": "Yellow Emperor's Palace",
+        "zh": "黄帝宫"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhengzhou.",
+        "en": "The Yellow Emperor is the mythological ancestor of all Chinese people and is traditionally believed to have ruled over China between 2698 and 2598 BC. The 'palace' is essentially a temple dedicated to the worship of the Yellow Emperor.",
+        "zh": "郑州的景点。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.481259,
+        "lng": 113.534054
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Yellow Emperor's Palace",
+        "text": "The Yellow Emperor is the mythological ancestor of all Chinese people and is traditionally believed to have ruled over China between 2698 and 2598 BC. The 'palace' is essentially a temple dedicated to the worship of the Yellow Emperor. It was first built during the 10th century AD and has been renovated several times over the centuries. Today, the site is part of the tourist resort known as Enjoyland. You will find it on the north side of the Yunyangong Reservoir, a few hundred metres southwest of Lehai Water World.",
+        "address": "Enjoyland International Tourist Resort, Xinmi City (银基国际旅游度假区)",
+        "directions": "37 km southwest of Zhengzhou City, take bus # 563 from the Xinghua Street Bus Stop (兴华街公交站) about 600 m east of Jiliyan Metro Station on Line 5; get off at the second last stop and walk from there or catch a taxi; the site is about 1 km from the bus stop",
+        "hours": "08:00-18:00",
+        "price": "¥30"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-century-fun-park",
+      "source": "generated",
+      "title": {
+        "fr": "Century Fun Park",
+        "en": "Century Fun Park",
+        "zh": "郑州世纪欢乐园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Zhengzhou.",
+        "en": "It is quite a huge amusement park. Be aware most rides have a 90-kg limit for anyone using them, sometimes staff can be strict and refuse to let you ride even after you have paid to get in.",
+        "zh": "郑州的公园。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.7318,
+        "lng": 113.7131
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Century Fun Park",
+        "text": "It is quite a huge amusement park. Be aware most rides have a 90-kg limit for anyone using them, sometimes staff can be strict and refuse to let you ride even after you have paid to get in.",
+        "address": "1 Shihua Road, Guancheng Hui District (管城回族区石化路1号)",
+        "directions": "20-30 minutes away from Er Qi Square; about 1.4 km north of Qili River Station on Metro Line 5; bus routes 321, b15, s126, and s163",
+        "hours": "09:00-17:30 (March 15th-October 14th), 09:30-17:30 (October 15th-March 14th), 17:00-22:00 (extended opening hours on select days)",
+        "price": "¥160 (adults), ¥80 (children between 1.2 and 1.5 metres in height), ¥50 (special price for entry after 17:00). Free entry is granted to children under 1.2 m in height and adults over 70"
+      }
+    },
+    {
+      "slug": "wv-zhengzhou-hui-ji-mutton-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Hui Ji Mutton Noodles",
+        "en": "Hui Ji Mutton Noodles",
+        "zh": "Hui Ji Mutton Noodles"
+      },
+      "summary": {
+        "fr": "Restaurant à Zhengzhou.",
+        "en": "Hui Ji Mutton Noodles is one of the well-known places to try traditional Henan food in Zhengzhou.",
+        "zh": "郑州的餐厅。"
+      },
+      "citySlug": "zhengzhou",
+      "district": {
+        "fr": "Zhengzhou",
+        "en": "Zhengzhou",
+        "zh": "郑州"
+      },
+      "coordinates": {
+        "lat": 34.758132,
+        "lng": 113.67503
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Zhengzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhengzhou",
+        "name": "Hui Ji Mutton Noodles",
+        "text": "Hui Ji Mutton Noodles is one of the well-known places to try traditional Henan food in Zhengzhou. The restaurant was established in 1950 and has become famous for its Huimian, a local noodle dish served with a rich mutton broth. The noodles are handmade and usually served with mutton, tofu skin, vegetables and other ingredients. The soup is rich and flavorful, while the noodles are soft but chewy. Visitors can also order mutton skewers, cold dishes and other local specialties. For travelers who want to experience a classic taste of Zhengzhou, Hui Ji is a good choice.",
+        "address": "3 Renmin Road",
+        "directions": "near Renmin Road Metro Station in downtown Zhengzhou.",
+        "hours": "11:00-22:00",
+        "price": "¥30-50"
+      }
+    }
+  ]
+}

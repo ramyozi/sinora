@@ -1,0 +1,2357 @@
+{
+  "enrich": {
+    "gen-gulangyu-1025339": {
+      "page": "Xiamen/Gulangyu",
+      "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+      "name": "Gulangyu International Calligraphic Carving Art Gallery",
+      "text": "A small gallery of carved calligraphy from Chinese, Japanese, and Korean artists. Entrance near the main gate of Shuzhuang Garden.",
+      "address": "7 Gangzihou Road (港仔后路7号)",
+      "hours": "08:15-17:45 (winter), 08:15-18:15 (summer)",
+      "price": "Admission normally ¥10"
+    },
+    "gen-shuzhuang-garden-3101932": {
+      "page": "Xiamen/Gulangyu",
+      "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+      "name": "Shuzhuang Garden",
+      "text": "Named after the original owner Lin Erjia (aka ShuZhuang), a wealthy Taiwanese businessman who fled here when Japan took Taiwan in the 1890s. Highlights include the 44 bridge, the Piano Museum (see below) and the rockery with hidden sculptures of all 12 zodiac animals. There is also a small private art museum to the right of the main entrance.",
+      "address": "7 Gangzihou Road (港后路7号)",
+      "directions": "on the left as you walk from the ferry terminal toward sunlight rock",
+      "hours": "07:30-20:30 (winter), 07:30-21:00 (summer)",
+      "price": "¥30"
+    },
+    "gen-bailuzhou-park-6868496": {
+      "page": "Xiamen/Xiamen Island",
+      "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+      "name": "Bailuzhou Park",
+      "text": "A large park that includes hotels, bars, restaurants and shopping. Go around 8:30PM and enjoy the vendors, music, and dancing.",
+      "address": "565 Bailuzhou Street, Siming District (思明区白鹭洲路565号)",
+      "directions": "On an island in the lake, crossed by a bridge, east of the Marco Polo on the north side and of the bus station on the south. Bus routes 8, 26, 97 and 758",
+      "hours": "Open all day",
+      "price": "Free"
+    },
+    "gen-south-putuo-temple-1181439": {
+      "page": "Xiamen/Xiamen Island",
+      "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+      "name": "Nanputuo Temple",
+      "text": "This is a large Buddhist temple complex, with parts being over a thousand years old, mainly dedicated to the bodhisatva Guan Yin who is sometimes described as the Goddess of Mercy. Mount Putuo in Zhejiang is one of China's \"Four Great Mountains of Buddhism\"; \"Nanputuo\" means \"south Putuo\". Visitors can climb the mountain behind the temple for beautiful views of Xiamen and surrounding nature. The mountain is also littered with small enclaves with hundreds of Buddhist statuettes. The temple contains multiple vegetarian restaurants.",
+      "address": "515 Siming South Rd, Siming District (思明区思明南路515号)",
+      "directions": "a bit north of the main university gate; Bus routes 1, 21, 45, 309, 751, 841 and b1",
+      "hours": "04:00-18:00",
+      "price": "Free",
+      "website": "http://www.nanputuo.com"
+    },
+    "gen-hulishan-fort-6479317": {
+      "page": "Xiamen/Xiamen Island",
+      "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+      "name": "Hulishan Fortress",
+      "text": "Xiamen has always been vulnerable to attack from the sea and various fortifications have been built over the centuries. The Ming built a fort to defend against Japanese pirates in 1387. The remains of Koxinga's fortifications from the late 1600s are now a tourist attraction on Gulangyu. Cold War era tourist attractions on Taiwan-controlled Kinmen off the coast include guns built for shelling Xiamen and bunkers built to protect against shells from Xiamen. The Hulishan Fortress was built in 1894 as part of China's Westernization Movement. The architecture is in a Qing Dynasty style. On the front of the platform there are “Wanggui platform” and “Pangui platform”, from which you can see the Dadan and Xiaodan islands through binoculars (¥4). You can even make out the sign promoting Chinese unification, installed on Dadan island by a Taiwanese general in the '80s. In the yard of the cannon platform there is a gorgeous wall sculpture named “the Soul of the Nation” and a water fountain.",
+      "address": "2 Zengcuo'an Road, Siming District (思明区曾厝埯路2号)",
+      "directions": "On the Southeastern headland of Xiamen Island. Bus routes 2, 20, 22, 29, 47, 48, 86, 87, 92, 96, 122, 135, 310, 659, 751 and 857. You can also get there on the sightseeing bus",
+      "hours": "08:00-18:00 (summer), 08:00-17:30 (winter)",
+      "price": "¥25",
+      "website": "http://www.xmhlspt.com/"
+    },
+    "gen-xiamen-botanical-garden-0889775": {
+      "page": "Xiamen/Xiamen Island",
+      "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+      "name": "10,000-Rock Botanical Garden",
+      "text": "Over 2 km² (500 acres) of gardens, some dedicated to particular plants such as bamboo, palms or coniferous trees, with a lake, bridges, several temples, a network of footpaths, a bonsai exhibit, and an exhibit hall with over a thousand types of flowers.",
+      "address": "Siming District (思明区)",
+      "directions": "The easy way to get there is by taxi. You can also walk there from Zhongshan Park metro station or take bus nos. 87, 309 or b3. Alternately, from either the university or the temple, climb the hill on the inland side (easier using the path behind the temple) and descend to the garden.",
+      "hours": "06:30-18:00",
+      "price": "¥30",
+      "website": "https://www.xiamenbg.com/"
+    },
+    "gen-overseas-chinese-museum-8889625": {
+      "page": "Xiamen/Xiamen Island",
+      "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+      "name": "Overseas Chinese Museum",
+      "text": "A museum of Overseas Chinese culture and history, started by Tan Kah Kee who also founded Xiamen University. The #21 bus, from the train station to the university with a Zhongshan Road stop, has a stop at the museum. Special attention is given to overseas Chinese who returned to, invested in, or aided the homeland in some way, including activists and military volunteers. Labels are mostly in Chinese. The third floor has an extensive collection of ancient Chinese bronzeware, pottery, and other art, which is interesting even if you can't read the labels.",
+      "address": "No.493 Siming Nan Lu (Siming South Road), Siming District (思明区思明南路493号)",
+      "directions": "About halfway from Zhongshan Road to the university. Bus routes 1, 2, 20, 21, 22, 29, 45, 48, 71, 86, 96, 122, 135, 324, 659, 841, and 857",
+      "hours": "09:30-18:00, no entry after 15:30, closed on Mondays",
+      "price": "Free and without registration needed",
+      "website": "http://www.hqbwy.org.cn"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-xiamen-celebrity-world-wax-museum-3d-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Celebrity World Wax Museum & 3D Art Museum",
+        "en": "Celebrity World Wax Museum & 3D Art Museum",
+        "zh": "世界名人蜡像·3"
+      },
+      "summary": {
+        "fr": "Musée à Xiamen, quartier Gulangyu.",
+        "en": "Includes waxworks of famous people from around the world.",
+        "zh": "厦门Gulangyu的博物馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.4471010942,
+        "lng": 118.0702296944
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Celebrity World Wax Museum & 3D Art Museum",
+        "text": "Includes waxworks of famous people from around the world.",
+        "address": "111 Lujiao Road (鹿礁路111号)",
+        "hours": "Daily 08:30-18:30",
+        "price": "¥60"
+      }
+    },
+    {
+      "slug": "wv-xiamen-oriental-fishbone-gallery",
+      "source": "generated",
+      "title": {
+        "fr": "Oriental Fishbone Gallery",
+        "en": "Oriental Fishbone Gallery",
+        "zh": "东方鱼骨艺术馆"
+      },
+      "summary": {
+        "fr": "Musée à Xiamen, quartier Gulangyu.",
+        "en": "Includes personalized explanations of every art-piece and autograph of the artist.",
+        "zh": "厦门Gulangyu的博物馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.4492028302,
+        "lng": 118.0635580229
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Oriental Fishbone Gallery",
+        "text": "Includes personalized explanations of every art-piece and autograph of the artist.",
+        "address": "No 27 Guxin Road (鼓新路27号)",
+        "hours": "09:00-17:00",
+        "price": "¥60",
+        "website": "http://www.fishbonepainting.com/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-koxinga-memorial-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Koxinga Memorial Museum",
+        "en": "Koxinga Memorial Museum",
+        "zh": "郑成功纪念馆"
+      },
+      "summary": {
+        "fr": "Musée à Xiamen, quartier Gulangyu.",
+        "en": "A rather small museum dedicted to Zheng Chenggong, or Koxinga as he is generally known in the West, who made his mark in history by driving the Dutch out of Taiwan in the 1660s.",
+        "zh": "厦门Gulangyu的博物馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.445434,
+        "lng": 118.061941
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Koxinga Memorial Museum",
+        "text": "A rather small museum dedicted to Zheng Chenggong, or Koxinga as he is generally known in the West, who made his mark in history by driving the Dutch out of Taiwan in the 1660s. His headquarters were on Dragon Head Hill at the south end of Gulangyu; a watchtower and some other fortifications remain, and the statue is nearby (see listing below). Having defeated the foreign devils, Koxinga is one of the few people regarded as a hero by the current governments of both China and Taiwan. Things the museum's account (Chinese only) does not mention are that his father, a seafaring merchant from the Quanzhou area, dabbled in piracy and that his mother was Japanese. As the Manchu conquerors who became the Qing dynasty moved south, the father surrendered and became a Qing official, but the son remained loyal to the Ming and fought on; at one point, his armies got as far as menacing Nanjing. Eventually, he found himself defeated on the mainland so he went off, bringing most of his army, and took over Taiwan. Koxinga's arrival was the first major Chinese incursion into Taiwan; many of his troops stayed and settled. This was followed by a surge of other immigration, mainly from the Xiamen, Quanzhou and Zhangzhou areas. Modern Taiwanese is essentially the Minnan dialect of those cities.",
+        "address": "73 Yongchun Road (永春路73号)",
+        "hours": "Tue-Sun 08:30-16:45",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-xiamen-statue-of-koxinga",
+      "source": "generated",
+      "title": {
+        "fr": "Statue of Koxinga",
+        "en": "Statue of Koxinga",
+        "zh": "郑成功石雕像"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Gulangyu.",
+        "en": "A 24-metre-high statue of Koxinga stands on a cliff looking toward Xiamen Island.",
+        "zh": "厦门Gulangyu的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.4438960942,
+        "lng": 118.0717846944
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Statue of Koxinga",
+        "text": "A 24-metre-high statue of Koxinga stands on a cliff looking toward Xiamen Island.",
+        "address": "Bright Moon Garden (皓月园), 3 Zhangzhou Road (漳州路3号)",
+        "directions": "5 minutes walk southeast of the ferry terminal",
+        "hours": "07:30-20:30 (winter), 07:30-21:00 (summer)",
+        "price": "¥15 (Bright Moon Garden entry fee)"
+      }
+    },
+    {
+      "slug": "wv-xiamen-shell-dream-world",
+      "source": "generated",
+      "title": {
+        "fr": "Shell Dream World",
+        "en": "Shell Dream World",
+        "zh": "贝壳梦幻世界"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Gulangyu.",
+        "en": "Part theme park, part museum. The museum is said to contain over 6800 varieties of seashells from over 60 different countries.",
+        "zh": "厦门Gulangyu的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.443976,
+        "lng": 118.059029
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Shell Dream World",
+        "text": "Part theme park, part museum. The museum is said to contain over 6800 varieties of seashells from over 60 different countries.",
+        "address": "5 Gusheng Road (鼓声路5号)",
+        "hours": "08:30-18:00 (summer), 08:30-17:20 (winter)",
+        "price": "¥78 (standard adult entry fee), ¥40 (persons aged between 60 and 69 as well as children between 1.2 and 1.5 metres in height). Children under 1.2 metres in height and persons over 70 years old are admitted for free. Tickets are cheaper if purchased online"
+      }
+    },
+    {
+      "slug": "wv-xiamen-bright-moon-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Bright Moon Garden",
+        "en": "Bright Moon Garden",
+        "zh": "皓月园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Xiamen, quartier Gulangyu.",
+        "en": "Bright Moon Garden (Haoyueyuan) is on the Covering Rock (Fudingyan) on the east (Xiamen side) coast of Gulangyu.",
+        "zh": "厦门Gulangyu的公园。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.4446110942,
+        "lng": 118.0706796944
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Bright Moon Garden",
+        "text": "Bright Moon Garden (Haoyueyuan) is on the Covering Rock (Fudingyan) on the east (Xiamen side) coast of Gulangyu. It covers an area of 3 hectares (30,000 square meters, about 7.5 acres) spreading along the shore with a sandy beach, rocks, trees and pavilions. Its name is from two lines of a poem about a King of Yanping. In the park stands a bronze sculpture of Koxinga (Zheng Chenggong) and some of his soldiers, 13.7 meters long and 4.7 meters high (about 45 by 15 feet).",
+        "address": "3 Zhangzhou Road (漳州路3号)",
+        "hours": "07:30-20:30 (winter), 07:30-21:00 (summer)",
+        "price": "¥15"
+      }
+    },
+    {
+      "slug": "wv-xiamen-xiamen-underwater-world",
+      "source": "generated",
+      "title": {
+        "fr": "Xiamen Underwater World",
+        "en": "Xiamen Underwater World",
+        "zh": "厦门海底世界"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Gulangyu.",
+        "en": "Admission is a steep ¥90 for adults, ¥50 for children/seniors, but you can just stand outside and take photos of the Jules Verne-esque octopus statue.",
+        "zh": "厦门Gulangyu的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.4488280942,
+        "lng": 118.0663776944
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Xiamen Underwater World",
+        "text": "Admission is a steep ¥90 for adults, ¥50 for children/seniors, but you can just stand outside and take photos of the Jules Verne-esque octopus statue.",
+        "address": "2 Longtou Road (龙头路2号)",
+        "directions": "from the ferry terminal, walk to the right and look for the big blue building",
+        "hours": "08:00-21:00 (April to October), 08:00-18:30 (November to March), no entry or ticket sales during last hour of operations",
+        "website": "http://www.xm-hdsj.com/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-sunlight-rock",
+      "source": "generated",
+      "title": {
+        "fr": "Sunlight Rock",
+        "en": "Sunlight Rock",
+        "zh": "日光岩"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Gulangyu.",
+        "en": "This is the highest point on the island with great views as far as Xiamen.",
+        "zh": "厦门Gulangyu的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.4449598302,
+        "lng": 118.0624120229
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Sunlight Rock",
+        "text": "This is the highest point on the island with great views as far as Xiamen. Entry included into Buddhist temple, the Aviary and a cable car ride to the aviary on Yingxiong Hill. Warning: climbing to the top involves a lot of stairs, so probably not good for young children or the elderly.",
+        "address": "62 Huangyan Road (晃岩路62号)",
+        "directions": "on Dragon Head Hill",
+        "hours": "07:30-20:30 (winter), 07:30-21:00 (summer)",
+        "price": "¥60"
+      }
+    },
+    {
+      "slug": "wv-xiamen-yuanxiangkou-fish-balls",
+      "source": "generated",
+      "title": {
+        "fr": "Yuanxiangkou Fish Balls",
+        "en": "Yuanxiangkou Fish Balls",
+        "zh": "原巷口鱼丸铺"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiamen, quartier Gulangyu.",
+        "en": "An award-winning shop that is most famous for its fish balls, which are stuffed with pork and cooked in a savory soup.",
+        "zh": "厦门Gulangyu的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.451056,
+        "lng": 118.062711
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Yuanxiangkou Fish Balls",
+        "text": "An award-winning shop that is most famous for its fish balls, which are stuffed with pork and cooked in a savory soup. Try the fish balls alone (¥6) or with noodles (¥8). Unless you're an adventurous foodie and/or read Chinese well enough to understand exactly what you're getting, however, skip the other \"snacks\" (小吃) even though they're supposed to be famous Gulangyu specialties.",
+        "address": "four locations around Gulangyu; one is behind the ICBC near the ferry terminal",
+        "website": "http://www.yxkyw.com"
+      }
+    },
+    {
+      "slug": "wv-xiamen-chu-family-coffee",
+      "source": "generated",
+      "title": {
+        "fr": "Chu Family Coffee",
+        "en": "Chu Family Coffee",
+        "zh": "褚家园咖啡馆"
+      },
+      "summary": {
+        "fr": "Café à Xiamen, quartier Gulangyu.",
+        "en": "Quiet and lovely place. They offer coffee, western-style food and desserts.",
+        "zh": "厦门Gulangyu的咖啡馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.445435,
+        "lng": 118.064779
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Chu Family Coffee",
+        "text": "Quiet and lovely place. They offer coffee, western-style food and desserts. A bit overpriced, like many of the venues on Gulangyu.",
+        "address": "15 Zhonghua Rd",
+        "hours": "Daily 11:00-21:00"
+      }
+    },
+    {
+      "slug": "wv-xiamen-mr-lin-shachamian",
+      "source": "generated",
+      "title": {
+        "fr": "Mr Lin Shachamian",
+        "en": "Mr Lin Shachamian",
+        "zh": "林氏沙茶面"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiamen, quartier Gulangyu.",
+        "en": "Local branch of the well regarded shacha (satay) noodle chain. Their specialty is the luxurious seafood version with abalone (鲍鱼海鲜沙茶面), but the meat version is quite tasty as well.",
+        "zh": "厦门Gulangyu的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Gulangyu",
+        "en": "Gulangyu",
+        "zh": "Gulangyu"
+      },
+      "coordinates": {
+        "lat": 24.451276,
+        "lng": 118.060345
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Gulangyu",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Gulangyu",
+        "name": "Mr Lin Shachamian",
+        "text": "Local branch of the well regarded shacha (satay) noodle chain. Their specialty is the luxurious seafood version with abalone (鲍鱼海鲜沙茶面), but the meat version is quite tasty as well.",
+        "directions": "near west end of Longshan Tunnel",
+        "hours": "10:00-20:00",
+        "price": "¥50"
+      }
+    },
+    {
+      "slug": "wv-xiamen-jiageng-park",
+      "source": "generated",
+      "title": {
+        "fr": "Jiageng Park",
+        "en": "Jiageng Park",
+        "zh": "嘉庚公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Xiamen, quartier Jimei.",
+        "en": "Also called Kah Kee Park. A beautiful park in memory of Tan Kah Kee (Chen Jiageng), a rubber baron who made an enormous fortune in Malaya and founded both Xiamen University and Jimei University, originally a trades school.",
+        "zh": "厦门Jimei的公园。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Jimei",
+        "en": "Jimei",
+        "zh": "Jimei"
+      },
+      "coordinates": {
+        "lat": 24.56858919832316,
+        "lng": 118.10110904238097
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Jimei",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Jimei",
+        "name": "Jiageng Park",
+        "text": "Also called Kah Kee Park. A beautiful park in memory of Tan Kah Kee (Chen Jiageng), a rubber baron who made an enormous fortune in Malaya and founded both Xiamen University and Jimei University, originally a trades school. The park contains the Jimei Liberation Monument, Mr. Tan's former residence, and his mausoleum.",
+        "directions": "down by the water, facing Xiamen Island"
+      }
+    },
+    {
+      "slug": "wv-xiamen-xiamen-university-of-technology",
+      "source": "generated",
+      "title": {
+        "fr": "Xiamen University of Technology",
+        "en": "Xiamen University of Technology",
+        "zh": "厦门理工学院"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Jimei.",
+        "en": "This is the university’s main campus. There is also an older, smaller campus on Xiamen Island.",
+        "zh": "厦门Jimei的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Jimei",
+        "en": "Jimei",
+        "zh": "Jimei"
+      },
+      "coordinates": {
+        "lat": 24.627042,
+        "lng": 118.082481
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Jimei",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Jimei",
+        "name": "Xiamen University of Technology",
+        "text": "This is the university’s main campus. There is also an older, smaller campus on Xiamen Island.",
+        "directions": "near Xiamen North Railway Station",
+        "website": "https://www.xmut.edu.cn/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-guilai-hall",
+      "source": "generated",
+      "title": {
+        "fr": "Guilai Hall",
+        "en": "Guilai Hall",
+        "zh": "归来堂"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Jimei.",
+        "en": "Built in 1962 as a meeting place for overseas Chinese to get together.",
+        "zh": "厦门Jimei的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Jimei",
+        "en": "Jimei",
+        "zh": "Jimei"
+      },
+      "coordinates": {
+        "lat": 24.570041173515584,
+        "lng": 118.09700535758525
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Jimei",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Jimei",
+        "name": "Guilai Hall",
+        "text": "Built in 1962 as a meeting place for overseas Chinese to get together. The main body is built in traditional palace style.",
+        "directions": "close to Jiageng Park"
+      }
+    },
+    {
+      "slug": "wv-xiamen-xiamen-garden-expo-park",
+      "source": "generated",
+      "title": {
+        "fr": "Xiamen Garden Expo Park",
+        "en": "Xiamen Garden Expo Park",
+        "zh": "厦门园林博览苑"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Xiamen, quartier Jimei.",
+        "en": "The park has a land area of about three square km (750 acres), and consists of five exhibition park islands, four ecological landscape islands and two peninsulas, including the main pavilion, Chinese Education Park, Marine Culture...",
+        "zh": "厦门Jimei的公园。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Jimei",
+        "en": "Jimei",
+        "zh": "Jimei"
+      },
+      "coordinates": {
+        "lat": 24.581912173437,
+        "lng": 118.0685756271208
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Jimei",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Jimei",
+        "name": "Xiamen Garden Expo Park",
+        "text": "The park has a land area of about three square km (750 acres), and consists of five exhibition park islands, four ecological landscape islands and two peninsulas, including the main pavilion, Chinese Education Park, Marine Culture Island, Spa Island and other functional areas and related facilities.",
+        "directions": "Bus #3 from Xiamen University or #2, 51, 66 or 534 from bus station near Gulanyuy ferry",
+        "price": "adults ¥60, students 48, seniors & children under 1.2 m free",
+        "website": "https://www.xmylbly.com/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-xiamen-above-the-clouds-observation-deck",
+      "source": "generated",
+      "title": {
+        "fr": "Xiamen-Above-the-Clouds Observation Deck",
+        "en": "Xiamen-Above-the-Clouds Observation Deck",
+        "zh": "云上厦门观光厅"
+      },
+      "summary": {
+        "fr": "Point de vue à Xiamen, quartier Xiamen Island.",
+        "en": "Probably the best place to see Xiamen's skyline. The observation deck sits atop Building B of the 300-metre high Shimao Cross-Strait Plaza twin-tower complex.",
+        "zh": "厦门Xiamen Island的观景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.43797,
+        "lng": 118.084316
+      },
+      "category": "viewpoint",
+      "subCategory": {
+        "fr": "Point de vue",
+        "en": "Viewpoint",
+        "zh": "观景点"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Xiamen-Above-the-Clouds Observation Deck",
+        "text": "Probably the best place to see Xiamen's skyline. The observation deck sits atop Building B of the 300-metre high Shimao Cross-Strait Plaza twin-tower complex.",
+        "address": "Tower B, Shimao Cross-Strait Plaza",
+        "hours": "09:00-21:00 (main observation deck on 55th floor), 09:00-20:30 (Love Balcony and Sea & Sky Walk on 58th floor)",
+        "price": "¥160 (adults aged under 60), ¥80 (persons over 60), ¥80 (children between 1.1 and 1.49 metres in height). Free admission is granted to children under 1.1 metres in height who are accompanied by an adult",
+        "website": "http://www.cloudsxiamen.com/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-music-square",
+      "source": "generated",
+      "title": {
+        "fr": "Music Square",
+        "en": "Music Square",
+        "zh": "音乐广场"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Xiamen Island.",
+        "en": "A park-like area along the boardwalk with sculptures of/about many famous composers and musicians, both Western and Chinese.",
+        "zh": "厦门Xiamen Island的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.426458,
+        "lng": 118.124602
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Music Square",
+        "text": "A park-like area along the boardwalk with sculptures of/about many famous composers and musicians, both Western and Chinese. Look for the public toilets with the musical notes on the wall, or a large red sculpture that looks somewhat like an open fan.",
+        "address": "318 Huandao Road South, Siming District (思明区环岛南路318号)",
+        "directions": "Bus routes 29, 47, 122, 751 and 857",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-xiamen-xiamen-culture-and-art-centre",
+      "source": "generated",
+      "title": {
+        "fr": "Xiamen Culture and Art Centre",
+        "en": "Xiamen Culture and Art Centre",
+        "zh": "厦门文化艺术中心"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Xiamen Island.",
+        "en": "Both a museum and a performance venue. The Xiamen Library is here too.",
+        "zh": "厦门Xiamen Island的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.4927755,
+        "lng": 118.1040383
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Xiamen Culture and Art Centre",
+        "text": "Both a museum and a performance venue. The Xiamen Library is here too.",
+        "address": "95 Tiyu Road, Siming District (思明区体育路95号)",
+        "directions": "Bus nos. 24, 25, 101, 116, 126, 780, 845, 846, 859 and 954 go to the north side of the Centre. Bus nos. 8, 9, 86, 88 and 941 go to the south side"
+      }
+    },
+    {
+      "slug": "wv-xiamen-xiamen-olympic-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Xiamen Olympic Museum",
+        "en": "Xiamen Olympic Museum",
+        "zh": "厦门奥林匹克博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Xiamen, quartier Xiamen Island.",
+        "en": "A museum about the Olympic Games. Established with the approval of the International Olympic Committee and the China Olympic Committee.",
+        "zh": "厦门Xiamen Island的博物馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.480562,
+        "lng": 118.188784
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Xiamen Olympic Museum",
+        "text": "A museum about the Olympic Games. Established with the approval of the International Olympic Committee and the China Olympic Committee.",
+        "address": "2017 Lüling Road, Siming District (思明区吕岭路2017号)",
+        "directions": "On the east side of the island. Bus routes 58, 68 and 98",
+        "hours": "09:00-17:00, closed on Mondays",
+        "price": "¥50",
+        "website": "http://www.xm-olympic-museum.org/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-wuyuan-bay-wetland-park",
+      "source": "generated",
+      "title": {
+        "fr": "Wuyuan Bay Wetland Park",
+        "en": "Wuyuan Bay Wetland Park",
+        "zh": "五缘湾湿地公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Xiamen, quartier Xiamen Island.",
+        "en": "Xiamen's largest wetland park, covering an area of about 85 hectares or about half the size of Gulangyu Island.",
+        "zh": "厦门Xiamen Island的公园。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.5141889,
+        "lng": 118.1696469
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Wuyuan Bay Wetland Park",
+        "text": "Xiamen's largest wetland park, covering an area of about 85 hectares or about half the size of Gulangyu Island.",
+        "address": "Huli District (湖里区)",
+        "directions": "Bus routes 18, 435, 439a, 439b, and 641",
+        "hours": "Open all day",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-xiamen-zhongshan-park",
+      "source": "generated",
+      "title": {
+        "fr": "Zhongshan Park",
+        "en": "Zhongshan Park",
+        "zh": "中山公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Xiamen, quartier Xiamen Island.",
+        "en": "A large park named for Dr. Sun Yat Sen (Sun Zhong Shan in Mandarin), leader of the 1911 revolution that overthrew the Qing and established the Republic of China.",
+        "zh": "厦门Xiamen Island的公园。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.461872,
+        "lng": 118.084986
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Zhongshan Park",
+        "text": "A large park named for Dr. Sun Yat Sen (Sun Zhong Shan in Mandarin), leader of the 1911 revolution that overthrew the Qing and established the Republic of China. It has a statue of him, several gardens, a small zoo, a flower exhibit hall, a lake with rental paddle boats, dance shows, and bumper cars.",
+        "address": "Siming District (思明区)",
+        "directions": "On Zhongshan Road, toward the inland end beyond Siming Road. Near Zhongshan Park Station on Metro Line 1",
+        "hours": "Open all day",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-xiamen-xiamen-mandarin-fun-school",
+      "source": "generated",
+      "title": {
+        "fr": "Xiamen Mandarin Fun School",
+        "en": "Xiamen Mandarin Fun School",
+        "zh": "厦门汉风堂汉语学校"
+      },
+      "summary": {
+        "fr": "À faire à Xiamen, quartier Xiamen Island.",
+        "en": "A registered private school specializing in teaching Chinese to foreigners, with lessons for students at different levels.",
+        "zh": "厦门Xiamen Island的体验。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.482229,
+        "lng": 118.078887
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Xiamen Mandarin Fun School",
+        "text": "A registered private school specializing in teaching Chinese to foreigners, with lessons for students at different levels.",
+        "address": "Room 2304, Wei Ye Na Building, Century Bay, North Hubin Road, Siming District (思明区湖滨北路世纪海湾维也纳楼2304室)",
+        "directions": "The nearest bus stop is the Bank of China North Hubin Road Branch (滨北中行). Take bus no. 26, 31, 58, 85, 87, 88, 115, 309, 842, 849, 881 or 958",
+        "website": "http://www.mandarinfun.cn"
+      }
+    },
+    {
+      "slug": "wv-xiamen-guanyinshan-fantasy-beach-holiday-resort",
+      "source": "generated",
+      "title": {
+        "fr": "Guanyinshan Fantasy Beach Holiday Resort",
+        "en": "Guanyinshan Fantasy Beach Holiday Resort",
+        "zh": "观音山梦幻海岸度假区"
+      },
+      "summary": {
+        "fr": "Site naturel à Xiamen, quartier Xiamen Island.",
+        "en": "A major amusement park on Xiamen Island's east coast.",
+        "zh": "厦门Xiamen Island的自然景观。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.500475,
+        "lng": 118.193657
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Guanyinshan Fantasy Beach Holiday Resort",
+        "text": "A major amusement park on Xiamen Island's east coast.",
+        "address": "17 Guanyinshan Commercial Street, Siming District (思明区观音山商业街17号)",
+        "directions": "Bus no. 58",
+        "hours": "10:00-18:00 (general operating hours), 14:00 (start time of motor vehicle acrobatics show)",
+        "price": "¥130 (general admission), ¥338 (motor vehicle acrobatics show)",
+        "website": "http://www.xmmhha.com/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-island-meets-time",
+      "source": "generated",
+      "title": {
+        "fr": "Island Meets Time",
+        "en": "Island Meets Time",
+        "zh": "屿见闽南主题景区"
+      },
+      "summary": {
+        "fr": "Site naturel à Xiamen, quartier Xiamen Island.",
+        "en": "A theme park near Xiamen's International Cruise Terminal. The park features performance zones and themed street districts showcasing cultural heritage elements of Southern Fujian.",
+        "zh": "厦门Xiamen Island的自然景观。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.4851,
+        "lng": 118.0721
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Island Meets Time",
+        "text": "A theme park near Xiamen's International Cruise Terminal. The park features performance zones and themed street districts showcasing cultural heritage elements of Southern Fujian. There are live performances including evening light shows. Visitors can watch scheduled stage productions, interact with costumed characters, try traditional folk games such as a traditional Mid Autumn dice game (博饼) and rent period costumes for photographs. Allow half a day for a full visit.",
+        "address": "东港北路 15、17-19号 Donggang North Road 15, 17-19",
+        "directions": "350m walk from Metro Line 2, Cruise Centre Station (邮轮中心站), Exit 6",
+        "hours": "09:30 to 20:30 (last entry 20:00)",
+        "price": "From ¥93 (adult); ¥63 (senior, 60+ or child 6-13yrs); tickets available via Trip.com and other travel platforms. Additional costs apply for costume rental and in-park activities"
+      }
+    },
+    {
+      "slug": "wv-xiamen-huangdu-imperial-banquet-immersive-palace-feast",
+      "source": "generated",
+      "title": {
+        "fr": "Huangdu Imperial Banquet - Immersive Palace Feast",
+        "en": "Huangdu Imperial Banquet - Immersive Palace Feast",
+        "zh": "黄都·礼宴·沉浸式宫宴"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiamen, quartier Xiamen Island.",
+        "en": "Huangdu Imperial Banquet is an immersive cultural dining experience set in an elaborately decorated palace-style venue.",
+        "zh": "厦门Xiamen Island的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.48077,
+        "lng": 118.16777
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Huangdu Imperial Banquet - Immersive Palace Feast",
+        "text": "Huangdu Imperial Banquet is an immersive cultural dining experience set in an elaborately decorated palace-style venue. Diners are seated for a multi-course meal of imperial-style dishes. There is live classical dance performances throughout the meal, recreating the feel of attending a royal court banquet of the past. Optional Hanfu costume rental and make-up services allow guests to dressup.",
+        "address": "No. 188, Qianpu Road, Lianqian Subdistrict, Siming District, Xiamen",
+        "directions": "850m walk from Metro Line 2, Lingdou Station (岭兜站), Exit 4.",
+        "hours": "Lunch 12:00-13:45; Dinner seatings 18:00-19:45 and 20:30-22:15",
+        "price": "From around ¥300+/person depending on day of week, lunch or dinner, or seating arrangement"
+      }
+    },
+    {
+      "slug": "wv-xiamen-coyote-cafe-cantina",
+      "source": "generated",
+      "title": {
+        "fr": "Coyote Cafe & Cantina",
+        "en": "Coyote Cafe & Cantina",
+        "zh": "Coyote Cafe & Cantina"
+      },
+      "summary": {
+        "fr": "Café à Xiamen, quartier Xiamen Island.",
+        "en": "Tex-Mex food made with fresh ingredients. Excellent cheesecake.",
+        "zh": "厦门Xiamen Island的咖啡馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.4773,
+        "lng": 118.0847
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Coyote Cafe & Cantina",
+        "text": "Tex-Mex food made with fresh ingredients. Excellent cheesecake.",
+        "address": "58-2 Ganglong Huayuan",
+        "directions": "Off the main road east of Marco Polo, right down on the lake shore",
+        "hours": "Lunch and dinner",
+        "website": "http://www.coyotecafe.asia/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-geo-geo-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Geo Geo Cafe",
+        "en": "Geo Geo Cafe",
+        "zh": "Geo Geo Cafe"
+      },
+      "summary": {
+        "fr": "Café à Xiamen, quartier Xiamen Island.",
+        "en": "Serves good Italian and American food and coffee.",
+        "zh": "厦门Xiamen Island的咖啡馆。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.477,
+        "lng": 118.0796
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Geo Geo Cafe",
+        "text": "Serves good Italian and American food and coffee.",
+        "address": "No. 3, Yundang Road (Xidi Coffee Street)",
+        "directions": "on the corner a block west of Marco Polo"
+      }
+    },
+    {
+      "slug": "wv-xiamen-chongching",
+      "source": "generated",
+      "title": {
+        "fr": "Chongching",
+        "en": "Chongching",
+        "zh": "Chongching"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiamen, quartier Xiamen Island.",
+        "en": "Excellent Sichuan food, moderate prices, plain decor. Staff do not speak English, but there is English on the menu.",
+        "zh": "厦门Xiamen Island的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.4791,
+        "lng": 118.0788
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Chongching",
+        "text": "Excellent Sichuan food, moderate prices, plain decor. Staff do not speak English, but there is English on the menu.",
+        "directions": "down the side street next to Geo Geo"
+      }
+    },
+    {
+      "slug": "wv-xiamen-me-you-2",
+      "source": "generated",
+      "title": {
+        "fr": "Me & You 2",
+        "en": "Me & You 2",
+        "zh": "Me & You 2"
+      },
+      "summary": {
+        "fr": "Restaurant à Xiamen, quartier Xiamen Island.",
+        "en": "Owner is a cheerful Scandinavian; decor includes some Viking-themed items.",
+        "zh": "厦门Xiamen Island的餐厅。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiamen Island",
+        "en": "Xiamen Island",
+        "zh": "Xiamen Island"
+      },
+      "coordinates": {
+        "lat": 24.4772,
+        "lng": 118.0714
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiamen Island",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiamen_Island",
+        "name": "Me & You 2",
+        "text": "Owner is a cheerful Scandinavian; decor includes some Viking-themed items. Good menu with both Asian and Western options including a large range of pizzas from ¥45-65 (they also deliver). They have Becks, Tiger and Stella on tap. Happy hour until 20:00 (Becks and Tiger are half price). Live music sometimes (in English).",
+        "address": "No.1 Hou Hai Ting, Haiwan Park",
+        "directions": "at the north end of the strip of bars by the sea."
+      }
+    },
+    {
+      "slug": "wv-xiamen-qingjiao-ciji-palace",
+      "source": "generated",
+      "title": {
+        "fr": "Qingjiao Ciji Palace",
+        "en": "Qingjiao Ciji Palace",
+        "zh": "青礁慈济宫"
+      },
+      "summary": {
+        "fr": "Site à voir à Xiamen, quartier Haicang.",
+        "en": "Built under the Southern Song Dynasty in 1151 during the Shaoxing period, the temple is dedicated to Wu Ben (Wu Zhenren).",
+        "zh": "厦门Haicang的景点。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Haicang",
+        "en": "Haicang",
+        "zh": "Haicang"
+      },
+      "coordinates": {
+        "lat": 24.4888623144,
+        "lng": 117.9683227888
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Haicang",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Haicang",
+        "name": "Qingjiao Ciji Palace",
+        "text": "Built under the Southern Song Dynasty in 1151 during the Shaoxing period, the temple is dedicated to Wu Ben (Wu Zhenren). He was a physician and was later deified as Baosheng Dadi (Great Emperor Who Protects Life). According to local tradition, Wu Ben practiced medicine in the area and used local hot springs to treat patients. Qingjiao Ciji Ancestral Temple is one of the larger folk religious sites in Xiamen and an important historical and cultural monument. It is widely referred to as the “First Ciji Temple of Fujian and Taiwan,” reflecting its significance in Baosheng Dadi worship in the region. The temple is designated as a National Key Cultural Relics Protection Unit and is listed among the “Twenty Scenic Spots of Xiamen.",
+        "address": "Maqing Road (马青路)",
+        "directions": "Bus routes 801, 831, 832, 853 and Jiaomei (角美) 709",
+        "hours": "08:00-17:30",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-xiamen-riyuegu-hotsprings-park",
+      "source": "generated",
+      "title": {
+        "fr": "Riyuegu Hotsprings Park",
+        "en": "Riyuegu Hotsprings Park",
+        "zh": "日月谷温泉公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Xiamen, quartier Haicang.",
+        "en": "Riyuegu Hotsprings Park is a large-scale hot spring facility opened in 2003.",
+        "zh": "厦门Haicang的公园。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Haicang",
+        "en": "Haicang",
+        "zh": "Haicang"
+      },
+      "coordinates": {
+        "lat": 24.558329,
+        "lng": 117.940851
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Haicang",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Haicang",
+        "name": "Riyuegu Hotsprings Park",
+        "text": "Riyuegu Hotsprings Park is a large-scale hot spring facility opened in 2003. The park covers approximately 65,000 m² and contains more than 40 types of hot spring themed pools and related facilities spread across landscaped grounds. There are outdoor, sheltered or indoor hot spring pools, swimming pools, water therapy pools, steam and sauna rooms, heated stone areas, family-friendly water play zones, dining, rest and other leisure facilities. Visitors typically spend half a day or longer here with friends and family.",
+        "address": "No.1888 Fulian Road 孚莲路1888号",
+        "directions": "Nearest metro station is Dongfu Metro Station on Line 2. There is a free shuttle bus from that station to the park every half an hour. Public bus nos. 805, 821, 822, 830, 835, 837 and 849.",
+        "hours": "daily 10:00-22:00",
+        "price": "Adults: from ¥248 on weekdays. Children 1.2m to 1.5m: from ¥158Children under 1.2m enter free",
+        "website": "https://intl.riyuegu.com/"
+      }
+    },
+    {
+      "slug": "wv-xiamen-wow-farm",
+      "source": "generated",
+      "title": {
+        "fr": "Wow Farm",
+        "en": "Wow Farm",
+        "zh": "哇鸣农场"
+      },
+      "summary": {
+        "fr": "À faire à Xiamen, quartier Haicang.",
+        "en": "Interactive farm and petting zoo designed for families with young children and offers close-range interaction with a variety of animals.",
+        "zh": "厦门Haicang的体验。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Haicang",
+        "en": "Haicang",
+        "zh": "Haicang"
+      },
+      "coordinates": {
+        "lat": 24.575885,
+        "lng": 117.936175
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Haicang",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Haicang",
+        "name": "Wow Farm",
+        "text": "Interactive farm and petting zoo designed for families with young children and offers close-range interaction with a variety of animals. Visitors can feed deer, alpacas, goats, sheep, toitoises and birds etc. Most areas are outdoors with open lawns and play spaces for children. Basic food options available. Typical visit lasts 2 to 4 hours. Sturdy footwear is recommended.",
+        "address": "Xi Tang She 170-5 西塘社170-5号",
+        "directions": "530m from Metro Lne 2 Tianzhushan Station Exit 4. Driving is possible, with roadside parking available.",
+        "hours": "Wed-Sun 09:00-17:30",
+        "price": "Adult from ¥108, child tickets from ¥69.90 (above 1.1m and under 16 years old)"
+      }
+    },
+    {
+      "slug": "wv-xiamen-china-africa-wild-world-safari-park",
+      "source": "generated",
+      "title": {
+        "fr": "China Africa Wild World Safari Park",
+        "en": "China Africa Wild World Safari Park",
+        "zh": "中非世野野生动物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Xiamen, quartier Xiang'an.",
+        "en": "A wildlife park in the eastern part of Xiang’an. Visitors should be aware that while many people enjoy their visit to the park, there have been some serious allegations raised concerning the mistreatment of animals at the park.",
+        "zh": "厦门Xiang'an的公园。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Xiang'an",
+        "en": "Xiang'an",
+        "zh": "Xiang'an"
+      },
+      "coordinates": {
+        "lat": 24.637304,
+        "lng": 118.327041
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Xiang'an",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Xiang'an",
+        "name": "China Africa Wild World Safari Park",
+        "text": "A wildlife park in the eastern part of Xiang’an. Visitors should be aware that while many people enjoy their visit to the park, there have been some serious allegations raised concerning the mistreatment of animals at the park.",
+        "address": "855 Ba Yi Road, Huangcuo Village, Neicuo Town (内厝镇黄厝村八一路855号)",
+        "directions": "take bus no. 707 and get off at Xianjing Cemetery (仙境陵园); the zoo is a short distance south of the bus stop",
+        "hours": "09:00-17:30",
+        "price": "Tickets are ¥60 for adults and ¥30 for children",
+        "website": "https://weibo.com/n/廈門中非世野野生動物園"
+      }
+    },
+    {
+      "slug": "wv-xiamen-fantawild-oriental-heritage",
+      "source": "generated",
+      "title": {
+        "fr": "Fantawild Oriental Heritage",
+        "en": "Fantawild Oriental Heritage",
+        "zh": "厦门方特东方神画"
+      },
+      "summary": {
+        "fr": "À faire à Xiamen, quartier Tong'an.",
+        "en": "A major theme park. Part of the Fantawild chain.",
+        "zh": "厦门Tong'an的体验。"
+      },
+      "citySlug": "xiamen",
+      "district": {
+        "fr": "Tong'an",
+        "en": "Tong'an",
+        "zh": "Tong'an"
+      },
+      "coordinates": {
+        "lat": 24.684654587,
+        "lng": 118.1711895083
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Xiamen/Tong'an",
+        "url": "https://en.wikivoyage.org/wiki/Xiamen/Tong'an",
+        "name": "Fantawild Oriental Heritage",
+        "text": "A major theme park. Part of the Fantawild chain.",
+        "address": "1111 Haixun Road South (石浔南路1111号)",
+        "directions": "Bus routes 601, 604, 618, 631, 636, 653, 691, 762 and 765. If you're coming from Xiamen Island, you can take bus no. 653 from the Xiamen International Conference & Exhibition Center",
+        "hours": "09:30-17:30 (Mon to Fri), 09:30-18:00 (weekends and public holidays). Some things don't open until 10:00 or 10:30",
+        "price": "¥280 (adults), ¥210 (persons aged between 60 and 70 as well as children between 1.2 and 1.5 metres in height). Persons over 70 and children under 1.2 metres in height are granted free admission",
+        "website": "http://xiamen.fangte.com/dfsh/index.aspx"
+      }
+    }
+  ]
+}

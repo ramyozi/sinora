@@ -1,0 +1,355 @@
+{
+  "enrich": {
+    "gen-qu-family-mansion-8253447": {
+      "page": "Pingyao",
+      "url": "https://en.wikivoyage.org/wiki/Pingyao",
+      "name": "Qu Family Compound",
+      "text": "The Qu Family Compound is another extended family residence built near Pingyao Ancient City by a successful Shanxi merchant clan over a number of generations. This 300-year-old compound was very unusual in having five layers of courtyard, and the entire compound has 8 large courtyards, 19 smaller courtyards, and 240 rooms overall. One enters the compound from a street built in the Ming and Qing Dynasties and which retains the architectural feel of that period. Despite its great size, it is said that what is seen here represents only about one-fifth of the Qu family's estate. The Qu family was a very successful example of the Shanxi merchant, and their estate used to occupy most of the eastern half of Qi County. Overall, they owned 10 compounds containing over 1000 rooms. During the Sino-Japanese War, the Japanese occupied the compound, and the family had to temporarily relocate their head office to Chengdu. A Japanese observation post built above the roof of one of the buildings in the complex remains. A few blocks away from the main compound is the Changyuchuan Teahouse, which also belonged to the Qu family. The ticket to the Qu Family Compound also includes entrance to a series of six museums in the area, including those dedicated to rulers, scales, mirrors, and vessels for measuring rice. The most interesting one is an abacus museum which includes a pagoda built completely from 668 abacuses.",
+      "address": "33 Dongda Street, Qi County (祁县东大街33号)",
+      "directions": "north of Pingyao and slightly north of the Zhenguo Temple; in the county seat of Qi County; 1.3 km north of Qi County Railway Station; there are both buses and trains to Qi County from Pingyao but buses are more frequent than trains",
+      "hours": "08:00-17:30 (winter), 08:00-19:00 (summer)",
+      "price": "¥40"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-pingyao-pingyao-county-yamen-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Pingyao County Yamen Museum",
+        "en": "Pingyao County Yamen Museum",
+        "zh": "晋中平遥县衙博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Pingyao.",
+        "en": "Pingyao has been a county seat ever since the establishment of the prefecture-county system in the Qin dynasty, and the city has a well preserved yamen, or county government office, a complex which houses the home and office of the...",
+        "zh": "平遥的博物馆。"
+      },
+      "citySlug": "pingyao",
+      "district": {
+        "fr": "Pingyao",
+        "en": "Pingyao",
+        "zh": "平遥"
+      },
+      "coordinates": {
+        "lat": 37.200763,
+        "lng": 112.176612
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Pingyao",
+        "url": "https://en.wikivoyage.org/wiki/Pingyao",
+        "name": "Pingyao County Yamen Museum",
+        "text": "Pingyao has been a county seat ever since the establishment of the prefecture-county system in the Qin dynasty, and the city has a well preserved yamen, or county government office, a complex which houses the home and office of the magistrate sent to act as mayor, judge, and senior official. This yamen consists of an archway, ceremonial gate, various offices, a prison, a court, meeting rooms, a residential area, and a garden. This yamen compound was built in 1346, during the Yuan Dynasty, but only one building remains from the Yuan period, the rest having been built during the Ming Dynasty. There are altogether over 300 rooms in the complex.",
+        "address": "77 Yamen Street (衙门街77号)",
+        "directions": "near the center of the old city",
+        "hours": "08:00-18:00, no entry after 17:30"
+      }
+    },
+    {
+      "slug": "wv-pingyao-chang-family-compound",
+      "source": "generated",
+      "title": {
+        "fr": "Chang Family Compound",
+        "en": "Chang Family Compound",
+        "zh": "常家庄园"
+      },
+      "summary": {
+        "fr": "Site à voir à Pingyao.",
+        "en": "Like the other family compounds, the Chang Family Compound was built over several generations by a wealthy merchant family to house the many branches of this successful clan.",
+        "zh": "平遥的景点。"
+      },
+      "citySlug": "pingyao",
+      "district": {
+        "fr": "Pingyao",
+        "en": "Pingyao",
+        "zh": "平遥"
+      },
+      "coordinates": {
+        "lat": 37.542831,
+        "lng": 112.631681
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Pingyao",
+        "url": "https://en.wikivoyage.org/wiki/Pingyao",
+        "name": "Chang Family Compound",
+        "text": "Like the other family compounds, the Chang Family Compound was built over several generations by a wealthy merchant family to house the many branches of this successful clan. The Chang Family Compound is the largest of the Shanxi merchant family manors; despite its impressive size, however, what remains is just one quarter of the original 600,000-m² compound, which contained over 1500 rooms. As the family prospered and grew in size, the Changs placed a great emphasis on education. This academic focus produced many scholars, painters, and calligraphers, and for this reason this compound is more interesting artistically than some of the other compounds in the region. Each of the courtyards, which are laid out along a 1-km-long road, is somewhat different, but the themes throughout are very similar, with grey buildings, archways, smaller courtyards, and gardens in each one. The courtyards are filled with carvings in brick, stone, and wood, and there are many examples of carving which are of very high quality. The garden in one of the courtyards contains a collection of carved stone lions of various shapes and sizes. There used to be 108 lions in the collection; only about 50 remain. Behind these courtyards is a large garden, designed in both the northern China and southern China styles, purportedly because the Chang family had to entertain visitors from both north and south. A 29-m-tall Guanji Tower in this garden is the tallest structure in the compound and offers expansive views over the entire compound from the top.",
+        "address": "Chewang Village, Dongyang Town, Yuci District, Jinzhong (晋中市榆次区东阳镇车辋村)",
+        "directions": "take the special tourist bus that departs from the entrance to Pingyao Ancient City",
+        "hours": "8:00-18:30",
+        "price": "¥80",
+        "website": "http://www.cnchang.com/a/English/"
+      }
+    },
+    {
+      "slug": "wv-pingyao-zhangbi-castle",
+      "source": "generated",
+      "title": {
+        "fr": "Zhangbi Castle",
+        "en": "Zhangbi Castle",
+        "zh": "张壁古堡"
+      },
+      "summary": {
+        "fr": "Site à voir à Pingyao.",
+        "en": "Zhang Bi Old Castle most famous for its long and well-preserved underground passages, which were serving as place to hide and a secret camp during local wars at Imperial China, and later during Civil war.",
+        "zh": "平遥的景点。"
+      },
+      "citySlug": "pingyao",
+      "district": {
+        "fr": "Pingyao",
+        "en": "Pingyao",
+        "zh": "平遥"
+      },
+      "coordinates": {
+        "lat": 36.962087,
+        "lng": 111.966812
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Pingyao",
+        "url": "https://en.wikivoyage.org/wiki/Pingyao",
+        "name": "Zhangbi Castle",
+        "text": "Zhang Bi Old Castle most famous for its long and well-preserved underground passages, which were serving as place to hide and a secret camp during local wars at Imperial China, and later during Civil war. It has been said that early construction of these passages dates back to Tang dynasty. Now total length of restored part reached 1.5 km, consist of 3 levels and several dozens underground service rooms, such as stable, command post, sleeping place for guards etc. On surface are located inhabited mountain village with several old temples, which interesting to stroll around, since it didn't become a hot tourist spot yet. Some hostels in Pingyao will arrange a round-trip to the castle for ¥170.",
+        "address": "Zhangbi Village, Longfeng Town, Jiexiu City (介休市龙风镇张壁村)",
+        "directions": "about 10 km southeast of Jiexiu city, hostels in Pingyao often makes daily trip there together with Wang Family Compound; you can also get a bus or train to Jiexiu, then take bus no. 301 from Jiexiu Railway Station",
+        "hours": "08:00-18:00",
+        "price": "¥67",
+        "website": "http://en.zgzbgb.com/"
+      }
+    },
+    {
+      "slug": "wv-pingyao-fangie-breakfast-beef-huoshao",
+      "source": "generated",
+      "title": {
+        "fr": "Fangie Breakfast Beef Huoshao",
+        "en": "Fangie Breakfast Beef Huoshao",
+        "zh": "芳姐早点牛肉火烧"
+      },
+      "summary": {
+        "fr": "Restaurant à Pingyao.",
+        "en": "¥15 gets you a Pingyao beef sandwich (huoshao).",
+        "zh": "平遥的餐厅。"
+      },
+      "citySlug": "pingyao",
+      "district": {
+        "fr": "Pingyao",
+        "en": "Pingyao",
+        "zh": "平遥"
+      },
+      "coordinates": {
+        "lat": 37.212,
+        "lng": 112.174
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Pingyao",
+        "url": "https://en.wikivoyage.org/wiki/Pingyao",
+        "name": "Fangie Breakfast Beef Huoshao",
+        "text": "¥15 gets you a Pingyao beef sandwich (huoshao).",
+        "address": "Beiguan Rd no. 67",
+        "hours": "06:00-14:30, 17:30-22:30"
+      }
+    },
+    {
+      "slug": "wv-pingyao-renzai-north-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Renzai North Restaurant",
+        "en": "Renzai North Restaurant",
+        "zh": "人在北方菜馆"
+      },
+      "summary": {
+        "fr": "Restaurant à Pingyao.",
+        "en": "One of those pay-for-the-tableware restaurants and slightly overpriced, but not outrageously overpriced and the food is very good.",
+        "zh": "平遥的餐厅。"
+      },
+      "citySlug": "pingyao",
+      "district": {
+        "fr": "Pingyao",
+        "en": "Pingyao",
+        "zh": "平遥"
+      },
+      "coordinates": {
+        "lat": 37.2015,
+        "lng": 112.1799
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Pingyao",
+        "url": "https://en.wikivoyage.org/wiki/Pingyao",
+        "name": "Renzai North Restaurant",
+        "text": "One of those pay-for-the-tableware restaurants and slightly overpriced, but not outrageously overpriced and the food is very good.",
+        "address": "Gutaozhen South St no. 98",
+        "hours": "10:00-23:00",
+        "price": "Around ¥50 per person (all in) for the cheapest dishes and up from there"
+      }
+    }
+  ]
+}

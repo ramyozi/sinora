@@ -1,0 +1,1440 @@
+{
+  "enrich": {
+    "gen-sanfang-qixiang-5970875": {
+      "page": "Fuzhou",
+      "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+      "name": "Three Lanes and Seven Alleys",
+      "text": "This historic district in the heart of the city is one of the largest historic downtown areas in China, boasting about 268 ancient residences dating from Ming and Qing dynasties (1368-1911). Most of these residences feature the typical Foochow architectural style, which can only be found in the Eastern and Northeastern part of Fujian. The area was extensively restored (rebuilt) around 2007. Ten of the finest residences require admission fees of ¥15 or ¥20 per person. A combo admission ticket including all ten is available for ¥120 (valid for 2 days). Many of the residences in the area are private homes, so tourists need permission from the residents to enter them.",
+      "directions": "a block West of Dong Jie Kou",
+      "website": "http://www.fzsfqx.com.cn/IndexEn"
+    },
+    "gen-main-hall-of-hualin-temple-7561570": {
+      "page": "Fuzhou",
+      "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+      "name": "Hualin Temple",
+      "text": "Hualin Temple is a Buddhist temple in downtown Fuzhou, which functions as a small museum and no longer provides Buddhist services. Built in 964 AD and survived over 10 centuries, this is the oldest wood architecture extant in South China (south of Yangtze River). The temple has a typical Tang dynasty style with simplicity and elegance. Despite its great historic and architectural importance, the site is rarely visited, but it is truly a hidden treasure for serious lovers of ancient Chinese architecture.",
+      "address": "华林路78号 (78 Hualin Road)",
+      "directions": "500 m north of Pingshan metro station",
+      "hours": "08:30-17:00"
+    },
+    "gen-yu-hill-4827460": {
+      "page": "Fuzhou",
+      "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+      "name": "Yu Mountain",
+      "text": "Overlooking the main square, a short walk to the hilltop which houses a pretty average temple. However, on the way up there is plenty of entertainment in the form of musicians and singers who congregate here to practice. The White Pagoda is also accessed by the same road behind Mao Tse Dong's statue and worth a look. There are several very good arts and crafts shops at the base of the hill. Haggle for all you are worth to obtain good prices. There is also an excellent Xinjiang restaurant near the top of the road up the hill.",
+      "address": "Gulou District (鼓楼区)",
+      "hours": "08:30-17:00",
+      "price": "Free",
+      "website": "http://www.fjyushan.com/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-fuzhou-zhongzhou-island",
+      "source": "generated",
+      "title": {
+        "fr": "Zhongzhou Island",
+        "en": "Zhongzhou Island",
+        "zh": "中洲岛"
+      },
+      "summary": {
+        "fr": "Site naturel à Fuzhou.",
+        "en": "In 2003, the city government together with foreign investors constructed a \"fairytale island\" with European architecture on Zhongzhou Island.",
+        "zh": "福州的自然景观。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0506,
+        "lng": 119.3083
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Zhongzhou Island",
+        "text": "In 2003, the city government together with foreign investors constructed a \"fairytale island\" with European architecture on Zhongzhou Island. The project was a failure since no shops and restaurants moved in, and has been turned into a wholesale market since 2006. The entire island is brightly illuminated at night and a very beautiful sight of traditional architecture, with the contrast of modern skyscapers in the background. This island is also featured on the banner of this page. Not worth visiting, just a good photo spot.",
+        "address": "台江区中州岛1号(解放大桥旁)",
+        "directions": "an island in the river between Dadao and Shangteng metro stations on Line 1",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-yantai-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Yantai Mountain",
+        "en": "Yantai Mountain",
+        "zh": "烟台山"
+      },
+      "summary": {
+        "fr": "Site naturel à Fuzhou.",
+        "en": "The former Western nations trading area of fuzhou. Several buildings and the general layout remain.",
+        "zh": "福州的自然景观。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0506,
+        "lng": 119.3083
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Yantai Mountain",
+        "text": "The former Western nations trading area of fuzhou. Several buildings and the general layout remain. The lower part is now shops, cafes and restaurants.",
+        "address": "福建省福州市仓山区仓前路35号",
+        "directions": "between Dadao and Shangteng metro stations, on Line 1, on the east bank of the river",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-fu-forest-trail",
+      "source": "generated",
+      "title": {
+        "fr": "Fu Forest Trail",
+        "en": "Fu Forest Trail",
+        "zh": "福道"
+      },
+      "summary": {
+        "fr": "Randonnée à Fuzhou.",
+        "en": "Fudao is an elevated urban forest trail on metal bridges within Fuzhou city.",
+        "zh": "福州的徒步。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0918,
+        "lng": 119.2647
+      },
+      "category": "hiking",
+      "subCategory": {
+        "fr": "Randonnée",
+        "en": "Hike",
+        "zh": "徒步"
+      },
+      "difficulty": "moderate",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fu_Forest_Trail_view.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Fu_Forest_Trail_view.jpg",
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Fu Forest Trail",
+        "text": "Fudao is an elevated urban forest trail on metal bridges within Fuzhou city. With a total length of 19 km and an east-west extension of 6km, it crosses Jinniu Mountain. There are several entrances to the trail: No. 1 entrance (福道-1号入口) is the eastern end near West Lake, go to Shanhaiguan (山海观) bus stop. No. 3 entrance (福道-3号入口) is in the north, get off at Meifenglu bus stop (梅峰路站). No. 10 entrance (福道-10号入口) in the west near Min river and Hongshanqiaoxiaoqu (洪山桥小区) bus stop.",
+        "hours": "07:30-17:30",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-gu-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Gu Mountain",
+        "en": "Gu Mountain",
+        "zh": "鼓山"
+      },
+      "summary": {
+        "fr": "Site naturel à Fuzhou.",
+        "en": "A Taoist temple houses nationally important archives written in monks' blood as well as superb veggie restaurant.",
+        "zh": "福州的自然景观。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0564,
+        "lng": 119.3722
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Gu Mountain",
+        "text": "A Taoist temple houses nationally important archives written in monks' blood as well as superb veggie restaurant. It is a 1,900-meter climb, or a 20-minute cable car journey to the top. Take bus 303 from the city to the start of the tourist cable car (鼓山旅游索道).",
+        "directions": "20 minutes bus ride from town"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-qi-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Qi Mountain",
+        "en": "Qi Mountain",
+        "zh": "旗山"
+      },
+      "summary": {
+        "fr": "Site naturel à Fuzhou.",
+        "en": "A forest park with big, waterfalls and stunning views over receding mountain ranges from a vertigo-inducing suspension bridge.",
+        "zh": "福州的自然景观。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 25.9748012384,
+        "lng": 119.1529681642
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Qi Mountain",
+        "text": "A forest park with big, waterfalls and stunning views over receding mountain ranges from a vertigo-inducing suspension bridge. All this and monkeys to feed.",
+        "address": "Nanyu Town, Minhou County (闽侯县南屿镇)",
+        "directions": "take bus no. 82, 141, 901, 902, or Zhang (樟) 13 to the Qi Shan Intersection (旗山路口), then use the park bus to travel up the winding 17-km road to the site",
+        "hours": "07:30-16:30",
+        "price": "¥20"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-west-lake-park",
+      "source": "generated",
+      "title": {
+        "fr": "West Lake Park",
+        "en": "West Lake Park",
+        "zh": "西湖公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Fuzhou.",
+        "en": "Attractive urban lake in the center of Fuzhou. Rent paddle or electric boats and explore the lake.",
+        "zh": "福州的公园。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.095,
+        "lng": 119.2843
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "West Lake Park",
+        "text": "Attractive urban lake in the center of Fuzhou. Rent paddle or electric boats and explore the lake. Walk over the arching footbridge to the Fuzhou Science Museum, a small but nice museum featuring dinosaurs. Or walk around the lake; it is surrounded by sidewalks and a boardwalk. They also have some pandas in an enclosure where you can see them. There is also an area with some fine bonsai.",
+        "directions": "walk over a causeway to this park on an island in West Lake"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-wu-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Wu Mountain",
+        "en": "Wu Mountain",
+        "zh": "乌山"
+      },
+      "summary": {
+        "fr": "Site naturel à Fuzhou.",
+        "en": "This is near Yu Shan, and is the location of the black pagoda. There are many gazebos and stone-carved calligraphy by various notable people, one of which was written by Emperor Kangxi when he visited.",
+        "zh": "福州的自然景观。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0783306987,
+        "lng": 119.2908241622
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Wu Mountain",
+        "text": "This is near Yu Shan, and is the location of the black pagoda. There are many gazebos and stone-carved calligraphy by various notable people, one of which was written by Emperor Kangxi when he visited. The hill can be reached on the road to the left of the internationally well known brands of luxury shops.",
+        "address": "Wu Shan Road, Gulou District (鼓楼区乌山路)",
+        "directions": "about 500 m west of Nanmendou Station on Metro Line 1",
+        "hours": "Open all day",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-wuyi-square",
+      "source": "generated",
+      "title": {
+        "fr": "Wuyi Square",
+        "en": "Wuyi Square",
+        "zh": "五一广场"
+      },
+      "summary": {
+        "fr": "Site à voir à Fuzhou.",
+        "en": "A central square with a huge statue of Mao. Visit at dawn or dusk to watch the ceremonial raising or lowering of the flag by highly trained and immaculate soldiers; Fuzhou is the only city other than Beijing that maintains this...",
+        "zh": "福州的景点。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0782,
+        "lng": 119.3035
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Wuyi Square",
+        "text": "A central square with a huge statue of Mao. Visit at dawn or dusk to watch the ceremonial raising or lowering of the flag by highly trained and immaculate soldiers; Fuzhou is the only city other than Beijing that maintains this state-sanctioned ritual. Or visit at 06:00-08:00 or later on weekends to watch at least half a dozen styles of martial arts, both armed and unarmed, being practiced. The founder of Uechi-ryu karate, Uechi Kanbun, spent 13 years in Fuzhou, from 1897 to 1910. There are a group on the East side of the park who say their style is what he studied.",
+        "directions": "Bus routes 2, 62, 64, 73, 79, and 306"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-rongcheng-plaza",
+      "source": "generated",
+      "title": {
+        "fr": "Rongcheng Plaza",
+        "en": "Rongcheng Plaza",
+        "zh": "榕城广场"
+      },
+      "summary": {
+        "fr": "Site à voir à Fuzhou.",
+        "en": "An abandoned shopping plaza by day, Rongcheng Plaza turns into an invariable lively hub of Western Fuzhou at night.",
+        "zh": "福州的景点。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.050033,
+        "lng": 119.267072
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Rongcheng Plaza",
+        "text": "An abandoned shopping plaza by day, Rongcheng Plaza turns into an invariable lively hub of Western Fuzhou at night. Elderly residents of West Fuzhou use the plaza as a space for square dancing, partner dancing and conversing. Kids run around playing. Many of the stores there market clothing for kids, and the restaurants tend to be mid-range. It is worth visiting if you are interested in seeing authentic Fuzhou nightlife among older generations.",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-jiangxin-park",
+      "source": "generated",
+      "title": {
+        "fr": "Jiangxin Park",
+        "en": "Jiangxin Park",
+        "zh": "江心公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Fuzhou.",
+        "en": "Jiangxin Gongyuan is a beautiful small park on a small island. The view is not particularly notable but the community that exists on the island is worth a visit.",
+        "zh": "福州的公园。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.043831,
+        "lng": 119.303784
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Jiangxin Park",
+        "text": "Jiangxin Gongyuan is a beautiful small park on a small island. The view is not particularly notable but the community that exists on the island is worth a visit. There is a small children's book store that requires a child and WeChat to enter. The entire park is accessible only by footbridge from the mainland. Getting here and leaving is a problem due to the lack of parking spaces, and you must leave by walking to a taxi stand. Calling a ride share from the footbridge will result in the pickup point being the parking lot that is a 12 minute walk from the footbridge.",
+        "address": "福建省福州市台江区三县洲大桥",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-fujian-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Fujian Museum",
+        "en": "Fujian Museum",
+        "zh": "福建博物院"
+      },
+      "summary": {
+        "fr": "Musée à Fuzhou.",
+        "en": "A comprehensive museum about the history and culture of Fujian Province.",
+        "zh": "福州的博物馆。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.09725,
+        "lng": 119.28291
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Fujian Museum",
+        "text": "A comprehensive museum about the history and culture of Fujian Province. All major signs and some minor ones are translated to English. The history exhibition gives you a good understanding of five millennia of history in Fujian, including wars, migration, arts and trade. Downstairs, there are further exhibitions on Fujian art (sculptures and porcelain) as well as local opera. There might be temporary exhibitions as well, which are usually only in Chinese.",
+        "address": "96 Hutou Street, Gulou District (鼓楼区湖头街96号)",
+        "directions": "take bus no. 88 and get off at the museum bus stop; the museum is on a peninsula in the middle of West Lake, opposite the West Lake Park",
+        "hours": "Tue-Sun 09:00-17:00",
+        "price": "Free",
+        "website": "http://museum.fjsen.com/"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-fujian-museum-nature-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Fujian Museum - Nature Museum",
+        "en": "Fujian Museum - Nature Museum",
+        "zh": "福建博物院"
+      },
+      "summary": {
+        "fr": "Musée à Fuzhou.",
+        "en": "The nature branch of Fujian Museum. There are dinosaur skeletons and maps of excavation sites, a very small exhibition about wetlands and a room introducing aquatic life.",
+        "zh": "福州的博物馆。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0979,
+        "lng": 119.2843
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Fujian Museum - Nature Museum",
+        "text": "The nature branch of Fujian Museum. There are dinosaur skeletons and maps of excavation sites, a very small exhibition about wetlands and a room introducing aquatic life. About half of all signs have English translations. A good place to take kids, adults may not find it very interesting.",
+        "address": "Gulou District - Fangqin Road (鼓楼区-芳沁路)",
+        "directions": "Next to Fujian Museum on an island within West Lake",
+        "hours": "09:00-17:00, last admission 16:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-lin-zexu-memorial-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Lin Zexu Memorial Museum",
+        "en": "Lin Zexu Memorial Museum",
+        "zh": "林则徐纪念馆"
+      },
+      "summary": {
+        "fr": "Musée à Fuzhou.",
+        "en": "A museum about Commissioner Lin who tried to stop the opium trade when he was in charge of Canton (now called Guangzhou), provoking the first Opium War.",
+        "zh": "福州的博物馆。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.08149,
+        "lng": 119.29247
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Lin Zexu Memorial Museum",
+        "text": "A museum about Commissioner Lin who tried to stop the opium trade when he was in charge of Canton (now called Guangzhou), provoking the first Opium War. The museum incorporates Lin's former residence and the Lin Wenzhong Ancestral Hall (Lin Wenzhong is the honorary name given to Lin Zexu after his death).",
+        "address": "16 Aomen Road, Gulou District (鼓楼区澳门路16号)",
+        "directions": "Metro Line 1, Nanmendou Station Exit A1; the museum is 160 metres south of the southern entrance to the Three Lanes and Seven Alleys",
+        "hours": "Tue-Sun 08:30-17:30",
+        "price": "Free",
+        "website": "http://www.linzexu.cn/"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-yutian-ancient-chinese-jade-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Yutian Ancient Chinese Jade Museum",
+        "en": "Yutian Ancient Chinese Jade Museum",
+        "zh": "雨田古代玉器博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Fuzhou.",
+        "en": "Private museum specializing in old jade artifacts.",
+        "zh": "福州的博物馆。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.086459,
+        "lng": 119.312605
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Yutian Ancient Chinese Jade Museum",
+        "text": "Private museum specializing in old jade artifacts.",
+        "address": "Ground floor, Jingchengmingteng Center, 468 Liuyi North Road, Gulou District (鼓楼区六一北路468号景城明腾中心一层)",
+        "directions": "450 meters south of Dongmen Metro Station",
+        "hours": "09:30-17:30, closed on Mondays",
+        "price": "¥15",
+        "website": "https://www.yutianmuseum.com/"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-fujian-science-and-technology-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Fujian Science and Technology Museum",
+        "en": "Fujian Science and Technology Museum",
+        "zh": "福建省科技馆"
+      },
+      "summary": {
+        "fr": "Musée à Fuzhou.",
+        "en": "Not to be confused with the Fuzhou Science and Technology Museum. Unlike that museum, this one does not require visitors to make a booking before visiting.",
+        "zh": "福州的博物馆。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.078974,
+        "lng": 119.305507
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Fujian Science and Technology Museum",
+        "text": "Not to be confused with the Fuzhou Science and Technology Museum. Unlike that museum, this one does not require visitors to make a booking before visiting.",
+        "address": "89 Gutian Road, Gulou District (鼓楼区古田路89号)",
+        "directions": "400.meters west of Shuibu Station on Metro Line 2",
+        "hours": "09:00-17:00, no entry after 16:45, closed on Mondays and Tuesdays",
+        "price": "Free",
+        "website": "https://www.fjkjg.com/"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-fuzhou-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Fuzhou Art Museum",
+        "en": "Fuzhou Art Museum",
+        "zh": "福州市美术馆"
+      },
+      "summary": {
+        "fr": "Musée à Fuzhou.",
+        "en": "The art museum is inside the former residence of Huang Peisong. Huang Peisong was a senior government official during the late Qing Dynasty and this was his official residence.",
+        "zh": "福州的博物馆。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.052834,
+        "lng": 119.302038
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Fuzhou Art Museum",
+        "text": "The art museum is inside the former residence of Huang Peisong. Huang Peisong was a senior government official during the late Qing Dynasty and this was his official residence.",
+        "address": "172 Zhongping Road, Taijiang District (台江区中平路172号)",
+        "directions": "about 1 km southwest of Dadao Station on Metro Line 1; at the southeastern end of Shangxiahang",
+        "hours": "Tue-Fri 09:00-18:00, Weekends and public holidays 09:00-20:00, no entry in last 30 minutes",
+        "price": "Free",
+        "website": "https://www.fzsmsg.com/"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-wu-qingyuan-game-of-go-club",
+      "source": "generated",
+      "title": {
+        "fr": "Wu Qingyuan Game of Go Club",
+        "en": "Wu Qingyuan Game of Go Club",
+        "zh": "吴清源围棋会馆"
+      },
+      "summary": {
+        "fr": "À faire à Fuzhou.",
+        "en": "The board game called Weiqi in Chinese or Go in Japanese and English is quite popular throughout East Asia; there are professional players and the better ones are major celebrities.",
+        "zh": "福州的体验。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0787,
+        "lng": 119.2944
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Wu Qingyuan Game of Go Club",
+        "text": "The board game called Weiqi in Chinese or Go in Japanese and English is quite popular throughout East Asia; there are professional players and the better ones are major celebrities. Wu Qingyuan (吳清源, 1914, 2014) is considered by many to be the best player of the 20th century and one of the greatest of all time. He was born in Fuzhou but lived in Japan most of his life and is generally known in the West by the Japanese name Go Seigen. A film biography is The Go Master and the wiki on the game has an online biography. The site has a small museum, some shops and a hall for playing the game.",
+        "address": "78 Wu Shan Road, Gulou District (鼓楼区乌山路78号)",
+        "directions": "on the southeastern side of Wu Mountain Park. The nearest bus stop is the Wu Shan Intersection (乌山路口) bus stop, which is served by multiple bus routes, including routes 16, 54, 86, 97, 103, 106, 117, 122, 125, 143, 159, 171, 173, 303, 312, 335 and k3",
+        "hours": "08:30-11:30, 15:00-17:30 (summer), 08:30-11:30, 14:30-17:00 (winter)",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-daming-food-street",
+      "source": "generated",
+      "title": {
+        "fr": "Daming Food Street",
+        "en": "Daming Food Street",
+        "zh": "达明美食街"
+      },
+      "summary": {
+        "fr": "Restaurant à Fuzhou.",
+        "en": "A typical Chinese streetfood street with all kind of 小吃 (xiaochi, snacks) such as BBQ skewers, desserts, etc.",
+        "zh": "福州的餐厅。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.09012,
+        "lng": 119.29112
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Daming Food Street",
+        "text": "A typical Chinese streetfood street with all kind of 小吃 (xiaochi, snacks) such as BBQ skewers, desserts, etc. A popular place for young locals and couples to hang out at night.",
+        "address": "鼓楼区达明路美食街",
+        "directions": "At the north exit of Three Lanes and Seven Alleys"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-restaurants-near-the-white-pagoda",
+      "source": "generated",
+      "title": {
+        "fr": "Restaurants near the white pagoda",
+        "en": "Restaurants near the white pagoda",
+        "zh": "Restaurants near the white pagoda"
+      },
+      "summary": {
+        "fr": "Restaurant à Fuzhou.",
+        "en": "More than a dozen restaurants, mostly upmarket.",
+        "zh": "福州的餐厅。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0808,
+        "lng": 119.2953
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Restaurants near the white pagoda",
+        "text": "More than a dozen restaurants, mostly upmarket.",
+        "directions": "on a pedestrian-only side street running west off Baiqi Lu, a bit north of Gutian Lu"
+      }
+    },
+    {
+      "slug": "wv-fuzhou-shao-yuan-yi-hao",
+      "source": "generated",
+      "title": {
+        "fr": "Shao Yuan Yi Hao",
+        "en": "Shao Yuan Yi Hao",
+        "zh": "Shao Yuan Yi Hao"
+      },
+      "summary": {
+        "fr": "Bar à Fuzhou.",
+        "en": "Has a host of foreign beers, British, German and Belgian as well as fine wines, a few single malts, and beautiful decor and people.",
+        "zh": "福州的酒吧。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.0838,
+        "lng": 119.2843
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Shao Yuan Yi Hao",
+        "text": "Has a host of foreign beers, British, German and Belgian as well as fine wines, a few single malts, and beautiful decor and people. Bit pricey, but worth it for the music and atmosphere. It is a beautifully remodelled warehouse, the sort of design you might expect in a Western city or perhaps Shanghai, but unique in Fuzhou."
+      }
+    },
+    {
+      "slug": "wv-fuzhou-late-market-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Late Market Bar",
+        "en": "Late Market Bar",
+        "zh": "喜福食舍"
+      },
+      "summary": {
+        "fr": "Bar à Fuzhou.",
+        "en": "Maybe the only 'speakeasy' bar in Fuzhou, mimicking the illegal establishments during Prohibition in the US. The bar is hidden behind a noodle shop (thus the Chinese name 喜福食舍 meaning Lucky Food House).",
+        "zh": "福州的酒吧。"
+      },
+      "citySlug": "fuzhou",
+      "district": {
+        "fr": "Fuzhou",
+        "en": "Fuzhou",
+        "zh": "福州"
+      },
+      "coordinates": {
+        "lat": 26.08206,
+        "lng": 119.29311
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Fuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Fuzhou",
+        "name": "Late Market Bar",
+        "text": "Maybe the only 'speakeasy' bar in Fuzhou, mimicking the illegal establishments during Prohibition in the US. The bar is hidden behind a noodle shop (thus the Chinese name 喜福食舍 meaning Lucky Food House). Enter the noodle shop and go through a concealed door in the left-most shelf on the wall. The bar offers an upper-class atmosphere with dimmed lights and not too loud music. In addition to a large number of imported whiskys and gins, this place is known for special cocktails infused with traditional Chinese medicine.",
+        "address": "Aomen Lu 47 鼓楼区东街口商圈澳门路47号",
+        "directions": "Just south of the Three Lanes and Seven Alleys south gate",
+        "hours": "19:00-02:00",
+        "price": "From ¥78"
+      }
+    }
+  ]
+}

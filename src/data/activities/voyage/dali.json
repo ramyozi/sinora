@@ -1,0 +1,436 @@
+{
+  "enrich": {
+    "gen-erhai-lake-83628": {
+      "page": "Dali",
+      "url": "https://en.wikivoyage.org/wiki/Dali",
+      "name": "Erhai Lake",
+      "text": "Visit Guanyin Temple and several islands. Go with a group and enjoy a great day out. Boats can be easily arranged as the owners come into town to drum up business and you can see what you are getting from the photobooks they carry. Ferry rides at real stations cost around ¥30. There are signs indicating that fishing boats and paddle boats can't carry tourists, although it is unclear what the definition of tourist is.",
+      "price": "A ¥30 entrance fee is charged for lake visits, plus ¥50-100 per person for a day"
+    },
+    "gen-three-pagodas-of-chongsheng-temple-1326585": {
+      "page": "Dali",
+      "url": "https://en.wikivoyage.org/wiki/Dali",
+      "name": "Tang Dynasty Three Pagodas",
+      "text": "Offering one of the best preserved Buddhist structures in China. However, the compounds behind the pagodas were destroyed during the 1920s earthquake and later in the Cultural Revolution and were rebuilt starting in 1986. The Central Pagoda is almost 1200 years old and represents a period when Dali was a Buddhist Kingdom. The Congshen Temple behind the Three Pagodas has been rebuilt and reopened, after deteriorating in the 20th century due to earthquakes, fires and the Cultural Revolution. It is a massive complex that continues far up the mountain, where a climb to the top of the pagodas rewards with a beautiful overlook of Dali Ancient Town and Erhai Lake. Worth a visit for the Tang architecture, numerous golden statues of the Buddha and Guanyin with influences from both India and China, dragon fountains, and two small museum showcases. While you're there, don't miss the eccentrically translated \"Shadow Agglomeration Pond\" (聚影池), where you can see the reflections of the three pagodas in a very picturesque way. The large rock on a pedestal covered with small holes may be a bit of a puzzle, a hint is that it's called the \"Frog Call Stone\" (蛙鸣石) The complex also includes a small but tasty vegetarian buffet, open 11:30 to 13:00, ¥20. The tables have a charming but perhaps slightly self-serving couplet in Classical Chinese: \"Thrift is the greatest virtue; luxury is the worst vice.\" You can pay extra for a ride up the complex on a sort of oversized golf cart, but it's probably not worth it because the sights are basically all next to each other in a line from the entrance.",
+      "directions": "10 minutes by bike to the northwest of Dali Old Town (next door to Three Pagodas Hotel)",
+      "hours": "Summer 07:10-19:00, winter 07:30-18:30",
+      "price": "¥75 (student ID gives a 50% discount)"
+    },
+    "gen-dali-bai-autonomous-prefecture-museum-5050795": {
+      "page": "Dali",
+      "url": "https://en.wikivoyage.org/wiki/Dali",
+      "name": "Dali Bai Nationality Autonomous Prefecture Museum",
+      "text": "Worth a visit. It has an extensive collection of exhibits, with half signs are translated into English. The museum grounds are beautiful as well, the exhibits are set around a traditional garden.",
+      "address": "8 Erhe South Road, Xiaguan (下关洱河南路8号)",
+      "directions": "in the modern part of Dali, Xiaguan; take bus 8 from the old town and get off after the bridge, follow the river east (left) until just before the next bridge",
+      "hours": "8.30am - 5pm. Closed between 11:30 and 14:00",
+      "price": "Free, but requires ID to enter",
+      "website": "http://www.dlzbwg.cn/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-dali-butterfly-spring",
+      "source": "generated",
+      "title": {
+        "fr": "Butterfly Spring",
+        "en": "Butterfly Spring",
+        "zh": "蝴蝶泉"
+      },
+      "summary": {
+        "fr": "Site à voir à Dali.",
+        "en": "A deep blue pool that periodically swarms with countless butterflies, with a legend to go with it: Long ago, a young woman named Wen Gu and a young man named Xia Lang were in love.",
+        "zh": "大理的景点。"
+      },
+      "citySlug": "dali",
+      "district": {
+        "fr": "Dali",
+        "en": "Dali",
+        "zh": "大理"
+      },
+      "coordinates": {
+        "lat": 25.9092,
+        "lng": 100.0961
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dali",
+        "url": "https://en.wikivoyage.org/wiki/Dali",
+        "name": "Butterfly Spring",
+        "text": "A deep blue pool that periodically swarms with countless butterflies, with a legend to go with it: Long ago, a young woman named Wen Gu and a young man named Xia Lang were in love. But the prince took a fancy to Wen Gu and kidnapped her. Xia Lang rescued his beloved, but the soldiers pursued them and, unable to defend themselves, the star-crossed lovers jumped into the deep pond. Early the next morning, out of the pond flew a pair of beautiful butterflies, and then countless butterflies flew to the pond from all over, fluttering and dancing in the air. For many hundreds of years since, the pond has been a gathering point for young men and women to dance, sing, and spend time with the butterflies. The site also includes a fairly nice hillside park with trees and birds, a small butterfly breeding centre, a Butterfly Museum (蝴蝶管) with hundreds of mounted butterfly specimens, and (the highlight) the \"world of butterflies\" (蝴蝶世界), a big greenhouse where you can see lots of butterflies flying around. You can pay an extra ¥15 for a ride to the pond on a sort of oversized golf cart, but it's probably not worth it - it's less than a kilometer and a nice walk anyway.",
+        "directions": "if you really want to see this you can catch a minibus from outside the west gate",
+        "price": "¥40"
+      }
+    },
+    {
+      "slug": "wv-dali-xizhou-town",
+      "source": "generated",
+      "title": {
+        "fr": "Xizhou Town",
+        "en": "Xizhou Town",
+        "zh": "喜洲镇"
+      },
+      "summary": {
+        "fr": "Site à voir à Dali.",
+        "en": "Xizhou has almost 200 national heritage listed private houses dating from the Qing Dynasty.",
+        "zh": "大理的景点。"
+      },
+      "citySlug": "dali",
+      "district": {
+        "fr": "Dali",
+        "en": "Dali",
+        "zh": "大理"
+      },
+      "coordinates": {
+        "lat": 25.8559022723,
+        "lng": 100.1302834151
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Xizhou_Old_Town.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Xizhou_Old_Town.jpg",
+      "voyage": {
+        "page": "Dali",
+        "url": "https://en.wikivoyage.org/wiki/Dali",
+        "name": "Xizhou Town",
+        "text": "Xizhou has almost 200 national heritage listed private houses dating from the Qing Dynasty. The houses are among the best examples of traditional Qing architecture in China and are exquisitely detailed. Chinese style with local touches. Building craftsmen from Xizhou were famous throughout Southeast Asia and travelled to Vietnam, Myanmar and throughout Southwest China to build and decorate houses. When they made their fortune, they returned to Xizhou to build their own homes. As most of these houses are occupied, you must be on your best behaviour, knock and enter with permission. The best way to see the finest examples are with a local guide as many of the interesting houses are difficult to find. Nonetheless, with a little legwork and good manners you can locate plenty of interesting architecture on your own. The family estate of the Yan clan is preserved as a museum and open to the public, and while an excellent example of the architecture of the very rich is too commercial and compares poorly with more ordinary family homes in the township. Definitely worth a visit for a getaway if you need a break from the more modern Dali Old Town.",
+        "directions": "about 20 km north of Dali, can be visited on the way back from Shaping Market"
+      }
+    },
+    {
+      "slug": "wv-dali-shuanglang-ancient-village",
+      "source": "generated",
+      "title": {
+        "fr": "Shuanglang Ancient Village",
+        "en": "Shuanglang Ancient Village",
+        "zh": "双廊古村"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Dali.",
+        "en": "An old fishing village with many well-preserved buildings, at the northeast shore of Erhai Lake.",
+        "zh": "大理的历史街区。"
+      },
+      "citySlug": "dali",
+      "district": {
+        "fr": "Dali",
+        "en": "Dali",
+        "zh": "大理"
+      },
+      "coordinates": {
+        "lat": 25.91274,
+        "lng": 100.1925
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A3%9E%E7%87%95%E5%AF%BA.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E9%A3%9E%E7%87%95%E5%AF%BA.jpg",
+      "voyage": {
+        "page": "Dali",
+        "url": "https://en.wikivoyage.org/wiki/Dali",
+        "name": "Shuanglang Ancient Village",
+        "text": "An old fishing village with many well-preserved buildings, at the northeast shore of Erhai Lake. Lots of restaurants as well as traditional buildings, and access to Yuji Island (玉几岛, accessible by bridge for ¥10) and Nanzhao Island (南诏岛, take the ferry for ¥50).",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-dali-erhai-park",
+      "source": "generated",
+      "title": {
+        "fr": "Erhai Park",
+        "en": "Erhai Park",
+        "zh": "洱海公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Dali.",
+        "en": "A lakeside park in Xiaguan at the southern end of Erhai Lake. It offers views of Erhai and provides access to the nearby Dali Port and sightseeing cruises on the lake.",
+        "zh": "大理的公园。"
+      },
+      "citySlug": "dali",
+      "district": {
+        "fr": "Dali",
+        "en": "Dali",
+        "zh": "大理"
+      },
+      "coordinates": {
+        "lat": 25.60677,
+        "lng": 100.24502
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%AB%98%E5%8E%9F%E6%98%8E%E7%8F%A0%E6%97%81%E7%9A%84%E6%B4%B1%E6%B5%B7%E5%85%AC%E5%9B%AD_200802_-_panoramio.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E5%8E%9F%E6%98%8E%E7%8F%A0%E6%97%81%E7%9A%84%E6%B4%B1%E6%B5%B7%E5%85%AC%E5%9B%AD_200802_-_panoramio.jpg",
+      "voyage": {
+        "page": "Dali",
+        "url": "https://en.wikivoyage.org/wiki/Dali",
+        "name": "Erhai Park",
+        "text": "A lakeside park in Xiaguan at the southern end of Erhai Lake. It offers views of Erhai and provides access to the nearby Dali Port and sightseeing cruises on the lake.",
+        "address": "Binhai Avenue, Dali City",
+        "hours": "Open 24 hours",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-dali-vegetarian-buffet",
+      "source": "generated",
+      "title": {
+        "fr": "Vegetarian Buffet",
+        "en": "Vegetarian Buffet",
+        "zh": "一然堂"
+      },
+      "summary": {
+        "fr": "Restaurant à Dali.",
+        "en": "All-you-can-eat vegetarian buffet operated by Buddhists, the choices are usually four different vegetable dishes, soup, rice, and pickled vegetables.",
+        "zh": "大理的餐厅。"
+      },
+      "citySlug": "dali",
+      "district": {
+        "fr": "Dali",
+        "en": "Dali",
+        "zh": "大理"
+      },
+      "coordinates": {
+        "lat": 25.688928,
+        "lng": 100.160961
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Dali",
+        "url": "https://en.wikivoyage.org/wiki/Dali",
+        "name": "Vegetarian Buffet",
+        "text": "All-you-can-eat vegetarian buffet operated by Buddhists, the choices are usually four different vegetable dishes, soup, rice, and pickled vegetables.",
+        "address": "Boai Road",
+        "directions": "north of Mingcheng Art Garden Hotel, just off of Boai Road",
+        "hours": "11:30-13:00, 17:30-19:00",
+        "price": "¥5"
+      }
+    },
+    {
+      "slug": "wv-dali-black-dragon-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Black Dragon Cafe",
+        "en": "Black Dragon Cafe",
+        "zh": "墨龙咖啡馆"
+      },
+      "summary": {
+        "fr": "Café à Dali.",
+        "en": "The best coffee, and generous, mouth-watering meals - the wraps (chicken, beef, smoked tofu) are a speciality.",
+        "zh": "大理的咖啡馆。"
+      },
+      "citySlug": "dali",
+      "district": {
+        "fr": "Dali",
+        "en": "Dali",
+        "zh": "大理"
+      },
+      "coordinates": {
+        "lat": 25.693305199641248,
+        "lng": 100.15970885753632
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Dali",
+        "url": "https://en.wikivoyage.org/wiki/Dali",
+        "name": "Black Dragon Cafe",
+        "text": "The best coffee, and generous, mouth-watering meals - the wraps (chicken, beef, smoked tofu) are a speciality. A good selection of books to borrow or buy.",
+        "address": "No.42 Centre Square, Foreigner Street 人街中心广场42号",
+        "directions": "in the alley two doors down from Bakery 88",
+        "hours": "09:00 to late",
+        "website": "http://www.blackdragoncafe.com {{dead link|December 2020}}"
+      }
+    }
+  ]
+}

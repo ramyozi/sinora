@@ -1,0 +1,412 @@
+{
+  "enrich": {
+    "gen-nanshan-temple-6964235": {
+      "page": "Zhangzhou",
+      "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+      "name": "Nanshan Temple",
+      "text": "Built in the 8th century AD, the Nanshan Temple is one of the oldest and most important Buddhist temples in southeastern China.Originally known as the Baoqu Institute (報劬院), the temple was built during the reign of Emperor Xuanzong of Tang during his Kaiyuan era (開元) and completed in 736 CE.In 968 CE during the reign of Emperor Taizu of Song it was repaired by the provincial governor Chen Wen (陈文) and renamed Chongfu Temple (崇福寺). Later on during the Ming dynasty, its name changed once more to the current \"Nanshan Temple\".",
+      "address": "11 Shuang'an Road, Xiangcheng District (芗城区双庵路11号)",
+      "directions": "Take bus no. 3 or 12 and get off at the pharmaceutical factory (制药厂) bus stop. From there, walk about 600 metres north down Nanshan Road",
+      "hours": "08ː30-17ː00",
+      "price": "¥10"
+    },
+    "gen-zhangzhou-stone-arch-5920578": {
+      "page": "Zhangzhou",
+      "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+      "name": "Stone Garden",
+      "text": "Zhangzhou ShiPaiFang 4 pavilions are carved with brilliant green rock, white granite rock, three doors, five floors, twelve columns, embedded with the name Lu Yue, Qiao Ming and carved flower plate, delicate carving, exquisite craftsmanship. In March 1994, the expert group of the State Cultural Heritage Administration considered the four Ming and Qing stone architects to be of high historical, artistic and scientific value.",
+      "address": "No.181 Hong Kong Road(香港路181号)"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-zhangzhou-yundongyan-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "Yundongyan Scenic Area",
+        "en": "Yundongyan Scenic Area",
+        "zh": "云洞岩风景区"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhangzhou.",
+        "en": "The only scenic area in Zhangzhou's main urban area to be designated as a 4A-rated tourist attraction by China's Ministry of Culture and Tourism.",
+        "zh": "漳州的景点。"
+      },
+      "citySlug": "zhangzhou",
+      "district": {
+        "fr": "Zhangzhou",
+        "en": "Zhangzhou",
+        "zh": "漳州"
+      },
+      "coordinates": {
+        "lat": 24.5141941377,
+        "lng": 117.7600090078
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BA%91%E6%B4%9E%E5%B2%A9%E5%85%AC%E5%9B%AD_-_Yundongyan_Park_-_2013.12_-_panoramio.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E6%B4%9E%E5%B2%A9%E5%85%AC%E5%9B%AD_-_Yundongyan_Park_-_2013.12_-_panoramio.jpg",
+      "voyage": {
+        "page": "Zhangzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+        "name": "Yundongyan Scenic Area",
+        "text": "The only scenic area in Zhangzhou's main urban area to be designated as a 4A-rated tourist attraction by China's Ministry of Culture and Tourism. The main feature is a rocky hill named Yundongyan (literally ‘Cloud Cave Rock'), which stands about 280 metres above sea level.",
+        "address": "Caiban Village, Lantian Town, Longwen District (龙文区蓝田镇蔡坂村)",
+        "directions": "Bus nos. 1, 6, 23, 25, 902, b6, sightseeing route 1 (观光1号线) and sightseeing route 2 (观光2号线)",
+        "hours": "06ː30-18ː00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-zhangzhou-site-of-the-provisional-provincial-committee-of-the-communis",
+      "source": "generated",
+      "title": {
+        "fr": "Site of the Provisional Provincial Committee of the Communist Party of China",
+        "en": "Site of the Provisional Provincial Committee of the Communist Party of China",
+        "zh": "中共福建临时省委旧址"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhangzhou.",
+        "en": "It is a small courtyard with an area of 103 square meters. The site consists of a two-story brick-and-wood structure, the first floor of the main building is Zhangzhou Early Revolutionary History Exhibition Room, the second floor of the...",
+        "zh": "漳州的景点。"
+      },
+      "citySlug": "zhangzhou",
+      "district": {
+        "fr": "Zhangzhou",
+        "en": "Zhangzhou",
+        "zh": "漳州"
+      },
+      "coordinates": {
+        "lat": 24.51,
+        "lng": 117.65
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+        "name": "Site of the Provisional Provincial Committee of the Communist Party of China",
+        "text": "It is a small courtyard with an area of 103 square meters. The site consists of a two-story brick-and-wood structure, the first floor of the main building is Zhangzhou Early Revolutionary History Exhibition Room, the second floor of the main building is the joint conference restoration exhibition room. Organization and development of the exhibition hall, divided into white area party organization, Soviet area party organization and three years of guerrilla war period party organization for display.",
+        "address": "No.32 Zhencheng Lane, Xiangcheng District(芗城区振成巷32号)"
+      }
+    },
+    {
+      "slug": "wv-zhangzhou-hsia-tung-college-of-science-and-technology",
+      "source": "generated",
+      "title": {
+        "fr": "Hsia Tung College of Science and Technology",
+        "en": "Hsia Tung College of Science and Technology",
+        "zh": "霞东书院"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhangzhou.",
+        "en": "Xiaodong College was founded in 1706 as the official residence of General Lan Li. Cai Xin, a scholar of the University of Wenhua in the Qianlong Dynasty, lectured here and rebuilt in 1821.",
+        "zh": "漳州的景点。"
+      },
+      "citySlug": "zhangzhou",
+      "district": {
+        "fr": "Zhangzhou",
+        "en": "Zhangzhou",
+        "zh": "漳州"
+      },
+      "coordinates": {
+        "lat": 24.51,
+        "lng": 117.67
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+        "name": "Hsia Tung College of Science and Technology",
+        "text": "Xiaodong College was founded in 1706 as the official residence of General Lan Li. Cai Xin, a scholar of the University of Wenhua in the Qianlong Dynasty, lectured here and rebuilt in 1821. The building sits northwest to southeast and consists of a gatehouse, a main hall and a corridor on both sides of the \"mouth\" shape layout. The main temple is three bays wide and deep, hanging from the top of the mountain, swallowtail ridge, lifting beam through the bucket mixed frame. The first year of Qingdao Light, in 2003, was renovated again and is a provincial cultural protection unit in Fujian Province.",
+        "address": "Xiangcheng Salt Fish Market(芗城区盐鱼市)"
+      }
+    },
+    {
+      "slug": "wv-zhangzhou-white-cay-tzu-chi-palace",
+      "source": "generated",
+      "title": {
+        "fr": "White Cay Tzu Chi Palace",
+        "en": "White Cay Tzu Chi Palace",
+        "zh": "白礁慈济宫"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhangzhou.",
+        "en": "Baijiao Tzu Chi Palace sits northeast to southwest, Sanjin, covers a total area of more than 5000 square meters, the construction area of 1915.5 square meters.",
+        "zh": "漳州的景点。"
+      },
+      "citySlug": "zhangzhou",
+      "district": {
+        "fr": "Zhangzhou",
+        "en": "Zhangzhou",
+        "zh": "漳州"
+      },
+      "coordinates": {
+        "lat": 24.48,
+        "lng": 117.95
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+        "name": "White Cay Tzu Chi Palace",
+        "text": "Baijiao Tzu Chi Palace sits northeast to southwest, Sanjin, covers a total area of more than 5000 square meters, the construction area of 1915.5 square meters. The whole building is built according to the mountains, the eaves are interlaced and magnificent. The dragon pillars, arches and painted gold in the temple are the achievements of architecture, painting, sculpture, calligraphy and other arts since the Song Dynasty, and have long enjoyed the reputation of \"Forbidden City in southern Fujian\".",
+        "address": "Zhangzhou Taishang Investment Zone Corner Mei Town White Reef Village(漳州台商投资区角美镇白礁村内)"
+      }
+    },
+    {
+      "slug": "wv-zhangzhou-zhao-jiaobao-disambiguation",
+      "source": "generated",
+      "title": {
+        "fr": "Zhao Jiaobao (disambiguation)",
+        "en": "Zhao Jiaobao (disambiguation)",
+        "zh": "赵家堡"
+      },
+      "summary": {
+        "fr": "Site à voir à Zhangzhou.",
+        "en": "Zhao Jiabao known as \"five miles three cities\", its layout intention, everywhere modeled after the two Song Dynasty old capital.",
+        "zh": "漳州的景点。"
+      },
+      "citySlug": "zhangzhou",
+      "district": {
+        "fr": "Zhangzhou",
+        "en": "Zhangzhou",
+        "zh": "漳州"
+      },
+      "coordinates": {
+        "lat": 24.12,
+        "lng": 117.61
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+        "name": "Zhao Jiaobao (disambiguation)",
+        "text": "Zhao Jiabao known as \"five miles three cities\", its layout intention, everywhere modeled after the two Song Dynasty old capital. The castle inside and outside the two walls, the outer city is a stone foundation of the triad earth wall, 6 meters high, 2 meters wide, 1082 meters around the perimeter, the construction of East, West, North and South four gates. East gate horizontal plaque engraved \"Oriental barrier\", south gate engraved \"Danding Zhongxiang\", west gate engraved \"Suo Gaoju Sheng\".",
+        "address": "Zhangpu County(漳浦县)"
+      }
+    },
+    {
+      "slug": "wv-zhangzhou-taicheng-hall-of-zhangpu-munmyo-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Taicheng Hall of Zhangpu Munmyo Temple",
+        "en": "Taicheng Hall of Zhangpu Munmyo Temple",
+        "zh": "漳浦文庙大成殿"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Zhangzhou.",
+        "en": "Zhangpu Temple Dacheng Hall building area of 441 square meters, basically square, stone clad earth platform foundation, wood frame.",
+        "zh": "漳州的宗教场所。"
+      },
+      "citySlug": "zhangzhou",
+      "district": {
+        "fr": "Zhangzhou",
+        "en": "Zhangzhou",
+        "zh": "漳州"
+      },
+      "coordinates": {
+        "lat": 24.12,
+        "lng": 117.62
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Zhangzhou",
+        "url": "https://en.wikivoyage.org/wiki/Zhangzhou",
+        "name": "Taicheng Hall of Zhangpu Munmyo Temple",
+        "text": "Zhangpu Temple Dacheng Hall building area of 441 square meters, basically square, stone clad earth platform foundation, wood frame. Sit north to south slightly east, heavy eaves rest on the top of the mountain, covered with red simple tile or slate. Five feet wide and five feet deep. The east, west, and north walls are rammed earth walls, and the 36 columns are arranged in a regular network, and the diameter of the foundation is huge. It is an example of a well-preserved building in southern Fujian Province. It is of great artistic and scientific value to combine the local practices of southern Fujian with those of lower and upper elevations.",
+        "address": "Suian Town, Zhangpu County(漳浦县绥安镇)"
+      }
+    }
+  ]
+}

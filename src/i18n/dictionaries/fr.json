@@ -1640,6 +1640,12 @@
       "gallery": "Galerie",
       "related": "À découvrir aussi",
       "generatedNote": "Fiche enrichie automatiquement depuis des données ouvertes (OpenStreetMap, Wikidata, Wikipedia). Les détails pratiques peuvent varier : vérifiez sur place.",
+      "voyageTitle": "Le mot du guide de terrain",
+      "voyageInEnglish": "Texte de Wikivoyage, en anglais.",
+      "voyageCredit": "Texte :",
+      "voyageNote": "Lieu tiré de Wikivoyage, le guide de voyage libre et collaboratif. Les détails pratiques peuvent varier : vérifiez sur place.",
+      "address": "Adresse",
+      "website": "Site web",
       "openInMaps": "Voir dans Google Maps"
     }
   },

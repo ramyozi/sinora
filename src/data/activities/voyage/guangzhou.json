@@ -1,0 +1,4049 @@
+{
+  "enrich": {
+    "gen-yuyin-shanfang-3898842": {
+      "page": "Guangzhou/Panyu and Nansha",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+      "name": "Yuyin Shanfang",
+      "text": "Private garden of Wu Bin, a juren during the Daoguang reign of the Qing Dynasty; it is one of the four most renowned gardens in Guangdong.",
+      "hours": "8:00-18:00",
+      "price": "¥18"
+    },
+    "gen-chimelong-paradise-2110019": {
+      "page": "Guangzhou/Panyu and Nansha",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+      "name": "Chimelong Paradise",
+      "text": "The theme park has many thrill rides and shows.",
+      "hours": "09:30-18:00 (18:30 weekend)",
+      "price": "¥200"
+    },
+    "gen-chimelong-safari-park-7264709": {
+      "page": "Guangzhou/Panyu and Nansha",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+      "name": "Chimelong Safari Park",
+      "text": "Day safaris and night safaris offered, mini jungle train, free ranging animals. From the Metro station there are scheduled free shuttles to all the Chimelong parks.",
+      "directions": "Metro 3 Hanxi Changlong, exit E",
+      "hours": "09:30-18:00",
+      "price": "¥175",
+      "website": "http://xzx.chimelong.com/"
+    },
+    "gen-chimelong-international-circus-0924902": {
+      "page": "Guangzhou/Panyu and Nansha",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+      "name": "Chimelong International Circus",
+      "text": "A 90-minute, action-packed show featuring 300 award-winning performers from more than 20 countries, blending acrobatics, aerial stunts, and dazzling stage effects.",
+      "directions": "Hanxi Changlong, exit E, free shuttle",
+      "price": "¥250/adult, ¥125/child or senior",
+      "website": "https://www.chimelong.com/gz/circus"
+    },
+    "gen-site-of-whampoa-military-academy-2551795": {
+      "page": "Guangzhou/North and East",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+      "name": "Former Site of Huangpu Military Academy",
+      "text": "Founded in 1924 by Sun Yat-sen. The restored academy and exhibition halls cover the founding of the modern Chinese military. To get here, take Metro Line 5 to Yuzhu Station, then bus 431 to the pier and take a short ferry ride.",
+      "address": "170 Jun Xiao Road, Changzhou Island, Huangpu District",
+      "hours": "09:00-18:00, closed Mondays",
+      "price": "Free",
+      "website": "https://www.hpma.cn/Home"
+    },
+    "gen-memorial-museum-of-1911-revolution-2171643": {
+      "page": "Guangzhou/North and East",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+      "name": "Memorial Museum of 1911 Revolution",
+      "text": "The museum was built to commemorate the Xinhai Revolution.",
+      "hours": "09:00-17:00, closed on Mondays",
+      "price": "Free",
+      "website": "https://www.xhgmjng.com/"
+    },
+    "gen-baiyun-mountain-837385": {
+      "page": "Guangzhou/North and East",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+      "name": "Baiyun Mountain",
+      "text": "The premier green space in Guangzhou. You can hike up via paved trails (about 1-2 hours) or take the cable car. The summit offers panoramic views of the city. Very popular among locals for morning exercises.",
+      "hours": "Open 24 hours",
+      "price": "Park entrance ¥5; Cable car round trip ¥40",
+      "website": "https://www.baiyunshan.com.cn/bys/index.shtml"
+    },
+    "gen-yuntai-garden-2122143": {
+      "page": "Guangzhou/North and East",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+      "name": "Yuntai Garden",
+      "text": "Located at the foot of Baiyun Mountain, famous for its wide variety of rare flowers and seasonal exhibits. A good spot for a leisurely stroll.",
+      "price": "¥10",
+      "website": "https://www.baiyunshan.com.cn/bys/index.shtml"
+    },
+    "gen-nanhai-god-temple-0908467": {
+      "page": "Guangzhou/North and East",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+      "name": "South Sea God Temple",
+      "text": "An active temple with over 1,400 years of history, dedicated to the God of the Sea. Near Exit C2 of Nanhaishen Station on Metro Line 13.",
+      "address": "22 Xuri Street, Huangpu District",
+      "hours": "09:00-17:00, closed Mondays",
+      "price": "¥10"
+    },
+    "gen-jinhua-old-temple-2175853": {
+      "page": "Guangzhou/North and East",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+      "name": "Jinhua Ancient temple",
+      "text": "The only surviving Jinhua Temple in Guangzhou. It is dedicated to Jinhua Niangniang, a legendary goddess of fertility. While the date of its original construction is unknown, it was last rebuilt in the second year of the Guangxu reign of the Qing Dynasty (1876).",
+      "price": "Free"
+    },
+    "gen-the-mausoleum-for-the-war-dead-of-the-19th-route-1062085": {
+      "page": "Guangzhou/Tianhe",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+      "name": "19th Route Army Martyrs Cemetery",
+      "text": "Dedicated to the many members of the Kuomintang-led 19th Route Army who died fighting the Japanese during the January 28 Incident in Shanghai in 1932. Since most of the deceased soldiers and officers were originally from Guangdong Province, their bodies were taken here for burial. The cemetery includes a memorial hall and a museum.",
+      "address": "113 Shuiyin Road (水荫路113号)",
+      "directions": "300 meters east of Shaheding Metro Station on Line 6",
+      "hours": "06:30-21:00",
+      "price": "Free"
+    },
+    "gen-guangdong-museum-0896442": {
+      "page": "Guangzhou/Tianhe",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+      "name": "Guangdong Museum",
+      "text": "The new museum is located in Zhujiang New Town, not to be confused with the old Guangdong Museum (in Yuexiu District near Metro 1 Peasant Movement Institute Station). This is the biggest museum in the city. It has exhibits Guangzhou's history, culture, science and nature.",
+      "address": "2 Zhujiang Dong Lu, Zhujiang New Town 珠江新城珠江东路2号",
+      "directions": "Metro 3, 5 Zhujiiang New Town, exit B1; APM Opera House, exit C; or bus 18, 293, 669, or 886",
+      "hours": "Tue-Sun 09:00-17:00",
+      "price": "Arrive early as admission is limited to 5,000 per day. Personal ID is required to obtain free tickets at ticket office",
+      "website": "http://www.gdmuseum.com/"
+    },
+    "gen-guangzhou-opera-house-0061850": {
+      "page": "Guangzhou/Tianhe",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+      "name": "Guangzhou Opera House",
+      "text": "Opened in 2010, this venue was designed by Zaha Hadid and is known for its architecture.",
+      "address": "1 Zhujiang West Road",
+      "directions": "Metro 3/5 Zhujiang New Town, exit B1",
+      "website": "http://www.gzdjy.org/"
+    },
+    "gen-south-china-botanical-garden-chinese-academy-of--9085554": {
+      "page": "Guangzhou/Tianhe",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+      "name": "South China National Botanical Garden",
+      "text": "Large botanical garden affiliated with the Chinese Academy of Sciences.",
+      "address": "723 Xingke Road (兴科路723号)",
+      "directions": "Metro line 6, Botanical Garden Station",
+      "hours": "07ː30-17ː00",
+      "price": "¥20 (general admission); ¥50 (greenhouse)",
+      "website": "http://english.scbg.cas.cn/"
+    },
+    "gen-sun-yat-sen-memorial-hall-guangdong-3715001": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Sun Yat-Sen Memorial Hall",
+      "text": "Dedicated to the founder of the Republic of China and local hero Dr. Sun Yat-Sen. It was constructed in 1931 and built on the original site of Sun Yat-sen's presidential office on Yuexiu Hill.",
+      "address": "Dongfeng Middle Road",
+      "directions": "Metro 2 Sun Yat-Sen Memorial Hall, exit C",
+      "hours": "park: 6:00-22:00, hall 09:00-17:30",
+      "price": "Admission is free for the park and ¥10 to go inside the hall"
+    },
+    "gen-yuexiu-hill-1660541": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Yuexiu Park",
+      "text": "The largest urban park in China and is a lush green area that flows over acres of hills and includes several lakes. It includes the Ming Dynasty Zhenhai Tower (镇海楼) zhènhǎilóu, now home to the Guangzhou Museum with relics on five floors dating back 5,000 years ago and an up-to-date miniature of modern Guangzhou. ¥10. 09:00 - 11:30, 13:00 - 17:00. Also check out the Stone Statue of the Five Rams (五羊石像), the symbol of Guangzhou (See Understand).",
+      "directions": "Metro 2 Yue Xiu Park Station, exit B1",
+      "hours": "06:00-18:00",
+      "price": "Free"
+    },
+    "gen-guangzhou-insurrectional-martyr-cemetery-park-9029067": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Guangzhou Martyrs' Memorial Garden",
+      "text": "This park is dedicated to those who fought and died in the Communist Uprising in 1927.",
+      "address": "Zhongshan 2nd Road (中山二路)",
+      "directions": "Metro 1 Martyrs' Park Station, exit D",
+      "hours": "06:00-22:00",
+      "price": "Free"
+    },
+    "gen-cemetery-of-72-martyrs-of-yellow-flower-mound-5988692": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Huanghua Gang Commemoration Park",
+      "text": "This is a park that will set you in a poignant mood. The main attraction is the monument built to commemorate the 72 martyrs who died during the 1911 uprising.",
+      "address": "79 Xianlie Middle Road (先烈中路79号)",
+      "hours": "06:00-20:30",
+      "price": "Free"
+    },
+    "gen-dafo-temple-9671419": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Dafo Temple",
+      "text": "An impressive and large Chan temple with a history of over one thousand years (though it has been destroyed and rebuilt a number of times). It is one of the five largest temples in Guangzhou.",
+      "address": "Beijing Road",
+      "hours": "07:30-21:30",
+      "price": "Free",
+      "website": "https://www.dafosi.com/"
+    },
+    "gen-guangxiao-temple-1874090": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Guangxiao Temple",
+      "text": "As the sixth patriarch of Zen Buddhism, Hui Neng, trained at this temple in the 7th century, it is a popular pilgrimage site for Zen Buddhists. The temple has been destroyed several times by fire, and the current buildings date back to the mid-19th century.",
+      "address": "109 Guangxiao Rd (光孝路)",
+      "directions": "Metro 1 Ximenkou, exit C",
+      "price": "¥5"
+    },
+    "gen-temple-of-the-six-banyan-trees-6674393": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Liurong Temple",
+      "text": "The Temple of Six Banyan Trees, which includes the 17-story, eight-sided Hua Ta, or Flowering Pagoda, is one of the most popular attractions in Guangzhou. The temple dates back to the 6th century, while the pagoda predates it by about 300 years.",
+      "address": "87 Liurong Rd (六榕路)",
+      "directions": "Metro 1 Gongyuanqian, exit I",
+      "hours": "08:00-16:30",
+      "price": "Free"
+    },
+    "gen-sanyuan-palace-7188096": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Sanyuan Palace",
+      "text": "This is the largest and oldest Taoist temple in the city.",
+      "address": "11 Yingyuan Road",
+      "directions": "Metro 2 Sun Yat-Sen Memorial Hall, exit C",
+      "hours": "08:00-17:00",
+      "price": "Free",
+      "website": "https://syg.zezhoukj.com"
+    },
+    "gen-sacred-heart-cathedral-2890833": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Shishi Sacred Heart Catholic Cathedral",
+      "text": "Built in the 1860s, it is one of the oldest church structures in the city, and the largest of its kind of Southern China. It is used for worship.",
+      "address": "56 Yide Rd (德路旧部前)",
+      "directions": "Metro 2 Haizhu Square, exit B1",
+      "hours": "Tue-Fri 09:00-11:00 and 15:00-17:00; Sat 09:00-11:30 and 13:00-14:30, Sun 13:00-14:20; closed on the third Sunday of every month",
+      "price": "Free"
+    },
+    "gen-temple-of-the-five-immortals-3576776": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Temple of the Five Immortals",
+      "text": "A historic temple built to commemorate the folk legend of the “Five Immortals,” preserving Guangzhou’s rich history and cultural heritage.",
+      "address": "233 Huifu West Road (惠福西路)",
+      "directions": "Metro 1 Ximenkou, exit C",
+      "hours": "Tue-Sun 09:00-17:00",
+      "price": "Free"
+    },
+    "gen-huaisheng-mosque-2730182": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Huaisheng Mosque",
+      "text": "The main mosque of Guangzhou, built during the Tang or Song dynasties.",
+      "hours": "9:00-17:00, closed on Friday",
+      "price": "Free"
+    },
+    "gen-xianxian-mosque-7789274": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Xianxian Mosque",
+      "text": "The mosque was originally built during the Tang dynasty. It is also called the Hui-Hui cemetery because of the echo inside. The cemetery honors 40 famous Arab Muslim missionaries who were buried there.",
+      "hours": "08:30-16:00",
+      "price": "Free"
+    },
+    "gen-guangzhou-museum-2108182": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Guangzhou City Art Museum",
+      "text": "This impressive gallery has more than 10,000 pieces of art work, including calligraphy, traditional Chinese paintings, sculptures and Tibetan Buddhist art (Thangka).",
+      "address": "next to the Zhenhai Tower in Yuexiu Park",
+      "directions": "Metro 2 Yuexiu Park",
+      "price": "¥10 with visit to Guangzhou Museum (See Yuexiu Park)",
+      "website": "http://www.gdmoa.org/"
+    },
+    "gen-guangdong-museum-of-art-1064749": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Guangdong Museum of Art",
+      "text": "It focuses on contemporary Chinese art with particular emphasis on Guangdong artists. Personal ID is required to obtain free tickets at ticket office. Visitors are limited to 3000 a day. Admission fee for special exhibits.",
+      "address": "8 Yanyu Road (烟雨路8号), Er-Sha Island",
+      "hours": "Tue-Sun 09:00-17:00",
+      "price": "Free",
+      "website": "http://www.gdmoa.org"
+    },
+    "gen-nanyue-king-museum-4682045": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Museum of the Mausoleum of the Nanyue King",
+      "text": "This is a tomb for the king of ancient South China during the Western Han era.",
+      "address": "867 Jiefang Road N. (解放北路878号)",
+      "directions": "Across from Yuexiu Park; Metro 2 Yuexiu Park, exit E",
+      "hours": "09:00-17:30",
+      "price": "¥12",
+      "website": "http://www.gznywmuseum.org"
+    },
+    "gen-guangzhou-uprising-museum-1062199": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Guangzhou Uprising Museum",
+      "text": "The Museum is at the site of the first Communist government building.",
+      "address": "200 Qiyi Rd (起义路200号)",
+      "directions": "Metro 1, 2 Gongyuanqian, exit J",
+      "hours": "09:00-17:30, closed on Mondays",
+      "price": "Free"
+    },
+    "gen-guangzhou-zoo-4374887": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Guangzhou Zoo",
+      "text": "Extensive zoo, seems well-run. It incorporates Guangzhou Ocean World 广州海洋馆, with over 200 kinds of fish and other rare ocean creatures.",
+      "directions": "Metro 6 Huanghuagang",
+      "website": "http://www.gzzoo.com/en/"
+    },
+    "gen-guangdong-museum-of-revolutionary-history-4832093": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Guangdong Revolutions History Museum",
+      "text": "Sun Yat-Sen was sworn in here in 1921 as the president of Republic of China. The museum tells stories from the Opium War to the founding of the new China.",
+      "address": "2 Lingyuan West Rd (陵园西路2号大院)",
+      "directions": "martyrs memorial park; Metro 1 Martyrs' Park, exit D",
+      "price": "Free"
+    },
+    "gen-peasant-movement-training-institute-at-guangzhou-8489004": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Peasant Movement Institute",
+      "text": "This is the site of Communist training center founded by Mao Tse-tung in the 1920s. Now it is a museum covering China revolutionary history.",
+      "address": "42 Zhongshan 4th Rd (中山四路42号)",
+      "directions": "Metro 1, Peasant Movement Institute, exit C",
+      "hours": "Tue-Sun 09:00-16:30",
+      "price": "Free"
+    },
+    "gen-site-of-the-first-national-congress-of-kuomintan-6306194": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Site of the First National Congress of the Kuomintang/Luxun Memorial Hall",
+      "text": "The First National Congress of the Chinese Kuomintang was held in the auditorium of the building from January 20 to 30, 1924. The Luxun Memorial Hall is also located here.",
+      "hours": "Tue-Sun, 09:00-17:00",
+      "price": "Free"
+    },
+    "gen-xinghai-concert-hall-9487639": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Xinghai Concert Hall",
+      "text": "On Ersha Island opposite the Museum of Art.",
+      "address": "33 Qingbo Road",
+      "website": "https://www.concerthall.com.cn"
+    },
+    "gen-liuhua-park-0678900": {
+      "page": "Guangzhou/Yuexiu",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+      "name": "Liuhua Congee House",
+      "text": "Excellent dim sum and Cantonese porridge in beautiful surroundings.",
+      "address": "Renmin North Road (人民北路903号流花湖公园)",
+      "directions": "In Liuhua Park. Metro 2 Yuexiu Park",
+      "hours": "Open 24 hours"
+    },
+    "gen-chen-clan-academy-0935699": {
+      "page": "Guangzhou/Liwan",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+      "name": "Chen Clan Ancestral Hall",
+      "text": "This is very well preserved architecture from the 19th century, and one of the finest surviving examples of traditional Cantonese architecture. It used to belong to a wealthy family with the surname Chen and now is a museum that houses many articles including ivory sculptures and artistic statues. Watch for the beautiful rocks in the backyard and the incredibly intricate roof carvings.",
+      "address": "Zhongshan 7th Road (中山七路)",
+      "directions": "Metro Line 1, Line 8 Chen Clan Academy",
+      "hours": "Daily 08:30-17:30",
+      "price": "¥10 for adults; ¥5 for seniors 60-65 and students; free for children under 18 and seniors over 65. Foreigners need to present their passport to buy tickets"
+    },
+    "gen-shamian-6679655": {
+      "page": "Guangzhou/Liwan",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+      "name": "Shamian Island",
+      "text": "The buildings and streets of the former British and French concession have been beautifully renovated, and vehicles restricted, creating an oasis of tranquility in an otherwise frenetic metropolis. Inevitably it's touristy, but not crowded. One of the colonial structures is the 19th-century Our Lady of Lourdes Chapel at 14 Shamian Street.",
+      "directions": "Metro Line 1, Line 6 Huangsha",
+      "hours": "Chapel opens at 6:00-19:00",
+      "price": "Free"
+    },
+    "gen-hualin-temple-1484001": {
+      "page": "Guangzhou/Liwan",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+      "name": "Hualin Temple",
+      "text": "This is the temple where the Indian monk Bodhidharma, who brought Chan (Zen) Buddhism to China, first settled when he arrived by ship from India.",
+      "directions": "Metro Line 8 Hualinsi Buddhist Temple",
+      "hours": "8:00-17:00",
+      "price": "Free",
+      "website": "https://www.gz.gov.cn/guangzhouinternational/visitors/whattosee/religiousvenues/buddhism/content/post_3012932.html"
+    },
+    "gen-renwei-temple-4993032": {
+      "page": "Guangzhou/Liwan",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+      "name": "Renwei Taoist Temple",
+      "text": "Historic Taoist temple built in the traditional Cantonese architectural style, with many intricate carvings and mosaics on the roof of the temple buildings. Unlike the Chen Clan Academy, this is still an active temple.",
+      "address": "Pantang Road (泮塘路)",
+      "directions": "Metro Line 5 Zhongshanba",
+      "price": "Free"
+    },
+    "gen-cantonese-opera-art-museum-5382977": {
+      "page": "Guangzhou/Liwan",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+      "name": "Cantonese Opera Art Museum",
+      "text": "Cantonese Opera Art Museum is a museum dedicated to Cantonese opera. It features exhibition halls, a theatre and traditional Lingnan-style gardens, showcasing the history, culture and artistic traditions of Cantonese opera. The museum is located beside Lizhiwan Creek in the historic Liwan District.",
+      "address": "127 Enning Road (恩宁路127号)",
+      "directions": "Metro 1/6 Huangsha, exit B",
+      "hours": "09:00-21:00",
+      "price": "Free",
+      "website": "https://www.yjysmuseum.com/"
+    },
+    "gen-guangzhou-cultural-park-1716008": {
+      "page": "Guangzhou/Liwan",
+      "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+      "name": "Guangzhou Restaurant",
+      "text": "This Cantonese family restaurant is famous for its signature dishes Wenchang Chicken and special baby pig. It has several branches in the city. Other locations include 20 Binjiang West Road (滨江西路20号) and 112 Tiyu East Road (体育东路112号).",
+      "address": "2 Wenchang South Road (文昌南路2号)",
+      "directions": "Metro 1 Changshou Lu",
+      "website": "http://www.gzr.com.cn/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-guangzhou-lingnan-impression",
+      "source": "generated",
+      "title": {
+        "fr": "Lingnan Impression",
+        "en": "Lingnan Impression",
+        "zh": "岭南印象园"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Panyu and Nansha.",
+        "en": "This is a place to see the city's past before the economic boom. The park is a 15-minute walk from the subway station.",
+        "zh": "广州Panyu and Nansha的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Panyu and Nansha",
+        "en": "Panyu and Nansha",
+        "zh": "Panyu and Nansha"
+      },
+      "coordinates": {
+        "lat": 23.03804,
+        "lng": 113.40024
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B6%BA%E5%8D%97%E5%8D%B0%E8%B1%A1%E5%9C%92%E6%B9%96%E6%99%AF.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%B6%BA%E5%8D%97%E5%8D%B0%E8%B1%A1%E5%9C%92%E6%B9%96%E6%99%AF.jpg",
+      "voyage": {
+        "page": "Guangzhou/Panyu and Nansha",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+        "name": "Lingnan Impression",
+        "text": "This is a place to see the city's past before the economic boom. The park is a 15-minute walk from the subway station. Free shuttle is available on the weekend.",
+        "directions": "Metro 4, Higher Education Mega Center South, exit B.",
+        "price": "¥54",
+        "website": "http://www.lnyxy.com/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-lianhua-shan-lotus-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Lianhua Shan (Lotus Mountain)",
+        "en": "Lianhua Shan (Lotus Mountain)",
+        "zh": "莲花山"
+      },
+      "summary": {
+        "fr": "Site naturel à Guangzhou, quartier Panyu and Nansha.",
+        "en": "Features an impressive quarry from which red sand stones were mined about 2,000 years ago, a pagoda from 1612, and a barrack from 1664.",
+        "zh": "广州Panyu and Nansha的自然景观。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Panyu and Nansha",
+        "en": "Panyu and Nansha",
+        "zh": "Panyu and Nansha"
+      },
+      "coordinates": {
+        "lat": 22.9789,
+        "lng": 113.505
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%8E%B2%E8%8A%B1%E5%B1%B1-%E4%BA%BA%E5%B7%A5%E4%B8%B9%E9%9C%9E_-_panoramio_-_%E8%92%8B%E9%B9%8F%E9%A3%9E.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E8%8E%B2%E8%8A%B1%E5%B1%B1-%E4%BA%BA%E5%B7%A5%E4%B8%B9%E9%9C%9E_-_panoramio_-_%E8%92%8B%E9%B9%8F%E9%A3%9E.jpg",
+      "voyage": {
+        "page": "Guangzhou/Panyu and Nansha",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+        "name": "Lianhua Shan (Lotus Mountain)",
+        "text": "Features an impressive quarry from which red sand stones were mined about 2,000 years ago, a pagoda from 1612, and a barrack from 1664. The obligatory statue of Guanyin, the Buddhist Goddess of compassion, at the side of the Buddhist temple is also not to be missed. From Guangzhou, take Metro line 4 and exchange bus at Shiji Station. There are ferry services from Guangzhou at Tianzi Pier (天字码头) (¥20) and Xidi Pier (西堤码头) (¥25). The boat leaves at 08:15 and returns at 15:15.",
+        "hours": "7:00-17:00",
+        "price": "¥54"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-baomo-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Baomo Garden",
+        "en": "Baomo Garden",
+        "zh": "宝墨园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Guangzhou, quartier Panyu and Nansha.",
+        "en": "Rebuilt in the 1990s from a destroyed ancient garden.",
+        "zh": "广州Panyu and Nansha的公园。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Panyu and Nansha",
+        "en": "Panyu and Nansha",
+        "zh": "Panyu and Nansha"
+      },
+      "coordinates": {
+        "lat": 22.895939,
+        "lng": 113.294433
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tree_in_Baomo_Garden.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Tree_in_Baomo_Garden.jpg",
+      "voyage": {
+        "page": "Guangzhou/Panyu and Nansha",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+        "name": "Baomo Garden",
+        "text": "Rebuilt in the 1990s from a destroyed ancient garden.",
+        "address": "10 Sha Mian Nan Jie",
+        "hours": "08:30-19:00",
+        "price": "¥54"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-nansha-tianhou-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Nansha Tianhou Temple",
+        "en": "Nansha Tianhou Temple",
+        "zh": "南沙天后宫"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Guangzhou, quartier Panyu and Nansha.",
+        "en": "Dedicated to the sea goddess Mazu, whose formal title is Tianhou, meaning Queen of Heaven.",
+        "zh": "广州Panyu and Nansha的宗教场所。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Panyu and Nansha",
+        "en": "Panyu and Nansha",
+        "zh": "Panyu and Nansha"
+      },
+      "coordinates": {
+        "lat": 22.761008,
+        "lng": 113.613825
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E6%B2%99%E5%A4%A9%E5%90%8E%E5%AE%AB1.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B2%99%E5%A4%A9%E5%90%8E%E5%AE%AB1.JPG",
+      "voyage": {
+        "page": "Guangzhou/Panyu and Nansha",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+        "name": "Nansha Tianhou Temple",
+        "text": "Dedicated to the sea goddess Mazu, whose formal title is Tianhou, meaning Queen of Heaven. The temple was founded during the Ming Dynasty and destroyed during the Second World War. It was rebuilt in 1995 with funding from a Hong Kong businessman.",
+        "address": "88 Tianhou Road, Nansha District (南沙区天后路88号)",
+        "directions": "take a metro train to the Nanshan Passenger Port, the terminus of Line 4. The temple is about 800 metres south of there",
+        "hours": "08:30-17:00",
+        "price": "¥20",
+        "website": "http://www.gznsthg.com/?l=en-us"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-shawan-ancient-town",
+      "source": "generated",
+      "title": {
+        "fr": "Shawan Ancient Town",
+        "en": "Shawan Ancient Town",
+        "zh": "沙湾古镇"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Guangzhou, quartier Panyu and Nansha.",
+        "en": "An 800-year-old town, founded during the Song dynasty. It is traditionally linked to the historical and folk Lingnan culture.",
+        "zh": "广州Panyu and Nansha的历史街区。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Panyu and Nansha",
+        "en": "Panyu and Nansha",
+        "zh": "Panyu and Nansha"
+      },
+      "coordinates": {
+        "lat": 22.90375,
+        "lng": 113.33338
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B2%99%E6%B9%BE%E5%8F%A4%E9%95%87.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E6%B2%99%E6%B9%BE%E5%8F%A4%E9%95%87.jpg",
+      "voyage": {
+        "page": "Guangzhou/Panyu and Nansha",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+        "name": "Shawan Ancient Town",
+        "text": "An 800-year-old town, founded during the Song dynasty. It is traditionally linked to the historical and folk Lingnan culture. The Liugeng Ancestral Hall is older than Chenjia Ancestral Temple.",
+        "price": "¥30"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-guangzhou-oriental-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Guangzhou Oriental Museum",
+        "en": "Guangzhou Oriental Museum",
+        "zh": "广州东方博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Guangzhou, quartier Panyu and Nansha.",
+        "en": "Visitors are required to make an appointment at least one day before visiting the museum.",
+        "zh": "广州Panyu and Nansha的博物馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Panyu and Nansha",
+        "en": "Panyu and Nansha",
+        "zh": "Panyu and Nansha"
+      },
+      "coordinates": {
+        "lat": 22.952986,
+        "lng": 113.491568
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Panyu and Nansha",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+        "name": "Guangzhou Oriental Museum",
+        "text": "Visitors are required to make an appointment at least one day before visiting the museum.",
+        "address": "Asian Games Culture Village, 118 Fulian Road, Shilou Town (石楼镇浮莲路118号亚运文化村内)",
+        "directions": "take bus no. 162 from outside Exit B of Panyu Square Station on Metro Line 3; or take bus no. 162 or 162B from Exit A of Haibang Station on Metro Line 4. Get off the bus at the Asian Games City Bus Terminal (亚运城总站) and walk to the museum from there",
+        "hours": "09ː30-12ː00, 13ː30-16ː30",
+        "price": "Free",
+        "website": "http://theorientalmuseum.org/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-chimelong-water-park",
+      "source": "generated",
+      "title": {
+        "fr": "Chimelong Water Park",
+        "en": "Chimelong Water Park",
+        "zh": "长隆水上世界"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Guangzhou, quartier Panyu and Nansha.",
+        "en": "This is a western style water park with great water rides. Warning for people over, rides are closed for tall people.",
+        "zh": "广州Panyu and Nansha的公园。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Panyu and Nansha",
+        "en": "Panyu and Nansha",
+        "zh": "Panyu and Nansha"
+      },
+      "coordinates": {
+        "lat": 23.0051,
+        "lng": 113.319
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Panyu and Nansha",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+        "name": "Chimelong Water Park",
+        "text": "This is a western style water park with great water rides. Warning for people over, rides are closed for tall people.",
+        "hours": "April to Mid-October 09:30-22:00",
+        "price": "¥140 (fall) - ¥198 (summer)",
+        "website": "http://int.chimelong.com/en_US/GZ/waterpark"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-guangzhou-crocopark",
+      "source": "generated",
+      "title": {
+        "fr": "Guangzhou CrocoPark",
+        "en": "Guangzhou CrocoPark",
+        "zh": "广州鳄鱼公园"
+      },
+      "summary": {
+        "fr": "À faire à Guangzhou, quartier Panyu and Nansha.",
+        "en": "You can see, play, touch, take pictures of crocodiles and even eat and buy stuff made of them!",
+        "zh": "广州Panyu and Nansha的体验。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Panyu and Nansha",
+        "en": "Panyu and Nansha",
+        "zh": "Panyu and Nansha"
+      },
+      "coordinates": {
+        "lat": 23.02823,
+        "lng": 113.27392
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Panyu and Nansha",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Panyu_and_Nansha",
+        "name": "Guangzhou CrocoPark",
+        "text": "You can see, play, touch, take pictures of crocodiles and even eat and buy stuff made of them!",
+        "address": "Metro Line 2, Huijiang Station"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-guangzhou-maritime-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Guangzhou Maritime Museum",
+        "en": "Guangzhou Maritime Museum",
+        "zh": "广州海事博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Guangzhou, quartier North and East.",
+        "en": "A museum dedicated to maritime history, located about 900 meters southeast of Nanhaishen Station on Metro Line 13.",
+        "zh": "广州North and East的博物馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.0817,
+        "lng": 113.496656
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Guangzhou Maritime Museum",
+        "text": "A museum dedicated to maritime history, located about 900 meters southeast of Nanhaishen Station on Metro Line 13. Exhibits focus on the ancient Maritime Silk Road.",
+        "address": "Gangqian Road, Huangpu District",
+        "hours": "09:00-17:00, closed Mondays",
+        "price": "Free",
+        "website": "https://www.gzhsmuseum.com/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-memorial-to-the-sanyuanli-people-s-struggle",
+      "source": "generated",
+      "title": {
+        "fr": "Memorial to the Sanyuanli People's Struggle",
+        "en": "Memorial to the Sanyuanli People's Struggle",
+        "zh": "三元里人民抗英斗争纪念馆"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier North and East.",
+        "en": "Originally a Qing Dynasty Taoist temple, now a museum dedicated to the 1841 anti-British uprising.",
+        "zh": "广州North and East的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.16337,
+        "lng": 113.254742
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Memorial to the Sanyuanli People's Struggle",
+        "text": "Originally a Qing Dynasty Taoist temple, now a museum dedicated to the 1841 anti-British uprising. Very close to Sanyuanli Station on Metro Line 2.",
+        "address": "34 Guangyuan Road, Baiyun District",
+        "hours": "09:00-17:30, closed Mondays",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-former-residence-of-hong-xiuquan",
+      "source": "generated",
+      "title": {
+        "fr": "Former Residence of Hong Xiuquan",
+        "en": "Former Residence of Hong Xiuquan",
+        "zh": "洪秀全故居"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier North and East.",
+        "en": "The former home of the leader of the Taiping Rebellion. It includes a small museum detailing the history of the movement.",
+        "zh": "广州North and East的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.41962,
+        "lng": 113.16787
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guangzhou_Huadu_Hongxiuquan_Guju_20131123.162113.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Guangzhou_Huadu_Hongxiuquan_Guju_20131123.162113.jpg",
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Former Residence of Hong Xiuquan",
+        "text": "The former home of the leader of the Taiping Rebellion. It includes a small museum detailing the history of the movement. Take Metro Line 9 to Huadu Autocity Station, then catch bus 21.",
+        "address": "Guanlubu, Dabu Village, Huadu District",
+        "hours": "09:00-17:00, closed Mondays",
+        "price": "Free",
+        "website": "https://www.huadu.gov.cn/hdqzfywb/life/travel/scenicspot/content/post_4795311.html"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-baihegang-battery",
+      "source": "generated",
+      "title": {
+        "fr": "Baihegang Battery",
+        "en": "Baihegang Battery",
+        "zh": "白鹤岗炮台"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier North and East.",
+        "en": "Built in 1884, Baihegang Battery was the largest among the various batteries on Changzhou Island and served as the command post for the island’s battery commander.",
+        "zh": "广州North and East的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.08512,
+        "lng": 113.42554
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Baihegang Battery",
+        "text": "Built in 1884, Baihegang Battery was the largest among the various batteries on Changzhou Island and served as the command post for the island’s battery commander. During the late Qing Dynasty, the batteries on Changzhou Island housed a permanent garrison of over 1,000 troops.",
+        "hours": "09:00-17:00, closed on Mon",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-eastward-fight-memorial-martyr-monument",
+      "source": "generated",
+      "title": {
+        "fr": "Eastward Fight Memorial Martyr Monument",
+        "en": "Eastward Fight Memorial Martyr Monument",
+        "zh": "东征阵亡烈士纪念坊"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier North and East.",
+        "en": "Interment of the remains of martyrs from the Military Academy who sacrificed their lives during the Eastern Expedition.",
+        "zh": "广州North and East的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.08668,
+        "lng": 113.41124
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum_for_the_Martyrs_of_the_East_Campaign.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Mausoleum_for_the_Martyrs_of_the_East_Campaign.jpg",
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Eastward Fight Memorial Martyr Monument",
+        "text": "Interment of the remains of martyrs from the Military Academy who sacrificed their lives during the Eastern Expedition.",
+        "hours": "9:00-17:00, closed on Mon",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-guangyu-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Guangyu Temple",
+        "en": "Guangyu Temple",
+        "zh": "广裕祠"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Guangzhou, quartier North and East.",
+        "en": "It was built by the descendants of Lu Xiufu, the last chancellor of the Song Dynasty.",
+        "zh": "广州North and East的宗教场所。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.433,
+        "lng": 113.53983
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BB%8E%E5%8C%96%E5%B9%BF%E8%A3%95%E7%A5%A0.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E5%8C%96%E5%B9%BF%E8%A3%95%E7%A5%A0.JPG",
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Guangyu Temple",
+        "text": "It was built by the descendants of Lu Xiufu, the last chancellor of the Song Dynasty. Constructed in the fourth year of the Yongle reign of the Ming Dynasty (1406), it incorporates both northern and southern architectural styles, a rare feature among traditional Lingnan-style buildings.",
+        "hours": "9:00-17:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-nanxiangshan-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Nanxiangshan Forest Park",
+        "en": "Nanxiangshan Forest Park",
+        "zh": "南香山森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Guangzhou, quartier North and East.",
+        "en": "Excellent for hiking. Features forest scenery and a pavilion near the summit with views.",
+        "zh": "广州North and East的公园。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.2103,
+        "lng": 113.6479
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Nanxiangshan Forest Park",
+        "text": "Excellent for hiking. Features forest scenery and a pavilion near the summit with views.",
+        "address": "Yongning Subdistrict, Zengcheng District",
+        "hours": "Open 24 hours",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-yuanxuan-taoist-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Yuanxuan Taoist Temple",
+        "en": "Yuanxuan Taoist Temple",
+        "zh": "圆玄道观"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Guangzhou, quartier North and East.",
+        "en": "A large Taoist complex in Huadu. Features impressive traditional architecture.",
+        "zh": "广州North and East的宗教场所。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.40227,
+        "lng": 113.17474
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%9C%86%E7%8E%84%E9%81%93%E8%A7%82_-_panoramio_(1).jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%9C%86%E7%8E%84%E9%81%93%E8%A7%82_-_panoramio_(1).jpg",
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Yuanxuan Taoist Temple",
+        "text": "A large Taoist complex in Huadu. Features impressive traditional architecture. Free shuttle buses run from Huadu Square Metro Station Exit C.",
+        "address": "38 Yingbin Avenue West, Huadu District",
+        "hours": "08:00-18:00",
+        "price": "¥20"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-best-way-african-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Best-Way African Restaurant",
+        "en": "Best-Way African Restaurant",
+        "zh": "Best-Way African Restaurant"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier North and East.",
+        "en": "A very authentic Nigerian restaurant serving cuisine cooked Igbo style.",
+        "zh": "广州North and East的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.162,
+        "lng": 113.255
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Best-Way African Restaurant",
+        "text": "A very authentic Nigerian restaurant serving cuisine cooked Igbo style. Try the semo and egusi soup. It has a cozy atmosphere and is popular with the local African expat community.",
+        "address": "No. 003 1/F Jindu Bldg, 99 Guangyuan West Rd, Baiyun District",
+        "hours": "11:00-22:00"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-windflower-nightclub",
+      "source": "generated",
+      "title": {
+        "fr": "Windflower Nightclub",
+        "en": "Windflower Nightclub",
+        "zh": "Windflower Nightclub"
+      },
+      "summary": {
+        "fr": "Bar à Guangzhou, quartier North and East.",
+        "en": "A lively local bar and nightclub in Zengcheng. The music is loud and the atmosphere is energetic.",
+        "zh": "广州North and East的酒吧。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "North and East",
+        "en": "North and East",
+        "zh": "North and East"
+      },
+      "coordinates": {
+        "lat": 23.2915,
+        "lng": 113.815
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/North and East",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/North_and_East",
+        "name": "Windflower Nightclub",
+        "text": "A lively local bar and nightclub in Zengcheng. The music is loud and the atmosphere is energetic.",
+        "address": "Licheng Subdistrict, Zengcheng District",
+        "hours": "23:00 onwards"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-guangzhou-library",
+      "source": "generated",
+      "title": {
+        "fr": "Guangzhou Library",
+        "en": "Guangzhou Library",
+        "zh": "广州图书馆"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Tianhe.",
+        "en": "Opened in 2013, this building is known for its architecture.",
+        "zh": "广州Tianhe的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Tianhe",
+        "en": "Tianhe",
+        "zh": "Tianhe"
+      },
+      "coordinates": {
+        "lat": 23.11911,
+        "lng": 113.32067
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guangzhou_Library_2013.11.15_18-30-36.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Guangzhou_Library_2013.11.15_18-30-36.jpg",
+      "voyage": {
+        "page": "Guangzhou/Tianhe",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+        "name": "Guangzhou Library",
+        "text": "Opened in 2013, this building is known for its architecture.",
+        "address": "4 Zhujiang Road East (珠江东路4号)",
+        "directions": "opposite the north side of the Guangdong Museum; near the Guangzhou Opera House station on the APM line",
+        "hours": "09:00-21:00, some sections close at 17:30; not open on Wed",
+        "price": "Free",
+        "website": "https://www.gzlib.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-shipai-village",
+      "source": "generated",
+      "title": {
+        "fr": "Shipai Village",
+        "en": "Shipai Village",
+        "zh": "石牌村"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Guangzhou, quartier Tianhe.",
+        "en": "The largest urban village in Guangzhou. An \"urban village\" in China is a village that has been swallowed up by the expanding city, while still retaining its village population and culture.",
+        "zh": "广州Tianhe的历史街区。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Tianhe",
+        "en": "Tianhe",
+        "zh": "Tianhe"
+      },
+      "coordinates": {
+        "lat": 23.130556,
+        "lng": 113.339722
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/An_access_to_Shipai_Village.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:An_access_to_Shipai_Village.JPG",
+      "voyage": {
+        "page": "Guangzhou/Tianhe",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+        "name": "Shipai Village",
+        "text": "The largest urban village in Guangzhou. An \"urban village\" in China is a village that has been swallowed up by the expanding city, while still retaining its village population and culture."
+      }
+    },
+    {
+      "slug": "wv-guangzhou-grandview-museum-of-natural-science",
+      "source": "generated",
+      "title": {
+        "fr": "Grandview Museum of Natural Science",
+        "en": "Grandview Museum of Natural Science",
+        "zh": "正佳自然科学博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Guangzhou, quartier Tianhe.",
+        "en": "A privately owned museum dedicated to the natural sciences. It displays a variety of rock and fossil specimens, including dinosaur fossils.",
+        "zh": "广州Tianhe的博物馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Tianhe",
+        "en": "Tianhe",
+        "zh": "Tianhe"
+      },
+      "coordinates": {
+        "lat": 23.134315,
+        "lng": 113.322389
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Tianhe",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+        "name": "Grandview Museum of Natural Science",
+        "text": "A privately owned museum dedicated to the natural sciences. It displays a variety of rock and fossil specimens, including dinosaur fossils.",
+        "address": "Level 6, Grandview Mall, 228 Tianhe Road (天河路228号正佳广场6楼)",
+        "directions": "300 meters south of Tianhe Sports Center Station on Line 1; 400 meters east of Shipaiqiao Station on Line 3",
+        "hours": "Mon-Fri 10:00-20:00, Sat Sun 10:00-22:00, no entry in last 30 minutes",
+        "price": "Standard tickets are ¥88; children under 1.5 meters and seniors aged 65 and over pay ¥48",
+        "website": "https://zhengjiamuseum.com/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-tianhe-sports-center",
+      "source": "generated",
+      "title": {
+        "fr": "Tianhe Sports Center",
+        "en": "Tianhe Sports Center",
+        "zh": "天河体育中心"
+      },
+      "summary": {
+        "fr": "À faire à Guangzhou, quartier Tianhe.",
+        "en": "A large sports complex in the centre of Tianhe District, with a stadium, gymnasium, swimming facilities and other sports venues.",
+        "zh": "广州Tianhe的体验。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Tianhe",
+        "en": "Tianhe",
+        "zh": "Tianhe"
+      },
+      "coordinates": {
+        "lat": 23.14007,
+        "lng": 113.31963
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Tianhe",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+        "name": "Tianhe Sports Center",
+        "text": "A large sports complex in the centre of Tianhe District, with a stadium, gymnasium, swimming facilities and other sports venues. It has hosted major sporting events including the Asian Games and National Games, and is also used by local residents for exercise and recreation.",
+        "address": "299 Tianhe Road (天河路299号)",
+        "directions": "Tianhe Sports Center Station, Metro Line 1; Tianhe Sports Center South Station, APM line",
+        "hours": "09:00-18:00",
+        "price": "Free",
+        "website": "https://en.thnet.gov.cn/2021-04/23/c_613647.htm"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-banana-leaf-tianhe",
+      "source": "generated",
+      "title": {
+        "fr": "Banana Leaf (Tianhe)",
+        "en": "Banana Leaf (Tianhe)",
+        "zh": "蕉叶西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Tianhe.",
+        "en": "Banana Leaf is an established traditional Thai restaurant chain.",
+        "zh": "广州Tianhe的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Tianhe",
+        "en": "Tianhe",
+        "zh": "Tianhe"
+      },
+      "coordinates": {
+        "lat": 23.14334,
+        "lng": 113.31374
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Tianhe",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+        "name": "Banana Leaf (Tianhe)",
+        "text": "Banana Leaf is an established traditional Thai restaurant chain.",
+        "address": "28 Tianhe North Road (天河北路28号时代广场2楼)",
+        "directions": "Metro 3 Linhexi; 2/F, Times Square"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-hooley-s-irish-pub-and-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Hooley's Irish Pub and Restaurant",
+        "en": "Hooley's Irish Pub and Restaurant",
+        "zh": "活利仕西餐厅"
+      },
+      "summary": {
+        "fr": "Bar à Guangzhou, quartier Tianhe.",
+        "en": "Hooley's is an Irish-themed pub with a focus on live music performances (rock, pop, folk and jazz).",
+        "zh": "广州Tianhe的酒吧。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Tianhe",
+        "en": "Tianhe",
+        "zh": "Tianhe"
+      },
+      "coordinates": {
+        "lat": 23.12303,
+        "lng": 113.32423
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Tianhe",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Tianhe",
+        "name": "Hooley's Irish Pub and Restaurant",
+        "text": "Hooley's is an Irish-themed pub with a focus on live music performances (rock, pop, folk and jazz). Serves Irish, Italian and fusion dishes. Bakes its own bread. Music Friday to Saturday with open mic sessions on Wednesdays and Ladies Night on Thursdays. Hooley's also has a branch in Zhongshan.",
+        "address": "Shop 101, 8 Xinsheng Road, Zhujiang New Town (珠江新城兴盛路8号101号铺)",
+        "directions": "Metro Line 5, Liede Station Exit D",
+        "hours": "Sun-Thu 09:00-02:00, Fri Sat 09:00-04:00",
+        "website": "http://www.hooleys-pub.com/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-xiaobei-siu-bak",
+      "source": "generated",
+      "title": {
+        "fr": "Xiaobei / Siu Bak",
+        "en": "Xiaobei / Siu Bak",
+        "zh": "小北"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Yuexiu.",
+        "en": "Likely Guangzhou's most diverse neighborhood, with banners here written in at least 4 languages: Chinese, English, French and Arabic.",
+        "zh": "广州Yuexiu的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.1418,
+        "lng": 113.2712
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Xiaobei / Siu Bak",
+        "text": "Likely Guangzhou's most diverse neighborhood, with banners here written in at least 4 languages: Chinese, English, French and Arabic. You'll find delicious Middle Eastern and Uyghur restaurants on the main street Baohan Zhijie (宝汉直街), before you meander into side streets full of Africans. Even the Chinese salespeople here have thick African accents when they speak English. You may feel like you're in Africa, but this is Guangzhou.",
+        "directions": "Metro Line 5, Xiaobei Station"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-haixin-bridge",
+      "source": "generated",
+      "title": {
+        "fr": "Haixin Bridge",
+        "en": "Haixin Bridge",
+        "zh": "海心桥"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Yuexiu.",
+        "en": "Guangzhou’s first pedestrian-only bridge over the Pearl River, linking Ersha Island with Tianhe.",
+        "zh": "广州Yuexiu的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.11086,
+        "lng": 113.3136
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Haixin_Bridge_(20210630)_Part_2.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Haixin_Bridge_(20210630)_Part_2.jpg",
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Haixin Bridge",
+        "text": "Guangzhou’s first pedestrian-only bridge over the Pearl River, linking Ersha Island with Tianhe. Opened in 2022, its sleek white curves and sweeping river views make it as much a photo spot as a shortcut."
+      }
+    },
+    {
+      "slug": "wv-guangzhou-east-ho-chung-river-greenway",
+      "source": "generated",
+      "title": {
+        "fr": "East Ho Chung River Greenway",
+        "en": "East Ho Chung River Greenway",
+        "zh": "东濠涌"
+      },
+      "summary": {
+        "fr": "Site naturel à Guangzhou, quartier Yuexiu.",
+        "en": "This small river flowing through Yuexiu has been cleaned up, and is now home to a walking path.",
+        "zh": "广州Yuexiu的自然景观。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.12969,
+        "lng": 113.27417
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "East Ho Chung River Greenway",
+        "text": "This small river flowing through Yuexiu has been cleaned up, and is now home to a walking path. It is under the Donghaoyong Elevated Road motorway.",
+        "directions": "under the Metro 1, Peasant Movement Institute"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-ersha-island",
+      "source": "generated",
+      "title": {
+        "fr": "Ersha Island",
+        "en": "Ersha Island",
+        "zh": "二沙岛"
+      },
+      "summary": {
+        "fr": "Site naturel à Guangzhou, quartier Yuexiu.",
+        "en": "Ersha Island is an attractive upscale area with lots of green open space.",
+        "zh": "广州Yuexiu的自然景观。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.1125,
+        "lng": 113.3
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rsadaomap2009.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Rsadaomap2009.jpg",
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Ersha Island",
+        "text": "Ersha Island is an attractive upscale area with lots of green open space. Towards its east end are the Museum of Art and the Concert Hall, see listings.",
+        "hours": "Open all day",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-city-god-temple",
+      "source": "generated",
+      "title": {
+        "fr": "City God Temple",
+        "en": "City God Temple",
+        "zh": "廣州都城隍廟"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Guangzhou, quartier Yuexiu.",
+        "en": "Originally built in the third year of the Hongwu reign of the Ming Dynasty (1370), it was the largest City God Temple in the Lingnan region during the Ming Dynasty.",
+        "zh": "广州Yuexiu的宗教场所。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.129421,
+        "lng": 113.265754
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20250222_Guangzhou_City_God_Temple_01.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:20250222_Guangzhou_City_God_Temple_01.jpg",
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "City God Temple",
+        "text": "Originally built in the third year of the Hongwu reign of the Ming Dynasty (1370), it was the largest City God Temple in the Lingnan region during the Ming Dynasty.",
+        "hours": "08:00-17:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-guangzhou-sculpture-park",
+      "source": "generated",
+      "title": {
+        "fr": "Guangzhou Sculpture Park",
+        "en": "Guangzhou Sculpture Park",
+        "zh": "广州雕塑公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Guangzhou, quartier Yuexiu.",
+        "en": "Construction of the park began in 1996 to commemorate the 2,210th anniversary of the founding of Guangzhou.",
+        "zh": "广州Yuexiu的公园。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.153,
+        "lng": 113.2649
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Guangzhou Sculpture Park",
+        "text": "Construction of the park began in 1996 to commemorate the 2,210th anniversary of the founding of Guangzhou. It is China's first themed sculpture park and the largest park of its kind in the Lingnan region.",
+        "address": "Tongxin Road at the foot of Baiyun Mountain",
+        "hours": "06:00-22:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-canton-hong-kong-strike-memorial-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Canton-Hong Kong Strike Memorial Museum",
+        "en": "Canton-Hong Kong Strike Memorial Museum",
+        "zh": "省港大罢工纪念馆"
+      },
+      "summary": {
+        "fr": "Musée à Guangzhou, quartier Yuexiu.",
+        "en": "Museum dedicated to the Canton (Guangzhou)-Hong Kong Strike of 1925-1926, the largest and longest general strike in modern Chinese history.",
+        "zh": "广州Yuexiu的博物馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.120576,
+        "lng": 113.272051
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Canton-Hong Kong Strike Memorial Museum",
+        "text": "Museum dedicated to the Canton (Guangzhou)-Hong Kong Strike of 1925-1926, the largest and longest general strike in modern Chinese history. The museum is housed in the building where the strike committee was based.",
+        "address": "3 Dongyuan Side Street (东园横路3号)",
+        "directions": "Metro line, Tuanyida Square, exits A & B",
+        "hours": "09:00-17:30, no entry after 17:00, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.sgdbgjng.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-dongping-pawnshop",
+      "source": "generated",
+      "title": {
+        "fr": "Dongping Pawnshop",
+        "en": "Dongping Pawnshop",
+        "zh": "東平大押"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Yuexiu.",
+        "en": "This pawnshop-fortress, with a history spanning over a century, was once the second-largest pawnshop in Guangzhou.",
+        "zh": "广州Yuexiu的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.129337,
+        "lng": 113.273211
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%9C%E5%B9%B3%E5%A4%A7%E6%8A%BC%E6%97%A7%E5%9D%80%E4%BB%93%E5%BA%93%E6%A5%BC.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E5%B9%B3%E5%A4%A7%E6%8A%BC%E6%97%A7%E5%9D%80%E4%BB%93%E5%BA%93%E6%A5%BC.jpg",
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Dongping Pawnshop",
+        "text": "This pawnshop-fortress, with a history spanning over a century, was once the second-largest pawnshop in Guangzhou.",
+        "hours": "Tue-Sun, 10:30-17:30",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-four-seasons-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Four Seasons Restaurant",
+        "en": "Four Seasons Restaurant",
+        "zh": "中国大酒店四季厅"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Yuexiu.",
+        "en": "Classic Cantonese cuisine using fresh, quality ingredients. Renowned for its roasted suckling pig and Peking duck.",
+        "zh": "广州Yuexiu的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.13984,
+        "lng": 113.25967
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Four Seasons Restaurant",
+        "text": "Classic Cantonese cuisine using fresh, quality ingredients. Renowned for its roasted suckling pig and Peking duck. Dim sum is served during lunch hours.",
+        "address": "122 Liuhua Road (流花路122号中国大酒店)",
+        "directions": "Metro 2 Yuexiu Park Exit D2",
+        "hours": "11:00-14:30, 18:00-22:00",
+        "price": "¥200 per person",
+        "website": "https://chinahotelgz.com/zh-hans/guangzhou-hotel-dining/chinese-cuisine-the-four-seasons/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-food-street-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Food Street Restaurant",
+        "en": "Food Street Restaurant",
+        "zh": "中国大酒店食街"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Yuexiu.",
+        "en": "Serving local and regional cuisine, this casual restaurant resembles the open Kitchens of Old Canton.",
+        "zh": "广州Yuexiu的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.13984,
+        "lng": 113.25967
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Food Street Restaurant",
+        "text": "Serving local and regional cuisine, this casual restaurant resembles the open Kitchens of Old Canton. Try their famous wonton noodles, dim sum and fisherman's Congee.",
+        "address": "122 Liuhua Road (流花路122号中国大酒店)",
+        "directions": "Metro 2 Yuexiu Park Exit D2",
+        "hours": "07:30-24:00",
+        "website": "https://chinahotelgz.com/zh-hans/guangzhou-hotel-dining/food-street/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-lian-xiang-lou",
+      "source": "generated",
+      "title": {
+        "fr": "Lian Xiang Lou",
+        "en": "Lian Xiang Lou",
+        "zh": "莲香楼"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Yuexiu.",
+        "en": "Founded in 1889, Lian Xiang Lou is known for its tasty dim sum and pastries.",
+        "zh": "广州Yuexiu的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.11343,
+        "lng": 113.24322
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/GZLinHengLau.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:GZLinHengLau.JPG",
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Lian Xiang Lou",
+        "text": "Founded in 1889, Lian Xiang Lou is known for its tasty dim sum and pastries. There are now more than 20 bakery stores throughout the city.",
+        "address": "67 Dishifu Road (第十甫路67号)",
+        "directions": "Metro 1/6 Huangsha Station, exit B",
+        "hours": "Mon-Fri 06:30-22:00, Sat Sun 06:30-23:00"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-yuan-yuan-su-shi",
+      "source": "generated",
+      "title": {
+        "fr": "Yuan Yuan Su Shi",
+        "en": "Yuan Yuan Su Shi",
+        "zh": "缘缘素食"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Yuexiu.",
+        "en": "Vegetarian buffet. If it looks crowded, don't worry, there's more seating upstairs.",
+        "zh": "广州Yuexiu的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.1309284,
+        "lng": 113.2514466
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Food_at_a_vegetarian_restaurant_in_Guangzhou.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Food_at_a_vegetarian_restaurant_in_Guangzhou.jpg",
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Yuan Yuan Su Shi",
+        "text": "Vegetarian buffet. If it looks crowded, don't worry, there's more seating upstairs.",
+        "address": "38-42 Jinghui Road (净慧路38-42号首层)",
+        "directions": "next to the Guangxiao Temple, Metro 1 Ximenkou",
+        "hours": "06:30-14:30, 16:30-21:30",
+        "price": "¥15"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-banana-leaf-world-trade-center",
+      "source": "generated",
+      "title": {
+        "fr": "Banana Leaf (World Trade Center)",
+        "en": "Banana Leaf (World Trade Center)",
+        "zh": "蕉叶西餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Yuexiu.",
+        "en": "Banana Leaf is an established traditional Thai restaurant chain.",
+        "zh": "广州Yuexiu的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.14062,
+        "lng": 113.27776
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Banana Leaf (World Trade Center)",
+        "text": "Banana Leaf is an established traditional Thai restaurant chain.",
+        "address": "5/F, 371-375 Huanshi East Rd"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-the-italian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "The Italian Restaurant",
+        "en": "The Italian Restaurant",
+        "zh": "小街风情意大利餐厅"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Yuexiu.",
+        "en": "Despite the unimaginative name, this place offers good pizzas, pasta and beer.",
+        "zh": "广州Yuexiu的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.13962,
+        "lng": 113.27904
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "The Italian Restaurant",
+        "text": "Despite the unimaginative name, this place offers good pizzas, pasta and beer. Buffet is available.",
+        "address": "3F Zhujiang Building East Tower, 360 Huanshi East Road (环市东路360号珠江大厦东座3楼)",
+        "directions": "Metro 5 Taojin",
+        "hours": "10:30-02:00"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-hill-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Hill Bar",
+        "en": "Hill Bar",
+        "zh": "Hill Bar"
+      },
+      "summary": {
+        "fr": "Bar à Guangzhou, quartier Yuexiu.",
+        "en": "Reasonable price for drinks and live band performances nightly.",
+        "zh": "广州Yuexiu的酒吧。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.1396606,
+        "lng": 113.280764
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Hill Bar",
+        "text": "Reasonable price for drinks and live band performances nightly.",
+        "directions": "Outside Baiyun Hotel and across from Garden Hotel",
+        "price": "¥35 pints"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-sleeping-wood-cafe",
+      "source": "generated",
+      "title": {
+        "fr": "Sleeping Wood Cafe",
+        "en": "Sleeping Wood Cafe",
+        "zh": "Sleeping Wood Cafe"
+      },
+      "summary": {
+        "fr": "Café à Guangzhou, quartier Yuexiu.",
+        "en": "Restaurant pub next to the old Holiday Inn City Centre. Serves western food and all kinds of alcoholic drinks.",
+        "zh": "广州Yuexiu的咖啡馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.13835,
+        "lng": 113.28526
+      },
+      "category": "cafe",
+      "subCategory": {
+        "fr": "Café",
+        "en": "Café",
+        "zh": "咖啡馆"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Sleeping Wood Cafe",
+        "text": "Restaurant pub next to the old Holiday Inn City Centre. Serves western food and all kinds of alcoholic drinks. Bottled Tsingtao beer for ¥30. Nice and quiet place to unwind, especially in the open area. 2nd location along Pearl River.",
+        "hours": "Happy hour before 20:00",
+        "price": "¥25-30"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-the-cave",
+      "source": "generated",
+      "title": {
+        "fr": "The Cave",
+        "en": "The Cave",
+        "zh": "墨西哥餐厅酒吧"
+      },
+      "summary": {
+        "fr": "Bar à Guangzhou, quartier Yuexiu.",
+        "en": "This is a favorite expat hangout. The resident DJ spins a wide range of music.",
+        "zh": "广州Yuexiu的酒吧。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.13953,
+        "lng": 113.27927
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "The Cave",
+        "text": "This is a favorite expat hangout. The resident DJ spins a wide range of music. The Cave features exotic dance performances, including live-python dances.",
+        "address": "360 Huanshi East Road (环市东路360号珠江大厦东侧)",
+        "directions": "basement on the end of the Zhujiang Tower (珠江大厦) near Garden Hotel",
+        "price": "¥30-40 standard drink"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-gipsy-king-bar",
+      "source": "generated",
+      "title": {
+        "fr": "Gipsy King Bar",
+        "en": "Gipsy King Bar",
+        "zh": "大篷车酒吧"
+      },
+      "summary": {
+        "fr": "Bar à Guangzhou, quartier Yuexiu.",
+        "en": "Underground bar similar to the Cave. Many local \"working\" girls sashay around.",
+        "zh": "广州Yuexiu的酒吧。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Yuexiu",
+        "en": "Yuexiu",
+        "zh": "Yuexiu"
+      },
+      "coordinates": {
+        "lat": 23.13967,
+        "lng": 113.27884
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Yuexiu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Yuexiu",
+        "name": "Gipsy King Bar",
+        "text": "Underground bar similar to the Cave. Many local \"working\" girls sashay around. There are individual dance performances at one corner of the bar, while group performances start on the main dance floor at 22:00.",
+        "address": "360 Huanshi East Road (环市东路360号珠江大厦西地下)",
+        "directions": "opposite end of the Zhujiang Building from the Cave"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-liwan-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Liwan Museum",
+        "en": "Liwan Museum",
+        "zh": "荔湾博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Guangzhou, quartier Liwan.",
+        "en": "Liwan Museum is a local museum documenting the history, culture and traditional lifestyle of Liwan and Xiguan, one of Guangzhou's historic areas.",
+        "zh": "广州Liwan的博物馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.12245,
+        "lng": 113.230464
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%8D%94%E6%B9%BE%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%BB%E9%A6%86.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E8%8D%94%E6%B9%BE%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%BB%E9%A6%86.jpg",
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "Liwan Museum",
+        "text": "Liwan Museum is a local museum documenting the history, culture and traditional lifestyle of Liwan and Xiguan, one of Guangzhou's historic areas. The museum is housed in a traditional Xiguan-style historic building and is a useful stop for learning about Guangzhou's local heritage.",
+        "address": "84 Fengyuan North Street, Longjin West Road",
+        "directions": "Metro 5/11 Zhongshanba, exit E",
+        "hours": "Tu-Su 09:00-17:00",
+        "price": "¥5"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-jinlun-guild-hall",
+      "source": "generated",
+      "title": {
+        "fr": "JinLun Guild Hall",
+        "en": "JinLun Guild Hall",
+        "zh": "锦纶会馆"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Liwan.",
+        "en": "A historic guild hall built in 1723 for Guangzhou's silk-weaving industry.",
+        "zh": "广州Liwan的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.119289,
+        "lng": 113.242028
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guangzhou_Jinlun_Huiguan_2019.03.08_11-01-12.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Guangzhou_Jinlun_Huiguan_2019.03.08_11-01-12.jpg",
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "JinLun Guild Hall",
+        "text": "A historic guild hall built in 1723 for Guangzhou's silk-weaving industry. It is located near Hualin Temple in Liwan District and preserves traditional Lingnan architecture and historical inscriptions.",
+        "address": "289 Kangwang South Road",
+        "directions": "Metro 8 Hualin Temple, exit E",
+        "hours": "08:30-17:30",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-liwan-lake-park",
+      "source": "generated",
+      "title": {
+        "fr": "Liwan Lake Park",
+        "en": "Liwan Lake Park",
+        "zh": "荔湾湖公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Guangzhou, quartier Liwan.",
+        "en": "Liwan Lake Park is a large urban park in the historic Lizhiwan area of western Guangzhou.",
+        "zh": "广州Liwan的公园。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.12355,
+        "lng": 113.227342
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "Liwan Lake Park",
+        "text": "Liwan Lake Park is a large urban park in the historic Lizhiwan area of western Guangzhou. The park features several lakes, traditional Lingnan-style gardens, bridges and pavilions, offering a good place to experience the landscape and cultural atmosphere of old Guangzhou.",
+        "address": "155 Longjin West Road",
+        "directions": "Metro 5 Zhongshanba, exit B",
+        "hours": "Open all day",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-guangzhou-railway-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Guangzhou Railway Museum",
+        "en": "Guangzhou Railway Museum",
+        "zh": "广州铁路博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Guangzhou, quartier Liwan.",
+        "en": "The museum occupies what used to be the Guangzhou South Railway Station, a station on the old Guangdong-Hankou Railway, which used to be known as Huangsha Railway Station.",
+        "zh": "广州Liwan的博物馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.11429,
+        "lng": 113.22605
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guangzhou_Railway_Museum_Nameplate_20220520.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Guangzhou_Railway_Museum_Nameplate_20220520.jpg",
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "Guangzhou Railway Museum",
+        "text": "The museum occupies what used to be the Guangzhou South Railway Station, a station on the old Guangdong-Hankou Railway, which used to be known as Huangsha Railway Station. It is the largest railway museum in South China.",
+        "address": "Zone D, Yujing Road No. 1, 3~5 Yujiang Road (誉江路3~5号御景壹号D区)",
+        "directions": "Metro Line 6 Ruyifang",
+        "hours": "09:00-17:00, no entry after 16:00, closed on Mondays",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-bruce-lee-ancestor-s-residence",
+      "source": "generated",
+      "title": {
+        "fr": "Bruce Lee Ancestor's Residence",
+        "en": "Bruce Lee Ancestor's Residence",
+        "zh": "李小龍祖居"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Liwan.",
+        "en": "The house was built during the Republic of China era. Bruce Lee’s father, Lee Hoi-chuen, once lived here, and Bruce Lee himself also resided here briefly during his youth.",
+        "zh": "广州Liwan的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.11801,
+        "lng": 113.23178
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%8E%E5%B0%8F%E9%BE%99%E7%A5%96%E5%B1%85(%E5%B9%BF%E5%B7%9E).jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E5%B0%8F%E9%BE%99%E7%A5%96%E5%B1%85(%E5%B9%BF%E5%B7%9E).jpg",
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "Bruce Lee Ancestor's Residence",
+        "text": "The house was built during the Republic of China era. Bruce Lee’s father, Lee Hoi-chuen, once lived here, and Bruce Lee himself also resided here briefly during his youth.",
+        "hours": "09:00-17:00, closed on Mondays",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-pan-xi-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Pan Xi Restaurant",
+        "en": "Pan Xi Restaurant",
+        "zh": "泮溪酒家"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Liwan.",
+        "en": "Located in the heart of the Old Guangzhou, this Cantonese Restaurant serves dim sum next to trickling streams and stunning architecture.",
+        "zh": "广州Liwan的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.1241767,
+        "lng": 113.2308019
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "Pan Xi Restaurant",
+        "text": "Located in the heart of the Old Guangzhou, this Cantonese Restaurant serves dim sum next to trickling streams and stunning architecture. Try one of their famous dumplings shaped like a rabbit's head.",
+        "address": "151 Longjin West Road (龙津西路151号)"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-taotao-ju-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Taotao Ju Restaurant",
+        "en": "Taotao Ju Restaurant",
+        "zh": "陶陶居"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Liwan.",
+        "en": "This is the oldest traditional dim sum restaurant in the city but nowadays, their food not up to standard as their chef left for high end restaurant in Hong Kong.",
+        "zh": "广州Liwan的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.116014,
+        "lng": 113.2371726
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "Taotao Ju Restaurant",
+        "text": "This is the oldest traditional dim sum restaurant in the city but nowadays, their food not up to standard as their chef left for high end restaurant in Hong Kong. Dim sum hours are still busy, so reservation is recommended. Specialty includes moon cakes and other traditional Cantonese pastries.",
+        "address": "20 Dishifu Road (第十甫路20号)",
+        "directions": "Metro 1 Changshou Lu; Shangxiajiu Pedestrian Street"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-foo-yau-yuan-vegetarian-restaurant",
+      "source": "generated",
+      "title": {
+        "fr": "Foo Yau Yuan Vegetarian Restaurant",
+        "en": "Foo Yau Yuan Vegetarian Restaurant",
+        "zh": "佛有缘素食馆"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Liwan.",
+        "en": "This place serves creative vegetarian dishes with dim sum served in the morning.",
+        "zh": "广州Liwan的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.13087,
+        "lng": 113.23704
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "Foo Yau Yuan Vegetarian Restaurant",
+        "text": "This place serves creative vegetarian dishes with dim sum served in the morning.",
+        "address": "荔湾路幸福新村福儿路1号 1 Fu'er Road, Xinfu Xincun, Liwan Road",
+        "directions": "Metro 1 Chan Clan Academy Exit D",
+        "hours": "6:30AM-3PM, 5PM-10PM",
+        "price": "Most dishes are between ¥30 and ¥50 each"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-lan-kwai-fong",
+      "source": "generated",
+      "title": {
+        "fr": "Lan Kwai Fong",
+        "en": "Lan Kwai Fong",
+        "zh": "兰桂坊"
+      },
+      "summary": {
+        "fr": "Restaurant à Guangzhou, quartier Liwan.",
+        "en": "This tourist friendly restaurant offers good curries and polite service on the quite Shamian Island.",
+        "zh": "广州Liwan的餐厅。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Liwan",
+        "en": "Liwan",
+        "zh": "Liwan"
+      },
+      "coordinates": {
+        "lat": 23.10852,
+        "lng": 113.24176
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Liwan",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Liwan",
+        "name": "Lan Kwai Fong",
+        "text": "This tourist friendly restaurant offers good curries and polite service on the quite Shamian Island.",
+        "address": "5 Shamian South St (沙面南街5号)",
+        "directions": "Metro 1 & 6 Huangsha"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-canton-tower",
+      "source": "generated",
+      "title": {
+        "fr": "Canton Tower",
+        "en": "Canton Tower",
+        "zh": "广州塔"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Haizhu.",
+        "en": "It was the tallest structure in China prior to the topping out of Shanghai Tower.",
+        "zh": "广州Haizhu的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Haizhu",
+        "en": "Haizhu",
+        "zh": "Haizhu"
+      },
+      "coordinates": {
+        "lat": 23.1092,
+        "lng": 113.319147
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "premium",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%BF%E5%B7%9E%E5%A1%94Scenery_in_Guangzhou%2C_China_-_panoramio_(9).jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%E5%A1%94Scenery_in_Guangzhou%2C_China_-_panoramio_(9).jpg",
+      "voyage": {
+        "page": "Guangzhou/Haizhu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Haizhu",
+        "name": "Canton Tower",
+        "text": "It was the tallest structure in China prior to the topping out of Shanghai Tower. It is 595.7 m high, and it's now the third tallest tower and the fifth-tallest freestanding structure in the world. It has indoor public observatory at 433 m and outdoor observation deck at 450 m. In additions to the observation decks, the tower features various restaurants, a 4-D theater and other entertainment venues. At the top, the Bubble Tram consists of sixteen transparent passenger cars travelling on a track round the edge of the tower's roof, taking between 20 and 40 min to circumnavigate the rooftop.",
+        "address": "Yuejiang Road West/Yiyuan Road",
+        "directions": "Metro 3, APM Canton Tower",
+        "hours": "9:30-22:00",
+        "price": "¥150 - ¥566",
+        "website": "https://www.cantontower.com/"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-sun-yat-sen-university",
+      "source": "generated",
+      "title": {
+        "fr": "Sun Yat-Sen University",
+        "en": "Sun Yat-Sen University",
+        "zh": "中山大学"
+      },
+      "summary": {
+        "fr": "Site à voir à Guangzhou, quartier Haizhu.",
+        "en": "A university founded by and named after the founding president of the Republic of China.",
+        "zh": "广州Haizhu的景点。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Haizhu",
+        "en": "Haizhu",
+        "zh": "Haizhu"
+      },
+      "coordinates": {
+        "lat": 23.09967,
+        "lng": 113.29312
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Haizhu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Haizhu",
+        "name": "Sun Yat-Sen University",
+        "text": "A university founded by and named after the founding president of the Republic of China. One of the premier universities in China. Is a public research university in Guangzhou, Guangdong, China. The university was founded in 1924 by and named after Sun Yat-sen, a revolutionary and the founder of the Republic of China. The university's main campus, commonly referred to as the South Campus, is located in Haizhu, Guangzhou, inheriting the campus from the former Lingnan University (est. 1888). The university has five campuses in the three cities of Guangzhou, Zhuhai and Shenzhen, and ten affiliated hospitals.",
+        "directions": "Metro 8 to Sun Yat-Sen University"
+      }
+    },
+    {
+      "slug": "wv-guangzhou-chen-liji-museum-of-traditional-chinese-medicine",
+      "source": "generated",
+      "title": {
+        "fr": "Chen Liji Museum of Traditional Chinese Medicine",
+        "en": "Chen Liji Museum of Traditional Chinese Medicine",
+        "zh": "陈李济中药博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Guangzhou, quartier Haizhu.",
+        "en": "Visitors are required to make a booking before visiting the museum. On most days, the museum only accepts group bookings.",
+        "zh": "广州Haizhu的博物馆。"
+      },
+      "citySlug": "guangzhou",
+      "district": {
+        "fr": "Haizhu",
+        "en": "Haizhu",
+        "zh": "Haizhu"
+      },
+      "coordinates": {
+        "lat": 23.0701666272,
+        "lng": 113.3027444782
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Guangzhou/Haizhu",
+        "url": "https://en.wikivoyage.org/wiki/Guangzhou/Haizhu",
+        "name": "Chen Liji Museum of Traditional Chinese Medicine",
+        "text": "Visitors are required to make a booking before visiting the museum. On most days, the museum only accepts group bookings. Weekends are reserved for visits by groups of 10 or more persons. Individuals may visit the museum on Wednesdays and special open days.",
+        "address": "1688 Guangzhou Avenue South (广州大道南1688号)",
+        "directions": "1.6km east of Nanzhou Station on Metro Line 2. If you don't feel like walking that distance, you can take bus no. b7 from the station. The bus stop closest to the museum is Luoxi Bridge Feet (洛溪桥脚)",
+        "hours": "Mon to Fri, 09ː00-12ː00, 14ː00-16ː30",
+        "price": "Free",
+        "website": "http://www.cljbwg.com.cn"
+      }
+    }
+  ]
+}

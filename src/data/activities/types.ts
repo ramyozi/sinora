@@ -42,11 +42,7 @@ export type ActivityCategory =
 
 // Niveau d'effort physique. "none" pour les activites sans marche notable.
 export type ActivityDifficulty =
-  | "none"
-  | "easy"
-  | "moderate"
-  | "challenging"
-  | "expert";
+  "none" | "easy" | "moderate" | "challenging" | "expert";
 
 // Echelle de budget unifiee pour le filtrage. "free" = gratuit.
 export type ActivityBudget = "free" | "low" | "moderate" | "high" | "premium";
@@ -57,11 +53,7 @@ export type ActivityCrowd = "quiet" | "moderate" | "busy" | "packed";
 // Degre de frequentation touristique : de "hidden" (pepite locale) a "iconic"
 // (incontournable mondial). Sert au filtre "authenticite".
 export type ActivityTouristLevel =
-  | "hidden"
-  | "local"
-  | "mixed"
-  | "touristy"
-  | "iconic";
+  "hidden" | "local" | "mixed" | "touristy" | "iconic";
 
 // Cadre physique : interieur, exterieur, ou mixte.
 export type ActivitySetting = "indoor" | "outdoor" | "mixed";
@@ -140,6 +132,23 @@ export interface ActivityImmersion {
 // - "generated" : produite par le pipeline (Overpass / Wikidata / Wikipedia),
 //   tier d'enrichissement plus leger qui permet de scaler a 100+ / ville.
 export type ActivitySource = "curated" | "generated";
+
+// Fiche Wikivoyage (anglais, CC BY-SA 4.0) rattachee a une activite : texte
+// d'un guide de terrain et infos pratiques. Affichee avec sa source et sa
+// licence, dans sa langue d'origine.
+export interface ActivityVoyage {
+  /** Page Wikivoyage d'origine (« Beijing/Dongcheng »). */
+  page: string;
+  url: string;
+  /** Nom du lieu dans la fiche. */
+  name: string;
+  text: string;
+  address?: string;
+  directions?: string;
+  hours?: string;
+  price?: string;
+  website?: string;
+}
 
 // Modele principal d'une activite.
 //
@@ -228,6 +237,10 @@ export interface Activity {
   /** Avertissements (arnaques, securite, contraintes). */
   warnings?: LocalizedText[];
   reviews?: ActivityReview[];
+
+  // --- Guide de terrain ---
+  /** Fiche Wikivoyage du lieu, en anglais. */
+  voyage?: ActivityVoyage;
 
   // --- Liens produit ---
   /** Slugs d'autres activites liees. */

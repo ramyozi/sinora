@@ -1,0 +1,666 @@
+{
+  "enrich": {
+    "gen-old-town-of-lijiang-5072106": {
+      "page": "Lijiang",
+      "url": "https://en.wikivoyage.org/wiki/Lijiang",
+      "name": "Old Town of Lijiang",
+      "text": "Walk around, watch people, shop, drink and eat. There is a bonfire at around 19:00 at the Si Fang Jie (四方街), the central plaza. Many local folks dance there, apparently entertain themselves. Tourists are welcomed to join. And if you get there early in the morning, you can avoid the crowds.",
+      "address": "Gucheng District (古城区)",
+      "hours": "Open 24 hours",
+      "price": "Entry to the old town is free. The Old Town Maintenance Fee was abolished in 2017. However, some attractions within the old town still charge a fee",
+      "website": "http://www.ljgc517.com/"
+    },
+    "gen-mu-mansion-5086004": {
+      "page": "Lijiang",
+      "url": "https://en.wikivoyage.org/wiki/Lijiang",
+      "name": "Mu Palace",
+      "text": "The palace where the Mu Clan of the Naxi people ruled for over 400 years. It is a large complex that extends part way up the hill behind it. There used to be a lot of high quality paintings in the palace and finely carved wooden doors, but most were destroyed during the Cultural Revolution. At the back hill of the Mu's Palace is the 'Lion Hill Scenic Area', which requires additional ¥40 entrance fee. At the top is a Daoist temple, with a few Daoists ready to give fortunes to visitors for a donation. A taste of Mulaoye Wine (木老爷酒; Mùlǎoyejiǔ), a kind of local alcohol, is available for ¥5 (in a shot glass), and there is also a free tea tasting area. Allow at least two hours explore this expansive complex and do wander off into the side courtyards as it will take you back to the main courtyards. If you are visiting Wangulou, exit the Lion Hill Park from the south exit which leads you right into the back entrance of Mu Palace.",
+      "address": "49 Guanyuan Lane, Guangyi Street, Gucheng District (古城区光义街官院巷49号)",
+      "hours": "08:30-17:30",
+      "price": "Entry fee is ¥40 (as of Mar 2019). Discounts are available for children over 1.2 metres in height and adults aged between 61 and 69. Children under 1.2 metres in height and adults aged 70 and over may enter for free",
+      "website": "http://www.ljmufu.com/"
+    },
+    "gen-black-dragon-pool-1241157": {
+      "page": "Lijiang",
+      "url": "https://en.wikivoyage.org/wiki/Lijiang",
+      "name": "Black Dragon Pool",
+      "text": "Quite large place with some nice natural scenery together with traditional building styles. Don't forget to take pictures on the center bridge where the Yu Long Xue Shan (The Jade Dragon Snow Mountain) can be a perfect background. Popular with locals, whom you can find dancing or playing games such as mahjongg or Chinese chess. You can also hike up Elephant Hill if you're feeling energetic. Walk north along the canals from the waterwheels just to the north of the old town. It is about 10 minutes walk up-river.",
+      "address": "1 Minzhu Road, Gucheng District (古城区民主路1号)",
+      "directions": "about 1 km from Square Street",
+      "hours": "07:00-19:00",
+      "price": "¥50, free to seniors over 60"
+    },
+    "gen-shuhe-5077673": {
+      "page": "Lijiang",
+      "url": "https://en.wikivoyage.org/wiki/Lijiang",
+      "name": "Shuhe Old Town",
+      "text": "Better than Lijiang if you want a place less commercialized; a horse ride in the town is an attraction.",
+      "address": "Shuhe Road, Gucheng District (古城区束河路)",
+      "directions": "About 8km north of Lijiang OId Town. Take bus no. 5a or 5b from Lijiang Old Town, bus no. 6 from Xiangshan Market or bus no. 11 from the bus station. It should take no more than 30 minutes to get there",
+      "website": "http://www.ljshuhe.com/"
+    },
+    "gen-zhiyun-temple-0667973": {
+      "page": "Lijiang",
+      "url": "https://en.wikivoyage.org/wiki/Lijiang",
+      "name": "Zhiyun Monastery",
+      "text": "A Tibetan Buddhist monastery. Unlike many other sights in Lijiang, the monastery has so far resisted commercialisation and sees relatively few tourists.",
+      "address": "Hainan Village, Lashi Township, Yulong Naxi Autonomous County (玉龙纳西族自治县拉市乡海南村)",
+      "directions": "Near Lashihai Lake. Take bus no. 31 from the Zhongyi Market (忠义市场) bus stop on Changshui Road on the southwest side of the old town. Get off at the final stop.",
+      "hours": "08:00-21:00",
+      "price": "Free"
+    },
+    "gen-jinlong-bridge-3218081": {
+      "page": "Lijiang",
+      "url": "https://en.wikivoyage.org/wiki/Lijiang",
+      "name": "Gold Dragon Bridge",
+      "text": "Built between 1876 and 1880, this iron chain suspension bridge spans the Jinsha River, a tributary of the Yangtze. It is said to be the oldest bridge on the Yangtze still in use today.",
+      "address": "Yongsheng County (永胜县)",
+      "directions": "Take a taxi. The bridge is roughly 50km southeast of the old town"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-lijiang-dongba-cultural-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Dongba Cultural Museum",
+        "en": "Dongba Cultural Museum",
+        "zh": "东巴文化博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Lijiang.",
+        "en": "A small museum featuring the Dongba religion and culture. Quite intriguing to see how other Chinese beliefs are related to the Dongbas.",
+        "zh": "丽江的博物馆。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8907858457,
+        "lng": 100.2319372679
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Dongba Cultural Museum",
+        "text": "A small museum featuring the Dongba religion and culture. Quite intriguing to see how other Chinese beliefs are related to the Dongbas.",
+        "directions": "Right outside the North entrance of Black Dragon Pool",
+        "hours": "09:00-17:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-lijiang-old-tea-horse-road-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Old Tea Horse Road Museum",
+        "en": "Old Tea Horse Road Museum",
+        "zh": "茶马古道博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Lijiang.",
+        "en": "One of the main attractions in Shuhe Old Town. The museum is housed in a former Buddhist temple, which was historically known as the Dajue Temple (大觉宫) and dates back to the late Ming Dynasty.",
+        "zh": "丽江的博物馆。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.925601,
+        "lng": 100.203905
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Old Tea Horse Road Museum",
+        "text": "One of the main attractions in Shuhe Old Town. The museum is housed in a former Buddhist temple, which was historically known as the Dajue Temple (大觉宫) and dates back to the late Ming Dynasty. So besides the exhibitions on the Old Tea Horse Road, one can also view some old Buddhist murals. More murals from the same time period may be seen at Baisha Old Town (see below).",
+        "address": "North Gate, Shuhe Old Town, Gucheng District (古城区束河古镇北门)",
+        "hours": "07:30-17:30",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-lijiang-jade-dragon-snow-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Jade Dragon Snow Mountain",
+        "en": "Jade Dragon Snow Mountain",
+        "zh": "玉龙雪山"
+      },
+      "summary": {
+        "fr": "Site naturel à Lijiang.",
+        "en": "A mountain massif (also identified as a small mountain range) visible from Lijiang and snow-capped all year round.",
+        "zh": "丽江的自然景观。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 27.098333,
+        "lng": 100.175
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yulong_Xueshan_08.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Yulong_Xueshan_08.JPG",
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Jade Dragon Snow Mountain",
+        "text": "A mountain massif (also identified as a small mountain range) visible from Lijiang and snow-capped all year round. Its highest peak is Shanzidou (扇子陡; Shānzidǒu) at 5,596 m. The view of the massif from the gardens at the Black Dragon Pool in Lijiang is one of China's finest views. The far side of the mountain forms one side of Tiger Leaping Gorge (虎跳峡; Hǔtiàoxiá). To reach the mountain area, you have to take a private mini van from the Hongtaiyang square in front of the Mao statue. The mini van costs ¥20 and will wait until it is full before it will leave. There is no official city bus, but the mini vans have adopted the #7 name so people can recognise where they are going. Some cable cars can be cancelled due to wind, but there is plenty to see without going up the mountain. The mountain area is part of a national park, which has a ticket gate where you will have to buy a ¥130 entry ticket, this ticket does not include any cable cars or other transportation, which is required to visit anything. The mini van will drop you off here at the ticket gates and visitor center. You can't walk anywhere from here (closest stop is 6 km), and must buy a ¥20 ticket for a shuttle bus, that makes a loop and stops at all the important viewpoints. The bus ticket gives you access to this route and you can get on and off as you please, and can also return back to ticket gate in the end. The ticket itself has a tiny map showing the stops the bus goes to, but is in Chinese. To find the shuttle bus in the visitor center, follow the signs to \"Blue moon valley bus waiting area\". The first stop is the Blue moon valley where you can see the White water river and artificially made waterfalls. It is worth getting off here. You might be asked to purchase tickets for the electrical bus, which they call the \"Little green frog\". It's not worth it. You would miss the 20-minute walk on a wood trail, which is very enjoyable. The walking trail goes parallel to the electric bus route, so if you can't find it, follow the small bus at first. Walking trail is very nice and goes in different directions. It is paved and well marked with signs. It is possible to take a short cable car to Spruce meadow, or get on the shuttle bus and continue to the next stop, where you can see the white water river dammed up and turned into mini reservoirs. From this stop, you can also get back to the park entrance, you can ask somebody if the bus will go back or continue further to the next stop, which is Yak meadow. If you take the cable car up the mountain to high altitudes, renting a coat is not necessary during the late spring and summer season. You would find it a big burden later. Watch out for altitude sickness in the thin air.",
+        "directions": "25 km from Lijiang. Mules can be rented from the nearby Baisha Village or you can take a cable car to the top. Prices vary for the mules depending on what elevation you want to go to. ¥180 to ride to 3800 m plus ¥5 for insurance. ¥300 to 4200 m. ¥350 to 4600 m. If you pay for the lowest elevation you might be able to bargain with the handlers when you reach the end and continue to the higher elevations for a lower price. Passengers over 100 kg might have to pay a surcharge. Tickets for the cable car cost ¥170 round-trip",
+        "price": "¥130"
+      }
+    },
+    {
+      "slug": "wv-lijiang-dongba-valley",
+      "source": "generated",
+      "title": {
+        "fr": "Dongba Valley",
+        "en": "Dongba Valley",
+        "zh": "东巴谷"
+      },
+      "summary": {
+        "fr": "Site naturel à Lijiang.",
+        "en": "On your way to the Jade Dragon Snow Mountain, you may stop by at the Dongba Valley culture center.",
+        "zh": "丽江的自然景观。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 27.009452,
+        "lng": 100.260139
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Dongba Valley",
+        "text": "On your way to the Jade Dragon Snow Mountain, you may stop by at the Dongba Valley culture center. They moved some families from other places to this village and let them live their normal lives. Such domestic scenes as the husband in a family counting change while the wife is comforting the baby or two young siblings baking cookies and selling them to visitors are common. There are live singers and instrumentalists performing at different corners. Some singers are pretty and sing well.",
+        "address": "Yuquan Road (玉泉路)",
+        "directions": "About 2km south of the Jade Dragon Snow Mountain Scenic Area",
+        "hours": "07:00-17:00",
+        "price": "¥40",
+        "website": "http://www.lijiangwenlv.com/"
+      }
+    },
+    {
+      "slug": "wv-lijiang-baisha-ancient-town",
+      "source": "generated",
+      "title": {
+        "fr": "Baisha Ancient Town",
+        "en": "Baisha Ancient Town",
+        "zh": "白沙古镇"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Lijiang.",
+        "en": "Baisha Town was once Lijiang's political, economic and cultural center.",
+        "zh": "丽江的历史街区。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.957059,
+        "lng": 100.216461
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Baisha Ancient Town",
+        "text": "Baisha Town was once Lijiang's political, economic and cultural center. It is the original settlement of the Naxi people who came to the greater Lijiang Valley over a thousand years ago. Made up of at least 12 smaller villages, the main village is Sanyuan (三元村), which has one main stone street called of course, Baisha Street. Have a drink some Yunnan coffee eat a Naxi Pie. Good for a half day visit. A quiet town which makes a nice break from the packed Lijiang Old Town. People are more friendly, stores are seldom throwing ridiculous tourist price. You will see elderly peddlers, some in their traditional Naxi outfit, selling honey, fruits, nuts and other stuff. Support these elders by buying their goods, since they offer fair price even though don't have many visitors. You should consider staying a few nights, in a Naxi family’s courtyard, no hotels or hostels here. Even though almost everything costs you a ticket price to do in China these days you can do many things here for free. Visit some of the temples or traditional Naxi houses of the area before they are gone.",
+        "directions": "12 km north of Lijiang Old Town. Take bus no. 6 from near the North entrance of Black Dragon Pool. The bus fare is ¥1 as of March 2019. You can also rent a bike and get there in about 40 minutes."
+      }
+    },
+    {
+      "slug": "wv-lijiang-baisha-murals",
+      "source": "generated",
+      "title": {
+        "fr": "Baisha Murals",
+        "en": "Baisha Murals",
+        "zh": "白沙壁画"
+      },
+      "summary": {
+        "fr": "Site à voir à Lijiang.",
+        "en": "The Buddhist murals here reflect a fusion of both Han Chinese and Tibetan painting techniques with Naxi cultural traditions.",
+        "zh": "丽江的景点。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.95813,
+        "lng": 100.21676
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Baisha Murals",
+        "text": "The Buddhist murals here reflect a fusion of both Han Chinese and Tibetan painting techniques with Naxi cultural traditions.",
+        "address": "Baisha Ancient Town (白沙古镇)",
+        "directions": "Opposite the Baisha Town Government building",
+        "hours": "08:00-17:30",
+        "price": "¥30"
+      }
+    },
+    {
+      "slug": "wv-lijiang-baisha-naxi-embroidery-institute",
+      "source": "generated",
+      "title": {
+        "fr": "Baisha Naxi Embroidery Institute",
+        "en": "Baisha Naxi Embroidery Institute",
+        "zh": "白沙锦绣艺术院"
+      },
+      "summary": {
+        "fr": "Site à voir à Lijiang.",
+        "en": "The Baisha Naxi Embroidery Institute. It is a typical Naxi courtyard with a very nice surroundings.",
+        "zh": "丽江的景点。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.95752,
+        "lng": 100.21571
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Baisha Naxi Embroidery Institute",
+        "text": "The Baisha Naxi Embroidery Institute. It is a typical Naxi courtyard with a very nice surroundings. The mission of the institute is to save, protect, inherit and promote the Naxi traditional hand-made embroidery. It occupies 800 m² and there are many embroidery masters and students. You can try how to do hand-made embroidery there if you have time. Also you can buy some very nice embroideries there if you like.",
+        "address": "No. 17 Group 1, Sanyuan Village, Baisha Ancient Town (白沙古镇三元村一组17号)",
+        "directions": "opposite the post office",
+        "website": "http://www.lijiangethnicembroidery.com/"
+      }
+    },
+    {
+      "slug": "wv-lijiang-lashihai-lake-wetland-park",
+      "source": "generated",
+      "title": {
+        "fr": "Lashihai Lake Wetland Park",
+        "en": "Lashihai Lake Wetland Park",
+        "zh": "拉市海湿地公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Lijiang.",
+        "en": "A popular area for bird-watching, particularly during the winter months when thousands of migratory birds flock here from distant lands.",
+        "zh": "丽江的公园。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.864067,
+        "lng": 100.140089
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Lashihai Lake Wetland Park",
+        "text": "A popular area for bird-watching, particularly during the winter months when thousands of migratory birds flock here from distant lands. You can also go horse-riding around the lake. Boating activities, however, have been banned since October 2018.",
+        "directions": "On the south side of Lashihai Lake. Take bus no. 31 or 32 from the Zhongyi Market (忠义市场) bus stop on Changshui Road on the southwest side of the old town",
+        "hours": "08:00-17:00",
+        "price": "¥30",
+        "website": "http://www.ljmeile.com/"
+      }
+    },
+    {
+      "slug": "wv-lijiang-naxi-concert-hall",
+      "source": "generated",
+      "title": {
+        "fr": "Naxi Concert Hall",
+        "en": "Naxi Concert Hall",
+        "zh": "纳西古乐会"
+      },
+      "summary": {
+        "fr": "Spectacle à Lijiang.",
+        "en": "Enjoy the traditional Naxi music Culture Show performed by the Naxi Orchestra, which includes some 70-90 year old men.",
+        "zh": "丽江的演出。"
+      },
+      "citySlug": "lijiang",
+      "district": {
+        "fr": "Lijiang",
+        "en": "Lijiang",
+        "zh": "丽江"
+      },
+      "coordinates": {
+        "lat": 26.8772004148,
+        "lng": 100.2328375139
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "high",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lijiang",
+        "url": "https://en.wikivoyage.org/wiki/Lijiang",
+        "name": "Naxi Concert Hall",
+        "text": "Enjoy the traditional Naxi music Culture Show performed by the Naxi Orchestra, which includes some 70-90 year old men. The music itself is a combination of traditional Chinese music dating back to the Tang dynasty and local instruments and flavours. The music is well performed, however be prepared for long explanations of its musical history in Mandarin between each piece and the sometimes self-serving comments of Xuan Ke the Director. While the Naxi Ancient Music group of Lijiang is famous and well promoted, there are other excellent classical Chinese music groups playing in Lijiang's parks (for ¥10) or at weddings or housewarmings all over Yunnan.",
+        "address": "86 Mishi Lane, Xinyi Street, Gucheng District (古城区新义街密士巷86号)",
+        "hours": "20:00-21:30",
+        "price": "¥120-160"
+      }
+    }
+  ]
+}

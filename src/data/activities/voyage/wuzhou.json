@@ -1,0 +1,547 @@
+{
+  "enrich": {},
+  "added": [
+    {
+      "slug": "wv-wuzhou-arcade-town",
+      "source": "generated",
+      "title": {
+        "fr": "Arcade Town",
+        "en": "Arcade Town",
+        "zh": "骑楼城"
+      },
+      "summary": {
+        "fr": "Site à voir à Wuzhou.",
+        "en": "Consists of 22 streets filled with arcade-style buildings (known in Chinese as qílóu 骑楼), which are noteworthy for their blend of Chinese and foreign designs.",
+        "zh": "梧州的景点。"
+      },
+      "citySlug": "wuzhou",
+      "district": {
+        "fr": "Wuzhou",
+        "en": "Wuzhou",
+        "zh": "梧州"
+      },
+      "coordinates": {
+        "lat": 23.4740874737,
+        "lng": 111.3124868839
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Wuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Wuzhou",
+        "name": "Arcade Town",
+        "text": "Consists of 22 streets filled with arcade-style buildings (known in Chinese as qílóu 骑楼), which are noteworthy for their blend of Chinese and foreign designs. The buildings generally date from the late 19th century to the early 20th century, with the peak period of construction being in the 1920s and 1930s, particularly after a fire destroyed much of the old city in 1924.",
+        "address": "Wanxiu District (万秀区)",
+        "directions": "there are several bus stops in the area; the one with the most routes is the Zhongshan Road bus stop, which is served by bus routes 2, 7, 13, 16, 28, 46, 48 and 520",
+        "hours": "Open all day.",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-wuzhou-dragon-mother-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Dragon Mother Temple",
+        "en": "Dragon Mother Temple",
+        "zh": "龙母太庙"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Wuzhou.",
+        "en": "A dragon mother temple, north of the arcade town and west of White Cloud Mountain.",
+        "zh": "梧州的宗教场所。"
+      },
+      "citySlug": "wuzhou",
+      "district": {
+        "fr": "Wuzhou",
+        "en": "Wuzhou",
+        "zh": "梧州"
+      },
+      "coordinates": {
+        "lat": 23.4853257478,
+        "lng": 111.3125322174
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Longmu_Temple_(7).jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Longmu_Temple_(7).jpg",
+      "voyage": {
+        "page": "Wuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Wuzhou",
+        "name": "Dragon Mother Temple",
+        "text": "A dragon mother temple, north of the arcade town and west of White Cloud Mountain. Features a colossal statue.",
+        "address": "75 Guilin Road, Wanxiu District (万秀区桂林路75号)",
+        "directions": "the closest bus stop to the entrance is the No. 8 High School (八中) bus stop, which is served by tourist bus 18, as well as bus nos. 19 and 28",
+        "hours": "09:00-17:00",
+        "price": "¥28"
+      }
+    },
+    {
+      "slug": "wv-wuzhou-white-cloud-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "White Cloud Mountain",
+        "en": "White Cloud Mountain",
+        "zh": "白云山"
+      },
+      "summary": {
+        "fr": "Site naturel à Wuzhou.",
+        "en": "A mountain to the north of the arcade town and east of the Dragon Mother Temple.",
+        "zh": "梧州的自然景观。"
+      },
+      "citySlug": "wuzhou",
+      "district": {
+        "fr": "Wuzhou",
+        "en": "Wuzhou",
+        "zh": "梧州"
+      },
+      "coordinates": {
+        "lat": 23.4895080224,
+        "lng": 111.3267914758
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Wuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Wuzhou",
+        "name": "White Cloud Mountain",
+        "text": "A mountain to the north of the arcade town and east of the Dragon Mother Temple. Worth the climb.",
+        "address": "121 Baiyun Road, Chengbei Subdistrict, Wanxiu District (万秀区城北街道白云路121号)",
+        "directions": "take bus no. 19, 28 or tourist bus 18 and get off at White Cloud Mountain Park",
+        "hours": "07:00-18:00",
+        "price": "Free",
+        "website": "http://wzbyscomcn.no2.35nic.com/"
+      }
+    },
+    {
+      "slug": "wv-wuzhou-zhongshan-park",
+      "source": "generated",
+      "title": {
+        "fr": "Zhongshan Park",
+        "en": "Zhongshan Park",
+        "zh": "中山公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Wuzhou.",
+        "en": "Dedicated to the founder of China's first republic, Sun Yat-sen (Sun Zhongshan).",
+        "zh": "梧州的公园。"
+      },
+      "citySlug": "wuzhou",
+      "district": {
+        "fr": "Wuzhou",
+        "en": "Wuzhou",
+        "zh": "梧州"
+      },
+      "coordinates": {
+        "lat": 23.4796540743,
+        "lng": 111.3136516932
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Wuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Wuzhou",
+        "name": "Zhongshan Park",
+        "text": "Dedicated to the founder of China's first republic, Sun Yat-sen (Sun Zhongshan). There is a Sun Yat-sen Memorial Hall (中山纪念堂 Zhōngshān Jìniàntáng) in the centre of the park, which was completed in 1930, making it one of the first Sun Yat-sen memorial halls to be completed in China following Sun's death in 1925 (it claims to be the first, but in fact there is one in Guangdong's Dabu County, which is one year older).",
+        "address": "1 Wenhua Road, Wanxiu District (万秀区文化路1号)",
+        "directions": "north of the Arcade Town; south of the Dragon Mother Temple",
+        "hours": "Park opening hours: 07:00-18:30, Memorial hall opening hours: 09:00-17:00, closed on Mondays",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-wuzhou-former-british-consulate",
+      "source": "generated",
+      "title": {
+        "fr": "Former British Consulate",
+        "en": "Former British Consulate",
+        "zh": "英领事署旧址"
+      },
+      "summary": {
+        "fr": "Site à voir à Wuzhou.",
+        "en": "In 1897, British imperialists declared the entire hill to be the sovereign territory of Great Britain and built this consulate upon the hill.",
+        "zh": "梧州的景点。"
+      },
+      "citySlug": "wuzhou",
+      "district": {
+        "fr": "Wuzhou",
+        "en": "Wuzhou",
+        "zh": "梧州"
+      },
+      "coordinates": {
+        "lat": 23.4743104737,
+        "lng": 111.3044038839
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Wuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Wuzhou",
+        "name": "Former British Consulate",
+        "text": "In 1897, British imperialists declared the entire hill to be the sovereign territory of Great Britain and built this consulate upon the hill. The consulate was abandoned about 30 years later when a campaign of civil resistance compelled the British to leave. Today the former consulate is a museum. There is a stone monument outside the building, which commemorates the return of the hill to Chinese sovereignty.",
+        "address": "Zhushan Park, Wanxiu District (万秀区珠山公园内)",
+        "directions": "follow the road east from the Wuzhou Museum and the former site of the Alliance Bible Institute. Then enter Hebin Park; you will find the consulate building to your left",
+        "hours": "Tue-Fri 09:00-11:30 & 14:30-17:00, Sat Sun 09:00-17:00, Mon closed",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-wuzhou-former-site-of-alliance-bible-institute",
+      "source": "generated",
+      "title": {
+        "fr": "Former Site of Alliance Bible Institute",
+        "en": "Former Site of Alliance Bible Institute",
+        "zh": "建道圣经学院旧址"
+      },
+      "summary": {
+        "fr": "Site à voir à Wuzhou.",
+        "en": "The Alliance Bible Institute is a Christian school founded by an American missionary at this site in 1899.",
+        "zh": "梧州的景点。"
+      },
+      "citySlug": "wuzhou",
+      "district": {
+        "fr": "Wuzhou",
+        "en": "Wuzhou",
+        "zh": "梧州"
+      },
+      "coordinates": {
+        "lat": 23.4753832345,
+        "lng": 111.3029922758
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Wuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Wuzhou",
+        "name": "Former Site of Alliance Bible Institute",
+        "text": "The Alliance Bible Institute is a Christian school founded by an American missionary at this site in 1899. The school continued to operate at this site until 1949 when it relocated to Hong Kong. Today the building is the property of the Wuzhou Christian Association, which holds regular church services here.",
+        "address": "Zhushan Park, Wanxiu District (万秀区珠山公园内)",
+        "directions": "this is the first historic building you will find after visiting the Wuzhou Museum",
+        "hours": "The building is normally closed but it may be possible to enter when religious services are being held: 09:00-10:30 on Wed, 09:00-10:30 & 14:30-16:00 on Sat, and 15:30-17:00 on Sun",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-wuzhou-white-crane-temple",
+      "source": "generated",
+      "title": {
+        "fr": "White Crane Temple",
+        "en": "White Crane Temple",
+        "zh": "白鹤观"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Wuzhou.",
+        "en": "Said to be one of the best preserved traditional Taoist temples in Guangxi.",
+        "zh": "梧州的宗教场所。"
+      },
+      "citySlug": "wuzhou",
+      "district": {
+        "fr": "Wuzhou",
+        "en": "Wuzhou",
+        "zh": "梧州"
+      },
+      "coordinates": {
+        "lat": 23.4735004737,
+        "lng": 111.3057568839
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Wuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Wuzhou",
+        "name": "White Crane Temple",
+        "text": "Said to be one of the best preserved traditional Taoist temples in Guangxi. It was established in the 8th century AD, but has been renovated several times since then.",
+        "address": "1 Yuanjiang Road, Wanxiu District (万秀区鸳江路1号)",
+        "directions": "the temple is near the bottom of the hill and close to the river bank. You may also enter the temple from Yuanjiang Road",
+        "hours": "08:30-17:00",
+        "price": "¥5"
+      }
+    },
+    {
+      "slug": "wv-wuzhou-wuzhou-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Wuzhou Museum",
+        "en": "Wuzhou Museum",
+        "zh": "梧州市博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Wuzhou.",
+        "en": "Wuzhou's main museum. Information is mostly in Chinese, though you will see some English when you get to the exhibition on the Arcade Town.",
+        "zh": "梧州的博物馆。"
+      },
+      "citySlug": "wuzhou",
+      "district": {
+        "fr": "Wuzhou",
+        "en": "Wuzhou",
+        "zh": "梧州"
+      },
+      "coordinates": {
+        "lat": 23.47571,
+        "lng": 111.30178
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Wuzhou",
+        "url": "https://en.wikivoyage.org/wiki/Wuzhou",
+        "name": "Wuzhou Museum",
+        "text": "Wuzhou's main museum. Information is mostly in Chinese, though you will see some English when you get to the exhibition on the Arcade Town.",
+        "address": "Zhushan Park, Wanxiu District (万秀区珠山公园内)",
+        "directions": "the museum is the first building you will come to if you take the elevator.",
+        "hours": "Tue-Fri 09:00-11:30 & 14:30-17:00, Sat Sun 09:00-17:00, Mon closed",
+        "price": "Free",
+        "website": "http://www.wzsmuseum.cn"
+      }
+    }
+  ]
+}

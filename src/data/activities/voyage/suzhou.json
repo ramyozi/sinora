@@ -1,0 +1,571 @@
+{
+  "enrich": {
+    "gen-humble-administrator-s-garden-8359738": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "The Humble Administrator's Garden",
+      "text": "Said to have cost a boatload of silver and taken sixteen years to build. Free tours through the garden start every 5-10 minutes, though these tours are conducted only in Mandarin. Included in the tour is a \"Chinese marriage\", a look at carved tree roots, followed by a boat ride through the garden canals. The incredible collection of bonsai trees ('pen cai' or 'pen jing' in Chinese) at the end of the garden furthest from the main entrance is worth a trip all by itself.",
+      "address": "178 Dongbei Street, Gusu District",
+      "directions": "in the NE corner of the old city",
+      "hours": "07:30-17:30",
+      "price": "¥80, ¥70 off-season"
+    },
+    "gen-master-of-the-nets-garden-1193715": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "The Garden of the Master of the Nets",
+      "text": "Founded in 1140, and rebuilt in 1770 by the bureaucrat Song Zongyuan. The enclosed complex of house and garden is one of the smallest, most beautiful, and most perfectly proportioned in Suzhou. Don't let the small size deceive you, this garden has enough to occupy you for half a day or more. On certain evenings there are demonstrations of many traditional performing arts.",
+      "address": "11 Kuojiato Lane, Gusu District",
+      "directions": "down a small alley off of Fenghuang Rd, just south of Shiquan Jie",
+      "hours": "07:30-17:00(Mar - Oct), 07:30-16:30 (Nov - Feb),",
+      "price": "¥40"
+    },
+    "gen-lingering-garden-0034522": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "The Lingering Garden",
+      "text": "One of the four great classical gardens of Suzhou and a UNESCO World Heritage Site. It was originally built in 1593 during the Ming Dynasty. The garden is renowned for its exquisite architectural layout, with various halls, corridors, and pavilions cleverly dividing the space. The most famous highlight is the Cloud-Capped Peak (Guan Yun Feng), a spectacular Taihu stone located in the eastern part of the garden.",
+      "address": "338 Liuyuan Road, Gusu District",
+      "hours": "07:30-17:30",
+      "price": "¥55, ¥45 off-season"
+    },
+    "gen-lion-grove-garden-4679451": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Lion Grove Garden",
+      "text": "Has an incredible collection of pitted, eroded rocks that were greatly appreciated by classical Chinese scholars. It was originally part of a Buddhist monastery. The gardens are a reminder of the Buddhist story of the lions. The layout of the garden follows many twists and turns. It is easy to get quite lost in these winding paths.",
+      "address": "23 Yuanlin Road, Gusu District",
+      "directions": "just off Lindun Rd, near the Humble Administrator's Garden",
+      "hours": "07:30-17:30",
+      "price": "¥40, ¥30 off-season"
+    },
+    "gen-canglang-pavilion-2154541": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "The Surging Wave Pavilion",
+      "text": "One of the oldest of Suzhou's wonderful collection of private or \"scholar's\" gardens. More densely forested than other gardens, so ideal for hot days when you want to escape the sun. This garden is best viewed from within its many pavilions, with windows framing different views.",
+      "address": "3 Renmin Road, Gusu District",
+      "directions": "just off Renmin Rd on the S side of the old town, near the Confucian Temple",
+      "price": "¥20"
+    },
+    "gen-retreat-reflection-garden-5399687": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "The Retreat and Reflection Garden",
+      "text": "Built in 1885 by Ren Lansheng, a retired official, this garden is famous for its unique layout that combines both residential and garden areas. It is the only garden in Suzhou that is located outside the old city, situated in the water town of Tongli.",
+      "address": "Tongli Town, Wujiang District"
+    },
+    "gen-garden-of-cultivation-6076966": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "The Garden of Cultivation",
+      "text": "A small and quiet garden hidden in the ancient alleys of the old city. It was originally built during the Ming Dynasty and is known for its serene atmosphere and beautiful lotus pond. It is a great place to escape the crowds.",
+      "address": "Wenya Lane, Gusu District",
+      "directions": "in the northwest corner of the old city, inside the encircling canal; ask local shopkeepers for help since it is in an ancient block with small alleys/streets",
+      "price": "¥10"
+    },
+    "gen-couple-s-retreat-garden-2151336": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "The Couple's Garden Retreat",
+      "text": "Built in early 20th century by a couple. Many small garden rooms lead you from view to view. Each window or hall perfectly frames a set of plants, rocks or trees. Every inch of the garden has been carefully thought out. Most of the garden consists of covered walkways, so even though it may rain you will be able to enjoy this garden without getting wet.",
+      "directions": "quietly hidden in a small lane off of Pingjiang Rd, not easy to find; look for the gate at the south end of the zoo's carpark, or, since three sides of the garden face canals, try getting there by boat",
+      "price": "¥20"
+    },
+    "gen-yiyuan-garden-6660676": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Garden of Pleasure (Pleasence)",
+      "text": "A classical garden built during the late Qing Dynasty by Gu Wenbin, taking its name from the Confucian phrase \"brothers in harmony.\" Though smaller than Suzhou's most famous gardens, it is known for incorporating the best features of other gardens, its double corridor mimics the Surging Wave Pavilion, and its rockeries draw from the Lion Grove. The garden is a quiet retreat in the city center, popular with locals for tea and relaxation.",
+      "address": "1265 Renmin Road, Gusu District"
+    },
+    "gen-wufeng-garden-6077331": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Five Peaks Garden",
+      "text": "A small classical garden in Suzhou, named for its five prominent Taihu stone peaks. Built during the Ming Dynasty, it is a quiet spot known for its rockeries and peaceful atmosphere.",
+      "address": "47 Changmen Xi Street",
+      "directions": "on the road to Changmen Gate"
+    },
+    "gen-beisi-pagoda-6076447": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "North Temple Pagoda",
+      "text": "A historic Buddhist pagoda that is one of the most famous landmarks in Suzhou. It can be easily seen from the nearby train station. The complex includes a peaceful garden and temple grounds. Visitors can climb the pagoda for a panoramic view of the city.",
+      "address": "Renmin Lu",
+      "directions": "bus #4 from train station, second stop",
+      "price": "¥25"
+    },
+    "gen-dinghui-temple-6782584": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Ding Hui Temple",
+      "text": "A temple on the site of a Tang Dynasty temple. Little more than two huge 300-year-old Ginkgo trees and some stone pillar bases remain from the original complex after it was demolished and a factory built atop in 1949.",
+      "address": "DingHui Temple Ln",
+      "directions": "Off Fenghuang St",
+      "price": "Free"
+    },
+    "gen-twin-pagodas-of-suzhou-5926455": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Twin Pagodas",
+      "text": "A pair of brick Northern Song Dynasty pagodas stand sentinel over the stark remains of an Arhat Temple from the same era. Mostly intact stone pillars, gracefully carved with floral designs, at the corners of the foundation, give a sense the invisible halls size and a stone etching at the rear of the garden helps you fill in the rest. The temple was damaged in the Qing dynasty and abandoned totally at the onset of China's republic. The grounds are peaceful but feel like a stone graveyard with fragments of carvings displayed around the outer wall or used as stands for bonsai plants.",
+      "address": "DingHui Temple Ln",
+      "hours": "08:00-17:00",
+      "price": "¥8"
+    },
+    "gen-hanshan-temple-1882129": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Cold Mountain Temple",
+      "text": "Established in the Liang dynasty (502-557 AD), most of the buildings date from the Tang Dynasty except for the five-storey pagoda which was built later.",
+      "address": "No. 24 Hanshan Temple Alley, Gusu District",
+      "directions": "south of the Grand Canal"
+    },
+    "gen-xuanmiao-temple-1518088": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Temple of Mystery",
+      "text": "A large Taoist hall perpetually obscured by a curtain of joss smoke of devotes eager to placate the gods inside. It has a large market area, many small shops with a range of goods aimed mainly at either devotees or tourists. The temple was established in the 3rd century and broadened to its present size in the Song Dynasty, where it became a popular spot for travelling magicians and acrobats. The erstwhile performers have given way to a multitude of stalls selling meretricious worldly goods on which you can easily make your money disappear. The main Sanxing Dian hall was rebuilt in 1811 to hold Song Dynasty deity statues, later destroyed by Red Guards they occupied the hall during the cultural revolution. The present sculptures are modern reproductions. Of greater antiquity is a stone impressed with the footprints of a Taoist god, found in the Ming dynasty. The stone is genuine, but the origins of the feet less certain.",
+      "address": "east end of the pedestrian shopping area on Guanqian Jie",
+      "hours": "07:30-17:00",
+      "price": "¥10",
+      "website": "http://www.szxmg.com/"
+    },
+    "gen-xiyuan-jiechuanglu-temple-6382204": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Xiyuan Temple",
+      "text": "The largest Buddhist monastery in Suzhou, founded in the Yuan Dynasty. It is a Vinaya sect temple notable for its Five Hundred Arhats Hall with vivid statues and a classical garden with a lotus pond. It is also known for its vegetarian noodles and resident cats.",
+      "address": "No. 18 Xiyuan Lane, Liuyuan Road, Gusu District",
+      "directions": "10m walk west from Lingering Garden.",
+      "hours": "08:00-17:00",
+      "price": "¥5"
+    },
+    "gen-suzhou-museum-2534202": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Suzhou Museum",
+      "text": "Designed by I.M. Pei, whose family came from Suzhou. Pei lived most of his life in the US and was a very successful architect there, known for the glass pyramid outside the Louvre in Paris, the Rock and Roll Hall of Fame in Cleveland, and other landmarks. He came out of retirement in his 80s to return to Suzhou to create a museum that married his modernist sensibility with his sense of the region; as a teenager he lived in Shanghai and often visited family in Suzhou. Do not miss the recreation of the Ming Dynasty scholar's study. You'll need to make a reservation in the museum's website.",
+      "address": "204 DongBei St",
+      "directions": "near the entrance to the Humble Administrator's Garden",
+      "hours": "Tue-Sun 09:00-17:00",
+      "price": "Free",
+      "website": "http://www.szmuseum.com"
+    },
+    "gen-suzhou-art-museum-8927887": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Suzhou Art Gallery",
+      "text": "Exhibits of painting and calligraphy, especially modern Chinese art and local Suzhou artists.",
+      "address": "No. 4 Canglangting Houjie, 沧浪亭后街4号",
+      "directions": "on the street of the Surging Wave Pavilion",
+      "hours": "9am-5pm",
+      "price": "Free"
+    },
+    "gen-suzhou-museum-of-opera-and-theatre-5225901": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Suzhou Opera Museum",
+      "text": "The Suzhou Opera Museum has performances of three traditional local arts, Kunqu opera, which is on the UNESCO Intangible Cultural Heritage list, Suqu opera, and Pingtan storytelling with ballads. All use the Wu language. There are stages for the opera and a teahouse in Qing Dynasty (1644-1911) style for the storytelling. The museum part has exhibition rooms for each of those three arts, a collection of musical instruments, and other items including block-printed editions of Kunqu opera from the Ming Dynasty (1368-1644), original rubbings of local opera scripts, rare handwritten copies of operas and Pingtan from the Qing Dynasty, and items that belonged to well-known deceased singers such as Ma Rufei, Wu Mei, Yu Sulu and Wang Jili.",
+      "hours": "around 14:00 on Sundays",
+      "price": "¥30"
+    },
+    "gen-suzhou-arts-and-crafts-museum-2534218": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Suzhou Arts and Crafts Museum",
+      "text": "This is a relatively new museum, opened in 2003, but the building it is in dates back to the reign of Emperor Qianlong, 1735-1796. The museum's collection numbers nearly one-thousand pieces and includes modern Suzhou embroidery, sandalwood, tapestry, wood carving, stone carving, Ming-style furniture, ethnic musical instruments, antique bronze, lacquerwork and metal crafts.",
+      "address": "No. 88 Northwest Street"
+    },
+    "gen-suzhou-archaeological-museum-7458584": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Suzhou Archaeological Museum",
+      "text": "One of Suzhou's newest museums. The museum displays artefacts from archaeological sites in the Suzhou area.",
+      "address": "321 Yuedi Road, Gusu District (姑苏区越堤路321号)",
+      "directions": "near Shihubei Metro Station on Line 3; on the north side of Stone Lake",
+      "hours": "09:00-17:00, closed on Wed",
+      "website": "https://www.szkgyjs.cn/"
+    },
+    "gen-suzhou-pingtan-museum-5354709": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Suzhou Pingtan Museum",
+      "text": "Dedicated to Pingtan, a traditional Suzhou performing art involving storytelling and ballad singing in the Suzhou dialect. Visitors can enjoy live performances, appreciating the elegant music and the soft, melodic sounds of the local language.",
+      "directions": "On Pingjiang Road",
+      "hours": "Check for performance times",
+      "price": "Ticket fee for shows"
+    },
+    "gen-suzhou-museum-west-3905157": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Suzhou Museum West",
+      "text": "If you’re unable to secure a booking at the Suzhou Museum’s main branch, you may want to come here instead. Suzhou Museum West is actually a lot larger than the main branch. It has exhibitions on local history and culture, and often hosts temporary exhibitions. There is also a cafe and a restaurant.",
+      "address": "399 Changjiang Road, Huqiu District (虎丘区长江路399号)",
+      "directions": "about 500 meters south of Shizishan Metro Station, Lines 1 and 3",
+      "hours": "09:00-17:00, no entry after 16:00, closed on Mondays",
+      "price": "General entry is free, fees are sometimes charged for temporary exhibitions",
+      "website": "https://www.szmuseum.com/News/Details/jjxg"
+    },
+    "gen-pan-gate-5088107": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Panmen city gate",
+      "text": "This gate is renowned for its unique structure as a combined water and land gate. It was built as a gate in a city wall built in 514 BCE, but the present structure is from a 14th century rebuild. The remaining wall is 300 m long and 5 m high. Visiting Pan Men includes access to a large and rather lovely garden with ponds and pavilions (feed the koi for ¥2), a boat ride, the city water and land gate, and an original foot bridge over the grand canal.",
+      "address": "DongDa Jie",
+      "directions": "Southwest corner of the old walled city",
+      "hours": "07:30-17:30",
+      "price": "¥25"
+    },
+    "gen-changmen-3426393": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Changmen city gate",
+      "text": "This gate is well preserved and still used.",
+      "directions": "northwest corner of the old walled city"
+    },
+    "gen-tiger-hill-pagoda-6069300": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Tiger Hill Pagoda",
+      "text": "This is also called the \"Yunyan Pagoda\", after the Buddhist temple it was once part of; the temple was burned during the cultural revolution. Some buildings have been reconstructed and a 48-m tall brick pagoda with seven stories and eight sides remains, though now missing its wooden outer skin. It is one of the few remaining examples of pagodas of this type and is sometimes called the \"Leaning Tower of China\" because it has tilted a bit since it was built in the 900s. Tiger Hill is of enormous importance historically and culturally, but much of its significance will likely be lost on foreign visitors.",
+      "price": "¥70, ¥60 off-season, tours from ¥60-100 are negotiable. Also for those less able to climb the hill, electric carts make the journey for ¥20 per person"
+    },
+    "gen-pingjiang-road-2496585": {
+      "page": "Suzhou",
+      "url": "https://en.wikivoyage.org/wiki/Suzhou",
+      "name": "Ping Jiang Road",
+      "text": "A beautiful walk along an ancient road paved with hand-cut stones over a thousand years old and lined with shops maintaining traditional architectural styles. It runs from near the Humble Administrator's Garden and Suzhou Museum south into the center of town. There are a surprising number of western-style coffee shops with full English menus, Internet and English books. If you get further north on this road, but south of the museum area, the shops eventually run out and it just becomes a quiet neighbourhood again. This may be the best part of all.",
+      "address": "Pingjiang Road, Gusu District"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-suzhou-shantang-street",
+      "source": "generated",
+      "title": {
+        "fr": "Shantang Street",
+        "en": "Shantang Street",
+        "zh": "山塘"
+      },
+      "summary": {
+        "fr": "Quartier ancien à Suzhou.",
+        "en": "A restored canal street running from Changmen to Tiger Hill. The southeast end of the street may be mobbed with tourists, but as you walk further north the souvenir shops and restaurants disappear, and you can take a leisurely stroll...",
+        "zh": "苏州的历史街区。"
+      },
+      "citySlug": "suzhou",
+      "district": {
+        "fr": "Suzhou",
+        "en": "Suzhou",
+        "zh": "苏州"
+      },
+      "coordinates": {
+        "lat": 31.328,
+        "lng": 120.586
+      },
+      "category": "historic-quarter",
+      "subCategory": {
+        "fr": "Quartier ancien",
+        "en": "Historic quarter",
+        "zh": "历史街区"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shantanghe.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Shantanghe.jpg",
+      "voyage": {
+        "page": "Suzhou",
+        "url": "https://en.wikivoyage.org/wiki/Suzhou",
+        "name": "Shantang Street",
+        "text": "A restored canal street running from Changmen to Tiger Hill. The southeast end of the street may be mobbed with tourists, but as you walk further north the souvenir shops and restaurants disappear, and you can take a leisurely stroll along the canal through a quiet residential neighborhood.",
+        "address": "Shantang Street, Gusu District"
+      }
+    },
+    {
+      "slug": "wv-suzhou-ligongdi",
+      "source": "generated",
+      "title": {
+        "fr": "Ligongdi",
+        "en": "Ligongdi",
+        "zh": "李公堤"
+      },
+      "summary": {
+        "fr": "Site à voir à Suzhou.",
+        "en": "Li Gong Di is a 1400-meter causeway across Jinji Lake, the largest inner-city lake in China; it was built during the reign of Emperor Guangxu (1874-1908).",
+        "zh": "苏州的景点。"
+      },
+      "citySlug": "suzhou",
+      "district": {
+        "fr": "Suzhou",
+        "en": "Suzhou",
+        "zh": "苏州"
+      },
+      "coordinates": {
+        "lat": 31.3043,
+        "lng": 120.685
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Suzhou",
+        "url": "https://en.wikivoyage.org/wiki/Suzhou",
+        "name": "Ligongdi",
+        "text": "Li Gong Di is a 1400-meter causeway across Jinji Lake, the largest inner-city lake in China; it was built during the reign of Emperor Guangxu (1874-1908). Some areas near it are being heavily developed. There are metro stations: Ligongdi South on line 5 near the middle of the lake, and Ligondi West on line 3 on the SIP side."
+      }
+    },
+    {
+      "slug": "wv-suzhou-suzhou-amusement-land",
+      "source": "generated",
+      "title": {
+        "fr": "Suzhou Amusement Land",
+        "en": "Suzhou Amusement Land",
+        "zh": "苏州乐园"
+      },
+      "summary": {
+        "fr": "À faire à Suzhou.",
+        "en": "Amusement park in the SND west of downtown.",
+        "zh": "苏州的体验。"
+      },
+      "citySlug": "suzhou",
+      "district": {
+        "fr": "Suzhou",
+        "en": "Suzhou",
+        "zh": "苏州"
+      },
+      "coordinates": {
+        "lat": 31.2943,
+        "lng": 120.54263
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Suzhou",
+        "url": "https://en.wikivoyage.org/wiki/Suzhou",
+        "name": "Suzhou Amusement Land",
+        "text": "Amusement park in the SND west of downtown.",
+        "directions": "Metro 1, Suzhou Amusement Land stop"
+      }
+    },
+    {
+      "slug": "wv-suzhou-dusanzhen",
+      "source": "generated",
+      "title": {
+        "fr": "Dusanzhen",
+        "en": "Dusanzhen",
+        "zh": "杜三珍"
+      },
+      "summary": {
+        "fr": "Restaurant à Suzhou.",
+        "en": "One of the most famous purveyors of Suzhou-style cold braised duck. Takeaways only.",
+        "zh": "苏州的餐厅。"
+      },
+      "citySlug": "suzhou",
+      "district": {
+        "fr": "Suzhou",
+        "en": "Suzhou",
+        "zh": "苏州"
+      },
+      "coordinates": {
+        "lat": 31.316856,
+        "lng": 120.599714
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Suzhou",
+        "url": "https://en.wikivoyage.org/wiki/Suzhou",
+        "name": "Dusanzhen",
+        "text": "One of the most famous purveyors of Suzhou-style cold braised duck. Takeaways only.",
+        "address": "No. 807 Changxu Road, Gusu District"
+      }
+    },
+    {
+      "slug": "wv-suzhou-the-bookworm",
+      "source": "generated",
+      "title": {
+        "fr": "The Bookworm",
+        "en": "The Bookworm",
+        "zh": "The Bookworm"
+      },
+      "summary": {
+        "fr": "Bar à Suzhou.",
+        "en": "Good coffee and food. Free wireless Internet.",
+        "zh": "苏州的酒吧。"
+      },
+      "citySlug": "suzhou",
+      "district": {
+        "fr": "Suzhou",
+        "en": "Suzhou",
+        "zh": "苏州"
+      },
+      "coordinates": {
+        "lat": 31.301,
+        "lng": 120.6235
+      },
+      "category": "nightlife",
+      "subCategory": {
+        "fr": "Bar",
+        "en": "Bar",
+        "zh": "酒吧"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "evening",
+        "night"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": false,
+      "soloFriendly": true,
+      "nightActivity": true,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Suzhou",
+        "url": "https://en.wikivoyage.org/wiki/Suzhou",
+        "name": "The Bookworm",
+        "text": "Good coffee and food. Free wireless Internet. Good selection of English books to read in the shop or to borrow if you get a membership. A very nice alternative to relaxing at a bar. This place has become a major focal point for the resident expat community.",
+        "address": "just off ShiQuan St",
+        "directions": "find the C Store on Shiquan Jie, west of most of the bars; from there, cross Shiquan Jie and the canal; it is then on your right"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1124 @@
+{
+  "enrich": {
+    "gen-guangxi-zhuang-autonomous-region-museum-5915608": {
+      "page": "Nanning",
+      "url": "https://en.wikivoyage.org/wiki/Nanning",
+      "name": "The Museum of Guangxi Zhuang Autonomous Region",
+      "text": "The only national-level museum in Guangxi, it has quite an eclectic exhibition. The museum's large collection of pottery and porcelain is displayed on the first floor, while on the second floor, there are exhibits on the early culture of Guangxi, including a collection of bronze drums, prehistoric tools and metalwork. There is also an open-air exhibition, with performances, and has houses of some of the minorities. A self-assist audio guide may be rented out for ¥10 (¥200 deposit required).",
+      "address": "34 Minzu Avenue, Qingxiu District (青秀区民族大道34号)",
+      "directions": "just outside Exit B of the Metro Station",
+      "hours": "09ː00-17ː00, no entry after 16ː30, closed on Mondays (public holidays excepted)",
+      "price": "Free",
+      "website": "https://www.gxmuseum.cn"
+    },
+    "gen-qingxiu-mountain-9649267": {
+      "page": "Nanning",
+      "url": "https://en.wikivoyage.org/wiki/Nanning",
+      "name": "Qingxiu Mountain",
+      "text": "Located in the heart of Nanning, Qingxiu Mountain Scenic Area sits on the banks of the winding Yongjiang River. Qingxiu Mountain, with its rolling peaks, verdant trees, steep cliffs, clear springs, and unique rocks, is characterized by its subtropical plant landscape and is surrounded by clouds and mist year-round. Known as the \"Green Lung of the City,\" it is a national AAAAA-level tourist attraction and an ecological landmark in Nanning.",
+      "address": "6-6 Fengling South Road, Qingxiu District (青秀区凤岭南路6-6号)",
+      "directions": "West gate:, North gate: Fengling South Qingxiu Cross (凤岭南青秀路口) bus stop with bus 34, 122, 213, 608, B10, W34 and Tourist Bus 2 (旅游2路); East gate: Qingxiu Mountain East Gate (青秀山东门) bus stop with bus W34 and Tourist Bus 2 (旅游2路); South gate or Songtao Road Gate(松涛路门): Qingxiu Mountain South Gate (青秀山南门) bus stop with bus 69",
+      "hours": "East Gate: 06:00-24:00, North Gate and West Gate: 08:00-18:00, South Gate: 08:00-17:00",
+      "price": "Entry is ¥20. Fees for the sightseeing car are ¥5 for one ride, ¥9 for two rides and ¥34 for unlimited rides. The tourist train charges ¥10 for one ride, ¥18 for two rides and ¥50 for unlimited rides",
+      "website": "https://www.qxsfjq.com/"
+    },
+    "gen-nanning-mosque-3139461": {
+      "page": "Nanning",
+      "url": "https://en.wikivoyage.org/wiki/Nanning",
+      "name": "Nanning Mosque",
+      "text": "The original Nanning Mosque was built during the Qing dynasty and was moved to its present location in 1717. It was rebuilt in 1981. The three-storey building features Islamic architectural elements, including arched windows and a dome.",
+      "address": "Zhonghua Street, Youjiang District",
+      "directions": "Metro 1/2 Chaoyang Square Station",
+      "hours": "Tu-Su 07:30-18:00"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-nanning-anthropology-museum-of-guangxi",
+      "source": "generated",
+      "title": {
+        "fr": "Anthropology Museum of Guangxi",
+        "en": "Anthropology Museum of Guangxi",
+        "zh": "广西民族博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Nanning.",
+        "en": "The museum houses over 50,000 items (sets), including bronze drums, garments, silver ornaments, textiles and embroidery, stone tools, bamboo and wooden objects, ceramics, and fossil specimens.",
+        "zh": "南宁的博物馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.777209,
+        "lng": 108.397774
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4009.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4009.jpg",
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Anthropology Museum of Guangxi",
+        "text": "The museum houses over 50,000 items (sets), including bronze drums, garments, silver ornaments, textiles and embroidery, stone tools, bamboo and wooden objects, ceramics, and fossil specimens. Notably, it houses 346 ancient bronze drums, making it the world's largest and most comprehensive collection of such artefacts. Its textile collection comprises 18,600 items (sets), representing all 12 indigenous ethnic groups of Guangxi with distinctive characteristics and a complete system. Additionally, it holds 3,758 items (sets) of ethnic and folk cultural relics from 31 countries and regions.",
+        "address": "11 Qinghuan Road, Qingxiu District (青秀区青环路11号)",
+        "directions": "Bus route 69 from Nanning Bridge North (南宁大桥北) bus stop, which is just a few hundred metres south of Metro Station",
+        "hours": "09ː00-17ː00, no entry after 16ː15, closed on Mondays (public holidays excepted)",
+        "price": "Free",
+        "website": "https://www.amgx.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-nanning-guangxi-natural-resources-museum-and-archives",
+      "source": "generated",
+      "title": {
+        "fr": "Guangxi Natural Resources Museum and Archives",
+        "en": "Guangxi Natural Resources Museum and Archives",
+        "zh": "广西自然资源档案博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Nanning.",
+        "en": "The museum has eight major exhibition halls: the Earth Hall, Palaeontology Hall, Mineral Resources Hall, Geological Environment Hall, Land Resources Hall, Marine Resources Hall, Geodetic Surveying Hall, and Jewellery and Gemstone Hall.",
+        "zh": "南宁的博物馆。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8005,
+        "lng": 108.3916
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Guangxi Natural Resources Museum and Archives",
+        "text": "The museum has eight major exhibition halls: the Earth Hall, Palaeontology Hall, Mineral Resources Hall, Geological Environment Hall, Land Resources Hall, Marine Resources Hall, Geodetic Surveying Hall, and Jewellery and Gemstone Hall. It also houses auxiliary facilities including a cinema, a science popularisation library, and a geological science experience centre.",
+        "address": "2 Zhongma Road, Qingxiu District (青秀区中马路2号)",
+        "directions": "across from the North Gate of Qingxiu Mountain",
+        "hours": "09ː30-16ː30, no entry after 16ː00, closed on Mondays (public holidays excepted)",
+        "price": "Free",
+        "website": "https://www.gxnrm.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-nanning-kunlun-pass",
+      "source": "generated",
+      "title": {
+        "fr": "Kunlun Pass",
+        "en": "Kunlun Pass",
+        "zh": "昆仑关"
+      },
+      "summary": {
+        "fr": "Site à voir à Nanning.",
+        "en": "The site of the Battle of Kunlun Pass (1939-1940), a significant battle during the Second World War that was won by the Chinese army.",
+        "zh": "南宁的景点。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 23.1,
+        "lng": 108.683333
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Kunlun Pass",
+        "text": "The site of the Battle of Kunlun Pass (1939-1940), a significant battle during the Second World War that was won by the Chinese army. There is a major museum at the site as well as several monuments. There are also some remnants of the battle such as trenches and pillboxes but these things are not yet accessible to visitors.",
+        "address": "Xingning District (兴宁区)",
+        "directions": "about 50 km northeast of the Nanning urban area and 5 km north of the town of Kunlun; direct buses to Kunlun Pass depart from the Tourist Transportation Center near Exit B of the Lubanlu Metro Station (Line 1) at 07:30; the return bus departs Kunlun Pass at 17:00; the bus fare is ¥30 each way",
+        "hours": "09:00-17:00 (summer), 09:00-16:30 (winter); the park is open every day but the museum is closed on Mondays",
+        "price": "¥13",
+        "website": "http://www.nnklg.com/"
+      }
+    },
+    {
+      "slug": "wv-nanning-xinhui-academy",
+      "source": "generated",
+      "title": {
+        "fr": "Xinhui Academy",
+        "en": "Xinhui Academy",
+        "zh": "新会书院"
+      },
+      "summary": {
+        "fr": "Site à voir à Nanning.",
+        "en": "A traditional Confucian academy dating from the Qing Dynasty. It was established during the reign of the Qianlong Emperor and rebuilt in the 19th century.",
+        "zh": "南宁的景点。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.818516002728842,
+        "lng": 108.312239755316
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Xinhui Academy",
+        "text": "A traditional Confucian academy dating from the Qing Dynasty. It was established during the reign of the Qianlong Emperor and rebuilt in the 19th century. These days there are no students here and the site is basically a museum. It also serves as a venue for Cantonese opera performances.",
+        "address": "1/42 Jiefang Road, Xingning District (兴宁区解放路42-1号)",
+        "directions": "840 m west of Chaoyang Square Metro Station at the intersection of Lines 1 and 2",
+        "hours": "08:00-17:00, closed on Mondays",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-nanning-yongzhou-ancient-city",
+      "source": "generated",
+      "title": {
+        "fr": "Yongzhou Ancient City",
+        "en": "Yongzhou Ancient City",
+        "zh": "邕州古城"
+      },
+      "summary": {
+        "fr": "Site à voir à Nanning.",
+        "en": "Its core comprises three pedestrian streets, Xingning Road (兴宁路), Minsheng Road (民生路), and Jiefang Road (解放路), alongside two ancient lanes, Golden Lion Alley (金狮巷) and Silver Lion Alley (银狮巷). The outer perimeter encompasses areas west...",
+        "zh": "南宁的景点。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.817,
+        "lng": 108.3153
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 60,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%BA%8C%E5%B7%B7_-_%E5%9F%8E%E9%9A%8D%E5%BA%99_-_2023-07-17.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%BA%8C%E5%B7%B7_-_%E5%9F%8E%E9%9A%8D%E5%BA%99_-_2023-07-17.jpg",
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Yongzhou Ancient City",
+        "text": "Its core comprises three pedestrian streets, Xingning Road (兴宁路), Minsheng Road (民生路), and Jiefang Road (解放路), alongside two ancient lanes, Golden Lion Alley (金狮巷) and Silver Lion Alley (银狮巷). The outer perimeter encompasses areas west of Chaoyang Road and north of Minzu Avenue. Established during the Song Dynasty, this district served as the commercial birthplace of ancient Yongzhou. Characterised by its blue-brick, black-tiled roofs and distinctive horse-head walls, it houses historical landmarks including Nanning City God Temple (南宁城隍庙) and the Deng Yingchao Memorial Hall",
+        "address": "37 Minzu Avenue, Xingning District (兴宁区民族大道头)",
+        "directions": "outside Metro Station, a classical residential area stretches from Chaoyang Road to Shuijie Street Market"
+      }
+    },
+    {
+      "slug": "wv-nanning-guangxi-medicinal-botanical-garden",
+      "source": "generated",
+      "title": {
+        "fr": "Guangxi Medicinal Botanical Garden",
+        "en": "Guangxi Medicinal Botanical Garden",
+        "zh": "广西药用植物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Nanning.",
+        "en": "The Guangxi Zhuang Autonomous Region Medicinal Plant Garden (Guangxi Zhuang Autonomous Region Medicinal Plant Research Institute, Guangxi Branch of the Institute of Medicinal Plant Research, Chinese Academy of Medical Sciences), founded...",
+        "zh": "南宁的公园。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8563859973,
+        "lng": 108.3729399267
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Guangxi Medicinal Botanical Garden",
+        "text": "The Guangxi Zhuang Autonomous Region Medicinal Plant Garden (Guangxi Zhuang Autonomous Region Medicinal Plant Research Institute, Guangxi Branch of the Institute of Medicinal Plant Research, Chinese Academy of Medical Sciences), founded in 1959, now covers an area of ​​202 hectares. It is engaged in the protection of medicinal plant and animal resources, popular science education, development of Chinese medicinal materials, drafting of quality standards for Chinese medicinal materials, and testing services. It is a national AAAA-level tourist attraction",
+        "address": "189 Longgang Road, Xingning District (兴宁区长堽路189号)",
+        "directions": "from metro station, walk 800 m southeast to the East Gate or 1.4 km southwest to the West Gate; or, take bus No. 20/42/608 from the Kunlun Jiangqiao Cross bus stop at Exit A of the metro station and get off at the Xingning District Government (兴宁区政府) bus stop to reach West Gate of the garden",
+        "hours": "Summerː 08ː00-18ː00, winterː 08ː00-17ː30",
+        "price": "Usually ¥65, but may be discounted to ¥20",
+        "website": "http://www.gxyyzwy.com/"
+      }
+    },
+    {
+      "slug": "wv-nanning-nanning-zoo",
+      "source": "generated",
+      "title": {
+        "fr": "Nanning Zoo",
+        "en": "Nanning Zoo",
+        "zh": "南宁市动物园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Nanning.",
+        "en": "The zoo goes viral for gorilla that threw objects at visitors, with a rich collection of African and Asian animals, reptiles, birds, panda, and fish, all in well-maintained settings.",
+        "zh": "南宁的公园。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8379,
+        "lng": 108.2646
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Nanning Zoo",
+        "text": "The zoo goes viral for gorilla that threw objects at visitors, with a rich collection of African and Asian animals, reptiles, birds, panda, and fish, all in well-maintained settings. Admission includes an hour-long performance of dancing bears, bicycling monkeys, elephants, and acrobats",
+        "address": "3 University Road West, Xixiangtang District (西乡塘区大学西路3号)",
+        "directions": "metro station",
+        "hours": "07ː30-17ː30",
+        "price": "¥50 for adults, ¥20 for children",
+        "website": "http://www.gxnnzoo.com/"
+      }
+    },
+    {
+      "slug": "wv-nanning-nanning-people-s-park",
+      "source": "generated",
+      "title": {
+        "fr": "Nanning People's Park",
+        "en": "Nanning People's Park",
+        "zh": "南宁人民公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Nanning.",
+        "en": "Includes a large area devoted to amusement park type rides, as well as quieter areas for picnics, game playing, or walking",
+        "zh": "南宁的公园。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8323909316,
+        "lng": 108.3271434501
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Nanning People's Park",
+        "text": "Includes a large area devoted to amusement park type rides, as well as quieter areas for picnics, game playing, or walking",
+        "address": "1 Renmin Road East, Xingning District (兴宁区人民东路1号)",
+        "directions": "about 1.5 km east of the Nanning Railway Station; the bus stop outside the park is served by bus routes 22, 31, 41, 78, 80, 81, b206 and b91",
+        "hours": "Open all day",
+        "price": "Free",
+        "website": "http://nnlyj.nanning.gov.cn/rmgy/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-nanning-south-lake-park",
+      "source": "generated",
+      "title": {
+        "fr": "South Lake Park",
+        "en": "South Lake Park",
+        "zh": "南湖公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Nanning.",
+        "en": "Lake in the southeastern part of town surrounded by a park including bonsai and orchid gardens",
+        "zh": "南宁的公园。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8087998428,
+        "lng": 108.3497740856
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "South Lake Park",
+        "text": "Lake in the southeastern part of town surrounded by a park including bonsai and orchid gardens",
+        "address": "1 Shuangyong Road, Qingxiu District (青秀区双拥路1号)",
+        "directions": "Nanhu Station, Metro Line 1",
+        "hours": "Open all day",
+        "price": "Free",
+        "website": "http://nnlyj.nanning.gov.cn/nhgy/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-nanning-wuxiangling-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Wuxiangling Forest Park",
+        "en": "Wuxiangling Forest Park",
+        "zh": "五象岭森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Nanning.",
+        "en": "Pleasant forest park with some light hiking trails. Be careful not to approach the military area in the mountains",
+        "zh": "南宁的公园。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.759649,
+        "lng": 108.339284
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Wuxiangling Forest Park",
+        "text": "Pleasant forest park with some light hiking trails. Be careful not to approach the military area in the mountains",
+        "address": "Liangqing District (良庆区)",
+        "directions": "Bus routes 15, 29, 31, 49, 55, 56, 81, 88, 96, 107 and 111; Bus routes 15, 81 and 88 may be caught from outside the Dashatian Station on Metro Line 2; enter near the corner of 兴象路 and 建设路",
+        "price": "Free",
+        "website": "http://nnlyj.nanning.gov.cn/swxl/ {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-nanning-yiling-rock",
+      "source": "generated",
+      "title": {
+        "fr": "Yiling Rock",
+        "en": "Yiling Rock",
+        "zh": "伊岭岩"
+      },
+      "summary": {
+        "fr": "Site à voir à Nanning.",
+        "en": "Karst caverns 18 km north of Nanning City in Wuming District.",
+        "zh": "南宁的景点。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 23.0417125996,
+        "lng": 108.2931098351
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Yiling Rock",
+        "text": "Karst caverns 18 km north of Nanning City in Wuming District.",
+        "address": "State Highway 210, Wuming District (武鸣区210国道)",
+        "directions": "take public bus no. 115 or k5, which originate from the Anji Bus Terminal bus stop and the Gaoxin Anji Intersection bus stop respectively; both bus routes also stop outside the Anji Coach Station Metro Station on Line 2",
+        "hours": "Summerː 08ː30-17ː00, winterː 08ː30-16ː30",
+        "price": "¥60",
+        "website": "http://yilingyan.cn/"
+      }
+    },
+    {
+      "slug": "wv-nanning-diwang-international-commerce-center",
+      "source": "generated",
+      "title": {
+        "fr": "Diwang International Commerce Center",
+        "en": "Diwang International Commerce Center",
+        "zh": "地王国际商会中心"
+      },
+      "summary": {
+        "fr": "Site à voir à Nanning.",
+        "en": "This was Nanning's tallest building from 2006 to 2014. The building stands 276 m tall.",
+        "zh": "南宁的景点。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.818056,
+        "lng": 108.365556
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nanning_skyline_2008.JPG",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Nanning_skyline_2008.JPG",
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Diwang International Commerce Center",
+        "text": "This was Nanning's tallest building from 2006 to 2014. The building stands 276 m tall. There is an observation deck on the top floor, which offers sweeping views of the city.",
+        "address": "59 Jinhu Road, Qingxiu District (青秀区金湖路59号)",
+        "directions": "on the north side of Jinhu Square and about 550 m northwest of Jinhu Square Station on Metro Line 1",
+        "hours": "Observation deck opening hoursː Mon to Friː 09ː00-22ː00, weekendsː 09ː00-22ː30",
+        "price": "¥68 to access the observation deck"
+      }
+    },
+    {
+      "slug": "wv-nanning-guangxi-university",
+      "source": "generated",
+      "title": {
+        "fr": "Guangxi University",
+        "en": "Guangxi University",
+        "zh": "广西大学"
+      },
+      "summary": {
+        "fr": "Site à voir à Nanning.",
+        "en": "An example of a good provincial university with several tens of thousands of undergraduate and graduate students.",
+        "zh": "南宁的景点。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.848031,
+        "lng": 108.286766
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/BiYun_Lake%2C_Guangxi_University.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:BiYun_Lake%2C_Guangxi_University.jpg",
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Guangxi University",
+        "text": "An example of a good provincial university with several tens of thousands of undergraduate and graduate students. Includes classroom buildings, dormitory buildings, and large administration buildings on a very large and beautifully landscaped campus.",
+        "address": "100 University Road East, Xixiangtang District (西乡塘区大学东路100号)",
+        "directions": "Guangxi University Station, Metro Line 1",
+        "website": "http://www.gxu.edu.cn/"
+      }
+    },
+    {
+      "slug": "wv-nanning-china-asean-expo",
+      "source": "generated",
+      "title": {
+        "fr": "China-ASEAN Expo",
+        "en": "China-ASEAN Expo",
+        "zh": "中国"
+      },
+      "summary": {
+        "fr": "À faire à Nanning.",
+        "en": "The China-ASEAN Expo is an international economic and trade event co-hosted by the economic and trade authorities of China and the 10 ASEAN countries and the ASEAN Secretariat, and hosted by Guangxi.",
+        "zh": "南宁的体验。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8124,
+        "lng": 108.3763
+      },
+      "category": "stroll",
+      "subCategory": {
+        "fr": "À faire",
+        "en": "Things to do",
+        "zh": "体验"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "China-ASEAN Expo",
+        "text": "The China-ASEAN Expo is an international economic and trade event co-hosted by the economic and trade authorities of China and the 10 ASEAN countries and the ASEAN Secretariat, and hosted by Guangxi. It is held in mid-September every year and lasts for five days. The last two days are open to the public and you can buy tickets to visit.",
+        "address": "106 Minzu Avenue, Qingxiu District(青秀区民族大道106号)",
+        "directions": "Metro Station",
+        "price": "¥100",
+        "website": "https://www.caexpo.org.cn/"
+      }
+    },
+    {
+      "slug": "wv-nanning-nanning-bird-and-flower-market",
+      "source": "generated",
+      "title": {
+        "fr": "Nanning Bird and Flower Market",
+        "en": "Nanning Bird and Flower Market",
+        "zh": "南宁花鸟市场"
+      },
+      "summary": {
+        "fr": "Marché et boutiques à Nanning.",
+        "en": "An eclectic mix of flowers, shrubs, pot plants and all thing floral, as well as a vast array of birds, fish, and other pets.",
+        "zh": "南宁的市场。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.8607879973,
+        "lng": 108.3672629267
+      },
+      "category": "shopping",
+      "subCategory": {
+        "fr": "Marché et boutiques",
+        "en": "Market",
+        "zh": "市场"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Nanning Bird and Flower Market",
+        "text": "An eclectic mix of flowers, shrubs, pot plants and all thing floral, as well as a vast array of birds, fish, and other pets. Thrown into the mix is an assortment of household goodies to brighten up an otherwise dull abode: furniture fashioned from tree stumps, traditional Chinese tea sets, carvings, wall hangings, etc. This is an amazingly interesting place to while away an afternoon, and get some truly good-value items. This place is packed out on weekends, and is a notorious place for pick-pockets, who cleverly razor-slash pockets and bags to retrieve any valuable carelessly stowed. Keep money, mobile phones and any valuables securely in zippered compartments inside bags",
+        "address": "2 Kunlun Avenue, Xingning District (兴宁区昆仑大道2号)",
+        "directions": "400 metres west of Exit B1 of Metro Station"
+      }
+    },
+    {
+      "slug": "wv-nanning-nanning-night-food-market",
+      "source": "generated",
+      "title": {
+        "fr": "Nanning night food market",
+        "en": "Nanning night food market",
+        "zh": "Nanning night food market"
+      },
+      "summary": {
+        "fr": "Restaurant à Nanning.",
+        "en": "This is a 300-meter long stretch where you will find a vivid display of various exotic dishes ready to be served.",
+        "zh": "南宁的餐厅。"
+      },
+      "citySlug": "nanning",
+      "district": {
+        "fr": "Nanning",
+        "en": "Nanning",
+        "zh": "南宁"
+      },
+      "coordinates": {
+        "lat": 22.814647,
+        "lng": 108.318517
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Nanning",
+        "url": "https://en.wikivoyage.org/wiki/Nanning",
+        "name": "Nanning night food market",
+        "text": "This is a 300-meter long stretch where you will find a vivid display of various exotic dishes ready to be served.",
+        "address": "Zhongshan Rd",
+        "directions": "15-minute walk south from the train station"
+      }
+    }
+  ]
+}

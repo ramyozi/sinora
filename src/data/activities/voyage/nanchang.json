@@ -1,0 +1,197 @@
+{
+  "enrich": {
+    "gen-monument-to-the-august-1st-nanchang-uprising-9591963": {
+      "page": "Nanchang",
+      "url": "https://en.wikivoyage.org/wiki/Nanchang",
+      "name": "Bayi Monument",
+      "text": "August First Square with the \"August First Memorial Tower as the core\" to the south and north ends of the square, from the southern end of the historical scene wall, the central memorial tower, revolutionary sculpture, military history corridor to the north end of the Wanda business center, forming a series in time and space, showing the party from the May Fourth Movement to the founding of New China so far through the development of the axis.This large monument with the flag of the People's Liberation Army at the top commemorates the Nanchang Uprising of August 1 (Bayi), 1927. On this date, the People's Liberation Army was founded.",
+      "address": "Bayi Avenue, Donghu District, Nanchang City",
+      "directions": "in the center of Bayi Square, on Bayi Avenue.rail traffic Nanchang Metro Line 1, Nanchang Metro Line 2: Bayi Square station: 2 exits (southwest of Bayi Square), 3 exits (West of Bayi Square, Jinshui Bridge), 4 exits (northwest of Bayi Square, leading to Wanda and Fortune Plaza), 5 exits (leading to department stores)",
+      "hours": "Open all day, free",
+      "price": "Free"
+    },
+    "gen-youmin-temple-6854642": {
+      "page": "Nanchang",
+      "url": "https://en.wikivoyage.org/wiki/Nanchang",
+      "name": "YouMin Temple",
+      "text": "This Buddhist temple is in wonderful condition and in active use.",
+      "address": "No. 181 Minde Road, Donghu District",
+      "directions": "north of Bayi Park (not the same place as Bayi Square)",
+      "hours": "09:00-18:00",
+      "price": "Free"
+    },
+    "gen-pavilion-of-prince-teng-2592826": {
+      "page": "Nanchang",
+      "url": "https://en.wikivoyage.org/wiki/Nanchang",
+      "name": "Pavilion of Prince Teng",
+      "text": "One of the Four Great Towers of China and setting for the famous poem Téngwáng Gé Xùjì by Wang Bo during the Tang Dynasty.Tengwang Pavilion, is located on the east bank of the Gan River, at the intersection of the Gan River and the Fuhe Old Road, and is a landmark building in Nanchang City and a symbol of the ancient civilization of Yuzhang. It was built in the fourth year of Tang Yonghui (653), built by Li Yuanying, the brother of Emperor Taizong of Tang, when Li Yuanying, the king of Teng, was the governor of Hongzhou in Jiangnan, and the existing building was rebuilt in 1985; It is famous for the \"Preface to the Pavilion of King Teng\" written by the early Tang Dynasty poet Wang Bo; Together with Yueyang Yueyang Tower in Hunan and Yellow Crane Tower in Wuhan, Hubei, it is known as the \"Three Famous Buildings in Jiangnan\", one of the four famous buildings in ancient China, one of the \"Top Ten Historical and Cultural Buildings in China\", and known as the \"First Building of Xijiang\".",
+      "address": "No. 58, Antique Street, Donghu District",
+      "directions": "Bus Line: Nanchang City take Nanchang Bus No. 25, Nanchang Bus No. 26, Nanchang Bus No. 38, Nanchang Bus No. 39, Nanchang Bus No. 52, Nanchang Bus No. 170 and get off at Tengwangge Station. Subway: Nanchang Metro Line 1 Tengwangge Station Entrance 2 (to Renjie Square at the southwest gate of the scenic spot) or Wanshougong Station Entrance 3 walk to the main entrance of Tengwangge Scenic Area",
+      "hours": "08:00-22:00 (Latest entry time 21:00)",
+      "price": "¥50",
+      "website": "http://web.cntwg.com/english/"
+    },
+    "gen-star-of-nanchang-3937693": {
+      "page": "Nanchang",
+      "url": "https://en.wikivoyage.org/wiki/Nanchang",
+      "name": "The Star of Nanchang",
+      "text": "Formerly the world's tallest Ferris wheel (they still say it is), with a height of 160 m."
+    },
+    "gen-jiangxi-sheng-bo-wu-guan-4761016": {
+      "page": "Nanchang",
+      "url": "https://en.wikivoyage.org/wiki/Nanchang",
+      "name": "Jiangxi Provincial Museum",
+      "text": "Jiangxi's main museum. A new home for the museum is being constructed on Ganjiang Avenue North (赣江北大道). When the new museum is completed, the old museum site will become the Nanchang City Museum.",
+      "address": "2 Xinzhou Road, Donghu District (东湖区新洲路2号)",
+      "directions": "Metro Line 1, Tengwang Pavilion Station, Exit 2",
+      "hours": "Tue-Sun 09:00-17:00, no entry after 16:00, closed on Mondays",
+      "price": "Free",
+      "website": "http://www.jxmuseum.cn"
+    },
+    "gen-badashanren-memorial-hall-4501640": {
+      "page": "Nanchang",
+      "url": "https://en.wikivoyage.org/wiki/Nanchang",
+      "name": "Bada Shanren Memorial Hall",
+      "text": "Bada Shanren Memorial Hall is dedicated to the painter Zhu Da, also known as Bada Shanren. It is located in the historic Qingyunpu area and presents paintings, historical materials, and exhibitions related to his artistic life. The surrounding temple and garden setting provides additional context for visitors interested in traditional Chinese painting and local history.",
+      "address": "259 Qingyunpu Road, Qingyunpu District",
+      "directions": "Take Nanchang Metro Line 3 to Bada Shanren Station, then walk to the memorial hall.",
+      "hours": "Tuesday-Sunday 09:00-17:00; last entry 16:30. Closed Mondays."
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-nanchang-sheng-jin-tower",
+      "source": "generated",
+      "title": {
+        "fr": "Sheng Jin Tower",
+        "en": "Sheng Jin Tower",
+        "zh": "绳金塔"
+      },
+      "summary": {
+        "fr": "Site à voir à Nanchang.",
+        "en": "Built during the Tang dynasty, this seven-storey brick pagoda is one of Nanchang's best-preserved historic landmarks.",
+        "zh": "南昌的景点。"
+      },
+      "citySlug": "nanchang",
+      "district": {
+        "fr": "Nanchang",
+        "en": "Nanchang",
+        "zh": "南昌"
+      },
+      "coordinates": {
+        "lat": 28.664167,
+        "lng": 115.895278
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanchang",
+        "url": "https://en.wikivoyage.org/wiki/Nanchang",
+        "name": "Sheng Jin Tower",
+        "text": "Built during the Tang dynasty, this seven-storey brick pagoda is one of Nanchang's best-preserved historic landmarks. The present structure dates from 1713 and features traditional Jiangnan architecture, upturned eaves and hanging bells. The surrounding scenic area also includes temples, historic buildings and a traditional-style pedestrian street.",
+        "address": "No. 165, east side of Shengjinta Street, Xihu District",
+        "directions": "Metro 3/4 Shengjinta Station",
+        "hours": "08:00-21:00",
+        "price": "¥20"
+      }
+    },
+    {
+      "slug": "wv-nanchang-qiushui-square",
+      "source": "generated",
+      "title": {
+        "fr": "Qiushui Square",
+        "en": "Qiushui Square",
+        "zh": "秋水广场"
+      },
+      "summary": {
+        "fr": "Site à voir à Nanchang.",
+        "en": "Nanchang Qiushui Square was completed on January 28, 2004, located on the shore of Ganjiang River in Honggu Beach District, and the famous Tengwang Pavilion across the river, according to the famous sentence \"Tengwang Pavilion Preface\",...",
+        "zh": "南昌的景点。"
+      },
+      "citySlug": "nanchang",
+      "district": {
+        "fr": "Nanchang",
+        "en": "Nanchang",
+        "zh": "南昌"
+      },
+      "coordinates": {
+        "lat": 28.68616,
+        "lng": 115.85765
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Nanchang",
+        "url": "https://en.wikivoyage.org/wiki/Nanchang",
+        "name": "Qiushui Square",
+        "text": "Nanchang Qiushui Square was completed on January 28, 2004, located on the shore of Ganjiang River in Honggu Beach District, and the famous Tengwang Pavilion across the river, according to the famous sentence \"Tengwang Pavilion Preface\", named after \"the sunset and the lone duck fly together, the autumn water is the same color\", the east of the Qiushui Square is Ganjiang River, the west is Nanchang Municipal Party Committee and municipal government, Nanchang Bridge in the south, Bayi Bridge in the north, and Qiushui Square together is the Ganjiang Citizen Park in Asia's highest and largest musical fountain group.",
+        "address": "Middle Ganjiang Middle Road, Honggutan District, Nanchang City, Jiangxi Province",
+        "directions": "Nanchang Metro Line 1 - Qiushui Square Station Nanchang Metro Line 1 officially opened for passenger service on December 26, 2015, including Qiushui Square station",
+        "hours": "Fountain opening hours 19:30 ~ 19:45, 20:30 ~ 20:45 Holidays (excluding weekends) added twice 10:00 -- 10:30 15:30 -- 16:00 (not open on rainy days) In addition to the stipulated time free, every day between 9:00 and 22:00 can be paid at any time on demand, the cost is ¥100 per minute.",
+        "price": "free"
+      }
+    }
+  ]
+}

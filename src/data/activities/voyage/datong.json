@@ -1,0 +1,890 @@
+{
+  "enrich": {
+    "gen-huayan-temple-6451679": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Huayan Monastery",
+      "text": "Huayan Temple was built during the Liao Dynasty and was repaired in subsequent dynasties. It is the largest existing Liao-Jin Dynasty temple in China, containing the Liao Dynasty's Bojiajiaozang Hall and the Jin Dynasty's Daxiong Hall, as well as numerous painted sculptures. Huayan Temple is divided into upper and lower sections. The main hall of the upper temple is the Mahavira Hall, built in the third year of the Tianjuan era of the Jin Dynasty (1140). It is the largest existing Buddhist hall in China and the largest existing single-eaved wooden structure ancient building. The main hall of the Lower Temple is the Bojia Teaching Hall, built in the seventh year of the Chongxi reign of the Liao Dynasty (1038), and is one of the \"Eight Great Liao Structures\". The caisson ceiling, wall hangings, and 31 statues inside the hall are original Liao Dynasty artifacts.",
+      "hours": "Closes 19:00",
+      "price": "¥50 (Full price during peak season); ¥40 (Full price during off-season)",
+      "website": "http://www.sxdthys.com/"
+    },
+    "gen-chunyang-gong-6063645": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Chunyang Taoist Temple",
+      "text": "A small collection of Daoist temples and a peaceful courtyard. A more human scale than the nearby Huayan Monastery. Completely rebuilt in 2010.",
+      "price": "¥30 full price, ¥15 students"
+    },
+    "gen-shanhua-temple-6497911": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Shanhua Ancient Monastery",
+      "text": "Built in the Tang Dynasty, rebuilt in the Liao Dynasty, and then largely destroyed by war, the monastery was rebuilt in the Jin Dynasty under the supervision of the great Southern Song scholar Zhu Bian. The temple has four high-value ancient buildings: one from the Liao Dynasty and three from the Jin Dynasty. The mountain gate (Hall of Heavenly Kings), the Hall of Three Saints, and the Puxian Pavilion are Jin Dynasty buildings, while the Mahavira Hall is a Liao Dynasty building, one of the \"Eight Great Liao Structures.\"",
+      "address": "Yongtaimennei Street (大同市楼房巷南寺街6号)",
+      "hours": "08:30-17:00",
+      "price": "¥50 (full price during peak season); ¥40 (full price during off-season)"
+    },
+    "gen-datong-confucian-temple-0934177": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Datong Confucian Temple",
+      "text": "Datong was the first city outside of Qufu to establish a place for worshipping Confucius. The current Confucian temple was built in the early Ming Dynasty, and its original features include the Halberd Gate, Dacheng Hall, Ancestral Hall of Local Worthies, Ancestral Hall of Famous Officials, Divine Storehouse, and Divine Kitchen. The Confucian Temple also preserves some relocated historical buildings such as the \"Wild Goose Pagoda\" and the glazed five-dragon wall.",
+      "address": "Yunlu Street, Pingcheng District",
+      "hours": "08:30-18:00",
+      "price": "Free"
+    },
+    "gen-grand-mosque-of-datong-6451655": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Great Mosque",
+      "text": "First built in the second year of the Zhenguan era of the Tang Dynasty, and rebuilt during the Ming and Qing Dynasties. The current structure dates from the Qing Dynasty to the Republic of China period. The Great Mosque is an example of the fusion of Chinese and Islamic architectural styles. For instance, the main prayer hall is largely in the style of Qing Dynasty architecture, but its domed roof, niches within the hall, a platform on the northwest wall, and three domed doorways in the center are typical of Arabic architecture.",
+      "address": "No. 5, Jiulou Lane, Pingcheng District",
+      "hours": "08:00-18:00",
+      "price": "Free"
+    },
+    "gen-datong-yuantong-temple-7437056": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Yuantong Temple",
+      "text": "The first temple was built here in the Ming Dynasty but was destroyed during the Qing army's massacre at Datong. In 1664, Emperor Kangxi ordered its reconstruction to pray for the souls of those killed in the massacre. This temple is the only one in the ancient city of Datong that faces north. The buildings along the central axis are Qing Dynasty structures.",
+      "address": "Pingcheng District, Bawutujing Lane",
+      "hours": "06:00-18:00",
+      "price": "Free"
+    },
+    "gen-datong-museum-0076391": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Datong Museum",
+      "text": "The second largest museum in Shanxi Province with numerous cultural relics and most of the local archaeological finds.",
+      "price": "Free",
+      "website": "http://www.datongmuseum.com/"
+    },
+    "gen-nine-dragon-wall-datong-0934143": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Nine Dragon Screen",
+      "text": "A 600-year-old screen made of glazed tiles and depicting nine dragons, this is the oldest glazed screen in China. Only three nine-dragon walls exist in China. The Datong Nine-Dragon Wall was built during the early Ming Dynasty as a screen wall for the residence of Zhu Gui, the thirteenth son of Zhu Yuanzhang.",
+      "address": "Dàdōng Street 大东街",
+      "directions": "in the center of the town",
+      "hours": "07:30-19:00",
+      "price": "¥10, students and 60-69 yr ¥5, children under 1.3 m, disabled, 70 and over free"
+    },
+    "gen-datong-drum-tower-0188075": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Drum Tower",
+      "text": "Built in the Ming Dynasty, it was repaired several times in the Qing Dynasty. Unlike the drum towers in Xi'an and Beijing, the Datong Drum Tower is not built on a high platform, but rather on the ground floor in the center of the street, with a cross-shaped gate on the first floor. Climb to the top floor to enjoy a 360-degree view of Datong's ancient cityscape. There are some historical photo exhibitions of Datong within the building.",
+      "directions": "middle section of Yongtai Street",
+      "hours": "08:30 to 17:00; extended hours during holidays such as the Spring Festival",
+      "price": "Free. Bring your passport"
+    },
+    "gen-yungang-grottoes-6453832": {
+      "page": "Datong",
+      "url": "https://en.wikivoyage.org/wiki/Datong",
+      "name": "Yungang Grottoes",
+      "text": "By far the greatest attraction of the area is the 1,500-year-old Yungang Grottoes, a UNESCO World Heritage Site. These mountain-side caves and recesses are filled with 51,000 Buddhist statues - the largest being a 17-metre Seated Buddha while the smallest is only a few centimetres tall. In addition to the carvings of the Buddha, there are also scenes depicting Buddhist teachings and famous monks.",
+      "directions": "10km northwest of the city proper; you can easily take a bus",
+      "hours": "9:00-17:00",
+      "price": "¥120. Full-time students and 60-69 yrs half price. Disabled, 70 and over, children under 1.4 m free",
+      "website": "https://www.yungangmeta.cn/en/index.html"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-datong-datong-guandi-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Datong Guandi Temple",
+        "en": "Datong Guandi Temple",
+        "zh": "关帝庙"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Datong.",
+        "en": "The main hall of the Martial Saint Hall is the only remaining Yuan Dynasty building in the ancient city, while the covered porch in front of the hall was added during the Qing Dynasty.",
+        "zh": "大同的宗教场所。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.09069,
+        "lng": 113.29868
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Datong Guandi Temple",
+        "text": "The main hall of the Martial Saint Hall is the only remaining Yuan Dynasty building in the ancient city, while the covered porch in front of the hall was added during the Qing Dynasty. The walls inside the hall feature murals from the Ming and Qing Dynasties, and between the two pillars at the rear is a Qing Dynasty wooden shrine with exquisite and intricate carvings, representing an important example of Qing Dynasty northern woodworking. The temple also houses 26 newly created statues by renowned sculptors such as Wu Weishan and Huang Wenshou, as well as over 700 m² of murals painted by faculty and students of the China Academy of Art.",
+        "address": "No. 36, Xianlou North Street, Pingcheng District",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-datong-emperor-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Emperor Temple",
+        "en": "Emperor Temple",
+        "zh": "帝君庙"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Datong.",
+        "en": "The Dijun Temple was built during the Wanli period of the Ming Dynasty.",
+        "zh": "大同的宗教场所。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.088879,
+        "lng": 113.299806
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Emperor Temple",
+        "text": "The Dijun Temple was built during the Wanli period of the Ming Dynasty. It is a three-courtyard temple dedicated to the Taoist deity Wenchang Dijun and also serves as the location of the Datong Taoist Association. The main hall (Yuhuang Pavilion), side halls, and western side hall are Ming Dynasty structures. Wenchang Dijun is the deity who protects literary fortune and examinations.",
+        "address": "No. 67, Shizi Street, Pingcheng District",
+        "hours": "08:30-17:00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-datong-datong-christian-west-church",
+      "source": "generated",
+      "title": {
+        "fr": "Datong Christian West Church",
+        "en": "Datong Christian West Church",
+        "zh": "大同基督教西堂"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Datong.",
+        "en": "The West Church was renovated in 2006, and its spire with a cross is a key feature of the ancient city's skyline.",
+        "zh": "大同的宗教场所。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.089871,
+        "lng": 113.28671
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Datong Christian West Church",
+        "text": "The West Church was renovated in 2006, and its spire with a cross is a key feature of the ancient city's skyline.",
+        "address": "No. 13 Qipan Street, Pingcheng District",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-datong-church-of-our-lady-of-the-sacred-heart",
+      "source": "generated",
+      "title": {
+        "fr": "Church of Our Lady of the Sacred Heart",
+        "en": "Church of Our Lady of the Sacred Heart",
+        "zh": "圣心圣母教堂"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Datong.",
+        "en": "An cultural relic of Datong City. It was built in 1891, and was burned down by the Boxers and rebuilt in 1906.",
+        "zh": "大同的宗教场所。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.091671,
+        "lng": 113.300034
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Church of Our Lady of the Sacred Heart",
+        "text": "An cultural relic of Datong City. It was built in 1891, and was burned down by the Boxers and rebuilt in 1906. The bell tower was destroyed during the Cultural Revolution and renovated in 1982, followed by further restoration in 2006 and 2016. It is one of the landmark buildings of the ancient city of Datong. It now serves as the cathedral of the Catholic Diocese of Datong and the residence of the diocese leaders.",
+        "address": "No. 4, Dusi Street, Pingcheng District",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-datong-ancient-bronze-art-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Ancient Bronze Art Museum",
+        "en": "Ancient Bronze Art Museum",
+        "zh": "古代铜造艺术博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Datong.",
+        "en": "Datong is renowned for its bronze ware production and the museum's permanent exhibition includes imitations of Shang and Zhou bronze ritual vessels, Xuande incense burners, scholar's objects, and Mongolian and Han goods made in the...",
+        "zh": "大同的博物馆。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.089124,
+        "lng": 113.297858
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Ancient Bronze Art Museum",
+        "text": "Datong is renowned for its bronze ware production and the museum's permanent exhibition includes imitations of Shang and Zhou bronze ritual vessels, Xuande incense burners, scholar's objects, and Mongolian and Han goods made in the Datong area during the Ming and Qing dynasties.",
+        "address": "No. 11-12, Gulou East Street",
+        "hours": "Tue-Sun 09:00-17:00; entry will stop 30 minutes before closing time",
+        "price": "Free",
+        "website": "https://www.datongmuseum.com/#/home/Exhibition/museum/7"
+      }
+    },
+    {
+      "slug": "wv-datong-bell-tower",
+      "source": "generated",
+      "title": {
+        "fr": "Bell Tower",
+        "en": "Bell Tower",
+        "zh": "钟楼"
+      },
+      "summary": {
+        "fr": "Site à voir à Datong.",
+        "en": "The tower was built in the early Ming Dynasty but demolished in 1951. It was rebuilt in 2015 based on survey data and historical images, although with slight changes.",
+        "zh": "大同的景点。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.092341,
+        "lng": 113.292362
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Bell Tower",
+        "text": "The tower was built in the early Ming Dynasty but demolished in 1951. It was rebuilt in 2015 based on survey data and historical images, although with slight changes. The bell tower is a single-eaved hip-roofed pavilion with three tiers, four stories high (two of which are hidden levels). It houses an iron bell cast in the mid-Ming Dynasty, and the tower hosts frequent bell-ringing ceremonies for blessings.",
+        "address": "Pingcheng District, Qingyuan Street Center",
+        "directions": "middle section of Qingyuan Street",
+        "hours": "Tue-Sun 09:06-11:33, 14:58-18:58",
+        "price": "Free; climbing ticket ¥9.9"
+      }
+    },
+    {
+      "slug": "wv-datong-hanging-monastery",
+      "source": "generated",
+      "title": {
+        "fr": "Hanging Monastery",
+        "en": "Hanging Monastery",
+        "zh": "悬空寺"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Datong.",
+        "en": "Lodged precariously on a cliff-face, this monastery is one of the more remarkable sights in China: a complex of 40 rooms linked by mid-air walkways.",
+        "zh": "大同的宗教场所。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 39.665833,
+        "lng": 113.705
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Xuankongsi.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Xuankongsi.jpg",
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Hanging Monastery",
+        "text": "Lodged precariously on a cliff-face, this monastery is one of the more remarkable sights in China: a complex of 40 rooms linked by mid-air walkways. It appears to be stuck into the side of the cliff, but is actually supported by stilts. It was built in 490 and renovated several times, including in 1900; much of the current structure dates from the Ming and Qing Dynasties. Visiting is not recommended on rainy or snowy days due to the slippery ladders. The ticket checkers are supposed to only let 80 people in at a time but the monastery can be crowded as not everyone follows the same flow around. Stick to the walls!",
+        "price": "Entry full ¥115. Students, 60-69 half price. Disabled (残疾人), 70 and over, less than 1.2 m tall children free"
+      }
+    },
+    {
+      "slug": "wv-datong-yingxian-wooden-pagoda",
+      "source": "generated",
+      "title": {
+        "fr": "Yīngxiàn Wooden Pagoda",
+        "en": "Yīngxiàn Wooden Pagoda",
+        "zh": "应县木塔"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Datong.",
+        "en": "This impressive pagoda is the oldest and tallest wooden structure in China, built in 1056 in the Liao Dynasty without any nails.",
+        "zh": "大同的宗教场所。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 39.565278,
+        "lng": 113.181944
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fogong_Pagoda_1.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Fogong_Pagoda_1.jpg",
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Yīngxiàn Wooden Pagoda",
+        "text": "This impressive pagoda is the oldest and tallest wooden structure in China, built in 1056 in the Liao Dynasty without any nails. It is located within a Buddhist temple, some of which was rebuilt in the Qing Dynasty. There is an active temple in the back built in 2001. Only the ground floor of the pagoda is open to visitors. Inside the pagoda, you can see a big Buddha statue.",
+        "address": "应县, Yīngxiàn Town",
+        "hours": "Summer 07:30-19:00, winter 08:00-17:30",
+        "price": "Tickets ¥60. Full-time students, 60-69 years old & disabled half-price. 70 and over, less-than-1.2-m-tall children free"
+      }
+    },
+    {
+      "slug": "wv-datong-heng-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Heng Mountain",
+        "en": "Heng Mountain",
+        "zh": "恒山"
+      },
+      "summary": {
+        "fr": "Site naturel à Datong.",
+        "en": "World Heritage Tentative list (UNESCO). This is the least religiously important of the 5 Sacred Mountains of Taoism.",
+        "zh": "大同的自然景观。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 39.665384,
+        "lng": 113.724568
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunyuan_Hengshan_2013.08.30_11-27-32.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Hunyuan_Hengshan_2013.08.30_11-27-32.jpg",
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Heng Mountain",
+        "text": "World Heritage Tentative list (UNESCO). This is the least religiously important of the 5 Sacred Mountains of Taoism.",
+        "directions": "the entrance gate is 2 km past the Hanging Monastery, then it's another 12 km to the scenic area; a cable car can take you directly to the temples or you can take the half hour walk",
+        "price": "¥45",
+        "website": "http://www.byhs.net/Index.html"
+      }
+    },
+    {
+      "slug": "wv-datong-tulin",
+      "source": "generated",
+      "title": {
+        "fr": "Tulin",
+        "en": "Tulin",
+        "zh": "大同土林"
+      },
+      "summary": {
+        "fr": "Site à voir à Datong.",
+        "en": "Wind-eroded loess pillars and walls create a surreal landscape. Presents a beautiful scene at sunset.",
+        "zh": "大同的景点。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 39.946273,
+        "lng": 113.474286
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Tulin",
+        "text": "Wind-eroded loess pillars and walls create a surreal landscape. Presents a beautiful scene at sunset.",
+        "directions": "20km southeast of the city",
+        "price": "¥50"
+      }
+    },
+    {
+      "slug": "wv-datong-children-s-park",
+      "source": "generated",
+      "title": {
+        "fr": "Children's Park",
+        "en": "Children's Park",
+        "zh": "儿童公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Datong.",
+        "en": "A large park with many family attractions.",
+        "zh": "大同的公园。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.078293,
+        "lng": 113.278366
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Children's Park",
+        "text": "A large park with many family attractions.",
+        "address": "Yingbin Street/Yunzhong Street Crossing"
+      }
+    },
+    {
+      "slug": "wv-datong-erban-datong-sliced-noodles",
+      "source": "generated",
+      "title": {
+        "fr": "Erban Datong Sliced Noodles",
+        "en": "Erban Datong Sliced Noodles",
+        "zh": "大同刀削面"
+      },
+      "summary": {
+        "fr": "Restaurant à Datong.",
+        "en": "Delicious knife-cut noodles and friendly service. All bowls come with pork; you choose the rest of the ingredients.",
+        "zh": "大同的餐厅。"
+      },
+      "citySlug": "datong",
+      "district": {
+        "fr": "Datong",
+        "en": "Datong",
+        "zh": "大同"
+      },
+      "coordinates": {
+        "lat": 40.1036,
+        "lng": 113.3078
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Datong",
+        "url": "https://en.wikivoyage.org/wiki/Datong",
+        "name": "Erban Datong Sliced Noodles",
+        "text": "Delicious knife-cut noodles and friendly service. All bowls come with pork; you choose the rest of the ingredients.",
+        "hours": "06:00-14:00,17:00-21:00",
+        "price": "Small pork bowl ¥9; larger bowls with extra ingredients go up to ¥32"
+      }
+    }
+  ]
+}

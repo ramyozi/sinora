@@ -1,0 +1,432 @@
+{
+  "enrich": {
+    "gen-pagoda-of-chengtian-temple-2046238": {
+      "page": "Yinchuan",
+      "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+      "name": "Chengtian Temple Pagoda",
+      "text": "A nice, medium sized garden area with classic Chinese buildings/architecture. The tower dominates the garden and the view from the top is one of the best you will get of Yinchuan.",
+      "address": "121 Limin Street, Xingqing District (兴庆区利民街121号)",
+      "directions": "in the middle of Old Town; bus routes 17, 19, 23, 25, 32, 33, 40, 501 and 游4",
+      "hours": "09:00-17:30, to 17:00 in winter",
+      "price": "entry ¥10, plus ¥20 if you want to climb to the top of the pagoda"
+    },
+    "gen-haibao-pagoda-temple-3100231": {
+      "page": "Yinchuan",
+      "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+      "name": "Haibao Pagoda",
+      "text": "Part of the Haibao Pagoda Temple (海宝塔寺). The pagoda has a murky history but is believed to have been built in the 5th century during the reign of Emperor Wulie of Xia. It was rebuilt twice during the 18th century due to damage caused by earthquakes.",
+      "address": "Minzu Street North, Xingqing District (兴庆区民族北街路)",
+      "directions": "in the north of the Old Town; bus routes 4, 30, 58 and 311",
+      "hours": "09:00-17:00, from 07:30 on the 1st and 15th of the month",
+      "price": "¥10"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-yinchuan-xixia-wangling-national-park",
+      "source": "generated",
+      "title": {
+        "fr": "Xixia Wangling National Park",
+        "en": "Xixia Wangling National Park",
+        "zh": "西夏王陵国家公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Yinchuan.",
+        "en": "Western Xia Tombs. There are 193 tombs of high officials of the Xia Kingdom, with the three largest (5 km apart) highlighted.",
+        "zh": "银川的公园。"
+      },
+      "citySlug": "yinchuan",
+      "district": {
+        "fr": "Yinchuan",
+        "en": "Yinchuan",
+        "zh": "银川"
+      },
+      "coordinates": {
+        "lat": 38.435035,
+        "lng": 105.987167
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Xixia.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:Xixia.jpg",
+      "voyage": {
+        "page": "Yinchuan",
+        "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+        "name": "Xixia Wangling National Park",
+        "text": "Western Xia Tombs. There are 193 tombs of high officials of the Xia Kingdom, with the three largest (5 km apart) highlighted.",
+        "directions": "buses leave Xinyue tourist bus terminal around 08:00-09:00, pass near Yinchuan Station about 30-40 minutes later (on Beijing Road), and arrive about half an hour after that; they return around 13:00-14:00; ¥8 each way",
+        "price": "¥75, plus ¥20 for the park shuttle bus. The tourist bus conductor can sell you tickets for ¥85"
+      }
+    },
+    {
+      "slug": "wv-yinchuan-helan-mountain-rock-art",
+      "source": "generated",
+      "title": {
+        "fr": "Helan Mountain Rock Art",
+        "en": "Helan Mountain Rock Art",
+        "zh": "贺兰山岩画"
+      },
+      "summary": {
+        "fr": "Site naturel à Yinchuan.",
+        "en": "These carvings were done by Chinese nomads some 10,000 years ago. They run the gamut from portraits and totems to scenes of hunting, grazing, war and dance.",
+        "zh": "银川的自然景观。"
+      },
+      "citySlug": "yinchuan",
+      "district": {
+        "fr": "Yinchuan",
+        "en": "Yinchuan",
+        "zh": "银川"
+      },
+      "coordinates": {
+        "lat": 38.7448,
+        "lng": 106.0209
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB%E5%A4%AA%E9%98%B3%E7%A5%9E.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB%E5%A4%AA%E9%98%B3%E7%A5%9E.jpg",
+      "voyage": {
+        "page": "Yinchuan",
+        "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+        "name": "Helan Mountain Rock Art",
+        "text": "These carvings were done by Chinese nomads some 10,000 years ago. They run the gamut from portraits and totems to scenes of hunting, grazing, war and dance. Many of the trails accessing the rock art were destroyed in a flood in 2016 and have not been rebuilt as of 2018, leaving some of the most famous parts inaccessible, but there is still a lot to see. A museum displays photos of similar ancient artwork worldwide. This area is popular with wild mountain sheep (岩羊).",
+        "address": "Helankou Rock Art Site Park on the Eastern Slope of Helan Mountain, Helan County",
+        "directions": "Tourist bus routes 2 (via Helanshan Suyukou, 6 km away) and 3 (via the China West film studio/theme park) leave from the Xinyue tourist bus terminal around 08:00-09:00, pass near Yinchuan Station 30-40 minutes later, and arrive after another hour. They return between 13:30 and 15:30, so visiting two of these attractions in one day is not possible by bus alone. ¥10 each way",
+        "hours": "08：00-17：30",
+        "price": "¥60 plus ¥10 for the electric golf cart (mandatory)",
+        "website": "https://www.yinchuan.gov.cn/sshc/lyjd/zdwbcs/202302/t20230228_3978101.html"
+      }
+    },
+    {
+      "slug": "wv-yinchuan-helan-mountain-national-forest-park-suyukou",
+      "source": "generated",
+      "title": {
+        "fr": "Helan Mountain National Forest Park (Suyukou)",
+        "en": "Helan Mountain National Forest Park (Suyukou)",
+        "zh": "贺兰山国家森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Yinchuan.",
+        "en": "This section of the Helan mountains features rugged rock ridges with a thick forest on one side.",
+        "zh": "银川的公园。"
+      },
+      "citySlug": "yinchuan",
+      "district": {
+        "fr": "Yinchuan",
+        "en": "Yinchuan",
+        "zh": "银川"
+      },
+      "coordinates": {
+        "lat": 38.7149,
+        "lng": 105.9879
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AlshaaBaruunHiid.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:AlshaaBaruunHiid.jpg",
+      "voyage": {
+        "page": "Yinchuan",
+        "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+        "name": "Helan Mountain National Forest Park (Suyukou)",
+        "text": "This section of the Helan mountains features rugged rock ridges with a thick forest on one side. A concrete walkway hanging onto the cliff face ascends to the nearest peak in about 5.5 km. Near the entrance to this path, a network of trails accesses a lower ridge and some valleys and canyons. The ridge is also accessible by ropeway, and features two pagodas and a suspension bridge over a canyon. The bridge costs ¥30, or ¥50 with a \"5D\" film, and doesn't access any other trails or viewpoints. There are several basic hotels near the base of the ropeway, and a large artificial waterfall on the rock wall opposite. Maps are readily available, but do not generally include \"you are here\", and use terminology that differs from the signposts.",
+        "address": "Zhensu Road, Helan County",
+        "directions": "Tourist bus route 2 leaves from the Xinyue tourist bus terminal around 08:00-09:00, passes near Yinchuan Station on Beijing Road 30-40 minutes later, and arrives after another hour. They return around 15:15-15:45. ¥10 each way",
+        "hours": "09：00-18：00",
+        "price": "¥60 admission plus ¥20 park shuttle bus",
+        "website": "http://www.hlsly.com {{dead link|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-yinchuan-shahu-lake",
+      "source": "generated",
+      "title": {
+        "fr": "Shahu Lake",
+        "en": "Shahu Lake",
+        "zh": "沙湖"
+      },
+      "summary": {
+        "fr": "Site naturel à Yinchuan.",
+        "en": "A large, shallow lake that is in adjacent Shizuishan City, where it is also listed, the lake has sandy islands and tufts of grass growing out of it.",
+        "zh": "银川的自然景观。"
+      },
+      "citySlug": "yinchuan",
+      "district": {
+        "fr": "Yinchuan",
+        "en": "Yinchuan",
+        "zh": "银川"
+      },
+      "coordinates": {
+        "lat": 38.8248,
+        "lng": 106.3856
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Yinchuan",
+        "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+        "name": "Shahu Lake",
+        "text": "A large, shallow lake that is in adjacent Shizuishan City, where it is also listed, the lake has sandy islands and tufts of grass growing out of it. Scenic but extremely overdeveloped in a few places (these places can be escaped). It takes about one hour to go there by bus, then an hour or two to see the scenery, or all day if you treat it like a picnic site or amusement park. Buses leave from the north gate tourist bus station regularly until about 10:30, and a one-way ticket costs ¥15. At Shahu it's easy to find a bus back to Yinchuan.",
+        "price": "¥120 for entry plus the large, slow boat to access the main sand island, but there are a bewildering array of other ticket options available",
+        "website": "http://www.nxshahu.com {{dead link|June 2020|December 2020}}"
+      }
+    },
+    {
+      "slug": "wv-yinchuan-108-dagobas-stupas",
+      "source": "generated",
+      "title": {
+        "fr": "108 Dagobas (stupas)",
+        "en": "108 Dagobas (stupas)",
+        "zh": "一百零八塔"
+      },
+      "summary": {
+        "fr": "Site à voir à Yinchuan.",
+        "en": "Ranging in height from 2.5 to 3.5 meters, fashioned in three shapes (pyramid, gourd and vase), and arranged on a rising mountain slope in rows of increasing odd numbers to for a colossal triangle.",
+        "zh": "银川的景点。"
+      },
+      "citySlug": "yinchuan",
+      "district": {
+        "fr": "Yinchuan",
+        "en": "Yinchuan",
+        "zh": "银川"
+      },
+      "coordinates": {
+        "lat": 38.02094,
+        "lng": 106.06909
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 72,
+      "badges": [],
+      "coverImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%B8%80%E7%99%BE%E9%9B%B6%E5%85%AB%E5%A1%94.jpg",
+      "coverImageAttribution": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E7%99%BE%E9%9B%B6%E5%85%AB%E5%A1%94.jpg",
+      "voyage": {
+        "page": "Yinchuan",
+        "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+        "name": "108 Dagobas (stupas)",
+        "text": "Ranging in height from 2.5 to 3.5 meters, fashioned in three shapes (pyramid, gourd and vase), and arranged on a rising mountain slope in rows of increasing odd numbers to for a colossal triangle. Overlooks the Yellow River.",
+        "address": "Qingtongxia (青铜峡; Qīngtóngxiá)",
+        "directions": "80 km south of Yinchuan, it can be reached by bus"
+      }
+    },
+    {
+      "slug": "wv-yinchuan-uncle-robin-s-american-pizza",
+      "source": "generated",
+      "title": {
+        "fr": "Uncle Robin's American Pizza",
+        "en": "Uncle Robin's American Pizza",
+        "zh": "Uncle Robin's American Pizza"
+      },
+      "summary": {
+        "fr": "Restaurant à Yinchuan.",
+        "en": "The only real American-style pizza in Yinchuan. Owned by Robin, a Korean-Chinese man, you can find authentic home pizza.",
+        "zh": "银川的餐厅。"
+      },
+      "citySlug": "yinchuan",
+      "district": {
+        "fr": "Yinchuan",
+        "en": "Yinchuan",
+        "zh": "银川"
+      },
+      "coordinates": {
+        "lat": 38.496694,
+        "lng": 106.127279
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Yinchuan",
+        "url": "https://en.wikivoyage.org/wiki/Yinchuan",
+        "name": "Uncle Robin's American Pizza",
+        "text": "The only real American-style pizza in Yinchuan. Owned by Robin, a Korean-Chinese man, you can find authentic home pizza. The Meat Lovers, Vegetarian and Pepperoni pizzas are all full marks. The staff speak very good English here. It is also the only restaurant in town to find Dr. Pepper. They have two locations. One is in the Old City at #278 Beijing Dong Lu, near the International Hotel (but on the opposite side of the road). It's a very small place, easily missed. The other is in the Xi Xia District (西夏区) on Shuo Fang Lu (朔方路) at the north side of Wu Tong Hua Yuan (梧桐花园), between Ningxia University and the Northern Minorities University. They deliver in New Town and Old Town Areas. The Xi Xia District location offers espresso-based specialty coffee drinks.",
+        "address": "中国宁夏回族自治区银川市，西夏区朔方路梧桐花园北门 1-13",
+        "price": "A pizza costs between ¥50 and ¥60 and serves two people (Pizza Hut size). A can of Dr. Pepper, Mountain Dew, or root beer costs ¥15"
+      }
+    }
+  ]
+}

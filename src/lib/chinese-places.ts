@@ -56,6 +56,8 @@ export function getChinesePlaces(): ChinesePlace[] {
     const city = getCityBySlug(a.citySlug);
     const curated = CURATED_PLACE_ZH[a.slug];
     if (curated === null) continue;
+    // Enseigne au nom latin (bar, restaurant) : rien à montrer en chinois.
+    if (!curated && !/[\u4e00-\u9fff]/.test(a.title.zh)) continue;
     places.push({
       key: `activity:${a.slug}`,
       name: curated ?? a.title.zh,

@@ -29,7 +29,7 @@ const OUTSIDE_ZONES = [
   },
 ];
 
-function outsideMainland({ lat, lng }: { lat: number; lng: number }): boolean {
+export function outsideMainland({ lat, lng }: { lat: number; lng: number }): boolean {
   return OUTSIDE_ZONES.some(
     (z) =>
       lat >= z.latMin && lat <= z.latMax && lng >= z.lngMin && lng <= z.lngMax,

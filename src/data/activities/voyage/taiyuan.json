@@ -1,0 +1,504 @@
+{
+  "enrich": {
+    "gen-jinci-temple-8173329": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Jinci Temple",
+      "text": "AAAAA Tourist Attractions of China. Jinci Temple, an ancient ancestral temple, was founded about 1400 years ago and was expanded during the Sui, Tang, Song, Yuan, Ming, and Qing Dynasties, resulting in a variety of architecutural styles. Today it comprises of over 100 halls, towers, pavilions, terraces, and bridges and includes some of the best Song Dynasty sculptures and buildings still extant in China as well as some lovely gardens and ancient trees. Well known structures at Jinci include the Hall of Offerings (献殿 Xiàn​diàn), The Flying Bridge Across the Fish Pond (鱼沼飞梁 Yú​zhǎo​ Fēi​liáng​), and the Hall of the Holy Mother (圣母殿 Shèng​mǔ​diàn​), the most famous building at Jinci. Completed in 1032 and with carved wooden dragons coiled around the eight pillars that support its upward-curving double-eave roof, this impressive structure contains some of the finest Song Dynasty clay sculptures in China, each with a different facial expression.",
+      "directions": "25 km southwest of central Taiyuan. Take bus 8 (from the railway station) or 804 for about 45 minutes. Also bus 308 from near railway station about 1.5 hours, ¥2.5;",
+      "hours": "7:30AM-6:30PM",
+      "price": "¥40",
+      "website": "http://www.chinajinci.com/"
+    },
+    "gen-twin-pagoda-temple-6662616": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Yongzuo Temple",
+      "text": "This temple is noted for its pair of 13-story octagonal pagodas, dating back some 400 years. These twin pagodas, which can easily be seen from much of Taiyuan, are often used as a symbol of Shanxi's largest city. The two towers, made of brick and stone, are 53 meters in height. Visitors can climb a spiral staircase to the top of the western pagoda to enjoy a panoramic view over the city.",
+      "address": "Shuangta North Road, Yingze District (迎泽区双塔北路 Yíngzéqū Shuāngtǎ Běilù)",
+      "directions": "bus 812, 820 or 873",
+      "hours": "8AM-5PM",
+      "price": "¥20"
+    },
+    "gen-chongshan-temple-3878313": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Chongshan Temple",
+      "text": "The first temple was built in the Tang Dynasty (618-907). In 1381, the temple was extended. In the 19th century, most of the temple was destroyed. The temple is home to the Buddhist Association of Shanxi Province and includes the Bell Tower, the Dabei Hall, and the east and west wing rooms. The main hall has 3 magnificent statues, one of Guanyin, Goddess of Mercy, with 1,000 hands and eyes.",
+      "address": "Diliang Street, Yingze District (迎泽区狄梁公街 Yíngzéqū Díliáng Gōngjiē",
+      "directions": "buses 2, 3, 843, 819, 818 will take you within walking distance of the temple",
+      "hours": "8:30AM-5PM",
+      "price": "Free"
+    },
+    "gen-taiyuan-ancient-mosque-0941058": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Old Mosque",
+      "text": "A mosque at this location was first built in the Tang Dynasty, but the present one is much younger.",
+      "address": "20 Jiefang Road (解放路20号 Jiě​fàng​lù)​",
+      "directions": "bus 1, 4 or 5",
+      "hours": "8AM-5PM",
+      "price": "¥12"
+    },
+    "gen-chunyang-gong-2068823": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Chunyang Palace",
+      "text": "Built in the 13th century and since extended significantly. Features garden and temple as well as a number of other buildings. Closed for repair, April 2018, no end date given.",
+      "address": "33 Jianshe North Road (建设北路33号 Jiàn​shè ​Běi​lù)​",
+      "directions": "bus 3, 4 or 5 to Wuyi Square stop",
+      "hours": "Summer 8AM-6PM, Winter 9AM-5PM",
+      "price": "¥5"
+    },
+    "gen-mengshan-giant-buddha-4245143": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Mengshan Big Buddha",
+      "text": "Enormous carved Buddha statue in a hillside, with a replaced modern head."
+    },
+    "gen-shanxi-museum-2057463": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Shanxi Museum",
+      "text": "The Shanxi Museum is in a modern four-storey building at a prime location along the Fen River in central Taiyuan. It features a very impressive collection of artifacts from this history-heavy province. Chinese civilization first began to develop in Shanxi and Shaanxi provinces along the banks of the Yellow River, and this handsome provincial museum features some of the best of the historical artifacts from around the province. The museum has on display thousands of objects in a series of well laid out exhibition halls. Permanent exhibits include those devoted to relics from the Paleolithic and Neolithic ages, ancient Chinese porcelain, painting and calligraphy, jades, bronzes, Chinese currency, historical architecture, Buddhist stone sculptures, and Shanxi merchants. Signage in Chinese and English.",
+      "address": "13 Binhe West Road (滨河西路北段13号 Bīn​hé​xī​lù​běi​duàn​)",
+      "directions": "bus 1 then walk",
+      "hours": "8AM-5PM, last entry 4PM",
+      "price": "Free",
+      "website": "http://www.shanximuseum.com/"
+    },
+    "gen-china-coal-museum-0873909": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "China Coal Museum",
+      "text": "Exhibits on China's coal industry. You will have to pay ¥60 for a personal tour guide (who speaks English) in addition to the museum entrance fee. The personal tour guides do add to the experience though.",
+      "address": "2 Yingze West Avenue (迎泽西大街2号 Yíng​zé​xī​dà​jiē​)",
+      "directions": "bus 1, 38, 601, 611, 618, 809, 813, 822, 855 or 859 to Yingze Bridge West Station",
+      "hours": "Tue-Sun 8AM-noon, 2:30PM-6PM",
+      "price": "¥60",
+      "website": "http://www.coalmus.org.cn/"
+    },
+    "gen-yingze-park-2057470": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Yingze Park",
+      "text": "named because it is located outside the Yingze Gate of the ancient Taiyuan City. North of Yingze Street, east of Youth Road, south of Nansha River, west of South Jiefang Road; is a large comprehensive park in Taiyuan, but also Shanxi Province, one of the important places for people to take a rest and visit the city, festivals and cultural and recreational activities."
+    },
+    "gen-tianlongshan-grottoes-4988204": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Tianlongshan Grottoes",
+      "text": "AAAAA Tourist Attractions of China. Tianlongshan Grottoes is a series of 25 caves carved into the mountainside of Tianlong Mountain and well known among Chinese art experts for the fine Buddhist statues and decorations which were sculpted within. The earliest of these caves were built during the Eastern Wei Dynasty (534-550), and additional caves were added in the Northern Qu, Sui, and Tang Dynasties. Grottoes 2 and 3 are the oldest in the complex, dating back nearly 1500 years. The largest and most impressive grotto is the ninth one, a multi-storied cave with several large Buddha statues and covered by an intricate three-story wooden pavilion, the Manshan Pavilion. As of October 2018, it's closed for renovation and construction; it should be open around the 2019 May Day holiday. Even the guards won't accept money to let you in.",
+      "directions": "40 km southwest of Taiyuan. Best reached by car. A bus runs from Wuyi Square in Taiyuan to Qingxu, which is the nearest major town to the grottoes.",
+      "hours": "7:30AM-6:30PM",
+      "price": "¥25"
+    },
+    "gen-longshan-grotto-7441260": {
+      "page": "Taiyuan",
+      "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+      "name": "Longshan Grottoes",
+      "text": "Built at the beginning of Yuan Dynasty. They comprise a Taoist temple and a number of statues.",
+      "directions": "Longshan Mountain, 20 km southeast of central Taiyuan",
+      "hours": "7:30AM-6:30PM",
+      "price": "¥20"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-taiyuan-taiyuan-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Taiyuan Museum",
+        "en": "Taiyuan Museum",
+        "zh": "太原博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Taiyuan.",
+        "en": "City museum with interesting modern architectural style.",
+        "zh": "太原的博物馆。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.8047,
+        "lng": 112.5271
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Taiyuan Museum",
+        "text": "City museum with interesting modern architectural style."
+      }
+    },
+    {
+      "slug": "wv-taiyuan-sanjin-museum-of-strange-stones",
+      "source": "generated",
+      "title": {
+        "fr": "Sanjin Museum of Strange Stones",
+        "en": "Sanjin Museum of Strange Stones",
+        "zh": "三晋奇石博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Taiyuan.",
+        "en": "The museum building is a beautiful Chinese-style courtyard building with an elegant and beautiful environment, verandahs, shade, a bamboo forest and bonsai plants.",
+        "zh": "太原的博物馆。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.534823220033985,
+        "lng": 112.45822071771282
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Sanjin Museum of Strange Stones",
+        "text": "The museum building is a beautiful Chinese-style courtyard building with an elegant and beautiful environment, verandahs, shade, a bamboo forest and bonsai plants. In the exhibition hall of the museum, it is said that “Shanxi culture is reflected everywhere\" and \"popular science education is reflected everywhere”. The museum also offers research courses in geological science parks and cultural lecture halls. It also regularly holds special popular science activities, and conducts research activities on mineral magnetism, attracting tourists to come to visit.",
+        "address": "National Highway G208, Xugou Town, Qingxu County (清徐县徐沟镇G208国道)",
+        "directions": "40 km southwest of central Taiyuan; get a long distance bus to Qingxu County, then take bus no. 211 or 212",
+        "hours": "Winter: 09:00-11:30, 11:30-16:30; Summer: 14:30-17:30",
+        "price": "¥35"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-children-s-park",
+      "source": "generated",
+      "title": {
+        "fr": "Children's park",
+        "en": "Children's park",
+        "zh": "儿童公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Taiyuan.",
+        "en": "Dating back to the Qing Dynasty. Is home to library, exhibitions, planetarium and a number of older and newer buildings.",
+        "zh": "太原的公园。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.8647,
+        "lng": 112.5638
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Children's park",
+        "text": "Dating back to the Qing Dynasty. Is home to library, exhibitions, planetarium and a number of older and newer buildings.",
+        "address": "Haizibian West Street (海子边西街 Hǎi​zi​bian​ Xī​jiē)​",
+        "directions": "in the city centre"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-forest-park",
+      "source": "generated",
+      "title": {
+        "fr": "Forest Park",
+        "en": "Forest Park",
+        "zh": "森林公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Taiyuan.",
+        "en": "Artificial forest park landscaped with valleys and rivers. It is features various recreational facilities.",
+        "zh": "太原的公园。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.909,
+        "lng": 112.5276
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Forest Park",
+        "text": "Artificial forest park landscaped with valleys and rivers. It is features various recreational facilities.",
+        "address": "Binhe East Road (滨河东路 Bīn​hé​dōng​lù)​",
+        "directions": "northern part of city, main entrance and parking area from West Gate on Binhe East Road",
+        "hours": "7AM-8PM",
+        "price": "¥5"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-fenhe-scenic-area",
+      "source": "generated",
+      "title": {
+        "fr": "Fenhe Scenic Area",
+        "en": "Fenhe Scenic Area",
+        "zh": "汾河景区"
+      },
+      "summary": {
+        "fr": "Site à voir à Taiyuan.",
+        "en": "Scenic area around Fen River. It includes four theme areas, six natural scenery areas and seven sightseeing spots.",
+        "zh": "太原的景点。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.8446,
+        "lng": 112.5324
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Fenhe Scenic Area",
+        "text": "Scenic area around Fen River. It includes four theme areas, six natural scenery areas and seven sightseeing spots.",
+        "price": "¥10"
+      }
+    },
+    {
+      "slug": "wv-taiyuan-changfeng-theater",
+      "source": "generated",
+      "title": {
+        "fr": "Changfeng Theater",
+        "en": "Changfeng Theater",
+        "zh": "长风剧场"
+      },
+      "summary": {
+        "fr": "Spectacle à Taiyuan.",
+        "en": "The oldest theater in Taiyuan large enough for an audience of 1,200. Stages Beijing Opera performances.",
+        "zh": "太原的演出。"
+      },
+      "citySlug": "taiyuan",
+      "district": {
+        "fr": "Taiyuan",
+        "en": "Taiyuan",
+        "zh": "太原"
+      },
+      "coordinates": {
+        "lat": 37.867103,
+        "lng": 112.567421
+      },
+      "category": "show",
+      "subCategory": {
+        "fr": "Spectacle",
+        "en": "Show",
+        "zh": "演出"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Taiyuan",
+        "url": "https://en.wikivoyage.org/wiki/Taiyuan",
+        "name": "Changfeng Theater",
+        "text": "The oldest theater in Taiyuan large enough for an audience of 1,200. Stages Beijing Opera performances.",
+        "address": "123 Liuxiang South Rd"
+      }
+    }
+  ]
+}

@@ -1,0 +1,930 @@
+{
+  "enrich": {
+    "gen-gansu-provincial-museum-5352719": {
+      "page": "Lanzhou",
+      "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+      "name": "Gansu Provincial Museum",
+      "text": "Silk Road history in one place. The museum is divided into two sections, natural resources and historic exhibits. The main exhibition is on level 2 and 3. Level 1 holds Temporary Exhibition. It houses collections of various colour-painted potteries of Neolithic Age and treasures of ancient grottoes. It's also home to precious linen and silk fabrics, books, wooden and bronze vessels, bamboo writing-slips from the Han Dynasty (206 BC-220), frescoes and many other items. The 4-meter high Mammoth is a replica of one excavated from the Yellow River basin in 1973. The iconic exhibit is the Galloping Horse, excavated in 1969 in Wuwei County, Gansu Province. A horse gallops with long tail waving and head perking; three hooves are in the air, while the right hind hoof has alighted on the back of a small flying swallow. Bird and horse turn in surprise to try to see what's happening. A small replica from the gift shop is ¥500.",
+      "address": "Xijin Dong Lu",
+      "directions": "Take bus 1, 18, 31, 50, 53, 58, 59, 71 and get off at Qilihe Qiao stop. Alternatively take Metro Line 1 to Xishanshizi station.",
+      "hours": "Tue-Sun 09:00-17:00",
+      "price": "Free, but you need you need to make a reservation with WeChat",
+      "website": "http://www.gansumuseum.com/vm_bwg_en1/index.aspx"
+    },
+    "gen-xiguan-mosque-6259936": {
+      "page": "Lanzhou",
+      "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+      "name": "Xiguan Mosque",
+      "text": "One block south of the Taoist Temple. A modern newly built mosque with simple modern design.",
+      "address": "Metro Line 1 Xiguan Stn. Located on Cuiyingmen",
+      "price": "¥ 10"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-lanzhou-five-spring-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Five-Spring Mountain",
+        "en": "Five-Spring Mountain",
+        "zh": "五泉山"
+      },
+      "summary": {
+        "fr": "Site naturel à Lanzhou.",
+        "en": "(五泉山) A jumble of a poor amusement park and some renovated temples.",
+        "zh": "兰州的自然景观。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.036296,
+        "lng": 103.824887
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Five-Spring Mountain",
+        "text": "(五泉山) A jumble of a poor amusement park and some renovated temples."
+      }
+    },
+    {
+      "slug": "wv-lanzhou-sculptures-of-the-mother-river",
+      "source": "generated",
+      "title": {
+        "fr": "Sculptures of the Mother River",
+        "en": "Sculptures of the Mother River",
+        "zh": "黄河母亲像"
+      },
+      "summary": {
+        "fr": "Site naturel à Lanzhou.",
+        "en": "Gansu sculpture by the famous sculptor He E creation, 6 meters long, 2.2 meters wide, 2.6 meters tall, weighing 40 tons, from \"mother\" and a \"baby\" of composition.",
+        "zh": "兰州的自然景观。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.066596,
+        "lng": 103.798953
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Sculptures of the Mother River",
+        "text": "Gansu sculpture by the famous sculptor He E creation, 6 meters long, 2.2 meters wide, 2.6 meters tall, weighing 40 tons, from \"mother\" and a \"baby\" of composition.",
+        "address": "Lanzhou City Qilihe District South Binhe middle Road(兰州市七里河区南滨河中路)"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-tianxu-sand-palace-geopark",
+      "source": "generated",
+      "title": {
+        "fr": "Tianxu sand Palace Geopark",
+        "en": "Tianxu sand Palace Geopark",
+        "zh": "天斧砂宫地质公园"
+      },
+      "summary": {
+        "fr": "Site à voir à Lanzhou.",
+        "en": "This is the most unique natural landscape in Lanzhou City, located in the Longfeng Gorge east of Renshou Mountain, Taohuayuan, Anning District, is a red sandstone about 25 million years ago, after long-term weathering and water erosion...",
+        "zh": "兰州的景点。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.146768,
+        "lng": 103.708454
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Tianxu sand Palace Geopark",
+        "text": "This is the most unique natural landscape in Lanzhou City, located in the Longfeng Gorge east of Renshou Mountain, Taohuayuan, Anning District, is a red sandstone about 25 million years ago, after long-term weathering and water erosion formed a group of Danxia-like landform wonders. It is named because it is natural, such as the sand palace carved by God.",
+        "address": "兰州市皋兰县(Gaolan County, Lanzhou City)"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-gansu-sanmu-bicycle-museum",
+      "source": "generated",
+      "title": {
+        "fr": "Gansu Sanmu Bicycle Museum",
+        "en": "Gansu Sanmu Bicycle Museum",
+        "zh": "甘肃三木自行车博物馆"
+      },
+      "summary": {
+        "fr": "Musée à Lanzhou.",
+        "en": "A privately owned museum with a large collection of old bicycles from all over the world.",
+        "zh": "兰州的博物馆。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.079095,
+        "lng": 103.86745
+      },
+      "category": "museum",
+      "subCategory": {
+        "fr": "Musée",
+        "en": "Museum",
+        "zh": "博物馆"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Gansu Sanmu Bicycle Museum",
+        "text": "A privately owned museum with a large collection of old bicycles from all over the world.",
+        "address": "1 Nanbinhe East Road, Chengguan District (城关区南滨河东路1号)",
+        "directions": "take bus no. 36",
+        "hours": "09:00-17:00, no entry after 16:30, closed on Mondays",
+        "price": "Free",
+        "website": "http://www.zxcbwg.cn/"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-gaolan-mountain",
+      "source": "generated",
+      "title": {
+        "fr": "Gaolan Mountain",
+        "en": "Gaolan Mountain",
+        "zh": "皋兰山"
+      },
+      "summary": {
+        "fr": "Site naturel à Lanzhou.",
+        "en": "Cool place to be when the summer heat kicks in.",
+        "zh": "兰州的自然景观。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.025425,
+        "lng": 103.839113
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Gaolan Mountain",
+        "text": "Cool place to be when the summer heat kicks in."
+      }
+    },
+    {
+      "slug": "wv-lanzhou-yantan-park",
+      "source": "generated",
+      "title": {
+        "fr": "Yantan Park",
+        "en": "Yantan Park",
+        "zh": "雁滩公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Lanzhou.",
+        "en": "Since founding a state, here has built up to 20 km ring at the dam and 10 km asphalt road, and across the Yellow River tributary, the Yantan and urban integration.",
+        "zh": "兰州的公园。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.063258,
+        "lng": 103.851309
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Yantan Park",
+        "text": "Since founding a state, here has built up to 20 km ring at the dam and 10 km asphalt road, and across the Yellow River tributary, the Yantan and urban integration. Later turned into parks, gardens lush forests, beautiful scenery, has built a pavilion, and the Yellow River scenery mutual authentic, very magnificent.",
+        "website": "http://www.chinahotel.net.cn/scenic/lanzhou/lanzhou-yantan-park-lanzhou/"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-xiaoxihu-park",
+      "source": "generated",
+      "title": {
+        "fr": "Xiaoxihu Park",
+        "en": "Xiaoxihu Park",
+        "zh": "小西湖公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Lanzhou.",
+        "en": "Metro Line 1 Xiaoxihu Stn. A small park, supposedly to be a (poor) replica of the Xihu (West Lake) in Hangzhou.",
+        "zh": "兰州的公园。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.063483719179494,
+        "lng": 103.80149782594958
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Xiaoxihu Park",
+        "text": "Metro Line 1 Xiaoxihu Stn. A small park, supposedly to be a (poor) replica of the Xihu (West Lake) in Hangzhou.",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-qiaomenjie-mosque",
+      "source": "generated",
+      "title": {
+        "fr": "Qiaomenjie Mosque",
+        "en": "Qiaomenjie Mosque",
+        "zh": "桥门清真寺"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Lanzhou.",
+        "en": "Qiaomenjie Mosque is located in Qiaomenxiang, a Hui inhabited area south of Zhongshanqiao, Lanzhou City, Gansu Province.",
+        "zh": "兰州的宗教场所。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.062927368467456,
+        "lng": 103.81891241138143
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Qiaomenjie Mosque",
+        "text": "Qiaomenjie Mosque is located in Qiaomenxiang, a Hui inhabited area south of Zhongshanqiao, Lanzhou City, Gansu Province. It is a Chinese Islamic mosque. According to legend, as early as the Ming Dynasty, there was a simple mosque in Qiaomenxiang (street). The temple was once listed as a \"provincial cultural relic protection unit\".",
+        "address": "Zhongshan Road, Chengguan District, Lanzhou City(兰州市城关区中山路)"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-nanguan-grand-mosque",
+      "source": "generated",
+      "title": {
+        "fr": "Nanguan Grand Mosque",
+        "en": "Nanguan Grand Mosque",
+        "zh": "兰州南关清真大寺"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Lanzhou.",
+        "en": "also known as the Gongnanmen Mosque or Nanshao Gate Mosque. It stands as one of the six most renowned mosques in Lanzhou since the Ming and Qing dynasties, initially constructed during the Hongwu period of the Ming Dynasty (1368-1398).",
+        "zh": "兰州的宗教场所。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.051638786096646,
+        "lng": 103.82700384787171
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Nanguan Grand Mosque",
+        "text": "also known as the Gongnanmen Mosque or Nanshao Gate Mosque. It stands as one of the six most renowned mosques in Lanzhou since the Ming and Qing dynasties, initially constructed during the Hongwu period of the Ming Dynasty (1368-1398). The present-day grand mosque was rebuilt in 1986."
+      }
+    },
+    {
+      "slug": "wv-lanzhou-white-cloud-temple",
+      "source": "generated",
+      "title": {
+        "fr": "White Cloud Temple",
+        "en": "White Cloud Temple",
+        "zh": "白云观"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Lanzhou.",
+        "en": "t is also known as 'Lüzu Temple' because it is dedicated to worship Lü Dongbin.",
+        "zh": "兰州的宗教场所。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.062647,
+        "lng": 103.810536
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "White Cloud Temple",
+        "text": "t is also known as 'Lüzu Temple' because it is dedicated to worship Lü Dongbin. It is on the south river bank, Nanbinhe East Road, one block west of Zhongshan Bridge. It's much less touristy, a peaceful little compound, so the wear-and-tear on the buildings feels venerable rather than run-down.",
+        "address": "No. 987, Nanbinhe East Road, Chengguan District",
+        "hours": "07：00-18：00",
+        "price": "Free"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-solemn-temple",
+      "source": "generated",
+      "title": {
+        "fr": "Solemn Temple",
+        "en": "Solemn Temple",
+        "zh": "庄严寺"
+      },
+      "summary": {
+        "fr": "Lieu de culte à Lanzhou.",
+        "en": "The great cause of thirteen years (617 years), Xue Ju in Lanzhou later became the emperor, the solemn temple as the palace.",
+        "zh": "兰州的宗教场所。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.048225,
+        "lng": 103.827408
+      },
+      "category": "spiritual",
+      "subCategory": {
+        "fr": "Lieu de culte",
+        "en": "Place of worship",
+        "zh": "宗教场所"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Solemn Temple",
+        "text": "The great cause of thirteen years (617 years), Xue Ju in Lanzhou later became the emperor, the solemn temple as the palace. Tang Pingdingxue cited later renamed the temple, by the gate, and QianDian rooms, the main hall, houdian constitute HHS falls. Original gate board, \"Chi stately Temple\" six characters, is the famous calligrapher Li Puguang the book, font bold. The main hall after a Buddhism godness Guanyin wall murals, dignified and beautiful, wearing white, wanran such as yarn, Panicum Jingping, Cuise such as the new."
+      }
+    },
+    {
+      "slug": "wv-lanzhou-lanzhou-shuimo-danxia-national-park",
+      "source": "generated",
+      "title": {
+        "fr": "Lanzhou Shuimo Danxia National Park",
+        "en": "Lanzhou Shuimo Danxia National Park",
+        "zh": "兰州水墨丹霞国家公园"
+      },
+      "summary": {
+        "fr": "Parc et jardin à Lanzhou.",
+        "en": "A park noted for its colorful rock formations known as Danxia. Admittedly it’s not as spectacular as the more famous Danxia park in Zhangye, but it’s certainly worth a visit.",
+        "zh": "兰州的公园。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.262814,
+        "lng": 103.57133
+      },
+      "category": "park",
+      "subCategory": {
+        "fr": "Parc et jardin",
+        "en": "Park",
+        "zh": "公园"
+      },
+      "difficulty": "easy",
+      "budget": "moderate",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 67,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Lanzhou Shuimo Danxia National Park",
+        "text": "A park noted for its colorful rock formations known as Danxia. Admittedly it’s not as spectacular as the more famous Danxia park in Zhangye, but it’s certainly worth a visit. The park only opened in 2021 and has good infrastructure, which is specially designed to blend in with the rock formations. A bus is available to take visitors around the park and if you can drive, there is also the option of hiring a small sightseeing car. The highlight perhaps is the 2.5km raised walkway that allows you to walk over the landscape. A pair of animatronic dinosaurs greet visitors at the end of the walkway.",
+        "address": "No. 1 Community 2, Xinghua Village, Yongdeng County (永登县杏花村二社一号)",
+        "directions": "direct buses depart from the Lanzhou Transit Center at 09:00 and from the Journey to the West Sculpture at 09:20 but these buses must be booked online via the ‘小兰约车’ mini-app on WeChat; alternatively you may take the N125 bus from the Aoti Public Bus Park to the Jiuhe Public Bus Terminal and then transfer to the N125 extension bus that goes to the park; a taxi ride from the city center to the park costs about ¥100",
+        "hours": "08:30-19:00, no tickets sold after 18:00; the walkway shuts at 16:00 and the Shayuntuoling Viewing Platform closes at 17:00",
+        "price": "Standard adult tickets are ¥80, the park bus charges an additional ¥20; tickets for the ‘dancing horse’ show are ¥64; an all-inclusive ticket costs ¥128"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-mazilu",
+      "source": "generated",
+      "title": {
+        "fr": "Mazilu",
+        "en": "Mazilu",
+        "zh": "马子禄牛肉面"
+      },
+      "summary": {
+        "fr": "Restaurant à Lanzhou.",
+        "en": "Popular restaurant chain specialising in Lanzhou beef noodles ('Lanzhou niurou lamian')",
+        "zh": "兰州的餐厅。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.061354,
+        "lng": 103.82459
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Mazilu",
+        "text": "Popular restaurant chain specialising in Lanzhou beef noodles ('Lanzhou niurou lamian')"
+      }
+    },
+    {
+      "slug": "wv-lanzhou-zheng-ning-road-night-market",
+      "source": "generated",
+      "title": {
+        "fr": "Zheng Ning Road Night Market",
+        "en": "Zheng Ning Road Night Market",
+        "zh": "正宁路夜市"
+      },
+      "summary": {
+        "fr": "Restaurant à Lanzhou.",
+        "en": "A street with plenty of food stalls in the evening. Seems it has replaced the old Hezheng Lu Night Market.",
+        "zh": "兰州的餐厅。"
+      },
+      "citySlug": "lanzhou",
+      "district": {
+        "fr": "Lanzhou",
+        "en": "Lanzhou",
+        "zh": "兰州"
+      },
+      "coordinates": {
+        "lat": 36.053712398312896,
+        "lng": 103.82058678238378
+      },
+      "category": "food",
+      "subCategory": {
+        "fr": "Restaurant",
+        "en": "Restaurant",
+        "zh": "餐厅"
+      },
+      "difficulty": "none",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 45,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "afternoon",
+        "evening"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "ete",
+        "automne",
+        "hiver"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "local",
+      "localAuthenticity": 70,
+      "setting": "indoor",
+      "weatherSensitivity": "none",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": true,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 50,
+      "badges": [],
+      "voyage": {
+        "page": "Lanzhou",
+        "url": "https://en.wikivoyage.org/wiki/Lanzhou",
+        "name": "Zheng Ning Road Night Market",
+        "text": "A street with plenty of food stalls in the evening. Seems it has replaced the old Hezheng Lu Night Market. The street is located between Qingyang Lu and Gannan Lu, about one km south from the big pedestrian street."
+      }
+    }
+  ]
+}

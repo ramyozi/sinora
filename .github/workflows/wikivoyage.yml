@@ -1,0 +1,54 @@
+name: Pages Wikivoyage
+
+# Récupère le wikitext des pages Wikivoyage (fr et en, sous-pages comprises)
+# des villes. Les API Wikimedia limitent les appels par adresse IP : on le
+# fait ici plutôt qu'en local. Le wikitext et les fichiers produits par
+# scripts/wikivoyage/build.mts sont joints à l'exécution, à reprendre dans
+# une PR.
+on:
+  workflow_dispatch:
+    inputs:
+      cities:
+        description: "Villes (slugs séparés par des espaces), vide pour toutes"
+        required: false
+        default: ""
+  pull_request:
+    paths:
+      - scripts/wikivoyage/**
+      - src/services/activities/voyage/**
+      - .github/workflows/wikivoyage.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wikivoyage-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/wikivoyage/fetch.mts wikivoyage ${{ inputs.cities }}
+        env:
+          FORCE_COLOR: "0"
+      - run: pnpm exec tsx --tsconfig tsconfig.json scripts/wikivoyage/build.mts wikivoyage
+        env:
+          FORCE_COLOR: "0"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wikivoyage
+          path: |
+            wikivoyage/
+            src/data/activities/voyage/

@@ -1,0 +1,160 @@
+{
+  "enrich": {
+    "gen-mogao-caves-2563307": {
+      "page": "Dunhuang",
+      "url": "https://en.wikivoyage.org/wiki/Dunhuang",
+      "name": "Mogao Caves",
+      "text": "A UNESCO World Heritage Site filled with exquisite Buddhist art and manuscripts. Although the city had an early connection with Buddhism due to the passage of monks traveling the Silk Road, it was not until a monk had a vision of a thousand Buddhas above the desert at Dunhuang in 4th century that the famous caves were excavated and filled with the manuscripts and treasures. Nearby is the White Horse Pagoda, built by a monk from India in honor of his horse, which died in the process of bringing the monk to China. It is not possible to tour the caves on your own and all visitors are assigned to different guides (included in the ticket price). The tour takes about two hours and about 15 caves will be visited; all the rest are closed. The tours are different from group to group with every group visiting the main caves. You can arrange to visit closed caves; it will cost you ¥200 per person per cave. It can be handy to bring your own flashlight (torch).",
+      "directions": "25 km from town, most people visit on pre-arranged tour or arrive by taxi; CITS has daily tours leaving at 08:30 from front of the Feitian hotel, the eastern route shuttle bus travels here via the Singing Sand Dunes and Crescent Lake Park",
+      "hours": "Apr-Nov: 08:00-18:00, Dec-Mar: 09:00-17:30; English tours at 09:00, 12:00 and 14:00 daily (in September 2025 English tours were at 11:30 and 14:30, with tickets not available until 10:30)",
+      "price": "A standard Type D Pass costs ¥160 for foreign visitors, which includes ¥20 for an English guide. Chinese visitors pay ¥140",
+      "website": "https://www.mgk.org.cn/"
+    },
+    "gen-crescent-lake-8452182": {
+      "page": "Dunhuang",
+      "url": "https://en.wikivoyage.org/wiki/Dunhuang",
+      "name": "Singing Sand Dunes and Crescent Lake",
+      "text": "Worth a trip. If you're not interested in seeing the lake from up close and just want to walk among the dunes just follow the fence to the right from Charlie Jongh's Dune Guesthouse. After a couple of minutes you will find an open gate and a path leading up to the dunes. From the top of the one on the left, you can see the lake.",
+      "address": "Yueyaquan Town (月牙泉镇)",
+      "directions": "take bus no. 3",
+      "hours": "07:30-18:00",
+      "price": "Entrance fee for the dunes and lake park is ¥110 (¥55 low season); an additional ¥100 per person for a camel ride (as of 2021)",
+      "website": "http://www.mssyyq.com/English/"
+    }
+  },
+  "added": [
+    {
+      "slug": "wv-dunhuang-huyang-forest",
+      "source": "generated",
+      "title": {
+        "fr": "Huyang Forest",
+        "en": "Huyang Forest",
+        "zh": "胡杨林"
+      },
+      "summary": {
+        "fr": "Site naturel à Dunhuang.",
+        "en": "It consists of a small forest of rare poplares (Populus Divesifolia). Some are more than 600 years old.",
+        "zh": "敦煌的自然景观。"
+      },
+      "citySlug": "dunhuang",
+      "district": {
+        "fr": "Dunhuang",
+        "en": "Dunhuang",
+        "zh": "敦煌"
+      },
+      "coordinates": {
+        "lat": 40.176152458737036,
+        "lng": 94.83528003733713
+      },
+      "category": "nature",
+      "subCategory": {
+        "fr": "Site naturel",
+        "en": "Nature",
+        "zh": "自然景观"
+      },
+      "difficulty": "easy",
+      "budget": "low",
+      "duration": {
+        "minMinutes": 120,
+        "maxMinutes": 300
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dunhuang",
+        "url": "https://en.wikivoyage.org/wiki/Dunhuang",
+        "name": "Huyang Forest",
+        "text": "It consists of a small forest of rare poplares (Populus Divesifolia). Some are more than 600 years old. Can give an opportunity for a walk far from town. Not to be confused with the Huyang Forest in Jinta County.",
+        "address": "Group 3, Wudun Village, Mogao Town (莫高镇五墩村三组)",
+        "directions": "20 km from town and close to the airport and railway station, take the bus to the railway station and ask the driver to go to Huyang Lin (¥3)",
+        "hours": "09:00-18:00",
+        "price": "The entrance fee is ¥40"
+      }
+    },
+    {
+      "slug": "wv-dunhuang-playing-pipa-statue",
+      "source": "generated",
+      "title": {
+        "fr": "Playing Pipa Statue",
+        "en": "Playing Pipa Statue",
+        "zh": "反弹琵琶雕像"
+      },
+      "summary": {
+        "fr": "Site à voir à Dunhuang.",
+        "en": "The 5-m-high Playing Pipa Statue is the symbol of Dunhuang. It was modelled after a figure of a pipa player that features in a wall painting in Cave 112 of the Mogao Caves.",
+        "zh": "敦煌的景点。"
+      },
+      "citySlug": "dunhuang",
+      "district": {
+        "fr": "Dunhuang",
+        "en": "Dunhuang",
+        "zh": "敦煌"
+      },
+      "coordinates": {
+        "lat": 40.141315028698244,
+        "lng": 94.66369365274643
+      },
+      "category": "monument",
+      "subCategory": {
+        "fr": "Site à voir",
+        "en": "Sight",
+        "zh": "景点"
+      },
+      "difficulty": "easy",
+      "budget": "free",
+      "duration": {
+        "minMinutes": 60,
+        "maxMinutes": 120
+      },
+      "bestTime": [
+        "morning",
+        "afternoon"
+      ],
+      "recommendedSeasons": [
+        "printemps",
+        "automne"
+      ],
+      "crowd": "moderate",
+      "touristLevel": "mixed",
+      "localAuthenticity": 55,
+      "setting": "outdoor",
+      "weatherSensitivity": "moderate",
+      "familyFriendly": true,
+      "soloFriendly": true,
+      "nightActivity": false,
+      "rainCompatible": false,
+      "rating": 0,
+      "reviewCount": 0,
+      "editorialScore": 55,
+      "badges": [],
+      "voyage": {
+        "page": "Dunhuang",
+        "url": "https://en.wikivoyage.org/wiki/Dunhuang",
+        "name": "Playing Pipa Statue",
+        "text": "The 5-m-high Playing Pipa Statue is the symbol of Dunhuang. It was modelled after a figure of a pipa player that features in a wall painting in Cave 112 of the Mogao Caves.",
+        "address": "Intersection of Yangguan Middle Road and Shazhou North Road (阳关中路与沙洲北路交汇)",
+        "directions": "bus nos. 2, 3 and 4 all atop near the statue",
+        "price": "Free"
+      }
+    }
+  ]
+}

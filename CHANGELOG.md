@@ -5,6 +5,12 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.6.0] - 2027-11-03
+
+### Ajouté
+
+- Agenda : 94 événements de plus, et chaque ville en a désormais au moins quatre à elle. Parmi eux : foire du troisième mois, Raosanling et fête des torches à Dali, festival du film de Pingyao, concours de feux d'artifice et fête d'A-Ma à Macao, hommage à l'Empereur jaune à Xinzheng, fête de Sanduo à Lijiang, marathons de Wuhan, Qingdao et Lijiang, mouettes du lac Dian, grues du lac Poyang, vendanges du Ningxia. Les dates non encore annoncées sont signalées comme estimées.
+
 ## [2.5.0] - 2027-10-26
 
 ### Ajouté
@@ -437,7 +443,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.5.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.6.0...HEAD
+[2.6.0]: https://github.com/ramyozi/sinora/compare/v2.5.0...v2.6.0
 [2.5.0]: https://github.com/ramyozi/sinora/compare/v2.4.0...v2.5.0
 [2.4.0]: https://github.com/ramyozi/sinora/compare/v2.3.1...v2.4.0
 [2.3.1]: https://github.com/ramyozi/sinora/compare/v2.3.0...v2.3.1

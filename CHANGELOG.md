@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.6.0] - 2027-12-18
+
 ### Ajouté
 
 - Section « Une ville, un savoir-faire » : une carte des spécialités de 23 villes, du thé de Hangzhou à l'écriture dongba de Lijiang en passant par la danse du lion de Foshan et les pastéis de nata de Macao. Recherche, filtres par famille et filtre « De saison », avec ce qui est de saison en tête de liste. Chaque spécialité a sa fiche : le geste, les lieux où le voir, la saison et la prochaine date, une journée type, quelques mots en chinois et quoi rapporter. Les pages ville concernées y renvoient.
@@ -566,7 +568,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.5.2...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.6.0...HEAD
+[3.6.0]: https://github.com/ramyozi/sinora/compare/v3.5.2...v3.6.0
 [3.5.2]: https://github.com/ramyozi/sinora/compare/v3.5.1...v3.5.2
 [3.5.1]: https://github.com/ramyozi/sinora/compare/v3.5.0...v3.5.1
 [3.5.0]: https://github.com/ramyozi/sinora/compare/v3.4.0...v3.5.0

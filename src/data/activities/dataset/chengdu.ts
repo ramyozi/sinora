@@ -481,7 +481,7 @@ export const chengduActivities: Activity[] = [
     rating: 4.6,
     reviewCount: 720,
     badges: ["local-favorite", "hidden-gem", "free-entry"],
-    coverWikiTitle: "Wenshu Temple",
+    coverWikiTitle: "Wenshu Temple (Chengdu)",
     immersion: {
       whyGo: [
         {

@@ -120,7 +120,7 @@ export const eventsWave2: SinoraEvent[] = [
       eventPriority: "low",
       travelImpact: "detour",
       recommendedStayExtensionDays: 0,
-      wikiTitle: "Nansha District",
+      wikiTitle: "Nansha District, Guangzhou",
       niche: ["family", "photography"],
       isVerified: true,
       popularityScore: 50,

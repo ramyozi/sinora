@@ -17,7 +17,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:lighthouse": "lhci autorun --config=lighthouserc.json && lhci autorun --config=lighthouserc.mobile.json",
-    "data:estimated": "tsx --tsconfig tsconfig.json scripts/estimated-dates.mts"
+    "data:estimated": "tsx --tsconfig tsconfig.json scripts/estimated-dates.mts",
+    "data:wiki": "tsx --tsconfig tsconfig.json scripts/check-wiki-titles.mts"
   },
   "dependencies": {
     "clsx": "^2.1.1",

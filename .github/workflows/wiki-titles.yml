@@ -1,0 +1,30 @@
+name: Titres Wikipédia
+
+# Chaque titre Wikipédia des données doit mener à une page réelle (pas une
+# homonymie) : sinon la carte reste sans photo, sans erreur visible.
+on:
+  pull_request:
+    paths:
+      - "src/data/**"
+      - "scripts/check-wiki-titles.mts"
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  titles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm data:wiki

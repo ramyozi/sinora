@@ -90,8 +90,24 @@ describe("ownPhotosFirst", () => {
 });
 
 describe("familles shopping et barbecue", () => {
-  it("varie les photos de shopping", () => {
+  it("varie les photos de shopping et de barbecue", () => {
     expect(pools.shopping.length).toBeGreaterThanOrEqual(8);
+    expect(pools.barbecue.length).toBeGreaterThanOrEqual(8);
+  });
+
+  it("donne des photos différentes à deux barbecues voisins", () => {
+    const seen = new Set(
+      ["chuanr-a", "chuanr-b", "chuanr-c", "chuanr-d"].map(
+        (slug) =>
+          illustrationFor(
+            place({
+              slug,
+              osm: { id: `node/${slug}`, url: "", cuisine: "barbecue" },
+            }),
+          )!.page,
+      ),
+    );
+    expect(seen.size).toBeGreaterThan(1);
   });
 
   it("illustre un barbecue par un barbecue, pas par la cuisine chinoise", () => {

@@ -16,4 +16,8 @@ export const EVENT_SLUG_REDIRECTS: Record<string, string | null> = {
   "chengde-imperial-summer-fest": null,
   "guangzhou-dim-sum-week": null,
   "graduation-season": null,
+  // Rendez-vous permanents (marche hebdomadaire, spectacle quotidien) : ce
+  // ne sont pas des evenements dates.
+  "kashgar-sunday-bazaar": null,
+  "guilin-impression-liusanjie": null,
 };

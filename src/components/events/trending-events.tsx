@@ -1,4 +1,5 @@
 import { RemoteImage } from "@/components/ui/remote-image";
+import { onImageBadge } from "@/lib/badge";
 import Link from "next/link";
 import { Flame } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -98,7 +99,7 @@ export function TrendingEvents({
                   </div>
                 )}
                 <span
-                  className={`absolute top-1.5 left-1.5 rounded-full px-1.5 py-0.5 text-[10px] font-medium ${categoryColor[event.category]}`}
+                  className={`absolute top-1.5 left-1.5 rounded-full px-1.5 py-0.5 text-[10px] font-medium ${onImageBadge(categoryColor[event.category])}`}
                 >
                   {ev.categories[event.category]}
                 </span>

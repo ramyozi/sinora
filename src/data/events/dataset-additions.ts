@@ -2,7 +2,10 @@ import type { SinoraEvent } from "./types";
 
 // Helper compact : tous les events ajoutes en M4.1 PR2 partagent les memes defaults
 // (source community, lastUpdated du commit, non verifies sauf override).
-function ev(input: Omit<SinoraEvent, "source" | "lastUpdated" | "isVerified"> & Partial<Pick<SinoraEvent, "source" | "lastUpdated" | "isVerified">>): SinoraEvent {
+function ev(
+  input: Omit<SinoraEvent, "source" | "lastUpdated" | "isVerified"> &
+    Partial<Pick<SinoraEvent, "source" | "lastUpdated" | "isVerified">>,
+): SinoraEvent {
   return {
     source: input.source ?? "community",
     lastUpdated: input.lastUpdated ?? "2026-05-20",
@@ -18,7 +21,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== PEKIN =====
   ev({
     slug: "beijing-yuetan-temple-fair",
-    title: { fr: "Foire du Temple Yuetan", en: "Yuetan Temple Fair", zh: "月坛庙会" },
+    title: {
+      fr: "Foire du Temple Yuetan",
+      en: "Yuetan Temple Fair",
+      zh: "月坛庙会",
+    },
     summary: {
       fr: "Foire du Nouvel An dans le parc Yuetan : calligraphie, snacks, opéra de Pékin.",
       en: "Lunar New Year fair at Yuetan park: calligraphy, snacks, Peking opera.",
@@ -39,7 +46,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "beijing-international-music-festival",
-    title: { fr: "Festival international de musique de Pékin", en: "Beijing International Music Festival", zh: "北京国际音乐节" },
+    title: {
+      fr: "Festival international de musique de Pékin",
+      en: "Beijing International Music Festival",
+      zh: "北京国际音乐节",
+    },
     summary: {
       fr: "Classique, jazz et musique contemporaine au National Centre for the Performing Arts.",
       en: "Classical, jazz and contemporary at the National Centre for the Performing Arts.",
@@ -63,7 +74,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "beijing-marathon",
-    title: { fr: "Marathon de Pékin", en: "Beijing Marathon", zh: "北京马拉松" },
+    title: {
+      fr: "Marathon de Pékin",
+      en: "Beijing Marathon",
+      zh: "北京马拉松",
+    },
     summary: {
       fr: "Course de 42 km de Tiananmen au stade Olympique : 30 000 coureurs internationaux.",
       en: "42 km race from Tiananmen to the Olympic Park: 30,000 runners worldwide.",
@@ -86,7 +101,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "beijing-comicon",
-    title: { fr: "Beijing Anime Carnival", en: "Beijing Anime Carnival", zh: "北京动漫嘉年华" },
+    title: {
+      fr: "Beijing Anime Carnival",
+      en: "Beijing Anime Carnival",
+      zh: "北京动漫嘉年华",
+    },
     summary: {
       fr: "Cosplay, manga, jeux vidéo et éditeurs au Beijing Exhibition Center.",
       en: "Cosplay, manga, video games and publishers at the Beijing Exhibition Center.",
@@ -109,7 +128,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== SHANGHAI =====
   ev({
     slug: "shanghai-comicup",
-    title: { fr: "Comicup Shanghai", en: "Comicup Shanghai", zh: "上海 Comicup" },
+    title: {
+      fr: "Comicup Shanghai",
+      en: "Comicup Shanghai",
+      zh: "上海 Comicup",
+    },
     summary: {
       fr: "Plus grande convention anime/manga d'Asie : doujinshi, cosplay, IP japonaises et chinoises.",
       en: "Asia's biggest anime/manga convention: doujinshi, cosplay, Japanese and Chinese IPs.",
@@ -117,7 +140,11 @@ export const eventsAdditions: SinoraEvent[] = [
     },
     category: "tech",
     citySlug: "shanghai",
-    venue: { fr: "Shanghai New International Expo Center", en: "SNIEC", zh: "上海新国际博览中心" },
+    venue: {
+      fr: "Shanghai New International Expo Center",
+      en: "SNIEC",
+      zh: "上海新国际博览中心",
+    },
     crowd: "extreme",
     eventPriority: "high",
     travelImpact: "must-include",
@@ -132,7 +159,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-chinajoy",
-    title: { fr: "ChinaJoy (Shanghai)", en: "ChinaJoy", zh: "ChinaJoy 中国国际数码互动娱乐展览会" },
+    title: {
+      fr: "ChinaJoy (Shanghai)",
+      en: "ChinaJoy",
+      zh: "ChinaJoy 中国国际数码互动娱乐展览会",
+    },
     summary: {
       fr: "Salon mondial du jeu vidéo et de l'esport, conférences, eSports cup, stars du streaming.",
       en: "World-class gaming and esports expo: conferences, eSports cup, streamer stars.",
@@ -155,7 +186,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-jazz-festival",
-    title: { fr: "Shanghai JZ Festival", en: "Shanghai JZ Festival", zh: "上海爵士音乐节" },
+    title: {
+      fr: "Shanghai JZ Festival",
+      en: "Shanghai JZ Festival",
+      zh: "上海爵士音乐节",
+    },
     summary: {
       fr: "Festival jazz au Expo Park, têtes d'affiche internationales et scènes locales.",
       en: "Jazz festival in Expo Park: international headliners and local stages.",
@@ -176,7 +211,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-art021",
-    title: { fr: "ART021 Shanghai", en: "ART021 Shanghai", zh: "ART021 上海当代艺术博览会" },
+    title: {
+      fr: "ART021 Shanghai",
+      en: "ART021 Shanghai",
+      zh: "ART021 上海当代艺术博览会",
+    },
     summary: {
       fr: "Foire d'art contemporain phare, galeries d'Asie et collectionneurs internationaux.",
       en: "Flagship contemporary art fair, Asian galleries and global collectors.",
@@ -198,7 +237,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-marathon",
-    title: { fr: "Marathon de Shanghai", en: "Shanghai Marathon", zh: "上海马拉松" },
+    title: {
+      fr: "Marathon de Shanghai",
+      en: "Shanghai Marathon",
+      zh: "上海马拉松",
+    },
     summary: {
       fr: "Parcours longeant le Bund, ouvert aux internationaux, 38 000 coureurs.",
       en: "Bundside course open to international runners, 38,000 participants.",
@@ -221,7 +264,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "shanghai-mid-autumn-yuyuan",
-    title: { fr: "Lanternes de Yu Garden", en: "Yu Garden Lantern Festival", zh: "豫园灯会" },
+    title: {
+      fr: "Lanternes de Yu Garden",
+      en: "Yu Garden Lantern Festival",
+      zh: "豫园灯会",
+    },
     summary: {
       fr: "Vieille ville illuminée, lanternes géantes au-dessus des canaux. Spectacle nocturne emblématique.",
       en: "Old town lit up, giant lanterns above the canals. Iconic night show.",
@@ -244,7 +291,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== XI'AN =====
   ev({
     slug: "xian-lantern",
-    title: { fr: "Foire des Lanternes de Xi'an", en: "Xi'an Lantern Show", zh: "西安城墙灯会" },
+    title: {
+      fr: "Foire des Lanternes de Xi'an",
+      en: "Xi'an Lantern Show",
+      zh: "西安城墙灯会",
+    },
     summary: {
       fr: "Lanternes sur la muraille Ming, thème impérial Tang, accessible à vélo le long du rempart.",
       en: "Lanterns on the Ming wall, Tang imperial theme, bike along the rampart.",
@@ -267,7 +318,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== CHENGDU =====
   ev({
     slug: "chengdu-bilibili-world",
-    title: { fr: "Bilibili World (Chengdu)", en: "Bilibili World Chengdu", zh: "Bilibili World 成都" },
+    title: {
+      fr: "Bilibili World (Chengdu)",
+      en: "Bilibili World Chengdu",
+      zh: "Bilibili World 成都",
+    },
     summary: {
       fr: "Convention pop culture chinoise : creators, ACG, IP comme Mihoyo et NetEase.",
       en: "Chinese pop culture convention: creators, ACG, IP from Mihoyo and NetEase.",
@@ -288,7 +343,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "chengdu-hotpot-festival",
-    title: { fr: "Festival du Hotpot de Chengdu", en: "Chengdu Hotpot Festival", zh: "成都火锅节" },
+    title: {
+      fr: "Festival du Hotpot de Chengdu",
+      en: "Chengdu Hotpot Festival",
+      zh: "成都火锅节",
+    },
     summary: {
       fr: "100 restaurants en plein air, classements du piquant, démonstrations de coupes.",
       en: "100 open-air restaurants, spice rankings, knife-skill demos.",
@@ -335,7 +394,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "guangzhou-yueju-opera",
-    title: { fr: "Festival d'opéra cantonais (Yueju)", en: "Cantonese Opera Festival", zh: "粤剧艺术节" },
+    title: {
+      fr: "Festival d'opéra cantonais (Yueju)",
+      en: "Cantonese Opera Festival",
+      zh: "粤剧艺术节",
+    },
     summary: {
       fr: "Performances au théâtre Sun Yat-sen, programmes pédagogiques, costumes élaborés.",
       en: "Performances at Sun Yat-sen Memorial Hall, education programs, elaborate costumes.",
@@ -358,7 +421,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== HARBIN =====
   ev({
     slug: "harbin-summer-music-concerts",
-    title: { fr: "Concerts de l'été de Harbin", en: "Harbin Summer Music Concert", zh: "哈尔滨之夏音乐会" },
+    title: {
+      fr: "Concerts de l'été de Harbin",
+      en: "Harbin Summer Music Concert",
+      zh: "哈尔滨之夏音乐会",
+    },
     summary: {
       fr: "Héritage musical russe et chinois, concerts en plein air pendant 2 semaines.",
       en: "Russian and Chinese musical heritage, two weeks of open-air concerts.",
@@ -381,7 +448,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== HANGZHOU =====
   ev({
     slug: "hangzhou-tea-festival",
-    title: { fr: "Festival du Thé Longjing", en: "Longjing Tea Festival", zh: "西湖龙井茶文化节" },
+    title: {
+      fr: "Festival du Thé Longjing",
+      en: "Longjing Tea Festival",
+      zh: "西湖龙井茶文化节",
+    },
     summary: {
       fr: "Récolte du Longjing pré-Qingming, dégustations sur les collines de Meijiawu.",
       en: "Pre-Qingming Longjing harvest, tastings on Meijiawu hills.",
@@ -402,7 +473,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "hangzhou-osmanthus",
-    title: { fr: "Festival de l'Osmanthus", en: "Osmanthus Festival", zh: "桂花节" },
+    title: {
+      fr: "Festival de l'Osmanthus",
+      en: "Osmanthus Festival",
+      zh: "桂花节",
+    },
     summary: {
       fr: "Le West Lake embaume, gâteaux de lune au osmanthus et croisières parfumées.",
       en: "West Lake scented with osmanthus, osmanthus mooncakes and fragrant cruises.",
@@ -425,7 +500,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== KUNMING / YUNNAN =====
   ev({
     slug: "dali-three-pagodas",
-    title: { fr: "Fête des Trois Pagodes (Bai)", en: "Three Pagodas Bai Festival", zh: "大理三月街民族节" },
+    title: {
+      fr: "Fête des Trois Pagodes (Bai)",
+      en: "Three Pagodas Bai Festival",
+      zh: "大理三月街民族节",
+    },
     summary: {
       fr: "Foire millénaire de la minorité Bai, chants, processions et danses traditionnelles.",
       en: "Millennial Bai minority fair, songs, processions and traditional dances.",
@@ -446,7 +525,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "yunnan-torch-festival",
-    title: { fr: "Festival des Torches (Yi)", en: "Yi Torch Festival", zh: "彝族火把节" },
+    title: {
+      fr: "Festival des Torches (Yi)",
+      en: "Yi Torch Festival",
+      zh: "彝族火把节",
+    },
     summary: {
       fr: "Communautés Yi du Yunnan : torches gigantesques, courses de chevaux et chants de feu.",
       en: "Yunnan Yi communities: giant torches, horse races and fire chants.",
@@ -470,7 +553,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "lijiang-mosuo-water-festival",
-    title: { fr: "Festival de l'eau Mosuo (Lijiang)", en: "Mosuo Water Splashing Festival", zh: "摩梭泼水节" },
+    title: {
+      fr: "Festival de l'eau Mosuo (Lijiang)",
+      en: "Mosuo Water Splashing Festival",
+      zh: "摩梭泼水节",
+    },
     summary: {
       fr: "Rituel d'aspersion au bord du lac Lugu, costumes traditionnels Mosuo.",
       en: "Splashing ritual on Lugu Lake, traditional Mosuo costumes.",
@@ -491,33 +578,15 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
 
   // ===== GUILIN =====
-  ev({
-    slug: "guilin-impression-liusanjie",
-    title: { fr: "Spectacle Impression Liu Sanjie", en: "Impression Liu Sanjie", zh: "印象·刘三姐" },
-    summary: {
-      fr: "Opéra fluvial dirigé par Zhang Yimou, 600 performers, scène aquatique de Yangshuo.",
-      en: "River opera directed by Zhang Yimou, 600 performers, Yangshuo water stage.",
-      zh: "张艺谋执导大型实景演出,600 演员,阳朔水上舞台。",
-    },
-    category: "art",
-    citySlug: "yangshuo",
-    crowd: "dense",
-    eventPriority: "high",
-    travelImpact: "detour",
-    recommendedStayExtensionDays: 1,
-    occurrences: [
-      { start: "2026-04-01", end: "2026-11-30" },
-      { start: "2027-04-01", end: "2027-11-30", estimated: true },
-    ],
-    niche: ["art", "photography"],
-    isVerified: true,
-    popularityScore: 88,
-  }),
 
   // ===== SUZHOU =====
   ev({
     slug: "suzhou-silk-festival",
-    title: { fr: "Festival de la Soie de Suzhou", en: "Suzhou Silk Festival", zh: "苏州丝绸节" },
+    title: {
+      fr: "Festival de la Soie de Suzhou",
+      en: "Suzhou Silk Festival",
+      zh: "苏州丝绸节",
+    },
     summary: {
       fr: "Défilés Qipao, ateliers de tissage, marché de soie historique à Pingjiang Road.",
       en: "Qipao parades, weaving workshops, historic silk market on Pingjiang Road.",
@@ -540,7 +609,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== XIAMEN =====
   ev({
     slug: "xiamen-marathon",
-    title: { fr: "Marathon de Xiamen", en: "Xiamen Marathon", zh: "厦门国际马拉松" },
+    title: {
+      fr: "Marathon de Xiamen",
+      en: "Xiamen Marathon",
+      zh: "厦门国际马拉松",
+    },
     summary: {
       fr: "Parcours longeant l'océan, certifié IAAF Gold Label, 35 000 coureurs internationaux.",
       en: "Ocean-side course, IAAF Gold Label, 35,000 international runners.",
@@ -564,7 +637,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== QINGDAO =====
   ev({
     slug: "qingdao-international-sailing-week",
-    title: { fr: "Semaine internationale de la voile", en: "International Sailing Week", zh: "青岛国际帆船周" },
+    title: {
+      fr: "Semaine internationale de la voile",
+      en: "International Sailing Week",
+      zh: "青岛国际帆船周",
+    },
     summary: {
       fr: "Héritage olympique 2008 : régates, démonstrations VR voile, plages animées.",
       en: "Olympic 2008 heritage: regattas, sailing VR demos, lively beaches.",
@@ -587,7 +664,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== NANJING =====
   ev({
     slug: "nanjing-plum-blossom",
-    title: { fr: "Festival des Pruniers en fleurs", en: "Plum Blossom Festival", zh: "南京国际梅花节" },
+    title: {
+      fr: "Festival des Pruniers en fleurs",
+      en: "Plum Blossom Festival",
+      zh: "南京国际梅花节",
+    },
     summary: {
       fr: "Mont Zijin couvert de pruniers en fleurs, observations Tang, cuisine de Nankin.",
       en: "Zijin Mountain covered in plum blossoms, Tang viewing, Nanjing cuisine.",
@@ -610,7 +691,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== WUHAN =====
   ev({
     slug: "wuhan-cherry-blossom",
-    title: { fr: "Floraison des cerisiers de l'Université de Wuhan", en: "Wuhan University Cherry Blossom", zh: "武汉大学樱花季" },
+    title: {
+      fr: "Floraison des cerisiers de l'Université de Wuhan",
+      en: "Wuhan University Cherry Blossom",
+      zh: "武汉大学樱花季",
+    },
     summary: {
       fr: "Allée des cerisiers du campus historique, sakura emblématique de la jeunesse chinoise.",
       en: "Historic campus cherry blossom avenue, an emblem of Chinese youth.",
@@ -634,7 +719,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== FENGHUANG =====
   ev({
     slug: "fenghuang-miao-new-year",
-    title: { fr: "Nouvel An Miao à Fenghuang", en: "Miao New Year (Fenghuang)", zh: "凤凰苗年" },
+    title: {
+      fr: "Nouvel An Miao à Fenghuang",
+      en: "Miao New Year (Fenghuang)",
+      zh: "凤凰苗年",
+    },
     summary: {
       fr: "Rituels Miao au bord de la Tuojiang, costumes argentés, danses ancestrales.",
       en: "Miao rituals along the Tuojiang, silver costumes, ancestral dances.",
@@ -657,7 +746,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== DUNHUANG / SILK ROAD =====
   ev({
     slug: "dunhuang-cultural-expo",
-    title: { fr: "Expo culturelle de la route de la soie", en: "Silk Road Cultural Expo", zh: "丝绸之路国际文化博览会" },
+    title: {
+      fr: "Expo culturelle de la route de la soie",
+      en: "Silk Road Cultural Expo",
+      zh: "丝绸之路国际文化博览会",
+    },
     summary: {
       fr: "Reconstruction des caravanes Tang, projections au Mogao Grottoes, marché silkroad.",
       en: "Tang caravan reconstruction, Mogao Grottoes mappings, silk road market.",
@@ -680,7 +773,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== KASHGAR =====
   ev({
     slug: "kashgar-id-al-fitr",
-    title: { fr: "Eid al-Fitr à Kashgar", en: "Eid al-Fitr in Kashgar", zh: "喀什开斋节" },
+    title: {
+      fr: "Eid al-Fitr à Kashgar",
+      en: "Eid al-Fitr in Kashgar",
+      zh: "喀什开斋节",
+    },
     summary: {
       fr: "Fin du Ramadan, danses devant la grande mosquée Id Kah, repas communautaires.",
       en: "End of Ramadan, dances in front of Id Kah Mosque, community meals.",
@@ -699,32 +796,15 @@ export const eventsAdditions: SinoraEvent[] = [
     niche: ["spiritual"],
     popularityScore: 85,
   }),
-  ev({
-    slug: "kashgar-sunday-bazaar",
-    title: { fr: "Bazar du dimanche de Kashgar", en: "Kashgar Sunday Bazaar", zh: "喀什大巴扎" },
-    summary: {
-      fr: "Animation hebdomadaire centenaire : tapis, fruits, animaux, ateliers d'artisans.",
-      en: "Century-old weekly hub: carpets, fruit, livestock, artisan workshops.",
-      zh: "百年集市:地毯、水果、牲畜与手工艺工坊。",
-    },
-    category: "food",
-    citySlug: "kachgar",
-    crowd: "dense",
-    eventPriority: "medium",
-    travelImpact: "none",
-    recommendedStayExtensionDays: 1,
-    occurrences: [
-      { start: "2026-01-04", end: "2026-12-27" },
-      { start: "2027-01-03", end: "2027-12-26", estimated: true },
-    ],
-    niche: ["food-hunter", "photography"],
-    popularityScore: 70,
-  }),
 
   // ===== URUMQI =====
   ev({
     slug: "urumqi-grape-festival",
-    title: { fr: "Festival du Raisin de Turpan (depuis Urumqi)", en: "Turpan Grape Festival", zh: "吐鲁番葡萄节" },
+    title: {
+      fr: "Festival du Raisin de Turpan (depuis Urumqi)",
+      en: "Turpan Grape Festival",
+      zh: "吐鲁番葡萄节",
+    },
     summary: {
       fr: "Récolte du raisin uyghour, vins désertiques, depuis Urumqi en 3h de route.",
       en: "Uyghur grape harvest, desert wines, 3h drive from Urumqi.",
@@ -772,7 +852,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== QUINGDAO / DALIAN =====
   ev({
     slug: "dalian-international-marathon",
-    title: { fr: "Marathon de Dalian", en: "Dalian Marathon", zh: "大连马拉松" },
+    title: {
+      fr: "Marathon de Dalian",
+      en: "Dalian Marathon",
+      zh: "大连马拉松",
+    },
     summary: {
       fr: "Course en bord de mer, brises fraîches, public dense au Xinghai Square.",
       en: "Coastal race, fresh breeze, dense crowd at Xinghai Square.",
@@ -793,7 +877,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "dalian-beach-culture-festival",
-    title: { fr: "Festival international de la culture de plage de Dalian", en: "Dalian International Beach Culture Festival", zh: "大连国际沙滩文化节" },
+    title: {
+      fr: "Festival international de la culture de plage de Dalian",
+      en: "Dalian International Beach Culture Festival",
+      zh: "大连国际沙滩文化节",
+    },
     summary: {
       fr: "Concerts, musique électronique et animations de plage pendant tout l'été à Jinshitan, au nord-est de Dalian.",
       en: "Concerts, electronic music and beach events all summer long at Jinshitan, north-east of Dalian.",
@@ -818,7 +906,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== ZHENGZHOU / SHAOLIN =====
   ev({
     slug: "shaolin-summer-camp",
-    title: { fr: "Camp d'été Shaolin", en: "Shaolin Summer Camp", zh: "少林夏令营" },
+    title: {
+      fr: "Camp d'été Shaolin",
+      en: "Shaolin Summer Camp",
+      zh: "少林夏令营",
+    },
     summary: {
       fr: "Une semaine d'immersion Shaolin : méditation matinale, kung fu, végétarien strict.",
       en: "Week-long Shaolin immersion: dawn meditation, kung fu, strict vegetarian.",
@@ -841,7 +933,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== HUANGSHAN =====
   ev({
     slug: "huangshan-tourism-festival",
-    title: { fr: "Festival international du tourisme de Huangshan", en: "Huangshan International Tourism Festival", zh: "黄山国际旅游节" },
+    title: {
+      fr: "Festival international du tourisme de Huangshan",
+      en: "Huangshan International Tourism Festival",
+      zh: "黄山国际旅游节",
+    },
     summary: {
       fr: "D'octobre à décembre : expositions de photographie et de calligraphie, spectacles populaires, villages Hui et monts Huangshan en automne.",
       en: "October to December: photography and calligraphy shows, folk performances, Huizhou villages and Mount Huangshan in autumn.",
@@ -866,7 +962,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== PINGYAO =====
   ev({
     slug: "pingyao-photo-festival",
-    title: { fr: "Festival international de la photo de Pingyao", en: "Pingyao International Photo Festival", zh: "平遥国际摄影大展" },
+    title: {
+      fr: "Festival international de la photo de Pingyao",
+      en: "Pingyao International Photo Festival",
+      zh: "平遥国际摄影大展",
+    },
     summary: {
       fr: "Murs Ming convertis en galeries, expositions photographes mondiaux.",
       en: "Ming walls turned into galleries, world photographers on show.",
@@ -890,7 +990,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== JINAN =====
   ev({
     slug: "jinan-springs-festival",
-    title: { fr: "Festival international des sources de Jinan", en: "Jinan International Spring Water Festival", zh: "中国（济南）国际泉水节" },
+    title: {
+      fr: "Festival international des sources de Jinan",
+      en: "Jinan International Spring Water Festival",
+      zh: "中国（济南）国际泉水节",
+    },
     summary: {
       fr: "Cérémonie d'hommage aux sources au parc de Baotu, défilés, concerts et lanternes flottantes autour des 72 sources de la ville.",
       en: "Spring worship ceremony at Baotu Spring Park, parades, concerts and floating lanterns around the city's 72 springs.",
@@ -914,7 +1018,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== MACAO =====
   ev({
     slug: "macao-grand-prix",
-    title: { fr: "Macao Grand Prix", en: "Macau Grand Prix", zh: "澳门格兰披治大赛车" },
+    title: {
+      fr: "Macao Grand Prix",
+      en: "Macau Grand Prix",
+      zh: "澳门格兰披治大赛车",
+    },
     summary: {
       fr: "Course mythique sur le circuit urbain de Guia, F3, motos et tourisme.",
       en: "Iconic race on the Guia street circuit: F3, bikes and touring cars.",
@@ -939,7 +1047,11 @@ export const eventsAdditions: SinoraEvent[] = [
   // ===== HONG KONG =====
   ev({
     slug: "hk-art-basel",
-    title: { fr: "Art Basel Hong Kong", en: "Art Basel Hong Kong", zh: "巴塞尔艺术展香港" },
+    title: {
+      fr: "Art Basel Hong Kong",
+      en: "Art Basel Hong Kong",
+      zh: "巴塞尔艺术展香港",
+    },
     summary: {
       fr: "Plus grande foire d'art d'Asie au Convention Center, programmation galeries internationales.",
       en: "Asia's biggest art fair at the Convention Center, international gallery program.",
@@ -962,7 +1074,11 @@ export const eventsAdditions: SinoraEvent[] = [
   }),
   ev({
     slug: "hk-clockenflap",
-    title: { fr: "Clockenflap (HK)", en: "Clockenflap", zh: "Clockenflap 音乐节" },
+    title: {
+      fr: "Clockenflap (HK)",
+      en: "Clockenflap",
+      zh: "Clockenflap 音乐节",
+    },
     summary: {
       fr: "Festival musique et arts en plein air au Central Harbourfront, lineup international.",
       en: "Open-air music and arts festival at Central Harbourfront, global lineup.",

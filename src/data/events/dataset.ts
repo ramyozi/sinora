@@ -98,7 +98,7 @@ export const events: SinoraEvent[] = [
   {
     slug: "spring-festival",
     title: {
-      fr: "Nouvel An lunaire (Spring Festival)",
+      fr: "Nouvel An chinois (fête du Printemps)",
       en: "Spring Festival (Lunar New Year)",
       zh: "春节",
     },

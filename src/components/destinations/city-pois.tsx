@@ -1,4 +1,5 @@
 import { RemoteImage } from "@/components/ui/remote-image";
+import { onImageBadge } from "@/lib/badge";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { CityPOI, POICategory } from "@/data/cities";
@@ -54,7 +55,7 @@ export function CityPOIs({ pois, images, locale, dict }: Props) {
                   />
                 )}
                 <span
-                  className={`absolute top-3 right-3 rounded-full px-2.5 py-1 text-xs font-medium ${categoryColor[poi.category]}`}
+                  className={`absolute top-3 right-3 rounded-full px-2.5 py-1 text-xs font-medium ${onImageBadge(categoryColor[poi.category])}`}
                 >
                   {pi.categories[poi.category]}
                 </span>

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { SinoraEvent } from "./types";
 import {
+  ONGOING_GROUP,
   applyRelaxation,
   emptyEventFilters,
   filterRelaxations,
@@ -256,5 +257,21 @@ describe("filterRelaxations", () => {
       from: "2027-11-01",
       to: "2028-01-31",
     });
+  });
+});
+
+describe("groupByMonth avec la date du jour", () => {
+  it("place les evenements deja commences en tete", () => {
+    const entries = [
+      { occurrence: { start: "2026-01-04", end: "2027-12-27" } },
+      { occurrence: { start: "2027-01-03", end: "2027-01-03" } },
+      { occurrence: { start: "2027-02-04", end: "2027-02-28" } },
+    ];
+    const groups = groupByMonth(entries, "2027-01-02");
+    expect(groups.map((g) => g.month)).toEqual([
+      ONGOING_GROUP,
+      "2027-01",
+      "2027-02",
+    ]);
   });
 });

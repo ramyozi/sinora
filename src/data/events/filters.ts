@@ -170,11 +170,25 @@ export function sortEntries<E extends SinoraEvent>(
 }
 
 /** Regroupe par mois de debut (yyyy-mm), dans l'ordre d'arrivee. */
+export const ONGOING_GROUP = "ongoing";
+
+/**
+ * Regroupe des entrees triees par date de debut. Avec `today`, celles deja
+ * commencees forment un groupe `ONGOING_GROUP` en tete, au lieu d'apparaitre
+ * sous le mois (parfois lointain) de leur debut.
+ */
 export function groupByMonth<T extends { occurrence: EventOccurrence }>(
   entries: T[],
+  today?: string,
 ): { month: string; entries: T[] }[] {
   const groups: { month: string; entries: T[] }[] = [];
+  const ongoing = today
+    ? entries.filter((e) => e.occurrence.start < today)
+    : [];
+  if (ongoing.length > 0)
+    groups.push({ month: ONGOING_GROUP, entries: ongoing });
   for (const entry of entries) {
+    if (today && entry.occurrence.start < today) continue;
     const month = entry.occurrence.start.slice(0, 7);
     const last = groups[groups.length - 1];
     if (last && last.month === month) last.entries.push(entry);

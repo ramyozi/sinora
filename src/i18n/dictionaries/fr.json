@@ -180,7 +180,7 @@
       "datesLabel": "Dates",
       "impactLabel": "Itinéraire",
       "stayExtension": "Allonger le séjour",
-      "stayExtensionValue": "+{n} jour(s) conseillé(s)",
+      "stayExtensionValue": "+{n} jours conseillés",
       "links": "Liens utiles",
       "addToTrip": "Ajouter à mon itinéraire",
       "optimizeAround": "Optimiser autour",
@@ -188,7 +188,11 @@
       "shareCopied": "Lien copié",
       "similar": "Événements à découvrir",
       "ongoing": "En cours",
-      "openInMaps": "Voir dans Google Maps"
+      "openInMaps": "Voir dans Google Maps",
+      "stayExtensionOne": "+1 jour conseillé",
+      "durationLabel": "Durée",
+      "durationOne": "1 jour",
+      "durationMany": "{n} jours"
     },
     "filters": {
       "dates": "Dates",
@@ -210,6 +214,7 @@
       },
       "results": "{n} événements",
       "resultsOne": "1 événement",
+      "ongoingGroup": "En cours",
       "reset": "Réinitialiser",
       "remove": "Retirer {label}",
       "suggest": {

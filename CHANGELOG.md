@@ -12,12 +12,15 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Modifié
 
 - Accueil réécrit pour décrire ce que fait réellement l'application : programme jour par jour, calendrier des événements, activités, pages villes, préparation, export agenda. Les aperçus affichent le prochain temps fort, les événements du mois et des chiffres calculés depuis les données ; les thèmes mènent aux activités correspondantes ; les destinations ont leur photo.
+- Cartes d'événements allégées : un seul badge (dates estimées) et une seule action, toute la carte mène à la fiche, catégorie lisible sur la photo. Les événements déjà commencés sont regroupés sous « En cours » en tête du calendrier.
+- Fiche événement : en-tête lisible sur mobile (titre et dates sur plusieurs lignes), durée affichée quand aucun jour supplémentaire n'est conseillé, pluriels corrects.
 - Pied de page sans liens « Bientôt » : accès au carnet, aux guides de préparation, au signalement d'un problème et aux nouveautés, avec le numéro de version.
 
 - Accessibilité : rouge d'accent, vert et badges colorés ajustés pour atteindre le contraste WCAG AA en clair comme en sombre (plus de mille éléments en dessous auparavant). Ordre des titres corrigé, cartes interactives annoncées comme zones. Un contrôle axe sur les pages principales, dans les deux thèmes, bloque désormais toute régression en CI.
 
 ### Corrigé
 
+- Le bazar du dimanche de Kashgar et le spectacle Impression Liu Sanjie, rendez-vous permanents saisis comme des événements d'un an, n'apparaissent plus dans tous les voyages. Leurs anciennes adresses redirigent vers le calendrier.
 - Photos : les vignettes Wikimedia remplacent les fichiers originaux (plusieurs Mo chacun). Plus aucune image cassée sur les pages Événements, Activités et villes, et le poids des images est divisé par dix (52 Mo à 4,8 Mo sur le calendrier). Une image qui ne charge pas laisse place au fond de la carte au lieu de son texte alternatif.
 
 ## [0.4.0] - 2027-01-27

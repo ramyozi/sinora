@@ -16,6 +16,7 @@ import type { City } from "@/data/cities";
 import type { EventCategory, EventCrowd, SinoraEvent } from "@/data/events";
 import {
   EVENT_SORTS,
+  ONGOING_GROUP,
   applyRelaxation,
   filterEntries,
   filterRelaxations,
@@ -116,7 +117,7 @@ export function EventsExplorer({
   );
   const groups =
     state.sort === "date"
-      ? groupByMonth(results)
+      ? groupByMonth(results, today)
       : [{ month: "", entries: results }];
 
   // Quand rien ne correspond : pistes d'assouplissement avec leur nombre de
@@ -515,10 +516,12 @@ export function EventsExplorer({
             <section key={group.month || "all"} className="space-y-4">
               {group.month && (
                 <h2 className="text-foreground text-lg font-semibold first-letter:uppercase">
-                  {formatIsoDate(`${group.month}-01`, locale, {
-                    month: "long",
-                    year: "numeric",
-                  })}
+                  {group.month === ONGOING_GROUP
+                    ? f.ongoingGroup
+                    : formatIsoDate(`${group.month}-01`, locale, {
+                        month: "long",
+                        year: "numeric",
+                      })}
                 </h2>
               )}
               <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

@@ -1,14 +1,12 @@
 import { RemoteImage } from "@/components/ui/remote-image";
+import { onImageBadge } from "@/lib/badge";
 import Link from "next/link";
 import {
-  BadgeCheck,
   CalendarClock,
   CalendarRange,
   MapPin,
-  RefreshCw,
   Sparkles,
   Users,
-  UsersRound,
 } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -21,6 +19,7 @@ import type {
 } from "@/data/events";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { localizedPath } from "@/lib/navigation";
+import { formatDateRange } from "@/lib/format";
 
 const categoryColor: Record<EventCategory, string> = {
   festival: "bg-accent/15 text-accent",
@@ -54,22 +53,6 @@ interface Props {
   status?: { label: string; ongoing: boolean } | null;
 }
 
-function formatRange(start: string, end: string, locale: Locale): string {
-  const tag = locale === "zh" ? "zh-CN" : locale === "en" ? "en-GB" : "fr-FR";
-  const s = new Date(`${start}T00:00:00Z`).toLocaleDateString(tag, {
-    day: "2-digit",
-    month: "short",
-    timeZone: "UTC",
-  });
-  if (start === end) return s;
-  const e = new Date(`${end}T00:00:00Z`).toLocaleDateString(tag, {
-    day: "2-digit",
-    month: "short",
-    timeZone: "UTC",
-  });
-  return `${s} - ${e}`;
-}
-
 // Carte evenement : photo Wikipedia, infos cles, deux CTAs vers le planner.
 export function EventCard({
   event,
@@ -88,15 +71,11 @@ export function EventCard({
     eventSlug: event.slug,
   });
   const plannerHref = `${localizedPath("/route-planner", locale)}?${params.toString()}`;
-  const optimizeHref = `${plannerHref}&optimizeAround=1`;
   const detailHref = localizedPath(`/events/${event.slug}`, locale);
 
   return (
-    <article className="group rounded-card border-border bg-surface hover:border-accent/40 overflow-hidden border transition-colors">
-      <Link
-        href={detailHref}
-        className="bg-surface-muted relative block aspect-[16/9]"
-      >
+    <article className="group rounded-card border-border bg-surface hover:border-accent/40 relative flex flex-col overflow-hidden border transition-colors">
+      <div className="bg-surface-muted relative aspect-[16/9]">
         {image ? (
           <RemoteImage
             src={image.url}
@@ -111,7 +90,7 @@ export function EventCard({
           </div>
         )}
         <span
-          className={`absolute top-3 left-3 rounded-full px-2.5 py-1 text-xs font-medium ${categoryColor[event.category]}`}
+          className={`absolute top-3 left-3 rounded-full px-2.5 py-1 text-xs font-medium ${onImageBadge(categoryColor[event.category])}`}
         >
           {ev.categories[event.category]}
         </span>
@@ -122,13 +101,13 @@ export function EventCard({
           <Users className="size-3" />
           {crowdLabel[event.crowd]}
         </span>
-      </Link>
+      </div>
 
-      <div className="p-5">
+      <div className="flex flex-1 flex-col p-5">
         <h3 className="text-foreground text-base font-semibold">
           <Link
             href={detailHref}
-            className="hover:text-accent transition-colors"
+            className="group-hover:text-accent transition-colors after:absolute after:inset-0 after:content-['']"
           >
             {event.title[locale]}
           </Link>
@@ -147,7 +126,7 @@ export function EventCard({
           )}
           <span className="inline-flex items-center gap-1">
             <CalendarRange className="size-3.5" />
-            {formatRange(occurrence.start, occurrence.end, locale)}
+            {formatDateRange(occurrence.start, occurrence.end, locale)}
           </span>
           {city && (
             <span className="inline-flex items-center gap-1">
@@ -157,45 +136,16 @@ export function EventCard({
           )}
         </div>
 
-        <div className="mt-3 flex flex-wrap gap-1.5">
-          {event.isVerified && (
-            <span
-              className="bg-jade/15 text-jade inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium"
-              title={ev.badges.verifiedHint}
-            >
-              <BadgeCheck className="size-3" />
-              {ev.badges.verified}
-            </span>
-          )}
-          {occurrence.estimated && (
-            <span
-              className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-xs font-medium text-amber-800 dark:text-amber-400"
-              title={ev.badges.estimatedHint}
-            >
-              <CalendarClock className="size-3" />
-              {ev.badges.estimated}
-            </span>
-          )}
-          {event.source === "community" && (
-            <span
-              className="inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2 py-0.5 text-xs font-medium text-sky-700 dark:text-sky-400"
-              title={ev.badges.communityHint}
-            >
-              <UsersRound className="size-3" />
-              {ev.badges.community}
-            </span>
-          )}
-          {event.lastUpdated && (
-            <span
-              className="bg-surface-muted text-muted inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs"
-              title={`${ev.badges.updatedHint} ${event.lastUpdated}`}
-            >
-              <RefreshCw className="size-3" />
-              {ev.badges.updated}
-            </span>
-          )}
-        </div>
-        <p className="text-muted mt-3 line-clamp-3 text-sm">
+        {occurrence.estimated && (
+          <span
+            className="mt-3 inline-flex items-center gap-1 self-start rounded-full bg-amber-500/15 px-2 py-0.5 text-xs font-medium text-amber-800 dark:text-amber-400"
+            title={ev.badges.estimatedHint}
+          >
+            <CalendarClock className="size-3" />
+            {ev.badges.estimated}
+          </span>
+        )}
+        <p className="text-muted mt-3 line-clamp-2 text-sm">
           {event.summary[locale]}
         </p>
         {event.venue && (
@@ -204,21 +154,13 @@ export function EventCard({
           </p>
         )}
 
-        <div className="mt-5 flex flex-wrap gap-2">
-          <Link
-            href={plannerHref}
-            className="bg-accent text-accent-foreground hover:bg-accent-hover inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium transition-colors"
-          >
-            <Sparkles className="size-3.5" />
-            {ev.addToTrip}
-          </Link>
-          <Link
-            href={optimizeHref}
-            className="border-border bg-surface text-foreground hover:border-accent/40 inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors"
-          >
-            {ev.optimizeAround}
-          </Link>
-        </div>
+        <Link
+          href={plannerHref}
+          className="text-accent relative z-10 mt-4 inline-flex items-center gap-1.5 text-sm font-medium hover:underline"
+        >
+          <Sparkles className="size-4" />
+          {ev.addToTrip}
+        </Link>
       </div>
     </article>
   );

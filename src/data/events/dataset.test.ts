@@ -85,4 +85,15 @@ describe("catalogue d'evenements", () => {
     }
     expect(empty).toEqual([]);
   });
+
+  it("ne contient que des evenements dates, pas de rendez-vous permanents", () => {
+    const tooLong = events.flatMap((e) =>
+      e.occurrences
+        .filter(
+          (o) => Date.parse(o.end) - Date.parse(o.start) > 90 * 86_400_000,
+        )
+        .map((o) => `${e.slug} ${o.start}`),
+    );
+    expect(tooLong).toEqual([]);
+  });
 });

@@ -1,4 +1,5 @@
 import { RemoteImage } from "@/components/ui/remote-image";
+import { onImageBadge } from "@/lib/badge";
 import Link from "next/link";
 import {
   ArrowLeft,
@@ -115,6 +116,10 @@ export function EventDetail({
 
   const today = new Date().toISOString().slice(0, 10);
   const ongoing = occurrence.start <= today && occurrence.end >= today;
+  const occurrenceDays =
+    Math.round(
+      (Date.parse(occurrence.end) - Date.parse(occurrence.start)) / 86_400_000,
+    ) + 1;
 
   return (
     <div className="space-y-8">
@@ -128,7 +133,7 @@ export function EventDetail({
 
       {/* Hero. */}
       <header className="rounded-card bg-surface-muted relative overflow-hidden">
-        <div className="relative aspect-[21/9] min-h-[240px]">
+        <div className="relative aspect-[4/3] sm:aspect-[21/9] sm:min-h-[240px]">
           {cover ? (
             <RemoteImage
               src={cover.largeUrl ?? cover.url}
@@ -151,7 +156,7 @@ export function EventDetail({
           <div className="absolute inset-x-0 bottom-0 p-5 sm:p-7">
             <div className="flex flex-wrap items-center gap-2">
               <span
-                className={`rounded-full px-2.5 py-1 text-xs font-semibold ${categoryColor[event.category]}`}
+                className={`rounded-full px-2.5 py-1 text-xs font-semibold ${onImageBadge(categoryColor[event.category])}`}
               >
                 {ev.categories[event.category]}
               </span>
@@ -170,14 +175,14 @@ export function EventDetail({
             <h1 className="mt-2 text-2xl font-semibold tracking-tight text-balance text-white sm:text-4xl">
               {event.title[locale]}
             </h1>
-            <div className="mt-1.5 flex flex-wrap items-center gap-3 text-sm text-white/85">
-              <span className="inline-flex items-center gap-1">
-                <MapPin className="size-4" />
+            <div className="mt-1.5 flex flex-wrap items-start gap-x-3 gap-y-1 text-sm text-white/85">
+              <span className="flex min-w-0 items-start gap-1">
+                <MapPin className="mt-0.5 size-4 shrink-0" />
                 {city ? city.name[locale] : event.citySlug}
                 {event.venue ? ` · ${event.venue[locale]}` : ""}
               </span>
-              <span className="inline-flex items-center gap-1">
-                <CalendarRange className="size-4" />
+              <span className="flex items-start gap-1">
+                <CalendarRange className="mt-0.5 size-4 shrink-0" />
                 {formatRange(occurrence.start, occurrence.end, locale)}
               </span>
             </div>
@@ -222,14 +227,30 @@ export function EventDetail({
           label={d.categoryLabel}
           value={ev.categories[event.category]}
         />
-        <Fact
-          icon={Compass}
-          label={d.stayExtension}
-          value={d.stayExtensionValue.replace(
-            "{n}",
-            String(event.recommendedStayExtensionDays),
-          )}
-        />
+        {event.recommendedStayExtensionDays > 0 ? (
+          <Fact
+            icon={Compass}
+            label={d.stayExtension}
+            value={
+              event.recommendedStayExtensionDays === 1
+                ? d.stayExtensionOne
+                : d.stayExtensionValue.replace(
+                    "{n}",
+                    String(event.recommendedStayExtensionDays),
+                  )
+            }
+          />
+        ) : (
+          <Fact
+            icon={Compass}
+            label={d.durationLabel}
+            value={
+              occurrenceDays === 1
+                ? d.durationOne
+                : d.durationMany.replace("{n}", String(occurrenceDays))
+            }
+          />
+        )}
       </section>
 
       {/* A propos. */}

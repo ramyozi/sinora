@@ -28,6 +28,12 @@ import {
   SectionHead,
 } from "@/components/v2/ui/primitives";
 
+/** Page Commons d'un fichier donné en Special:FilePath, pour le crédit. */
+function commonsPage(url: string): string {
+  const match = url.match(/Special:FilePath\/([^?#]+)/i);
+  return match ? `https://commons.wikimedia.org/wiki/File:${match[1]}` : url;
+}
+
 /** Nom de domaine lisible d'un lien externe. */
 function hostOf(url: string): string {
   try {
@@ -160,6 +166,11 @@ export function V2EventPage({
     <article className="pb-8">
       <PhotoHero
         image={cover}
+        credit={
+          event.imageCredit && event.imageUrl
+            ? { text: event.imageCredit, href: commonsPage(event.imageUrl) }
+            : undefined
+        }
         back={{ href: path("/events"), label: d.backToList }}
       >
         <div className="flex flex-wrap gap-1.5">

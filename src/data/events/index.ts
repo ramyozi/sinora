@@ -1,4 +1,5 @@
 import { events as core } from "./dataset";
+import eventPhotos from "./photos.json";
 import { eventsAdditions } from "./dataset-additions";
 import { eventsSeasonal } from "./dataset-seasonal";
 import { eventsWave2 } from "./dataset-wave2";
@@ -31,7 +32,30 @@ export const events: SinoraEvent[] = [
   ...eventsWave2,
   ...eventsWave3,
   ...eventsWave4,
-];
+].map(withPhoto);
+
+/**
+ * Photos Commons relues à la main pour les événements qui reprenaient la
+ * photo de leur ville (scripts/photos/event-photos.mts, issue #455).
+ */
+function withPhoto(event: SinoraEvent): SinoraEvent {
+  const photo = (eventPhotos as Record<string, EventPhoto>)[event.slug];
+  if (!photo || event.imageUrl) return event;
+  const credit = [photo.artist, photo.license].filter(Boolean).join(", ");
+  return {
+    ...event,
+    imageUrl: photo.url,
+    wikiImage: undefined,
+    ...(credit ? { imageCredit: credit } : {}),
+  };
+}
+
+interface EventPhoto {
+  url: string;
+  page: string;
+  license?: string;
+  artist?: string;
+}
 
 // Grandes fêtes déclinées dans chaque ville (festivals.ts). Elles ne servent
 // qu'une fois une ville choisie : la vue nationale, l'accueil et le plan du

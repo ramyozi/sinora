@@ -68,6 +68,8 @@ export interface SinoraEvent {
   wikiTitle?: string;
   /** URL d'image directe (utilise quand wikiTitle est absent). */
   imageUrl?: string;
+  /** Auteur et licence de la photo `imageUrl`, quand on les connaît. */
+  imageCredit?: string;
   /**
    * `false` quand l'image de l'article Wikipédia ne montre pas l'événement
    * (carte, satellite, mauvaise saison) : on passe à la photo de la ville.

@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.7.1] - 2027-08-21
+
 ### Corrigé
 
 - Événements : la page de liste pèse 44 % de moins (90 Ko compressés au lieu de 160). Elle n'envoie plus au navigateur que ce dont les filtres et les cartes ont besoin : plus de descriptions longues ni d'occurrences passées, résumé dans la langue affichée seulement, villes réduites à leur nom et leurs coordonnées.
@@ -331,7 +333,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.7.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.7.1...HEAD
+[1.7.1]: https://github.com/ramyozi/sinora/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/ramyozi/sinora/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/ramyozi/sinora/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/ramyozi/sinora/compare/v1.4.0...v1.5.0

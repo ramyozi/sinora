@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { defaultLocale, isLocale, locales } from "@/i18n/config";
+import { parseUiParam, UI_COOKIE, UI_COOKIE_MAX_AGE } from "@/lib/ui-version";
 
 const LOCALE_COOKIE = "NEXT_LOCALE";
 
@@ -19,7 +20,30 @@ function resolveLocale(request: NextRequest): string {
   return defaultLocale;
 }
 
+// Lien de partage `?ui=beta` (ou `?ui=v1`) : pose le choix d'interface puis
+// recharge la même page sans le paramètre.
+function switchUi(request: NextRequest): NextResponse | null {
+  const version = parseUiParam(request.nextUrl.searchParams.get("ui"));
+  if (!version) return null;
+  const url = request.nextUrl.clone();
+  url.searchParams.delete("ui");
+  const response = NextResponse.redirect(url);
+  if (version === "v2") {
+    response.cookies.set(UI_COOKIE, "v2", {
+      path: "/",
+      maxAge: UI_COOKIE_MAX_AGE,
+      sameSite: "lax",
+    });
+  } else {
+    response.cookies.delete(UI_COOKIE);
+  }
+  return response;
+}
+
 export function proxy(request: NextRequest) {
+  const switched = switchUi(request);
+  if (switched) return switched;
+
   const { pathname } = request.nextUrl;
 
   const hasLocale = locales.some(

@@ -5,6 +5,7 @@ import { localizedPath } from "@/lib/navigation";
 import { fmt } from "@/lib/format";
 import { Container } from "@/components/ui/container";
 import { Logo } from "./logo";
+import { UiSwitchLink } from "./ui-switch-link";
 import pkg from "../../../package.json";
 
 const REPO = "https://github.com/ramyozi/sinora";
@@ -89,6 +90,9 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <span>
             © {year} Sinora. {dict.footer.rights}
           </span>
+          <UiSwitchLink to="v2" className={itemClass}>
+            {dict.beta.footerLink}
+          </UiSwitchLink>
           <a
             href={`${REPO}/releases/tag/v${pkg.version}`}
             className={itemClass}

@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Interface 2.0 en bêta : chacun choisit de l'essayer depuis un bandeau sous l'en-tête, le pied de page ou un lien `?ui=beta`, et revient à l'interface actuelle d'un clic depuis le menu. Le choix est mémorisé. La bêta a son propre habillage, en clair comme en sombre : en-tête, onglets en bas de l'écran sur mobile, menu complet.
+
 ## [1.9.0] - 2027-09-01
 
 ### Ajouté

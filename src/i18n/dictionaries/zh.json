@@ -1846,5 +1846,30 @@
     "next": "下一页",
     "page": "第 {n} 页",
     "range": "第 {from} 至 {to} 项，共 {total} 项"
+  },
+  "beta": {
+    "invite": "Sinora 新界面即将上线。",
+    "inviteAction": "试用测试版",
+    "dismiss": "关闭邀请",
+    "footerLink": "试用新界面（测试版）",
+    "badge": "测试版",
+    "back": "返回当前界面",
+    "report": "反馈问题",
+    "menu": "菜单",
+    "close": "关闭菜单",
+    "search": "搜索城市",
+    "theme": "主题",
+    "language": "语言",
+    "sources": "来源与致谢",
+    "nav": {
+      "home": "首页",
+      "cities": "城市",
+      "agenda": "活动",
+      "todo": "玩什么",
+      "trip": "行程",
+      "prepare": "准备",
+      "myTrip": "我的行程",
+      "main": "主导航"
+    }
   }
 }

@@ -1,8 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Archivo, Geist, Geist_Mono } from "next/font/google";
 import { cookies } from "next/headers";
 import { notFound } from "next/navigation";
 import "../globals.css";
+import "../v2.css";
 import { isLocale, locales, localeMeta } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { Header } from "@/components/layout/header";
@@ -10,8 +11,21 @@ import { Footer } from "@/components/layout/footer";
 import { ThemeScript } from "@/components/layout/theme-script";
 import { SITE_URL } from "@/lib/site";
 import { OfflineStatus } from "@/features/offline/offline-status";
+import { BetaInvite } from "@/components/layout/beta-invite";
+import { V2Header } from "@/components/v2/shell/header";
+import { V2Footer } from "@/components/v2/shell/footer";
+import { TabBar } from "@/components/v2/shell/tab-bar";
+import { tabItems } from "@/components/v2/shell/nav-items";
+import { getUi, isUiInviteDismissed } from "@/lib/ui-version.server";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
+// Police de l'interface 2.0, avec l'axe de largeur pour les titres serrés.
+const archivo = Archivo({
+  variable: "--font-archivo",
+  subsets: ["latin", "latin-ext"],
+  axes: ["wdth"],
+  preload: false,
+});
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
@@ -79,19 +93,43 @@ export default async function LocaleLayout({
   // (sans la classe) avec le DOM client (avec la classe) et drop la classe.
   const themeCookie = (await cookies()).get("theme")?.value;
   const themeClass = themeCookie === "dark" ? "dark" : "";
+  const [ui, inviteDismissed] = await Promise.all([
+    getUi(),
+    isUiInviteDismissed(),
+  ]);
+
+  const v2 = ui === "v2";
 
   return (
     <html
       lang={localeMeta[locale].htmlLang}
-      className={`${themeClass} ${geistSans.variable} ${geistMono.variable}`.trim()}
+      className={`${themeClass} ${geistSans.variable} ${geistMono.variable} ${archivo.variable}`.trim()}
+      data-ui={v2 ? "v2" : undefined}
       suppressHydrationWarning
     >
-      <body className="flex min-h-dvh flex-col font-sans">
+      <body
+        className={`flex min-h-dvh flex-col font-sans${v2 ? " s-tabpad" : ""}`}
+      >
         <ThemeScript />
         <OfflineStatus dict={dict} />
-        <Header locale={locale} dict={dict} />
+        {v2 ? (
+          <V2Header locale={locale} dict={dict} />
+        ) : (
+          <Header locale={locale} dict={dict} />
+        )}
+        {!v2 && !inviteDismissed ? <BetaInvite labels={dict.beta} /> : null}
         <main className="flex-1">{children}</main>
-        <Footer locale={locale} dict={dict} />
+        {v2 ? (
+          <>
+            <V2Footer locale={locale} dict={dict} />
+            <TabBar
+              items={tabItems(locale, dict)}
+              label={dict.beta.nav.main}
+            />
+          </>
+        ) : (
+          <Footer locale={locale} dict={dict} />
+        )}
       </body>
     </html>
   );

@@ -1846,5 +1846,30 @@
     "next": "Next page",
     "page": "Page {n}",
     "range": "{from} to {to} of {total}"
+  },
+  "beta": {
+    "invite": "A new interface is coming to Sinora.",
+    "inviteAction": "Try the beta",
+    "dismiss": "Close the invitation",
+    "footerLink": "Try the new interface (beta)",
+    "badge": "Beta",
+    "back": "Back to the current interface",
+    "report": "Report a problem",
+    "menu": "Menu",
+    "close": "Close the menu",
+    "search": "Search for a city",
+    "theme": "Theme",
+    "language": "Language",
+    "sources": "Sources and credits",
+    "nav": {
+      "home": "Home",
+      "cities": "Cities",
+      "agenda": "Events",
+      "todo": "To do",
+      "trip": "Trip",
+      "prepare": "Prepare",
+      "myTrip": "My trip",
+      "main": "Main navigation"
+    }
   }
 }

@@ -8,6 +8,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 ### Modifié
 
 - Cartes : passage à MapLibre GL 6. Le worker de carte est servi par le domaine du site (copié au build, mis en cache par le service worker). Sur un appareil sans WebGL2, désormais exigé par MapLibre, la page affiche le message « carte indisponible » au lieu de planter.
+- Outillage : Vitest 5. La CI tourne désormais sous Node 24, la version utilisée par Vercel en production (`engines` fixé à 24.x).
 
 ## [1.0.1] - 2027-05-17
 

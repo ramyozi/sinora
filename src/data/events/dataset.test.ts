@@ -86,6 +86,29 @@ describe("catalogue d'evenements", () => {
     expect(empty).toEqual([]);
   });
 
+  it.each([
+    ["chongqing", 12],
+    ["chengdu", 11],
+    ["tianjin", 10],
+    ["xian", 8],
+  ] as const)("couvre assez de mois de 2027 a %s (minimum %i)", (city, min) => {
+    let covered = 0;
+    for (let m = 1; m <= 12; m++) {
+      const month = `2027-${String(m).padStart(2, "0")}`;
+      if (
+        events.some(
+          (e) =>
+            e.citySlug === city &&
+            e.occurrences.some(
+              (o) => o.start <= `${month}-31` && o.end >= `${month}-01`,
+            ),
+        )
+      )
+        covered++;
+    }
+    expect(covered).toBeGreaterThanOrEqual(min);
+  });
+
   it("ne contient que des evenements dates, pas de rendez-vous permanents", () => {
     const tooLong = events.flatMap((e) =>
       e.occurrences

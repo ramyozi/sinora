@@ -5,12 +5,17 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Événements : 25 rendez-vous sourcés pour Xi'an, Chengdu, Tianjin et Chongqing (fêtes des lanternes, floraisons, ginkgos, foire du temple de Wuhou, festival de Dazu, saison des nuits d'été de Chongqing, feuilles rouges de Wushan, festivals de musique et de bière). Chongqing couvre désormais les douze mois de 2027, Chengdu onze, Tianjin dix et Xi'an huit. Les dates 2027 non encore publiées portent le badge « Dates estimées ».
+
 ### Modifié
 
 - Workflow à quatre niveaux : branches de travail, `dev` (intégration), `main` (recette) et `prod` (production). Seules les versions mineures partent automatiquement en production ; les correctifs s'accumulent sur `main` jusqu'à la mineure suivante, sauf mise en production d'urgence manuelle.
 
 ### Corrigé
 
+- Fête des lanternes de la muraille de Xi'an : dates corrigées (du 1er janvier à fin mars).
 - Recherche : taper le nom d'une ville dans n'importe quelle langue (« Beijing », « Pékin », « 北京 ») trouve désormais ses événements et ses activités. Seul l'identifiant interne de la ville était indexé jusqu'ici. La recherche d'événements accepte aussi plusieurs mots dans le désordre et le nom du lieu.
 
 ## [0.5.0] - 2027-02-08

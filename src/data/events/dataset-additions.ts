@@ -292,7 +292,7 @@ export const eventsAdditions: SinoraEvent[] = [
   ev({
     slug: "xian-lantern",
     title: {
-      fr: "Foire des Lanternes de Xi'an",
+      fr: "Fête des lanternes de la muraille de Xi'an",
       en: "Xi'an Lantern Show",
       zh: "西安城墙灯会",
     },
@@ -308,8 +308,8 @@ export const eventsAdditions: SinoraEvent[] = [
     travelImpact: "detour",
     recommendedStayExtensionDays: 1,
     occurrences: [
-      { start: "2026-02-15", end: "2026-03-10" },
-      { start: "2027-02-04", end: "2027-02-28", estimated: true },
+      { start: "2026-01-01", end: "2026-03-22" },
+      { start: "2027-01-01", end: "2027-03-14", estimated: true },
     ],
     niche: ["photography"],
     popularityScore: 72,

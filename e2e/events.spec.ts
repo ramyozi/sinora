@@ -30,10 +30,10 @@ test("propose des pistes quand rien ne correspond", async ({ page }) => {
     page.getByText("Aucun événement avec ces filtres."),
   ).toBeVisible();
   const suggestion = page.getByRole("button", { name: /Toutes les villes/ });
-  await expect(suggestion).toContainText("1 événement");
+  await expect(suggestion).toContainText("2 événements");
   await suggestion.click();
   await expect(page).not.toHaveURL(/city=/);
-  await expect(page.locator("main article")).toHaveCount(1);
+  await expect(page.locator("main article")).toHaveCount(2);
 });
 
 test("filtre par type depuis les puces", async ({ page }) => {

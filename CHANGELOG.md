@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Ajouté
 
+- Événements pour des mois jusque-là vides : joutes de bateaux-dragons de Xixi (Hangzhou, juin), course des deux rives à Jimei (Xiamen, juin), semaine de la débâcle du Songhua (Harbin, avril) et floraison des lilas (Harbin, mai et juin), concerts en forêt de Nankin (septembre).
 - Programme imprimable : bouton « Imprimer » sur la page d'un voyage. L'impression (ou l'export PDF du navigateur) donne une version épurée, jour par jour, avec les horaires, les notes et le nom chinois de chaque lieu.
 - Programme du voyage : pour chaque activité ou événement, une fiche plein écran à montrer sur place, avec « 请带我去这里 » (« Merci de m'emmener ici »), le nom du lieu en grands caractères chinois, son district et sa ville, et un lien vers Amap. Disponible hors ligne.
 - Hors ligne : Sinora s'installe comme une application et reste consultable sans réseau. Les pages visitées sont gardées sur l'appareil, et le bouton « Préparer pour le hors ligne » d'un voyage enregistre d'un coup le voyage, ses villes, ses événements et ses activités, avec leurs photos. Un bandeau signale l'absence de réseau, et une page dédiée remplace les pages non enregistrées.

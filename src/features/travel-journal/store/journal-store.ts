@@ -33,8 +33,12 @@ export interface DayPlanInput {
 export interface JournalActions {
   // --- Trips ---
   saveTrip: (
-    trip: Omit<SavedTrip, "id" | "createdAt" | "updatedAt" | "status"> & {
+    trip: Omit<
+      SavedTrip,
+      "id" | "createdAt" | "updatedAt" | "status" | "exploreRadiusKm"
+    > & {
       status?: TripStatus;
+      exploreRadiusKm?: number | null;
     },
   ) => SavedTrip;
   renameTrip: (id: string, name: string) => void;
@@ -46,6 +50,8 @@ export interface JournalActions {
   updateTripDates: (id: string, dates: TripDates) => void;
   setTripStatus: (id: string, status: TripStatus) => void;
   togglePinnedEvent: (id: string, eventSlug: string) => void;
+  /** Rayon d'exploration en km, null pour desactiver. */
+  setExploreRadius: (id: string, radiusKm: number | null) => void;
 
   // --- Programme jour par jour ---
   /** Remplace le programme du voyage par les jours fournis. */
@@ -126,10 +132,11 @@ export const useJournalStore = create<JournalStore>()(
         const now = nowIso();
         const trip: SavedTrip = {
           id: makeId("trip"),
-          status: input.status ?? "planning",
           createdAt: now,
           updatedAt: now,
           ...input,
+          status: input.status ?? "planning",
+          exploreRadiusKm: input.exploreRadiusKm ?? null,
         };
         set((state) => ({
           trips: [...state.trips, trip],
@@ -229,6 +236,16 @@ export const useJournalStore = create<JournalStore>()(
               : [...t.pinnedEventSlugs, eventSlug];
             return { ...t, pinnedEventSlugs: pinned, updatedAt: nowIso() };
           }),
+        }));
+      },
+
+      setExploreRadius: (id, radiusKm) => {
+        set((state) => ({
+          trips: state.trips.map((t) =>
+            t.id === id
+              ? { ...t, exploreRadiusKm: radiusKm, updatedAt: nowIso() }
+              : t,
+          ),
         }));
       },
 

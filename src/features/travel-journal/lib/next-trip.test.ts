@@ -22,6 +22,7 @@ function trip(
     dates: { start, end },
     plannedBudgetCNY: null,
     pinnedEventSlugs: [],
+    exploreRadiusKm: null,
     notes: "",
     createdAt: "",
     updatedAt: "",

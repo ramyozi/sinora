@@ -9,7 +9,7 @@
    - `chore/<issue>-<slug>`, `docs/<issue>-<slug>`, `refactor/<issue>-<slug>`
 3. Commits au format [Conventional Commits](https://www.conventionalcommits.org/fr/) : `type(scope): sujet`.
 4. Pull request vers `main` avec `Closes #<issue>` dans la description. La CI doit être verte et le déploiement de preview Vercel `READY` avant le merge.
-5. Merge en squash : un commit par PR sur `main`, titre de la PR = message du commit.
+5. Un commit par PR, intégré sur `main` en avance rapide (fast-forward) : l'historique reste linéaire et la PR est marquée fusionnée.
 
 `main` est toujours déployable : chaque merge part en production sur Vercel.
 

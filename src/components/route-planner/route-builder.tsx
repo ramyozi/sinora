@@ -33,25 +33,11 @@ import { bookingPlatformsForModes } from "@/data/routes/booking";
 import type { CityContextSnapshot } from "@/lib/api/providers/city-context";
 import { events, type EventOccurrence, type SinoraEvent } from "@/data/events";
 import { Disclosure } from "@/components/ui/disclosure";
+import { haversineKm } from "@/lib/geo";
 import { EventOverlay } from "./event-overlay";
 import { NicheChips } from "./niche-chips";
 import { RouteEndpoints } from "./route-endpoints";
 
-// Distance haversine en km. Inline pour eviter une dependance supplementaire.
-function haversineKm(
-  a: { lat: number; lng: number },
-  b: { lat: number; lng: number },
-): number {
-  const R = 6371;
-  const dLat = ((b.lat - a.lat) * Math.PI) / 180;
-  const dLng = ((b.lng - a.lng) * Math.PI) / 180;
-  const lat1 = (a.lat * Math.PI) / 180;
-  const lat2 = (b.lat * Math.PI) / 180;
-  const h =
-    Math.sin(dLat / 2) ** 2 +
-    Math.cos(lat1) * Math.cos(lat2) * Math.sin(dLng / 2) ** 2;
-  return 2 * R * Math.asin(Math.sqrt(h));
-}
 import { BookingCards } from "./booking-cards";
 import { BudgetEstimate } from "./budget-estimate";
 import { ItineraryPanel } from "./itinerary-panel";

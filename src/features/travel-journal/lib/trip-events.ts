@@ -1,21 +1,22 @@
 import type { EventOccurrence, SinoraEvent } from "@/data/events/types";
+import { addDays, daysBetweenInclusive } from "./day-plan";
+
+// Croisement entre un voyage (dates + villes + programme) et le calendrier
+// des evenements. Fonctions pures : le catalogue est passe en argument.
 
 /** Champs minimaux d'un evenement pour le croisement avec un voyage. */
 export type EventLike = Pick<
   SinoraEvent,
   "citySlug" | "occurrences" | "popularityScore"
 >;
-import { addDays, daysBetweenInclusive } from "./day-plan";
-
-// Croisement entre un voyage (dates + villes + programme) et le calendrier
-// des evenements. Fonctions pures : le catalogue est passe en argument.
 
 /**
  * - `same-day` : l'evenement a lieu dans la ville ou l'on se trouve ce jour-la ;
+ * - `nearby` : il a lieu dans le rayon d'exploration autour de la ville du jour ;
  * - `other-day` : ville de l'itineraire, mais on n'y est pas aux bonnes dates ;
  * - `elsewhere` : ailleurs en Chine pendant le sejour.
  */
-export type TripEventFit = "same-day" | "other-day" | "elsewhere";
+export type TripEventFit = "same-day" | "nearby" | "other-day" | "elsewhere";
 
 export interface TripEventMatch<E extends EventLike = SinoraEvent> {
   event: E;
@@ -25,6 +26,12 @@ export interface TripEventMatch<E extends EventLike = SinoraEvent> {
   overlapDates: string[];
   /** Parmi elles, celles ou l'on est dans la ville de l'evenement. */
   presentDates: string[];
+  /** Celles ou l'evenement est dans le rayon autour de la ville du jour. */
+  nearbyDates: string[];
+  /** Distance minimale depuis la ville du jour sur ces dates, en km. */
+  distanceKm: number | null;
+  /** Ville du jour depuis laquelle la distance est la plus courte. */
+  fromCitySlug: string | null;
 }
 
 export interface TripWindow {
@@ -32,10 +39,20 @@ export interface TripWindow {
   end: string | null;
 }
 
+export interface ExploreOptions {
+  /** Ville prevue pour chaque date (programme jour par jour). */
+  cityByDate?: Map<string, string>;
+  /** Rayon d'exploration en km ; null ou absent = desactive. */
+  radiusKm?: number | null;
+  /** Distance en km entre deux villes, null si inconnue. */
+  distanceKm?: (a: string, b: string) => number | null;
+}
+
 const FIT_ORDER: Record<TripEventFit, number> = {
   "same-day": 0,
-  "other-day": 1,
-  elsewhere: 2,
+  nearby: 1,
+  "other-day": 2,
+  elsewhere: 3,
 };
 
 /** Dates communes entre une occurrence et le voyage. */
@@ -52,16 +69,17 @@ export function overlapDates(
 }
 
 /**
- * Liste les evenements accessibles pendant un voyage.
- *
- * @param cityByDate ville prevue pour chaque date (programme jour par jour).
- *   Sans programme, une ville de l'itineraire compte comme `other-day`.
+ * Liste les evenements accessibles pendant un voyage. Sans programme, une
+ * ville de l'itineraire compte comme `other-day` et le rayon ne s'applique
+ * pas (on ne sait pas ou l'on est chaque jour).
  */
 export function eventsForTrip<E extends EventLike>(
   events: E[],
   trip: TripWindow & { cities: string[] },
-  cityByDate: Map<string, string> = new Map(),
+  options: ExploreOptions = {},
 ): TripEventMatch<E>[] {
+  const cityByDate = options.cityByDate ?? new Map<string, string>();
+  const radius = options.radiusKm ?? null;
   const tripCities = new Set(trip.cities);
   const out: TripEventMatch<E>[] = [];
 
@@ -69,21 +87,42 @@ export function eventsForTrip<E extends EventLike>(
     for (const occurrence of event.occurrences) {
       const overlap = overlapDates(occurrence, trip);
       if (overlap.length === 0) continue;
-      const present = overlap.filter(
-        (d) => cityByDate.get(d) === event.citySlug,
-      );
+
+      const present: string[] = [];
+      const nearby: string[] = [];
+      let best: { km: number; from: string } | null = null;
+      for (const date of overlap) {
+        const dayCity = cityByDate.get(date);
+        if (!dayCity) continue;
+        if (dayCity === event.citySlug) {
+          present.push(date);
+          continue;
+        }
+        if (radius == null || !options.distanceKm) continue;
+        const km = options.distanceKm(dayCity, event.citySlug);
+        if (km != null && km <= radius) {
+          nearby.push(date);
+          if (!best || km < best.km) best = { km, from: dayCity };
+        }
+      }
+
       const fit: TripEventFit =
         present.length > 0
           ? "same-day"
-          : tripCities.has(event.citySlug)
-            ? "other-day"
-            : "elsewhere";
+          : nearby.length > 0
+            ? "nearby"
+            : tripCities.has(event.citySlug)
+              ? "other-day"
+              : "elsewhere";
       out.push({
         event,
         occurrence,
         fit,
         overlapDates: overlap,
         presentDates: present,
+        nearbyDates: nearby,
+        distanceKm: best?.km ?? null,
+        fromCitySlug: best?.from ?? null,
       });
     }
   }
@@ -91,6 +130,7 @@ export function eventsForTrip<E extends EventLike>(
   return out.sort(
     (a, b) =>
       FIT_ORDER[a.fit] - FIT_ORDER[b.fit] ||
+      (a.distanceKm ?? 0) - (b.distanceKm ?? 0) ||
       a.overlapDates[0].localeCompare(b.overlapDates[0]) ||
       (b.event.popularityScore ?? 0) - (a.event.popularityScore ?? 0),
   );

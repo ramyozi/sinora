@@ -64,9 +64,11 @@ describe("voyage", () => {
       .getState()
       .updateTripDates(trip.id, { start: "2027-05-01", end: "2027-05-10" });
     store.getState().setTripStatus(trip.id, "ongoing");
+    store.getState().setExploreRadius(trip.id, 200);
     const updated = store.getState().trips[0];
     expect(updated.dates).toEqual({ start: "2027-05-01", end: "2027-05-10" });
     expect(updated.status).toBe("ongoing");
+    expect(updated.exploreRadiusKm).toBe(200);
   });
 
   it("epingle puis desepingle un evenement", () => {
@@ -178,7 +180,7 @@ describe("programme jour par jour", () => {
   });
 });
 
-describe("migration v1 -> v2", () => {
+describe("migrations", () => {
   const v1 = {
     trips: [],
     days: [
@@ -223,7 +225,11 @@ describe("migration v1 -> v2", () => {
   });
 
   it("accepte un snapshot vide ou invalide", () => {
-    expect(migrateJournal(null, 0)).toEqual({ days: [], dayItems: [] });
+    expect(migrateJournal(null, 0)).toEqual({
+      days: [],
+      dayItems: [],
+      trips: [],
+    });
   });
 
   it("migre un export v1 et refuse un export d'une version future", () => {
@@ -240,5 +246,16 @@ describe("migration v1 -> v2", () => {
       data: {},
     });
     expect(parseJournalExport(future)).toBeNull();
+  });
+
+  it("v2 -> v3 : rayon d'exploration desactive par defaut, valeur existante conservee", () => {
+    const v2 = {
+      trips: [
+        { id: "a", name: "A" },
+        { id: "b", name: "B", exploreRadiusKm: 100 },
+      ],
+    };
+    const migrated = migrateJournal(v2, 2);
+    expect(migrated.trips!.map((t) => t.exploreRadiusKm)).toEqual([null, 100]);
   });
 });

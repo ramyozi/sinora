@@ -11,6 +11,7 @@ export interface TripCity {
   slug: string;
   name: string;
   stay: [number, number];
+  coords: { lat: number; lng: number };
 }
 
 const DEFAULT_STAY: [number, number] = [2, 3];

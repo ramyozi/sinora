@@ -52,16 +52,9 @@ export function DayCard({
     ? (cityMap.get(day.travelFrom)?.name ?? day.travelFrom)
     : null;
   // La ville du jour reste selectionnable meme si elle a quitte l'itineraire.
-  const options =
+  const options: { slug: string; name: string }[] =
     day.citySlug && !tripCities.some((c) => c.slug === day.citySlug)
-      ? [
-          ...tripCities,
-          {
-            slug: day.citySlug,
-            name: cityName ?? day.citySlug,
-            stay: [1, 1] as [number, number],
-          },
-        ]
+      ? [...tripCities, { slug: day.citySlug, name: cityName ?? day.citySlug }]
       : tripCities;
 
   return (

@@ -44,6 +44,7 @@ export default async function TripPage({
     slug: c.slug,
     name: cityName(c, locale),
     stay: c.recommendedStay,
+    coords: c.coordinates,
   }));
   // Les meilleures activites de chaque ville, triees par score editorial :
   // de quoi proposer plusieurs idees par jour sans tout envoyer au client.

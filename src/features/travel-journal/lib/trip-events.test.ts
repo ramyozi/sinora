@@ -78,12 +78,14 @@ describe("overlapDates", () => {
 
 describe("eventsForTrip", () => {
   it("ignore les occurrences hors du voyage", () => {
-    const slugs = eventsForTrip(all, trip, cityByDate).map((m) => m.event.slug);
+    const slugs = eventsForTrip(all, trip, { cityByDate }).map(
+      (m) => m.event.slug,
+    );
     expect(slugs).not.toContain("past");
   });
 
   it("classe par adequation : meme jour, autre jour, ailleurs", () => {
-    const matches = eventsForTrip(all, trip, cityByDate);
+    const matches = eventsForTrip(all, trip, { cityByDate });
     expect(matches.map((m) => [m.event.slug, m.fit])).toEqual([
       ["fair", "same-day"],
       ["lanterns", "same-day"],
@@ -100,7 +102,9 @@ describe("eventsForTrip", () => {
 
   it("classe en autre jour quand on n'est pas dans la ville aux bonnes dates", () => {
     const onlyBeijingEarly = new Map([["2027-02-08", "xian"]]);
-    const matches = eventsForTrip([fair], trip, onlyBeijingEarly);
+    const matches = eventsForTrip([fair], trip, {
+      cityByDate: onlyBeijingEarly,
+    });
     expect(matches[0].fit).toBe("other-day");
   });
 
@@ -115,5 +119,55 @@ describe("eventsOnDay", () => {
       "fair",
     ]);
     expect(eventsOnDay(all, "2027-02-12", "pekin")).toEqual([]);
+  });
+});
+
+describe("rayon d'exploration", () => {
+  const tianjinFair = makeEvent("tianjin-fair", "tianjin", [
+    { start: "2027-02-09", end: "2027-02-12" },
+  ]);
+  const distances: Record<string, number> = {
+    "pekin|tianjin": 103,
+    "xian|tianjin": 950,
+    "pekin|harbin": 1050,
+    "xian|harbin": 1900,
+  };
+  const distanceKm = (a: string, b: string) =>
+    distances[`${a}|${b}`] ?? distances[`${b}|${a}`] ?? null;
+
+  it("classe a proximite un evenement dans le rayon de la ville du jour", () => {
+    const [match] = eventsForTrip([tianjinFair], trip, {
+      cityByDate,
+      radiusKm: 150,
+      distanceKm,
+    });
+    expect(match).toMatchObject({
+      fit: "nearby",
+      nearbyDates: ["2027-02-09", "2027-02-10"],
+      distanceKm: 103,
+      fromCitySlug: "pekin",
+    });
+  });
+
+  it("ignore le rayon quand il est desactive ou trop court", () => {
+    expect(
+      eventsForTrip([tianjinFair], trip, { cityByDate, distanceKm })[0].fit,
+    ).toBe("elsewhere");
+    expect(
+      eventsForTrip([tianjinFair], trip, {
+        cityByDate,
+        radiusKm: 50,
+        distanceKm,
+      })[0].fit,
+    ).toBe("elsewhere");
+  });
+
+  it("garde la priorite a la ville du jour", () => {
+    const matches = eventsForTrip([tianjinFair, fair], trip, {
+      cityByDate,
+      radiusKm: 150,
+      distanceKm,
+    });
+    expect(matches.map((m) => m.fit)).toEqual(["same-day", "nearby"]);
   });
 });

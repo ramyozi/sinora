@@ -9,6 +9,7 @@ import {
   PartyPopper,
   Pin,
   Plus,
+  Radar,
 } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -22,6 +23,7 @@ import { localizedPath } from "@/lib/navigation";
 import { fmt, formatIsoDate } from "@/lib/format";
 import type { TripCity, TripEvent } from "./build-plan";
 import { useTripPlan } from "./use-trip-plan";
+import { useCityDistance } from "./use-city-distance";
 
 interface Props {
   trip: SavedTrip;
@@ -31,17 +33,22 @@ interface Props {
   dict: Dictionary;
 }
 
-const FITS: TripEventFit[] = ["same-day", "other-day", "elsewhere"];
+const FITS: TripEventFit[] = ["same-day", "nearby", "other-day", "elsewhere"];
 const VISIBLE: Record<TripEventFit, number> = {
   "same-day": 12,
+  nearby: 8,
   "other-day": 6,
   elsewhere: 4,
 };
 const FIT_TONES: Record<TripEventFit, string> = {
   "same-day": "text-emerald-600 dark:text-emerald-400",
+  nearby: "text-sky-600 dark:text-sky-400",
   "other-day": "text-amber-600 dark:text-amber-400",
   elsewhere: "text-muted",
 };
+
+/** Rayons proposes, en km ; null = zone d'exploration desactivee. */
+export const RADII: (number | null)[] = [null, 50, 100, 200, 300];
 
 function dateRange(start: string, end: string, locale: Locale): string {
   const opts: Intl.DateTimeFormatOptions = { day: "numeric", month: "short" };
@@ -65,7 +72,15 @@ function EventRow({
   const e = dict.journal.trip.events;
   const togglePinnedEvent = useJournalStore((s) => s.togglePinnedEvent);
   const { isPlanned, addLinkedItem } = useTripPlan(trip);
-  const { event, occurrence, presentDates } = match;
+  const { event, occurrence, presentDates, nearbyDates } = match;
+  const x = dict.journal.trip.explore;
+  const shortDate = (d: string) =>
+    formatIsoDate(d, locale, { day: "numeric", month: "short" });
+  // Jour ou l'ajouter : sur place en priorite, sinon premier jour a portee.
+  const targetDate = presentDates[0] ?? nearbyDates[0] ?? null;
+  const fromName = match.fromCitySlug
+    ? (cityMap.get(match.fromCitySlug)?.name ?? match.fromCitySlug)
+    : null;
   const ref = { kind: "event" as const, slug: event.slug };
   const planned = isPlanned(ref);
   const pinned = trip.pinnedEventSlugs.includes(event.slug);
@@ -102,6 +117,14 @@ function EventRow({
             })}
           </p>
         )}
+        {presentDates.length === 0 && nearbyDates.length > 0 && (
+          <p className="mt-1 text-xs font-medium text-sky-600 dark:text-sky-400">
+            {match.distanceKm != null && fromName
+              ? `${fmt(x.distanceFrom, { n: match.distanceKm, city: fromName })} · `
+              : ""}
+            {fmt(x.nearbyOn, { dates: nearbyDates.map(shortDate).join(", ") })}
+          </p>
+        )}
       </div>
       <div className="flex shrink-0 items-center gap-2">
         <button
@@ -117,7 +140,7 @@ function EventRow({
           <Pin className={`size-3.5 ${pinned ? "fill-current" : ""}`} />
           {pinned ? e.pinned : e.pin}
         </button>
-        {presentDates.length > 0 &&
+        {targetDate &&
           (planned ? (
             <span className="inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-xs font-medium text-emerald-600 dark:text-emerald-400">
               <Check className="size-3.5" />
@@ -126,7 +149,15 @@ function EventRow({
           ) : (
             <button
               type="button"
-              onClick={() => addLinkedItem(presentDates[0], ref, event.title)}
+              onClick={() =>
+                addLinkedItem(
+                  targetDate,
+                  ref,
+                  presentDates.length > 0
+                    ? event.title
+                    : `${event.title} (${cityName})`,
+                )
+              }
               className="bg-accent text-accent-foreground hover:bg-accent/90 inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-xs font-semibold transition-colors"
             >
               <Plus className="size-3.5" />
@@ -147,6 +178,9 @@ export function TripEventsPanel({
 }: Props) {
   const e = dict.journal.trip.events;
   const { days, cityByDate } = useTripPlan(trip);
+  const { distanceKm } = useCityDistance(cityMap);
+  const setExploreRadius = useJournalStore((s) => s.setExploreRadius);
+  const x = dict.journal.trip.explore;
   const [expanded, setExpanded] = useState<
     Partial<Record<TripEventFit, boolean>>
   >({});
@@ -158,12 +192,24 @@ export function TripEventsPanel({
       end: trip.dates.end,
       cities: trip.cities,
     };
-    const matches = eventsForTrip(events, window, cityByDate);
+    const matches = eventsForTrip(events, window, {
+      cityByDate,
+      radiusKm: trip.exploreRadiusKm,
+      distanceKm,
+    });
     return FITS.map((fit) => ({
       fit,
       items: matches.filter((m) => m.fit === fit),
     })).filter((g) => g.items.length > 0);
-  }, [events, trip.dates.start, trip.dates.end, trip.cities, cityByDate]);
+  }, [
+    events,
+    trip.dates.start,
+    trip.dates.end,
+    trip.cities,
+    trip.exploreRadiusKm,
+    cityByDate,
+    distanceKm,
+  ]);
 
   return (
     <section className="rounded-card border-border bg-surface space-y-4 border p-5 sm:p-6">
@@ -180,6 +226,32 @@ export function TripEventsPanel({
         >
           {e.browseAll}
         </Link>
+      </div>
+
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="text-muted inline-flex items-center gap-1.5 text-xs font-medium">
+          <Radar className="size-3.5" />
+          {x.label}
+        </span>
+        {RADII.map((r) => {
+          const active = (trip.exploreRadiusKm ?? null) === r;
+          return (
+            <button
+              key={r ?? "off"}
+              type="button"
+              aria-pressed={active}
+              onClick={() => setExploreRadius(trip.id, r)}
+              className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
+                active
+                  ? "border-accent bg-accent/10 text-accent"
+                  : "border-border text-foreground hover:border-accent/40"
+              }`}
+            >
+              {r == null ? x.off : fmt(x.km, { n: r })}
+            </button>
+          );
+        })}
+        <span className="text-muted basis-full text-xs">{x.hint}</span>
       </div>
 
       {!hasDates ? (

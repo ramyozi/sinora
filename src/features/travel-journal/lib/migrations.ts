@@ -1,5 +1,6 @@
 import type { JournalState } from "../store/journal-store.types";
 import type { DailyDay, DailyItem } from "../types/daily";
+import type { SavedTrip } from "../types/trip";
 
 // Numero de version du schema persiste. A bumper chaque fois qu'on modifie
 // la forme des donnees sauvees, et a accompagner d'une etape de migration
@@ -9,7 +10,8 @@ import type { DailyDay, DailyItem } from "../types/daily";
 // - 1 : structure initiale.
 // - 2 : programme jour par jour (ville du jour, jour de trajet, item lie a
 //       un evenement ou une activite, heure de fin, precision libre).
-export const JOURNAL_SCHEMA_VERSION = 2;
+// - 3 : rayon d'exploration par voyage (exploreRadiusKm).
+export const JOURNAL_SCHEMA_VERSION = 3;
 
 type Snapshot = Partial<JournalState> & Record<string, unknown>;
 
@@ -38,6 +40,17 @@ function toV2(state: Snapshot): Snapshot {
   };
 }
 
+// v2 -> v3 : rayon d'exploration desactive par defaut.
+function toV3(state: Snapshot): Snapshot {
+  const trips = Array.isArray(state.trips) ? state.trips : [];
+  return {
+    ...state,
+    trips: trips.map(
+      (t): SavedTrip => ({ ...t, exploreRadiusKm: t.exploreRadiusKm ?? null }),
+    ),
+  };
+}
+
 // Migration appliquee a l'etat lu depuis localStorage ou depuis un import.
 // Recoit le snapshot brut (`unknown`) et la version stockee ; applique les
 // etapes une par une jusqu'a la version courante.
@@ -50,5 +63,6 @@ export function migrateJournal(
       ? { ...(persisted as Snapshot) }
       : {};
   if (fromVersion < 2) state = toV2(state);
+  if (fromVersion < 3) state = toV3(state);
   return state;
 }

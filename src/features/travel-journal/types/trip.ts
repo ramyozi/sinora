@@ -29,6 +29,11 @@ export interface SavedTrip {
   plannedBudgetCNY: number | null;
   /** Liste de slugs d'events suivis pour ce voyage. */
   pinnedEventSlugs: string[];
+  /**
+   * Rayon d'exploration autour de la ville du jour, en km. Sert a proposer
+   * excursions et evenements a proximite. null = desactive.
+   */
+  exploreRadiusKm: number | null;
   /** Notes libres attachees a ce trip (text Markdown leger). */
   notes: string;
   createdAt: string;

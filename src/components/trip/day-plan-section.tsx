@@ -20,6 +20,7 @@ import {
 import { DayCard } from "./day-card";
 import { DaySuggestions } from "./day-suggestions";
 import { DayActivityIdeas } from "./day-activity-ideas";
+import { DayExcursions } from "./day-excursions";
 import { useTripPlan } from "./use-trip-plan";
 
 interface Props {
@@ -160,6 +161,13 @@ export function DayPlanSection({
                   day={day}
                   trip={trip}
                   events={events}
+                  dict={dict}
+                />
+                <DayExcursions
+                  day={day}
+                  items={itemsOfDay(allItems, day.id)}
+                  trip={trip}
+                  cityMap={cityMap}
                   dict={dict}
                 />
                 <DayActivityIdeas

@@ -5,6 +5,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Zone d'exploration d'un voyage : rayon de 50 à 300 km autour de la ville du jour. Nouveau groupe « À proximité » dans les événements du voyage (distance et dates accessibles), excursions proposées chaque jour avec distance et temps de trajet.
+
+### Modifié
+
+- Schéma du carnet en version 3 (`exploreRadiusKm`), migration automatique.
+
 ## [0.2.0] - 2026-12-20
 
 Mon voyage : un voyage sauvegardé devient un programme détaillé jour par jour, avec les événements et les activités accessibles pendant le séjour.

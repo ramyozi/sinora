@@ -1122,6 +1122,7 @@
         "noPlanHint": "生成每日行程后，即可知道你哪几天在当地。",
         "fits": {
           "same-day": "就在你的路线上",
+          "nearby": "周边",
           "other-day": "在你途经的城市，但日期不同",
           "elsewhere": "中国其他地方"
         },
@@ -1138,6 +1139,17 @@
       "activities": {
         "ideas": "{city}推荐",
         "more": "全部体验"
+      },
+      "explore": {
+        "label": "探索范围",
+        "off": "关闭",
+        "km": "{n} 公里",
+        "hint": "显示每天所在城市周边此范围内的活动和一日游。",
+        "excursions": "一日游",
+        "excursionLabel": "{city}一日游",
+        "distanceFrom": "距{city} {n} 公里",
+        "noNearby": "此范围内暂无其他城市。",
+        "nearbyOn": "可前往：{dates}"
       }
     },
     "nextTrip": {

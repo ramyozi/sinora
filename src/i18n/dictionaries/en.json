@@ -1122,6 +1122,7 @@
         "noPlanHint": "Build the itinerary to know which days you will be there.",
         "fits": {
           "same-day": "On your route",
+          "nearby": "Nearby",
           "other-day": "In your cities, on other dates",
           "elsewhere": "Elsewhere in China"
         },
@@ -1138,6 +1139,17 @@
       "activities": {
         "ideas": "Ideas in {city}",
         "more": "All activities"
+      },
+      "explore": {
+        "label": "Exploration area",
+        "off": "Off",
+        "km": "{n} km",
+        "hint": "Events and day trips within this radius of the city you are in each day.",
+        "excursions": "Day trips",
+        "excursionLabel": "Day trip to {city}",
+        "distanceFrom": "{n} km from {city}",
+        "noNearby": "No city in this radius yet.",
+        "nearbyOn": "Reachable: {dates}"
       }
     },
     "nextTrip": {

@@ -1122,6 +1122,7 @@
         "noPlanHint": "Construisez le programme pour savoir quels jours vous serez sur place.",
         "fits": {
           "same-day": "Sur votre route",
+          "nearby": "À proximité",
           "other-day": "Dans vos villes, à d'autres dates",
           "elsewhere": "Ailleurs en Chine"
         },
@@ -1138,6 +1139,17 @@
       "activities": {
         "ideas": "Idées à {city}",
         "more": "Toutes les activités"
+      },
+      "explore": {
+        "label": "Zone d'exploration",
+        "off": "Désactivée",
+        "km": "{n} km",
+        "hint": "Événements et excursions dans ce rayon autour de la ville où vous êtes chaque jour.",
+        "excursions": "Excursions",
+        "excursionLabel": "Excursion à {city}",
+        "distanceFrom": "À {n} km de {city}",
+        "noNearby": "Aucune ville du catalogue dans ce rayon.",
+        "nearbyOn": "Accessible : {dates}"
       }
     },
     "nextTrip": {

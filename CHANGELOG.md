@@ -5,6 +5,13 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.5.0] - 2027-10-26
+
+### Ajouté
+
+- Agenda : 38 événements de plus, pour les vingt villes qui n'en avaient aucun à elles. Lhassa (Losar, fête des lampes à beurre, Saga Dawa, Shoton), Shangri-La (danses de Songzanlin, courses de chevaux), salon aéronautique de Zhuhai, traversée du pont Tongji à Foshan, Sanyuesan à Nanning et Yangshuo, saisons de feuillage à Jiuzhaigou, Zhangjiajie et Saihanba, marathons. Les dates non encore annoncées sont signalées comme estimées.
+- Bêta 2.0 : la page d'une ville montre les prochains rendez-vous des villes à moins de 300 km, avec la distance, et mène à l'agenda filtré autour de la ville.
+
 ## [2.4.0] - 2027-10-22
 
 ### Ajouté
@@ -430,7 +437,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.4.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.5.0...HEAD
+[2.5.0]: https://github.com/ramyozi/sinora/compare/v2.4.0...v2.5.0
 [2.4.0]: https://github.com/ramyozi/sinora/compare/v2.3.1...v2.4.0
 [2.3.1]: https://github.com/ramyozi/sinora/compare/v2.3.0...v2.3.1
 [2.3.0]: https://github.com/ramyozi/sinora/compare/v2.2.0...v2.3.0

@@ -1496,7 +1496,7 @@
   },
   "activities": {
     "meta": {
-      "title": "Activités et expériences - Sinora",
+      "title": "Adresses en Chine - Sinora",
       "description": "Explorez des centaines d'activités et d'expériences immersives en Chine : randonnées, monuments, food, nuits, nature. Filtrez, sauvegardez, planifiez."
     },
     "title": "Activités et expériences",
@@ -1906,12 +1906,12 @@
       "home": "Accueil",
       "cities": "Villes",
       "agenda": "Agenda",
-      "todo": "À faire",
+      "todo": "Adresses",
       "trip": "Voyage",
       "prepare": "Préparer",
       "myTrip": "Mon voyage",
       "main": "Navigation principale",
-      "crafts": "Savoir-faire"
+      "crafts": "Spécialités"
     },
     "home": {
       "tripDay": "Jour {n} sur {m}",
@@ -1956,7 +1956,7 @@
       "now": "Maintenant",
       "airport": "Aéroport",
       "overview": "Aperçu",
-      "todo": "À faire",
+      "todo": "Adresses",
       "agenda": "Agenda",
       "practical": "Pratique",
       "sections": "Rubriques de la ville",
@@ -1984,8 +1984,8 @@
       "subtitle": "Fêtes, spectacles et marchés dans les 52 villes."
     },
     "todo": {
-      "title": "À faire",
-      "inCity": "À faire à {city}",
+      "title": "Adresses",
+      "inCity": "Adresses à {city}",
       "subtitle": "{n} lieux et expériences, classés par la rédaction.",
       "search": "Lieu, quartier, envie",
       "allCities": "Toutes les villes",
@@ -2097,13 +2097,13 @@
   },
   "savoirFaire": {
     "meta": {
-      "title": "Une ville, un savoir-faire",
+      "title": "Une ville, une spécialité",
       "description": "Le thé de Hangzhou, la broderie de Suzhou, la glace de Harbin : ce que chaque ville fait mieux qu'ailleurs, où le voir et quand y aller."
     },
-    "title": "Une ville, un savoir-faire",
+    "title": "Une ville, une spécialité",
     "intro": "Ce que chaque ville fait mieux qu'ailleurs, où le voir de ses yeux et à quelle saison.",
     "search": "Thé, broderie, une ville",
-    "searchLabel": "Rechercher un savoir-faire",
+    "searchLabel": "Rechercher une spécialité",
     "filters": "Filtres",
     "all": "Tout",
     "families": {
@@ -2124,14 +2124,14 @@
     "open": "Voir la fiche",
     "close": "Fermer",
     "count": {
-      "one": "1 savoir-faire",
-      "other": "{n} savoir-faire"
+      "one": "1 spécialité",
+      "other": "{n} spécialités"
     },
     "empty": "Rien ne correspond. Essayez un autre mot ou retirez un filtre.",
-    "cluster": "{n} savoir-faire ici, zoomer",
-    "mapLabel": "Carte des savoir-faire",
+    "cluster": "{n} spécialités ici, zoomer",
+    "mapLabel": "Carte des spécialités",
     "detail": {
-      "back": "Savoir-faire",
+      "back": "Spécialités",
       "gesture": "Le geste",
       "where": "Où le vivre",
       "when": "Quand y aller",
@@ -2139,13 +2139,13 @@
       "words": "Les mots à connaître",
       "bring": "À rapporter",
       "city": "Tout voir à {city}",
-      "others": "Autres savoir-faire",
+      "others": "Autres spécialités",
       "credit": "Photo : Wikipedia",
       "listen": "Écouter",
       "now": "C'est la saison en ce moment",
       "next": "Prochaine saison à partir de {month}"
     },
-    "cityBlock": "Le savoir-faire d'ici",
+    "cityBlock": "La spécialité d'ici",
     "monthRange": "{a} à {b}",
     "seasonFilter": "De saison"
   }

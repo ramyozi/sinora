@@ -1496,7 +1496,7 @@
   },
   "activities": {
     "meta": {
-      "title": "活动与体验 - Sinora",
+      "title": "中国好去处 - Sinora",
       "description": "探索中国数百项沉浸式活动与体验:徒步、古迹、美食、夜生活、自然。筛选、收藏、规划。"
     },
     "title": "活动与体验",
@@ -1904,12 +1904,12 @@
       "home": "首页",
       "cities": "城市",
       "agenda": "活动",
-      "todo": "玩什么",
+      "todo": "好去处",
       "trip": "行程",
       "prepare": "准备",
       "myTrip": "我的行程",
       "main": "主导航",
-      "crafts": "一城一艺"
+      "crafts": "特色"
     },
     "home": {
       "tripDay": "第 {n} 天，共 {m} 天",
@@ -1954,7 +1954,7 @@
       "now": "当前",
       "airport": "机场",
       "overview": "概览",
-      "todo": "玩什么",
+      "todo": "好去处",
       "agenda": "活动",
       "practical": "实用信息",
       "sections": "城市栏目",
@@ -1982,8 +1982,8 @@
       "subtitle": "52 座城市的节庆、演出和集市。"
     },
     "todo": {
-      "title": "玩什么",
-      "inCity": "{city}玩什么",
+      "title": "好去处",
+      "inCity": "{city}好去处",
       "subtitle": "{n} 个地点和体验，由编辑排序。",
       "search": "地点、街区、兴趣",
       "allCities": "全部城市",
@@ -2095,13 +2095,13 @@
   },
   "savoirFaire": {
     "meta": {
-      "title": "一城一艺",
+      "title": "一城一特色",
       "description": "杭州的茶、苏州的绣、哈尔滨的冰：每座城市最拿手的是什么，去哪里看，什么时候去。"
     },
-    "title": "一城一艺",
+    "title": "一城一特色",
     "intro": "每座城市最拿手的是什么，去哪里亲眼看，什么季节最好。",
     "search": "茶、刺绣、城市",
-    "searchLabel": "搜索",
+    "searchLabel": "搜索特色",
     "filters": "筛选",
     "all": "全部",
     "families": {
@@ -2127,9 +2127,9 @@
     },
     "empty": "没有找到。换个词试试，或者取消筛选。",
     "cluster": "这里有{n}项，放大查看",
-    "mapLabel": "一城一艺地图",
+    "mapLabel": "城市特色地图",
     "detail": {
-      "back": "一城一艺",
+      "back": "特色",
       "gesture": "怎么做",
       "where": "去哪里看",
       "when": "什么时候去",
@@ -2137,7 +2137,7 @@
       "words": "要会的词",
       "bring": "带回家",
       "city": "看看{city}",
-      "others": "其他城市",
+      "others": "其他城市特色",
       "credit": "图片：维基百科",
       "listen": "听发音",
       "now": "现在正当季",

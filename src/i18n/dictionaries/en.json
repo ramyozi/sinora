@@ -1496,7 +1496,7 @@
   },
   "activities": {
     "meta": {
-      "title": "Activities and experiences - Sinora",
+      "title": "Places to go in China - Sinora",
       "description": "Explore hundreds of immersive activities and experiences across China: hikes, monuments, food, nightlife, nature. Filter, save, plan."
     },
     "title": "Activities and experiences",
@@ -1906,12 +1906,12 @@
       "home": "Home",
       "cities": "Cities",
       "agenda": "Events",
-      "todo": "To do",
+      "todo": "Places",
       "trip": "Trip",
       "prepare": "Prepare",
       "myTrip": "My trip",
       "main": "Main navigation",
-      "crafts": "Crafts"
+      "crafts": "Specialties"
     },
     "home": {
       "tripDay": "Day {n} of {m}",
@@ -1956,7 +1956,7 @@
       "now": "Right now",
       "airport": "Airport",
       "overview": "Overview",
-      "todo": "To do",
+      "todo": "Places",
       "agenda": "Events",
       "practical": "Practical",
       "sections": "City sections",
@@ -1984,8 +1984,8 @@
       "subtitle": "Festivals, shows and markets in 52 cities."
     },
     "todo": {
-      "title": "To do",
-      "inCity": "To do in {city}",
+      "title": "Places",
+      "inCity": "Places in {city}",
       "subtitle": "{n} places and experiences, ranked by our editors.",
       "search": "Place, district, mood",
       "allCities": "All cities",
@@ -2097,13 +2097,13 @@
   },
   "savoirFaire": {
     "meta": {
-      "title": "One city, one craft",
+      "title": "One city, one specialty",
       "description": "Hangzhou's tea, Suzhou's embroidery, Harbin's ice: what each city does better than anywhere else, where to see it and when to go."
     },
-    "title": "One city, one craft",
+    "title": "One city, one specialty",
     "intro": "What each city does better than anywhere else, where to see it with your own eyes and in which season.",
     "search": "Tea, embroidery, a city",
-    "searchLabel": "Search a craft",
+    "searchLabel": "Search a specialty",
     "filters": "Filters",
     "all": "All",
     "families": {
@@ -2124,14 +2124,14 @@
     "open": "Open",
     "close": "Close",
     "count": {
-      "one": "1 craft",
-      "other": "{n} crafts"
+      "one": "1 specialty",
+      "other": "{n} specialties"
     },
     "empty": "Nothing matches. Try another word or remove a filter.",
-    "cluster": "{n} crafts here, zoom in",
-    "mapLabel": "Map of crafts",
+    "cluster": "{n} specialties here, zoom in",
+    "mapLabel": "Map of specialties",
     "detail": {
-      "back": "Crafts",
+      "back": "Specialties",
       "gesture": "How it's done",
       "where": "Where to see it",
       "when": "When to go",
@@ -2139,13 +2139,13 @@
       "words": "Words to know",
       "bring": "To bring home",
       "city": "All of {city}",
-      "others": "Other crafts",
+      "others": "Other specialties",
       "credit": "Photo: Wikipedia",
       "listen": "Listen",
       "now": "It's the season right now",
       "next": "Next season from {month}"
     },
-    "cityBlock": "The local craft",
+    "cityBlock": "The local specialty",
     "monthRange": "{a} to {b}",
     "seasonFilter": "In season"
   }

@@ -1,6 +1,6 @@
-# Savoir-faire
+# Spécialités
 
-La section « Une ville, un savoir-faire » (`/savoir-faire`) met en avant ce qu'une ville fait mieux qu'ailleurs : le thé de Hangzhou, la broderie de Suzhou, la glace de Harbin, les nouilles de Lanzhou.
+La rubrique « Spécialités », titrée « Une ville, une spécialité » (adresse `/savoir-faire`), met en avant ce qu'une ville fait mieux qu'ailleurs : le thé de Hangzhou, la broderie de Suzhou, la glace de Harbin, les nouilles de Lanzhou.
 
 ## Où sont les données
 

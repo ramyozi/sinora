@@ -5,6 +5,12 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [3.6.3] - 2027-12-23
+
+### Modifié
+
+- Rubriques renommées pour mieux dire ce qu'elles montrent : « À faire » devient « Adresses » (Places, 好去处) et « Savoir-faire » devient « Spécialités » (Specialties, 特色), avec le titre « Une ville, une spécialité ». Les adresses des pages ne changent pas.
+
 ## [3.6.2] - 2027-12-22
 
 ### Modifié
@@ -584,7 +590,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.6.2...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v3.6.3...HEAD
+[3.6.3]: https://github.com/ramyozi/sinora/compare/v3.6.2...v3.6.3
 [3.6.2]: https://github.com/ramyozi/sinora/compare/v3.6.1...v3.6.2
 [3.6.1]: https://github.com/ramyozi/sinora/compare/v3.6.0...v3.6.1
 [3.6.0]: https://github.com/ramyozi/sinora/compare/v3.5.2...v3.6.0

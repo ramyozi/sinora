@@ -1544,16 +1544,17 @@
           "title": "Ce qui est mémorisé",
           "items": [
             "Le thème clair ou sombre et la langue choisis, dans le stockage local et deux cookies techniques (theme, NEXT_LOCALE).",
+            "Pour fonctionner sans réseau, le navigateur garde une copie des pages et images déjà consultées. Le bouton « Préparer pour le hors ligne » d'un voyage y ajoute ses pages et note la date de préparation dans le stockage local. Ces copies restent sur votre appareil.",
             "Aucun cookie publicitaire, aucune mesure d'audience, aucun profil."
           ]
         },
         {
           "title": "Services tiers",
           "items": [
-            "Votre navigateur charge les photos depuis Wikimedia et les fonds de carte depuis OpenFreeMap. Comme pour tout site consulté, ces services reçoivent votre adresse IP.",
+            "Les photos (Wikimedia) et les fonds de carte (OpenFreeMap) passent par le domaine de Sinora : votre navigateur ne contacte pas ces services, ils ne reçoivent pas votre adresse IP.",
             "La météo, la qualité de l'air et les textes de Wikipédia sont récupérés par le serveur de Sinora, sans aucune information vous concernant.",
             "Le site est hébergé par Vercel, qui conserve brièvement des journaux techniques (adresse IP, page demandée) pour la sécurité et le bon fonctionnement du service.",
-            "Le fichier agenda (.ics) est créé directement dans votre navigateur."
+            "Le fichier agenda (.ics), la carte en chinois et la version imprimable sont créés directement dans votre navigateur."
           ]
         },
         {
@@ -1563,7 +1564,7 @@
           ]
         }
       ],
-      "updated": "Dernière mise à jour : février 2027"
+      "updated": "Dernière mise à jour : mai 2027"
     }
   },
   "offline": {

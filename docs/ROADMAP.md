@@ -2,7 +2,7 @@
 
 Sinora est un compagnon de voyage pour la Chine : destinations, activités, événements datés, préparation du départ et carnet de voyage jour par jour. Ce document fixe le chemin jusqu'à la 1.0.0.
 
-## Où on en est (v0.8.0)
+## Où on en est (v0.9.1, gel de la 1.0.0)
 
 | Version | Contenu |
 | --- | --- |
@@ -12,8 +12,10 @@ Sinora est un compagnon de voyage pour la Chine : destinations, activités, év�
 | 0.6.0 | Recherche par nom de ville dans les trois langues, Xi'an, Chengdu, Tianjin et Chongqing, workflow dev, main, prod |
 | 0.7.0 | Deuxième vague du catalogue : huit grandes villes |
 | 0.8.0 | Audit : erreurs de production, parcours mobile complet, doublons |
+| 0.9.0 | Accès depuis la Chine : photos et cartes servies par le domaine du site |
+| 0.9.1 | Correctif urgent : relais des images Wikimedia par le serveur |
 
-Chiffres actuels : 52 destinations, 279 activités, 134 événements, trois langues (fr, en, zh).
+Chiffres actuels : 52 destinations, 265 activités, 139 événements, trois langues (fr, en, zh).
 
 ## Ce que veut dire 1.0.0
 
@@ -55,24 +57,24 @@ C'est la version qu'on garde pour la montrer. Elle regroupe ce qui était prévu
 
 **Sur place, sans réseau**
 
-- Application installable et consultable hors ligne (service worker).
-- Bouton « Préparer pour le hors ligne » sur un voyage du carnet : pages des villes, activités et événements du voyage, avec leurs images.
-- Fiches à montrer : nom et adresse en caractères chinois, en plein écran, pour chaque lieu du programme.
-- Programme du voyage imprimable et exportable en PDF.
+- Application consultable hors ligne (service worker). Fait (#258).
+- Bouton « Préparer pour le hors ligne » sur un voyage du carnet : pages des villes, activités et événements du voyage, avec leurs images. Fait (#258).
+- Fiches à montrer : nom et adresse en caractères chinois, en plein écran, pour chaque lieu du programme. Fait (#259).
+- Programme du voyage imprimable et exportable en PDF. Fait (#260).
 
 **Catalogue complet et fiable**
 
-- Mois vides comblés pour les grandes villes, minimums du test de couverture relevés.
-- Dates 2027 estimées confirmées à partir des annonces officielles, script de suivi.
-- `wikiTitle` vérifié pour chaque événement, exigé par un test.
-- Relecture des 279 activités.
+- Mois vides comblés pour les grandes villes, minimums du test de couverture relevés. Première passe faite (#262), à poursuivre en 1.0.x.
+- Dates 2027 estimées confirmées à partir des annonces officielles, script de suivi. Fait (#263) : issue mensuelle « Dates à confirmer ».
+- `wikiTitle` vérifié pour chaque événement, exigé par un test. Fait (#264).
+- Relecture des activités. Fait (#265) : contrôles automatiques, résumés en phrases entières, doublons écartés.
 
 **Qualité tenue par la CI**
 
-- Budgets Lighthouse bloquants sur les parcours clés.
-- Alertes sur les nouvelles erreurs de production.
-- Migrations du carnet testées depuis chaque version du stockage local.
-- Dépendances à jour, documentation et pages légales relues.
+- Budgets Lighthouse bloquants sur les parcours clés. Fait (#266).
+- Alertes sur les nouvelles erreurs de production. Fait (#267) : surveillance toutes les six heures.
+- Migrations du carnet testées depuis chaque version du stockage local. Fait (#268).
+- Dépendances à jour, documentation et pages légales relues. Fait (#269) ; les versions majeures (MapLibre 6, TypeScript 7, Vitest 5, ESLint 10) attendent la 1.1.
 
 **Recette** complète sur `main` pendant la semaine de gel : trois langues, mobile et bureau, hors ligne, accès depuis la Chine.
 

@@ -1543,17 +1543,18 @@
         {
           "title": "What is remembered",
           "items": [
-            "Your light or dark theme and chosen language, in local storage and two technical cookies (theme, NEXT_LOCALE).",
+            "Your light or dark theme and language, in local storage and two technical cookies (theme, NEXT_LOCALE).",
+            "To work without a connection, your browser keeps a copy of pages and images you have already viewed. A trip's \"Prepare for offline\" button adds its pages and records the preparation date in local storage. These copies stay on your device.",
             "No advertising cookies, no audience measurement, no profiling."
           ]
         },
         {
           "title": "Third-party services",
           "items": [
-            "Your browser loads photos from Wikimedia and map tiles from OpenFreeMap. As with any website, these services receive your IP address.",
+            "Photos (Wikimedia) and map tiles (OpenFreeMap) are served through Sinora's domain: your browser does not contact these services and they do not receive your IP address.",
             "Weather, air quality and Wikipedia texts are fetched by Sinora's server, without any information about you.",
-            "The site is hosted by Vercel, which briefly keeps technical logs (IP address, requested page) for security and reliability.",
-            "The calendar file (.ics) is created directly in your browser."
+            "The site is hosted by Vercel, which briefly keeps technical logs (IP address, requested page) for security and to keep the service running.",
+            "The calendar file (.ics), the Chinese card and the printable version are created directly in your browser."
           ]
         },
         {
@@ -1563,7 +1564,7 @@
           ]
         }
       ],
-      "updated": "Last updated: February 2027"
+      "updated": "Last updated: May 2027"
     }
   },
   "offline": {

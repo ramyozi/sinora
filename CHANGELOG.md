@@ -5,6 +5,15 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [2.1.0] - 2027-09-25
+
+### Ajouté
+
+- Bêta 2.0, carnet : bandeau marine avec la création d'un voyage en tête.
+- Bêta 2.0, planificateur : bandeau marine et choix entre itinéraire multi-villes et ville de base en un geste.
+- Bêta 2.0, page d'un voyage : frise des étapes avec la couleur de la région de chaque ville, ses dates et le nombre de jours passés.
+- Tests de bout en bout : création d'un voyage depuis le planificateur de la bêta, contrôle d'accessibilité du carnet et du planificateur en clair et en sombre.
+
 ## [2.0.0] - 2027-09-18
 
 ### Ajouté
@@ -374,7 +383,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.0.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/ramyozi/sinora/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/ramyozi/sinora/compare/v1.9.0...v2.0.0
 [1.9.0]: https://github.com/ramyozi/sinora/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/ramyozi/sinora/compare/v1.7.1...v1.8.0

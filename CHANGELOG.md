@@ -18,6 +18,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Contraste : le texte doré (qualité de l'air « mauvaise », badges de réservation, conseil devises) passe à un or plus foncé en thème clair pour être lisible.
 - Visa : règles mises à jour. L'exemption de 30 jours couvre 49 pays jusqu'au 31 décembre 2028 (la page annonçait « 38+ pays »), le transit 240 h 57 pays (au lieu de 54) et Hainan 61 (au lieu de 59). Ajout du visa Q (visite familiale).
 
 ## [1.1.1] - 2027-06-08

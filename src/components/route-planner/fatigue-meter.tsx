@@ -13,7 +13,7 @@ const dotColor: Record<FatigueLevel, string> = {
 
 const textColor: Record<FatigueLevel, string> = {
   calm: "text-jade",
-  moderate: "text-gold",
+  moderate: "text-gold-text",
   intense: "text-accent",
   exhausting: "text-accent",
 };

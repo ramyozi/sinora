@@ -17,6 +17,8 @@
   --accent-foreground: #ffffff;
   --jade: #10664c;
   --gold: #c8943b;
+  /* Or lisible en texte sur fond clair (contraste AA). */
+  --gold-text: #7a5510;
   --ring: #d8443a;
 }
 
@@ -34,6 +36,7 @@
   --accent-foreground: #1a1714;
   --jade: #38b48c;
   --gold: #d8a651;
+  --gold-text: #d8a651;
   --ring: #f0594b;
 }
 
@@ -50,6 +53,7 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-jade: var(--jade);
   --color-gold: var(--gold);
+  --color-gold-text: var(--gold-text);
   --color-ring: var(--ring);
 
   --font-sans: var(--font-geist-sans);

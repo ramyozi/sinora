@@ -9,8 +9,8 @@ import {
 const bandColor: Record<AqiBand, string> = {
   "very-good": "bg-jade/10 text-jade",
   good: "bg-jade/10 text-jade",
-  moderate: "bg-gold/10 text-gold",
-  poor: "bg-gold/15 text-gold",
+  moderate: "bg-gold/10 text-gold-text",
+  poor: "bg-gold/15 text-gold-text",
   "very-poor": "bg-accent/10 text-accent",
   extreme: "bg-accent/15 text-accent",
 };

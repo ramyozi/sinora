@@ -7,7 +7,7 @@ import { cn } from "@/lib/cn";
 const contextAccent: Record<BookingContext, string> = {
   "before-china": "bg-jade/10 text-jade",
   "in-china": "bg-accent/10 text-accent",
-  anytime: "bg-gold/10 text-gold",
+  anytime: "bg-gold/10 text-gold-text",
 };
 
 interface Props {

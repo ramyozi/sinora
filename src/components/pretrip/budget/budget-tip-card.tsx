@@ -5,7 +5,7 @@ import { cn } from "@/lib/cn";
 
 const kindAccent: Record<BudgetTip["kind"], string> = {
   payment: "bg-jade/10 text-jade",
-  currency: "bg-gold/10 text-gold",
+  currency: "bg-gold/10 text-gold-text",
   trap: "bg-accent/10 text-accent",
 };
 

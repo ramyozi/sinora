@@ -6,7 +6,7 @@ import {
   mediawiki,
   sleep,
 } from "./commons";
-import { openverseSearch } from "./openverse";
+import { commonsTitle, openverseSearch } from "./openverse";
 
 // ============================================================================
 // Candidats pour les photos d'illustration
@@ -167,11 +167,14 @@ for (const [key, categories] of Object.entries(SOURCES)) {
     if (category.startsWith("openverse:")) {
       const found = await openverseSearch(category.slice("openverse:".length));
       for (const [id, f] of found) {
-        if (!kept.has(f.page)) outside.set(id, f);
+        // Fichier Commons retrouvé par Openverse : traité comme les autres.
+        const title = commonsTitle(f.url);
+        if (title) {
+          if (!kept.has(title.slice(5).replaceAll(" ", "_")))
+            titles.push(title);
+        } else if (!kept.has(f.page)) outside.set(id, f);
       }
       console.log(`${key} / ${category} : ${found.size} fichiers`);
-      // Openverse limite les appels anonymes : on espace les recherches.
-      await sleep(4000);
       continue;
     }
     // « search: » : recherche plein texte dans les fichiers, pour les sujets

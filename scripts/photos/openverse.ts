@@ -24,7 +24,9 @@ export function openverseLicense(code: string, version?: string | null) {
   return `CC ${c.toUpperCase()}${version ? ` ${version}` : ""}`;
 }
 
-/** Photos libres, larges et grandes, pour une recherche donnée. */
+let blocked = false;
+
+/** Photos libres et larges pour une recherche donnée. */
 export async function openverseSearch(
   query: string,
   pages = 3,
@@ -39,19 +41,22 @@ export async function openverseSearch(
       page_size: "20",
       page: String(page),
     });
-    let results: OpenverseImage[] = [];
-    for (let attempt = 0; attempt < 4; attempt++) {
-      const res = await fetch(
-        `https://api.openverse.org/v1/images/?${params}`,
-        { headers: { "User-Agent": UA } },
-      ).catch(() => null);
-      if (res?.ok) {
-        results =
-          ((await res.json()) as { results?: OpenverseImage[] }).results ?? [];
-        break;
-      }
-      await sleep(3000 * (attempt + 1));
+    // Accès anonyme : 20 appels par minute, 200 par jour. Un appel toutes
+    // les 3,5 s reste sous la première limite. Si la limite du jour tombe,
+    // Openverse est laissé de côté pour le reste de l'exécution.
+    if (blocked) return out;
+    await sleep(3500);
+    const res = await fetch(`https://api.openverse.org/v1/images/?${params}`, {
+      headers: { "User-Agent": UA },
+    }).catch(() => null);
+    if (res?.status === 429) {
+      blocked = true;
+      console.log(`Openverse : limite atteinte à « ${query} », arrêt.`);
+      return out;
     }
+    const results: OpenverseImage[] = res?.ok
+      ? (((await res.json()) as { results?: OpenverseImage[] }).results ?? [])
+      : [];
     for (const r of results) {
       out.set(`openverse:${r.foreign_landing_url}`, {
         url: r.url,
@@ -64,7 +69,18 @@ export async function openverseSearch(
       });
     }
     if (results.length < 20) break;
-    await sleep(1000);
   }
   return out;
+}
+
+/**
+ * Titre Commons (« File:... ») d'une photo qu'Openverse a trouvée sur
+ * Commons : elle se traite alors comme un fichier Commons (vignette, crédit,
+ * affichage par le relais du site).
+ */
+export function commonsTitle(url: string): string | null {
+  const m = url.match(
+    /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?\w\/\w\w\/([^/?#]+)/,
+  );
+  return m ? `File:${decodeURIComponent(m[1]).replace(/_/g, " ")}` : null;
 }

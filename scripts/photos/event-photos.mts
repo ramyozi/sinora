@@ -3,6 +3,7 @@ import { getAllCities } from "../../src/data/cities/index";
 import { events } from "../../src/data/events/index";
 import { isPhotoUrl } from "../../src/lib/wikimedia";
 import { commonsFileInfo, isFreeLicense, mediawiki, sleep } from "./commons";
+import { commonsTitle, openverseSearch } from "./openverse";
 
 // ============================================================================
 // Photos Wikimedia Commons pour les événements sans image propre
@@ -13,6 +14,9 @@ import { commonsFileInfo, isFreeLicense, mediawiki, sleep } from "./commons";
 // chinois), le lieu seul, puis la ville et le titre chinois. Garde jusqu'à
 // six photos libres d'au moins
 // 800 px de large, à relire sur la planche contact avant intégration.
+// Openverse complète ensuite avec le titre anglais et le lieu : il retrouve
+// des fichiers Commons que la recherche de Commons rate. Seuls ces fichiers
+// Commons sont gardés, les pages d'événement créditant une page Commons.
 //
 // Sortie : { slug: [{ title, url, page, license, artist, thumb, query }] }
 // Lecture seule : le script ne modifie aucune donnée, on peut le relancer.
@@ -71,6 +75,26 @@ for (const e of targets) {
     }
     if (picks.length >= 12) break;
   }
+  const openQueries = [
+    e.title.en,
+    e.venue?.en && city ? `${e.venue.en} ${city.en}` : "",
+  ].filter(Boolean);
+  // En tête : la recherche Commons a déjà été relue lors des passes
+  // précédentes, les trouvailles d'Openverse sont les nouveautés.
+  const fresh: typeof picks = [];
+  for (const q of openQueries) {
+    for (const f of (await openverseSearch(q, 1)).values()) {
+      const title = commonsTitle(f.url);
+      if (title && isPhotoUrl(title) && !fresh.some((p) => p.title === title))
+        fresh.push({ title, query: `openverse: ${q}` });
+    }
+  }
+  picks.splice(
+    0,
+    picks.length,
+    ...fresh,
+    ...picks.filter((p) => !fresh.some((f) => f.title === p.title)),
+  );
   found.set(e.slug, picks);
 }
 

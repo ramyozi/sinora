@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import {
   ArrowRight,
+  CalendarCheck,
   List,
   Map as MapIcon,
   Search,
@@ -82,29 +83,32 @@ export function SavoirFaireExplorer({
   const [picked, setSelected] = useState<string | null | undefined>(undefined);
   const [view, setView] = useState<"map" | "list">("map");
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const [seasonOnly, setSeasonOnly] = useState(false);
   // Le mois se lit dans le navigateur : la page est servie depuis le cache.
   const month = useSyncExternalStore(
     noSubscribe,
     () => new Date().getMonth() + 1,
     () => null,
   );
-  const selected =
-    picked !== undefined
-      ? picked
-      : month === null
-        ? null
-        : (items.find((i) => i.months.length < 12 && i.months.includes(month))
-            ?.slug ?? null);
 
-  const visible = useMemo(
-    () =>
-      items.filter(
-        (i) =>
-          (families.length === 0 || families.includes(i.family)) &&
-          matchesQuery(i.search, query),
-      ),
-    [items, families, query],
-  );
+  const inSeason = (i: SfItem) =>
+    month !== null && i.months.length < 12 && i.months.includes(month);
+
+  const visible = useMemo(() => {
+    const now = (i: SfItem) =>
+      month !== null && i.months.length < 12 && i.months.includes(month);
+    const list = items.filter(
+      (i) =>
+        (families.length === 0 || families.includes(i.family)) &&
+        (!seasonOnly || now(i)) &&
+        matchesQuery(i.search, query),
+    );
+    // Ce qui est de saison passe en tête.
+    return [...list].sort((a, b) => Number(now(b)) - Number(now(a)));
+  }, [items, families, query, seasonOnly, month]);
+
+  const selected =
+    picked !== undefined ? picked : (items.find(inSeason)?.slug ?? null);
 
   const current = visible.find((i) => i.slug === selected) ?? null;
 
@@ -118,10 +122,22 @@ export function SavoirFaireExplorer({
       <button
         type="button"
         className="s-chip"
-        aria-pressed={families.length === 0}
-        onClick={() => setFamilies([])}
+        aria-pressed={families.length === 0 && !seasonOnly}
+        onClick={() => {
+          setFamilies([]);
+          setSeasonOnly(false);
+        }}
       >
         {labels.all}
+      </button>
+      <button
+        type="button"
+        className="s-chip sf-chip sf-chip-season"
+        aria-pressed={seasonOnly}
+        onClick={() => setSeasonOnly((v) => !v)}
+      >
+        <CalendarCheck className="size-4" aria-hidden />
+        {labels.seasonFilter}
       </button>
       {FAMILIES.map((f) => (
         <button
@@ -165,8 +181,10 @@ export function SavoirFaireExplorer({
             onClick={() => setFiltersOpen((o) => !o)}
           >
             <SlidersHorizontal className="size-5" aria-hidden />
-            {families.length > 0 ? (
-              <span className="sf-badge">{families.length}</span>
+            {families.length + Number(seasonOnly) > 0 ? (
+              <span className="sf-badge">
+                {families.length + Number(seasonOnly)}
+              </span>
             ) : null}
           </button>
         </div>

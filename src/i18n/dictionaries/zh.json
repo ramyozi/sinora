@@ -2139,9 +2139,12 @@
       "city": "看看{city}",
       "others": "其他城市",
       "credit": "图片：维基百科",
-      "listen": "听发音"
+      "listen": "听发音",
+      "now": "现在正当季",
+      "next": "下一季从{month}开始"
     },
     "cityBlock": "本地特色",
-    "monthRange": "{a}至{b}"
+    "monthRange": "{a}至{b}",
+    "seasonFilter": "当季"
   }
 }

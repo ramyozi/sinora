@@ -7,7 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Ajouté
 
-- Section « Une ville, un savoir-faire » : une carte des spécialités de douze villes (thé, artisanat, cuisine, fêtes, nature) avec recherche et filtres, et pour chacune une fiche avec le geste, les lieux où le voir, la saison, une journée type, quelques mots en chinois et quoi rapporter. Les pages ville concernées y renvoient.
+- Section « Une ville, un savoir-faire » : une carte des spécialités de 23 villes, du thé de Hangzhou à l'écriture dongba de Lijiang en passant par la danse du lion de Foshan et les pastéis de nata de Macao. Recherche, filtres par famille et filtre « De saison », avec ce qui est de saison en tête de liste. Chaque spécialité a sa fiche : le geste, les lieux où le voir, la saison et la prochaine date, une journée type, quelques mots en chinois et quoi rapporter. Les pages ville concernées y renvoient.
 
 ## [3.5.2] - 2027-12-15
 

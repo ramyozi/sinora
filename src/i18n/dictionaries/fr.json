@@ -2141,9 +2141,12 @@
       "city": "Tout voir à {city}",
       "others": "Autres savoir-faire",
       "credit": "Photo : Wikipedia",
-      "listen": "Écouter"
+      "listen": "Écouter",
+      "now": "C'est la saison en ce moment",
+      "next": "Prochaine saison à partir de {month}"
     },
     "cityBlock": "Le savoir-faire d'ici",
-    "monthRange": "{a} à {b}"
+    "monthRange": "{a} à {b}",
+    "seasonFilter": "De saison"
   }
 }

@@ -73,6 +73,7 @@ export default async function SavoirFairePage({
     searchLabel: t.searchLabel,
     filters: t.filters,
     all: t.all,
+    seasonFilter: t.seasonFilter,
     families: t.families,
     list: t.list,
     map: t.map,

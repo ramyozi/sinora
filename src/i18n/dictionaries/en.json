@@ -2141,9 +2141,12 @@
       "city": "All of {city}",
       "others": "Other crafts",
       "credit": "Photo: Wikipedia",
-      "listen": "Listen"
+      "listen": "Listen",
+      "now": "It's the season right now",
+      "next": "Next season from {month}"
     },
     "cityBlock": "The local craft",
-    "monthRange": "{a} to {b}"
+    "monthRange": "{a} to {b}",
+    "seasonFilter": "In season"
   }
 }

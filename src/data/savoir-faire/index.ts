@@ -1,5 +1,8 @@
-import { savoirFaireDataset } from "./dataset";
+import { savoirFaireDataset as premiers } from "./dataset";
+import { savoirFaireVilles } from "./dataset-villes";
 import type { Family, SavoirFaire } from "./types";
+
+const savoirFaireDataset = [...premiers, ...savoirFaireVilles];
 
 export type { DayStep, Family, SavoirFaire, Word } from "./types";
 export { FAMILIES } from "./types";

@@ -8,7 +8,7 @@ import type { SavoirFaire } from "@/data/savoir-faire";
 import type { WikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { fmt } from "@/lib/format";
 import { localizedPath } from "@/lib/navigation";
-import { formatSeason, monthName } from "@/lib/savoir-faire";
+import { formatSeason, monthName, nextSeasonStart } from "@/lib/savoir-faire";
 import { PhotoHero, SectionHead, Thumb } from "@/components/v2/ui/primitives";
 import { ActivityTile } from "@/components/v2/activities/activity-tile";
 import { FamilyIcon, familyClass } from "./family";
@@ -54,6 +54,9 @@ export function CraftPage({
   const d = t.detail;
   const path = (p: string) => localizedPath(p, locale);
   const glyphs = Array.from(entry.hanzi).slice(0, 4);
+  const allYear = entry.months.length >= 12;
+  const isNow = !allYear && entry.months.includes(month);
+  const next = isNow ? null : nextSeasonStart(entry.months, month);
 
   return (
     <article className={`sf-craft ${familyClass(entry.family)}`}>
@@ -143,6 +146,13 @@ export function CraftPage({
           <SectionHead title={d.when} />
           <div className="sf-season">
             <p className="s-b">{formatSeason(entry.months, locale, t)}</p>
+            {isNow ? (
+              <p className="sf-seasonnow sf-is-now">{d.now}</p>
+            ) : next !== null ? (
+              <p className="sf-seasonnow">
+                {fmt(d.next, { month: monthName(next, locale) })}
+              </p>
+            ) : null}
             <ol className="sf-months" aria-hidden>
               {Array.from({ length: 12 }, (_, i) => i + 1).map((m) => (
                 <li

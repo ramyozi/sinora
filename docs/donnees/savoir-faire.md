@@ -4,7 +4,7 @@ La section « Une ville, un savoir-faire » (`/savoir-faire`) met en avant ce qu
 
 ## Où sont les données
 
-`src/data/savoir-faire/dataset.ts`, une entrée par savoir-faire, saisie à la main. Chaque entrée porte :
+`src/data/savoir-faire/dataset.ts` (première série) et `dataset-villes.ts` (villes aux thèmes plus pointus), une entrée par savoir-faire, saisie à la main. Chaque entrée porte :
 
 | Champ                  | Rôle                                                                          |
 | ---------------------- | ----------------------------------------------------------------------------- |
@@ -28,7 +28,8 @@ Les textes sont en trois langues, comme le reste des données. Pour les souvenir
 ## Affichage
 
 - La carte (`src/components/v2/savoir-faire/sf-map.tsx`) pose une pastille par ville. Les pastilles trop proches à l'écran se regroupent derrière un « +n » qui zoome sur le groupe. Sur mobile, la carte prend l'écran, avec une seule barre de recherche ; les filtres et la liste s'ouvrent à la demande.
-- La fiche (`craft-page.tsx`) reprend la couleur de la famille pour les titres, le calendrier et la journée type.
+- Le filtre « De saison » ne garde que ce qui est de saison ce mois-ci, et la liste met ces savoir-faire en tête. Le mois est lu dans le navigateur, la page étant servie depuis le cache.
+- La fiche (`craft-page.tsx`) indique si c'est la saison ou à partir de quel mois elle revient, et reprend la couleur de la famille pour les titres, le calendrier et la journée type.
 - Une page ville qui a un savoir-faire le met en avant avant ses lieux incontournables.
 
 La section ne vise que la nouvelle interface : avec l'ancienne, ses pages répondent 404.

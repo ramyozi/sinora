@@ -1967,3 +1967,26 @@ html.dark[data-ui="v2"] .sf-now {
   background: var(--sf-solid);
   color: #fff;
 }
+.sf-chip-season {
+  --sf-c: #1f7a57;
+  --sf-solid: #1f7a57;
+}
+.sf-seasonnow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 650;
+  background: var(--s-sb);
+  color: var(--s-txt);
+}
+.sf-seasonnow.sf-is-now {
+  background: var(--s-ok);
+  color: var(--s-est);
+}
+html.dark[data-ui="v2"] .sf-seasonnow.sf-is-now {
+  color: #7fd6b0;
+}

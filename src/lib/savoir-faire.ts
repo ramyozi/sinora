@@ -102,3 +102,17 @@ export function groupClose(
   }
   return groups.map((g) => ({ lead: g.lead.id, members: g.members }));
 }
+
+/** Premier mois de la prochaine saison après `month`, ou null si toute l'année. */
+export function nextSeasonStart(
+  months: number[],
+  month: number,
+): number | null {
+  const starts = monthRanges(months)
+    .filter(([a, b]) => !(a === 1 && b === 12))
+    .map(([a]) => a);
+  if (starts.length === 0) return null;
+  return starts
+    .map((m) => ({ m, gap: (m - month + 12) % 12 || 12 }))
+    .sort((x, y) => x.gap - y.gap)[0].m;
+}

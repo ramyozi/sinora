@@ -26,9 +26,9 @@ test("filtre par famille sur grand écran", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/fr/savoir-faire");
   await page.getByRole("button", { name: "Thé", exact: true }).click();
-  await expect(page.getByText("2 savoir-faire")).toBeVisible();
+  await expect(page.getByText("3 savoir-faire")).toBeVisible();
   await page.getByRole("button", { name: "Tout", exact: true }).click();
-  await expect(page.getByText("12 savoir-faire")).toBeVisible();
+  await expect(page.getByText("23 savoir-faire")).toBeVisible();
 });
 
 test("la page ville renvoie vers son savoir-faire", async ({ page }) => {

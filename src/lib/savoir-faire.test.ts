@@ -4,6 +4,7 @@ import {
   groupClose,
   matchesQuery,
   monthRanges,
+  nextSeasonStart,
 } from "./savoir-faire";
 
 const fr = { allYear: "Toute l'année", monthRange: "{a} à {b}" };
@@ -60,5 +61,17 @@ describe("groupClose", () => {
       lead: "b",
       members: ["b", "a"],
     });
+  });
+});
+
+describe("nextSeasonStart", () => {
+  it("donne le début de la prochaine saison", () => {
+    expect(nextSeasonStart([3, 4, 5], 1)).toBe(3);
+    expect(nextSeasonStart([3, 4, 5], 7)).toBe(3);
+    expect(nextSeasonStart([3, 4, 5, 9, 10, 11], 6)).toBe(9);
+    expect(nextSeasonStart([12, 1, 2], 6)).toBe(12);
+    expect(nextSeasonStart([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], 6)).toBe(
+      null,
+    );
   });
 });

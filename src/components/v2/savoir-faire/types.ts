@@ -26,6 +26,7 @@ export interface SfLabels {
   searchLabel: string;
   filters: string;
   all: string;
+  seasonFilter: string;
   families: Record<Family, string>;
   list: string;
   map: string;

@@ -10,6 +10,8 @@ const PAGES = [
   "/fr/events",
   "/fr/events/beijing-yuyuantan-cherry-blossom",
   "/fr/activites",
+  "/fr/savoir-faire",
+  "/fr/savoir-faire/the-longjing",
   "/fr/route-planner",
   "/fr/route-planner?mode=base",
   "/fr/journal",

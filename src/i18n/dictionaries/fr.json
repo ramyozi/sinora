@@ -1910,7 +1910,8 @@
       "trip": "Voyage",
       "prepare": "Préparer",
       "myTrip": "Mon voyage",
-      "main": "Navigation principale"
+      "main": "Navigation principale",
+      "crafts": "Savoir-faire"
     },
     "home": {
       "tripDay": "Jour {n} sur {m}",
@@ -2093,5 +2094,56 @@
       "copied": "Lien copié",
       "hint": "Les événements se mettent à jour chaque jour."
     }
+  },
+  "savoirFaire": {
+    "meta": {
+      "title": "Une ville, un savoir-faire",
+      "description": "Le thé de Hangzhou, la broderie de Suzhou, la glace de Harbin : ce que chaque ville fait mieux qu'ailleurs, où le voir et quand y aller."
+    },
+    "title": "Une ville, un savoir-faire",
+    "intro": "Ce que chaque ville fait mieux qu'ailleurs, où le voir de ses yeux et à quelle saison.",
+    "search": "Thé, broderie, une ville",
+    "searchLabel": "Rechercher un savoir-faire",
+    "filters": "Filtres",
+    "all": "Tout",
+    "families": {
+      "the": "Thé",
+      "artisanat": "Artisanat",
+      "cuisine": "Cuisine",
+      "fete": "Fêtes",
+      "nature": "Nature"
+    },
+    "list": "Liste",
+    "map": "Carte",
+    "places": {
+      "one": "1 lieu",
+      "other": "{n} lieux"
+    },
+    "allYear": "Toute l'année",
+    "inSeason": "C'est la saison",
+    "open": "Voir la fiche",
+    "close": "Fermer",
+    "count": {
+      "one": "1 savoir-faire",
+      "other": "{n} savoir-faire"
+    },
+    "empty": "Rien ne correspond. Essayez un autre mot ou retirez un filtre.",
+    "cluster": "{n} savoir-faire ici, zoomer",
+    "mapLabel": "Carte des savoir-faire",
+    "detail": {
+      "back": "Savoir-faire",
+      "gesture": "Le geste",
+      "where": "Où le vivre",
+      "when": "Quand y aller",
+      "day": "Une journée",
+      "words": "Les mots à connaître",
+      "bring": "À rapporter",
+      "city": "Tout voir à {city}",
+      "others": "Autres savoir-faire",
+      "credit": "Photo : Wikipedia",
+      "listen": "Écouter"
+    },
+    "cityBlock": "Le savoir-faire d'ici",
+    "monthRange": "{a} à {b}"
   }
 }

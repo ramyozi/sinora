@@ -34,6 +34,7 @@ import {
 } from "@/data/events";
 import { imageFromUrl } from "@/lib/api/providers/wiki-image";
 import { V2CityPage } from "@/components/v2/city/city-page";
+import { getSavoirFaireForCity } from "@/data/savoir-faire";
 import { uiOf } from "@/lib/render-mode";
 
 // Villes générées au build pour le mode par défaut ; les autres modes le
@@ -148,6 +149,7 @@ export default async function CityPage({
           activityCount: explore.activityCount,
           events: explore.events.slice(0, 4),
           nearby,
+          crafts: getSavoirFaireForCity(city.slug),
           nearbyRadiusKm: NEARBY_RADIUS_KM,
         }}
         practical={

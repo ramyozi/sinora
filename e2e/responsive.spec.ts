@@ -39,6 +39,7 @@ const PAGES = [
   "/fr/events/macao-fireworks-contest",
   "/fr/activites/forbidden-city-imperial-walk",
   "/fr/preparer",
+  "/fr/savoir-faire/nouilles-lanzhou",
   "/fr/preparer/phrases",
   "/fr/preparer/visa",
   "/fr/journal",

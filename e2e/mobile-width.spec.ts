@@ -12,6 +12,8 @@ const PAGES = [
   "/fr/events?city=lanzhou",
   "/fr/activites",
   "/fr/activites/forbidden-city-imperial-walk",
+  "/fr/savoir-faire",
+  "/fr/savoir-faire/glace-harbin",
   "/fr/preparer",
   "/fr/preparer/phrases",
   "/fr/route-planner",

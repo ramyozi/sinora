@@ -1910,7 +1910,8 @@
       "trip": "Trip",
       "prepare": "Prepare",
       "myTrip": "My trip",
-      "main": "Main navigation"
+      "main": "Main navigation",
+      "crafts": "Crafts"
     },
     "home": {
       "tripDay": "Day {n} of {m}",
@@ -2093,5 +2094,56 @@
       "copied": "Link copied",
       "hint": "Events update every day."
     }
+  },
+  "savoirFaire": {
+    "meta": {
+      "title": "One city, one craft",
+      "description": "Hangzhou's tea, Suzhou's embroidery, Harbin's ice: what each city does better than anywhere else, where to see it and when to go."
+    },
+    "title": "One city, one craft",
+    "intro": "What each city does better than anywhere else, where to see it with your own eyes and in which season.",
+    "search": "Tea, embroidery, a city",
+    "searchLabel": "Search a craft",
+    "filters": "Filters",
+    "all": "All",
+    "families": {
+      "the": "Tea",
+      "artisanat": "Crafts",
+      "cuisine": "Food",
+      "fete": "Festivals",
+      "nature": "Nature"
+    },
+    "list": "List",
+    "map": "Map",
+    "places": {
+      "one": "1 place",
+      "other": "{n} places"
+    },
+    "allYear": "All year",
+    "inSeason": "In season now",
+    "open": "Open",
+    "close": "Close",
+    "count": {
+      "one": "1 craft",
+      "other": "{n} crafts"
+    },
+    "empty": "Nothing matches. Try another word or remove a filter.",
+    "cluster": "{n} crafts here, zoom in",
+    "mapLabel": "Map of crafts",
+    "detail": {
+      "back": "Crafts",
+      "gesture": "How it's done",
+      "where": "Where to see it",
+      "when": "When to go",
+      "day": "A day",
+      "words": "Words to know",
+      "bring": "To bring home",
+      "city": "All of {city}",
+      "others": "Other crafts",
+      "credit": "Photo: Wikipedia",
+      "listen": "Listen"
+    },
+    "cityBlock": "The local craft",
+    "monthRange": "{a} to {b}"
   }
 }

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {
   ChevronLeft,
+  ChevronRight,
   Clock,
   Plane,
   Plus,
@@ -27,6 +28,8 @@ import {
   Thumb,
 } from "@/components/v2/ui/primitives";
 import { ActivityTile } from "@/components/v2/activities/activity-tile";
+import type { SavoirFaire } from "@/data/savoir-faire";
+import { FamilyIcon, familyClass } from "@/components/v2/savoir-faire/family";
 
 export interface V2CityData {
   city: City;
@@ -48,6 +51,8 @@ export interface V2CityData {
     image: WikiLeadImage | null;
   }[];
   nearbyRadiusKm: number;
+  /** Savoir-faire de la ville, mis en avant avant les lieux. */
+  crafts: SavoirFaire[];
 }
 
 /**
@@ -208,6 +213,33 @@ export function V2CityPage({
               />
             </div>
           </section>
+
+          {data.crafts.length > 0 ? (
+            <section className="s-sec px-4 md:px-8 lg:px-0">
+              {data.crafts.map((craft) => (
+                <Link
+                  key={craft.slug}
+                  href={path(`/savoir-faire/${craft.slug}`)}
+                  className={`sf-cityblock ${familyClass(craft.family)}`}
+                >
+                  <span className="sf-cityicon" aria-hidden>
+                    <FamilyIcon family={craft.family} className="size-6" />
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="sf-fam">{dict.savoirFaire.cityBlock}</span>
+                    <span className="s-b block">{craft.name[locale]}</span>
+                    <span className="s-sm s-mut line-clamp-2">
+                      {craft.tagline[locale]}
+                    </span>
+                  </span>
+                  <ChevronRight
+                    className="size-5 flex-none text-[var(--s-mut)]"
+                    aria-hidden
+                  />
+                </Link>
+              ))}
+            </section>
+          ) : null}
 
           {data.activities.length > 0 ? (
             <section className="s-sec">

@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Ajouté
+
+- Section « Une ville, un savoir-faire » : une carte des spécialités de douze villes (thé, artisanat, cuisine, fêtes, nature) avec recherche et filtres, et pour chacune une fiche avec le geste, les lieux où le voir, la saison, une journée type, quelques mots en chinois et quoi rapporter. Les pages ville concernées y renvoient.
+
 ## [3.5.2] - 2027-12-15
 
 ### Modifié

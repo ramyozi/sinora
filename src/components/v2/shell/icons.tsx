@@ -3,6 +3,7 @@ import {
   ClipboardCheck,
   House,
   MapPinned,
+  Palette,
   Route,
   Sparkles,
 } from "lucide-react";
@@ -13,6 +14,7 @@ const ICONS = {
   cities: MapPinned,
   agenda: CalendarDays,
   todo: Sparkles,
+  crafts: Palette,
   trip: Route,
   prepare: ClipboardCheck,
 } satisfies Record<NavIcon, unknown>;

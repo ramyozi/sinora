@@ -4,6 +4,7 @@ import { getCitySlugs } from "@/data/cities";
 import { pretripModules } from "@/data/pretrip/modules";
 import { getAllEvents } from "@/data/events";
 import { getAllActivities } from "@/data/activities";
+import { getAllSavoirFaire } from "@/data/savoir-faire";
 
 import { SITE_URL } from "@/lib/site";
 
@@ -27,7 +28,7 @@ function entry(
 }
 
 // Sitemap complet : accueil, destinations, villes, planner, evenements,
-// activites et preparation. Le carnet, propre a chaque navigateur, en est exclu.
+// activites, savoir-faire et preparation. Le carnet, propre a chaque navigateur, en est exclu.
 export default function sitemap(): MetadataRoute.Sitemap {
   const out: MetadataRoute.Sitemap = [];
   out.push(...entry("", "weekly", 1));
@@ -45,6 +46,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   out.push(...entry("/activites", "weekly", 0.85));
   for (const activity of getAllActivities()) {
     out.push(...entry(`/activites/${activity.slug}`, "monthly", 0.5));
+  }
+  out.push(...entry("/savoir-faire", "monthly", 0.7));
+  for (const craft of getAllSavoirFaire()) {
+    out.push(...entry(`/savoir-faire/${craft.slug}`, "monthly", 0.6));
   }
   out.push(...entry("/preparer", "weekly", 0.85));
   for (const m of pretripModules) {

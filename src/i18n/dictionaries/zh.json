@@ -1908,7 +1908,8 @@
       "trip": "行程",
       "prepare": "准备",
       "myTrip": "我的行程",
-      "main": "主导航"
+      "main": "主导航",
+      "crafts": "一城一艺"
     },
     "home": {
       "tripDay": "第 {n} 天，共 {m} 天",
@@ -2091,5 +2092,56 @@
       "copied": "链接已复制",
       "hint": "活动每天自动更新。"
     }
+  },
+  "savoirFaire": {
+    "meta": {
+      "title": "一城一艺",
+      "description": "杭州的茶、苏州的绣、哈尔滨的冰：每座城市最拿手的是什么，去哪里看，什么时候去。"
+    },
+    "title": "一城一艺",
+    "intro": "每座城市最拿手的是什么，去哪里亲眼看，什么季节最好。",
+    "search": "茶、刺绣、城市",
+    "searchLabel": "搜索",
+    "filters": "筛选",
+    "all": "全部",
+    "families": {
+      "the": "茶",
+      "artisanat": "手艺",
+      "cuisine": "美食",
+      "fete": "节庆",
+      "nature": "自然"
+    },
+    "list": "列表",
+    "map": "地图",
+    "places": {
+      "one": "1个地点",
+      "other": "{n}个地点"
+    },
+    "allYear": "全年",
+    "inSeason": "正当季",
+    "open": "查看",
+    "close": "关闭",
+    "count": {
+      "one": "1项",
+      "other": "{n}项"
+    },
+    "empty": "没有找到。换个词试试，或者取消筛选。",
+    "cluster": "这里有{n}项，放大查看",
+    "mapLabel": "一城一艺地图",
+    "detail": {
+      "back": "一城一艺",
+      "gesture": "怎么做",
+      "where": "去哪里看",
+      "when": "什么时候去",
+      "day": "一天的安排",
+      "words": "要会的词",
+      "bring": "带回家",
+      "city": "看看{city}",
+      "others": "其他城市",
+      "credit": "图片：维基百科",
+      "listen": "听发音"
+    },
+    "cityBlock": "本地特色",
+    "monthRange": "{a}至{b}"
   }
 }

@@ -3,7 +3,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import { localizedPath } from "@/lib/navigation";
 
 export type NavIcon =
-  "home" | "cities" | "agenda" | "todo" | "trip" | "prepare";
+  "home" | "cities" | "agenda" | "todo" | "crafts" | "trip" | "prepare";
 
 export interface NavItem {
   icon: NavIcon;
@@ -46,6 +46,7 @@ export function headerItems(locale: Locale, dict: Dictionary): NavItem[] {
     item("cities", n.cities, "/destinations"),
     item("agenda", n.agenda, "/events"),
     item("todo", n.todo, "/activites"),
+    item("crafts", n.crafts, "/savoir-faire"),
     item("prepare", n.prepare, "/preparer"),
     item("trip", n.myTrip, "/journal"),
   ];

@@ -8,6 +8,7 @@ Tout le contenu du site est dans le dépôt, sous `src/data/`. Aucune base de do
 | [Lieux](lieux.md)                         | Lieux à faire : saisie à la main, génération, OpenStreetMap, Wikivoyage |
 | [Événements](evenements.md)               | Agenda, fêtes déclinées par ville, dates estimées                       |
 | [Photos](photos.md)                       | Photos des lieux et des événements, illustrations, crédits              |
+| [Savoir-faire](savoir-faire.md)           | Un savoir-faire par ville : geste, saison, lieux, mots, souvenirs       |
 
 ## Le principe
 

@@ -1,6 +1,12 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { defaultLocale, isLocale, locales } from "@/i18n/config";
 import { parseUiParam, UI_COOKIE, UI_COOKIE_MAX_AGE } from "@/lib/ui-version";
+import {
+  modeFromCookies,
+  modeSegment,
+  parseModeSegment,
+} from "@/lib/render-mode";
+import { SEASON_COOKIE } from "@/lib/season-cookie";
 
 const LOCALE_COOKIE = "NEXT_LOCALE";
 
@@ -46,10 +52,25 @@ export function proxy(request: NextRequest) {
 
   const { pathname } = request.nextUrl;
 
+  // Adresse interne déjà préfixée (image de partage, appel réécrit) : on la
+  // laisse passer telle quelle.
+  if (parseModeSegment(pathname.split("/")[1] ?? "")) return;
+
   const hasLocale = locales.some(
     (locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`),
   );
-  if (hasLocale) return;
+  if (hasLocale) {
+    // Les réglages du visiteur choisissent la version en cache de la page
+    // (voir lib/render-mode.ts). L'adresse affichée ne change pas.
+    const mode = modeFromCookies({
+      ui: request.cookies.get(UI_COOKIE)?.value,
+      season: request.cookies.get(SEASON_COOKIE)?.value,
+      theme: request.cookies.get("theme")?.value,
+    });
+    const url = request.nextUrl.clone();
+    url.pathname = `/${modeSegment(mode)}${pathname}`;
+    return NextResponse.rewrite(url);
+  }
 
   const locale = resolveLocale(request);
   const url = request.nextUrl.clone();

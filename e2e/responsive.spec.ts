@@ -232,7 +232,11 @@ for (const scheme of ["light", "dark"] as const) {
         for (const list of LISTS) {
           for (const view of list.views.filter((v) => v !== "map")) {
             await page.goto(`${list.path}?view=${view}`);
-            await page.waitForLoadState("networkidle");
+            // Les fiches liées sont des pages en cache, préchargées en entier
+            // dès qu'elles apparaissent : le réseau ne se calme pas tout de
+            // suite sur un serveur froid. La liste rendue suffit à l'analyse.
+            await page.waitForLoadState("load");
+            await page.locator("main").first().waitFor();
             const { violations } = await new AxeBuilder({ page })
               .exclude(".maplibregl-canvas")
               .analyze();

@@ -24,10 +24,10 @@ export function ThemeToggle() {
     const value = next ? "dark" : "light";
     document.documentElement.classList.toggle("dark", next);
     localStorage.setItem("theme", value);
-    // Cookie : permet au layout serveur de connaitre le theme et d'appliquer
-    // la classe dark sur <html> au render. Sans ca, un changement de locale
-    // re-render <html> sans la classe et React la retire pendant la
-    // reconciliation. SameSite Lax + un an pour persister entre sessions.
+    // Cookie : le proxy le lit pour servir la version de la page qui porte
+    // déjà la classe dark sur <html> (lib/render-mode.ts). Sans ça, un
+    // changement de langue re-rend <html> sans la classe et React la retire.
+    // SameSite Lax et un an pour persister entre sessions.
     document.cookie = `theme=${value}; path=/; max-age=31536000; samesite=lax`;
   }
 

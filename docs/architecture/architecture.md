@@ -10,7 +10,7 @@ composants qui en ont besoin (sélecteur de langue, bascule de thème).
 
 Trois langues : français, anglais, chinois simplifié.
 
-- Toutes les routes vivent sous le segment dynamique `app/[locale]`.
+- Toutes les routes vivent sous `app/[mode]/[locale]`. Le segment `[mode]` n'apparaît jamais dans l'adresse : le proxy (`src/proxy.ts`) le déduit des cookies du visiteur (interface, habillage des fêtes, thème) et réécrit la requête. Aucune page ne lit les cookies elle-même, ce qui permet de les garder en cache : chaque combinaison de réglages a sa version, refaite au plus une fois par jour. Voir `src/lib/render-mode.ts`.
 - Le fichier `src/proxy.ts` détecte la langue (cookie `NEXT_LOCALE`, puis `Accept-Language`)
   et redirige les chemins sans préfixe de langue.
 - Les contenus sont stockés dans des dictionnaires JSON (`src/i18n/dictionaries/`), chargés

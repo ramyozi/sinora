@@ -17,7 +17,7 @@ export type SeasonKey =
 export type SeasonMotif =
   "lanterns" | "willow" | "waves" | "stars" | "moon" | "crowd" | "snow";
 
-export const SEASON_COOKIE = "sinora-season";
+export { SEASON_COOKIE } from "./season-cookie";
 
 interface SeasonDef {
   key: SeasonKey;

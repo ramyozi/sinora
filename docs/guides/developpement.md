@@ -34,7 +34,7 @@ Le build réécrit parfois `AGENTS.md` : si `git status` le montre modifié sans
 
 ```
 src/
-  app/[locale]/       pages par langue (fr, en, zh)
+  app/[mode]/[locale]/ pages par langue (fr, en, zh), mode posé par le proxy
   app/api/            routes d'API (bascule d'interface, etc.)
   app/media/          relais des images Wikimedia (accès depuis la Chine)
   components/v2/      nouvelle interface

@@ -1889,6 +1889,22 @@
       "visa": "Visa",
       "esim": "eSIM",
       "pay": "Payment"
+    },
+    "cities": {
+      "title": "{n} cities",
+      "subtitle": "Grouped by region, like the lines of a metro map.",
+      "search": "Search for a city",
+      "list": "List",
+      "map": "Map",
+      "view": "View",
+      "all": "All",
+      "line": "{region} line",
+      "count": "{n} cities",
+      "more": "Show {n} more",
+      "less": "Show less",
+      "places": "{n} places",
+      "none": "No city matches this search.",
+      "regions": "Regions"
     }
   }
 }

@@ -1889,6 +1889,22 @@
       "visa": "签证",
       "esim": "eSIM",
       "pay": "支付"
+    },
+    "cities": {
+      "title": "{n} 座城市",
+      "subtitle": "按地区排列，就像地铁线路图。",
+      "search": "搜索城市",
+      "list": "列表",
+      "map": "地图",
+      "view": "显示方式",
+      "all": "全部",
+      "line": "{region}线",
+      "count": "{n} 座城市",
+      "more": "再看 {n} 座",
+      "less": "收起",
+      "places": "{n} 个地点",
+      "none": "没有符合搜索的城市。",
+      "regions": "地区"
     }
   }
 }

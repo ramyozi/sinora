@@ -1889,6 +1889,22 @@
       "visa": "Visa",
       "esim": "eSIM",
       "pay": "Paiement"
+    },
+    "cities": {
+      "title": "{n} villes",
+      "subtitle": "Rangées par région, comme les lignes d'un plan de métro.",
+      "search": "Chercher une ville",
+      "list": "Liste",
+      "map": "Carte",
+      "view": "Affichage",
+      "all": "Toutes",
+      "line": "Ligne {region}",
+      "count": "{n} villes",
+      "more": "Voir les {n} autres",
+      "less": "Réduire",
+      "places": "{n} lieux",
+      "none": "Aucune ville ne correspond à cette recherche.",
+      "regions": "Régions"
     }
   }
 }

@@ -22,6 +22,9 @@ import { getWikiLeadImage } from "@/lib/api/providers/wiki-image";
 import { Container } from "@/components/ui/container";
 import { DestinationsExplorer } from "@/components/destinations/destinations-explorer";
 import { FilterBar } from "@/components/destinations/filter-bar";
+import { CitiesExplorer } from "@/components/v2/cities/cities-explorer";
+import { getAllActivities } from "@/data/activities";
+import { getUi } from "@/lib/ui-version.server";
 
 export async function generateMetadata({
   params,
@@ -58,6 +61,28 @@ export default async function DestinationsPage({
 
   const sp = await searchParams;
   const dict = await getDictionary(locale);
+
+  if ((await getUi()) === "v2") {
+    const all = sortCitiesByName(getAllCities(), locale);
+    const images = await Promise.all(
+      all.map((city) => getWikiLeadImage(city.wikiTitle)),
+    );
+    const places: Record<string, number> = {};
+    for (const a of getAllActivities()) {
+      places[a.citySlug] = (places[a.citySlug] ?? 0) + 1;
+    }
+    return (
+      <CitiesExplorer
+        locale={locale}
+        dict={dict}
+        cities={all}
+        places={places}
+        images={Object.fromEntries(all.map((c, i) => [c.slug, images[i] ?? null]))}
+        initialQuery={typeof sp.q === "string" ? sp.q : ""}
+        initialRegion={pickValid<CityRegion>(sp.region, REGIONS) ?? null}
+      />
+    );
+  }
 
   const criteria: CityFilter = {
     region: pickValid<CityRegion>(sp.region, REGIONS),

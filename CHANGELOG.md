@@ -12,6 +12,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Villes : Chongqing et Tianjin étaient placées à 41 et 26 km de leur centre-ville (le barycentre de la municipalité). Elles sont recentrées sur Yuzhong et Heping, ce qui corrige la carte, les distances entre villes et la recherche de lieux autour de la ville.
 - Événements : filtré sur une ville, le compteur en tête de page compte les événements de cette ville et non plus ceux de toute la Chine.
 
 ## [1.4.0] - 2027-08-02

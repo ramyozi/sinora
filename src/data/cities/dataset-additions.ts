@@ -301,7 +301,7 @@ export const citiesAdditions: City[] = [
     slug: "tianjin",
     name: { fr: "Tianjin", en: "Tianjin", zh: "天津" },
     region: "nord",
-    coordinates: { lat: 39.3434, lng: 117.3616 },
+    coordinates: { lat: 39.1336, lng: 117.2054 },
     population: 13.9,
     bestSeasons: ["printemps", "automne"],
     budgetTier: "modere",

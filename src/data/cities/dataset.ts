@@ -1226,7 +1226,7 @@ export const cities: City[] = [
     slug: "chongqing",
     name: { fr: "Chongqing", en: "Chongqing", zh: "重庆" },
     region: "sud-ouest",
-    coordinates: { lat: 29.4316, lng: 106.9123 },
+    coordinates: { lat: 29.563, lng: 106.5516 },
     population: 32.1,
     bestSeasons: ["printemps", "automne"],
     budgetTier: "eco",

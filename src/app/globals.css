@@ -595,57 +595,6 @@ html[data-navigating] main {
   }
 }
 
-/* Bandeau défilant de l'interface actuelle vers la bêta. Huit copies du
-   message : chaque moitié de la piste dépasse les écrans les plus larges et le décalage de
-   moitié boucle sans saut. */
-.beta-marquee {
-  white-space: nowrap;
-}
-.beta-marquee-track {
-  display: inline-flex;
-  animation: beta-marquee 128s linear infinite;
-}
-.beta-marquee-item {
-  display: inline-flex;
-  gap: 0.75rem;
-  padding: 0.5rem 4rem 0.5rem 0;
-}
-.beta-marquee:hover .beta-marquee-track,
-.beta-marquee:focus-visible .beta-marquee-track {
-  animation-play-state: paused;
-}
-.beta-marquee:focus-visible {
-  outline: 2px solid var(--foreground);
-  outline-offset: -2px;
-}
-@keyframes beta-marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .beta-marquee-track {
-    animation: none;
-    display: flex;
-    justify-content: center;
-  }
-  .beta-marquee-item {
-    display: block;
-    white-space: normal;
-    text-align: center;
-    padding: 0.5rem 1rem;
-  }
-  .beta-marquee-item > span {
-    margin-left: 0.5rem;
-  }
-  .beta-marquee-item ~ .beta-marquee-item {
-    display: none;
-  }
-}
-
 /* Cartes en thème sombre : contrôles et attribution accordés au fond Dark. */
 .dark .maplibregl-ctrl-group {
   background: var(--surface);

@@ -21,8 +21,8 @@ interface Props {
     close: string;
     theme: string;
     language: string;
-    back: string;
     report: string;
+    legacy: { title: string; note: string; open: string };
   };
   reportHref: string;
   season: {
@@ -123,8 +123,10 @@ export function Menu({ locale, items, labels, reportHref, season }: Props) {
           </div>
         </div>
         <div className="space-y-2 border-t border-[var(--s-sb)] p-4">
+          <p className="s-b">{labels.legacy.title}</p>
+          <p className="s-sm s-mut">{labels.legacy.note}</p>
           <a href={uiSwitchHref("v1", pathname)} className="s-btn2 w-full">
-            {labels.back}
+            {labels.legacy.open}
           </a>
           <a
             href={reportHref}

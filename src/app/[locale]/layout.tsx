@@ -12,7 +12,7 @@ import { Footer } from "@/components/layout/footer";
 import { ThemeScript } from "@/components/layout/theme-script";
 import { SITE_URL } from "@/lib/site";
 import { OfflineStatus } from "@/features/offline/offline-status";
-import { BetaInvite } from "@/components/layout/beta-invite";
+import { LegacyNotice } from "@/components/layout/legacy-notice";
 import { NavProgress } from "@/components/layout/nav-progress";
 import { V2Header } from "@/components/v2/shell/header";
 import { V2Footer } from "@/components/v2/shell/footer";
@@ -138,7 +138,7 @@ export default async function LocaleLayout({
         ) : (
           <Header locale={locale} dict={dict} />
         )}
-        {!v2 ? <BetaInvite labels={dict.beta} /> : null}
+        {!v2 ? <LegacyNotice labels={dict.beta.legacy} /> : null}
         <main className="flex-1">{children}</main>
         {v2 ? (
           <>

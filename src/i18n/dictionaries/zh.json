@@ -1848,10 +1848,6 @@
     "range": "第 {from} 至 {to} 项，共 {total} 项"
   },
   "beta": {
-    "inviteAction": "试用测试版",
-    "footerLink": "试用新界面（测试版）",
-    "badge": "测试版",
-    "back": "返回当前界面",
     "report": "反馈问题",
     "menu": "菜单",
     "close": "关闭菜单",
@@ -2007,7 +2003,6 @@
       "noDates": "日期待定"
     },
     "settings": "设置",
-    "marquee": "我们正在打造全新的 Sinora：新界面、深色模式和节日主题。",
     "views": {
       "label": "显示方式",
       "list": "列表",
@@ -2020,6 +2015,13 @@
       "more": "另有 {n} 个",
       "until": "至 {date}",
       "monthList": "本月"
+    },
+    "legacy": {
+      "title": "旧版界面",
+      "note": "Sinora 的起点，留作纪念，不再更新。",
+      "open": "查看旧版界面",
+      "banner": "Sinora 旧版界面，留作纪念，不再更新。",
+      "back": "返回新版界面"
     }
   }
 }

@@ -3,7 +3,6 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { localizedPath } from "@/lib/navigation";
 import { fmt } from "@/lib/format";
-import { UiSwitchLink } from "@/components/layout/ui-switch-link";
 import pkg from "../../../../package.json";
 import { REPORT_HREF } from "./header";
 
@@ -31,14 +30,13 @@ export function V2Footer({
                 .find((l) => l.slug === "privacy")?.label
             }
           </Link>
-          <UiSwitchLink to="v1">{dict.beta.back}</UiSwitchLink>
           <a href={REPORT_HREF} target="_blank" rel="noopener noreferrer">
             {dict.beta.report}
           </a>
         </p>
         <p>
           © {year} Sinora. {dict.footer.rights}{" "}
-          {fmt(dict.footer.version, { v: pkg.version })} ({dict.beta.badge})
+          {fmt(dict.footer.version, { v: pkg.version })}
         </p>
       </div>
     </footer>

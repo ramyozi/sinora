@@ -20,16 +20,16 @@ function resolveLocale(request: NextRequest): string {
   return defaultLocale;
 }
 
-// Lien de partage `?ui=beta` (ou `?ui=v1`) : pose le choix d'interface puis
-// recharge la même page sans le paramètre.
+// Lien `?ui=v1` (ou `?ui=beta`) : pose le choix d'interface puis recharge la
+// même page sans le paramètre.
 function switchUi(request: NextRequest): NextResponse | null {
   const version = parseUiParam(request.nextUrl.searchParams.get("ui"));
   if (!version) return null;
   const url = request.nextUrl.clone();
   url.searchParams.delete("ui");
   const response = NextResponse.redirect(url);
-  if (version === "v2") {
-    response.cookies.set(UI_COOKIE, "v2", {
+  if (version === "v1") {
+    response.cookies.set(UI_COOKIE, "v1", {
       path: "/",
       maxAge: UI_COOKIE_MAX_AGE,
       sameSite: "lax",

@@ -1,22 +1,23 @@
-// Choix de l'interface : l'actuelle (v1) par défaut, la bêta 2.0 (v2) sur
-// demande du visiteur. Le choix vit dans un cookie lu par le serveur.
+// Choix de l'interface : la nouvelle (v2) pour tout le monde, l'ancienne
+// (v1) sur demande, depuis les réglages. L'ancienne est conservée pour
+// mémoire et n'est plus maintenue. Le choix vit dans un cookie lu par le
+// serveur.
 
 export type UiVersion = "v1" | "v2";
 
 export const UI_COOKIE = "sinora-ui";
-/** Invitation à essayer la bêta refermée par le visiteur. */
 /** Ancien cookie de l'invitation refermable, effacé au retour de la bêta. */
 export const UI_INVITE_COOKIE = "sinora-ui-invite";
 export const UI_COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
 
-/** Valeur du cookie vers une version, v1 si absente ou inconnue. */
+/** Valeur du cookie vers une version : v1 seulement si demandée. */
 export function parseUiCookie(value: string | undefined): UiVersion {
-  return value === "v2" ? "v2" : "v1";
+  return value === "v1" ? "v1" : "v2";
 }
 
 /**
- * Valeur d'un paramètre `?ui=` vers une version. `beta` et `v2` activent la
- * bêta, `v1` et `classic` la retirent, le reste est ignoré.
+ * Valeur d'un paramètre `?ui=` vers une version. `beta` et `v2` donnent la
+ * nouvelle interface, `v1` et `classic` l'ancienne, le reste est ignoré.
  */
 export function parseUiParam(value: string | null): UiVersion | null {
   if (value === "beta" || value === "v2") return "v2";

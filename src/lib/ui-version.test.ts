@@ -7,13 +7,14 @@ import {
 } from "./ui-version";
 
 describe("parseUiCookie", () => {
-  it("garde l'interface actuelle par défaut", () => {
-    expect(parseUiCookie(undefined)).toBe("v1");
-    expect(parseUiCookie("autre")).toBe("v1");
+  it("sert la nouvelle interface par défaut", () => {
+    expect(parseUiCookie(undefined)).toBe("v2");
+    expect(parseUiCookie("autre")).toBe("v2");
+    expect(parseUiCookie("v2")).toBe("v2");
   });
 
-  it("reconnaît la bêta", () => {
-    expect(parseUiCookie("v2")).toBe("v2");
+  it("ne sert l'ancienne que sur demande", () => {
+    expect(parseUiCookie("v1")).toBe("v1");
   });
 });
 

@@ -91,7 +91,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             © {year} Sinora. {dict.footer.rights}
           </span>
           <UiSwitchLink to="v2" className={itemClass}>
-            {dict.beta.footerLink}
+            {dict.beta.legacy.back}
           </UiSwitchLink>
           <a
             href={`${REPO}/releases/tag/v${pkg.version}`}

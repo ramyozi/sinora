@@ -27,7 +27,6 @@ export function V2Header({
       <Link href={localizedPath("/", locale)} className="s-brand">
         <SinoraMark />
         Sinora
-        <span className="s-betatag">{dict.beta.badge}</span>
       </Link>
       <HeaderLinks items={links} label={dict.beta.nav.main} />
       <div className="ml-auto flex items-center">

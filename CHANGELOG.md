@@ -5,6 +5,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+### Modifié
+
+- La nouvelle interface est désormais celle de tous les visiteurs, sans mention « bêta ». L'ancienne reste accessible depuis les réglages, avec un bandeau qui ramène à la nouvelle. Elle est conservée pour mémoire et n'est plus mise à jour.
+
+### Corrigé
+
+- L'impression d'un voyage ne reprend plus l'en-tête et la barre d'onglets.
+
 ## [2.8.0] - 2027-11-17
 
 ### Ajouté

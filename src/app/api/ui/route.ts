@@ -6,8 +6,8 @@ import {
   UI_INVITE_COOKIE,
 } from "@/lib/ui-version";
 
-// Bascule d'interface : /api/ui?v=v2&next=/fr/destinations pose le cookie de
-// la bêta, v=v1 le retire. Renvoie toujours sur une page du site.
+// Bascule d'interface : /api/ui?v=v1&next=/fr/destinations pose le cookie de
+// l'ancienne interface, v=v2 le retire. Renvoie toujours sur une page du site.
 export function GET(request: NextRequest) {
   const { searchParams } = request.nextUrl;
   const version = searchParams.get("v");
@@ -15,17 +15,16 @@ export function GET(request: NextRequest) {
   const response = NextResponse.redirect(target, 303);
   response.headers.set("Cache-Control", "no-store");
 
-  if (version === "v2") {
-    response.cookies.set(UI_COOKIE, "v2", {
+  if (version === "v1") {
+    response.cookies.set(UI_COOKIE, "v1", {
       path: "/",
       maxAge: UI_COOKIE_MAX_AGE,
       sameSite: "lax",
     });
-  } else if (version === "v1") {
+  } else if (version === "v2") {
     response.cookies.delete(UI_COOKIE);
-    // Ancien réglage « invitation refermée » : le bandeau est désormais
-    // toujours affiché, on efface le cookie devenu inutile.
-    response.cookies.delete(UI_INVITE_COOKIE);
   }
+  // Ancien réglage « invitation refermée », devenu inutile.
+  response.cookies.delete(UI_INVITE_COOKIE);
   return response;
 }

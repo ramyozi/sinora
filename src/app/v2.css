@@ -299,18 +299,6 @@ html.dark[data-ui="v2"] .s-gnavy {
   padding: 0 6px;
   cursor: pointer;
 }
-.s-betatag {
-  display: inline-flex;
-  align-items: center;
-  height: 22px;
-  padding: 0 7px;
-  border-radius: 4px;
-  background: var(--s-sb);
-  color: var(--s-navy);
-  font-size: 12px;
-  font-weight: 650;
-}
-
 /* Barre d'onglets mobile */
 .s-tabbar {
   position: fixed;
@@ -1285,5 +1273,13 @@ html[data-ui="v2"][data-season] .s-logo {
   .s-cal > .s-day {
     min-height: 104px;
     padding: 6px;
+  }
+}
+
+/* Impression : les classes s- sont hors des couches Tailwind et l'emportent
+   sur l'utilitaire print:hidden ; on le rétablit pour la coquille. */
+@media print {
+  .print\:hidden {
+    display: none !important;
   }
 }

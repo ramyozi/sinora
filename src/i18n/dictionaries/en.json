@@ -1850,10 +1850,6 @@
     "range": "{from} to {to} of {total}"
   },
   "beta": {
-    "inviteAction": "Try the beta",
-    "footerLink": "Try the new interface (beta)",
-    "badge": "Beta",
-    "back": "Back to the current interface",
     "report": "Report a problem",
     "menu": "Menu",
     "close": "Close the menu",
@@ -2009,7 +2005,6 @@
       "noDates": "Dates to pick"
     },
     "settings": "Settings",
-    "marquee": "We're building an improved Sinora: new interface, dark mode and seasonal themes.",
     "views": {
       "label": "View",
       "list": "List",
@@ -2022,6 +2017,13 @@
       "more": "+{n} more",
       "until": "until {date}",
       "monthList": "This month"
+    },
+    "legacy": {
+      "title": "Previous interface",
+      "note": "Where Sinora started, kept for the record. It is no longer updated.",
+      "open": "View the previous interface",
+      "banner": "Sinora's previous interface, kept for the record and no longer updated.",
+      "back": "Back to the new interface"
     }
   }
 }

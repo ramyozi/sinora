@@ -11,6 +11,7 @@ import type { DailyDay, DailyItem } from "../types/daily";
 import type { TripDates } from "@/data/routes/duration";
 import { insertChronologically, reindexDay } from "../lib/day-items";
 import { extendStay } from "../lib/extend-stay";
+import type { SharedTrip } from "../lib/share";
 
 // Entree d'un item de programme : seuls le libelle et le type sont requis.
 export type DayItemInput = Pick<DailyItem, "label" | "kind"> &
@@ -63,6 +64,8 @@ export interface JournalActions {
   /** Remplace le programme du voyage par les jours fournis. */
   applyDayPlan: (tripId: string, plan: DayPlanInput[]) => void;
   clearDayPlan: (tripId: string) => void;
+  /** Importe un voyage reçu par lien, sous de nouveaux identifiants. */
+  importSharedTrip: (shared: SharedTrip) => SavedTrip;
   /** Ajoute un jour dans la même ville après `afterDate` et décale la suite. */
   extendStay: (
     tripId: string,
@@ -173,6 +176,43 @@ export const useJournalStore = create<JournalStore>()(
             t.id === id ? { ...t, ...patch, updatedAt: nowIso() } : t,
           ),
         }));
+      },
+
+      importSharedTrip: ({ trip, days, items }) => {
+        const now = nowIso();
+        const copy: SavedTrip = {
+          ...trip,
+          id: makeId("trip"),
+          status: "planning",
+          createdAt: now,
+          updatedAt: now,
+        };
+        const dayIds = new Map(days.map((d) => [d.id, makeId("day")]));
+        set((state) => ({
+          trips: [...state.trips, copy],
+          days: [
+            ...state.days,
+            ...days.map((d) => ({
+              ...d,
+              id: dayIds.get(d.id)!,
+              tripId: copy.id,
+              createdAt: now,
+              updatedAt: now,
+            })),
+          ],
+          dayItems: [
+            ...state.dayItems,
+            ...items.map((i) => ({
+              ...i,
+              id: makeId("item"),
+              dayId: dayIds.get(i.dayId)!,
+              createdAt: now,
+              updatedAt: now,
+            })),
+          ],
+          activeTripId: state.activeTripId ?? copy.id,
+        }));
+        return copy;
       },
 
       duplicateTrip: (id) => {

@@ -1246,6 +1246,23 @@
     "version": "Version {v}"
   },
   "journal": {
+    "share": {
+      "button": "Partager ce voyage",
+      "copied": "Lien copié",
+      "tooLong": "Ce voyage est trop long pour tenir dans un lien. Retirez des étapes du programme, ou utilisez l'export du carnet.",
+      "copyManually": "Copiez ce lien :",
+      "title": "Voyage partagé",
+      "intro": "Un voyage vous a été envoyé. Il s'affiche en lecture seule : ajoutez-le à votre carnet pour le modifier.",
+      "privacy": "Le voyage est contenu dans le lien lui-même : il n'est passé par aucun serveur. Les notes et les dépenses de son auteur n'en font pas partie.",
+      "import": "Ajouter à mon carnet",
+      "loading": "Ouverture du voyage…",
+      "invalid": "Ce lien de partage est abîmé ou incomplet. Demandez à la personne de vous le renvoyer.",
+      "future": "Ce voyage vient d'une version plus récente de Sinora. Rechargez la page, ou revenez quand le site aura été mis à jour.",
+      "tooLongLink": "Ce lien est trop long pour être ouvert.",
+      "stages": "Étapes",
+      "program": "Programme",
+      "noPlan": "Pas encore de programme jour par jour."
+    },
     "meta": {
       "title": "Mon carnet de voyage - Sinora",
       "description": "Un carnet local-first pour préparer, vivre et conserver vos voyages en Chine. Itinéraires, notes, budget, souvenirs : tout reste sur votre appareil."

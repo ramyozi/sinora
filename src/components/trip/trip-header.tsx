@@ -20,6 +20,7 @@ import { phaseLabel, useToday } from "./trip-phase";
 import { buildResumeUrl } from "@/components/journal/trip-urls";
 import type { TripCity, TripEvent } from "./build-plan";
 import { TripExportButton } from "./trip-export-button";
+import { TripShareButton } from "./trip-share-button";
 import { OfflinePrepare } from "@/features/offline/offline-prepare";
 import { tripOfflineUrls } from "@/features/offline/trip-urls";
 
@@ -187,6 +188,7 @@ export function TripHeader({ trip, locale, dict, cityMap, events }: Props) {
               cityMap={cityMap}
               dict={dict}
             />
+            <TripShareButton trip={trip} locale={locale} dict={dict} />
             <Link
               href={buildResumeUrl(trip, locale)}
               className="border-border text-foreground hover:border-accent/40 hover:text-accent inline-flex h-10 items-center gap-2 rounded-lg border px-4 text-sm font-medium transition-colors"

@@ -1246,6 +1246,23 @@
     "version": "Version {v}"
   },
   "journal": {
+    "share": {
+      "button": "Share this trip",
+      "copied": "Link copied",
+      "tooLong": "This trip is too long to fit in a link. Remove some planned items, or use the journal export.",
+      "copyManually": "Copy this link:",
+      "title": "Shared trip",
+      "intro": "Someone sent you a trip. It is read-only here: add it to your journal to edit it.",
+      "privacy": "The trip lives inside the link itself: it never went through a server. Its author's notes and expenses are not included.",
+      "import": "Add to my journal",
+      "loading": "Opening the trip…",
+      "invalid": "This share link is damaged or incomplete. Ask the sender to send it again.",
+      "future": "This trip comes from a newer version of Sinora. Reload the page, or come back once the site has been updated.",
+      "tooLongLink": "This link is too long to open.",
+      "stages": "Stages",
+      "program": "Day by day",
+      "noPlan": "No day-by-day plan yet."
+    },
     "meta": {
       "title": "My travel journal - Sinora",
       "description": "A local-first journal to prepare, live and preserve your China trips. Itineraries, notes, budget, memories: everything stays on your device."

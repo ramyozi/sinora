@@ -30,7 +30,7 @@ import {
 } from "@/data/routes/preferences";
 import type { RouteTemplate } from "@/data/routes/templates";
 import { bookingPlatformsForModes } from "@/data/routes/booking";
-import type { CityContextSnapshot } from "@/lib/api/providers/city-context";
+import { useCityContext } from "@/features/city-context/store";
 import { events, type EventOccurrence, type SinoraEvent } from "@/data/events";
 import { Disclosure } from "@/components/ui/disclosure";
 import { haversineKm } from "@/lib/geo";
@@ -75,8 +75,6 @@ interface Props {
   /** ID du trip sauvegarde si on a navigue depuis /journal. Active le mode
    *  "mise a jour" du carnet plutot que "creation". */
   initialTripId?: string;
-  /** Météo et qualité de l'air pré-fetchées côté serveur, indexées par slug. */
-  cityContext?: Record<string, CityContextSnapshot>;
 }
 
 // Orchestrateur du Route Planner : possède l'ordre des villes sélectionnées
@@ -96,7 +94,6 @@ export function RouteBuilder({
   initialEventSlug,
   initialOptimizeAround,
   initialTripId,
-  cityContext,
 }: Props) {
   // Calcule l'etat initial : si l'URL demande l'optimisation autour d'un event,
   // on applique le optimizer une fois ici plutot que dans un useEffect (cela evite
@@ -281,6 +278,8 @@ export function RouteBuilder({
       .map((slug) => cities.find((c) => c.slug === slug))
       .filter((c): c is City => Boolean(c));
   }, [displayedOrder, cities]);
+  // Météo des seules villes choisies, chargée à la demande.
+  const cityContext = useCityContext(selectedCities.map((c) => c.slug));
 
   // En mode boucle, l'origine apparait deux fois dans `selectedCities`. Pour
   // les metriques qui dependent du SEJOUR (recommendedStay, score, advice),
@@ -410,10 +409,7 @@ export function RouteBuilder({
 
   const peakAlerts = useMemo(() => {
     const periods: (
-      | "golden-week"
-      | "spring-festival"
-      | "summer-peak"
-      | "national-day"
+      "golden-week" | "spring-festival" | "summer-peak" | "national-day"
     )[] = [];
     for (const seg of resolved) {
       for (const conn of seg.connections) {

@@ -5,7 +5,6 @@ vi.mock("next/cache", () => ({ unstable_cache: (fn: unknown) => fn }));
 
 const { getWeatherMany, getWeather } = await import("./weather");
 const { getAirQualityMany } = await import("./air-quality");
-const { getCityContextSnapshots } = await import("./city-context");
 
 function forecast(temp: number) {
   return {
@@ -65,26 +64,5 @@ describe("Open-Meteo groupé", () => {
         { lat: 3, lng: 4 },
       ]),
     ).toEqual([null, null]);
-  });
-
-  it("le contexte des villes coûte deux appels quel que soit leur nombre", async () => {
-    const fetchMock = vi.fn(async (input: string) => {
-      const n = new URL(input).searchParams.get("latitude")!.split(",").length;
-      const body = input.includes("air-quality")
-        ? Array.from({ length: n }, () => ({
-            current: { time: "t", european_aqi: 40, pm2_5: 10, pm10: 20 },
-          }))
-        : Array.from({ length: n }, () => forecast(20));
-      return new Response(JSON.stringify(body));
-    });
-    vi.stubGlobal("fetch", fetchMock);
-    const cities = Array.from({ length: 52 }, (_, i) => ({
-      slug: `ville-${i}`,
-      coordinates: { lat: 20 + i / 10, lng: 110 },
-    }));
-    const context = await getCityContextSnapshots(cities as never);
-    expect(fetchMock).toHaveBeenCalledTimes(2);
-    expect(context["ville-51"]?.aqi?.europeanAqi).toBe(40);
-    expect(context["ville-0"]?.weather?.current.temperature).toBe(20);
   });
 });

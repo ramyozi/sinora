@@ -1118,7 +1118,8 @@
       "rain": "Pluie",
       "snow": "Neige",
       "thunder": "Orage"
-    }
+    },
+    "loading": "Chargement…"
   },
   "airQuality": {
     "title": "Qualité de l'air",

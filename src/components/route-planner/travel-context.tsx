@@ -1,13 +1,19 @@
-import { CalendarClock, CloudFog, CloudRain, CloudSnow, Cloud, Sun, CloudSun, Zap, Wind } from "lucide-react";
+import {
+  CalendarClock,
+  CloudFog,
+  CloudRain,
+  CloudSnow,
+  Cloud,
+  Sun,
+  CloudSun,
+  Zap,
+  Wind,
+} from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { City, Season } from "@/data/cities";
-import type {
-  Connection,
-  PeakWindow,
-  ResolvedSegment,
-} from "@/data/routes";
-import type { CityContextSnapshot } from "@/lib/api/providers/city-context";
+import type { Connection, PeakWindow, ResolvedSegment } from "@/data/routes";
+import type { CityContextEntry } from "@/features/city-context/store";
 import { aqiBandFromIndex, type AqiBand } from "@/lib/api/providers/aqi-bands";
 import {
   weatherKindFromCode,
@@ -20,7 +26,7 @@ interface Props {
   peakAlerts: PeakWindow[];
   locale: Locale;
   dict: Dictionary;
-  cityContext?: Record<string, CityContextSnapshot>;
+  cityContext?: Record<string, CityContextEntry>;
 }
 
 const weatherIconByKind: Record<WeatherKind, typeof Sun> = {
@@ -99,37 +105,33 @@ export function TravelContextPanel({
   const crowded = uniqueCrowdedKinds(resolved);
 
   return (
-    <section className="rounded-card border border-border bg-surface p-5">
+    <section className="rounded-card border-border bg-surface border p-5">
       <header>
-        <h3 className="text-sm font-semibold uppercase tracking-wide text-muted">
+        <h3 className="text-muted text-sm font-semibold tracking-wide uppercase">
           {tc.title}
         </h3>
-        <p className="mt-1 text-xs text-muted">{tc.subtitle}</p>
+        <p className="text-muted mt-1 text-xs">{tc.subtitle}</p>
       </header>
 
       <div className="mt-4 grid gap-4 md:grid-cols-2">
         <div className="rounded-card bg-surface-muted p-4">
-          <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-muted">
-            <Sun className="size-4 text-accent" />
+          <div className="text-muted flex items-center gap-2 text-xs tracking-wide uppercase">
+            <Sun className="text-accent size-4" />
             {tc.bestWindow}
           </div>
-          <div className="mt-2 text-base font-semibold text-foreground">
-            {seasonsToShow
-              .map((s) => dict.labels.seasons[s])
-              .join(" · ")}
+          <div className="text-foreground mt-2 text-base font-semibold">
+            {seasonsToShow.map((s) => dict.labels.seasons[s]).join(" · ")}
           </div>
-          <p className="mt-1 text-xs text-muted">
-            {tc.match[matchKind]}
-          </p>
+          <p className="text-muted mt-1 text-xs">{tc.match[matchKind]}</p>
         </div>
 
         <div className="rounded-card bg-surface-muted p-4">
-          <div className="flex items-center gap-2 text-xs uppercase tracking-wide text-muted">
-            <CalendarClock className="size-4 text-accent" />
+          <div className="text-muted flex items-center gap-2 text-xs tracking-wide uppercase">
+            <CalendarClock className="text-accent size-4" />
             {tc.calendar}
           </div>
           {peakAlerts.length === 0 ? (
-            <p className="mt-2 text-sm text-foreground/80">{tc.noPeak}</p>
+            <p className="text-foreground/80 mt-2 text-sm">{tc.noPeak}</p>
           ) : (
             <ul className="mt-2 space-y-1.5 text-sm">
               {peakAlerts.map((p, idx) => (
@@ -153,10 +155,12 @@ export function TravelContextPanel({
             </ul>
           )}
           {crowded.length > 0 && (
-            <p className="mt-3 text-xs text-muted">
+            <p className="text-muted mt-3 text-xs">
               {tc.affectsRoute.replace(
                 "{kinds}",
-                crowded.map((k) => tc.peakLabels[k as keyof typeof tc.peakLabels]).join(", "),
+                crowded
+                  .map((k) => tc.peakLabels[k as keyof typeof tc.peakLabels])
+                  .join(", "),
               )}
             </p>
           )}
@@ -166,28 +170,34 @@ export function TravelContextPanel({
       {cityContext && cities.length > 0 && (
         <div className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {cities.map((city) => {
-            const snap = cityContext[city.slug];
+            const entry = cityContext[city.slug];
+            const snap = typeof entry === "object" ? entry : undefined;
+            const loading = entry === undefined || entry === "loading";
             const weather = snap?.weather?.current;
             const aqi = snap?.aqi;
-            const kind = weather ? weatherKindFromCode(weather.weatherCode) : null;
+            const kind = weather
+              ? weatherKindFromCode(weather.weatherCode)
+              : null;
             const Icon = kind ? weatherIconByKind[kind] : Wind;
             const band = aqi ? aqiBandFromIndex(aqi.europeanAqi) : null;
             return (
               <div
                 key={city.slug}
-                className="flex items-center gap-3 rounded-card border border-border bg-surface-muted px-3 py-2 text-sm"
+                className="rounded-card border-border bg-surface-muted flex items-center gap-3 border px-3 py-2 text-sm"
               >
-                <Icon className="size-5 shrink-0 text-accent" />
+                <Icon className="text-accent size-5 shrink-0" />
                 <div className="min-w-0 flex-1">
-                  <div className="truncate font-medium text-foreground">
+                  <div className="text-foreground truncate font-medium">
                     {city.name[locale]}
                   </div>
-                  <div className="text-xs text-muted">
+                  <div className="text-muted text-xs">
                     {weather ? (
                       <>
                         {Math.round(weather.temperature)}°C
                         {kind ? ` · ${dict.weather.kinds[kind]}` : ""}
                       </>
+                    ) : loading ? (
+                      dict.weather.loading
                     ) : (
                       dict.weather.unavailable
                     )}

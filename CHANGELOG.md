@@ -9,7 +9,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 - Partage : l'image d'aperçu (Open Graph) plantait sur tout le site, les liens partagés s'affichaient sans image. Les pages Destination n'en avaient aucune, et toutes les pages reprenaient le titre et la description de l'accueil : un lien vers un événement montre désormais son nom.
 - Photos : les images Wikipédia sont demandées par lots de 50 au lieu d'un appel par image. Sur la page Événements, environ 150 appels simultanés faisaient répondre Wikipédia « trop de requêtes » et des cartes restaient sans photo.
-- Planificateur : météo et qualité de l'air de toutes les villes demandées en deux appels au lieu de 104. Open-Meteo répondait « trop de requêtes » et les étapes s'affichaient sans météo.
+- Planificateur : la page attendait la météo et la qualité de l'air des 52 villes avant de s'afficher (104 appels, souvent refusés par Open-Meteo). Elle s'affiche désormais tout de suite et charge la météo des seules villes choisies, gardée 30 minutes en cache.
 - Photos d'événements : 53 titres Wikipédia menaient à une page inexistante ou d'homonymie, et la carte montrait la photo de la ville. Ils pointent vers le lieu ou la tradition (jardin Yu, monastère Shaolin, source Baotu, thé Longjing…). Une vérification automatique des titres tourne sur chaque modification des données et chaque semaine.
 
 ## [1.2.0] - 2027-07-12

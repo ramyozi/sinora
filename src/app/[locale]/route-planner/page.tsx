@@ -7,7 +7,6 @@ import { getAllCities, sortCitiesByName, type CityTag } from "@/data/cities";
 import { routeTemplates } from "@/data/routes/templates";
 import { styleConfig, type RouteStyle } from "@/data/routes/style";
 import type { DietRestriction, TravelProfile } from "@/data/routes/preferences";
-import { getCityContextSnapshots } from "@/lib/api/providers/city-context";
 import { Container } from "@/components/ui/container";
 import { RouteBuilder } from "@/components/route-planner/route-builder";
 import Link from "next/link";
@@ -76,8 +75,6 @@ export default async function RoutePlannerPage({
   const initial = parseInitialState(citiesParam, templateParam, validSlugs);
   // Deux modes : itineraire multi-villes (defaut) ou ville de base + rayon.
   const mode = sp.mode === "base" ? "base" : "route";
-  const cityContext =
-    mode === "route" ? await getCityContextSnapshots(cities) : {};
 
   // Pre-fill via deep link depuis la page /events.
   const eventStart =
@@ -231,7 +228,6 @@ export default async function RoutePlannerPage({
             initialEventSlug={eventSlug}
             initialOptimizeAround={optimizeAround}
             initialTripId={tripId}
-            cityContext={cityContext}
           />
         </div>
       )}

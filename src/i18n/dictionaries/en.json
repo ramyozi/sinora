@@ -1118,7 +1118,8 @@
       "rain": "Rain",
       "snow": "Snow",
       "thunder": "Thunderstorm"
-    }
+    },
+    "loading": "Loading…"
   },
   "airQuality": {
     "title": "Air quality",

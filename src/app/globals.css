@@ -71,6 +71,9 @@ body {
   color: var(--foreground);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  /* Coupe les mots sans espace trop longs pour la largeur (ecritures
+     mandchoue ou mongole, URL) au lieu de faire deborder la page. */
+  overflow-wrap: break-word;
 }
 
 ::selection {

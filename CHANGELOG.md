@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Mobile : les mots très longs sans espace (écriture mandchoue dans certaines descriptions Wikipedia) sont coupés au lieu de faire déborder la page.
 - SEO : les URL canoniques, hreflang, robots.txt et le sitemap pointaient vers un domaine inexistant ; ils utilisent désormais le domaine de production. Le sitemap liste aussi les pages événements et activités.
 
 ## [0.3.0] - 2027-01-20

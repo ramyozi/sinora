@@ -1,4 +1,4 @@
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { getAllCities } from "../../src/data/cities/index";
 import { events } from "../../src/data/events/index";
 import { isPhotoUrl } from "../../src/lib/wikimedia";
@@ -9,8 +9,9 @@ import { commonsFileInfo, isFreeLicense, mediawiki, sleep } from "./commons";
 // ----------------------------------------------------------------------------
 // Pour chaque événement qui prend la photo de sa ville (pas d'imageUrl et
 // wikiImage à false), cherche des fichiers Commons avec, dans l'ordre : le
-// titre anglais, le titre chinois, le lieu avec la ville, puis le type
-// d'événement avec la ville. Garde jusqu'à quatre photos libres d'au moins
+// titre anglais, le titre chinois, le lieu avec la ville (en anglais puis en
+// chinois), le lieu seul, puis la ville et le titre chinois. Garde jusqu'à
+// six photos libres d'au moins
 // 800 px de large, à relire sur la planche contact avant intégration.
 //
 // Sortie : { slug: [{ title, url, page, license, artist, thumb, query }] }
@@ -58,7 +59,9 @@ for (const e of targets) {
     e.title.en,
     e.title.zh,
     e.venue?.en && city ? `${e.venue.en} ${city.en}` : "",
-    city ? `${e.category.replace(/-/g, " ")} ${city.en}` : "",
+    e.venue?.zh && city ? `${e.venue.zh} ${city.zh}` : "",
+    e.venue?.zh ?? "",
+    e.title.zh && city ? `${city.zh} ${e.title.zh}` : "",
   ].filter(Boolean);
   const picks: { title: string; query: string }[] = [];
   for (const q of queries) {
@@ -66,7 +69,7 @@ for (const e of targets) {
       if (!picks.some((p) => p.title === title))
         picks.push({ title, query: q });
     }
-    if (picks.length >= 8) break;
+    if (picks.length >= 12) break;
   }
   found.set(e.slug, picks);
 }
@@ -87,7 +90,7 @@ for (const [slug, picks] of [...found].sort(([a], [b]) => a.localeCompare(b))) {
         isFreeLicense(p.license!) &&
         isPhotoUrl(p.url!),
     )
-    .slice(0, 4);
+    .slice(0, 6);
 }
 writeFileSync(out, `${JSON.stringify(result, null, 2)}\n`);
 const withPhoto = Object.values(result).filter((r) => r.length > 0).length;
@@ -95,7 +98,7 @@ console.log(
   `${withPhoto}/${targets.length} événements avec au moins une photo`,
 );
 
-// Planches de relecture : lots de six événements, une ligne de quatre
+// Planches de relecture : lots de six événements, une ligne de six
 // cases par événement (cases vides comprises) pour lire « ligne = événement ».
 const sheets: Record<string, { thumb: string; slug: string; n: number }[]> = {};
 const slugs = Object.keys(result).filter((s) => result[s].length > 0);
@@ -104,7 +107,7 @@ for (let i = 0; i < slugs.length; i += 6) {
   sheets[key] = slugs.slice(i, i + 6).flatMap((slug) =>
     [0, 1, 2, 3, 4, 5].map((n) => {
       const p = result[slug][n] as { thumb?: string } | undefined;
-      return { thumb: n < 4 ? (p?.thumb ?? "") : "", slug, n };
+      return { thumb: p?.thumb ?? "", slug, n };
     }),
   );
 }
@@ -112,3 +115,27 @@ writeFileSync(
   out.replace(/\.json$/, "-sheets.json"),
   `${JSON.stringify(sheets, null, 2)}\n`,
 );
+
+// Crédits manquants des photos déjà retenues (photos reprises d'un lieu du
+// catalogue) : auteur et licence lus sur Commons, à reporter dans
+// src/data/events/photos.json.
+const kept = JSON.parse(
+  readFileSync("src/data/events/photos.json", "utf8"),
+) as Record<string, { page: string; license?: string }>;
+const missing = Object.entries(kept).filter(([, p]) => !p.license);
+// Commons renvoie les titres avec des espaces, pas des soulignés.
+const fileTitle = (page: string) =>
+  decodeURIComponent(page.split("/wiki/")[1]).replace(/_/g, " ");
+const missingInfo = await commonsFileInfo(
+  missing.map(([, p]) => fileTitle(p.page)),
+);
+const credits: Record<string, { license: string; artist: string }> = {};
+for (const [slug, p] of missing) {
+  const f = missingInfo.get(fileTitle(p.page));
+  if (f) credits[slug] = { license: f.license, artist: f.artist };
+}
+writeFileSync(
+  out.replace(/\.json$/, "-credits.json"),
+  `${JSON.stringify(credits, null, 2)}\n`,
+);
+console.log(`${Object.keys(credits).length}/${missing.length} crédits trouvés`);

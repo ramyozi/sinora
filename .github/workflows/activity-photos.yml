@@ -60,4 +60,5 @@ jobs:
             candidates.json
             event-photos.json
             event-photos-sheets.json
+            event-photos-credits.json
             sheets/

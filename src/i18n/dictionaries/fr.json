@@ -1624,42 +1624,118 @@
         "description": "Ce que propose Sinora, d'où viennent ses données et comment signaler un problème."
       },
       "title": "À propos de Sinora",
-      "intro": "Sinora aide à préparer et à vivre un voyage en Chine : choisir ses dates en fonction des événements, organiser chaque journée et partir en connaissant l'essentiel. C'est un projet indépendant et open source.",
-      "sections": [
-        {
-          "title": "Ce que propose Sinora",
-          "items": [
-            "Un programme jour par jour, autour d'une ville de base ou sur plusieurs étapes, exportable vers votre agenda.",
-            "Un calendrier des festivals, floraisons, fêtes et grands rendez-vous, filtrable par dates, zone et type.",
-            "Des activités triées par ville et par envie, des pages villes avec la météo et la qualité de l'air du jour.",
-            "Des guides pour préparer le départ : visa, budget, applications, phrases, sécurité, bagages."
-          ]
-        },
-        {
-          "title": "D'où viennent les données",
-          "items": [
-            "Événements : annonces officielles des villes et des organisateurs. Quand une édition n'a pas encore de dates publiées, elles sont recopiées sur l'édition précédente et signalées « Dates estimées ».",
-            "Photos et descriptions : Wikipédia et Wikimedia Commons, sous licences libres, avec un lien vers la source.",
-            "Météo et qualité de l'air : Open-Meteo.",
-            "Cartes : OpenFreeMap, à partir des données OpenStreetMap.",
-            "Activités : sélection éditoriale, complétée à partir de Wikidata et Wikipédia."
-          ]
-        },
-        {
-          "title": "À garder en tête",
-          "paragraphs": [
-            "Les informations sont données à titre indicatif. Les conditions d'entrée en Chine, les horaires et les dates d'événements peuvent changer : vérifiez-les auprès des sources officielles avant de réserver."
-          ]
-        },
-        {
-          "title": "Contribuer",
-          "paragraphs": [
-            "Une erreur, une date qui a changé, un événement qui manque ? Le plus simple est d'ouvrir un signalement sur le dépôt du projet. Les nouveautés de chaque version y sont aussi publiées."
-          ]
-        }
-      ],
+      "intro": "Sinora aide à préparer et à vivre un voyage en Chine : choisir ses dates selon les événements, organiser chaque journée et partir en connaissant l'essentiel. C'est un projet indépendant, sans publicité, dont le code est public.",
       "issues": "Signaler un problème",
-      "changelog": "Voir les nouveautés"
+      "changelog": "Voir les nouveautés",
+      "figures": {
+        "cities": "villes",
+        "events": "événements suivis",
+        "activities": "activités",
+        "phrases": "phrases utiles"
+      },
+      "offer": {
+        "title": "Ce que propose Sinora",
+        "items": [
+          {
+            "title": "Programme jour par jour",
+            "text": "Autour d'une ville de base ou sur plusieurs étapes, exportable vers votre agenda.",
+            "href": "/route-planner?mode=base"
+          },
+          {
+            "title": "Événements et activités",
+            "text": "Festivals, floraisons et fêtes filtrés par dates et zone, activités triées par ville et par envie.",
+            "href": "/events"
+          },
+          {
+            "title": "Pages villes",
+            "text": "Météo et qualité de l'air du jour, carte, incontournables et repères pratiques.",
+            "href": "/destinations"
+          },
+          {
+            "title": "Préparer le départ",
+            "text": "Vérificateur de visa, calculateur de budget, phrases à écouter, valise et calendrier des démarches.",
+            "href": "/preparer"
+          }
+        ]
+      },
+      "principles": {
+        "title": "Vos données restent chez vous",
+        "privacyLink": "Lire la politique de confidentialité",
+        "items": [
+          {
+            "title": "Sans compte",
+            "text": "Rien à créer, rien à valider : tout fonctionne dès la première visite."
+          },
+          {
+            "title": "Sur votre appareil",
+            "text": "Carnet, notes et cases cochées restent dans votre navigateur et ne sont jamais envoyés à un serveur."
+          },
+          {
+            "title": "Hors ligne",
+            "text": "Une fois préparé pour le hors-ligne, un voyage se consulte sans réseau, pratique quand le roaming coupe."
+          },
+          {
+            "title": "Code public",
+            "text": "Le code du site est consultable sur GitHub, sans outil de suivi ni publicité."
+          }
+        ]
+      },
+      "sources": {
+        "title": "Sources et licences",
+        "subtitle": "Les données viennent de sources ouvertes ou officielles. Chaque photo renvoie vers son fichier d'origine.",
+        "items": [
+          {
+            "name": "Wikipédia et Wikimedia Commons",
+            "text": "Photos des villes, des activités et des événements, résumés de villes. Chaque fichier garde sa licence libre.",
+            "licence": "CC BY-SA",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+            "urlLabel": "Licences Wikimedia"
+          },
+          {
+            "name": "Wikidata",
+            "text": "Coordonnées et compléments sur les activités.",
+            "licence": "CC0",
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "urlLabel": "Licence Wikidata"
+          },
+          {
+            "name": "Open-Meteo",
+            "text": "Météo et qualité de l'air du jour sur les pages villes.",
+            "licence": "CC BY 4.0",
+            "url": "https://open-meteo.com/",
+            "urlLabel": "open-meteo.com"
+          },
+          {
+            "name": "OpenStreetMap et OpenFreeMap",
+            "text": "Fonds de carte des villes, des itinéraires et du rayon d'exploration.",
+            "licence": "ODbL",
+            "url": "https://www.openstreetmap.org/copyright",
+            "urlLabel": "Droits OpenStreetMap"
+          },
+          {
+            "name": "Ministère chinois des Affaires étrangères",
+            "text": "Règles d'exemption de visa et de transit utilisées par le vérificateur.",
+            "licence": "",
+            "url": "https://cs.mfa.gov.cn/",
+            "urlLabel": "cs.mfa.gov.cn"
+          },
+          {
+            "name": "Banque de France",
+            "text": "Taux de change euro-yuan du calculateur de budget, daté.",
+            "licence": "",
+            "url": "https://www.banque-france.fr/",
+            "urlLabel": "banque-france.fr"
+          }
+        ]
+      },
+      "contribute": {
+        "title": "Contribuer",
+        "text": "Une erreur, une date qui a changé, un événement qui manque ? Ouvrez un signalement sur le dépôt du projet. Les nouveautés de chaque version y sont publiées."
+      },
+      "disclaimer": {
+        "title": "À garder en tête",
+        "text": "Les informations sont données à titre indicatif. Les conditions d'entrée en Chine, les horaires et les dates d'événements peuvent changer : vérifiez-les auprès des sources officielles avant de réserver. Quand une édition n'a pas encore de dates publiées, elles sont reprises de l'édition précédente et signalées « Dates estimées »."
+      }
     },
     "privacy": {
       "meta": {

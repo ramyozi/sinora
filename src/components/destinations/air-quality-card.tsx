@@ -1,9 +1,6 @@
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { AirQualitySnapshot } from "@/lib/api/providers/air-quality";
-import {
-  aqiBandFromIndex,
-  type AqiBand,
-} from "@/lib/api/providers/aqi-bands";
+import { aqiBandFromIndex, type AqiBand } from "@/lib/api/providers/aqi-bands";
 
 // Couleur associée à chaque catégorie d'indice.
 const bandColor: Record<AqiBand, string> = {
@@ -25,14 +22,14 @@ export function AirQualityCard({
 }) {
   return (
     <section>
-      <h2 className="mb-6 text-2xl font-semibold tracking-tight text-foreground">
+      <h2 className="text-foreground mb-6 text-2xl font-semibold tracking-tight">
         {dict.airQuality.title}
       </h2>
 
       {aqi ? (
         <AvailableState aqi={aqi} dict={dict} />
       ) : (
-        <div className="rounded-card border border-border bg-surface p-6 text-sm text-muted">
+        <div className="rounded-card border-border bg-surface text-muted border p-6 text-sm">
           {dict.airQuality.unavailable}
         </div>
       )}
@@ -50,7 +47,7 @@ function AvailableState({
   const band = aqiBandFromIndex(aqi.europeanAqi);
 
   return (
-    <div className="rounded-card border border-border bg-surface p-6">
+    <div className="rounded-card border-border bg-surface border p-6">
       <div className="flex flex-wrap items-center gap-6">
         <div className="flex items-center gap-4">
           <span
@@ -59,10 +56,10 @@ function AvailableState({
             {Math.round(aqi.europeanAqi)}
           </span>
           <div>
-            <div className="text-base font-medium text-foreground">
+            <div className="text-foreground text-base font-medium">
               {dict.airQuality.bands[band]}
             </div>
-            <div className="text-xs text-muted">
+            <div className="text-muted text-xs">
               {dict.airQuality.indexLabel}
             </div>
           </div>
@@ -81,7 +78,16 @@ function AvailableState({
           />
         </div>
       </div>
-      <p className="mt-4 text-xs text-muted">{dict.airQuality.source}</p>
+      <p className="text-muted mt-4 text-xs">
+        <a
+          href="https://open-meteo.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-foreground underline underline-offset-2"
+        >
+          {dict.airQuality.source}
+        </a>
+      </p>
     </div>
   );
 }
@@ -97,10 +103,9 @@ function Pollutant({
 }) {
   return (
     <div>
-      <div className="text-xs text-muted">{label}</div>
-      <div className="text-base font-semibold text-foreground">
-        {Math.round(value)}{" "}
-        <span className="text-xs text-muted">{unit}</span>
+      <div className="text-muted text-xs">{label}</div>
+      <div className="text-foreground text-base font-semibold">
+        {Math.round(value)} <span className="text-muted text-xs">{unit}</span>
       </div>
     </div>
   );

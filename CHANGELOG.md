@@ -14,12 +14,14 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Modifié
 
+- À propos : chiffres du catalogue, outils présentés en cartes, engagements mis en avant (sans compte, données sur l'appareil, hors ligne, code public) et sources présentées en cartes avec leur licence.
 - Accueil : hero avec mosaïque de photos des villes et raccourci pour reprendre le voyage du carnet, section « Bientôt en Chine » avec les trois prochains temps forts en photo, étapes Avant / Pendant / Après reliées directement aux outils (la grille de fonctionnalités en double disparaît), thèmes d'activités en cartes photo limités aux thèmes d'au moins dix activités.
 - Cartes de destination : voile sombre sous le nom de la ville au lieu d'un dégradé clair qui délavait les photos.
 - Préparer : le hub ouvre sur un tableau de bord (compte à rebours du prochain voyage, étape du calendrier à faire ou à rattraper, avancement de la valise et du calendrier) et met en avant les trois outils interactifs. Les émojis laissent place à des icônes, les badges « Disponible » et le bloc en double avec les modules disparaissent.
 
 ### Corrigé
 
+- Météo et qualité de l'air : la mention Open-Meteo renvoie vers open-meteo.com, comme le demande la licence CC BY 4.0 des données.
 - Contraste : le texte doré (qualité de l'air « mauvaise », badges de réservation, conseil devises) passe à un or plus foncé en thème clair pour être lisible.
 - Visa : règles mises à jour. L'exemption de 30 jours couvre 49 pays jusqu'au 31 décembre 2028 (la page annonçait « 38+ pays »), le transit 240 h 57 pays (au lieu de 54) et Hainan 61 (au lieu de 59). Ajout du visa Q (visite familiale).
 

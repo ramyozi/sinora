@@ -1624,42 +1624,118 @@
         "description": "What Sinora offers, where its data comes from and how to report a problem."
       },
       "title": "About Sinora",
-      "intro": "Sinora helps you prepare for and enjoy a trip to China: pick your dates around events, organise each day and leave knowing the essentials. It is an independent, open source project.",
-      "sections": [
-        {
-          "title": "What Sinora offers",
-          "items": [
-            "A day-by-day programme, around a base city or across several stops, which you can export to your calendar.",
-            "A calendar of festivals, blossoms, holidays and major events, filtered by dates, area and type.",
-            "Activities sorted by city and mood, and city pages with today's weather and air quality.",
-            "Guides to get ready: visa, budget, apps, phrases, safety, packing."
-          ]
-        },
-        {
-          "title": "Where the data comes from",
-          "items": [
-            "Events: official announcements from cities and organisers. When an edition has no published dates yet, they are copied from the previous edition and flagged as “Estimated dates”.",
-            "Photos and descriptions: Wikipedia and Wikimedia Commons, under free licences, with a link to the source.",
-            "Weather and air quality: Open-Meteo.",
-            "Maps: OpenFreeMap, based on OpenStreetMap data.",
-            "Activities: an editorial selection, completed from Wikidata and Wikipedia."
-          ]
-        },
-        {
-          "title": "Keep in mind",
-          "paragraphs": [
-            "Information is provided for guidance only. Entry requirements for China, opening hours and event dates can change: check official sources before booking."
-          ]
-        },
-        {
-          "title": "Contribute",
-          "paragraphs": [
-            "Spotted a mistake, a changed date or a missing event? The easiest way is to open an issue on the project repository, where the changes in each release are also published."
-          ]
-        }
-      ],
+      "intro": "Sinora helps you prepare and enjoy a trip to China: pick your dates around events, organise each day and leave knowing the essentials. It's an independent project with no ads, and its code is public.",
       "issues": "Report a problem",
-      "changelog": "See what's new"
+      "changelog": "See what's new",
+      "figures": {
+        "cities": "cities",
+        "events": "events tracked",
+        "activities": "activities",
+        "phrases": "useful phrases"
+      },
+      "offer": {
+        "title": "What Sinora offers",
+        "items": [
+          {
+            "title": "Day-by-day plan",
+            "text": "Around a base city or over several stops, exportable to your calendar.",
+            "href": "/route-planner?mode=base"
+          },
+          {
+            "title": "Events and activities",
+            "text": "Festivals, blossoms and fairs filtered by dates and area, activities sorted by city and mood.",
+            "href": "/events"
+          },
+          {
+            "title": "City pages",
+            "text": "Today's weather and air quality, map, highlights and practical tips.",
+            "href": "/destinations"
+          },
+          {
+            "title": "Get ready",
+            "text": "Visa checker, budget calculator, phrases to listen to, packing and a pre-departure calendar.",
+            "href": "/preparer"
+          }
+        ]
+      },
+      "principles": {
+        "title": "Your data stays with you",
+        "privacyLink": "Read the privacy policy",
+        "items": [
+          {
+            "title": "No account",
+            "text": "Nothing to sign up for: everything works on your first visit."
+          },
+          {
+            "title": "On your device",
+            "text": "Journal, notes and ticked items stay in your browser and are never sent to a server."
+          },
+          {
+            "title": "Offline",
+            "text": "Once prepared for offline use, a trip can be viewed without a connection, handy when roaming drops."
+          },
+          {
+            "title": "Public code",
+            "text": "The site's code is on GitHub, with no tracking and no ads."
+          }
+        ]
+      },
+      "sources": {
+        "title": "Sources and licences",
+        "subtitle": "Data comes from open or official sources. Every photo links back to its original file.",
+        "items": [
+          {
+            "name": "Wikipedia and Wikimedia Commons",
+            "text": "Photos of cities, activities and events, city summaries. Each file keeps its own free licence.",
+            "licence": "CC BY-SA",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+            "urlLabel": "Wikimedia licensing"
+          },
+          {
+            "name": "Wikidata",
+            "text": "Coordinates and extra details on activities.",
+            "licence": "CC0",
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "urlLabel": "Wikidata licence"
+          },
+          {
+            "name": "Open-Meteo",
+            "text": "Today's weather and air quality on city pages.",
+            "licence": "CC BY 4.0",
+            "url": "https://open-meteo.com/",
+            "urlLabel": "open-meteo.com"
+          },
+          {
+            "name": "OpenStreetMap and OpenFreeMap",
+            "text": "Base maps for cities, routes and the exploration radius.",
+            "licence": "ODbL",
+            "url": "https://www.openstreetmap.org/copyright",
+            "urlLabel": "OpenStreetMap copyright"
+          },
+          {
+            "name": "Chinese Ministry of Foreign Affairs",
+            "text": "Visa-free and transit rules used by the visa checker.",
+            "licence": "",
+            "url": "https://cs.mfa.gov.cn/",
+            "urlLabel": "cs.mfa.gov.cn"
+          },
+          {
+            "name": "Banque de France",
+            "text": "Dated euro to yuan rate used by the budget calculator.",
+            "licence": "",
+            "url": "https://www.banque-france.fr/",
+            "urlLabel": "banque-france.fr"
+          }
+        ]
+      },
+      "contribute": {
+        "title": "Contribute",
+        "text": "Spotted a mistake, a changed date or a missing event? Open an issue on the project repository. Release notes for each version are published there too."
+      },
+      "disclaimer": {
+        "title": "Keep in mind",
+        "text": "Information is provided as a guide. Entry rules for China, opening hours and event dates can change: check them with official sources before booking. When an edition has no published dates yet, they are carried over from the previous edition and marked \"Estimated dates\"."
+      }
     },
     "privacy": {
       "meta": {

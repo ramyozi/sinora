@@ -1624,42 +1624,118 @@
         "description": "Sinora 提供什么、数据来源以及如何反馈问题。"
       },
       "title": "关于 Sinora",
-      "intro": "Sinora 帮助你准备并享受中国之旅:根据活动选择日期、安排每一天、出发前了解必备信息。这是一个独立的开源项目。",
-      "sections": [
-        {
-          "title": "Sinora 提供什么",
-          "items": [
-            "逐日行程,可以一座城市为基地或串联多站,并可导出到日历。",
-            "节庆、花期、假日和大型活动日历,可按日期、区域和类型筛选。",
-            "按城市和兴趣分类的体验,以及显示当日天气和空气质量的城市页面。",
-            "出发准备指南:签证、预算、应用、常用语、安全和行李。"
-          ]
-        },
-        {
-          "title": "数据来源",
-          "items": [
-            "活动:城市和主办方的官方公告。尚未公布日期的届次,按上一届日期推算,并标注“预计日期”。",
-            "图片和介绍:维基百科和维基共享资源,采用自由许可,并附来源链接。",
-            "天气和空气质量:Open-Meteo。",
-            "地图:OpenFreeMap,基于 OpenStreetMap 数据。",
-            "体验:编辑精选,并以 Wikidata 和维基百科补充。"
-          ]
-        },
-        {
-          "title": "请注意",
-          "paragraphs": [
-            "所有信息仅供参考。中国入境政策、开放时间和活动日期可能变动,预订前请以官方信息为准。"
-          ]
-        },
-        {
-          "title": "参与改进",
-          "paragraphs": [
-            "发现错误、日期变动或缺少的活动?最简单的方式是在项目仓库提交问题,每个版本的更新也会在那里发布。"
-          ]
-        }
-      ],
+      "intro": "Sinora 帮你准备并享受中国之旅：根据活动挑选日期、安排每一天、出发前掌握要点。这是一个独立项目，没有广告，代码公开。",
       "issues": "反馈问题",
-      "changelog": "查看更新"
+      "changelog": "查看更新",
+      "figures": {
+        "cities": "座城市",
+        "events": "项活动",
+        "activities": "个体验",
+        "phrases": "句常用语"
+      },
+      "offer": {
+        "title": "Sinora 提供什么",
+        "items": [
+          {
+            "title": "逐日行程",
+            "text": "以一个城市为据点或多站行程，可导出到日历。",
+            "href": "/route-planner?mode=base"
+          },
+          {
+            "title": "活动与体验",
+            "text": "按日期和区域筛选节庆、花期和庙会，按城市和兴趣挑选体验。",
+            "href": "/events"
+          },
+          {
+            "title": "城市页面",
+            "text": "当天天气和空气质量、地图、必去景点和实用信息。",
+            "href": "/destinations"
+          },
+          {
+            "title": "出发准备",
+            "text": "签证查询、预算计算、可收听的常用语、行李和出发前日程。",
+            "href": "/preparer"
+          }
+        ]
+      },
+      "principles": {
+        "title": "你的数据留在你手里",
+        "privacyLink": "阅读隐私政策",
+        "items": [
+          {
+            "title": "无需账户",
+            "text": "无需注册，首次访问即可使用全部功能。"
+          },
+          {
+            "title": "保存在本机",
+            "text": "旅行手册、笔记和勾选项保存在浏览器中，从不上传服务器。"
+          },
+          {
+            "title": "离线可用",
+            "text": "为离线准备好的行程可在无网络时查看，漫游中断时很实用。"
+          },
+          {
+            "title": "代码公开",
+            "text": "网站代码在 GitHub 上公开，无追踪、无广告。"
+          }
+        ]
+      },
+      "sources": {
+        "title": "来源与许可",
+        "subtitle": "数据来自开放或官方来源。每张照片都链接到原始文件。",
+        "items": [
+          {
+            "name": "维基百科与维基共享资源",
+            "text": "城市、体验和活动的照片，城市简介。每个文件沿用各自的自由许可。",
+            "licence": "CC BY-SA",
+            "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+            "urlLabel": "维基媒体许可"
+          },
+          {
+            "name": "维基数据",
+            "text": "体验的坐标和补充信息。",
+            "licence": "CC0",
+            "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+            "urlLabel": "维基数据许可"
+          },
+          {
+            "name": "Open-Meteo",
+            "text": "城市页面的当天天气和空气质量。",
+            "licence": "CC BY 4.0",
+            "url": "https://open-meteo.com/",
+            "urlLabel": "open-meteo.com"
+          },
+          {
+            "name": "OpenStreetMap 与 OpenFreeMap",
+            "text": "城市、路线和探索范围的底图。",
+            "licence": "ODbL",
+            "url": "https://www.openstreetmap.org/copyright",
+            "urlLabel": "OpenStreetMap 版权"
+          },
+          {
+            "name": "中国外交部",
+            "text": "签证查询所用的免签和过境规定。",
+            "licence": "",
+            "url": "https://cs.mfa.gov.cn/",
+            "urlLabel": "cs.mfa.gov.cn"
+          },
+          {
+            "name": "法兰西银行",
+            "text": "预算计算所用的欧元兑人民币汇率（注明日期）。",
+            "licence": "",
+            "url": "https://www.banque-france.fr/",
+            "urlLabel": "banque-france.fr"
+          }
+        ]
+      },
+      "contribute": {
+        "title": "参与贡献",
+        "text": "发现错误、日期变动或缺少的活动？请在项目仓库提交问题。每个版本的更新说明也发布在那里。"
+      },
+      "disclaimer": {
+        "title": "请注意",
+        "text": "信息仅供参考。入境规定、开放时间和活动日期可能变化，预订前请向官方来源核实。若某届活动尚未公布日期，则沿用上一届日期并标注“预计日期”。"
+      }
     },
     "privacy": {
       "meta": {

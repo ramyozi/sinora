@@ -69,7 +69,16 @@ export function WeatherCard({
             <CurrentWeather weather={weather} dict={dict} />
             <DailyForecast weather={weather} locale={locale} />
           </div>
-          <p className="text-muted mt-5 text-xs">{dict.weather.source}</p>
+          <p className="text-muted mt-5 text-xs">
+            <a
+              href="https://open-meteo.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-foreground underline underline-offset-2"
+            >
+              {dict.weather.source}
+            </a>
+          </p>
         </div>
       ) : (
         <div className="rounded-card border-border bg-surface text-muted border p-6 text-sm">

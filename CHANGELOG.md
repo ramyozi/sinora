@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2027-01-20
+
+Séjour en étoile : rester dans une ville et explorer autour, trouver les événements par dates et par zone, composer un voyage sans friction et l'emporter dans son agenda.
+
 ### Ajouté
 
 - Zone d'exploration d'un voyage : rayon de 50 à 300 km autour de la ville du jour. Nouveau groupe « À proximité » dans les événements du voyage (distance et dates accessibles), excursions proposées chaque jour avec distance et temps de trajet.
@@ -68,6 +72,7 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/ramyozi/sinora/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/ramyozi/sinora/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ramyozi/sinora/releases/tag/v0.1.0

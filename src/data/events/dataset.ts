@@ -12,9 +12,9 @@ export const events: SinoraEvent[] = [
       zh: "哈尔滨国际冰雪节",
     },
     summary: {
-      fr: "Plus grand festival de sculptures de glace au monde, palais géants illuminés et patinage sur la rivière Songhua.",
-      en: "The world's largest ice-sculpture festival, giant illuminated palaces and Songhua river skating.",
-      zh: "全球最大的冰雪艺术节,巨型冰宫亮灯,松花江滑冰。",
+      fr: "Plus grand festival de sculptures de glace au monde, palais géants illuminés et patinage sur la rivière Songhua. Les sites ouvrent fin décembre, l'ouverture officielle a lieu le 5 janvier.",
+      en: "The world's largest ice-sculpture festival, giant illuminated palaces and Songhua river skating. The sites open in late December; the official opening is on 5 January.",
+      zh: "全球最大的冰雪艺术节,巨型冰宫亮灯,松花江滑冰。各园区十二月底开放,1 月 5 日正式开幕。",
     },
     category: "ice-snow",
     citySlug: "harbin",
@@ -29,8 +29,9 @@ export const events: SinoraEvent[] = [
     recommendedStayExtensionDays: 2,
     wikiTitle: "Harbin International Ice and Snow Sculpture Festival",
     occurrences: [
-      { start: "2026-01-05", end: "2026-02-25" },
-      { start: "2027-01-05", end: "2027-02-25", estimated: true },
+      { start: "2025-12-27", end: "2026-02-28" },
+      { start: "2026-12-26", end: "2027-02-28", estimated: true },
+      { start: "2027-12-25", end: "2028-02-27", estimated: true },
     ],
     niche: ["photography", "nature"],
     longDescription: {

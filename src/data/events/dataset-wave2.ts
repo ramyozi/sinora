@@ -211,37 +211,6 @@ export const eventsWave2: SinoraEvent[] = [
 
   // ===== HARBIN =====
   wave2(
-    "harbin-sun-island-snow-expo",
-    "harbin",
-    "ice-snow",
-    {
-      fr: "Exposition internationale de sculptures sur neige de l'île du Soleil",
-      en: "Sun Island International Snow Sculpture Art Expo",
-      zh: "太阳岛国际雪雕艺术博览会",
-    },
-    {
-      fr: "Plus de deux cents sculptures géantes taillées dans la neige sur l'île du Soleil, de fin décembre à la fin de l'hiver.",
-      en: "More than two hundred giant snow sculptures on Sun Island, from late December to the end of winter.",
-      zh: "太阳岛上两百余组巨型雪雕,从十二月下旬展至冬末。",
-    },
-    [
-      on("2025-12-27", "2026-02-28"),
-      est("2026-12-26", "2027-02-28"),
-      est("2027-12-25", "2028-02-27"),
-    ],
-    {
-      venue: { fr: "Île du Soleil", en: "Sun Island", zh: "太阳岛" },
-      crowd: "dense",
-      eventPriority: "high",
-      travelImpact: "must-include",
-      recommendedStayExtensionDays: 1,
-      wikiTitle: "Harbin International Ice and Snow Sculpture Festival",
-      niche: ["family", "photography"],
-      isVerified: true,
-      popularityScore: 80,
-    },
-  ),
-  wave2(
     "harbin-beer-festival",
     "harbin",
     "food",

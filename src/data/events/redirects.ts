@@ -8,6 +8,7 @@ export const EVENT_SLUG_REDIRECTS: Record<string, string | null> = {
   "shanghai-pride-arts": "shanghai-international-film-festival",
   "dalian-shofar-music": "dalian-beach-culture-festival",
   "huangshan-photo-week": "huangshan-tourism-festival",
+  "harbin-sun-island-snow-expo": "harbin-ice-snow",
   "zhangjiajie-international-glass-festival": null,
   "changsha-nightlife-fest": null,
   "tianjin-mahua-festival": null,

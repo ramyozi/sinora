@@ -7,6 +7,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ### Corrigé
 
+- Harbin : la fête de la glace et de la neige existait en double (festival et exposition de l'île du Soleil). Les deux fiches sont fusionnées, avec les dates d'ouverture réelles des sites (fin décembre), et l'ancienne adresse redirige vers la fiche restante.
 - Images Wikipedia : un article introuvable n'est plus compté comme une erreur serveur ni redemandé à chaque visite. L'absence d'image est gardée en cache une semaine, alors qu'une panne passagère sera réessayée à la visite suivante. Les erreurs 4xx ne sont plus réessayées.
 - Photos de deux événements (Sanyuesan à Guilin, semi-marathon du lac Xianghu) : les articles Wikipedia visés n'existaient pas, d'où une image par défaut et des erreurs dans les journaux du serveur.
 

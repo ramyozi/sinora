@@ -34,6 +34,12 @@ const SOURCES: Record<string, string[]> = {
     "search:Uyghur kebab Xinjiang",
     "search:Yanbian barbecue",
     "search:烤串",
+    "search:lamb skewers",
+    "search:skewers Beijing",
+    "search:kebab Kashgar",
+    "search:street barbecue China",
+    "search:barbecue Yanji",
+    "search:shashlik Urumqi",
   ],
   dimsum: ["Dim sum", "Har gow", "Siu mai", "Char siu bao"],
   japanese: ["Sushi", "Ramen"],
@@ -154,7 +160,7 @@ for (const [key, categories] of Object.entries(SOURCES)) {
   result[key] = [...info]
     .filter(
       ([, f]) =>
-        f.width >= 1600 &&
+        f.width >= 1200 &&
         f.width >= f.height * 1.2 &&
         isFreeLicense(f.license),
     )

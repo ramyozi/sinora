@@ -1,1 +1,896 @@
-{}
+{
+  "noodles": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Beef_Noodles_soup_from_Jinyi_Beef_Noodle_Soup_Inn_in_Shenzhen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_Noodles_soup_from_Jinyi_Beef_Noodle_Soup_Inn_in_Shenzhen.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Peachyeung316"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%E9%A6%99%E8%BE%A3%E7%89%9B%E8%82%89%E7%81%AB%E9%94%85%E9%9D%A2%EF%BC%882026%E5%B9%B41%E6%9C%886%E6%97%A5%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E8%BE%A3%E7%89%9B%E8%82%89%E7%81%AB%E9%94%85%E9%9D%A2%EF%BC%882026%E5%B9%B41%E6%9C%886%E6%97%A5%EF%BC%89.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "茅野ふたば"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Spicy_noodle_soup_with_beef%2C_Festival_des_P%C3%A2tes%2C_Paris_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Spicy_noodle_soup_with_beef,_Festival_des_P%C3%A2tes,_Paris_001.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Guilhem Vellut from Paris, France"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/201706_CR_Beef_Noodle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:201706_CR_Beef_Noodle.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "MNXANL"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Beef_Noodle_Soup_%2828745848437%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_Noodle_Soup_(28745848437).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Vee Satayamas from Bangkok, Thailand"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/100Cuisine_of_Bulacan_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:100Cuisine_of_Bulacan_09.jpg",
+      "license": "CC0",
+      "artist": "Judgefloro"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/201908_Sichuan_Beef_Noodle_Soup_in_Jinjiang%2C_Panzhihua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:201908_Sichuan_Beef_Noodle_Soup_in_Jinjiang,_Panzhihua.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "MNXANL"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Beef_noodle_soup_with_choi_sam_and_mushrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Beef_noodle_soup_with_choi_sam_and_mushrooms.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Peachyeung316"
+    }
+  ],
+  "chinese": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mapo_Tofu_%288840681150%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Mapo_Tofu_(8840681150).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "pelican from Tokyo, Japan"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ma_Po_Tofu_%28spicy_bean_curd%29_%2816667571261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Ma_Po_Tofu_(spicy_bean_curd)_(16667571261).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "pelican from Tokyo, Japan"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E5%A4%AA%E5%B9%B3%E9%A4%A8%E9%A4%90%E5%BB%B3%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%88%86%E5%BA%97%E7%9A%84%E5%B9%B2%E7%82%92%E7%89%9B%E6%B2%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%B9%B3%E9%A4%A8%E9%A4%90%E5%BB%B3%E6%B2%B9%E9%BA%BB%E5%9C%B0%E5%88%86%E5%BA%97%E7%9A%84%E5%B9%B2%E7%82%92%E7%89%9B%E6%B2%B3.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Kow Seo"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mapo_tofu_in_big_bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Mapo_tofu_in_big_bowl.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Richard923888"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Bitter_melon_beef_2023_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Bitter_melon_beef_2023_08.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "RaymondYee"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/MaPo_Tofu_%2827567004242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:MaPo_Tofu_(27567004242).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "pelican from Tokyo, Japan"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Chen_Mapo_Tofu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Chen_Mapo_Tofu.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "ZhengZhou"
+    }
+  ],
+  "cafe": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nathan_Dumlao_2017-05-26_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Nathan_Dumlao_2017-05-26_(Unsplash).jpg",
+      "license": "CC0",
+      "artist": "Nathan Dumlao nate_dumlao"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Latte_art_2026-04-20_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Latte_art_2026-04-20_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Yelderberry (talk)"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/The_Mocha_Nut_-_November_2023_-_Sarah_Stierch_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Mocha_Nut_-_November_2023_-_Sarah_Stierch_04.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Missvain"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Close-up_of_Woman_Holding_Coffee_Cup_at_Cafe_%2828217840617%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Close-up_of_Woman_Holding_Coffee_Cup_at_Cafe_(28217840617).jpg",
+      "license": "CC0",
+      "artist": "Chevanon Photography"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Charly_Birdsinger_2017_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Charly_Birdsinger_2017_(Unsplash).jpg",
+      "license": "CC0",
+      "artist": "Charly Birdsinger charlize"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/A_Cappuccino_at_Amante.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Cappuccino_at_Amante.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Peachyeung316"
+    }
+  ],
+  "nightlife": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/After_a_long_day..._%2818987453125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:After_a_long_day..._(18987453125).jpg",
+      "license": "CC BY 2.0",
+      "artist": "cloud.shepherd"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Cocktail_with_fruit_garnish_splashes_on_a_wooden_table_in_a_cafe_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Cocktail_with_fruit_garnish_splashes_on_a_wooden_table_in_a_cafe_setting.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Shixart1985"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Cocktail_beverage_juice_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Cocktail_beverage_juice_(Unsplash).jpg",
+      "license": "CC0",
+      "artist": "Jez Timms jeztimms"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Alcohol-bar-party-cocktail-1_%2823698684204%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Alcohol-bar-party-cocktail-1_(23698684204).jpg",
+      "license": "CC0",
+      "artist": "www.Pixel.la Free Stock Photos"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Doing_a_photo_shoot_at_THAT_Brewery_for_a_little_web_project_I_am_helping_them_with._%2821127813750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Doing_a_photo_shoot_at_THAT_Brewery_for_a_little_web_project_I_am_helping_them_with._(21127813750).jpg",
+      "license": "CC BY 2.0",
+      "artist": "cogdogblog"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Colorful_cocktails_served_at_a_bar_countertop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorful_cocktails_served_at_a_bar_countertop.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Shixart1985"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Colorful_cocktails_with_fresh_ingredients_displayed_on_a_bar_counter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorful_cocktails_with_fresh_ingredients_displayed_on_a_bar_counter.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Shixart1985"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Colorful_mix_of_cocktails_showcased_at_a_vibrant_bar_during_a_lively_evening_gathering_with_friends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorful_mix_of_cocktails_showcased_at_a_vibrant_bar_during_a_lively_evening_gathering_with_friends.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Shixart1985"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/A_glass_of_cloudy_unfiltered_beer-_fascinating%21_%2827798855532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:A_glass_of_cloudy_unfiltered_beer-_fascinating!_(27798855532).jpg",
+      "license": "CC BY 2.0",
+      "artist": "shankar s. from Dubai, united arab emirates"
+    }
+  ],
+  "hotpot": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Hot_pot_dinner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hot_pot_dinner.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "3steph14"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Hot_pot_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hot_pot_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "3steph14"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Hot_pot_with_meat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hot_pot_with_meat.jpg",
+      "license": "CC0",
+      "artist": "Hrixson"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Chengdu_Hot_Pot_Yuanyangguo_style_2019.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Breaknet2025"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%E7%81%AB%E9%94%85%E5%95%8A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:%E7%81%AB%E9%94%85%E5%95%8A.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Linziyu1823"
+    }
+  ],
+  "dumplings": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Jiaozi_-_Xiaogezi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jiaozi_-_Xiaogezi.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Francesc Fort"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Xiao_long_bao_%2813834567743%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Xiao_long_bao_(13834567743).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Ruth Hartnup from Vancouver, Canada"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Baozi_Chengdu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Baozi_Chengdu.JPG",
+      "license": "CC0",
+      "artist": "Popo le Chien"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Baozi_de_cerdo_en_una_vaporera_de_bamb%C3%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Baozi_de_cerdo_en_una_vaporera_de_bamb%C3%BA.jpg",
+      "license": "CC BY 4.0",
+      "artist": "ProtoplasmaKid"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/A_Xiao_Long_Bao_with_Crab_meats_from_KC_Chinese_Restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Xiao_Long_Bao_with_Crab_meats_from_KC_Chinese_Restaurant.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Peachyeung316"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Baozi%2C_Au_Petit_Grain_de_Sel%2C_Paris_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Baozi,_Au_Petit_Grain_de_Sel,_Paris_001.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Guilhem Vellut from Paris, France"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Jiaozi_GS_CN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jiaozi_GS_CN.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Emcc83"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Jiaozi_-_Mindou_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jiaozi_-_Mindou_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Francesc Fort"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jiaozi_-_Wenzhou.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jiaozi_-_Wenzhou.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Francesc Fort"
+    }
+  ],
+  "dimsum": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Chinese_DimSum_%289023590541%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_DimSum_(9023590541).jpg",
+      "license": "CC BY 2.0",
+      "artist": "LeonardKong"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/BAO_AN_SOUTH_ROAD%2C_SHENZHEN_%28675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:BAO_AN_SOUTH_ROAD,_SHENZHEN_(675).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Dinkun Chen"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Three_dim_sum_in_steamer_basket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Three_dim_sum_in_steamer_basket.jpg",
+      "license": "CC0",
+      "artist": "Mshuang2"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Steamed_prawn_dumplings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Steamed_prawn_dumplings.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Maksym Kozlenko"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Steamed_Har_gow_%E6%B0%B4%E6%99%B6%E8%9D%A6%E9%A4%83_hau_kau_dumplings_Chinese_New_Year_%E8%BE%B2%E6%9B%86%E6%96%B0%E5%B9%B4_food_29_January_2025_%E8%9B%87_Philippines8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Steamed_Har_gow_%E6%B0%B4%E6%99%B6%E8%9D%A6%E9%A4%83_hau_kau_dumplings_Chinese_New_Year_%E8%BE%B2%E6%9B%86%E6%96%B0%E5%B9%B4_food_29_January_2025_%E8%9B%87_Philippines8.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": ""
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ha_Gow_%28Cantonese_Shrimp_Dumplings%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Ha_Gow_(Cantonese_Shrimp_Dumplings).jpeg",
+      "license": "CC BY-SA 4.0",
+      "artist": "ZhengZhou"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E8%8D%94%E7%81%A3%E5%8D%80_Liwan_%E9%BE%8D%E6%B4%A5%E8%A5%BF%E8%B7%AF_Longjin_West_Road_shop_%E6%B3%AE%E6%BA%AA%E9%85%92%E5%AE%B6_Pan_Xi_Restaurant_%E9%BB%9E%E5%BF%83_dim_sum_%E8%9D%A6%E9%A4%83_June_2025_R12S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E8%8D%94%E7%81%A3%E5%8D%80_Liwan_%E9%BE%8D%E6%B4%A5%E8%A5%BF%E8%B7%AF_Longjin_West_Road_shop_%E6%B3%AE%E6%BA%AA%E9%85%92%E5%AE%B6_Pan_Xi_Restaurant_%E9%BB%9E%E5%BF%83_dim_sum_%E8%9D%A6%E9%A4%83_June_2025_R12S_01.jpg",
+      "license": "CC0",
+      "artist": "MeiOLA 2290 WMENSZ"
+    }
+  ],
+  "japanese": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Free-photo-of-a-bowl-of-ramen-with-eggs-and-meat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Free-photo-of-a-bowl-of-ramen-with-eggs-and-meat.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "0Zephiron0"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Sushi_%26_Chasoba_Set_%2813822412354%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Sushi_%26_Chasoba_Set_(13822412354).jpg",
+      "license": "CC BY 2.0",
+      "artist": "LeonardKong"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sushi_de_Salm%C3%B3n%2C_comida_japonesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Sushi_de_Salm%C3%B3n,_comida_japonesa.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Juan Emilio Prades Bel"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/LX_Factory_%2828104045967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:LX_Factory_(28104045967).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Kent Wang from London, United Kingdom"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Sushi_%2814931027625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Sushi_(14931027625).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Tim Reckmann from Hamm, Deutschland"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sushi_%2826298212400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Sushi_(26298212400).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Tim Reckmann from Hamm, Deutschland"
+    }
+  ],
+  "korean": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sanchae_Bibimbap_in_homemade_style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Sanchae_Bibimbap_in_homemade_style.jpg",
+      "license": "CC0",
+      "artist": "Real rism"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Stone_bowl_Bibimbap_%2829938996780%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Stone_bowl_Bibimbap_(29938996780).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "pelican from Tokyo, Japan"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bibimbap_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_7.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Chloe Lim"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bibim-bap_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Bibim-bap_2.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Jirka Matousek"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Bibimbap_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Bibimbap_8.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Jordi Sanchez"
+    }
+  ],
+  "western": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/McDonald%27s_Big_Mac_hamburger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Big_Mac_hamburger.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Oleg Yunakov"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Hamburguesa_casera_preparada_en_Argentina_a_base_de_carne_vacuna_molida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hamburguesa_casera_preparada_en_Argentina_a_base_de_carne_vacuna_molida.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Horacio Cambeiro"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Hamburguesa_casera_cocinada_a_la_plancha_en_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hamburguesa_casera_cocinada_a_la_plancha_en_Argentina.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Horacio Cambeiro"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Grilld_hamburger_gn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Grilld_hamburger_gn.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Gnangcomapp"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Hamburguesa_completa_con_medall%C3%B3n_de_carne_Friar%2C_huevo_y_queso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hamburguesa_completa_con_medall%C3%B3n_de_carne_Friar,_huevo_y_queso.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Horacio Cambeiro"
+    }
+  ],
+  "seafood": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Steamed_Camouflage_grouper_at_Lau_Fou_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Steamed_Camouflage_grouper_at_Lau_Fou_Shan.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Peachyeung316"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Steamed_Dragonfish_Meal_%28Taiwan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Steamed_Dragonfish_Meal_(Taiwan).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Ralff Nestor Nacor"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E6%80%A5%E5%BA%87%E5%88%A9%E8%A1%97_Clevely_Street_%E9%8B%BF%E6%99%B6%E9%A4%A8_SC_Cuisine_Chinese_Seafood_Restaurant_food_steamed_fish_October_2025_N13P_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E6%80%A5%E5%BA%87%E5%88%A9%E8%A1%97_Clevely_Street_%E9%8B%BF%E6%99%B6%E9%A4%A8_SC_Cuisine_Chinese_Seafood_Restaurant_food_steamed_fish_October_2025_N13P_02.jpg",
+      "license": "CC0",
+      "artist": "LEIMIZHI HaoMings"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Li_Wah_CNY-13_%285413952493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Li_Wah_CNY-13_(5413952493).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Edsel Little"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Steam_fish_in_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Steam_fish_in_home.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Peachyeung316"
+    }
+  ],
+  "shopping": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Wenchuan.shichang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Wenchuan.shichang.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Popolon"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Jinan_Markt_Speise-20150519-RM-192220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jinan_Markt_Speise-20150519-RM-192220.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Reinhold Möller Ermell"
+    }
+  ],
+  "museum": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Jade_Mountain_Illustrating_the_Gathering_of_Scholars_at_the_Lanting_Pavilion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jade_Mountain_Illustrating_the_Gathering_of_Scholars_at_the_Lanting_Pavilion.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "AshleyLande"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Cheval_couch%C3%A9_en_jade_art_asiatique_mus%C3%A9e_Mariemont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Cheval_couch%C3%A9_en_jade_art_asiatique_mus%C3%A9e_Mariemont.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Chatsam"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Jade_belt_buckle_national_museum_india.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jade_belt_buckle_national_museum_india.JPG",
+      "license": "CC BY-SA 3.0",
+      "artist": "Nomu420"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Jade_Finial%2C_Yuan-Ming_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jade_Finial,_Yuan-Ming_03.jpg",
+      "license": "CC0",
+      "artist": "Gary Lee Todd, Ph.D."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Jade_Finial%2C_Yuan-Ming_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jade_Finial,_Yuan-Ming_01.jpg",
+      "license": "CC0",
+      "artist": "Gary Lee Todd, Ph.D."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Liao_Jade_Swan-shaped_Box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Liao_Jade_Swan-shaped_Box.jpg",
+      "license": "CC0",
+      "artist": "Gary Todd"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Northern_Qi_Jade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Northern_Qi_Jade.jpg",
+      "license": "CC0",
+      "artist": "Gary Todd"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/3_carved_Chinese_jade_figures_-_Burke_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:3_carved_Chinese_jade_figures_-_Burke_Museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Joe Mabel"
+    }
+  ],
+  "monument": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Detail_of_Karakol_Dungan_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Detail_of_Karakol_Dungan_Mosque.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Adam Harangozó"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Corner_detail_Bhutanese_house_Tashiyangtse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Corner_detail_Bhutanese_house_Tashiyangtse.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Christopher J. Fynn"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Wutai_Shan_Buddhist_Garden_woodwork.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Wutai_Shan_Buddhist_Garden_woodwork.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Anh Thai"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Hong_San_See_Temple_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_San_See_Temple_5.JPG",
+      "license": "CC BY 2.5",
+      "artist": "Terence Ong"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Hong_San_See_Temple_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_San_See_Temple_6.JPG",
+      "license": "CC BY 2.5",
+      "artist": "Terence Ong"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Hong_San_See_Temple_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_San_See_Temple_13.JPG",
+      "license": "CC BY 2.5",
+      "artist": "Terence Ong"
+    }
+  ],
+  "spiritual": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Blessing_Incense.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Blessing_Incense.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Claudiathl57"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Sticks_%28Explored%29_%2827386464395%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Sticks_(Explored)_(27386464395).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Jason Jacobs from Honolulu, USA"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mosquito_repellent_incense_stick_and_incense_stick_base.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Mosquito_repellent_incense_stick_and_incense_stick_base.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Junyu-K"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Drying_incense_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Drying_incense_17.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Azimronnie"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Incense_sticks_%284176497226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Incense_sticks_(4176497226).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Harald Hoyer from Schwerin, Germany"
+    }
+  ],
+  "park": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Jardin_du_Ma%C3%AEtre_des_filets_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Jardin_du_Ma%C3%AEtre_des_filets_2.jpg",
+      "license": "CC0",
+      "artist": "Perle328"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hong_Kong%2C_Part_15_-_HongKong8435.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_15_-_HongKong8435.jpg",
+      "license": "CC0",
+      "artist": "lumoplank"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bridge_reflecting_in_lake_inside_Dunedin_Chinese_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridge_reflecting_in_lake_inside_Dunedin_Chinese_Garden.jpg",
+      "license": "Public domain",
+      "artist": "Pseudopanax at English Wikipedia"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/CG_and_plants_rocks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:CG_and_plants_rocks.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "HutheMeow"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Chinese_Garden_-_flowers_in_pond.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_Garden_-_flowers_in_pond.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Vladislav Krasavtsev"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/CG_larger_riverflow_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:CG_larger_riverflow_1.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Vladislav Krasavtsev"
+    }
+  ],
+  "nature": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bamboo_forest_near_Percival_Waterfall_in_Mount_Kenya_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Bamboo_forest_near_Percival_Waterfall_in_Mount_Kenya_National_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Daniel Case"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bamboo_from_JP_Nagar_Forest%2CBanaglore%2CKarnataka%2CIndia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Bamboo_from_JP_Nagar_Forest,Banaglore,Karnataka,India.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Firos AK"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Reisterrasse_in_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Reisterrasse_in_China.jpg",
+      "license": "CC BY 4.0",
+      "artist": "LunMa4"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2285_-_bamboo_-_Alain_Van_den_Hende_17072285_Licence_CC_BY-SA-3.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:2285_-_bamboo_-_Alain_Van_den_Hende_17072285_Licence_CC_BY-SA-3.0.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Alain Van den Hende"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2288_-_bamboo_-_Alain_Van_den_Hende_17072288_Licence_CC_BY-SA-3.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:2288_-_bamboo_-_Alain_Van_den_Hende_17072288_Licence_CC_BY-SA-3.0.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Alain Van den Hende"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/2292_-_bamboo_-_Alain_Van_den_Hende_17072292_Licence_CC_BY-SA-3.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:2292_-_bamboo_-_Alain_Van_den_Hende_17072292_Licence_CC_BY-SA-3.0.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Alain Van den Hende"
+    }
+  ],
+  "lanterns": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Kek_Lok_Si_Temple_%28III%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si_Temple_(III).jpg",
+      "license": "CC BY 4.0",
+      "artist": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author an"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Malta_-_Floriana_-_Valletta_Waterfront_10_ies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Malta_-_Floriana_-_Valletta_Waterfront_10_ies.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Frank Vincentz"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Red_lanterns_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_lanterns_14.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Zarate123"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Red_lanterns_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_lanterns_15.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Zarate123"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Penang_Malaysia_Kek-Lok-Si-Temple-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia_Kek-Lok-Si-Temple-02.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "CEphoto, Uwe Aranas"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Celebration_Chinese_Lantern_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Celebration_Chinese_Lantern_Festival.jpg",
+      "license": "CC0",
+      "artist": "tookapic"
+    }
+  ],
+  "viewpoint": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/DSC3459_-_Flickr_-_%E8%97%8D%E5%B1%B1%E9%A2%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:DSC3459_-_Flickr_-_%E8%97%8D%E5%B1%B1%E9%A2%A8.jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "藍山風"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Breath_of_the_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Breath_of_the_Mountains.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Nuiza11"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nubes_de_coroico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Nubes_de_coroico.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Karmelo777"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/RESERVA_NACIONAL_DE_TARIQUIA_DSC07132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:RESERVA_NACIONAL_DE_TARIQUIA_DSC07132.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Laura Rodríguez"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Amanecer_en_el_camino_de_la_muerte_20240702_063936.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Amanecer_en_el_camino_de_la_muerte_20240702_063936.jpg",
+      "license": "CC0",
+      "artist": "Josefito123"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Clouds_and_mountains_as_seen_from_Woraksan_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Clouds_and_mountains_as_seen_from_Woraksan_(3).jpg",
+      "license": "CC0",
+      "artist": "Ashy Minivet"
+    }
+  ],
+  "workshop": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Birthday_album_for_Wan_Qingli_%E2%80%93_1913.8_%E2%80%93_Manchester_Art_Gallery_%E2%80%93_Leaf_03%2C_opening.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Birthday_album_for_Wan_Qingli_%E2%80%93_1913.8_%E2%80%93_Manchester_Art_Gallery_%E2%80%93_Leaf_03,_opening.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "DigitalAsianart"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E9%AB%98%E5%A3%AB%E5%A8%81%E9%81%93_Road_%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%A4%AE%E5%9C%96%E6%9B%B8%E9%A4%A8_HKCL_art_exhibition_%E7%94%B2%E5%AD%90%E6%9B%B8%E5%AD%B8%E6%9C%83_The_Jiazi_Society_of_Calligraphy_%E4%B8%AD%E8%8F%AF%E6%9B%B8%E6%B3%95%E4%BD%9C%E5%93%81%E5%B1%95%E8%A6%BD_artworks_March_2026_N13P_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E9%AB%98%E5%A3%AB%E5%A8%81%E9%81%93_Road_%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%A4%AE%E5%9C%96%E6%9B%B8%E9%A4%A8_HKCL_art_exhibition_%E7%94%B2%E5%AD%90%E6%9B%B8%E5%AD%B8%E6%9C%83_The_Jiazi_Society_of_Calligraphy_%E4%B8%AD%E8%8F%AF%E6%9B%B8%E6%B3%95%E4%BD%9C%E5%93%81%E5%B1%95%E8%A6%BD_artworks_March_2026_N13P_02.jpg",
+      "license": "CC0",
+      "artist": "HOS GEIWL gwonhg 20038"
+    }
+  ],
+  "water": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Bamboo_Rafts_in_Maasin%2C_Iloilo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Bamboo_Rafts_in_Maasin,_Iloilo.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Mhlayson"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Baixada_d%27anecs_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Baixada_d%27anecs_009.jpg",
+      "license": "Public domain",
+      "artist": "Jordicollcosta"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Boats_on_Kunming_Lake_near_17_Arch_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Boats_on_Kunming_Lake_near_17_Arch_Bridge.jpg",
+      "license": "CC BY-SA 3.0",
+      "artist": "Daniel Case"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/%E5%B9%B3%E7%BD%97_%E6%B2%99%E6%B9%96%E6%99%AF%E5%8C%BA%E4%B9%8B%E6%B0%B4%E6%99%AF_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E7%BD%97_%E6%B2%99%E6%B9%96%E6%99%AF%E5%8C%BA%E4%B9%8B%E6%B0%B4%E6%99%AF_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Liuxingy"
+    }
+  ],
+  "tea": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Theepot_van_rood_steengoed%2C_deksel_missend%2C_AK-NM-6567.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Theepot_van_rood_steengoed,_deksel_missend,_AK-NM-6567.jpg",
+      "license": "CC0",
+      "artist": "Rijksmuseum"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Theepot_Theepot_van_rood_steengoed_met_gouden_montuur%2C_AK-NM-13267.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Theepot_Theepot_van_rood_steengoed_met_gouden_montuur,_AK-NM-13267.jpg",
+      "license": "CC0",
+      "artist": "Rijksmuseum"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Theepot_met_prunustakken%2C_vogels_en_een_vlinder%2C_AK-NM-6568-A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Theepot_met_prunustakken,_vogels_en_een_vlinder,_AK-NM-6568-A.jpg",
+      "license": "CC0",
+      "artist": "Rijksmuseum"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Hangzhou-Teeplantage-04-Straeucher-2012-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hangzhou-Teeplantage-04-Straeucher-2012-gje.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Gerd Eichmann"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Longjing_tea_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Longjing_tea_4.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Joriz De Guzman"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Que_She_092.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Que_She_092.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Pannet"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hangzhou-Teeplantage-36-Teeglas-2012-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Hangzhou-Teeplantage-36-Teeglas-2012-gje.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Gerd Eichmann"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Teapot%2C_lidded_%28AM_19304-4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Teapot,_lidded_(AM_19304-4).jpg",
+      "license": "CC BY 4.0",
+      "artist": ""
+    }
+  ],
+  "show": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Chinese_Sea_Creatures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Chinese_Sea_Creatures.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Ruiitian"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_thoughtful_girl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:A_thoughtful_girl.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Wu fan"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/HK_KCD_Kln_City_Ko_Shan_Road_Park_Ko_Shan_Theatre_New_Wing_exhibition_hall_Cantonese_Opera_Education_and_Information_Centre_July_2025_N13P_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_KCD_Kln_City_Ko_Shan_Road_Park_Ko_Shan_Theatre_New_Wing_exhibition_hall_Cantonese_Opera_Education_and_Information_Centre_July_2025_N13P_04.jpg",
+      "license": "CC0",
+      "artist": "DskoShieng KuaomeN"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/HK_KCD_Kln_City_Ko_Shan_Road_Park_Ko_Shan_Theatre_New_Wing_exhibition_hall_Cantonese_Opera_Education_and_Information_Centre_July_2025_N13P_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:HK_KCD_Kln_City_Ko_Shan_Road_Park_Ko_Shan_Theatre_New_Wing_exhibition_hall_Cantonese_Opera_Education_and_Information_Centre_July_2025_N13P_05.jpg",
+      "license": "CC0",
+      "artist": "DskoShieng KuaomeN"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/MET_DP-1287-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:MET_DP-1287-001.jpg",
+      "license": "CC0",
+      "artist": ""
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E6%B8%85_%E7%B4%85%E7%B7%9E%E5%BD%A9%E7%B9%A1%E9%B3%B3%E7%A9%BF%E8%8A%B1%E7%B4%8B%E5%AE%AE%E8%A1%A3-Theatrical_robe_with_phoenix_and_floral_patterns_MET_DP-516-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E7%B4%85%E7%B7%9E%E5%BD%A9%E7%B9%A1%E9%B3%B3%E7%A9%BF%E8%8A%B1%E7%B4%8B%E5%AE%AE%E8%A1%A3-Theatrical_robe_with_phoenix_and_floral_patterns_MET_DP-516-002.jpg",
+      "license": "CC0",
+      "artist": ""
+    }
+  ],
+  "bubbletea": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Plain_-_Milk_Tea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Plain_-_Milk_Tea.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Srividya19"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/202406181109_IMG_2037.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:202406181109_IMG_2037.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "ウィ貴公子"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/202406181109_IMG_2038.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:202406181109_IMG_2038.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "ウィ貴公子"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Black_gold_sesame_milk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:Black_gold_sesame_milk.jpg",
+      "license": "CC0",
+      "artist": "Fumikas Sagisavas"
+    }
+  ]
+}

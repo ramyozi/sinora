@@ -13,6 +13,7 @@ import { computeEditorialScore } from "./scoring";
 import type { Activity } from "./types";
 import commonsPhotos from "./photos.json";
 import { illustrationFor } from "./illustrations";
+import { isPhotoUrl } from "@/lib/wikimedia";
 
 // ============================================================================
 // Point d'entree du module Activites
@@ -122,10 +123,19 @@ export const activities: Activity[] = [
   ),
 ];
 
+/** « Auteur, licence » quand on les connaît. */
+function credit(p: { artist?: string; license?: string }): string | undefined {
+  const parts = [p.artist?.trim(), p.license?.trim()].filter(Boolean);
+  return parts.length ? parts.join(", ") : undefined;
+}
+
 // Photos Wikimedia Commons trouvees pour les lieux qui n'en avaient pas
 // (scripts/photos/activity-photos.mts). Le lien de la page du fichier sert
 // d'attribution.
-const photos: Record<string, { url: string; page: string }> = commonsPhotos;
+const photos: Record<
+  string,
+  { url: string; page: string; license?: string; artist?: string }
+> = commonsPhotos;
 for (const [i, a] of activities.entries()) {
   const photo = photos[a.slug];
   if (photo && !a.coverImageUrl && !a.coverWikiTitle)
@@ -133,6 +143,17 @@ for (const [i, a] of activities.entries()) {
       ...a,
       coverImageUrl: photo.url,
       coverImageAttribution: photo.page,
+      coverImageCredit: credit(photo),
+    };
+}
+
+// Une carte ou un logo en couverture ne montre pas le lieu : on l'ecarte.
+for (const [i, a] of activities.entries()) {
+  if (a.coverImageUrl && !isPhotoUrl(a.coverImageUrl))
+    activities[i] = {
+      ...a,
+      coverImageUrl: undefined,
+      coverImageAttribution: undefined,
     };
 }
 
@@ -146,6 +167,7 @@ for (const [i, a] of activities.entries()) {
       ...a,
       coverImageUrl: picture.url,
       coverImageAttribution: picture.page,
+      coverImageCredit: credit(picture),
       coverIsIllustration: true,
     };
 }

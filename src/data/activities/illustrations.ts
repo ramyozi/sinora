@@ -8,6 +8,8 @@ import pools from "./illustrations.json";
 export interface Illustration {
   url: string;
   page: string;
+  license?: string;
+  artist?: string;
 }
 
 export type IllustrationKey =

@@ -239,6 +239,8 @@ export interface Activity {
   coverImageAttribution?: string;
   /** Vrai si la photo illustre le type de lieu sans montrer le lieu lui-même. */
   coverIsIllustration?: boolean;
+  /** Auteur et licence de la photo, quand on les connaît (« Jean Dupont, CC BY-SA 4.0 »). */
+  coverImageCredit?: string;
   /** Galerie : titres Wikipedia additionnels. */
   galleryWikiTitles?: string[];
 

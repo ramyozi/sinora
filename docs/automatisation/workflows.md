@@ -41,7 +41,7 @@ Je relis le résultat, je copie ce que je garde au bon endroit du dépôt, et ç
 | Dates à confirmer                | `estimated-dates.yml`  | le 1er du mois, manuel                      | Issue des dates d'événements estimées des 90 jours à venir                 |
 | Titres Wikipédia                 | `wiki-titles.yml`      | PR touchant `src/data/`, lundi, manuel      | Vérifie que chaque titre Wikipédia mène à une vraie page                   |
 | Nettoyage des descriptions       | `strip-footer.yml`     | issues, PR, commentaires, toutes les heures | Retire les pieds de page de signature ajoutés par des outils               |
-| Photos des lieux                 | `activity-photos.yml`  | manuel                                      | Cherche des photos Commons et Openverse (lieux, illustrations, événements) |
+| Photos des lieux                 | `activity-photos.yml`  | manuel, et chaque matin (mode `events`)     | Cherche des photos Commons et Openverse (lieux, illustrations, événements) |
 | Photos candidates des événements | `image-candidates.yml` | manuel, PR touchant `scripts/curation/`     | Planches de photos candidates par événement                                |
 | Activités générées               | `activities.yml`       | manuel, PR touchant le pipeline             | Génère les lieux depuis OpenStreetMap, Wikidata, Wikipédia                 |
 | Adresses OpenStreetMap           | `osm-places.yml`       | manuel, PR touchant `scripts/osm/`          | Restaurants, cafés, bars et marchés autour des villes                      |
@@ -120,6 +120,19 @@ Artefact `activity-photos-<mode>` :
 | `events`         | `event-photos.json`, `event-photos-sheets.json`, `event-photos-credits.json`, `sheets/lot-NN.jpg` | `src/data/events/photos.json`                                            |
 
 Les planches sont numérotées : je les ouvre, je note les numéros des photos qui montrent vraiment le sujet, et je ne garde que celles-là. Détail dans [Photos](../donnees/photos.md).
+
+### Exécution du matin et quota d'Openverse
+
+Chaque jour vers 5 h 20 (heure de Paris), l'action se lance seule en mode `events`. Le résumé de l'exécution liste les événements pour lesquels Openverse a trouvé quelque chose : c'est là que je regarde avant d'ouvrir les planches.
+
+Sans compte, Openverse accepte 20 appels par minute et 200 par jour. Pour ne pas les gaspiller :
+
+- chaque réponse est gardée 30 jours dans le cache de l'action (`.cache/openverse.json`) : une recherche déjà faite ne fait aucun appel ;
+- une exécution s'arrête à 150 appels (`OPENVERSE_BUDGET`) ;
+- pour un événement, le lieu n'est cherché que si le titre ne donne rien ;
+- à la première limite atteinte, Openverse est laissé de côté jusqu'à la fin, sans nouvel essai.
+
+En pratique, une fois le cache rempli, l'exécution du matin ne coûte presque rien : seuls les nouveaux événements et les réponses de plus de 30 jours sont redemandés.
 
 ## Photos candidates des événements (`image-candidates.yml`)
 

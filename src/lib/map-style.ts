@@ -1,20 +1,45 @@
 import * as maplibregl from "maplibre-gl";
 import type { MapOptions, RequestTransformFunction } from "maplibre-gl";
+import { keepOverlays } from "./map-overlays";
 import { throughSite } from "./media-proxy";
 
 // Fond de carte OpenFreeMap, servi par le domaine du site : le style
 // référence des tuiles, polices et icônes en URL absolues, que
-// `mapTransformRequest` redirige elles aussi vers /media/map/.
+// `mapTransformRequest` redirige elles aussi vers /media/map/. Positron en
+// thème clair, Dark en thème sombre, et la carte suit le changement de thème.
 
-const OPENFREEMAP_STYLE = "https://tiles.openfreemap.org/styles/positron";
+const OPENFREEMAP_STYLES = {
+  light: "https://tiles.openfreemap.org/styles/positron",
+  dark: "https://tiles.openfreemap.org/styles/dark",
+} as const;
+
+/** Thème sombre actif sur la page (classe posée par le sélecteur de thème). */
+function pageIsDark(): boolean {
+  return document.documentElement.classList.contains("dark");
+}
 
 function absolute(path: string): string {
   return path.startsWith("/") ? `${window.location.origin}${path}` : path;
 }
 
 /** URL du style de carte, à appeler côté navigateur. */
-export function mapStyleUrl(): string {
-  return absolute(throughSite(OPENFREEMAP_STYLE));
+export function mapStyleUrl(dark: boolean = pageIsDark()): string {
+  return absolute(throughSite(OPENFREEMAP_STYLES[dark ? "dark" : "light"]));
+}
+
+/** Change le fond de la carte quand la page passe du clair au sombre. */
+function followTheme(map: maplibregl.Map): () => void {
+  let dark = pageIsDark();
+  const observer = new MutationObserver(() => {
+    if (pageIsDark() === dark) return;
+    dark = pageIsDark();
+    map.setStyle(mapStyleUrl(dark), { transformStyle: keepOverlays });
+  });
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["class"],
+  });
+  return () => observer.disconnect();
 }
 
 /** Fait passer toutes les requêtes de la carte par le domaine du site. */
@@ -84,5 +109,13 @@ export function createMap(
     queueMicrotask(onFail);
     return null;
   }
-  return { map, stopWatch: watchMapLoad(map, onFail) };
+  const stopLoadWatch = watchMapLoad(map, onFail);
+  const stopTheme = followTheme(map);
+  return {
+    map,
+    stopWatch: () => {
+      stopLoadWatch();
+      stopTheme();
+    },
+  };
 }

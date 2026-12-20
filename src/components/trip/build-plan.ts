@@ -83,3 +83,10 @@ export interface TripEvent {
   occurrences: SinoraEvent["occurrences"];
   popularityScore: number;
 }
+
+/** Activite suggeree, deja triee par score editorial pour sa ville. */
+export interface TripActivity {
+  slug: string;
+  title: string;
+  citySlug: string;
+}

@@ -6,7 +6,15 @@ import { cityName, getAllCities } from "@/data/cities";
 import { Container } from "@/components/ui/container";
 import { TripView } from "@/components/trip/trip-view";
 import { defaultPopularity, getAllEvents } from "@/data/events";
-import type { TripCity, TripEvent } from "@/components/trip/build-plan";
+import { getAllActivities } from "@/data/activities";
+import { sortByEditorialScore } from "@/data/activities/scoring";
+import type {
+  TripActivity,
+  TripCity,
+  TripEvent,
+} from "@/components/trip/build-plan";
+
+const ACTIVITIES_PER_CITY = 24;
 
 export async function generateMetadata({
   params,
@@ -37,6 +45,20 @@ export default async function TripPage({
     name: cityName(c, locale),
     stay: c.recommendedStay,
   }));
+  // Les meilleures activites de chaque ville, triees par score editorial :
+  // de quoi proposer plusieurs idees par jour sans tout envoyer au client.
+  const perCity = new Map<string, number>();
+  const activities: TripActivity[] = [];
+  for (const a of sortByEditorialScore(getAllActivities())) {
+    const count = perCity.get(a.citySlug) ?? 0;
+    if (count >= ACTIVITIES_PER_CITY) continue;
+    perCity.set(a.citySlug, count + 1);
+    activities.push({
+      slug: a.slug,
+      title: a.title[locale],
+      citySlug: a.citySlug,
+    });
+  }
   const events: TripEvent[] = getAllEvents().map((e) => ({
     slug: e.slug,
     title: e.title[locale],
@@ -54,6 +76,7 @@ export default async function TripPage({
         dict={dict}
         cities={cities}
         events={events}
+        activities={activities}
       />
     </Container>
   );

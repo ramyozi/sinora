@@ -7,7 +7,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { localizedPath } from "@/lib/navigation";
 import { useJournalHydrated, useJournalStore } from "@/features/travel-journal";
-import type { TripCity, TripEvent } from "./build-plan";
+import type { TripActivity, TripCity, TripEvent } from "./build-plan";
 import { TripHeader } from "./trip-header";
 import { DayPlanSection } from "./day-plan-section";
 import { TripEventsPanel } from "./trip-events-panel";
@@ -18,9 +18,17 @@ interface Props {
   dict: Dictionary;
   cities: TripCity[];
   events: TripEvent[];
+  activities: TripActivity[];
 }
 
-export function TripView({ tripId, locale, dict, cities, events }: Props) {
+export function TripView({
+  tripId,
+  locale,
+  dict,
+  cities,
+  events,
+  activities,
+}: Props) {
   const hydrated = useJournalHydrated();
   const trip = useJournalStore((s) => s.trips.find((t) => t.id === tripId));
   const cityMap = useMemo(
@@ -81,6 +89,7 @@ export function TripView({ tripId, locale, dict, cities, events }: Props) {
         dict={dict}
         cityMap={cityMap}
         events={events}
+        activities={activities}
       />
     </div>
   );

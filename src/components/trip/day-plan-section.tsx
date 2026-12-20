@@ -11,9 +11,15 @@ import {
 } from "@/features/travel-journal/lib/day-plan";
 import { itemsOfDay } from "@/features/travel-journal/lib/day-items";
 import { fmt } from "@/lib/format";
-import { buildDayPlanInput, type TripCity, type TripEvent } from "./build-plan";
+import {
+  buildDayPlanInput,
+  type TripActivity,
+  type TripCity,
+  type TripEvent,
+} from "./build-plan";
 import { DayCard } from "./day-card";
 import { DaySuggestions } from "./day-suggestions";
+import { DayActivityIdeas } from "./day-activity-ideas";
 import { useTripPlan } from "./use-trip-plan";
 
 interface Props {
@@ -22,9 +28,17 @@ interface Props {
   dict: Dictionary;
   cityMap: Map<string, TripCity>;
   events: TripEvent[];
+  activities: TripActivity[];
 }
 
-export function DayPlanSection({ trip, locale, dict, cityMap, events }: Props) {
+export function DayPlanSection({
+  trip,
+  locale,
+  dict,
+  cityMap,
+  events,
+  activities,
+}: Props) {
   const p = dict.journal.trip.plan;
   const { days, allItems } = useTripPlan(trip);
   const applyDayPlan = useJournalStore((s) => s.applyDayPlan);
@@ -146,6 +160,14 @@ export function DayPlanSection({ trip, locale, dict, cityMap, events }: Props) {
                   day={day}
                   trip={trip}
                   events={events}
+                  dict={dict}
+                />
+                <DayActivityIdeas
+                  day={day}
+                  trip={trip}
+                  activities={activities}
+                  cityMap={cityMap}
+                  locale={locale}
                   dict={dict}
                 />
               </DayCard>

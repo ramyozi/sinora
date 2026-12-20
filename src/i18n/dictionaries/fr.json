@@ -1134,6 +1134,10 @@
         "showLess": "Réduire",
         "onThisDay": "Ce jour-là",
         "browseAll": "Tout le calendrier"
+      },
+      "activities": {
+        "ideas": "Idées à {city}",
+        "more": "Toutes les activités"
       }
     }
   },

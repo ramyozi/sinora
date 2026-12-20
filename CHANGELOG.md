@@ -13,6 +13,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Carnet : actions de programme jour par jour (dates du voyage, statut, jours, items horaires, réordonnancement, déplacement entre jours, événements épinglés).
 - Page programme d'un voyage (`/journal/[tripId]`) : dates et statut modifiables, compte à rebours, construction du programme jour par jour avec trajets pré-remplis (mode et durée), ajout, édition, réordonnancement et déplacement des éléments, note par jour. Accès depuis les cartes du carnet.
 - Événements pendant le voyage : croisement des dates et des villes du voyage avec le calendrier, classés en « sur votre route » (vous êtes dans la ville ce jour-là), « dans vos villes, à d'autres dates » et « ailleurs en Chine ». Ajout au programme en un clic, épinglage, suggestions d'événements par jour.
+- Idées d'activités par jour : les meilleures activités de la ville du jour (score éditorial), réparties entre les jours passés dans une même ville, ajout au programme en un clic.
 
 ### Modifié
 

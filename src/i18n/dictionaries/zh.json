@@ -1134,6 +1134,10 @@
         "showLess": "收起",
         "onThisDay": "当天活动",
         "browseAll": "完整活动日历"
+      },
+      "activities": {
+        "ideas": "{city}推荐",
+        "more": "全部体验"
       }
     }
   },

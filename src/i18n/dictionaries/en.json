@@ -1134,6 +1134,10 @@
         "showLess": "Show less",
         "onThisDay": "On this day",
         "browseAll": "Full calendar"
+      },
+      "activities": {
+        "ideas": "Ideas in {city}",
+        "more": "All activities"
       }
     }
   },

@@ -1052,6 +1052,68 @@
     "privacy": {
       "title": "数据全部留在本地",
       "body": "Sinora 不会在服务器上存储任何信息。您的整本手账都保存在浏览器的本地存储中。"
+    },
+    "trip": {
+      "backToJournal": "返回旅行手账",
+      "notFoundTitle": "找不到该行程",
+      "notFoundBody": "此设备上没有这个行程。手账只保存在当前浏览器中。",
+      "open": "行程安排",
+      "resumePlanner": "修改路线",
+      "status": "状态",
+      "start": "出发",
+      "end": "返回",
+      "saveDates": "保存日期",
+      "daysCount": "{n} 天",
+      "countdown": {
+        "future": "{n} 天后出发",
+        "tomorrow": "明天出发",
+        "today": "今天出发",
+        "ongoing": "第 {day} 天，共 {total} 天",
+        "past": "行程已结束"
+      },
+      "plan": {
+        "title": "每日行程",
+        "subtitle": "每天一座城市，交通已安排好。再添加参观、用餐和预订。",
+        "noDates": "请先填写行程日期，再生成每日安排。",
+        "noCities": "此行程还没有城市。请在路线规划中添加站点。",
+        "generate": "生成每日行程",
+        "regenerate": "重新生成",
+        "regenerateConfirm": "确定重新生成？你添加的所有内容都会被清除。",
+        "confirm": "确定重新生成",
+        "cancel": "取消",
+        "datesChanged": "生成每日行程后，行程日期已更改。",
+        "unplaced": "天数不足，以下站点未能安排：{cities}。",
+        "dayLabel": "第 {n} 天",
+        "travelDay": "从{city}出发",
+        "transportLabel": "{from} - {to} 交通",
+        "transportNote": "{mode}，约 {hours} 小时",
+        "transportUnknown": "暂无已知直达交通，需自行安排",
+        "city": "当日城市",
+        "emptyDay": "暂无安排。",
+        "addItem": "添加",
+        "itemPlaceholder": "参观、用餐、预订……",
+        "time": "开始",
+        "endTime": "结束",
+        "note": "备注：地址、车次、预订信息",
+        "kind": "类型",
+        "save": "保存",
+        "edit": "编辑",
+        "remove": "删除",
+        "moveUp": "上移",
+        "moveDown": "下移",
+        "moveToDay": "移到其他日期",
+        "dayNote": "当日备注",
+        "dayNotePlaceholder": "心情、提醒、想法……",
+        "kinds": {
+          "transport": "交通",
+          "meal": "用餐",
+          "visit": "参观",
+          "event": "活动",
+          "lodging": "住宿",
+          "free": "自由活动",
+          "other": "其他"
+        }
+      }
     }
   },
   "activities": {

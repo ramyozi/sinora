@@ -1052,6 +1052,68 @@
     "privacy": {
       "title": "Your data stays local",
       "body": "Sinora stores nothing on its servers. Your whole journal lives in your browser's local storage."
+    },
+    "trip": {
+      "backToJournal": "Back to journal",
+      "notFoundTitle": "Trip not found",
+      "notFoundBody": "This trip does not exist on this device. Your journal is saved in this browser only.",
+      "open": "Itinerary",
+      "resumePlanner": "Edit route",
+      "status": "Status",
+      "start": "Departure",
+      "end": "Return",
+      "saveDates": "Save dates",
+      "daysCount": "{n} days",
+      "countdown": {
+        "future": "Leaving in {n} days",
+        "tomorrow": "Leaving tomorrow",
+        "today": "Leaving today",
+        "ongoing": "Day {day} of {total}",
+        "past": "Trip completed"
+      },
+      "plan": {
+        "title": "Day-by-day itinerary",
+        "subtitle": "One city per day, transfers already placed. Add visits, meals and bookings.",
+        "noDates": "Add the trip dates to build the itinerary.",
+        "noCities": "This trip has no cities yet. Add stops in the route planner.",
+        "generate": "Build the itinerary",
+        "regenerate": "Rebuild",
+        "regenerateConfirm": "Rebuild the itinerary? Everything you added will be erased.",
+        "confirm": "Yes, rebuild",
+        "cancel": "Cancel",
+        "datesChanged": "The trip dates changed after the itinerary was built.",
+        "unplaced": "Not enough days for every stop: {cities} could not be placed.",
+        "dayLabel": "Day {n}",
+        "travelDay": "Travel from {city}",
+        "transportLabel": "Transfer {from} - {to}",
+        "transportNote": "{mode}, about {hours} h",
+        "transportUnknown": "No known direct link, to be arranged",
+        "city": "City of the day",
+        "emptyDay": "Nothing planned yet.",
+        "addItem": "Add",
+        "itemPlaceholder": "Visit, meal, booking...",
+        "time": "Start",
+        "endTime": "End",
+        "note": "Details: address, train number, booking",
+        "kind": "Type",
+        "save": "Save",
+        "edit": "Edit",
+        "remove": "Delete",
+        "moveUp": "Move up",
+        "moveDown": "Move down",
+        "moveToDay": "Move to another day",
+        "dayNote": "Note for the day",
+        "dayNotePlaceholder": "Mood, reminder, idea...",
+        "kinds": {
+          "transport": "Transport",
+          "meal": "Meal",
+          "visit": "Visit",
+          "event": "Event",
+          "lodging": "Lodging",
+          "free": "Free time",
+          "other": "Other"
+        }
+      }
     }
   },
   "activities": {

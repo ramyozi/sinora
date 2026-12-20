@@ -1052,6 +1052,68 @@
     "privacy": {
       "title": "Vos données restent locales",
       "body": "Sinora ne stocke aucune information sur ses serveurs. Tout votre carnet vit dans le stockage local de votre navigateur."
+    },
+    "trip": {
+      "backToJournal": "Retour au carnet",
+      "notFoundTitle": "Voyage introuvable",
+      "notFoundBody": "Ce voyage n'existe pas sur cet appareil. Le carnet est enregistré dans ce navigateur uniquement.",
+      "open": "Programme",
+      "resumePlanner": "Modifier l'itinéraire",
+      "status": "Statut",
+      "start": "Départ",
+      "end": "Retour",
+      "saveDates": "Enregistrer les dates",
+      "daysCount": "{n} jours",
+      "countdown": {
+        "future": "Départ dans {n} jours",
+        "tomorrow": "Départ demain",
+        "today": "Départ aujourd'hui",
+        "ongoing": "Jour {day} sur {total}",
+        "past": "Voyage terminé"
+      },
+      "plan": {
+        "title": "Programme jour par jour",
+        "subtitle": "Une ville par jour, les trajets déjà placés. Ajoutez visites, repas et réservations.",
+        "noDates": "Ajoutez les dates du voyage pour construire le programme.",
+        "noCities": "Ce voyage ne contient aucune ville. Ajoutez des étapes dans le planner.",
+        "generate": "Construire le programme",
+        "regenerate": "Reconstruire",
+        "regenerateConfirm": "Reconstruire le programme ? Tout ce que vous avez ajouté sera effacé.",
+        "confirm": "Oui, reconstruire",
+        "cancel": "Annuler",
+        "datesChanged": "Les dates du voyage ont changé depuis la création du programme.",
+        "unplaced": "Durée trop courte pour toutes les étapes : {cities} n'a pas pu être placé.",
+        "dayLabel": "Jour {n}",
+        "travelDay": "Trajet depuis {city}",
+        "transportLabel": "Trajet {from} - {to}",
+        "transportNote": "{mode}, environ {hours} h",
+        "transportUnknown": "Pas de liaison directe connue, à organiser",
+        "city": "Ville du jour",
+        "emptyDay": "Rien de prévu pour l'instant.",
+        "addItem": "Ajouter",
+        "itemPlaceholder": "Visite, repas, réservation...",
+        "time": "Début",
+        "endTime": "Fin",
+        "note": "Précision : adresse, numéro de train, réservation",
+        "kind": "Type",
+        "save": "Enregistrer",
+        "edit": "Modifier",
+        "remove": "Supprimer",
+        "moveUp": "Monter",
+        "moveDown": "Descendre",
+        "moveToDay": "Déplacer vers un autre jour",
+        "dayNote": "Note du jour",
+        "dayNotePlaceholder": "Ambiance, rappel, idée...",
+        "kinds": {
+          "transport": "Transport",
+          "meal": "Repas",
+          "visit": "Visite",
+          "event": "Événement",
+          "lodging": "Hébergement",
+          "free": "Temps libre",
+          "other": "Autre"
+        }
+      }
     }
   },
   "activities": {

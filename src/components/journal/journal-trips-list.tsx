@@ -6,6 +6,7 @@ import {
   Archive,
   ArchiveRestore,
   Calendar,
+  CalendarDays,
   Copy,
   MapPin,
   MoreHorizontal,
@@ -16,7 +17,7 @@ import {
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { City } from "@/data/cities";
-import { localizedPath } from "@/lib/navigation";
+import { buildResumeUrl, tripPath } from "./trip-urls";
 import {
   useJournalStore,
   type SavedTrip,
@@ -28,23 +29,6 @@ interface Props {
   dict: Dictionary;
   /** Liste des villes pour traduire les slugs en noms localises. */
   cities: City[];
-}
-
-// Construit l'URL de reprise vers /route-planner avec tout l'etat necessaire.
-// Le planner side-server desencode et seed l'etat du builder a l'identique.
-function buildResumeUrl(trip: SavedTrip, locale: Locale): string {
-  const params = new URLSearchParams();
-  if (trip.cities.length) params.set("cities", trip.cities.join(","));
-  if (trip.style) params.set("style", trip.style);
-  if (trip.originSlug) params.set("origin", trip.originSlug);
-  if (trip.destinationSlug) params.set("destination", trip.destinationSlug);
-  if (trip.profile) params.set("profile", trip.profile);
-  if (trip.diet.length) params.set("diet", trip.diet.join(","));
-  if (trip.interests.length) params.set("interests", trip.interests.join(","));
-  if (trip.dates.start) params.set("eventStart", trip.dates.start);
-  if (trip.dates.end) params.set("eventEnd", trip.dates.end);
-  params.set("tripId", trip.id);
-  return `${localizedPath("/route-planner", locale)}?${params.toString()}`;
 }
 
 const STATUS_TONES: Record<TripStatus, string> = {
@@ -114,11 +98,11 @@ function TripCard({
   }
 
   return (
-    <article className="group relative rounded-card border border-border bg-surface p-4 transition-colors hover:border-accent/40">
+    <article className="group rounded-card border-border bg-surface hover:border-accent/40 relative border p-4 transition-colors">
       {/* Statut */}
       <div className="flex items-start justify-between gap-3">
         <span
-          className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${STATUS_TONES[trip.status]}`}
+          className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-semibold tracking-wide uppercase ${STATUS_TONES[trip.status]}`}
         >
           {statusLabels[trip.status]}
         </span>
@@ -127,19 +111,19 @@ function TripCard({
             type="button"
             onClick={() => setMenuOpen((o) => !o)}
             aria-label={j.actionsMenu}
-            className="grid size-7 place-items-center rounded-full text-muted transition-colors hover:bg-surface-muted hover:text-foreground"
+            className="text-muted hover:bg-surface-muted hover:text-foreground grid size-7 place-items-center rounded-full transition-colors"
           >
             <MoreHorizontal className="size-4" />
           </button>
           {menuOpen && (
-            <div className="absolute right-0 top-full z-20 mt-1 w-44 overflow-hidden rounded-lg border border-border bg-surface shadow-lg">
+            <div className="border-border bg-surface absolute top-full right-0 z-20 mt-1 w-44 overflow-hidden rounded-lg border shadow-lg">
               <button
                 type="button"
                 onClick={() => {
                   duplicateTrip(trip.id);
                   setMenuOpen(false);
                 }}
-                className="flex w-full items-center gap-2 px-3 py-2 text-left text-xs text-foreground hover:bg-surface-muted"
+                className="text-foreground hover:bg-surface-muted flex w-full items-center gap-2 px-3 py-2 text-left text-xs"
               >
                 <Copy className="size-3.5" /> {j.duplicate}
               </button>
@@ -150,7 +134,7 @@ function TripCard({
                     unarchiveTrip(trip.id);
                     setMenuOpen(false);
                   }}
-                  className="flex w-full items-center gap-2 px-3 py-2 text-left text-xs text-foreground hover:bg-surface-muted"
+                  className="text-foreground hover:bg-surface-muted flex w-full items-center gap-2 px-3 py-2 text-left text-xs"
                 >
                   <ArchiveRestore className="size-3.5" /> {j.unarchive}
                 </button>
@@ -161,7 +145,7 @@ function TripCard({
                     archiveTrip(trip.id);
                     setMenuOpen(false);
                   }}
-                  className="flex w-full items-center gap-2 px-3 py-2 text-left text-xs text-foreground hover:bg-surface-muted"
+                  className="text-foreground hover:bg-surface-muted flex w-full items-center gap-2 px-3 py-2 text-left text-xs"
                 >
                   <Archive className="size-3.5" /> {j.archive}
                 </button>
@@ -172,7 +156,7 @@ function TripCard({
                   setConfirmDelete(true);
                   setMenuOpen(false);
                 }}
-                className="flex w-full items-center gap-2 px-3 py-2 text-left text-xs text-accent hover:bg-accent/10"
+                className="text-accent hover:bg-accent/10 flex w-full items-center gap-2 px-3 py-2 text-left text-xs"
               >
                 <Trash2 className="size-3.5" /> {j.remove}
               </button>
@@ -196,23 +180,23 @@ function TripCard({
                 setEditing(false);
               }
             }}
-            className="flex-1 rounded-md border border-accent/40 bg-background px-2 py-1 text-base font-semibold text-foreground focus:outline-none"
+            className="border-accent/40 bg-background text-foreground flex-1 rounded-md border px-2 py-1 text-base font-semibold focus:outline-none"
             maxLength={80}
           />
         ) : (
           <button
             type="button"
             onClick={() => setEditing(true)}
-            className="flex flex-1 items-center gap-1 text-left text-base font-semibold text-foreground hover:text-accent"
+            className="text-foreground hover:text-accent flex flex-1 items-center gap-1 text-left text-base font-semibold"
           >
             <span>{trip.name}</span>
-            <Pencil className="size-3.5 text-muted opacity-0 transition-opacity group-hover:opacity-100" />
+            <Pencil className="text-muted size-3.5 opacity-0 transition-opacity group-hover:opacity-100" />
           </button>
         )}
       </div>
 
       {/* Metadata : villes + dates */}
-      <div className="mt-2 space-y-1 text-xs text-muted">
+      <div className="text-muted mt-2 space-y-1 text-xs">
         <div className="flex items-center gap-1.5">
           <MapPin className="size-3.5" />
           <span className="truncate">
@@ -235,7 +219,7 @@ function TripCard({
 
       {/* Confirmation suppression */}
       {confirmDelete && (
-        <div className="mt-3 rounded-lg border border-accent/40 bg-accent/5 p-3 text-xs">
+        <div className="border-accent/40 bg-accent/5 mt-3 rounded-lg border p-3 text-xs">
           <p className="text-foreground">{j.removeConfirm}</p>
           <div className="mt-2 flex items-center justify-end gap-2">
             <button
@@ -248,7 +232,7 @@ function TripCard({
             <button
               type="button"
               onClick={() => removeTrip(trip.id)}
-              className="rounded-full bg-accent px-3 py-1 font-semibold text-accent-foreground hover:bg-accent/90"
+              className="bg-accent text-accent-foreground hover:bg-accent/90 rounded-full px-3 py-1 font-semibold"
             >
               {j.confirmRemove}
             </button>
@@ -256,11 +240,18 @@ function TripCard({
         </div>
       )}
 
-      {/* CTA reprendre */}
-      <div className="mt-4 flex items-center justify-end">
+      {/* CTA : programme detaille, reprise dans le planner */}
+      <div className="mt-4 flex items-center justify-end gap-2">
+        <Link
+          href={tripPath(trip.id, locale)}
+          className="border-border text-foreground hover:border-accent/40 hover:text-accent inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors"
+        >
+          <CalendarDays className="size-3" />
+          {dict.journal.trip.open}
+        </Link>
         <Link
           href={buildResumeUrl(trip, locale)}
-          className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1.5 text-xs font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+          className="bg-accent text-accent-foreground hover:bg-accent/90 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors"
         >
           <Play className="size-3" />
           {j.resume}
@@ -288,10 +279,10 @@ export function JournalTripsList({ locale, dict, cities }: Props) {
   });
 
   return (
-    <section className="rounded-card border border-border bg-surface p-5 sm:p-6">
+    <section className="rounded-card border-border bg-surface border p-5 sm:p-6">
       <header>
-        <h2 className="text-lg font-semibold text-foreground">{j.title}</h2>
-        <p className="mt-1 text-sm text-muted">{j.subtitle}</p>
+        <h2 className="text-foreground text-lg font-semibold">{j.title}</h2>
+        <p className="text-muted mt-1 text-sm">{j.subtitle}</p>
       </header>
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
         {sorted.map((trip) => (

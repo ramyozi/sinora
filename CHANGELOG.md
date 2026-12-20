@@ -1,0 +1,29 @@
+# Changelog
+
+Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
+Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
+
+## [Unreleased]
+
+### Ajouté
+
+- Workflow de release : CHANGELOG, guide de contribution, publication automatique du tag et de la release GitHub depuis la CI.
+- Tests unitaires avec Vitest, exécutés en CI.
+
+## [0.1.0] - 2026-05-23
+
+Version de référence avant la mise en place du workflow de release.
+
+### Ajouté
+
+- Destinations : 52 villes, pages détaillées, POI cliquables, météo et qualité de l'air.
+- Route planner : styles de voyage, profils, budget, densité, origine et destination, mode boucle.
+- Calendrier d'événements (63 entrées) avec pages détail et intégration au planner.
+- Module activités : explorateur, fiches, pipeline Overpass / Wikidata / Wikipedia.
+- Préparation au départ : visa, applications, budget, bagages, phrases, sécurité.
+- Carnet de voyage local-first : voyages sauvegardés et notes rapides.
+- Navigation multi-fournisseurs de cartes adaptée à la Chine.
+- Filtres pilotés par l'URL pour les activités et les événements.
+
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/ramyozi/sinora/releases/tag/v0.1.0

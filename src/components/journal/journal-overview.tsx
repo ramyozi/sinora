@@ -13,6 +13,7 @@ import {
 import { QuickNoteForm } from "./quick-note-form";
 import { JournalNotesList } from "./journal-notes-list";
 import { JournalTripsList } from "./journal-trips-list";
+import { NextTripCard } from "./next-trip-card";
 
 // Vue principale du carnet : header chaleureux, stats, et bloc notes rapide
 // pour valider la persistence end-to-end. Le reste arrivera dans les PRs
@@ -62,6 +63,14 @@ export function JournalOverview({
           </p>
         </div>
       </header>
+
+      {hydrated && (
+        <NextTripCard
+          locale={locale}
+          dict={dict}
+          cityNames={new Map(cities.map((c) => [c.slug, c.name[locale]]))}
+        />
+      )}
 
       {/* Carte stats : visibilite immediate sur le contenu du carnet. Les
           compteurs n'apparaissent qu'apres hydration pour eviter un flash

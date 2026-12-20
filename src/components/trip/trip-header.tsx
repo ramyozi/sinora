@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useSyncExternalStore } from "react";
+import { useState } from "react";
 import { CalendarDays, MapPin, Route } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -14,35 +14,12 @@ import {
   normalizeStops,
   daysBetweenInclusive,
 } from "@/features/travel-journal/lib/day-plan";
-import { fmt, localTodayIso, tripPhase, type TripPhase } from "@/lib/format";
+import { fmt, tripPhase } from "@/lib/format";
+import { phaseLabel, useToday } from "./trip-phase";
 import { buildResumeUrl } from "@/components/journal/trip-urls";
 import type { TripCity } from "./build-plan";
 
 const STATUSES: TripStatus[] = ["planning", "ongoing", "completed", "archived"];
-
-// La date du jour ne doit pas etre lue pendant le rendu serveur : on la
-// recupere cote client uniquement pour eviter un ecart d'hydratation.
-const noop = () => () => {};
-export function useToday(): string | null {
-  return useSyncExternalStore(noop, localTodayIso, () => null);
-}
-
-export function phaseLabel(phase: TripPhase, dict: Dictionary): string | null {
-  const c = dict.journal.trip.countdown;
-  switch (phase.kind) {
-    case "future":
-      if (phase.daysLeft === 1) return c.tomorrow;
-      return fmt(c.future, { n: phase.daysLeft });
-    case "ongoing":
-      return phase.day === 1 && phase.total > 1
-        ? c.today
-        : fmt(c.ongoing, phase);
-    case "past":
-      return c.past;
-    default:
-      return null;
-  }
-}
 
 interface Props {
   trip: SavedTrip;

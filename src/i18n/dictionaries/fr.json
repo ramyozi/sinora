@@ -1139,6 +1139,19 @@
         "ideas": "Idées à {city}",
         "more": "Toutes les activités"
       }
+    },
+    "nextTrip": {
+      "upcoming": "Prochain voyage",
+      "ongoing": "Voyage en cours",
+      "today": "Aujourd'hui",
+      "firstDay": "Premier jour",
+      "nothingPlanned": "Rien de prévu ce jour-là.",
+      "noPlan": "Programme pas encore construit.",
+      "planned": "{n} éléments au programme",
+      "pinnedEvents": "{n} événements épinglés",
+      "plannedOne": "1 élément au programme",
+      "pinnedEventsOne": "1 événement épinglé",
+      "open": "Ouvrir le programme"
     }
   },
   "activities": {

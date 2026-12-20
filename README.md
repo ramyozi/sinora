@@ -24,12 +24,15 @@ détectée (`/fr`, `/en`, `/zh`).
 
 ## Scripts
 
-| Commande      | Rôle                                  |
-| ------------- | ------------------------------------- |
-| `pnpm dev`    | Serveur de développement              |
-| `pnpm build`  | Build de production                   |
-| `pnpm start`  | Serveur de production                 |
-| `pnpm lint`   | Analyse statique ESLint               |
+| Commande                | Rôle                                                 |
+| ----------------------- | ---------------------------------------------------- |
+| `pnpm dev`              | Serveur de développement                             |
+| `pnpm build`            | Build de production                                  |
+| `pnpm start`            | Serveur de production                                |
+| `pnpm lint`             | Analyse statique ESLint                              |
+| `pnpm test`             | Tests unitaires (Vitest)                             |
+| `pnpm check:typography` | Refuse les tirets cadratins                          |
+| `pnpm check:changelog`  | Vérifie l'entrée de changelog de la version courante |
 
 ## Structure
 
@@ -45,6 +48,8 @@ docs/                 Architecture, décisions (ADR), feuille de route
 
 ## Documentation
 
+- [Contribuer : workflow, versions, releases](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Couche API](docs/ARCHITECTURE-API.md)
 - [Audit UX et CTA](docs/UX-AUDIT.md)

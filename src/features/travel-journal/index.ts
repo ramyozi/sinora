@@ -16,6 +16,7 @@ export type {
 } from "./types/daily";
 
 export { useJournalStore } from "./store/journal-store";
+export type { DayItemInput, DayPlanInput } from "./store/journal-store";
 export type { JournalState } from "./store/journal-store.types";
 export { useJournalHydrated } from "./hooks/use-journal-hydrated";
 export { JOURNAL_SCHEMA_VERSION, migrateJournal } from "./lib/migrations";

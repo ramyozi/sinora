@@ -5,7 +5,8 @@ import { getDictionary } from "@/i18n/dictionaries";
 import { cityName, getAllCities } from "@/data/cities";
 import { Container } from "@/components/ui/container";
 import { TripView } from "@/components/trip/trip-view";
-import type { TripCity } from "@/components/trip/build-plan";
+import { defaultPopularity, getAllEvents } from "@/data/events";
+import type { TripCity, TripEvent } from "@/components/trip/build-plan";
 
 export async function generateMetadata({
   params,
@@ -36,10 +37,24 @@ export default async function TripPage({
     name: cityName(c, locale),
     stay: c.recommendedStay,
   }));
+  const events: TripEvent[] = getAllEvents().map((e) => ({
+    slug: e.slug,
+    title: e.title[locale],
+    citySlug: e.citySlug,
+    category: e.category,
+    occurrences: e.occurrences,
+    popularityScore: e.popularityScore ?? defaultPopularity(e),
+  }));
 
   return (
     <Container className="py-6 sm:py-10">
-      <TripView tripId={tripId} locale={locale} dict={dict} cities={cities} />
+      <TripView
+        tripId={tripId}
+        locale={locale}
+        dict={dict}
+        cities={cities}
+        events={events}
+      />
     </Container>
   );
 }

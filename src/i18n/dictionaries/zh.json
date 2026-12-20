@@ -1113,6 +1113,27 @@
           "free": "自由活动",
           "other": "其他"
         }
+      },
+      "events": {
+        "title": "行程期间的活动",
+        "subtitle": "在你出行日期内举办的节庆和精彩活动。",
+        "noDates": "填写行程日期后即可查看旅途中的活动。",
+        "none": "这些日期内暂无已知活动。",
+        "noPlanHint": "生成每日行程后，即可知道你哪几天在当地。",
+        "fits": {
+          "same-day": "就在你的路线上",
+          "other-day": "在你途经的城市，但日期不同",
+          "elsewhere": "中国其他地方"
+        },
+        "presentOn": "你在当地的日期：{dates}",
+        "addToPlan": "加入行程",
+        "inPlan": "已在行程中",
+        "pin": "收藏",
+        "pinned": "已收藏",
+        "showMore": "再显示 {n} 个",
+        "showLess": "收起",
+        "onThisDay": "当天活动",
+        "browseAll": "完整活动日历"
       }
     }
   },

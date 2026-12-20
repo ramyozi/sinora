@@ -1,5 +1,6 @@
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Connection } from "@/data/routes/types";
+import type { SinoraEvent } from "@/data/events/types";
 import { findShortestPath } from "@/data/routes/pathfinding";
 import { planDays } from "@/features/travel-journal/lib/day-plan";
 import type { DayPlanInput, SavedTrip } from "@/features/travel-journal";
@@ -71,4 +72,14 @@ export function buildDayPlanInput(
   });
 
   return { plan, unplaced: result.unplaced.map(nameOf) };
+}
+
+/** Evenement tel que transmis par le serveur a la page voyage. */
+export interface TripEvent {
+  slug: string;
+  title: string;
+  citySlug: string;
+  category: SinoraEvent["category"];
+  occurrences: SinoraEvent["occurrences"];
+  popularityScore: number;
 }

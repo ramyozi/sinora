@@ -1113,6 +1113,27 @@
           "free": "Temps libre",
           "other": "Autre"
         }
+      },
+      "events": {
+        "title": "Événements pendant le voyage",
+        "subtitle": "Festivals et temps forts qui tombent pendant vos dates.",
+        "noDates": "Ajoutez les dates du voyage pour voir les événements pendant votre séjour.",
+        "none": "Aucun événement connu pendant ces dates.",
+        "noPlanHint": "Construisez le programme pour savoir quels jours vous serez sur place.",
+        "fits": {
+          "same-day": "Sur votre route",
+          "other-day": "Dans vos villes, à d'autres dates",
+          "elsewhere": "Ailleurs en Chine"
+        },
+        "presentOn": "Vous y êtes : {dates}",
+        "addToPlan": "Ajouter au programme",
+        "inPlan": "Au programme",
+        "pin": "Épingler",
+        "pinned": "Épinglé",
+        "showMore": "Voir {n} de plus",
+        "showLess": "Réduire",
+        "onThisDay": "Ce jour-là",
+        "browseAll": "Tout le calendrier"
       }
     }
   },

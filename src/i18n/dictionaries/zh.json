@@ -1139,6 +1139,19 @@
         "ideas": "{city}推荐",
         "more": "全部体验"
       }
+    },
+    "nextTrip": {
+      "upcoming": "下一次旅行",
+      "ongoing": "旅行进行中",
+      "today": "今天",
+      "firstDay": "第一天",
+      "nothingPlanned": "当天暂无安排。",
+      "noPlan": "尚未生成每日行程。",
+      "planned": "已安排 {n} 项",
+      "pinnedEvents": "已收藏 {n} 个活动",
+      "plannedOne": "已安排 1 项",
+      "pinnedEventsOne": "已收藏 1 个活动",
+      "open": "打开行程"
     }
   },
   "activities": {

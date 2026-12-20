@@ -1139,6 +1139,19 @@
         "ideas": "Ideas in {city}",
         "more": "All activities"
       }
+    },
+    "nextTrip": {
+      "upcoming": "Next trip",
+      "ongoing": "Trip in progress",
+      "today": "Today",
+      "firstDay": "First day",
+      "nothingPlanned": "Nothing planned that day.",
+      "noPlan": "Itinerary not built yet.",
+      "planned": "{n} items planned",
+      "pinnedEvents": "{n} pinned events",
+      "plannedOne": "1 item planned",
+      "pinnedEventsOne": "1 pinned event",
+      "open": "Open itinerary"
     }
   },
   "activities": {

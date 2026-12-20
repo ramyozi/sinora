@@ -1,4 +1,4 @@
-import { JOURNAL_SCHEMA_VERSION } from "./migrations";
+import { JOURNAL_SCHEMA_VERSION, migrateJournal } from "./migrations";
 import type { JournalState } from "../store/journal-store.types";
 
 // Format de l'export local. Le wrapping permet d'enregistrer la version du
@@ -35,20 +35,20 @@ export function exportJournal(state: JournalState): JournalExport {
 }
 
 // Tente de parser un JSON d'import. Retourne null si la structure ne
-// correspond pas au schema attendu, ou si la version est inconnue. Plus
-// tard, on pourra appeler `migrateJournal` ici pour accepter d'anciens
-// fichiers ; pour l'instant on accepte uniquement la version courante.
+// correspond pas au schema attendu ou si le fichier vient d'une version plus
+// recente de l'app. Les exports plus anciens sont migres vers le schema courant.
 export function parseJournalExport(raw: string): JournalExport | null {
   try {
     const parsed = JSON.parse(raw) as Partial<JournalExport>;
     if (!parsed || parsed.schema !== "sinora.journal") return null;
     if (typeof parsed.version !== "number") return null;
     if (!parsed.data || typeof parsed.data !== "object") return null;
+    if (parsed.version > JOURNAL_SCHEMA_VERSION) return null;
     return {
       schema: "sinora.journal",
-      version: parsed.version,
+      version: JOURNAL_SCHEMA_VERSION,
       exportedAt: parsed.exportedAt ?? new Date().toISOString(),
-      data: parsed.data,
+      data: migrateJournal(parsed.data, parsed.version),
     };
   } catch {
     return null;

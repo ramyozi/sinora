@@ -4,12 +4,27 @@ import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 import { JOURNAL_SCHEMA_VERSION, migrateJournal } from "../lib/migrations";
 import { makeId, nowIso } from "../lib/ids";
-import {
-  initialJournalState,
-  type JournalState,
-} from "./journal-store.types";
+import { initialJournalState, type JournalState } from "./journal-store.types";
 import type { SavedTrip, TripStatus } from "../types/trip";
 import type { Note, NoteCategory } from "../types/note";
+import type { DailyDay, DailyItem } from "../types/daily";
+import type { TripDates } from "@/data/routes/duration";
+import { insertChronologically, reindexDay } from "../lib/day-items";
+
+// Entree d'un item de programme : seuls le libelle et le type sont requis.
+export type DayItemInput = Pick<DailyItem, "label" | "kind"> &
+  Partial<
+    Pick<DailyItem, "startTime" | "endTime" | "note" | "ref" | "citySlug">
+  >;
+
+// Jour a creer lors de la (re)generation d'un programme.
+export interface DayPlanInput {
+  date: string;
+  label: string;
+  citySlug: string | null;
+  travelFrom: string | null;
+  items: DayItemInput[];
+}
 
 // Actions exposees par le store. On distingue les operations PR1 (notes +
 // trips squelette) des futures : les autres entites (expenses, checklists,
@@ -28,6 +43,30 @@ export interface JournalActions {
   unarchiveTrip: (id: string) => void;
   removeTrip: (id: string) => void;
   setActiveTrip: (id: string | null) => void;
+  updateTripDates: (id: string, dates: TripDates) => void;
+  setTripStatus: (id: string, status: TripStatus) => void;
+  togglePinnedEvent: (id: string, eventSlug: string) => void;
+
+  // --- Programme jour par jour ---
+  /** Remplace le programme du voyage par les jours fournis. */
+  applyDayPlan: (tripId: string, plan: DayPlanInput[]) => void;
+  clearDayPlan: (tripId: string) => void;
+  updateDay: (
+    dayId: string,
+    patch: Partial<Pick<DailyDay, "label" | "body" | "citySlug">>,
+  ) => void;
+  addDayItem: (dayId: string, input: DayItemInput) => DailyItem | null;
+  updateDayItem: (
+    itemId: string,
+    patch: Partial<
+      Pick<DailyItem, "label" | "kind" | "startTime" | "endTime" | "note">
+    >,
+  ) => void;
+  removeDayItem: (itemId: string) => void;
+  /** Deplace un item d'un cran dans sa journee (-1 vers le haut, 1 vers le bas). */
+  moveDayItem: (itemId: string, direction: -1 | 1) => void;
+  /** Deplace un item vers une autre journee du meme voyage. */
+  moveItemToDay: (itemId: string, dayId: string) => void;
 
   // --- Notes ---
   addNote: (
@@ -35,7 +74,10 @@ export interface JournalActions {
       category?: NoteCategory;
     },
   ) => Note;
-  updateNote: (id: string, patch: Partial<Pick<Note, "body" | "category" | "tags" | "tripId">>) => void;
+  updateNote: (
+    id: string,
+    patch: Partial<Pick<Note, "body" | "category" | "tags" | "tripId">>,
+  ) => void;
   removeNote: (id: string) => void;
 
   // --- Maintenance ---
@@ -46,6 +88,28 @@ export interface JournalActions {
 }
 
 export type JournalStore = JournalState & JournalActions;
+
+function buildItem(
+  day: DailyDay,
+  input: DayItemInput,
+  order: number,
+  now: string,
+): DailyItem {
+  return {
+    id: makeId("item"),
+    dayId: day.id,
+    label: input.label,
+    kind: input.kind,
+    startTime: input.startTime ?? null,
+    endTime: input.endTime ?? null,
+    note: input.note ?? "",
+    ref: input.ref ?? null,
+    citySlug: input.citySlug ?? day.citySlug,
+    order,
+    createdAt: now,
+    updatedAt: now,
+  };
+}
 
 // Cle localStorage : suffixe "v1" pour reperer le schema actuel. Si on bump
 // la version majeure plus tard, on incremente cette cle pour repartir d'un
@@ -137,6 +201,191 @@ export const useJournalStore = create<JournalStore>()(
       },
 
       setActiveTrip: (id) => set({ activeTripId: id }),
+
+      updateTripDates: (id, dates) => {
+        set((state) => ({
+          trips: state.trips.map((t) =>
+            t.id === id
+              ? { ...t, dates: { ...dates }, updatedAt: nowIso() }
+              : t,
+          ),
+        }));
+      },
+
+      setTripStatus: (id, status) => {
+        set((state) => ({
+          trips: state.trips.map((t) =>
+            t.id === id ? { ...t, status, updatedAt: nowIso() } : t,
+          ),
+        }));
+      },
+
+      togglePinnedEvent: (id, eventSlug) => {
+        set((state) => ({
+          trips: state.trips.map((t) => {
+            if (t.id !== id) return t;
+            const pinned = t.pinnedEventSlugs.includes(eventSlug)
+              ? t.pinnedEventSlugs.filter((s) => s !== eventSlug)
+              : [...t.pinnedEventSlugs, eventSlug];
+            return { ...t, pinnedEventSlugs: pinned, updatedAt: nowIso() };
+          }),
+        }));
+      },
+
+      // --- Programme jour par jour ---
+      applyDayPlan: (tripId, plan) => {
+        const now = nowIso();
+        const days: DailyDay[] = [];
+        const items: DailyItem[] = [];
+        for (const input of plan) {
+          const day: DailyDay = {
+            id: makeId("day"),
+            tripId,
+            date: input.date,
+            label: input.label,
+            citySlug: input.citySlug,
+            travelFrom: input.travelFrom,
+            body: "",
+            createdAt: now,
+            updatedAt: now,
+          };
+          days.push(day);
+          input.items.forEach((item, order) => {
+            items.push(buildItem(day, item, order, now));
+          });
+        }
+        set((state) => {
+          const oldDayIds = new Set(
+            state.days.filter((d) => d.tripId === tripId).map((d) => d.id),
+          );
+          return {
+            days: [...state.days.filter((d) => d.tripId !== tripId), ...days],
+            dayItems: [
+              ...state.dayItems.filter((i) => !oldDayIds.has(i.dayId)),
+              ...items,
+            ],
+          };
+        });
+      },
+
+      clearDayPlan: (tripId) => {
+        set((state) => {
+          const dayIds = new Set(
+            state.days.filter((d) => d.tripId === tripId).map((d) => d.id),
+          );
+          return {
+            days: state.days.filter((d) => d.tripId !== tripId),
+            dayItems: state.dayItems.filter((i) => !dayIds.has(i.dayId)),
+          };
+        });
+      },
+
+      updateDay: (dayId, patch) => {
+        set((state) => ({
+          days: state.days.map((d) =>
+            d.id === dayId ? { ...d, ...patch, updatedAt: nowIso() } : d,
+          ),
+        }));
+      },
+
+      addDayItem: (dayId, input) => {
+        const day = get().days.find((d) => d.id === dayId);
+        if (!day || !input.label.trim()) return null;
+        const item = buildItem(
+          day,
+          { ...input, label: input.label.trim() },
+          0,
+          nowIso(),
+        );
+        set((state) => ({
+          dayItems: insertChronologically(state.dayItems, item),
+        }));
+        return item;
+      },
+
+      updateDayItem: (itemId, patch) => {
+        const current = get().dayItems.find((i) => i.id === itemId);
+        if (!current) return;
+        const updated: DailyItem = {
+          ...current,
+          ...patch,
+          label:
+            patch.label !== undefined
+              ? patch.label.trim() || current.label
+              : current.label,
+          updatedAt: nowIso(),
+        };
+        set((state) => {
+          const others = state.dayItems.filter((i) => i.id !== itemId);
+          // Un changement d'heure replace l'item a sa place chronologique.
+          if (
+            patch.startTime !== undefined &&
+            patch.startTime !== current.startTime
+          ) {
+            return { dayItems: insertChronologically(others, updated) };
+          }
+          return {
+            dayItems: state.dayItems.map((i) =>
+              i.id === itemId ? updated : i,
+            ),
+          };
+        });
+      },
+
+      removeDayItem: (itemId) => {
+        set((state) => {
+          const item = state.dayItems.find((i) => i.id === itemId);
+          if (!item) return {};
+          return {
+            dayItems: reindexDay(
+              state.dayItems.filter((i) => i.id !== itemId),
+              item.dayId,
+            ),
+          };
+        });
+      },
+
+      moveDayItem: (itemId, direction) => {
+        set((state) => {
+          const item = state.dayItems.find((i) => i.id === itemId);
+          if (!item) return {};
+          const siblings = state.dayItems
+            .filter((i) => i.dayId === item.dayId)
+            .sort((a, b) => a.order - b.order);
+          const from = siblings.findIndex((i) => i.id === itemId);
+          const to = from + direction;
+          if (to < 0 || to >= siblings.length) return {};
+          const reordered = [...siblings];
+          [reordered[from], reordered[to]] = [reordered[to], reordered[from]];
+          const orderById = new Map(reordered.map((i, idx) => [i.id, idx]));
+          return {
+            dayItems: state.dayItems.map((i) =>
+              orderById.has(i.id) ? { ...i, order: orderById.get(i.id)! } : i,
+            ),
+          };
+        });
+      },
+
+      moveItemToDay: (itemId, dayId) => {
+        set((state) => {
+          const item = state.dayItems.find((i) => i.id === itemId);
+          const target = state.days.find((d) => d.id === dayId);
+          if (!item || !target || item.dayId === dayId) return {};
+          const source = state.days.find((d) => d.id === item.dayId);
+          if (!source || source.tripId !== target.tripId) return {};
+          const moved: DailyItem = {
+            ...item,
+            dayId,
+            citySlug: target.citySlug,
+            updatedAt: nowIso(),
+          };
+          const rest = reindexDay(
+            state.dayItems.filter((i) => i.id !== itemId),
+            item.dayId,
+          );
+          return { dayItems: insertChronologically(rest, moved) };
+        });
+      },
 
       // --- Notes ---
       addNote: (input) => {

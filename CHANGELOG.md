@@ -5,6 +5,10 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-20
+
+Mon voyage : un voyage sauvegardé devient un programme détaillé jour par jour, avec les événements et les activités accessibles pendant le séjour.
+
 ### Ajouté
 
 - Workflow de release : CHANGELOG, guide de contribution, publication automatique du tag et de la release GitHub depuis la CI.
@@ -35,5 +39,6 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/ramyozi/sinora/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ramyozi/sinora/releases/tag/v0.1.0

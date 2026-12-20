@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { CalendarDays, RefreshCw, TriangleAlert } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -11,32 +11,26 @@ import {
 } from "@/features/travel-journal/lib/day-plan";
 import { itemsOfDay } from "@/features/travel-journal/lib/day-items";
 import { fmt } from "@/lib/format";
-import { buildDayPlanInput, type TripCity } from "./build-plan";
+import { buildDayPlanInput, type TripCity, type TripEvent } from "./build-plan";
 import { DayCard } from "./day-card";
+import { DaySuggestions } from "./day-suggestions";
+import { useTripPlan } from "./use-trip-plan";
 
 interface Props {
   trip: SavedTrip;
   locale: Locale;
   dict: Dictionary;
   cityMap: Map<string, TripCity>;
+  events: TripEvent[];
 }
 
-export function DayPlanSection({ trip, locale, dict, cityMap }: Props) {
+export function DayPlanSection({ trip, locale, dict, cityMap, events }: Props) {
   const p = dict.journal.trip.plan;
-  const allDays = useJournalStore((s) => s.days);
-  const allItems = useJournalStore((s) => s.dayItems);
+  const { days, allItems } = useTripPlan(trip);
   const applyDayPlan = useJournalStore((s) => s.applyDayPlan);
 
   const [confirming, setConfirming] = useState(false);
   const [unplaced, setUnplaced] = useState<string[]>([]);
-
-  const days = useMemo(
-    () =>
-      allDays
-        .filter((d) => d.tripId === trip.id)
-        .sort((a, b) => a.date.localeCompare(b.date)),
-    [allDays, trip.id],
-  );
 
   const hasDates = Boolean(trip.dates.start && trip.dates.end);
   const { stops } = normalizeStops(trip.cities);
@@ -147,7 +141,14 @@ export function DayPlanSection({ trip, locale, dict, cityMap }: Props) {
                 cityMap={cityMap}
                 locale={locale}
                 dict={dict}
-              />
+              >
+                <DaySuggestions
+                  day={day}
+                  trip={trip}
+                  events={events}
+                  dict={dict}
+                />
+              </DayCard>
             </li>
           ))}
         </ol>

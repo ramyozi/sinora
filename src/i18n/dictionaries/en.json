@@ -1113,6 +1113,27 @@
           "free": "Free time",
           "other": "Other"
         }
+      },
+      "events": {
+        "title": "Events during the trip",
+        "subtitle": "Festivals and highlights that fall within your dates.",
+        "noDates": "Add the trip dates to see the events during your stay.",
+        "none": "No known events during these dates.",
+        "noPlanHint": "Build the itinerary to know which days you will be there.",
+        "fits": {
+          "same-day": "On your route",
+          "other-day": "In your cities, on other dates",
+          "elsewhere": "Elsewhere in China"
+        },
+        "presentOn": "You are there: {dates}",
+        "addToPlan": "Add to itinerary",
+        "inPlan": "In itinerary",
+        "pin": "Pin",
+        "pinned": "Pinned",
+        "showMore": "Show {n} more",
+        "showLess": "Show less",
+        "onThisDay": "On this day",
+        "browseAll": "Full calendar"
       }
     }
   },

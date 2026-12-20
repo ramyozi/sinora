@@ -25,6 +25,7 @@ export const events: SinoraEvent[] = [...core, ...eventsAdditions];
 registerEventProvider(new StaticEventProvider(events));
 
 export {
+  defaultPopularity,
   fetchGlobalEvents,
   fetchCityEvents,
   normalizeEvents,

@@ -71,7 +71,7 @@ export function DayCard({
           <span className="text-accent text-xs font-semibold tracking-wide uppercase">
             {fmt(p.dayLabel, { n: index + 1 })}
           </span>
-          <h3 className="text-foreground text-sm font-semibold capitalize">
+          <h3 className="text-foreground text-sm font-semibold first-letter:uppercase">
             {formatIsoDate(day.date, locale, {
               weekday: "long",
               day: "numeric",

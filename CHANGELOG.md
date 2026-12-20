@@ -10,6 +10,11 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 - Workflow de release : CHANGELOG, guide de contribution, publication automatique du tag et de la release GitHub depuis la CI.
 - Tests unitaires avec Vitest, exécutés en CI.
 - Répartition automatique des jours par ville à partir des dates et de l'ordre des étapes, jours de trajet identifiés, mode boucle géré.
+- Carnet : actions de programme jour par jour (dates du voyage, statut, jours, items horaires, réordonnancement, déplacement entre jours, événements épinglés).
+
+### Modifié
+
+- Schéma du carnet en version 2 : ville du jour, jour de trajet, item lié à un événement ou une activité, heure de fin, précision libre. Migration automatique des données existantes et des exports JSON plus anciens.
 
 ## [0.1.0] - 2026-05-23
 

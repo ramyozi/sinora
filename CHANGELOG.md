@@ -9,6 +9,7 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 - Workflow de release : CHANGELOG, guide de contribution, publication automatique du tag et de la release GitHub depuis la CI.
 - Tests unitaires avec Vitest, exécutés en CI.
+- Répartition automatique des jours par ville à partir des dates et de l'ordre des étapes, jours de trajet identifiés, mode boucle géré.
 
 ## [0.1.0] - 2026-05-23
 

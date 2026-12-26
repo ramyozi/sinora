@@ -5,6 +5,8 @@ Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/).
 
 ## [Unreleased]
 
+## [1.6.0] - 2027-08-14
+
 ### Modifié
 
 - Mobile : les phrases essentielles tiennent sur une ligne chacune (caractères, pinyin et traduction à gauche, boutons Écouter et Montrer à droite), et les ressources pour apprendre défilent en carrousel. La page passe de 14 à 8 écrans de haut.
@@ -315,7 +317,8 @@ Version de référence avant la mise en place du workflow de release.
 - Navigation multi-fournisseurs de cartes adaptée à la Chine.
 - Filtres pilotés par l'URL pour les activités et les événements.
 
-[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.5.0...HEAD
+[Unreleased]: https://github.com/ramyozi/sinora/compare/v1.6.0...HEAD
+[1.6.0]: https://github.com/ramyozi/sinora/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/ramyozi/sinora/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/ramyozi/sinora/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/ramyozi/sinora/compare/v1.2.1...v1.3.0
